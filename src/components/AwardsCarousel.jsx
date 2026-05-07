@@ -1,0 +1,113 @@
+import React from 'react';
+
+const awards = [
+  {
+    logo: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/28221562c_image.png',
+    quote: '"Best Medical Practice"',
+    source: 'European Medical Association',
+    alt: 'European Medical Association Award for Best Medical Practice',
+  },
+  {
+    logo: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/8f550e0de_image.png',
+    quote: '"Outstanding Research in NanoPhyto Medicine"',
+    source: 'Ministry Of AYUSH, Govt. of India',
+    alt: 'Ministry of AYUSH Award for Outstanding Research in NanoPhyto Medicine',
+  },
+  {
+    logo: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/673d4ac0e_image.png',
+    quote: '"Member & Contributor"',
+    source: 'American Academy of Pain Medicine',
+    alt: 'American Academy of Pain Medicine Member & Contributor Logo',
+  },
+  {
+    logo: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/60510be2f_image.png',
+    quote: '"Asia\'s Most Promising Brand"',
+    source: 'Consumer Choice Award',
+    alt: 'Consumer Choice Award for Asia\'s Most Promising Brand',
+  }
+];
+
+export default function AwardsCarousel() {
+  return (
+    <section className="py-12 bg-white" aria-labelledby="awards-heading">
+      <h2 id="awards-heading" className="sr-only">Awards and Recognitions</h2>
+      {/* Desktop View - Static Aligned Grid */}
+      <div className="hidden lg:block">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8 items-center">
+            {awards.map((award, index) => (
+              <div key={index} className="flex flex-col items-center text-center space-y-4 group">
+                <img 
+                  src={award.logo} 
+                  alt={award.alt}
+                  className="h-16 w-auto object-contain filter grayscale group-hover:grayscale-0 transition-all duration-300"
+                  loading="lazy"
+                />
+                <div>
+                  <p className="font-semibold text-gray-800 text-base leading-tight group-hover:text-green-700 transition-colors mb-1">
+                    {award.quote}
+                  </p>
+                  <p className="text-sm text-gray-500 leading-tight">
+                    - {award.source}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* Mobile/Tablet View - Scrolling Carousel */}
+      <div className="lg:hidden">
+        <div 
+          className="w-full overflow-x-auto scrollbar-hide"
+          style={{ WebkitOverflowScrolling: 'touch' }}
+        >
+          <div 
+            className="flex animate-scroll-fast"
+          >
+            {/* Duplicate for seamless loop */}
+            {[...awards, ...awards].map((award, index) => (
+              <div key={index} className="flex-shrink-0 flex items-center space-x-4 mx-6 group min-w-[280px]">
+                <img 
+                  src={award.logo} 
+                  alt={award.alt}
+                  className="h-12 w-16 object-contain filter grayscale group-hover:grayscale-0 transition-all duration-300 flex-shrink-0"
+                  loading="lazy"
+                />
+                <div className="min-w-[240px]">
+                  <p className="font-semibold text-gray-800 text-sm leading-tight group-hover:text-green-700 transition-colors">
+                    {award.quote}
+                  </p>
+                  <p className="text-xs text-gray-500 leading-tight">
+                    - {award.source}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <style>{`
+        @keyframes scroll-fast {
+          from { transform: translateX(0); }
+          to { transform: translateX(-50%); }
+        }
+        .animate-scroll-fast {
+          animation: scroll-fast 20s linear infinite;
+        }
+        .animate-scroll-fast:hover {
+          animation-play-state: paused;
+        }
+        .scrollbar-hide {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+        }
+        .scrollbar-hide::-webkit-scrollbar {
+          display: none;
+        }
+      `}</style>
+    </section>
+  );
+}

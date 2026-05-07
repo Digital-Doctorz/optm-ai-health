@@ -1,0 +1,41 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules/
+.npm
+
+# Build output
+dist/
+.vite/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Base44 (if not using)
+# .base44/
+
+# Misc
+*.tgz
+*.tar.gz
+
+# Testing
+coverage/
+.nyc_output/
+
+# ESLint cache
+.eslintcache

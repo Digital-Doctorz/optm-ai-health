@@ -1,0 +1,201 @@
+import React from 'react';
+import { CheckCircle, AlertTriangle, Clock, ArrowRight, Activity } from 'lucide-react';
+import AppointmentModal from '@/components/AppointmentModal';
+import SEOOptimizer from '@/components/SEOOptimizer';
+import ExplainerVideo from '@/components/ExplainerVideo';
+
+export default function FibrosisMassageSafety() {
+  const [isBookingModalOpen, setIsBookingModalOpen] = React.useState(false);
+
+  // SEO Schema for an Article/FAQPage
+  const pageSchema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Is Fibrosis Massage Safe After Surgery? Expert Safety Guide",
+    "description": "Learn when it's safe to start fibrosis massage after surgery, the risks of starting too early, and how specialized protocols differ from regular massage.",
+    "author": {
+      "@type": "Person",
+      "name": "Dr. Apurba Ganguly"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "OPTM Healthcare",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png"
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.optmhealthcare.com/fibrosis-massage-safety"
+    }
+  };
+
+  const faqData = [
+    {
+      question: "Is fibrosis massage safe immediately after surgery?",
+      answer: "No. You must typically wait until the incision has fully closed and your surgeon gives clearance, usually 6-8 weeks post-op. Starting too early can reopen wounds or increase infection risk."
+    },
+    {
+      question: "Does fibrosis massage hurt?",
+      answer: "It can be uncomfortable as it targets deep scar tissue, but it should not be excruciating. Specialized phyto-therapeutic applications can make the process smoother and less painful."
+    },
+    {
+      question: "Can fibrosis massage break up internal scar tissue?",
+      answer: "Yes, specialized manual therapy combined with phyto-molecular agents can effectively soften and remodel internal scar tissue (adhesions) that restricts movement."
+    }
+  ];
+
+  return (
+    <div className="min-h-screen bg-white">
+      <SEOOptimizer 
+        page={{ name: "Is Fibrosis Massage Safe After Surgery?", url: "/fibrosis-massage-safety" }}
+        customSchema={pageSchema}
+        faqData={faqData}
+      />
+
+      <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        {/* Header */}
+        <header className="mb-10 text-center">
+          <span className="inline-block bg-green-100 text-green-800 text-sm font-bold px-3 py-1 rounded-full mb-4">
+            Patient Education & Safety
+          </span>
+          <h1 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
+            Is Fibrosis Massage Safe After Surgery?
+          </h1>
+          <p className="text-xl text-gray-600">
+            Everything you need to know about timeline, risks, and safe protocols for breaking down post-surgical scar tissue.
+          </p>
+        </header>
+
+        {/* Quick Answer Box */}
+        <div className="bg-green-50 border-l-4 border-green-600 p-6 rounded-r-lg mb-12">
+          <h2 className="text-xl font-bold text-green-900 mb-2">The Short Answer</h2>
+          <p className="text-green-800 text-lg leading-relaxed">
+            <strong>Yes, but timing is critical.</strong> Fibrosis massage is highly effective for preventing stiffness and chronic pain, but it is generally <strong>unsafe</strong> to apply direct pressure over an incision site until it has fully healed (typically 6-8 weeks). However, <em>surrounding</em> areas can often be treated sooner by a specialist to improve circulation and reduce swelling.
+          </p>
+        </div>
+
+        {/* Video Explainer */}
+        <ExplainerVideo 
+          videoId="sJ04X_L8Wfo" // Placeholder ID for a relevant video
+          title="Understanding Scar Tissue & Fibrosis Recovery"
+          description="A visual guide to how scar tissue forms after surgery and how specialized therapy safely breaks it down."
+        />
+
+        {/* Main Content Sections */}
+        <div className="prose prose-lg max-w-none text-gray-700">
+          <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Why Do You Need Fibrosis Massage?</h2>
+          <p>
+            After any surgery—whether it's a knee replacement, C-section, or ligament repair—your body creates collagen fibers to close the wound. This is called <strong>scar tissue</strong>. 
+          </p>
+          <p>
+            While necessary for healing, this tissue is messy and disorganized. It can glue layers of muscle and skin together (adhesions), leading to:
+          </p>
+          <ul className="list-disc pl-6 space-y-2 mb-8">
+            <li>Restricted range of motion</li>
+            <li>Chronic pain or "pulling" sensations</li>
+            <li>Trapped nerves (numbness or tingling)</li>
+            <li>Muscle weakness due to inhibition</li>
+          </ul>
+
+          <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Safety Timeline: When to Start</h2>
+          <div className="grid md:grid-cols-3 gap-6 mb-8 not-prose">
+            <div className="bg-red-50 p-6 rounded-xl border border-red-100">
+              <div className="flex items-center mb-3">
+                <Clock className="w-6 h-6 text-red-600 mr-2" />
+                <h3 className="font-bold text-red-900">Weeks 0-4</h3>
+              </div>
+              <p className="text-sm text-red-800">
+                <strong>High Risk.</strong> Do not massage the incision. Focus on gentle movement and reducing swelling (lymphatic drainage) only if approved by your surgeon.
+              </p>
+            </div>
+            <div className="bg-yellow-50 p-6 rounded-xl border border-yellow-100">
+              <div className="flex items-center mb-3">
+                <Activity className="w-6 h-6 text-yellow-600 mr-2" />
+                <h3 className="font-bold text-yellow-900">Weeks 4-8</h3>
+              </div>
+              <p className="text-sm text-yellow-800">
+                <strong>Caution.</strong> Once incisions close (scabs fall off), gentle mobilization of surrounding tissue usually begins. Direct pressure on the scar is still avoided.
+              </p>
+            </div>
+            <div className="bg-green-50 p-6 rounded-xl border border-green-100">
+              <div className="flex items-center mb-3">
+                <CheckCircle className="w-6 h-6 text-green-600 mr-2" />
+                <h3 className="font-bold text-green-900">Week 8+</h3>
+              </div>
+              <p className="text-sm text-green-800">
+                <strong>Safe Zone.</strong> Aggressive remodeling therapy (fibrosis massage) typically begins to break down adhesions and restore elasticity.
+              </p>
+            </div>
+          </div>
+
+          <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Risks of "DIY" or Non-Medical Massage</h2>
+          <p>
+            Not all massage is the same. Going to a standard spa for post-surgical fibrosis can be dangerous. An untrained therapist might:
+          </p>
+          <div className="bg-red-50 p-6 rounded-lg mb-8 not-prose">
+            <ul className="space-y-3">
+              <li className="flex items-start">
+                <AlertTriangle className="w-5 h-5 text-red-600 mr-2 mt-1 flex-shrink-0" />
+                <span className="text-red-800"><strong>Reopen wounds:</strong> Applying too much tension to a fresh scar can cause dehiscence (reopening).</span>
+              </li>
+              <li className="flex items-start">
+                <AlertTriangle className="w-5 h-5 text-red-600 mr-2 mt-1 flex-shrink-0" />
+                <span className="text-red-800"><strong>Increase inflammation:</strong> Aggressive rubbing can trigger a new inflammatory response, leading to <em>more</em> scar tissue.</span>
+              </li>
+              <li className="flex items-start">
+                <AlertTriangle className="w-5 h-5 text-red-600 mr-2 mt-1 flex-shrink-0" />
+                <span className="text-red-800"><strong>Dislodge clots:</strong> In the weeks following surgery, deep pressure increases the risk of moving a blood clot (DVT).</span>
+              </li>
+            </ul>
+          </div>
+
+          <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">The OPTM Safety Protocol</h2>
+          <p>
+            At OPTM Healthcare, we use a <strong>Phyto-Molecular approach</strong> that is safer than manual force alone. Instead of just "breaking" tissue with force, we apply specialized plant-based oils that penetrate the skin to chemically soften the collagen matrix.
+          </p>
+          <p>
+            This allows us to remodel scar tissue with <strong>less force, less pain, and higher safety</strong> compared to traditional Graston or scraping techniques.
+          </p>
+        </div>
+
+        {/* FAQ Section */}
+        <div className="mt-16 border-t border-gray-200 pt-12">
+          <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">Common Questions About Fibrosis Safety</h2>
+          <div className="space-y-4">
+            {faqData.map((faq, index) => (
+              <div key={index} className="bg-gray-50 rounded-lg p-6 hover:bg-gray-100 transition-colors">
+                <h3 className="text-lg font-bold text-gray-900 mb-2 flex items-start">
+                  <span className="text-green-600 mr-2">Q.</span>
+                  {faq.question}
+                </h3>
+                <p className="text-gray-700 pl-6">{faq.answer}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* CTA */}
+        <div className="mt-16 bg-gradient-to-r from-blue-600 to-indigo-700 rounded-2xl p-8 md:p-12 text-center text-white">
+          <h2 className="text-2xl md:text-3xl font-bold mb-4">Worried About Your Scar Tissue?</h2>
+          <p className="text-lg text-blue-100 mb-8 max-w-2xl mx-auto">
+            Don't guess with your recovery. Get a professional fibrosis assessment to determine the safest timeline for your therapy.
+          </p>
+          <button
+            onClick={() => setIsBookingModalOpen(true)}
+            className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg inline-flex items-center"
+          >
+            Check My Fibrosis Safety - ₹990
+            <ArrowRight className="ml-2 w-5 h-5" />
+          </button>
+        </div>
+      </article>
+
+      <AppointmentModal 
+        isOpen={isBookingModalOpen} 
+        onClose={() => setIsBookingModalOpen(false)} 
+      />
+    </div>
+  );
+}

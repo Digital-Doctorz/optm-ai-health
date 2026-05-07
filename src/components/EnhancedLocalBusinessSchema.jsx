@@ -1,0 +1,241 @@
+import { useEffect } from 'react';
+
+/**
+ * Enhanced LocalBusiness Schema with Physician Association
+ * Complete medical clinic structured data for each location
+ */
+export default function EnhancedLocalBusinessSchema({ location = "all" }) {
+  useEffect(() => {
+    // Clear existing enhanced schemas
+    const existingSchemas = document.querySelectorAll('script[data-enhanced-local-business]');
+    existingSchemas.forEach(script => script.remove());
+
+    const locations = [
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalClinic",
+        "name": "OPTM Healthcare - Delhi Pain Management Clinic",
+        "@id": "https://www.optmhealthcare.com/locations/delhi#clinic",
+        "url": "https://www.optmhealthcare.com/pain-management-delhi",
+        "image": [
+          "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
+          "https://www.optmhealthcare.com/images/delhi-clinic-exterior.jpg"
+        ],
+        "telephone": "+91-11-4059-5555",
+        "email": "delhi@optmhealthcare.com",
+        "priceRange": "₹₹",
+        "medicalSpecialty": ["Pain Management Clinic", "Regenerative Medicine", "Physical Medicine & Rehabilitation", "Sports Medicine"],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "F-38, Block-F, South Extension-1, Near Defence Colony",
+          "addressLocality": "New Delhi",
+          "addressRegion": "Delhi",
+          "postalCode": "110049",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "28.5682",
+          "longitude": "77.2273"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "09:00",
+            "closes": "18:00"
+          }
+        ],
+        "physician": [
+          {
+            "@type": "Physician",
+            "name": "Dr. Apurba Ganguly",
+            "medicalSpecialty": "Pain Management",
+            "hasCredential": "PhD Biochemistry",
+            "availableAt": "https://www.optmhealthcare.com/pain-management-delhi"
+          },
+          {
+            "@type": "Physician",
+            "name": "Dr. Dipti R. Kamath",
+            "medicalSpecialty": "Medical Officer",
+            "hasCredential": "MBBS, MROEM"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Delhi Pain Management Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "MedicalProcedure",
+                "name": "AI Biomarker Diagnostic Panel",
+                "procedureType": "Diagnostic",
+                "description": "Comprehensive 40+ biomarker analysis for chronic pain diagnosis"
+              },
+              "price": "990",
+              "priceCurrency": "INR"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "MedicalTherapy",
+                "name": "Phytomolecular Therapy Protocol",
+                "description": "Evidence-based natural treatment for osteoarthritis reversal"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "MedicalTherapy",
+                "name": "Movement RX Rehabilitation",
+                "description": "Biomechanics-based muscle strengthening and joint stabilization"
+              }
+            }
+          ]
+        },
+        "areaServed": [
+          { "@type": "City", "name": "New Delhi" },
+          { "@type": "City", "name": "Gurgaon" },
+          { "@type": "City", "name": "Noida" },
+          { "@type": "City", "name": "Faridabad" }
+        ],
+        "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+South+Extension+Delhi",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "1247",
+          "bestRating": "5"
+        },
+        "paymentAccepted": ["Cash", "Credit Card", "Debit Card", "UPI", "Net Banking"],
+        "currenciesAccepted": "INR"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalClinic",
+        "name": "OPTM Healthcare - Kolkata Pain Management Clinic",
+        "@id": "https://www.optmhealthcare.com/locations/kolkata#clinic",
+        "url": "https://www.optmhealthcare.com/pain-management-kolkata",
+        "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
+        "telephone": "+91-33-4008-5555",
+        "email": "kolkata@optmhealthcare.com",
+        "priceRange": "₹₹",
+        "medicalSpecialty": ["Pain Management Clinic", "Regenerative Medicine", "Rheumatology"],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "145, Rash Behari Avenue, Gariahat, Near Metro Gate 2",
+          "addressLocality": "Kolkata",
+          "addressRegion": "West Bengal",
+          "postalCode": "700029",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "22.5204",
+          "longitude": "88.3648"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "10:00",
+            "closes": "20:00"
+          }
+        ],
+        "physician": [
+          {
+            "@type": "Physician",
+            "name": "Dr. Apurba Ganguly",
+            "medicalSpecialty": "Pain Management",
+            "availableAt": "https://www.optmhealthcare.com/pain-management-kolkata"
+          }
+        ],
+        "areaServed": [
+          { "@type": "City", "name": "Kolkata" },
+          { "@type": "City", "name": "Howrah" },
+          { "@type": "City", "name": "Salt Lake" }
+        ],
+        "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Gariahat+Kolkata",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "reviewCount": "892"
+        },
+        "availableLanguage": ["Bengali", "Hindi", "English"]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalClinic",
+        "name": "OPTM Healthcare - Panchkula Pain Management Clinic",
+        "@id": "https://www.optmhealthcare.com/locations/panchkula#clinic",
+        "url": "https://www.optmhealthcare.com/pain-management-panchkula",
+        "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
+        "telephone": "+91-99886-23407",
+        "email": "panchkula@optmhealthcare.com",
+        "priceRange": "₹₹",
+        "medicalSpecialty": ["Pain Management Clinic", "Sports Medicine", "Orthopedic Rehabilitation"],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1003, Sector 11, Near Panchkula Golf Club",
+          "addressLocality": "Panchkula",
+          "addressRegion": "Haryana",
+          "postalCode": "134109",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "30.6942",
+          "longitude": "76.8534"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "09:30",
+            "closes": "18:30"
+          }
+        ],
+        "physician": [
+          {
+            "@type": "Physician",
+            "name": "Dr. Apurba Ganguly",
+            "availableAt": "https://www.optmhealthcare.com/pain-management-panchkula"
+          }
+        ],
+        "areaServed": [
+          { "@type": "City", "name": "Panchkula" },
+          { "@type": "City", "name": "Chandigarh" },
+          { "@type": "City", "name": "Mohali" },
+          { "@type": "City", "name": "Zirakpur" }
+        ],
+        "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Panchkula+Sector+11",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "654"
+        },
+        "availableLanguage": ["Punjabi", "Hindi", "English"]
+      }
+    ];
+
+    // Filter by location if specified
+    const schemasToInsert = location === "all" 
+      ? locations 
+      : locations.filter(loc => loc.url.includes(location.toLowerCase()));
+
+    schemasToInsert.forEach(locationSchema => {
+      const script = document.createElement('script');
+      script.type = 'application/ld+json';
+      script.setAttribute('data-enhanced-local-business', 'true');
+      script.textContent = JSON.stringify(locationSchema);
+      document.head.appendChild(script);
+    });
+
+    return () => {
+      const schemas = document.querySelectorAll('script[data-enhanced-local-business]');
+      schemas.forEach(script => script.remove());
+    };
+  }, [location]);
+
+  return null;
+}
