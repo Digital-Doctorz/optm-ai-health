@@ -1,14 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { BlogPost } from '@/entities/BlogPost';
-import { Calendar, User, ArrowLeft, Clock, CheckCircle2, Download, Phone, CalendarDays, BookOpen, ChevronRight } from 'lucide-react';
+import { ArrowLeft, CheckCircle2, Download, Phone, CalendarDays, BookOpen, ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Input } from '@/components/ui/input';
-import { format } from 'date-fns';
 import { useLocation } from 'react-router-dom';
 import ReactMarkdown from 'react-markdown';
-import { generateBlogPostSchema, generateFAQSchema, generateBreadcrumbSchema } from '@/components/blog/BlogPostSEO';
+import { generateBlogPostSchema, generateFAQSchema } from '@/components/blog/BlogPostSEO';
 
 // Table of Contents Component
 const TableOfContents = ({ content }) => {
