@@ -1,0 +1,435 @@
+export const translations = {
+  // ========== COMMON TRANSLATIONS ==========
+  common: {
+    loading: { en: "Loading...", hi: "लोड हो रहा है...", bn: "লোড হচ্ছে...", pa: "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ..." },
+    error: { en: "Error", hi: "त्रुटि", bn: "ত্রুটি", pa: "ਗਲਤੀ" },
+    success: { en: "Success", hi: "सफलता", bn: "সাফল্য", pa: "ਸਫਲਤਾ" },
+    yes: { en: "Yes", hi: "हाँ", bn: "হ্যাঁ", pa: "ਹਾਂ" },
+    no: { en: "No", hi: "नहीं", bn: "না", pa: "ਨਹੀਂ" },
+    cancel: { en: "Cancel", hi: "रद्द करें", bn: "বাতিল করুন", pa: "ਰੱਦ ਕਰੋ" },
+    submit: { en: "Submit", hi: "जमा करें", bn: "জমা দিন", pa: "ਜਮ੍ਹਾਂ ਕਰੋ" },
+    close: { en: "Close", hi: "बंद करें", bn: "বন্ধ করুন", pa: "ਬੰਦ ਕਰੋ" },
+    next: { en: "Next", hi: "अगला", bn: "পরবর্তী", pa: "ਅਗਲਾ" },
+    previous: { en: "Previous", hi: "पिछला", bn: "পূর্ববর্তী", pa: "ਪਿਛਲਾ" },
+    done: { en: "Done", hi: "पूर्ण", bn: "সম্পন্ন", pa: "ਪੂਰਾ" },
+    viewMore: { en: "View More", hi: "और देखें", bn: "আরও দেখুন", pa: "ਹੋਰ ਦੇਖੋ" },
+    learnMore: { en: "Learn More", hi: "और जानें", bn: "আরও জানুন", pa: "ਹੋਰ ਜਾਣੋ" },
+    readMore: { en: "Read More", hi: "और पढ़ें", bn: "আরও পড়ুন", pa: "ਹੋਰ ਪੜ੍ਹੋ" },
+    readLess: { en: "Read Less", hi: "कम पढ़ें", bn: "কম পড়ুন", pa: "ਘੱਟ ਪੜ੍ਹੋ" },
+    callNow: { en: "Call Now", hi: "अभी कॉल करें", bn: "এখনই কল করুন", pa: "ਹੁਣੇ ਕਾਲ ਕਰੋ" },
+    bookNow: { en: "Book Now", hi: "अभी बुक करें", bn: "এখনই বুক করুন", pa: "ਹੁਣੇ ਬੁੱਕ ਕਰੋ" },
+    getStarted: { en: "Get Started", hi: "शुरू करें", bn: "শুরু করুন", pa: "ਸ਼ੁਰੂ ਕਰੋ" },
+    contactUs: { en: "Contact Us", hi: "हमसे संपर्क करें", bn: "আমাদের সাথে যোগাযোগ করুন", pa: "ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ" },
+    verifiedPatient: { en: "Verified Patient", hi: "सत्यापित रोगी", bn: "যাচাইকৃত রোগী", pa: "ਪ੍ਰਮਾਣਿਤ ਮਰੀਜ਼" },
+    languageOptions: { en: "Language options", hi: "भाषा विकल्प", bn: "ভাষা বিকল্প", pa: "ਭਾਸ਼ਾ ਵਿਕਲਪ" }
+  },
+
+  // ========== HEADER & NAVIGATION ==========
+  header: {
+    mainNavigation: { en: "Main navigation", hi: "मुख्य नेविगेशन", bn: "প্রধান নেভিগেশন", pa: "ਮੁੱਖ ਨੈਵੀਗੇਸ਼ਨ" },
+    logoAltText: { en: "OPTM Healthcare Logo", hi: "OPTM हेल्थकेयर लोगो", bn: "OPTM হেলথকেয়ার লোগো", pa: "OPTM ਹੈਲਥਕੇਅਰ ਲੋਗੋ" },
+    homeLinkAltText: { en: "Go to OPTM Healthcare homepage", hi: "OPTM हेल्थकेयर होमपेज पर जाएं", bn: "OPTM হেলথকেয়ার হোমপেজে যান", pa: "OPTM ਹੈਲਥਕੇਅਰ ਹੋਮਪੇਜ 'ਤੇ ਜਾਓ" },
+    callPhoneNumber: { en: "+91-95559-55595", hi: "+91-95559-55595", bn: "+91-95559-55595", pa: "+91-95559-55595" },
+    callUsAriaLabel: { en: "Call us at +91-95559-55595", hi: "+91-95559-55595 पर हमें कॉल करें", bn: "+91-95559-55595 এ আমাদের কল করুন", pa: "+91-95559-55595 'ਤੇ ਸਾਨੂੰ ਕਾਲ ਕਰੋ" },
+    openMenuAriaLabel: { en: "Open menu", hi: "मेनू खोलें", bn: "মেনু খুলুন", pa: "ਮੇਨੂ ਖੋਲ੍ਹੋ" },
+    closeMenuAriaLabel: { en: "Close menu", hi: "मेनू बंद करें", bn: "মেনু বন্ধ করুন", pa: "ਮੇਨੂ ਬੰਦ ਕਰੋ" }
+  },
+
+  nav: {
+    conditions: { en: "Conditions", hi: "रोग स्थितियाँ", bn: "রোগের অবস্থা", pa: "ਬਿਮਾਰੀਆਂ" },
+    conditionsDropdownLabel: { en: "Conditions dropdown menu", hi: "रोग स्थितियाँ ड्रॉपडाउन मेनू", bn: "রোগের অবস্থা ড্রপডাউন মেনু", pa: "ਬਿਮਾਰੀਆਂ ਡ੍ਰੌਪਡਾਊਨ ਮੇਨੂ" },
+    ourScience: { en: "Our Science", hi: "हमारा विज्ञान", bn: "আমাদের বিজ্ঞান", pa: "ਸਾਡਾ ਵਿਗਿਆਨ" },
+    ourScienceDropdownLabel: { en: "Our Science dropdown menu", hi: "हमारा विज्ञान ड्रॉपडाउन मेनू", bn: "আমাদের বিজ্ঞান ড্রপডাউন মেনু", pa: "ਸਾਡਾ ਵਿਗਿਆਨ ਡ੍ਰੌਪਡਾਊਨ ਮੇਨੂ" },
+    ourProcess: { en: "Our Process", hi: "हमारी प्रक्रिया", bn: "আমাদের প্রক্রিয়া", pa: "ਸਾਡੀ ਪ੍ਰਕਿਰਿਆ" },
+    successStories: { en: "Success Stories", hi: "सफलता की कहानियाँ", bn: "সাফল্যের গল্প", pa: "ਸਫਲਤਾ ਦੀਆਂ ਕਹਾਣੀਆਂ" },
+    aboutUs: { en: "About Us", hi: "हमारे बारे में", bn: "আমাদের সম্পর্কে", pa: "ਸਾਡੇ ਬਾਰੇ" },
+    blog: { en: "Blog", hi: "ब्लॉग", bn: "ব্লগ", pa: "ਬਲੌਗ" },
+    locations: { en: "Locations", hi: "स्थान", bn: "অবস্থান", pa: "ਸਥਾਨ" },
+    locationsDropdownLabel: { en: "Locations dropdown menu", hi: "स्थान ड्रॉपडाउन मेनू", bn: "অবস্থান ড্রপডাউন মেনু", pa: "ਸਥਾਨ ਡ੍ਰੌਪਡਾਊਨ ਮੇਨੂ" },
+    delhiClinic: { en: "Delhi Clinic", hi: "दिल्ली क्लिनिक", bn: "দিল্লি ক্লিনিক", pa: "ਦਿੱਲੀ ਕਲੀਨਿਕ" },
+    kolkataClinic: { en: "Kolkata Clinic", hi: "कोलकाता क्लिनिक", bn: "কলকাতা ক্লিনিক", pa: "ਕੋਲਕਾਤਾ ਕਲੀਨਿਕ" },
+    panchkulaClinic: { en: "Panchkula Clinic", hi: "पंचकूला क्लिनिक", bn: "পাঞ্চকুলা ক্লিনিক", pa: "ਪੰਚਕੂਲਾ ਕਲੀਨਿਕ" },
+    ourExpertise: { en: "Our Expertise", hi: "हमारी विशेषज्ञता", bn: "আমাদের দক্ষতা", pa: "ਸਾਡੀ ਮਾਹਰਤਾ" }
+  },
+
+  conditions: {
+    kneeOsteoarthritis: { en: "Knee Osteoarthritis", hi: "घुटने का ऑस्टियोआर्थराइटिस", bn: "হাঁটুর অস্টিওআর্থ্রাইটিস", pa: "ਗੋਡੇ ਦੀ ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ" },
+    degenerativeDisc: { en: "Degenerative Disc Disease", hi: "अपक्षयी डिस्क रोग", bn: "ডিজেনারেটিভ ডিস্ক রোগ", pa: "ਡੀਜਨਰੇਟਿਵ ਡਿਸਕ ਰੋਗ" },
+    cervicalSpondylosis: { en: "Cervical Spondylosis", hi: "ग्रीवा स्पॉन्डिलोसिस", bn: "সার্ভাইকাল স্পন্ডাইলোসিস", pa: "ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ" },
+    sciatica: { en: "Sciatica", hi: "साइटिका", bn: "সায়াটিকা", pa: "ਸਾਇਟਿਕਾ" },
+    chronicBackPain: { en: "Chronic Back Pain", hi: "पुरानी पीठ दर्द", bn: "দীর্ঘস্থায়ী পিঠের ব্যথা", pa: "ਲੰਬੇ ਸਮੇਂ ਦਾ ਪਿੱਠ ਦਰਦ" },
+    bioMusculoIndex: { en: "Bio-Musculo Index", hi: "बायो-मस्कुलो इंडेक्स", bn: "বায়ো-মাস্কুলো সূচক", pa: "ਬਾਇਓ-ਮਸਕੁਲੋ ਸੂਚਕਾਂਕ" },
+    aiDiagnosis: { en: "AI-Powered Diagnosis", hi: "AI-संचालित निदान", bn: "AI-চালিত রোগ নির্ণয়", pa: "AI-ਸੰਚਾਲਿਤ ਨਿਦਾਨ" },
+    phytotherapy: { en: "Advanced Phytotherapy", hi: "उन्नत फाइटोथेरेपी", bn: "উন্নত ফাইটোথেরাপি", pa: "ਉੱਨਤ ਫਾਈਟੋਥੈਰੇਪੀ" }
+  },
+
+  // ========== SERVICES SECTION ==========
+  services: {
+    badge: { en: "Our Services", hi: "हमारी सेवाएं", bn: "আমাদের সেবাসমূহ", pa: "ਸਾਡੀਆਂ ਸੇਵਾਵਾਂ" },
+    title: { en: "Comprehensive Pain Solutions", hi: "व्यापक दर्द समाधान", bn: "ব্যাপক ব্যথা সমাধান", pa: "ਵਿਆਪਕ ਦਰਦ ਹੱਲ" },
+    subtitle: { en: "Cutting-edge treatments blending ancient wisdom with modern AI to target the root cause of pain.", hi: "प्राचीन ज्ञान को आधुनिक AI के साथ मिलाकर दर्द के मूल कारण को लक्षित करने वाले अत्याधुनिक उपचार।", bn: "ব্যথার মূল কারণ লক্ষ্য করতে প্রাচীন জ্ঞানকে আধুনিক AI-এর সাথে মিলিয়ে অত্যাধুনিক চিকিৎসা।", pa: "ਦਰਦ ਦੇ ਮੂਲ ਕਾਰਨ ਨੂੰ ਨਿਸ਼ਾਨਾ ਬਣਾਉਣ ਲਈ ਪੁਰਾਤਨ ਬੁੱਧੀ ਨੂੰ ਆਧੁਨਿਕ AI ਨਾਲ ਮਿਲਾਉਣ ਵਾਲੇ ਅਤਿ-ਆਧੁਨਿਕ ਇਲਾਜ।" },
+
+    service1Name: { en: "Advanced Phytotherapy", hi: "उन्नत फाइटोथेरेपी", bn: "উন্নত ফাইটোথেরাপি", pa: "ਉੱਨਤ ਫਾਈਟੋਥੈਰੇਪੀ" },
+    service1Description: { en: "Plant-based protocols for deep tissue healing and inflammation reduction.", hi: "गहरे ऊतक उपचार और सूजन कम करने के लिए पौधे-आधारित प्रोटोकॉल।", bn: "গভীর টিস্যু নিরাময় এবং প্রদাহ কমানোর জন্য উদ্ভিদ-ভিত্তিক প্রোটোকল।", pa: "ਡੂੰਘੇ ਟਿਸ਼ੂ ਦੇ ਇਲਾਜ ਅਤੇ ਸੋਜ ਘਟਾਉਣ ਲਈ ਪੌਦੇ-ਅਧਾਰਤ ਪ੍ਰੋਟੋਕੋਲ।" },
+    service1Benefit1: { en: "100% Natural", hi: "100% प्राकृतिक", bn: "১০০% প্রাকৃতিক", pa: "100% ਕੁਦਰਤੀ" },
+    service1Benefit2: { en: "No Side Effects", hi: "कोई दुष्प्रभाव नहीं", bn: "কোনো পার্শ্বপ্রতিক্রিয়া নেই", pa: "ਕੋਈ ਮਾੜੇ ਪ੍ਰਭਾਵ ਨਹੀਂ" },
+    service1Benefit3: { en: "Deep Penetration", hi: "गहरी पैठ", bn: "গভীর অনুপ্রবেশ", pa: "ਡੂੰਘੀ ਪਹੁੰਚ" },
+    service1Benefit4: { en: "Long-term Relief", hi: "दीर्घकालिक राहत", bn: "দীর্ঘমেয়াদী স্বস্তি", pa: "ਲੰਬੇ ਸਮੇਂ ਦੀ ਰਾਹਤ" },
+    service1Feature1: { en: "Herbal Pastes", hi: "हर्बल पेस्ट", bn: "ভেষজ পেস্ট", pa: "ਹਰਬਲ ਪੇਸਟ" },
+    service1Feature2: { en: "Therapeutic Oils", hi: "चिकित्सीय तेल", bn: "থেরাপিউটিক তেল", pa: "ਚਿਕਿਤਸਕ ਤੇਲ" },
+    service1Feature3: { en: "Manual Application", hi: "मैनुअल आवेदन", bn: "হাতে প্রয়োগ", pa: "ਹੱਥੀਂ ਲਗਾਉਣਾ" },
+
+    service2Name: { en: "AI-Powered Diagnosis", hi: "AI-संचालित निदान", bn: "AI-চালিত রোগ নির্ণয়", pa: "AI-ਸੰਚਾਲਿਤ ਨਿਦਾਨ" },
+    service2Description: { en: "Precise biomarker analysis to find the root cause of your pain.", hi: "आपके दर्द के मूल कारण को खोजने के लिए सटीक बायोमार्कर विश्लेषण।", bn: "আপনার ব্যথার মূল কারণ খুঁজে বের করতে সুনির্দিষ্ট বায়োমার্কার বিশ্লেষণ।", pa: "ਤੁਹਾਡੇ ਦਰਦ ਦੇ ਮੂਲ ਕਾਰਨ ਦਾ ਪਤਾ ਲਗਾਉਣ ਲਈ ਸਹੀ ਬਾਇਓਮਾਰਕਰ ਵਿਸ਼ਲੇਸ਼ਣ।" },
+    service2Benefit1: { en: "97% Accuracy", hi: "97% सटीकता", bn: "৯৭% নির্ভুলতা", pa: "97% ਸਟੀਕਤਾ" },
+    service2Benefit2: { en: "Non-Invasive", hi: "गैर-आक्रामक", bn: "অ-আক্রমণাত্মক", pa: "ਗੈਰ-ਹਮਲਾਵਰ" },
+    service2Benefit3: { en: "Early Detection", hi: "प्रारंभिक पहचान", bn: "প্রাথমিক সনাক্তকরণ", pa: "ਜਲਦੀ ਪਛਾਣ" },
+    service2Benefit4: { en: "Comprehensive Report", hi: "व्यापक रिपोर्ट", bn: "ব্যাপক প্রতিবেদন", pa: "ਵਿਆਪਕ ਰਿਪੋਰਟ" },
+    service2Feature1: { en: "Biomarker Test", hi: "बायोमार्कर टेस्ट", bn: "বায়োমার্কার পরীক্ষা", pa: "ਬਾਇਓਮਾਰਕਰ ਟੈਸਟ" },
+    service2Feature2: { en: "Muscle Age Analysis", hi: "मांसपेशी आयु विश्लेषण", bn: "পেশীর বয়স বিশ্লেষণ", pa: "ਮਾਸਪੇਸ਼ੀ ਉਮਰ ਵਿਸ਼ਲੇਸ਼ਣ" },
+    service2Feature3: { en: "Inflammation Mapping", hi: "सूजन मानचित्रण", bn: "প্রদাহ ম্যাপিং", pa: "ਸੋਜ ਮੈਪਿੰਗ" },
+
+    service3Name: { en: "Bio-Musculo Rehab", hi: "बायो-मस्कुलो पुनर्वास", bn: "বায়ো-মাস্কুলো পুনর্বাসন", pa: "ਬਾਇਓ-ਮਸਕੁਲੋ ਮੁੜ ਵਸੇਬਾ" },
+    service3Description: { en: "Restoring mobility and strength through personalized movement protocols.", hi: "व्यक्तिगत गति प्रोटोकॉल के माध्यम से गतिशीलता और ताकत बहाल करना।", bn: "ব্যক্তিগতকৃত গতিবিধি প্রোটোকলের মাধ্যমে গতিশীলতা এবং শক্তি পুনরুদ্ধার করা।", pa: "ਵਿਅਕਤੀਗਤ ਗਤੀ ਪ੍ਰੋਟੋਕੋਲ ਦੁਆਰਾ ਗਤੀਸ਼ੀਲਤਾ ਅਤੇ ਤਾਕਤ ਨੂੰ ਬਹਾਲ ਕਰਨਾ।" },
+    service3Benefit1: { en: "Improves Posture", hi: "मुद्रा में सुधार", bn: "ভঙ্গি উন্নত করে", pa: "ਆਸਣ ਸੁਧਾਰਦਾ ਹੈ" },
+    service3Benefit2: { en: "Strengthens Muscles", hi: "मांसपेशियों को मजबूत करता है", bn: "মাংসপেশি শক্তিশালী করে", pa: "ਮਾਸਪੇਸ਼ੀਆਂ ਨੂੰ ਮਜ਼ਬੂਤ ਕਰਦਾ ਹੈ" },
+    service3Benefit3: { en: "Prevents Injury", hi: "चोट से बचाता है", bn: "আঘাত প্রতিরোধ করে", pa: "ਸੱਟ ਤੋਂ ਬਚਾਉਂਦਾ ਹੈ" },
+    service3Benefit4: { en: "Enhances Flexibility", hi: "लचीलापन बढ़ाता है", bn: "নমনীয়তা বৃদ্ধি করে", pa: "ਲਚਕਤਾ ਵਧਾਉਂਦਾ ਹੈ" },
+    service3Feature1: { en: "Custom Exercises", hi: "कस्टम व्यायाम", bn: "কাস্টম ব্যায়াম", pa: "ਕਸਟਮ ਕਸਰਤਾਂ" },
+    service3Feature2: { en: "Gait Correction", hi: "चाल सुधार", bn: "চলার ধরন সংশোধন", pa: "ਚਾਲ ਸੁਧਾਰ" },
+    service3Feature3: { en: "Joint Stabilization", hi: "संयुक्त स्थिरीकरण", bn: "জয়েন্ট স্থিতিশীলকরণ", pa: "ਜੋੜਾਂ ਦੀ ਸਥਿਰਤਾ" },
+
+    service4Name: { en: "Specialized Therapies", hi: "विशेष चिकित्सा", bn: "বিশেষায়িত থেরাপি", pa: "ਵਿਸ਼ੇਸ਼ ਥੈਰੇਪੀਆਂ" },
+    service4Description: { en: "Advanced treatments for fibrosis, scar tissue, and acute pain relief.", hi: "फाइब्रोसिस, निशान ऊतक और तीव्र दर्द राहत के लिए उन्नत उपचार।", bn: "ফাইব্রোসিস, দাগ টিস্যু এবং তীব্র ব্যথা উপশমের জন্য উন্নত চিকিৎসা।", pa: "ਫਾਈਬਰੋਸਿਸ, ਦਾਗ ਟਿਸ਼ੂ, ਅਤੇ ਗੰਭੀਰ ਦਰਦ ਰਾਹਤ ਲਈ ਉੱਨਤ ਇਲਾਜ।" },
+    service4Benefit1: { en: "Breaks Scar Tissue", hi: "निशान ऊतक तोड़ता है", bn: "দাগ টিস্যু ভাঙে", pa: "ਦਾਗ ਟਿਸ਼ੂ ਤੋੜਦਾ ਹੈ" },
+    service4Benefit2: { en: "Reduces Swelling", hi: "सूजन कम करता है", bn: "ফোলা কমায়", pa: "ਸੋਜ ਘਟਾਉਂਦਾ ਹੈ" },
+    service4Benefit3: { en: "Instant Relief", hi: "तत्काल राहत", bn: "তাৎক্ষণিক আরাম", pa: "ਤੁਰੰਤ ਰਾਹਤ" },
+    service4Benefit4: { en: "Improves Circulation", hi: "परिसंचरण में सुधार", bn: "রক্ত সঞ্চালন উন্নত করে", pa: "ਸਰਕੂਲੇਸ਼ਨ ਸੁਧਾਰਦਾ ਹੈ" },
+    service4Feature1: { en: "Fibrosis Release", hi: "फाइब्रोसिस रिलीज", bn: "ফাইব্রোসিস রিলিজ", pa: "ਫਾਈਬਰੋਸਿਸ ਰੀਲੀਜ਼" },
+    service4Feature2: { en: "Cryotherapy", hi: "क्रायोथेरेपी", bn: "ক্রায়োথেরাপি", pa: "ਕ੍ਰਾਇਓਥੈਰੇਪੀ" },
+    service4Feature3: { en: "Myofascial Release", hi: "मायोफेशियल रिलीज", bn: "মায়োফেশিয়াল রিলিজ", pa: "ਮਾਇਓਫਾਸੀਅਲ ਰੀਲੀਜ਼" },
+
+    statSuccess: { en: "Success Rate", hi: "सफलता दर", bn: "সাফল্যের হার", pa: "ਸਫਲਤਾ ਦਰ" },
+    statTime: { en: "Recovery Time", hi: "सुधार का समय", bn: "সুস্থতার সময়", pa: "ਸੁਧਾਰ ਦਾ ਸਮਾਂ" },
+    statPatients: { en: "Patients Treated", hi: "रोगियों का इलाज", bn: "চিকিৎসিত রোগী", pa: "ਮਰੀਜ਼ਾਂ ਦਾ ਇਲਾਜ" },
+    keyFeaturesTitle: { en: "Key Features", hi: "मुख्य विशेषताएं", bn: "মূল বৈশিষ্ট্য", pa: "ਮੁੱਖ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ" },
+    learnMoreButton: { en: "Learn More", hi: "और जानें", bn: "আরও জানুন", pa: "ਹੋਰ ਜਾਣੋ" },
+    ctaTitle: { en: "Start Your Pain-Free Journey Today", hi: "आज ही अपनी दर्द-मुक्त यात्रा शुरू करें", bn: "আজই আপনার ব্যথামুক্ত যাত্রা শুরু করুন", pa: "ਅੱਜ ਹੀ ਆਪਣੀ ਦਰਦ-ਮੁਕਤ ਯਾਤਰਾ ਸ਼ੁਰੂ ਕਰੋ" },
+    ctaSubtitle: { en: "Don't let chronic pain control your life. Experience the OPTM difference with our scientifically proven, natural treatments.", hi: "पुराने दर्द को अपने जीवन को नियंत्रित न करने दें। हमारे वैज्ञानिक रूप से सिद्ध, प्राकृतिक उपचारों के साथ OPTM अंतर का अनुभव करें।", bn: "দীর্ঘস্থায়ী ব্যথাকে আপনার জীবন নিয়ন্ত্রণ করতে দেবেন না। আমাদের বৈজ্ঞানিকভাবে প্রমাণিত, প্রাকৃতিক চিকিৎসার মাধ্যমে OPTM পার্থক্য অনুভব করুন।", pa: "ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਨੂੰ ਆਪਣੀ ਜ਼ਿੰਦਗੀ ਨੂੰ ਕਾਬੂ ਨਾ ਕਰਨ ਦਿਓ। ਸਾਡੇ ਵਿਗਿਆਨਕ ਤੌਰ 'ਤੇ ਸਾਬਤ ਹੋਏ, ਕੁਦਰਤੀ ਇਲਾਜਾਂ ਨਾਲ OPTM ਅੰਤਰ ਦਾ ਅਨੁਭਵ ਕਰੋ।" },
+    downloadGuideButton: { en: "Download Guide", hi: "गाइड डाउनलोड करें", bn: "গাইড ডাউনলোড করুন", pa: "ਗਾਈਡ ਡਾਊਨਲੋਡ ਕਰੋ" },
+    trustIndicator1: { en: "Clinically Proven", hi: "नैदानिक रूप से सिद्ध", bn: "ক্লিনিকালি প্রমাণিত", pa: "ਕਲੀਨਿਕਲ ਤੌਰ 'ਤੇ ਸਾਬਤ" },
+    trustIndicator2: { en: "Expert Doctors", hi: "विशेषज्ञ डॉक्टर", bn: "বিশেষজ্ঞ ডাক্তার", pa: "ਮਾਹਰ ਡਾਕਟਰ" },
+    trustIndicator3: { en: "Natural Healing", hi: "प्राकृतिक उपचार", bn: "প্রাকৃতিক নিরাময়", pa: "ਕੁਦਰਤੀ ਇਲਾਜ" }
+  },
+
+  // ========== BOOKING BUTTON ==========
+  bookingButton: {
+    text: { en: "Book ₹990 Assessment", hi: "₹990 मूल्यांकन बुक करें", bn: "₹৯৯০ মূল্যায়ন বুক করুন", pa: "₹990 ਮੁਲਾਂਕਣ ਬੁੱਕ ਕਰੋ" }
+  },
+
+  // ========== HERO SECTION ==========
+  hero: {
+    slide1: {
+      badge: { en: "🏆 India's Most Advanced AI Pain Management", hi: "🏆 भारत का सबसे उन्नत AI दर्द प्रबंधन", bn: "🏆 ভারতের সবচেয়ে উন্নত AI ব্যথা ব্যবস্থাপনা", pa: "🏆 ਭਾਰਤ ਦਾ ਸਭ ਤੋਂ ਉੱਨਤ AI ਦਰਦ ਪ੍ਰਬੰਧਨ" },
+      headline: { en: "End Chronic Pain Naturally: 97% AI Accuracy, Zero Surgery", hi: "प्राकृतिक रूप से पुराने दर्द को समाप्त करें: 97% AI सटीकता, शून्य सर्जरी", bn: "স্বাভাবিকভাবে দীর্ঘস্থায়ী ব্যথা শেষ করুন: ৯৭% AI নির্ভুলতা, শূন্য অস্ত্রোপচার", pa: "ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਲੰਬੇ ਸਮੇਂ ਦਾ ਦਰਦ ਖਤਮ ਕਰੋ: 97% AI ਸਟੀਕਤਾ, ਜ਼ੀਰੋ ਸਰਜਰੀ" },
+      subheadline: { en: "Advanced biomarker testing reveals what MRIs miss. Proven results for knee pain, back pain, arthritis & more. Trusted by 100,000+ patients across India.", hi: "उन्नत बायोमार्कर परीक्षण वह प्रकट करता है जो MRI चूक जाते हैं। घुटने के दर्द, पीठ दर्द, गठिया और अधिक के लिए सिद्ध परिणाम। भारत भर में 100,000+ रोगियों द्वारा भरोसेमंद।", bn: "উন্নত বায়োমার্কার পরীক্ষা MRI যা মিস করে তা প্রকাশ করে। হাঁটু ব্যথা, পিঠ ব্যথা, আর্থ্রাইটিস এবং আরও অনেকের জন্য প্রমাণিত ফলাফল। ভারত জুড়ে ১,০০,০০০+ রোগীদের বিশ্বাসযোগ্য।", pa: "ਉੱਨਤ ਬਾਇਓਮਾਰਕਰ ਟੈਸਟਿੰਗ ਉਹ ਪ੍ਰਗਟ ਕਰਦੀ ਹੈ ਜੋ MRI ਖੁੰਝ ਜਾਂਦੇ ਹਨ। ਗੋਡੇ ਦੇ ਦਰਦ, ਪਿੱਠ ਦੇ ਦਰਦ, ਗਠੀਏ ਅਤੇ ਹੋਰ ਲਈ ਸਾਬਤ ਨਤੀਜੇ। ਭਾਰਤ ਭਰ ਵਿੱਚ 100,000+ ਮਰੀਜ਼ਾਂ ਦੁਆਰਾ ਭਰੋਸੇਯੋਗ।" },
+      cta1: { en: "Book ₹990 Assessment", hi: "₹990 मूल्यांकन बुक करें", bn: "₹৯৯০ মূল্যায়ন বুক করুন", pa: "₹990 ਮੁਲਾਂਕਣ ਬੁੱਕ ਕਰੋ" },
+      cta2: { en: "Watch How It Works", hi: "यह कैसे काम करता है देखें", bn: "এটি কীভাবে কাজ করে দেখুন", pa: "ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ ਦੇਖੋ" }
+    },
+    slide2: {
+      badge: { en: "✨ Avoid Knee Replacement Surgery", hi: "✨ घुटना प्रतिस्थापन सर्जरी से बचें", bn: "✨ হাঁটু প্রতিস্থাপন অস্ত্রোপচার এড়িয়ে চলুন", pa: "✨ ਗੋਡੇ ਦੀ ਤਬਦੀਲੀ ਸਰਜਰੀ ਤੋਂ ਬਚੋ" },
+      headline: { en: "Reverse Knee Damage: 96% Success Without Surgery", hi: "घुटने की क्षति को उलटें: बिना सर्जरी के 96% सफलता", bn: "হাঁটুর ক্ষতি ঠিক করুন: অস্ত্রোপচার ছাড়া ৯৬% সাফল্য", pa: "ਗੋਡੇ ਦੇ ਨੁਕਸਾਨ ਨੂੰ ਉਲਟਾਓ: ਸਰਜਰੀ ਤੋਂ ਬਿਨਾਂ 96% ਸਫਲਤਾ" },
+      subheadline: { en: "Natural cartilage regeneration protocols heal Grade 3-4 osteoarthritis. No injections, no steroids, no painkillers - just pure healing science.", hi: "प्राकृतिक उपास्थि पुनर्जनन प्रोटोकॉल ग्रेड 3-4 ऑस्टियोआर्थराइटिस को ठीक करते हैं। कोई इंजेक्शन नहीं, कोई स्टेरॉयड नहीं, कोई दर्द निवारक नहीं - सिर्फ शुद्ध उपचार विज्ञान।", bn: "প্রাকৃতিক কার্টিলেজ পুনরুদ্ধার প্রোটোকল গ্রেড ৩-৪ অস্টিওআর্থ্রাইটিস সারায়। কোনো ইনজেকশন নেই, কোনো স্টেরয়েড নেই, কোনো ব্যথানাশক নেই - শুধু বিশুদ্ধ নিরাময় বিজ্ঞান।", pa: "ਕੁਦਰਤੀ ਕਾਰਟੀਲੇਜ ਪੁਨਰਜੀਵਨ ਪ੍ਰੋਟੋਕੋਲ ਗ੍ਰੇਡ 3-4 ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ ਨੂੰ ਠੀਕ ਕਰਦੇ ਹਨ। ਕੋਈ ਟੀਕੇ ਨਹੀਂ, ਕੋਈ ਸਟੀਰੌਇਡ ਨਹੀਂ, ਕੋਈ ਦਰਦ ਨਿਵਾਰਕ ਨਹੀਂ - ਸਿਰਫ਼ ਸ਼ੁੱਧ ਇਲਾਜ ਵਿਗਿਆਨ।" },
+      cta1: { en: "Book ₹990 Assessment", hi: "₹990 मूल्यांकन बुक करें", bn: "₹৯৯০ মূল্যায়ন বুক করুন", pa: "₹990 ਮੁਲਾਂਕਣ ਬੁੱਕ ਕਰੋ" },
+      cta2: { en: "See Treatment Protocols", hi: "उपचार प्रोटोकॉल देखें", bn: "চিকিৎসা প্রোটোকল দেখুন", pa: "ਇਲਾਜ ਪ੍ਰੋਟੋਕੋਲ ਦੇਖੋ" }
+    },
+    slide3: {
+      badge: { en: "🔬 Backed by 35+ Years Research", hi: "🔬 35+ वर्षों के शोध द्वारा समर्थित", bn: "🔬 ৩৫+ বছরের গবেষণা দ্বারা সমর্থিত", pa: "🔬 35+ ਸਾਲਾਂ ਦੀ ਖੋਜ ਦੁਆਰਾ ਸਮਰਥਿਤ" },
+      headline: { en: "Stop Pain at the Source: Muscle Regeneration Science", hi: "स्रोत पर दर्द को रोकें: मांसपेशी पुनर्जनन विज्ञान", bn: "উৎসে ব্যথা থামান: মাংসপেশি পুনরুদ্ধার বিজ্ঞান", pa: "ਸਰੋਤ 'ਤੇ ਦਰਦ ਰੋਕੋ: ਮਾਸਪੇਸ਼ੀ ਪੁਨਰਜੀਵਨ ਵਿਗਿਆਨ" },
+      subheadline: { en: "Our exclusive Bio-Musculo Index reveals muscle age degeneration invisible to standard tests. Published research in international journals validates our breakthrough approach.", hi: "हमारा विशेष बायो-मस्कुलो इंडेक्स मांसपेशी आयु अध:पतन को प्रकट करता है जो मानक परीक्षणों के लिए अदृश्य है। अंतर्राष्ट्रीय पत्रिकाओं में प्रकाशित शोध हमारे सफल दृष्टिकोण को मान्य करता है।", bn: "আমাদের একচেটিয়া বায়ো-মাস্কুলো সূচক মাংসপেশির বয়স হ্রাস প্রকাশ করে যা মানক পরীক্ষায় অদৃশ্য। আন্তর্জাতিক জার্নালে প্রকাশিত গবেষণা আমাদের যুগান্তকারী পদ্ধতিকে বৈধতা দেয়।", pa: "ਸਾਡਾ ਵਿਸ਼ੇਸ਼ ਬਾਇਓ-ਮਸਕੁਲੋ ਸੂਚਕਾਂਕ ਮਾਸਪੇਸ਼ੀ ਉਮਰ ਗਿਰਾਵਟ ਨੂੰ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ ਜੋ ਮਿਆਰੀ ਟੈਸਟਾਂ ਲਈ ਅਦਿੱਖ ਹੈ। ਅੰਤਰਰਾਸ਼ਟਰੀ ਰਸਾਲਿਆਂ ਵਿੱਚ ਪ੍ਰਕਾਸ਼ਿਤ ਖੋਜ ਸਾਡੇ ਸਫਲਤਾ ਦੇ ਤਰੀਕੇ ਨੂੰ ਪ੍ਰਮਾਣਿਤ ਕਰਦੀ ਹੈ।" },
+      cta1: { en: "Book ₹990 Assessment", hi: "₹990 मूल्यांकन बुक करें", bn: "₹৯৯০ মূল্যায়ন বুক করুন", pa: "₹990 ਮੁਲਾਂਕਣ ਬੁੱਕ ਕਰੋ" },
+      cta2: { en: "Read Research Papers", hi: "शोध पत्र पढ़ें", bn: "গবেষণা পত্র পড়ুন", pa: "ਖੋਜ ਪੇਪਰ ਪੜ੍ਹੋ" }
+    },
+    trust1: { en: "97% Diagnostic Accuracy", hi: "97% निदान सटीकता", bn: "৯৭% রোগ নির্ণয়ের নির্ভুলতা", pa: "97% ਨਿਦਾਨ ਸਟੀਕਤਾ" },
+    trust2: { en: "100,000+ Patients Treated", hi: "100,000+ रोगियों का इलाज", bn: "১,০০,০০০+ রোগী চিকিৎসিত", pa: "100,000+ ਮਰੀਜ਼ਾਂ ਦਾ ਇਲਾਜ" },
+    trust3: { en: "Zero Surgery, 100% Natural", hi: "शून्य सर्जरी, 100% प्राकृतिक", bn: "শূন্য অস্ত্রোপচার, ১০০% প্রাকৃতিক", pa: "ਜ਼ੀਰੋ ਸਰਜਰੀ, 100% ਕੁਦਰਤੀ" }
+  },
+
+  // ========== WHY CHOOSE US SECTION ==========
+  whyChooseUs: {
+    badge: { en: "Why Choose OPTM Healthcare?", hi: "OPTM हेल्थकेयर क्यों चुनें?", bn: "কেন OPTM হেলথকেয়ার বেছে নেবেন?", pa: "OPTM ਹੈਲਥਕੇਅਰ ਕਿਉਂ ਚੁਣੋ?" },
+    title: { en: "The Smart Choice for Lasting Pain Relief", hi: "स्थायी दर्द राहत के लिए स्मार्ट विकल्प", bn: "স্থায়ী ব্যথা উপশমের জন্য স্মার্ট বিকল্প", pa: "ਸਥਾਈ ਦਰਦ ਰਾਹਤ ਲਈ ਸਮਾਰਟ ਵਿਕਲਪ" },
+    subtitle: { en: "Experience India's most advanced AI-driven pain management with personalized natural healing protocols. Available in Delhi - South Extension, Kolkata - Gariahat, and Panchkula - Sector 11 clinics.", hi: "व्यक्तिगत प्राकृतिक उपचार प्रोटोकॉल के साथ भारत के सबसे उन्नत AI-संचालित दर्द प्रबंधन का अनुभव करें। दिल्ली - साउथ एक्सटेंशन, कोलकाता - गरियाहाट और पंचकूला - सेक्टर 11 क्लीनिकों में उपलब्ध।", bn: "ব্যক্তিগতকৃত প্রাকৃতিক নিরাময় প্রোটোকলের সাথে ভারতের সবচেয়ে উন্নত AI-চালিত ব্যথা ব্যবস্থাপনা অনুভব করুন। দিল্লি - সাউথ এক্সটেনশন, কলকাতা - গড়িয়াহাট এবং পাঞ্চকুলা - সেক্টর ১১ ক্লিনিকে পাওয়া যাচ্ছে।", pa: "ਵਿਅਕਤੀਗਤ ਕੁਦਰਤੀ ਇਲਾਜ ਪ੍ਰੋਟੋਕੋਲ ਨਾਲ ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਉੱਨਤ AI-ਸੰਚਾਲਿਤ ਦਰਦ ਪ੍ਰਬੰਧਨ ਦਾ ਅਨੁਭਵ ਕਰੋ। ਦਿੱਲੀ - ਸਾਊਥ ਐਕਸਟੈਂਸ਼ਨ, ਕੋਲਕਾਤਾ - ਗੜੀਆਹਾਟ ਅਤੇ ਪੰਚਕੂਲਾ - ਸੈਕਟਰ 11 ਕਲੀਨਿਕਾਂ ਵਿੱਚ ਉਪਲਬਧ।" }
+  },
+
+  // ========== TESTIMONIALS & SUCCESS STORIES ==========
+  testimonials: {
+    successStoriesBadge: { en: "💚 Real Patient Transformations", hi: "💚 वास्तविक रोगी परिवर्तन", bn: "💚 বাস্তব রোগীর রূপান্তর", pa: "💚 ਅਸਲ ਮਰੀਜ਼ ਤਬਦੀਲੀਆਂ" },
+    hearDirectlyTitle: { en: "Hear Directly from Our Patients", hi: "हमारे रोगियों से सीधे सुनें", bn: "আমাদের রোগীদের কাছ থেকে সরাসরি শুনুন", pa: "ਸਾਡੇ ਮਰੀਜ਼ਾਂ ਤੋਂ ਸਿੱਧੇ ਸੁਣੋ" },
+    testimonialSubtitle: { en: "Watch real stories of patients who regained their life without surgery", hi: "उन रोगियों की वास्तविक कहानियाँ देखें जिन्होंने बिना सर्जरी के अपना जीवन वापस पाया", bn: "সেই রোগীদের বাস্তব গল্প দেখুন যারা অস্ত্রোপচার ছাড়াই তাদের জীবন ফিরে পেয়েছেন", pa: "ਮਰੀਜ਼ਾਂ ਦੀਆਂ ਅਸਲ ਕਹਾਣੀਆਂ ਦੇਖੋ ਜਿਨ੍ਹਾਂ ਨੇ ਸਰਜਰੀ ਤੋਂ ਬਿਨਾਂ ਆਪਣੀ ਜ਼ਿੰਦਗੀ ਵਾਪਸ ਪਾਈ" },
+    patientName: { en: "Patient Name", hi: "रोगी का नाम", bn: "রোগীর নাম", pa: "ਮਰੀਜ਼ ਦਾ ਨਾਮ" },
+    condition: { en: "Condition", hi: "स्थिति", bn: "অবস্থা", pa: "ਸਥਿਤੀ" },
+    result: { en: "Result", hi: "परिणाम", bn: "ফলাফল", pa: "ਨਤੀਜਾ" },
+    watchStory: { en: "Watch Story", hi: "कहानी देखें", bn: "গল্প দেখুন", pa: "ਕਹਾਣੀ ਦੇਖੋ" }
+  },
+
+  // ========== LEADERSHIP TESTIMONIALS ==========
+  leadership: {
+    trustedByLeadersBadge: { en: "🏆 Trusted by Industry Leaders", hi: "🏆 उद्योग के नेताओं द्वारा भरोसेमंद", bn: "🏆 শিল্প নেতাদের বিশ্বাসযোগ্য", pa: "🏆 ਉਦਯੋਗ ਦੇ ਨੇਤਾਵਾਂ ਦੁਆਰਾ ਭਰੋਸੇਯੋਗ" },
+    chosenByLeadersTitle: { en: "Chosen by Most Prestigious Names in India", hi: "भारत के सबसे प्रतिष्ठित नामों द्वारा चुना गया", bn: "ভারতের সবচেয়ে মর্যাদাপূর্ণ নামগুলি দ্বারা নির্বাচিত", pa: "ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਪ੍ਰਤਿਸ਼ਠਿਤ ਨਾਵਾਂ ਦੁਆਰਾ ਚੁਣਿਆ ਗਿਆ" },
+    leadershipSubtitle: { en: "When India's top industrialists, political leaders, and business magnates trust their health to someone, you know it's exceptional. OPTM Healthcare has been the preferred choice for elite families across generations.", hi: "जब भारत के शीर्ष उद्योगपति, राजनीतिक नेता और व्यापारिक दिग्गज अपने स्वास्थ्य को किसी पर भरोसा करते हैं, तो आप जानते हैं कि यह असाधारण है। OPTM हेल्थकेयर पीढ़ियों से कुलीन परिवारों की पसंदीदा पसंद रही है।", bn: "যখন ভারতের শীর্ষ শিল্পপতি, রাজনৈতিক নেতা এবং ব্যবসায়িক মহারথীরা তাদের স্বাস্থ্য কারো উপর ন্যস্ত করেন, তখন আপনি জানেন এটি অসাধারণ। OPTM হেলথকেয়ার প্রজন্মের পর প্রজন্ম ধরে অভিজাত পরিবারগুলির পছন্দের পছন্দ হয়ে আসছে।", pa: "ਜਦੋਂ ਭਾਰਤ ਦੇ ਚੋਟੀ ਦੇ ਉਦਯੋਗਪਤੀ, ਰਾਜਨੀਤਿਕ ਨੇਤਾ ਅਤੇ ਵਪਾਰਕ ਮਹਾਨ ਆਪਣੀ ਸਿਹਤ ਕਿਸੇ 'ਤੇ ਭਰੋਸਾ ਕਰਦੇ ਹਨ, ਤਾਂ ਤੁਸੀਂ ਜਾਣਦੇ ਹੋ ਕਿ ਇਹ ਬੇਮਿਸਾਲ ਹੈ। OPTM ਹੈਲਥਕੇਅਰ ਪੀੜ੍ਹੀਆਂ ਤੋਂ ਕੁਲੀਨ ਪਰਿਵਾਰਾਂ ਲਈ ਤਰਜੀਹੀ ਵਿਕਲਪ ਰਿਹਾ ਹੈ।" }
+  },
+
+  // ========== SCIENTIFIC REVOLUTION ==========
+  scientificRevolution: {
+    badge: { en: "🔬 Revolutionary Research", hi: "🔬 क्रांतिकारी शोध", bn: "🔬 বিপ্লবী গবেষণা", pa: "🔬 ਕ੍ਰਾਂਤੀਕਾਰੀ ਖੋਜ" },
+    titlePart1: { en: "The Science Behind", hi: "पीछे का विज्ञान", bn: "পেছনের বিজ্ঞান", pa: "ਪਿੱਛੇ ਵਿਗਿਆਨ" },
+    titlePart2: { en: "Our Success", hi: "हमारी सफलता", bn: "আমাদের সাফল্য", pa: "ਸਾਡੀ ਸਫਲਤਾ" },
+    description: { en: "Over <strong>35+ years of research</strong> into muscle aging, biomarker diagnostics, and natural pain relief has culminated in the revolutionary <strong>OPTM Protocol</strong> - recognized by <strong>Ministry of AYUSH</strong> and published in <strong>international medical journals</strong>.", hi: "मांसपेशी उम्र बढ़ने, बायोमार्कर निदान और प्राकृतिक दर्द राहत में <strong>35+ वर्षों के शोध</strong> ने क्रांतिकारी <strong>OPTM प्रोटोकॉल</strong> में परिणत किया है - <strong>आयुष मंत्रालय</strong> द्वारा मान्यता प्राप्त और <strong>अंतर्राष्ट्रीय चिकित्सा पत्रिकाओं</strong> में प्रकाशित।", bn: "মাংসপেশির বার্ধক্য, বায়োমার্কার ডায়াগনস্টিক্স এবং প্রাকৃতিক ব্যথা উপশমে <strong>৩৫+ বছরের গবেষণা</strong> বিপ্লবী <strong>OPTM প্রোটোকলে</strong> পরিণত হয়েছে - <strong>আয়ুষ মন্ত্রণালয়</strong> দ্বারা স্বীকৃত এবং <strong>আন্তর্জাতিক চিকিৎসা জার্নালে</strong> প্রকাশিত।", pa: "ਮਾਸਪੇਸ਼ੀ ਬੁਢਾਪੇ, ਬਾਇਓਮਾਰਕਰ ਨਿਦਾਨ ਅਤੇ ਕੁਦਰਤੀ ਦਰਦ ਰਾਹਤ ਵਿੱਚ <strong>35+ ਸਾਲਾਂ ਦੀ ਖੋਜ</strong> ਨੇ ਕ੍ਰਾਂਤੀਕਾਰੀ <strong>OPTM ਪ੍ਰੋਟੋਕੋਲ</strong> ਵਿੱਚ ਸਿੱਟਾ ਕੱਢਿਆ ਹੈ - <strong>ਆਯੁਸ਼ ਮੰਤਰਾਲੇ</strong> ਦੁਆਰਾ ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਅਤੇ <strong>ਅੰਤਰਰਾਸ਼ਟਰੀ ਮੈਡੀਕਲ ਜਰਨਲਾਂ</strong> ਵਿੱਚ ਪ੍ਰਕਾਸ਼ਿਤ।" },
+    highlight1Title: { en: "Biomarker Innovations", hi: "बायोमार्कर नवाचार", bn: "বায়োমার্কার উদ্ভাবন", pa: "ਬਾਇਓਮਾਰਕਰ ਨਵੀਨਤਾ" },
+    highlight1Desc: { en: "Advanced muscle aging analysis through 40+ biomarkers", hi: "40+ बायोमार्कर के माध्यम से उन्नत मांसपेशी उम्र बढ़ने का विश्लेषण", bn: "৪০+ বায়োমার্কারের মাধ্যমে উন্নত মাংসপেশির বার্ধক্য বিশ্লেষণ", pa: "40+ ਬਾਇਓਮਾਰਕਰਾਂ ਰਾਹੀਂ ਉੱਨਤ ਮਾਸਪੇਸ਼ੀ ਬੁਢਾਪਾ ਵਿਸ਼ਲੇਸ਼ਣ" },
+    highlight2Title: { en: "Clinical Success Rate", hi: "नैदानिक सफलता दर", bn: "ক্লিনিকাল সাফল্যের হার", pa: "ਕਲੀਨਿਕਲ ਸਫਲਤਾ ਦਰ" },
+    highlight2Desc: { en: "97% diagnostic accuracy verified in clinical trials", hi: "नैदानिक परीक्षणों में सत्यापित 97% निदान सटीकता", bn: "ক্লিনিকাল ট্রায়ালে যাচাইকৃত ৯৭% রোগ নির্ণয়ের নির্ভুলতা", pa: "ਕਲੀਨਿਕਲ ਟਰਾਇਲਾਂ ਵਿੱਚ ਪ੍ਰਮਾਣਿਤ 97% ਨਿਦਾਨ ਸਟੀਕਤਾ" },
+    highlight3Title: { en: "Patient Transformations", hi: "रोगी परिवर्तन", bn: "রোগীর রূপান্তর", pa: "ਮਰੀਜ਼ ਤਬਦੀਲੀਆਂ" },
+    highlight3Desc: { en: "100,000+ patients treated successfully without surgery", hi: "100,000+ रोगियों का बिना सर्जरी के सफलतापूर्वक इलाज", bn: "১,০০,০০০+ রোগী অস্ত্রোপচার ছাড়াই সফলভাবে চিকিৎসিত", pa: "100,000+ ਮਰੀਜ਼ਾਂ ਦਾ ਸਰਜਰੀ ਤੋਂ ਬਿਨਾਂ ਸਫਲਤਾਪੂਰਵਕ ਇਲਾਜ" },
+    ctaTitle: { en: "Be Part of This Scientific Breakthrough", hi: "इस वैज्ञानिक सफलता का हिस्सा बनें", bn: "এই বৈজ্ঞানিক অগ্রগতির অংশ হন", pa: "ਇਸ ਵਿਗਿਆਨਕ ਸਫਲਤਾ ਦਾ ਹਿੱਸਾ ਬਣੋ" },
+    ctaDesc: { en: "Experience the world's most advanced pain management protocol", hi: "दुनिया के सबसे उन्नत दर्द प्रबंधन प्रोटोकॉल का अनुभव करें", bn: "বিশ্বের সবচেয়ে উন্নত ব্যথা ব্যবস্থাপনা প্রোটোকল অনুভব করুন", pa: "ਦੁਨੀਆ ਦੇ ਸਭ ਤੋਂ ਉੱਨਤ ਦਰਦ ਪ੍ਰਬੰਧਨ ਪ੍ਰੋਟੋਕੋਲ ਦਾ ਅਨੁਭਵ ਕਰੋ" },
+    ctaButton1: { en: "Book ₹990 Assessment", hi: "₹990 मूल्यांकन बुक करें", bn: "₹৯৯০ মূল্যায়ন বুক করুন", pa: "₹990 ਮੁਲਾਂਕਣ ਬੁੱਕ ਕਰੋ" },
+    ctaButton2: { en: "Read Research Papers", hi: "शोध पत्र पढ़ें", bn: "গবেষণা পত্র পড়ুন", pa: "ਖੋਜ ਪੇਪਰ ਪੜ੍ਹੋ" },
+    trust1: { en: "NIH Listed Studies", hi: "NIH सूचीबद्ध अध्ययन", bn: "NIH তালিকাভুক্ত গবেষণা", pa: "NIH ਸੂਚੀਬੱਧ ਅਧਿਐਨ" },
+    trust2: { en: "EMA Recognized", hi: "EMA मान्यता प्राप्त", bn: "EMA স্বীকৃত", pa: "EMA ਮਾਨਤਾ ਪ੍ਰਾਪਤ" },
+    trust3: { en: "Ministry of AYUSH Approved", hi: "आयुष मंत्रालय अनुमोदित", bn: "আয়ুষ মন্ত্রণালয় অনুমোদিত", pa: "ਆਯੁਸ਼ ਮੰਤਰਾਲੇ ਦੁਆਰਾ ਪ੍ਰਵਾਨਿਤ" }
+  },
+
+  // ========== TEAM SECTION ==========
+  teamSection: {
+    badge: { en: "🎯 Meet Our World-Class Advisory Team", hi: "🎯 हमारी विश्व स्तरीय सलाहकार टीम से मिलें", bn: "🎯 আমাদের বিশ্বমানের উপদেষ্টা দলের সাথে পরিচিত হন", pa: "🎯 ਸਾਡੀ ਵਿਸ਼ਵ-ਪੱਧਰੀ ਸਲਾਹਕਾਰ ਟੀਮ ਨੂੰ ਮਿਲੋ" },
+    title: { en: "Backed by Industry Giants & Medical Pioneers", hi: "उद्योग दिग्गजों और चिकित्सा अग्रणियों द्वारा समर्थित", bn: "শিল্প দিগ্গজ ও চিকিৎসা অগ্রদূতদের দ্বারা সমর্থিত", pa: "ਉਦਯੋਗ ਦਿੱਗਜਾਂ ਅਤੇ ਮੈਡੀਕਲ ਮੋਹਰੀਆਂ ਦੁਆਰਾ ਸਮਰਥਿਤ" },
+    subtitle: { en: "Our revolutionary pain management protocols are guided by distinguished leaders from healthcare, technology, and business sectors who ensure world-class standards in every treatment.", hi: "हमारे क्रांतिकारी दर्द प्रबंधन प्रोटोकॉल स्वास्थ्य सेवा, प्रौद्योगिकी और व्यापार क्षेत्रों के प्रतिष्ठित नेताओं द्वारा निर्देशित हैं जो हर उपचार में विश्व स्तरीय मानकों को सुनिश्चित करते हैं।", bn: "আমাদের বিপ্লবী ব্যথা ব্যবস্থাপনা প্রোটোকলগুলি স্বাস্থ্যসেবা, প্রযুক্তি এবং ব্যবসায়িক খাতের বিশিষ্ট নেতাদের দ্বারা পরিচালিত হয় যারা প্রতিটি চিকিৎসায় বিশ্বমানের মান নিশ্চিত করেন।", pa: "ਸਾਡੇ ਕ੍ਰਾਂਤੀਕਾਰੀ ਦਰਦ ਪ੍ਰਬੰਧਨ ਪ੍ਰੋਟੋਕੋਲ ਸਿਹਤ ਸੇਵਾ, ਤਕਨਾਲੋਜੀ ਅਤੇ ਵਪਾਰਕ ਖੇਤਰਾਂ ਦੇ ਵਿਸ਼ਿਸ਼ਟ ਨੇਤਾਵਾਂ ਦੁਆਰਾ ਮਾਰਗਦਰਸ਼ਿਤ ਹਨ ਜੋ ਹਰ ਇਲਾਜ ਵਿੱਚ ਵਿਸ਼ਵ-ਪੱਧਰੀ ਮਿਆਰ ਨੂੰ ਯਕੀਨੀ ਬਣਾਉਂਦੇ ਹਨ।" }
+  },
+
+  // ========== PATIENT STORIES PAGE ==========
+  patientStories: {
+    title: { en: "Real Patients, Real Results", hi: "वास्तविक रोगी, वास्तविक परिणाम", bn: "বাস্তব রোগী, বাস্তব ফলাফল", pa: "ਅਸਲ ਮਰੀਜ਼, ਅਸਲ ਨਤੀਜੇ" },
+    subtitle: { en: "Watch video testimonials from patients who chose natural healing over surgery", hi: "उन रोगियों के वीडियो प्रशंसापत्र देखें जिन्होंने सर्जरी पर प्राकृतिक उपचार को चुना", bn: "সেই রোগীদের ভিডিও প্রশংসাপত্র দেখুন যারা অস্ত্রোপচারের চেয়ে প্রাকৃতিক নিরাময় বেছে নিয়েছিলেন", pa: "ਮਰੀਜ਼ਾਂ ਤੋਂ ਵੀਡੀਓ ਪ੍ਰਸ਼ੰਸਾਪੱਤਰ ਦੇਖੋ ਜਿਨ੍ਹਾਂ ਨੇ ਸਰਜਰੀ ਤੋਂ ਵੱਧ ਕੁਦਰਤੀ ਇਲਾਜ ਚੁਣਿਆ" },
+    filterAll: { en: "All Stories", hi: "सभी कहानियाँ", bn: "সমস্ত গল্প", pa: "ਸਾਰੀਆਂ ਕਹਾਣੀਆਂ" },
+    filterKnee: { en: "Knee Pain", hi: "घुटने का दर्द", bn: "হাঁটুর ব্যথা", pa: "ਗੋਡੇ ਦਾ ਦਰਦ" },
+    filterBack: { en: "Back Pain", hi: "पीठ दर्द", bn: "পিঠের ব্যথা", pa: "ਪਿੱਠ ਦਾ ਦਰਦ" },
+    filterShoulder: { en: "Shoulder", hi: "कंधा", bn: "কাঁধ", pa: "ਮੋਢਾ" },
+    watchVideo: { en: "Watch Video", hi: "वीडियो देखें", bn: "ভিডিও দেখুন", pa: "ਵੀਡੀਓ ਦੇਖੋ" },
+    age: { en: "Age", hi: "आयु", bn: "বয়স", pa: "ਉਮਰ" },
+    condition: { en: "Condition", hi: "स्थिति", bn: "অবস্থা", pa: "ਸਥਿਤੀ" },
+    result: { en: "Result", hi: "परिणाम", bn: "ফলাফল", pa: "ਨਤੀਜਾ" }
+  },
+
+  // ========== ABOUT US PAGE ==========
+  aboutUs: {
+    metaTitle: { en: "About OPTM Healthcare - 35+ Years of Natural Pain Relief Excellence", hi: "OPTM हेल्थकेयर के बारे में - 35+ साल की प्राकृतिक दर्द राहत उत्कृष्टता", bn: "OPTM হেলথকেয়ার সম্পর্কে - ৩৫+ বছরের প্রাকৃতিক ব্যথা উপশমের উৎকর্ষতা", pa: "OPTM ਹੈਲਥਕੇਅਰ ਬਾਰੇ - 35+ ਸਾਲਾਂ ਦੀ ਕੁਦਰਤੀ ਦਰਦ ਰਾਹਤ ਉੱਤਮਤਾ" },
+    badge: { en: "Our Story", hi: "हमारी कहानी", bn: "আমাদের গল্প", pa: "ਸਾਡੀ ਕਹਾਣੀ" },
+    title: { en: "Pioneering AI-Driven Natural Pain Management in India", hi: "भारत में AI-संचालित प्राकृतिक दर्द प्रबंधन का अग्रणी", bn: "ভারতে AI-চালিত প্রাকৃতিক ব্যথা ব্যবস্থাপনায় অগ্রণী", pa: "ਭਾਰਤ ਵਿੱਚ AI-ਸੰਚਾਲਿਤ ਕੁਦਰਤੀ ਦਰਦ ਪ੍ਰਬੰਧਨ ਦਾ ਮੋਹਰੀ" },
+    subtitle: { en: "Since 1989, we've been transforming lives through revolutionary biomarker-guided therapy", hi: "1989 से, हम क्रांतिकारी बायोमार्कर-निर्देशित चिकित्सा के माध्यम से जीवन को बदल रहे हैं", bn: "১৯৮৯ সাল থেকে, আমরা বিপ্লবী বায়োমার্কার-নির্দেশিত থেরাপির মাধ্যমে জীবন রূপান্তরিত করছি", pa: "1989 ਤੋਂ, ਅਸੀਂ ਕ੍ਰਾਂਤੀਕਾਰੀ ਬਾਇਓਮਾਰਕਰ-ਮਾਰਗਦਰਸ਼ਿਤ ਥੈਰੇਪੀ ਰਾਹੀਂ ਜੀਵਨ ਬਦਲ ਰਹੇ ਹਾਂ" },
+    heroTitle: { en: "Pioneering Natural Pain Relief Through AI & Biochemistry", hi: "AI और बायोकेमिस्ट्री के माध्यम से प्राकृतिक दर्द राहत में अग्रणी", bn: "AI ও বায়োকেমিস্ট্রির মাধ্যমে প্রাকৃতিক ব্যথা উপশমে অগ্রণী", pa: "AI ਅਤੇ ਬਾਇਓਕੈਮਿਸਟਰੀ ਰਾਹੀਂ ਕੁਦਰਤੀ ਦਰਦ ਰਾਹਤ ਵਿੱਚ ਮੋਹਰੀ" },
+    heroSubtitle: { en: "Founded by Dr. Apurba Ganguly, OPTM Healthcare revolutionizes chronic pain treatment by combining AI diagnostics with evidence-based phytomedicine.", hi: "डॉ. अपूर्बा गांगुली द्वारा स्थापित, OPTM हेल्थकेयर AI निदान को साक्ष्य-आधारित फाइटोमेडिसिन के साथ मिलाकर पुराने दर्द के उपचार में क्रांति लाता है।", bn: "ডা. অপূর্বা গাঙ্গুলি প্রতিষ্ঠিত, OPTM হেলথকেয়ার AI ডায়াগনস্টিক্সকে প্রমাণ-ভিত্তিক ফাইটোমেডিসিনের সাথে একত্রিত করে দীর্ঘস্থায়ী ব্যথার চিকিৎসায় বিপ্লব আনে।", pa: "ਡਾ. ਅਪੂਰਬਾ ਗਾਂਗੁਲੀ ਦੁਆਰਾ ਸਥਾਪਿਤ, OPTM ਹੈਲਥਕੇਅਰ AI ਡਾਇਗਨੌਸਟਿਕਸ ਨੂੰ ਸਬੂਤ-ਅਧਾਰਤ ਫਾਈਟੋਮੈਡੀਸਨ ਨਾਲ ਮਿਲਾ ਕੇ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦੇ ਇਲਾਜ ਵਿੱਚ ਕ੍ਰਾਂਤੀ ਲਿਆਉਂਦਾ ਹੈ।" },
+    stat1: { en: "45+ Years Research", hi: "45+ वर्ष अनुसंधान", bn: "৪৫+ বছর গবেষণা", pa: "45+ ਸਾਲ ਖੋਜ" },
+    stat2: { en: "100K+ Patients", hi: "100K+ रोगी", bn: "১ লাখ+ রোগী", pa: "100K+ ਮਰੀਜ਼" },
+    stat3: { en: "97% AI Accuracy", hi: "97% AI सटीकता", bn: "৯৭% AI নির্ভুলতা", pa: "97% AI ਸਟੀਕਤਾ" },
+    stat4: { en: "3 Clinics", hi: "3 क्लिनिक", bn: "৩টি ক্লিনিক", pa: "3 ਕਲੀਨਿਕ" },
+    valuesTitle: { en: "Our Core Values", hi: "हमारे मूल मूल्य", bn: "আমাদের মূল মূল্যবোধ", pa: "ਸਾਡੇ ਮੁੱਖ ਮੁੱਲ" },
+    value1Title: { en: "Scientific Excellence", hi: "वैज्ञानिक उत्कृष्टता", bn: "বৈজ্ঞানিক উৎকর্ষতা", pa: "ਵਿਗਿਆਨਕ ਉੱਤਮਤਾ" },
+    value1Description: { en: "97% AI accuracy backed by 45+ years of biochemistry research.", hi: "45+ वर्षों के शोध द्वारा समर्थित 97% AI सटीकता।", bn: "৪৫+ বছরের গবেষণা দ্বারা সমর্থিত ৯৭% AI নির্ভুলতা।", pa: "45+ ਸਾਲਾਂ ਦੀ ਖੋਜ ਦੁਆਰਾ ਸਮਰਥਤ 97% AI ਸਟੀਕਤਾ।" },
+    value2Title: { en: "Patient-Centered Care", hi: "रोगी-केंद्रित देखभाल", bn: "রোগী-কেন্দ্রিক যত্ন", pa: "ਮਰੀਜ਼-ਕੇਂਦ੍ਰਿਤ ਦੇਖਭਾਲ" },
+    value2Description: { en: "Personalized treatment based on your unique biomarker profile.", hi: "आपके अद्वितीय बायोमार्कर प्रोफ़ाइल के आधार पर व्यक्तिगत उपचार।", bn: "আপনার অনন্য বায়োমার্কার প্রোফাইলের উপর ভিত্তি করে ব্যক্তিগতকৃত চিকিৎসা।", pa: "ਤੁਹਾਡੇ ਵਿਲੱਖਣ ਬਾਇਓਮਾਰਕਰ ਪ੍ਰੋਫਾਈਲ ਦੇ ਆਧਾਰ 'ਤੇ ਵਿਅਕਤੀਗਤ ਇਲਾਜ।" },
+    value3Title: { en: "Evidence-Based Medicine", hi: "साक्ष्य-आधारित चिकित्सा", bn: "প্রমাণ-ভিত্তিক চিকিৎসা", pa: "ਸਬੂਤ-ਅਧਾਰਤ ਦਵਾਈ" },
+    value3Description: { en: "Every protocol backed by peer-reviewed research and clinical trials.", hi: "प्रत्येक प्रोटोकॉल सहकर्मी-समीक्षित अनुसंधान और नैदानिक परीक्षणों द्वारा समर्थित।", bn: "প্রতিটি প্রোটোকল সহকর্মী-পর্যালোচিত গবেষণা এবং ক্লিনিকাল ট্রায়াল দ্বারা সমর্থিত।", pa: "ਹਰ ਪ੍ਰੋਟੋਕੋਲ ਸਾਥੀ-ਸਮੀਖਿਆ ਖੋਜ ਅਤੇ ਕਲੀਨਿਕਲ ਟ੍ਰਾਇਲਾਂ ਦੁਆਰਾ ਸਮਰਥਤ।" },
+    value4Title: { en: "Global Recognition", hi: "वैश्विक मान्यता", bn: "বৈশ্বিক স্বীকৃতি", pa: "ਗਲੋਬਲ ਮਾਨਤਾ" },
+    value4Description: { en: "International awards and accreditation from leading medical bodies.", hi: "अग्रणी चिकित्सा निकायों से अंतरराष्ट्रीय पुरस्कार और मान्यता।", bn: "শীর্ষস্থানীয় চিকিৎসা সংস্থা থেকে আন্তর্জাতিক পুরস্কার এবং স্বীকৃতি।", pa: "ਮੋਹਰੀ ਮੈਡੀਕਲ ਸੰਸਥਾਵਾਂ ਤੋਂ ਅੰਤਰਰਾਸ਼ਟਰੀ ਅਵਾਰਡ ਅਤੇ ਮਾਨਤਾ।" },
+    founderBadge: { en: "Meet Our Founder", hi: "हमारे संस्थापक से मिलें", bn: "আমাদের প্রতিষ্ঠাতার সাথে পরিচিত হন", pa: "ਸਾਡੇ ਸੰਸਥਾਪਕ ਨੂੰ ਮਿਲੋ" },
+    founderName: { en: "Dr. Apurba Ganguly", hi: "डॉ. अपूर्बा गांगुली", bn: "ডা. অপূর্বা গাঙ্গুলি", pa: "ਡਾ. ਅਪੂਰਬਾ ਗਾਂਗੁਲੀ" },
+    founderBio: { en: "With over 45 years of pioneering research in biochemistry and pain management, Dr. Ganguly has revolutionized chronic pain treatment by integrating AI diagnostics with advanced phytomedicine. His groundbreaking work has helped over 100,000 patients avoid surgery and achieve lasting pain relief.", hi: "बायोकेमिस्ट्री और दर्द प्रबंधन में 45 से अधिक वर्षों के अग्रणी शोध के साथ, डॉ. गांगुली ने AI निदान को उन्नत फाइटोमेडिसिन के साथ एकीकृत करके पुराने दर्द उपचार में क्रांति ला दी है।", bn: "বায়োকেমিস্ট্রি ও ব্যথা ব্যবস্থাপনায় ৪৫ বছরেরও বেশি অগ্রণী গবেষণার সাথে, ডা. গাঙ্গুলি AI ডায়াগনস্টিক্সকে উন্নত ফাইটোমেডিসিনের সাথে একীভূত করে দীর্ঘস্থায়ী ব্যথার চিকিৎসায় বিপ্লব এনেছেন।", pa: "ਬਾਇਓਕੈਮਿਸਟਰੀ ਅਤੇ ਦਰਦ ਪ੍ਰਬੰਧਨ ਵਿੱਚ 45 ਸਾਲਾਂ ਤੋਂ ਵੱਧ ਦੀ ਮੋਹਰੀ ਖੋਜ ਨਾਲ, ਡਾ. ਗਾਂਗੁਲੀ ਨੇ AI ਡਾਇਗਨੌਸਟਿਕਸ ਨੂੰ ਉੱਨਤ ਫਾਈਟੋਮੈਡੀਸਨ ਨਾਲ ਜੋੜ ਕੇ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦੇ ਇਲਾਜ ਵਿੱਚ ਕ੍ਰਾਂਤੀ ਲਿਆਂਦੀ ਹੈ।" },
+    educationLabel: { en: "Education", hi: "शिक्षा", bn: "শিক্ষা", pa: "ਸਿੱਖਿਆ" },
+    educationValue: { en: "Ph.D. Biochemistry, M.Sc, M.D, Ph.D. (Pain & Phytomedicine)", hi: "पीएचडी बायोकेमिस्ट्री, एम.एससी, एम.डी, पीएचडी (दर्द और फाइटोमेडिसिन)", bn: "পিএইচডি বায়োকেমিস্ট্রি, এম.এস.সি, এম.ডি, পিএইচডি (ব্যথা ও ফাইটোমেডিসিন)", pa: "ਪੀਐਚਡੀ ਬਾਇਓਕੈਮਿਸਟਰੀ, ਐਮ.ਐਸ.ਸੀ, ਐਮ.ਡੀ, ਪੀਐਚਡੀ (ਦਰਦ ਅਤੇ ਫਾਈਟੋਮੈਡਿਸਨ)" },
+    specializationLabel: { en: "Specialization", hi: "विशेषज्ञता", bn: "বিশেষত্ব", pa: "ਵਿਸ਼ੇਸ਼ਤਾ" },
+    specializationValue: { en: "AI-Driven Biomarker Diagnostics & Natural Pain Management", hi: "AI-संचालित बायोमार्कर निदान और प्राकृतिक दर्द प्रबंधन", bn: "AI-চালিত বায়োমার্কার ডায়াগনস্টিক্স ও প্রাকৃতিক ব্যথা ব্যবস্থাপনা", pa: "AI-ਸੰਚਾਲਿਤ ਬਾਇਓਮਾਰਕਰ ਡਾਇਗਨੌਸਟਿਕਸ ਅਤੇ ਕੁਦਰਤੀ ਦਰਦ ਪ੍ਰਬੰਧਨ" },
+    experienceLabel: { en: "Experience", hi: "अनुभव", bn: "অভিজ্ঞতা", pa: "ਤਜਰਬਾ" },
+    experienceValue: { en: "45+ Years", hi: "45+ वर्ष", bn: "৪৫+ বছর", pa: "45+ ਸਾਲ" },
+    recognitionTitle: { en: "International Recognition", hi: "अंतर्राष्ट्रीय मान्यता", bn: "আন্তর্জাতিক স্বীকৃতি", pa: "ਅੰਤਰਰਾਸ਼ਟਰੀ ਮਾਨਤਾ" },
+    recognition1: { en: "Rose of Paracelsus Award - European Medical Association", hi: "रोज़ ऑफ पैरासेल्सस पुरस्कार - यूरोपीय चिकित्सा संघ", bn: "রোজ অফ প্যারাসেলসাস পুরস্কার - ইউরোপীয় মেডিকেল অ্যাসোসিয়েশন", pa: "ਰੋਜ਼ ਆਫ਼ ਪੈਰਾਸੇਲਸਸ ਪੁਰਸਕਾਰ - ਯੂਰੋਪੀਅਨ ਮੈਡੀਕਲ ਐਸੋਸਿਏਸ਼ਨ" },
+    recognition2: { en: "Ministry of AYUSH Accreditation", hi: "आयुष मंत्रालय मान्यता", bn: "আয়ুষ মন্ত্রণালয় স্বীকৃতি", pa: "ਆਯੁਸ਼ ਮੰਤਰਾਲਾ ਮਾਨਤਾ" },
+    recognition3: { en: "Published in NIH Journals", hi: "NIH जर्नल में प्रकाशित", bn: "NIH জার্নালে প্রকাশিত", pa: "NIH ਜਰਨਲ ਵਿੱਚ ਪ੍ਰਕਾਸ਼ਿਤ" }
+  },
+
+  // ========== FOOTER ==========
+  footer: {
+    logoAltText: { en: "OPTM Healthcare Logo", hi: "OPTM हेल्थकेयर लोगो", bn: "OPTM হেলথকেয়ার লোগো", pa: "OPTM ਹੈਲਥਕੇਅਰ ਲੋਗੋ" },
+    tagline: { en: "AI-Driven Natural Pain Relief", hi: "AI-संचालित प्राकृतिक दर्द राहत", bn: "AI-চালিত প্রাকৃতিক ব্যথা উপশম", pa: "AI-ਸੰਚਾਲਿਤ ਕੁਦਰਤੀ ਦਰਦ ਰਾਹਤ" },
+    description: { en: "India's leading AI-powered pain management clinic offering natural, non-surgical solutions for chronic pain with 97% accuracy.", hi: "भारत का अग्रणी AI-संचालित दर्द प्रबंधन क्लिनिक 97% सटीकता के साथ पुराने दर्द के लिए प्राकृतिक, गैर-शल्य चिकित्सा समाधान प्रदान करता है।", bn: "ভারতের শীর্ষস্থানীয় AI-চালিত ব্যথা ব্যবস্থাপনা ক্লিনিক ৯৭% নির্ভুলতার সাথে দীর্ঘস্থায়ী ব্যথার জন্য প্রাকৃতিক, অ-অস্ত্রোপচার সমাধান প্রদান করে।", pa: "ਭਾਰਤ ਦਾ ਮੋਹਰੀ AI-ਸੰਚਾਲਿਤ ਦਰਦ ਪ੍ਰਬੰਧਨ ਕਲੀਨਿਕ 97% ਸਟੀਕਤਾ ਨਾਲ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਲਈ ਕੁਦਰਤੀ, ਗੈਰ-ਸਰਜੀਕਲ ਹੱਲ ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ।" },
+    assessmentOffer: { en: "Special Offer: ₹990 Complete Assessment", hi: "विशेष प्रस्ताव: ₹990 पूर्ण मूल्यांकन", bn: "বিশেষ অফার: ₹৯৯০ সম্পূর্ণ মূল্যায়ন", pa: "ਵਿਸ਼ੇਸ਼ ਪੇਸ਼ਕਸ਼: ₹990 ਪੂਰਾ ਮੁਲਾਂਕਣ" },
+    assessmentDetails: { en: "Includes AI Diagnosis + Consultation", hi: "AI निदान + परामर्श शामिल है", bn: "AI রোগ নির্ণয় + পরামর্শ অন্তর্ভুক্ত", pa: "AI ਨਿਦਾਨ + ਸਲਾਹ ਸ਼ਾਮਲ ਹੈ" },
+    conditionsTitle: { en: "Conditions We Treat", hi: "हम जिनका इलाज करते हैं", bn: "আমরা যেসব রোগের চিকিৎসা করি", pa: "ਅਸੀਂ ਜਿਨ੍ਹਾਂ ਦਾ ਇਲਾਜ ਕਰਦੇ ਹਾਂ" },
+    ourScienceTitle: { en: "Our Science", hi: "हमारा विज्ञान", bn: "আমাদের বিজ্ঞান", pa: "ਸਾਡਾ ਵਿਗਿਆਨ" },
+    companyTitle: { en: "Company", hi: "कंपनी", bn: "কোম্পানি", pa: "ਕੰਪਨੀ" },
+    clinicLocationsTitle: { en: "Clinic Locations", hi: "क्लिनिक स्थान", bn: "ক্লিনিকের অবস্থান", pa: "ਕਲੀਨਿਕ ਸਥਾਨ" },
+    delhiClinic: { en: "Delhi Clinic", hi: "दिल्ली क्लीनिक", bn: "দিল্লি ক্লিনিক", pa: "ਦਿੱਲੀ ਕਲੀਨਿਕ" },
+    kolkataClinic: { en: "Kolkata Clinic", hi: "कोलकाता क्लीनिक", bn: "কলকাতা ক্লিনিক", pa: "ਕੋਲਕਾਤਾ ਕਲੀਨਿਕ" },
+    panchkulaClinic: { en: "Panchkula Clinic", hi: "पंचकूला क्लीनिक", bn: "পাঞ্চকুলা ক্লিনিক", pa: "ਪੰਚਕੂਲਾ ਕਲੀਨਿਕ" },
+    delhiAddressLine1: { en: "F,38 Block-F, South Extension-1", hi: "F,38 ब्लॉक-F, साउथ एक्सटेंशन-1", bn: "F,38 ব্লক-F, সাউথ এক্সটেনশন-1", pa: "F,38 ਬਲੌਕ-F, ਸਾਊਥ ਐਕਸਟੈਂਸ਼ਨ-1" },
+    delhiAddressLine2: { en: "New Delhi - 110049", hi: "नई दिल्ली - 110049", bn: "নতুন দিল্লি - 110049", pa: "ਨਵੀਂ ਦਿੱਲੀ - 110049" },
+    kolkataAddressLine1: { en: "145, Rash Behari Avenue, Gariahat", hi: "145, रास बिहारी एवेन्यू, गरियाहाट", bn: "145, রাশ বিহারী অ্যাভিনিউ, গড়িয়াহাট", pa: "145, ਰਾਸ਼ ਬਿਹਾਰੀ ਐਵੇਨਿਊ, ਗੜੀਆਹਾਟ" },
+    kolkataAddressLine2: { en: "Kolkata - 700029", hi: "कोलकाता - 700029", bn: "কলকাতা - 700029", pa: "ਕੋਲਕਾਤਾ - 700029" },
+    panchkulaAddressLine1: { en: "1003, Sector 11", hi: "1003, सेक्टर 11", bn: "1003, সেক্টর 11", pa: "1003, ਸੈਕਟਰ 11" },
+    panchkulaAddressLine2: { en: "Panchkula - 134109", hi: "पंचकूला - 134109", bn: "পাঞ্চকুলা - 134109", pa: "ਪੰਚਕੂਲਾ - 134109" },
+    callUsAriaLabel: { en: "Call us at {phoneNumber}", hi: "{phoneNumber} पर हमें कॉल करें", bn: "{phoneNumber} এ আমাদের কল করুন", pa: "{phoneNumber} 'ਤੇ ਸਾਨੂੰ ਕਾਲ ਕਰੋ" },
+    copyright: { en: "All rights reserved.", hi: "सर्वाधिकार सुरक्षित।", bn: "সমস্ত অধিকার সংরক্ষিত।", pa: "ਸਾਰੇ ਅਧਿਕਾਰ ਰਾਖਵੇਂ ਹਨ।" }
+  },
+
+  // ========== APPOINTMENT MODAL ==========
+  appointmentModal: {
+    errorMessage: { en: "There was an error booking your appointment. Please try again.", hi: "आपकी नियुक्ति बुक करने में त्रुटि हुई। कृपया पुनः प्रयास करें।", bn: "আপনার অ্যাপয়েন্টমেন্ট বুক করতে একটি ত্রুটি হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।", pa: "ਤੁਹਾਡੀ ਮੁਲਾਕਾਤ ਬੁੱਕ ਕਰਨ ਵਿੱਚ ਇੱਕ ਗਲਤੀ ਸੀ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।" },
+    title: { en: "Book Your Consultation", hi: "अपना परामर्श बुक करें", bn: "আপনার পরামর্শ বুক করুন", pa: "ਆਪਣੀ ਸਲਾਹ ਬੁੱਕ ਕਰੋ" },
+    confirmationTitle: { en: "Appointment Confirmed!", hi: "अपॉइंटमेंट की पुष्टि हो गई!", bn: "অ্যাপয়েন্টমেন্ট নিশ্চিত!", pa: "ਅਪਾਇੰਟਮੈਂਟ ਪੁਸ਼ਟੀ ਕੀਤੀ!" },
+    thankYou: { en: "Thank you, {name}!", hi: "धन्यवाद, {name}!", bn: "ধন্যবাদ, {name}!", pa: "ਧੰਨਵਾਦ, {name}!" },
+    confirmationMessage: { en: "Your appointment is booked for {date} at {time}. Our team will contact you shortly.", hi: "आपकी अपॉइंटमेंट {date} को {time} बजे बुक है। हमारी टीम जल्द ही आपसे संपर्क करेगी।", bn: "আপনার অ্যাপয়েন্টমেন্ট {date} তারিখ {time} এ বুক করা হয়েছে। আমাদের টিম শীঘ্রই আপনার সাথে যোগাযোগ করবে।", pa: "ਤੁਹਾਡੀ ਅਪਾਇੰਟਮੈਂਟ {date} ਨੂੰ {time} ਵਜੇ ਬੁੱਕ ਹੈ। ਸਾਡੀ ਟੀਮ ਜਲਦੀ ਹੀ ਤੁਹਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੇਗੀ।" },
+    fullName: { en: "Full Name", hi: "पूरा नाम", bn: "পুরো নাম", pa: "ਪੂਰਾ ਨਾਮ" },
+    fullNamePlaceholder: { en: "Enter your full name", hi: "अपना पूरा नाम दर्ज करें", bn: "আপনার পুরো নাম লিখুন", pa: "ਆਪਣਾ ਪੂਰਾ ਨਾਮ ਦਰਜ ਕਰੋ" },
+    age: { en: "Age", hi: "आयु", bn: "বয়স", pa: "ਉਮਰ" },
+    agePlaceholder: { en: "Your age", hi: "आपकी आयु", bn: "আপনার বয়স", pa: "ਤੁਹਾਡੀ ਉਮਰ" },
+    sex: { en: "Sex", hi: "लिंग", bn: "লিঙ্গ", pa: "ਲਿੰਗ" },
+    male: { en: "Male", hi: "पुरुष", bn: "পুরুষ", pa: "ਮਰਦ" },
+    female: { en: "Female", hi: "महिला", bn: "মহিলা", pa: "ਔਰਤ" },
+    other: { en: "Other", hi: "अन्य", bn: "অন্যান্য", pa: "ਹੋਰ" },
+    contactNumber: { en: "Contact Number", hi: "संपर्क नंबर", bn: "যোগাযোগ নম্বর", pa: "ਸੰਪਰਕ ਨੰਬਰ" },
+    contactNumberPlaceholder: { en: "10-digit mobile number", hi: "10-अंकीय मोबाइल नंबर", bn: "১০ সংখ্যার মোবাইল নম্বর", pa: "10-ਅੰਕਾਂ ਦਾ ਮੋਬਾਈਲ ਨੰਬਰ" },
+    problemDescription: { en: "Problem Description", hi: "समस्या विवरण", bn: "সমস্যার বিবরণ", pa: "ਸਮੱਸਿਆ ਵੇਰਵਾ" },
+    problemDescriptionPlaceholder: { en: "Describe your pain or condition", hi: "अपने दर्द या स्थिति का वर्णन करें", bn: "আপনার ব্যথা বা অবস্থা বর্ণনা করুন", pa: "ਆਪਣੇ ਦਰਦ ਜਾਂ ਸਥਿਤੀ ਦਾ ਵਰਣਨ ਕਰੋ" },
+    location: { en: "Preferred Clinic Location", hi: "पसंदीदा क्लिनिक स्थान", bn: "পছন্দের ক্লিনিকের অবস্থান", pa: "ਤਰਜੀਹੀ ਕਲੀਨਿਕ ਸਥਾਨ" },
+    delhi: { en: "Delhi - South Extension", hi: "दिल्ली - साउथ एक्सटेंशन", bn: "দিল্লি - সাউথ এক্সটেনশন", pa: "ਦਿੱਲੀ - ਸਾਊਥ ਐਕਸਟੈਂਸ਼ਨ" },
+    kolkata: { en: "Kolkata - Gariahat", hi: "कोलकाता - गरियाहाट", bn: "কলকাতা - গড়িয়াহাট", pa: "ਕੋਲਕਾਤਾ - ਗੜੀਆਹਾਟ" },
+    panchkula: { en: "Panchkula - Sector 11", hi: "पंचकूला - सेक्टर 11", bn: "পাঞ্চকুলা - সেক্টর 11", pa: "ਪੰਚਕੂਲਾ - ਸੈਕਟਰ 11" },
+    preferredDate: { en: "Preferred Date", hi: "पसंदीदा तिथि", bn: "পছন্দের তারিখ", pa: "ਤਰਜੀਹੀ ਤਾਰੀਖ" },
+    pickDate: { en: "Pick a date", hi: "एक तिथि चुनें", bn: "একটি তারিখ বেছে নিন", pa: "ਇੱਕ ਤਾਰੀਖ ਚੁਣੋ" },
+    preferredTime: { en: "Preferred Time", hi: "पसंदीदा समय", bn: "পছন্দের সময়", pa: "ਤਰਜੀਹੀ ਸਮਾਂ" },
+    bookAppointment: { en: "Book Appointment", hi: "अपॉइंटमेंट बुक करें", bn: "অ্যাপয়েন্টমেন্ট বুক করুন", pa: "ਅਪਾਇੰਟਮੈਂਟ ਬੁੱਕ ਕਰੋ" },
+    booking: { en: "Booking...", hi: "बुकिंग...", bn: "বুকিং হচ্ছে...", pa: "ਬੁਕਿੰਗ..." },
+    successTitle: { en: "Appointment Confirmed!", hi: "अपॉइंटमेंट पुष्टि हो गई!", bn: "অ্যাপয়েন্টমেন্ট নিশ্চিত!", pa: "ਅਪਾਇੰਟਮੈਂਟ ਪੁਸ਼ਟੀ ਕੀਤੀ!" },
+    successMessage: { en: "Your appointment is confirmed. Our team will contact you shortly.", hi: "आपकी अपॉइंटमेंट की पुष्टि हो गई है। हमारी टीम जल्द ही आपसे संपर्क करेगी।", bn: "আপনার অ্যাপয়েন্টমেন্ট নিশ্চিত হয়েছে। আমাদের টিম শীঘ্রই আপনার সাথে যোগাযোগ করবে।", pa: "ਤੁਹਾਡੀ ਅਪਾਇੰਟਮੈਂਟ ਦੀ ਪੁਸ਼ਟੀ ਹੋ ਗਈ ਹੈ। ਸਾਡੀ ਟੀਮ ਜਲਦੀ ਹੀ ਤੁਹਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੇਗੀ।" },
+    packageIncludes: { en: "Your ₹990 Assessment Includes:", hi: "आपके ₹990 मूल्यांकन में शामिल हैं:", bn: "আপনার ₹৯৯০ মূল্যায়নে অন্তর্ভুক্ত:", pa: "ਤੁਹਾਡੇ ₹990 ਮੁਲਾਂਕਣ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ:" },
+    package1: { en: "AI-Powered Biomarker Analysis", hi: "AI-संचालित बायोमार्कर विश्लेषण", bn: "AI-চালিত বায়োমার্কার বিশ্লেষণ", pa: "AI-ਸੰਚਾਲਿਤ ਬਾਇਓਮਾਰਕਰ ਵਿਸ਼ਲੇਸ਼ਣ" },
+    package2: { en: "Muscle Age & Inflammation Report", hi: "मांसपेशी आयु और सूजन रिपोर्ट", bn: "মাংসপেশির বয়স ও প্রদাহ রিপোর্ট", pa: "ਮਾਸਪੇਸ਼ੀ ਉਮਰ ਅਤੇ ਸੋਜ ਰਿਪੋਰਟ" },
+    package3: { en: "Consultation with Pain Specialist", hi: "दर्द विशेषज्ञ के साथ परामर्श", bn: "ব্যথা বিশেষজ্ঞের সাথে পরামর্শ", pa: "ਦਰਦ ਮਾਹਰ ਨਾਲ ਸਲਾਹ" },
+    package4: { en: "Personalized Treatment Plan", hi: "व्यक्तिगत उपचार योजना", bn: "ব্যক্তিগতকৃত চিকিৎসা পরিকল্পনা", pa: "ਵਿਅਕਤੀਗਤ ਇਲਾਜ ਯੋਜਨਾ" },
+    package5: { en: "Comprehensive Health Report", hi: "व्यापक स्वास्थ्य रिपोर्ट", bn: "ব্যাপক স্বাস্থ্য রিপোর্ট", pa: "ਵਿਆਪਕ ਸਿਹਤ ਰਿਪੋਰਟ" },
+    errorName: { en: "Name is required", hi: "नाम आवश्यक है", bn: "নাম প্রয়োজন", pa: "ਨਾਮ ਲੋੜੀਂਦਾ ਹੈ" },
+    errorContactNumber: { en: "Contact number is required", hi: "संपर्क नंबर आवश्यक है", bn: "যোগাযোগ নম্বর প্রয়োজন", pa: "ਸੰਪਰਕ ਨੰਬਰ ਲੋੜੀਂਦਾ ਹੈ" },
+    errorContactNumberFormat: { en: "Please enter a valid 10-digit number", hi: "कृपया एक वैध 10-अंकीय नंबर दर्ज करें", bn: "অনুগ্রহ করে একটি বৈধ ১০ সংখ্যার নম্বর লিখুন", pa: "ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਵੈਧ 10-ਅੰਕਾਂ ਦਾ ਨੰਬਰ ਦਰਜ ਕਰੋ" },
+    errorProblemDescription: { en: "Problem description is required", hi: "समस्या विवरण आवश्यक है", bn: "সমস্যার বিবরণ প্রয়োজন", pa: "ਸਮੱਸਿਆ ਦਾ ਵੇਰਵਾ ਲੋੜੀਂਦਾ ਹੈ" },
+    errorAppointmentDate: { en: "Appointment date is required", hi: "अपॉइंटमेंट तिथि आवश्यक है", bn: "অ্যাপয়েন্টমেন্টের তারিখ প্রয়োজন", pa: "ਅਪਾਇੰਟਮੈਂਟ ਦੀ ਤਾਰੀਖ ਲੋੜੀਂਦੀ ਹੈ" },
+    note: { en: "Our team will confirm your appointment within 24 hours.", hi: "हमारी टीम 24 घंटे के भीतर आपकी अपॉइंटमेंट की पुष्टि करेगी।", bn: "আমাদের টিম ২৪ ঘণ্টার মধ্যে আপনার অ্যাপয়েন্টমেন্ট নিশ্চিত করবে।", pa: "ਸਾਡੀ ਟੀਮ 24 ਘੰਟਿਆਂ ਦੇ ਅੰਦਰ ਤੁਹਾਡੀ ਅਪਾਇੰਟਮੈਂਟ ਦੀ ਪੁਸ਼ਟੀ ਕਰੇਗੀ।" }
+  },
+
+  languageWidget: {
+    title: { en: "Choose Language", hi: "भाषा चुनें", bn: "ভাষা বেছে নিন", pa: "ਭਾਸ਼ਾ ਚੁਣੋ" },
+    select: { en: "Select Your Language", hi: "अपनी भाषा चुनें", bn: "আপনার ভাষা নির্বাচন করুন", pa: "ਆਪਣੀ ਭਾਸ਼ਾ ਚੁਣੋ" }
+  },
+
+  bookingPopup: {
+    locationDelhi: { en: "Delhi - South Extension", hi: "दिल्ली - साउथ एक्सटेंशन", bn: "দিল্লি - সাউথ এক্সটেনশন", pa: "ਦਿੱਲੀ - ਸਾਊਥ ਐਕਸਟੈਂਸ਼ਨ" },
+    locationKolkata: { en: "Kolkata - Gariahat", hi: "कोलकाता - गरियाहाट", bn: "কলকাতা - গড়িয়াহাট", pa: "ਕੋਲਕਾਤਾ - ਗੜੀਆਹਾਟ" },
+    panchkulaOption: { en: "Panchkula - Sector 11", hi: "पंचकूला - सेक्टर 11", bn: "পাঞ্চকুলা - সেক্টর 11", pa: "ਪੰਚਕੂਲਾ - ਸੈਕਟਰ 11" },
+    locationPanchkula: { en: "Panchkula - Sector 11", hi: "पंचकूला - सेक्टर 11", bn: "পাঞ্চকুলা - সেক্টর 11", pa: "ਪੰਚਕੂਲਾ - ਸੈਕਟਰ 11" }
+  },
+
+  // ========== KNEE OSTEOARTHRITIS PAGE ==========
+  kneeOA: {
+    metaTitle: { en: "Knee Osteoarthritis Treatment Without Surgery - 96% Success Rate", hi: "घुटने ऑस्टियोआर्थराइटिस उपचार बिना सर्जरी - 96% सफलता दर", bn: "অস্ত্রোপচার ছাড়া হাঁটুর অস্টিওআর্থ্রাইটিস চিকিৎসা - ৯৬% সাফল্যের হার", pa: "ਸਰਜਰੀ ਤੋਂ ਬਿਨਾਂ ਗੋਡੇ ਦੀ ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ ਇਲਾਜ - 96% ਸਫਲਤਾ ਦਰ" },
+    badge: { en: "Natural Healing for Knee Pain", hi: "घुटने के दर्द के लिए प्राकृतिक उपचार", bn: "হাঁটুর ব্যথার জন্য প্রাকৃতিক নিরাময়", pa: "ਗੋਡੇ ਦੇ ਦਰਦ ਲਈ ਕੁਦਰਤੀ ਇਲਾਜ" },
+    title: { en: "Reverse Knee Osteoarthritis Naturally", hi: "घुटने ऑस्टियोआर्थराइटिस को प्राकृतिक रूप से उलटें", bn: "স্বাভাবিকভাবে হাঁটুর অস্টিওআর্থ্রাইটিস ঠিক করুন", pa: "ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਗੋਡੇ ਦੀ ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ ਨੂੰ ਉਲਟਾਓ" },
+    subtitle: { en: "96% success rate avoiding knee replacement surgery through AI-powered diagnosis and natural cartilage regeneration protocols", hi: "AI-संचालित निदान और प्राकृतिक उपास्थि पुनर्जनन प्रोटोकॉल के माध्यम से घुटना प्रतिस्थापन सर्जरी से बचने की 96% सफलता दर", bn: "AI-চালিত রোগ নির্ণয় এবং প্রাকৃতিক কার্টিলেজ পুনরুদ্ধার প্রোটোকলের মাধ্যমে হাঁটু প্রতিস্থাপন অস্ত্রোপচার এড়ানোর ৯৬% সাফল্যের হার", pa: "AI-ਸੰਚਾਲਿਤ ਨਿਦਾਨ ਅਤੇ ਕੁਦਰਤੀ ਕਾਰਟੀਲੇਜ ਪੁਨਰਜੀਵਨ ਪ੍ਰੋਟੋਕੋਲ ਰਾਹੀਂ ਗੋਡੇ ਦੀ ਤਬਦੀਲੀ ਸਰਜਰੀ ਤੋਂ ਬਚਣ ਦੀ 96% ਸਫਲਤਾ ਦਰ" },
+    successRate: { en: "Success Rate", hi: "सफलता दर", bn: "সাফল্যের হার", pa: "ਸਫਲਤਾ ਦਰ" },
+    avoidSurgery: { en: "Avoid Surgery", hi: "सर्जरी से बचें", bn: "অস্ত্রোপচার এড়িয়ে চলুন", pa: "ਸਰਜਰੀ ਤੋਂ ਬਚੋ" },
+    patientsTreated: { en: "Patients Treated", hi: "रोगियों का इलाज", bn: "চিকিৎসিত রোগী", pa: "ਮਰੀਜ਼ਾਂ ਦਾ ਇਲਾਜ" },
+    forKneeOA: { en: "For Knee OA", hi: "घुटने OA के लिए", bn: "হাঁটুর OA এর জন্য", pa: "ਗੋਡੇ OA ਲਈ" },
+    painRelief: { en: "Pain Relief", hi: "दर्द से राहत", bn: "ব্যথা উপশম", pa: "ਦਰਦ ਤੋਂ ਰਾਹਤ" },
+    description: { en: "Knee osteoarthritis occurs when the protective cartilage cushioning your knee joint gradually wears down, causing bone-on-bone friction, inflammation, and progressive pain. What most doctors don't tell you: cartilage damage is often the END result of a deeper problem - muscle degeneration.", hi: "घुटने ऑस्टियोआर्थराइटिस तब होता है जब आपके घुटने के जोड़ को कुशन करने वाली सुरक्षात्मक उपास्थि धीरे-धीरे खराब हो जाती है, जिससे हड्डी-पर-हड्डी घर्षण, सूजन और प्रगतिशील दर्द होता है।", bn: "হাঁটুর অস্টিওআর্থ্রাইটিস তখন হয় যখন আপনার হাঁটুর জয়েন্টকে কুশন করা সুরক্ষামূলক কার্টিলেজ ধীরে ধীরে ক্ষয় পায়, যা হাড়ে-হাড়ে ঘর্ষণ, প্রদাহ এবং ক্রমবর্ধমান ব্যথার কারণ হয়।", pa: "ਗੋਡੇ ਦੀ ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ ਉਦੋਂ ਹੁੰਦੀ ਹੈ ਜਦੋਂ ਤੁਹਾਡੇ ਗੋਡੇ ਦੇ ਜੋੜ ਨੂੰ ਕੁਸ਼ਨ ਕਰਨ ਵਾਲੀ ਸੁਰੱਖਿਆ ਕਾਰਟੀਲੇਜ ਹੌਲੀ ਹੌਲੀ ਖਰਾਬ ਹੋ ਜਾਂਦੀ ਹੈ, ਜਿਸ ਨਾਲ ਹੱਡੀ-ਤੇ-ਹੱਡੀ ਰਗੜ, ਸੋਜਸ਼ ਅਤੇ ਵਧਦਾ ਦਰਦ ਹੁੰਦਾ ਹੈ।" },
+    step1Title: { en: "Muscle Degeneration", hi: "मांसपेशी अध:पतन", bn: "মাংসপেশির ক্ষয়", pa: "ਮਾਸਪੇਸ਼ੀ ਗਿਰਾਵਟ" },
+    step2Title: { en: "Joint Instability", hi: "संयुक्त अस्थिरता", bn: "জয়েন্টের অস্থিরতা", pa: "ਜੋੜਾਂ ਦੀ ਅਸਥਿਰਤਾ" },
+    step3Title: { en: "Cartilage Damage", hi: "उपास्थि क्षति", bn: "কার্টিলেজ ক্ষতি", pa: "ਕਾਰਟੀਲੇਜ ਨੁਕਸਾਨ" },
+    step4Title: { en: "Chronic Inflammation", hi: "पुरानी सूजन", bn: "দীর্ঘস্থায়ী প্রদাহ", pa: "ਲੰਬੇ ਸਮੇਂ ਦੀ ਸੋਜਸ਼" },
+    treatmentStep1: { en: "AI Assessment & Muscle Age Diagnosis", hi: "AI मूल्यांकन और मांसपेशी आयु निदान", bn: "AI মূল্যায়ন ও মাংসপেশির বয়স নির্ণয়", pa: "AI ਮੁਲਾਂਕਣ ਅਤੇ ਮਾਸਪੇਸ਼ੀ ਉਮਰ ਨਿਦਾਨ" },
+    treatmentStep2: { en: "Advanced Phyto-Molecular Therapy", hi: "उन्नत फाइटो-आणविक चिकित्सा", bn: "উন্নত ফাইটো-মলিকিউলার থেরাপি", pa: "ਉੱਨਤ ਫਾਈਟੋ-ਮੌਲੀਕਿਊਲਰ ਥੈਰੇਪੀ" },
+    treatmentStep3: { en: "Movement RX & Joint Stabilization", hi: "मूवमेंट RX और संयुक्त स्थिरीकरण", bn: "মুভমেন্ট RX ও জয়েন্ট স্থিতিশীলকরণ", pa: "ਮੂਵਮੈਂਟ RX ਅਤੇ ਜੋੜਾਂ ਦੀ ਸਥਿਰਤਾ" }
+  },
+
+  // ========== PROCESS SECTION ==========
+  process: {
+    badge: { en: "The OPTM Method", hi: "OPTM विधि", bn: "OPTM পদ্ধতি", pa: "OPTM ਵਿਧੀ" },
+    title: { en: "How It Works: Our 4-Step Data-Driven Process", hi: "यह कैसे काम करता है: हमारी 4-चरण डेटा-संचालित प्रक्रिया", bn: "এটি কীভাবে কাজ করে: আমাদের ৪-ধাপের ডাটা-চালিত প্রক্রিয়া", pa: "ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ: ਸਾਡੀ 4-ਕਦਮ ਡਾਟਾ-ਸੰਚਾਲਿਤ ਪ੍ਰਕਿਰਿਆ" },
+    subtitle: { en: "Customized to restore movement and vitality, our scientifically-validated protocol addresses the root cause of chronic pain for lasting relief.", hi: "आंदोलन और जीवन शक्ति को बहाल करने के लिए अनुकूलित, हमारा वैज्ञानिक रूप से मान्य प्रोटोकॉल स्थायी राहत के लिए पुराने दर्द के मूल कारण को संबोधित करता है।", bn: "গতি এবং জীবনীশক্তি পুনরুদ্ধার করতে কাস্টমাইজ করা, আমাদের বৈজ্ঞানিকভাবে বৈধ প্রোটোকল স্থায়ী উপশমের জন্য দীর্ঘস্থায়ী ব্যথার মূল কারণ সমাধান করে।", pa: "ਗਤੀ ਅਤੇ ਜੀਵਨ ਸ਼ਕਤੀ ਨੂੰ ਬਹਾਲ ਕਰਨ ਲਈ ਅਨੁਕੂਲਿਤ, ਸਾਡਾ ਵਿਗਿਆਨਕ ਤੌਰ 'ਤੇ ਪ੍ਰਮਾਣਿਤ ਪ੍ਰੋਟੋਕੋਲ ਸਥਾਈ ਰਾਹਤ ਲਈ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦੇ ਮੂਲ ਕਾਰਨ ਨੂੰ ਹੱਲ ਕਰਦਾ ਹੈ।" },
+    step1Title: { en: "AI Assessment & Pain Diagnosis", hi: "AI मूल्यांकन और दर्द निदान", bn: "AI মূল্যায়ন ও ব্যথা নির্ণয়", pa: "AI ਮੁਲਾਂਕਣ ਅਤੇ ਦਰਦ ਨਿਦਾਨ" },
+    step1Subtitle: { en: "Deep Muscle & Joint Analysis", hi: "गहन मांसपेशी और संयुक्त विश्लेषण", bn: "গভীর মাংসপেশি ও জয়েন্ট বিশ্লেষণ", pa: "ਡੂੰਘੀ ਮਾਸਪੇਸ਼ੀ ਅਤੇ ਜੋੜਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ" },
+    step1Description: { en: "Our AI-driven analysis and advanced biomarker testing reveals your muscle age, inflammation levels, and mobility patterns. This comprehensive assessment identifies the root cause your MRI missed.", hi: "हमारा AI-संचालित विश्लेषण और उन्नत बायोमार्कर परीक्षण आपकी मांसपेशी आयु, सूजन के स्तर और गतिशीलता पैटर्न को प्रकट करता है।", bn: "আমাদের AI-চালিত বিশ্লেষণ এবং উন্নত বায়োমার্কার পরীক্ষা আপনার মাংসপেশির বয়স, প্রদাহের মাত্রা এবং গতিশীলতার ধরন প্রকাশ করে।", pa: "ਸਾਡਾ AI-ਸੰਚਾਲਿਤ ਵਿਸ਼ਲੇਸ਼ਣ ਅਤੇ ਉੱਨਤ ਬਾਇਓਮਾਰਕਰ ਟੈਸਟਿੰਗ ਤੁਹਾਡੀ ਮਾਸਪੇਸ਼ੀ ਦੀ ਉਮਰ, ਸੋਜ਼ ਦੇ ਪੱਧਰ ਅਤੇ ਗਤੀਸ਼ੀਲਤਾ ਦੇ ਨਮੂਨੇ ਨੂੰ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।" },
+    step2Title: { en: "Expert Consultation & Personalized Plan", hi: "विशेषज्ञ परामर्श और व्यक्तिगत योजना", bn: "বিশেষজ্ঞ পরামর্শ ও ব্যক্তিগতকৃত পরিকল্পনা", pa: "ਮਾਹਰ ਸਲਾਹ ਅਤੇ ਵਿਅਕਤੀਗਤ ਯੋਜਨਾ" },
+    step3Title: { en: "Natural Phyto-Molecular Therapy", hi: "प्राकृतिक फाइटो-आणविक चिकित्सा", bn: "প্রাকৃতিক ফাইটো-মলিকিউলার থেরাপি", pa: "ਕੁਦਰਤੀ ਫਾਈਟੋ-ਮੌਲੀਕਿਊਲਰ ਥੈਰੇਪੀ" },
+    step4Title: { en: "Ongoing Care & Optimization", hi: "निरंतर देखभाल और अनुकूलन", bn: "চলমান যত্ন ও অপ্টিমাইজেশন", pa: "ਨਿਰੰਤਰ ਦੇਖਭਾਲ ਅਤੇ ਅਨੁਕੂਲਨ" },
+    provenResultsTitle: { en: "Proven Results Across India", hi: "भारत भर में सिद्ध परिणाम", bn: "ভারত জুড়ে প্রমাণিত ফলাফল", pa: "ਭਾਰਤ ਭਰ ਵਿੱਚ ਸਾਬਤ ਨਤੀਜੇ" },
+    findClinicButton: { en: "Find Your Nearest Clinic", hi: "अपना निकटतम क्लिनिक खोजें", bn: "আপনার নিকটতম ক্লিনিক খুঁজুন", pa: "ਆਪਣਾ ਨਜ਼ਦੀਕੀ ਕਲੀਨਿਕ ਲੱਭੋ" }
+  },
+
+  // ========== FAQ SECTION ==========
+  faq: {
+    title: { en: "Frequently Asked Questions", hi: "अक्सर पूछे जाने वाले प्रश्न", bn: "সচরাচর জিজ্ঞাসিত প্রশ্ন", pa: "ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਸਵਾਲ" },
+    subtitle: { en: "Answers to common questions about our AI pain management and treatments.", hi: "हमारे AI दर्द प्रबंधन और उपचारों के बारे में सामान्य प्रश्नों के उत्तर।", bn: "আমাদের AI ব্যথা ব্যবস্থাপনা এবং চিকিৎসা সম্পর্কে সাধারণ প্রশ্নের উত্তর।", pa: "ਸਾਡੇ AI ਦਰਦ ਪ੍ਰਬੰਧਨ ਅਤੇ ਇਲਾਜਾਂ ਬਾਰੇ ਆਮ ਸਵਾਲਾਂ ਦੇ ਜਵਾਬ।" },
+    q1: { en: "What is AI-based pain diagnosis?", hi: "AI-आधारित दर्द निदान क्या है?", bn: "AI-ভিত্তিক ব্যথা নির্ণয় কী?", pa: "AI-ਅਧਾਰਤ ਦਰਦ ਨਿਦਾਨ ਕੀ ਹੈ?" },
+    a1: { en: "AI-based pain diagnosis uses advanced algorithms to analyze blood biomarkers and physical assessments to identify the root cause of pain, often detecting muscle issues invisible to MRI.", hi: "AI-आधारित दर्द निदान रक्त बायोमार्कर और शारीरिक आकलन का विश्लेषण करने के लिए उन्नत एल्गोरिदम का उपयोग करता है ताकि दर्द के मूल कारण की पहचान की जा सके।", bn: "AI-ভিত্তিক ব্যথা নির্ণয় রক্তের বায়োমার্কার এবং শারীরিক মূল্যায়ন বিশ্লেষণ করতে উন্নত অ্যালগরিদম ব্যবহার করে ব্যথার মূল কারণ চিহ্নিত করতে, প্রায়ই MRI-তে অদৃশ্য মাংসপেশির সমস্যা সনাক্ত করে।", pa: "AI-ਅਧਾਰਤ ਦਰਦ ਨਿਦਾਨ ਖੂਨ ਦੇ ਬਾਇਓਮਾਰਕਰਾਂ ਅਤੇ ਸਰੀਰਕ ਮੁਲਾਂਕਣਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਨ ਲਈ ਉੱਨਤ ਐਲਗੋਰਿਦਮ ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ।" },
+    q2: { en: "Is the treatment completely non-surgical?", hi: "क्या उपचार पूरी तरह से गैर-सर्जिकल है?", bn: "চিকিৎসা কি সম্পূর্ণ অ-অস্ত্রোপচার?", pa: "ਕੀ ਇਲਾਜ ਪੂਰੀ ਤਰ੍ਹਾਂ ਗੈਰ-ਸਰਜੀਕਲ ਹੈ?" },
+    a2: { en: "Yes, OPTM Healthcare specializes in 100% non-surgical, natural treatments using phytotherapy and biomechanical correction.", hi: "हाँ, OPTM हेल्थकेयर फाइटोथेरेपी और बायोमैकेनिकल सुधार का उपयोग करके 100% गैर-सर्जिकल, प्राकृतिक उपचारों में विशेषज्ञ है।", bn: "হ্যাঁ, OPTM হেলথকেয়ার ফাইটোথেরাপি এবং বায়োমেকানিকাল সংশোধন ব্যবহার করে ১০০% অ-অস্ত্রোপচার, প্রাকৃতিক চিকিৎসায় বিশেষজ্ঞ।", pa: "ਹਾਂ, OPTM ਹੈਲਥਕੇਅਰ ਫਾਈਟੋਥੈਰੇਪੀ ਅਤੇ ਬਾਇਓਮੈਕਨੀਕਲ ਸੁਧਾਰ ਦੀ ਵਰਤੋਂ ਕਰਕੇ 100% ਗੈਰ-ਸਰਜੀਕਲ, ਕੁਦਰਤੀ ਇਲਾਜਾਂ ਵਿੱਚ ਮਾਹਰ ਹੈ।" },
+    q3: { en: "How quickly can I expect results?", hi: "मैं कितनी जल्दी परिणाम की उम्मीद कर सकता हूं?", bn: "আমি কত তাড়াতাড়ি ফলাফল আশা করতে পারি?", pa: "ਮੈਂ ਕਿੰਨੀ ਜਲਦੀ ਨਤੀਜਿਆਂ ਦੀ ਉਮੀਦ ਕਰ ਸਕਦਾ ਹਾਂ?" },
+    a3: { en: "Most patients experience significant pain relief within 2-3 weeks of starting the protocol, with full mobility restoration often in 3-4 months.", hi: "अधिकांश रोगी प्रोटोकॉल शुरू करने के 2-3 सप्ताह के भीतर महत्वपूर्ण दर्द से राहत का अनुभव करते हैं।", bn: "বেশিরভাগ রোগী প্রোটোকল শুরু করার ২-৩ সপ্তাহের মধ্যে উল্লেখযোগ্য ব্যথা উপশম অনুভব করেন, প্রায়ই ৩-৪ মাসের মধ্যে সম্পূর্ণ গতিশীলতা পুনরুদ্ধার হয়।", pa: "ਜ਼ਿਆਦਾਤਰ ਮਰੀਜ਼ ਪ੍ਰੋਟੋਕੋਲ ਸ਼ੁਰੂ ਕਰਨ ਦੇ 2-3 ਹਫ਼ਤਿਆਂ ਦੇ ਅੰਦਰ ਮਹੱਤਵਪੂਰਨ ਦਰਦ ਰਾਹਤ ਦਾ ਅਨੁਭਵ ਕਰਦੇ ਹਨ।" },
+    q4: { en: "Does insurance cover this treatment?", hi: "क्या बीमा इस उपचार को कवर करता है?", bn: "বীমা কি এই চিকিৎসা কভার করে?", pa: "ਕੀ ਬੀਮਾ ਇਸ ਇਲਾਜ ਨੂੰ ਕਵਰ ਕਰਦਾ ਹੈ?" },
+    a4: { en: "Coverage depends on your specific insurance provider. We can provide all necessary medical documentation for you to file a claim for reimbursement.", hi: "कवरेज आपके विशिष्ट बीमा प्रदाता पर निर्भर करता है। हम प्रतिपूर्ति के लिए दावा दायर करने के लिए आपको सभी आवश्यक चिकित्सा दस्तावेज प्रदान कर सकते हैं।", bn: "কভারেজ আপনার নির্দিষ্ট বীমা প্রদানকারীর উপর নির্ভর করে। আমরা প্রতিদান দাবি দাখিল করার জন্য আপনাকে সমস্ত প্রয়োজনীয় চিকিৎসা নথি প্রদান করতে পারি।", pa: "ਕਵਰੇਜ ਤੁਹਾਡੇ ਖਾਸ ਬੀਮਾ ਪ੍ਰਦਾਤਾ 'ਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ। ਅਸੀਂ ਤੁਹਾਨੂੰ ਮੁੜ ਅਦਾਇਗੀ ਲਈ ਦਾਅਵਾ ਦਾਇਰ ਕਰਨ ਲਈ ਸਾਰੇ ਲੋੜੀਂਦੇ ਮੈਡੀਕਲ ਦਸਤਾਵੇਜ਼ ਪ੍ਰਦਾਨ ਕਰ ਸਕਦੇ ਹਾਂ।" },
+    q5: { en: "Are there any side effects?", hi: "क्या कोई दुष्प्रभाव हैं?", bn: "কোনো পার্শ্বপ্রতিক্রিয়া আছে কি?", pa: "ਕੀ ਕੋਈ ਮਾੜੇ ਪ੍ਰਭਾਵ ਹਨ?" },
+    a5: { en: "Our treatments are plant-based and topical, with zero reported severe side effects in over 100,000 patients.", hi: "हमारे उपचार पौधे-आधारित और सामयिक हैं, 100,000 से अधिक रोगियों में कोई गंभीर दुष्प्रभाव नहीं बताया गया है।", bn: "আমাদের চিকিৎসা উদ্ভিদ-ভিত্তিক এবং সাময়িক, ১,০০,০০০ এরও বেশি রোগীর মধ্যে কোনো গুরুতর পার্শ্বপ্রতিক্রিয়া রিপোর্ট করা হয়নি।", pa: "ਸਾਡੇ ਇਲਾਜ ਪੌਦੇ-ਅਧਾਰਤ ਅਤੇ ਸਤਹੀ ਹਨ, 100,000 ਤੋਂ ਵੱਧ ਮਰੀਜ਼ਾਂ ਵਿੱਚ ਕੋਈ ਗੰਭੀਰ ਮਾੜੇ ਪ੍ਰਭਾਵ ਨਹੀਂ ਦੱਸੇ ਗਏ ਹਨ।" },
+    q6: { en: "Can I avoid knee replacement?", hi: "क्या मैं घुटना प्रतिस्थापन से बच सकता हूँ?", bn: "আমি কি হাঁটু প্রতিস্থাপন এড়াতে পারি?", pa: "ਕੀ ਮੈਂ ਗੋਡੇ ਦੀ ਤਬਦੀਲੀ ਤੋਂ ਬਚ ਸਕਦਾ ਹਾਂ?" },
+    a6: { en: "Yes, 89% of our patients who were recommended surgery successfully avoided it through our regeneration protocols.", hi: "हाँ, हमारे 89% रोगी जिन्हें सर्जरी की सिफारिश की गई थी, उन्होंने हमारे पुनर्जनन प्रोटोकॉल के माध्यम से इसे सफलतापूर्वक टाल दिया।", bn: "হ্যাঁ, আমাদের ৮৯% রোগী যাদের অস্ত্রোপচারের সুপারিশ করা হয়েছিল তারা আমাদের পুনরুদ্ধার প্রোটোকলের মাধ্যমে সফলভাবে এটি এড়িয়েছেন।", pa: "ਹਾਂ, ਸਾਡੇ 89% ਮਰੀਜ਼ ਜਿਨ੍ਹਾਂ ਨੂੰ ਸਰਜਰੀ ਦੀ ਸਿਫਾਰਸ਼ ਕੀਤੀ ਗਈ ਸੀ, ਉਨ੍ਹਾਂ ਨੇ ਸਾਡੇ ਪੁਨਰਜੀਵਨ ਪ੍ਰੋਟੋਕੋਲ ਰਾਹੀਂ ਇਸ ਤੋਂ ਸਫਲਤਾਪੂਰਵਕ ਬਚਿਆ।" }
+  },
+
+  // ========== PROBLEM SECTION ==========
+  problem: {
+    badge: { en: "The Hidden Problem", hi: "छिपी हुई समस्या", bn: "লুকানো সমস্যা", pa: "ਲੁਕਵੀਂ ਸਮੱਸਿਆ" },
+    title: { en: "Stuck in the Cycle of Short-Term Fixes?", hi: "अल्पकालिक समाधानों के चक्र में फंसे हैं?", bn: "স্বল্পমেয়াদী সমাধানের চক্রে আটকে আছেন?", pa: "ਥੋੜ੍ਹੇ ਸਮੇਂ ਦੇ ਹੱਲਾਂ ਦੇ ਚੱਕਰ ਵਿੱਚ ਫਸੇ ਹੋ?" },
+    description: { en: "Conventional pain treatment relies on injections, painkillers, or surgery. This approach frequently fails because it only treats the symptom, not the root cause.", hi: "पारंपरिक दर्द उपचार इंजेक्शन, दर्द निवारक या सर्जरी पर निर्भर करता है। यह दृष्टिकोण अक्सर विफल हो जाता है क्योंकि यह केवल लक्षण का इलाज करता है, मूल कारण का नहीं।", bn: "প্রচলিত ব্যথার চিকিৎসা ইনজেকশন, ব্যথানাশক বা অস্ত্রোপচারের উপর নির্ভর করে। এই পদ্ধতি প্রায়ই ব্যর্থ হয় কারণ এটি শুধুমাত্র লক্ষণের চিকিৎসা করে, মূল কারণের নয়।", pa: "ਰਵਾਇਤੀ ਦਰਦ ਦਾ ਇਲਾਜ ਟੀਕਿਆਂ, ਦਰਦ ਨਿਵਾਰਕਾਂ ਜਾਂ ਸਰਜਰੀ 'ਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਇਹ ਤਰੀਕਾ ਅਕਸਰ ਅਸਫਲ ਹੁੰਦਾ ਹੈ ਕਿਉਂਕਿ ਇਹ ਸਿਰਫ਼ ਲੱਛਣਾਂ ਦਾ ਇਲਾਜ ਕਰਦਾ ਹੈ, ਮੂਲ ਕਾਰਨ ਦਾ ਨਹੀਂ।" },
+    failureTitle: { en: "Why Conventional Treatments Fail", hi: "पारंपरिक उपचार क्यों विफल होते हैं", bn: "কেন প্রচলিত চিকিৎসা ব্যর্থ হয়", pa: "ਰਵਾਇਤੀ ਇਲਾਜ ਕਿਉਂ ਅਸਫਲ ਹੁੰਦੇ ਹਨ" },
+    failureDescription: { en: "These methods only address surface symptoms while ignoring the true root cause: Muscular Dystrophy during Osteoarthritic Disorders (MD-OADs) and abnormal musculo-postural features that drive joint failure.", hi: "ये विधियां केवल सतह के लक्षणों को संबोधित करती हैं जबकि सच्चे मूल कारण को नजरअंदाज करती हैं।", bn: "এই পদ্ধতিগুলি শুধুমাত্র পৃষ্ঠীয় লক্ষণগুলি সমাধান করে যখন প্রকৃত মূল কারণ উপেক্ষা করে।", pa: "ਇਹ ਤਰੀਕੇ ਸਿਰਫ਼ ਸਤ੍ਹਾ ਦੇ ਲੱਛਣਾਂ ਨੂੰ ਸੰਬੋਧਿਤ ਕਰਦੇ ਹਨ ਜਦੋਂ ਕਿ ਅਸਲ ਮੂਲ ਕਾਰਨ ਨੂੰ ਨਜ਼ਰਅੰਦਾਜ਼ ਕਰਦੇ ਹਨ।" }
+  },
+
+  // ========== AI DIAGNOSIS PAGE ==========
+  aiDiagnosis: {
+    badge: { en: "India's Most Advanced AI Diagnostic System", hi: "भारत की सबसे उन्नत AI निदान प्रणाली", bn: "ভারতের সবচেয়ে উন্নত AI ডায়াগনস্টিক সিস্টেম", pa: "ਭਾਰਤ ਦੀ ਸਭ ਤੋਂ ਉੱਨਤ AI ਡਾਇਗਨੌਸਟਿਕ ਪ੍ਰਣਾਲੀ" },
+    title: { en: "AI-Powered Diagnosis", hi: "AI-संचालित निदान", bn: "AI-চালিত রোগ নির্ণয়", pa: "AI-ਸੰਚਾਲਿਤ ਨਿਦਾਨ" },
+    subtitle: { en: "97% Accuracy in Finding Pain's Root Cause", hi: "दर्द के मूल कारण को खोजने में 97% सटीकता", bn: "ব্যথার মূল কারণ খুঁজে পেতে ৯৭% নির্ভুলতা", pa: "ਦਰਦ ਦੇ ਮੂਲ ਕਾਰਨ ਦਾ ਪਤਾ ਲਗਾਉਣ ਵਿੱਚ 97% ਸਟੀਕਤਾ" },
+    description: { en: "While conventional medicine guesses based on symptoms, our proprietary AI analyzes 40+ biomarkers to pinpoint exactly why you're in pain—with unprecedented precision.", hi: "जबकि पारंपरिक चिकित्सा लक्षणों के आधार पर अनुमान लगाती है, हमारी स्वामित्व AI 40+ बायोमार्कर का विश्लेषण करती है।", bn: "যখন প্রচলিত চিকিৎসা লক্ষণের ভিত্তিতে অনুমান করে, আমাদের AI ৪০+ বায়োমার্কার বিশ্লেষণ করে সঠিকভাবে কারণ চিহ্নিত করে।", pa: "ਜਦੋਂ ਕਿ ਰਵਾਇਤੀ ਦਵਾਈ ਲੱਛਣਾਂ ਦੇ ਆਧਾਰ 'ਤੇ ਅੰਦਾਜ਼ਾ ਲਗਾਉਂਦੀ ਹੈ, ਸਾਡੀ AI 40+ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦੀ ਹੈ।" },
+    ctaButton: { en: "Experience AI Diagnosis - ₹990", hi: "AI निदान का अनुभव करें - ₹990", bn: "AI রোগ নির্ণয় অনুভব করুন - ₹৯৯০", pa: "AI ਨਿਦਾਨ ਦਾ ਅਨੁਭਵ ਕਰੋ - ₹990" },
+    ctaTitle: { en: "Experience the Future of Pain Diagnosis", hi: "दर्द निदान के भविष्य का अनुभव करें", bn: "ব্যথা নির্ণয়ের ভবিষ্যৎ অনুভব করুন", pa: "ਦਰਦ ਨਿਦਾਨ ਦੇ ਭਵਿੱਖ ਦਾ ਅਨੁਭਵ ਕਰੋ" },
+    ctaDesc: { en: "Stop guessing. Get AI-powered precision diagnosis that reveals exactly why you're in pain and how to fix it.", hi: "अनुमान लगाना बंद करें। AI-संचालित सटीक निदान प्राप्त करें।", bn: "অনুমান করা বন্ধ করুন। AI-চালিত সুনির্দিষ্ট নির্ণয় পান যা ঠিক কারণ প্রকাশ করে।", pa: "ਅੰਦਾਜ਼ਾ ਲਗਾਉਣਾ ਬੰਦ ਕਰੋ। AI-ਸੰਚਾਲਿਤ ਸਟੀਕ ਨਿਦਾਨ ਪ੍ਰਾਪਤ ਕਰੋ।" }
+  },
+
+  // ========== EXPERTISE PAGE ==========
+  expertise: {
+    joinIndiaLeaders: { en: "Join India's Leaders in Choosing OPTM", hi: "OPTM चुनने में भारत के नेताओं के साथ शामिल हों", bn: "OPTM বেছে নেওয়ায় ভারতের নেতাদের সাথে যোগ দিন", pa: "OPTM ਚੁਣਨ ਵਿੱਚ ਭਾਰਤ ਦੇ ਨੇਤਾਵਾਂ ਨਾਲ ਸ਼ਾਮਲ ਹੋਵੋ" },
+    yearsOfExcellence: { en: "Years of Excellence", hi: "उत्कृष्टता के वर्ष", bn: "উৎকর্ষতার বছর", pa: "ਉੱਤਮਤਾ ਦੇ ਸਾਲ" },
+    pioneerBadge: { en: "🏆 Pioneer in AI-Driven Pain Management", hi: "🏆 AI-संचालित दर्द प्रबंधन में अग्रणी", bn: "🏆 AI-চালিত ব্যথা ব্যবস্থাপনায় অগ্রদূত", pa: "🏆 AI-ਸੰਚਾਲਿਤ ਦਰਦ ਪ੍ਰਬੰਧਨ ਵਿੱਚ ਪਾਇਨੀਅਰ" },
+    meetDrGanguly: { en: "Meet Dr. Apurba Ganguly", hi: "डॉ. अपूर्ब गांगुली से मिलें", bn: "ড. অপূর্বা গাঙ্গুলির সাথে পরিচিত হন", pa: "ਡਾ. ਅਪੂਰਬਾ ਗਾਂਗੁਲੀ ਨੂੰ ਮਿਲੋ" },
+    visionaryTitle: { en: "The visionary behind India's first AI-powered, drug-free pain management system", hi: "भारत के पहले AI-संचालित, दवा-मुक्त दर्द प्रबंधन प्रणाली के पीछे का दूरदर्शी", bn: "ভারতের প্রথম AI-চালিত, ওষুধমুক্ত ব্যথা ব্যবস্থাপনা সিস্টেমের পেছনের দূরদর্শী", pa: "ਭਾਰਤ ਦੀ ਪਹਿਲੀ AI-ਸੰਚਾਲਿਤ, ਦਵਾਈ-ਮੁਕਤ ਦਰਦ ਪ੍ਰਬੰਧਨ ਪ੍ਰਣਾਲੀ ਦੇ ਪਿੱਛੇ ਦੇ ਦੂਰਦਰਸ਼ੀ" },
+    leadingExpertTitle: { en: "India's Leading Pain Management Expert", hi: "भारत के अग्रणी दर्द प्रबंधन विशेषज्ञ", bn: "ভারতের শীর্ষস্থানীয় ব্যথা ব্যবস্থাপনা বিশেষজ্ঞ", pa: "ਭਾਰਤ ਦੇ ਪ੍ਰਮੁੱਖ ਦਰਦ ਪ੍ਰਬੰਧਨ ਮਾਹਰ" },
+    experienceRevolutionary: { en: "Experience Revolutionary Pain Relief", hi: "क्रांतिकारी दर्द राहत का अनुभव करें", bn: "বিপ্লবী ব্যথা উপশম অনুভব করুন", pa: "ਕ੍ਰਾਂਤੀਕਾਰੀ ਦਰਦ ਰਾਹਤ ਦਾ ਅਨੁਭਵ ਕਰੋ" },
+    revolutionaryDesc: { en: "Join over 100,000 patients who have found lasting relief through Dr. Ganguly's AI-driven, drug-free protocols — without surgery, steroids, or addictive painkillers.", hi: "100,000 से अधिक रोगियों में शामिल हों जिन्होंने डॉ. गांगुली के AI-संचालित, दवा-मुक्त प्रोटोकॉल के माध्यम से स्थायी राहत पाई है।", bn: "১,০০,০০০ এরও বেশি রোগীদের সাথে যোগ দিন যারা ডা. গাঙ্গুলির AI-চালিত, ওষুধমুক্ত প্রোটোকলের মাধ্যমে স্থায়ী উপশম পেয়েছেন।", pa: "100,000 ਤੋਂ ਵੱਧ ਮਰੀਜ਼ਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਵੋ ਜਿਨ੍ਹਾਂ ਨੇ ਡਾ. ਗਾਂਗੁਲੀ ਦੇ AI-ਸੰਚਾਲਿਤ, ਦਵਾਈ-ਮੁਕਤ ਪ੍ਰੋਟੋਕੋਲ ਰਾਹੀਂ ਸਥਾਈ ਰਾਹਤ ਲੱਭੀ ਹੈ।" }
+  },
+
+  // ========== PAGE CONTENT ==========
+  pageContent: {
+    specializedTreatmentsDelhi: { en: "Specialized Treatments in Delhi", hi: "दिल्ली में विशेष उपचार", bn: "দিল্লিতে বিশেষায়িত চিকিৎসা", pa: "ਦਿੱਲੀ ਵਿੱਚ ਵਿਸ਼ੇਸ਼ ਇਲਾਜ" },
+    specializedSubtitleDelhi: { en: "Comprehensive non-surgical pain management solutions available at our South Extension clinic.", hi: "हमारे साउथ एक्सटेंशन क्लिनिक में व्यापक गैर-सर्जिकल दर्द प्रबंधन समाधान उपलब्ध हैं।", bn: "আমাদের সাউথ এক্সটেনশন ক্লিনিকে ব্যাপক অ-অস্ত্রোপচার ব্যথা ব্যবস্থাপনা সমাধান পাওয়া যাচ্ছে।", pa: "ਸਾਡੇ ਸਾਊਥ ਐਕਸਟੈਂਸ਼ਨ ਕਲੀਨਿਕ ਵਿੱਚ ਵਿਆਪਕ ਗੈਰ-ਸਰਜੀਕਲ ਦਰਦ ਪ੍ਰਬੰਧਨ ਹੱਲ ਉਪਲਬਧ ਹਨ।" },
+    specializedTreatmentsKolkata: { en: "Specialized Treatments in Kolkata", hi: "कोलकाता में विशेष उपचार", bn: "কলকাতায় বিশেষায়িত চিকিৎসা", pa: "ਕੋਲਕਾਤਾ ਵਿੱਚ ਵਿਸ਼ੇਸ਼ ਇਲਾਜ" },
+    specializedSubtitleKolkata: { en: "Expert pain care and rehabilitation services at our Gariahat clinic.", hi: "हमारे गरियाहाट क्लिनिक में विशेषज्ञ दर्द देखभाल और पुनर्वास सेवाएं।", bn: "আমাদের গড়িয়াহাট ক্লিনিকে বিশেষজ্ঞ ব্যথা যত্ন এবং পুনর্বাসন সেবা।", pa: "ਸਾਡੇ ਗੜੀਆਹਾਟ ਕਲੀਨਿਕ ਵਿੱਚ ਮਾਹਰ ਦਰਦ ਦੇਖਭਾਲ ਅਤੇ ਮੁੜ ਵਸੇਬਾ ਸੇਵਾਵਾਂ।" },
+    learnMore: { en: "Learn More", hi: "और जानें", bn: "আরও জানুন", pa: "ਹੋਰ ਜਾਣੋ" }
+  }
+};
