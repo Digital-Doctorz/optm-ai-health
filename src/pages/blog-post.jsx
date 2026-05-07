@@ -1,13 +1,151 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { BlogPost } from '@/entities/BlogPost';
-import { Calendar, User, ArrowLeft, Clock } from 'lucide-react';
+import { Calendar, User, ArrowLeft, Clock, CheckCircle2, Download, Phone, CalendarDays, BookOpen, ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
+import { Input } from '@/components/ui/input';
 import { format } from 'date-fns';
 import { useLocation } from 'react-router-dom';
 import ReactMarkdown from 'react-markdown';
 import { generateBlogPostSchema, generateFAQSchema, generateBreadcrumbSchema } from '@/components/blog/BlogPostSEO';
+
+// Table of Contents Component
+const TableOfContents = ({ content }) => {
+  const [headings, setHeadings] = useState([]);
+
+  useEffect(() => {
+    if (!content) return;
+    // Simple regex to extract ## and ### headings
+    const lines = content.split('\n');
+    const extractedHeadings = lines
+      .filter(line => line.startsWith('## '))
+      .map(line => ({
+        id: line.replace('## ', '').toLowerCase().replace(/\s+/g, '-'),
+        text: line.replace('## ', ''),
+        level: 2
+      }));
+    setHeadings(extractedHeadings);
+  }, [content]);
+
+  if (headings.length === 0) return null;
+
+  return (
+    <nav className="bg-green-50/50 rounded-xl p-6 border border-green-100 shadow-sm">
+      <h4 className="text-sm font-bold text-green-800 uppercase tracking-wider mb-4 flex items-center">
+        <BookOpen className="w-4 h-4 mr-2" /> Table of Contents
+      </h4>
+      <ul className="space-y-3">
+        {headings.map((heading, index) => (
+          <li key={index}>
+            <a 
+              href={`#${heading.id}`}
+              className="text-gray-600 hover:text-green-700 text-sm transition-colors flex items-start group"
+            >
+              <span className="text-green-300 mr-2 group-hover:text-green-500 font-mono">{index + 1}.</span>
+              <span className="leading-tight">{heading.text}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <div className="mt-6 pt-4 border-t border-green-100">
+        <a 
+          href="/blog" 
+          className="text-xs font-semibold text-green-700 hover:text-green-900 flex items-center"
+        >
+          <ArrowLeft className="w-3 h-3 mr-1" /> BACK TO BLOG
+        </a>
+      </div>
+    </nav>
+  );
+};
+
+// Download Guide Form Component
+const DownloadGuideForm = () => {
+  return (
+    <div className="bg-gradient-to-br from-green-600 to-green-800 rounded-2xl p-8 md:p-12 text-white shadow-xl relative overflow-hidden">
+      <div className="absolute top-0 right-0 -mt-8 -mr-8 w-48 h-48 bg-white/10 rounded-full blur-3xl"></div>
+      <div className="relative z-10 text-center">
+        <div className="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6 backdrop-blur-sm">
+          <Download className="w-8 h-8 text-white" />
+        </div>
+        <h3 className="text-2xl md:text-3xl font-bold mb-3">Download Complete Guide (FREE)</h3>
+        <p className="text-green-100 mb-8 max-w-lg mx-auto">
+          Get the exact 42-day protocol we use to help patients avoid surgery. We'll send it directly to your email.
+        </p>
+        <form className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-2xl mx-auto">
+          <Input placeholder="Full Name" className="bg-white/10 border-white/20 text-white placeholder:text-green-200 focus:bg-white/20" />
+          <Input placeholder="Email Address" className="bg-white/10 border-white/20 text-white placeholder:text-green-200 focus:bg-white/20" />
+          <Input placeholder="Phone Number" className="bg-white/10 border-white/20 text-white placeholder:text-green-200 focus:bg-white/20" />
+          <Input placeholder="City/Pin Code" className="bg-white/10 border-white/20 text-white placeholder:text-green-200 focus:bg-white/20" />
+          <Button className="md:col-span-2 bg-white text-green-700 hover:bg-green-50 font-bold py-6 text-lg">
+            Download Complete Guide (FREE)
+          </Button>
+        </form>
+        <p className="text-xs text-green-200/60 mt-4 italic">
+          We respect your privacy. No spam, just medical insights.
+        </p>
+      </div>
+    </div>
+  );
+};
+
+// Next Steps CTA Component
+const NextStepsCTA = () => {
+  return (
+    <div className="bg-slate-900 rounded-3xl p-8 md:p-12 text-white overflow-hidden relative">
+      <div className="absolute top-0 right-0 w-64 h-64 bg-green-500/10 rounded-full blur-[100px]"></div>
+      <div className="text-center mb-10">
+        <h3 className="text-2xl md:text-4xl font-extrabold mb-4">Your Next Step (If You're Serious)</h3>
+        <p className="text-slate-400 text-lg">Stop waiting for the pain to get worse. Start your recovery journey today.</p>
+      </div>
+      
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {/* Call Action */}
+        <div className="bg-slate-800/50 border border-slate-700 rounded-2xl p-6 hover:border-green-500/50 transition-all group">
+          <div className="w-12 h-12 bg-green-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+            <Phone className="w-6 h-6 text-green-500" />
+          </div>
+          <h4 className="text-xl font-bold mb-2">Call Action</h4>
+          <p className="text-slate-400 text-sm mb-6">Speak with our medical counselors to find the right clinic for you.</p>
+          <Button className="w-full bg-green-600 hover:bg-green-700 font-bold uppercase tracking-wide py-5">
+            +91 9876543210
+          </Button>
+        </div>
+
+        {/* Book Assessment */}
+        <div className="bg-slate-800/50 border border-slate-700 rounded-2xl p-6 hover:border-blue-500/50 transition-all group">
+          <div className="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+            <CalendarDays className="w-6 h-6 text-blue-500" />
+          </div>
+          <h4 className="text-xl font-bold mb-2">Book Assessment</h4>
+          <p className="text-slate-400 text-sm mb-6">Schedule your ₹990 AI-powered diagnostic assessment today.</p>
+          <Button className="w-full bg-blue-600 hover:bg-blue-700 font-bold uppercase tracking-wide py-5">
+            Book Assessment
+          </Button>
+        </div>
+
+        {/* Get Free Guide */}
+        <div className="bg-slate-800/50 border border-slate-700 rounded-2xl p-6 hover:border-purple-500/50 transition-all group">
+          <div className="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+            <Download className="w-6 h-6 text-purple-500" />
+          </div>
+          <h4 className="text-xl font-bold mb-2">Get Free Guide</h4>
+          <p className="text-slate-400 text-sm mb-6">Download our comprehensive guide to non-surgical recovery.</p>
+          <Button className="w-full bg-purple-600 hover:bg-purple-700 font-bold uppercase tracking-wide py-5">
+            Download PDF
+          </Button>
+        </div>
+      </div>
+
+      <div className="mt-12 text-center pt-8 border-t border-slate-800">
+        <p className="text-slate-500 text-sm italic">
+          Join 100,000+ patients who took their life back from chronic pain.
+        </p>
+      </div>
+    </div>
+  );
+};
 
 export default function BlogPostPage() {
   const [post, setPost] = useState(null);
@@ -30,50 +168,19 @@ export default function BlogPostPage() {
         setPost(fetchedPost);
         
         if (fetchedPost) {
-          // Calculate read time
           const wordCount = fetchedPost.content ? fetchedPost.content.split(/\s+/).length : 0;
           const minutes = Math.max(1, Math.ceil(wordCount / 200));
           setReadTime(`${minutes} min read`);
           
-          // Update page title
-          document.title = `${fetchedPost.title} | OPTM Healthcare - Avoid Surgery with Natural Healing`;
+          document.title = `${fetchedPost.title} | OPTM Healthcare`;
           
-          // Update meta description
-          const metaDescription = document.querySelector('meta[name="description"]');
-          if (metaDescription && fetchedPost.excerpt) {
-            metaDescription.setAttribute("content", fetchedPost.excerpt);
-          }
-
-          // Update OG tags
-          const ogTitle = document.querySelector('meta[property="og:title"]');
-          if (ogTitle) ogTitle.setAttribute("content", fetchedPost.title);
-          
-          const ogDesc = document.querySelector('meta[property="og:description"]');
-          if (ogDesc && fetchedPost.excerpt) ogDesc.setAttribute("content", fetchedPost.excerpt);
-          
-          const ogUrl = document.querySelector('meta[property="og:url"]');
-          if (ogUrl) ogUrl.setAttribute("content", `https://optmhealthcare.com/blog-post?slug=${slug}`);
-
-          // Canonical URL
-          const canonical = document.querySelector('link[rel="canonical"]');
-          if (canonical) canonical.setAttribute("href", `https://optmhealthcare.com/blog-post?slug=${slug}`);
-
-          // JSON-LD: BlogPosting schema
           const blogPostSchema = generateBlogPostSchema(fetchedPost);
           updateOrCreateScript('blog-post-schema', blogPostSchema);
 
-          // JSON-LD: FAQ schema
           if (fetchedPost.faqs && fetchedPost.faqs.length > 0) {
             const faqSchema = generateFAQSchema(fetchedPost.faqs);
             updateOrCreateScript('faq-schema', faqSchema);
           }
-
-          // JSON-LD: BreadcrumbList schema
-          const breadcrumbSchema = generateBreadcrumbSchema(fetchedPost.title);
-          updateOrCreateScript('breadcrumb-schema', breadcrumbSchema);
-
-          // Update SEO snapshot for crawlers
-          updateSeoSnapshot(fetchedPost);
         }
       } catch (error) {
         console.error("[BlogPostPage] Error:", error);
@@ -91,240 +198,202 @@ export default function BlogPostPage() {
       script = document.createElement('script');
       script.id = id;
       script.type = 'application/ld+json';
-      script.setAttribute('data-seo-source', 'builder');
       document.head.appendChild(script);
     }
     script.textContent = JSON.stringify(data);
   };
 
-  const updateSeoSnapshot = (post) => {
-    const snapshot = document.querySelector('#seo-snapshot');
-    if (snapshot) {
-      snapshot.innerHTML = `
-        <h1>${post.title}</h1>
-        <p>${post.excerpt || ''}</p>
-        <nav aria-label="Pages">
-          <h2>Pages</h2>
-          <ul>
-            <li><a href="/">Home</a></li>
-            <li><a href="/blog">Blog</a></li>
-            <li><a href="/blog-post?slug=${post.slug}">${post.title}</a></li>
-          </ul>
-        </nav>
-        <section aria-label="Data">
-          <h2>Data types</h2>
-          <ul>
-            <li>Appointment</li>
-            <li>BlogPost</li>
-          </ul>
-        </section>
-      `;
-    }
-  };
-
-  if (loading) {
-    return (
-      <div className="min-h-screen flex items-center justify-center">
-        <div className="w-8 h-8 border-4 border-green-600 border-t-transparent rounded-full animate-spin"></div>
-        <p className="ml-4 text-gray-600">Loading post...</p>
-      </div>
-    );
-  }
-
-  if (!post) {
-    return (
-      <div className="min-h-screen flex items-center justify-center">
-        <div className="text-center">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Post Not Found</h2>
-          <Button onClick={() => window.location.href = '/blog'}>Back to Blog</Button>
-        </div>
-      </div>
-    );
-  }
+  if (loading) return <div className="min-h-screen flex items-center justify-center"><div className="w-8 h-8 border-4 border-green-600 border-t-transparent rounded-full animate-spin"></div></div>;
+  if (!post) return <div className="min-h-screen flex items-center justify-center"><div className="text-center"><h2 className="text-2xl font-bold mb-4">Post Not Found</h2><Button onClick={() => window.location.href = '/blog'}>Back to Blog</Button></div></div>;
 
   return (
-    <div className="min-h-screen bg-white">
-      {/* Back Button Header */}
-      <div className="bg-white border-b border-gray-100">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-          <button 
-            onClick={() => window.location.href = '/blog'}
-            className="inline-flex items-center text-gray-600 hover:text-gray-900 transition-colors"
-          >
-            <ArrowLeft className="w-4 h-4 mr-2" />
-            Back to Blog
-          </button>
-        </div>
-      </div>
-
-      <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-        >
-          {/* Category Badge */}
-          <div className="mb-6">
-            <Badge variant="outline" className="text-green-700 border-green-300 font-medium">
-              {post.category}
-            </Badge>
-          </div>
-
-          {/* Title */}
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-6 leading-tight">
-            {post.title}
-          </h1>
-
-          {/* Excerpt */}
-          {post.excerpt && (
-            <p className="text-lg md:text-xl text-gray-600 leading-relaxed mb-6 md:mb-8">
-              {post.excerpt}
-            </p>
-          )}
-
-          {/* Meta Info */}
-          <div className="flex flex-wrap items-center gap-4 md:gap-6 text-sm text-gray-500 mb-8 md:mb-10">
-            <div className="flex items-center">
-              <User className="w-4 h-4 mr-2 text-gray-400" />
-              <span>{post.author}</span>
-            </div>
-            <div className="flex items-center">
-              <Calendar className="w-4 h-4 mr-2 text-gray-400" />
-              <span>{format(new Date(post.publicationDate), 'MMMM dd, yyyy')}</span>
-            </div>
-            {readTime && (
-              <div className="flex items-center">
-                <Clock className="w-4 h-4 mr-2 text-gray-400" />
-                <span>{readTime}</span>
+    <div className="min-h-screen bg-slate-50/30">
+      {/* Article Container */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          
+          {/* Left Column: Sidebar (Sticky) */}
+          <aside className="hidden lg:block lg:col-span-3">
+            <div className="sticky top-28 space-y-8">
+              <TableOfContents content={post.content} />
+              
+              {/* Sidebar Mini CTA */}
+              <div className="bg-white rounded-xl p-6 border border-slate-100 shadow-sm">
+                <h5 className="font-bold text-gray-900 mb-3">Need Help?</h5>
+                <p className="text-gray-500 text-sm mb-4">Get a free consultation with our medical team.</p>
+                <Button className="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-5">
+                  Chat Now
+                </Button>
               </div>
-            )}
-          </div>
-
-          {/* Featured Image */}
-          {post.featuredImage && (
-            <div className="mb-8 md:mb-12 rounded-xl md:rounded-2xl overflow-hidden shadow-lg">
-              <img 
-                src={post.featuredImage} 
-                alt={post.title}
-                className="w-full h-auto object-cover"
-              />
             </div>
-          )}
+          </aside>
 
-          {/* Author Box */}
-          <div className="bg-green-50 rounded-xl md:rounded-2xl p-6 md:p-8 mb-8 md:mb-12 flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-6">
-            {/* Author Photo */}
-            <div className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-gray-200 flex-shrink-0 overflow-hidden">
-              {post.authorImage ? (
-                <img 
-                  src={post.authorImage} 
-                  alt={post.authorName || post.author}
-                  className="w-full h-full object-cover"
-                />
-              ) : (
-                <div className="w-full h-full flex items-center justify-center bg-green-100">
-                  <User className="w-8 h-8 md:w-10 md:h-10 text-green-600" />
+          {/* Right Column: Content */}
+          <main className="lg:col-span-9 max-w-4xl mx-auto lg:mx-0">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5 }}
+            >
+              {/* Featured Image - Hero Style */}
+              {post.featuredImage && (
+                <div className="mb-10 rounded-3xl overflow-hidden shadow-2xl shadow-green-900/10 ring-1 ring-slate-200">
+                  <img 
+                    src={post.featuredImage} 
+                    alt={post.title}
+                    className="w-full h-[400px] object-cover"
+                  />
                 </div>
               )}
-            </div>
 
-            {/* Author Info */}
-            <div className="flex-grow">
-              <h3 className="font-bold text-gray-900 text-base md:text-lg">
-                {post.authorName || 'Dr. Apurba Ganguly, PhD Biochemistry'}
-              </h3>
-              <p className="text-gray-600 text-sm md:text-base mb-2">
-                {post.authorTitle || 'Chief Scientist & Founder, OPTM Healthcare'}
+              {/* Category & Breadcrumbs */}
+              <div className="flex items-center gap-3 mb-6">
+                <Badge className="bg-green-600 hover:bg-green-700 text-white px-3 py-1 text-xs font-bold uppercase tracking-wider">
+                  {post.category || 'Pain Management'}
+                </Badge>
+                <div className="h-4 w-[1px] bg-slate-200"></div>
+                <span className="text-gray-400 text-xs font-medium uppercase tracking-widest">{readTime}</span>
+              </div>
+
+              {/* Title Header */}
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-black text-slate-900 mb-8 leading-[1.1]">
+                {post.title}
+              </h1>
+
+              {/* Excerpt / Subtitle */}
+              <p className="text-xl md:text-2xl text-slate-600 font-medium leading-relaxed mb-10 border-l-4 border-green-500 pl-6">
+                {post.excerpt}
               </p>
-              <div className="flex flex-wrap gap-3 md:gap-4 text-xs md:text-sm text-gray-500">
-                <span className="flex items-center">
-                  <span className="mr-1">🎓</span> {post.researchYears || '35+'} years pain research
-                </span>
-                <span className="flex items-center">
-                  <span className="mr-1">📋</span> {post.publishedStudies || '120+'} published studies
-                </span>
-                <span className="flex items-center">
-                  <span className="mr-1">👥</span> {post.patientsTreated || '100,000+'} patients treated
-                </span>
-              </div>
-            </div>
 
-            {/* Review Dates */}
-            <div className="text-xs text-gray-400 text-left md:text-right flex-shrink-0">
-              <div className="flex items-center mb-1">
-                <Calendar className="w-3 h-3 mr-1" />
-                Last reviewed: {post.lastReviewed || format(new Date(post.publicationDate), 'yyyy-MM-dd')}
-              </div>
-              <div className="flex items-center">
-                <Calendar className="w-3 h-3 mr-1" />
-                Next review: {post.nextReview || format(new Date(new Date().setMonth(new Date().getMonth() + 10)), 'yyyy-MM-dd')}
-              </div>
-            </div>
-          </div>
-
-          {/* TL;DR Section */}
-          {post.tldr && (
-            <div className="border-2 border-green-300 rounded-xl md:rounded-2xl p-6 md:p-8 mb-8 md:mb-12 bg-green-50">
-              <div className="flex items-start">
-                <div className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-green-600 flex items-center justify-center flex-shrink-0 mr-3 md:mr-4">
-                  <svg className="w-5 h-5 md:w-6 md:h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
+              {/* Author Card (Premium) */}
+              <div className="bg-white rounded-3xl p-6 md:p-8 mb-12 border border-slate-100 shadow-xl shadow-slate-200/50 flex flex-col md:flex-row items-center gap-8 relative overflow-hidden group">
+                <div className="absolute top-0 right-0 w-32 h-32 bg-green-50 rounded-full -mr-16 -mt-16 group-hover:scale-110 transition-transform duration-500"></div>
+                
+                <div className="relative w-24 h-24 md:w-32 md:h-32 rounded-full ring-4 ring-green-100 p-1 flex-shrink-0">
+                  <img 
+                    src={post.authorImage || 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&q=80'} 
+                    alt={post.author}
+                    className="w-full h-full rounded-full object-cover"
+                  />
+                  <div className="absolute bottom-1 right-1 w-8 h-8 bg-green-600 rounded-full border-4 border-white flex items-center justify-center">
+                    <CheckCircle2 className="w-4 h-4 text-white" />
+                  </div>
                 </div>
-                <div>
-                  <h3 className="font-bold text-gray-900 mb-2 text-lg md:text-xl">TL;DR</h3>
-                  <p className="text-gray-700 leading-relaxed text-sm md:text-base">{post.tldr}</p>
+
+                <div className="relative flex-grow text-center md:text-left">
+                  <h3 className="text-2xl font-extrabold text-slate-900 mb-1">{post.authorName || post.author}</h3>
+                  <p className="text-green-700 font-bold text-sm mb-4 uppercase tracking-wide">{post.authorTitle || 'Chief Medical Officer'}</p>
+                  
+                  <div className="flex flex-wrap justify-center md:justify-start gap-4 text-xs font-bold text-slate-500 uppercase tracking-widest">
+                    <span className="flex items-center gap-1"><Badge variant="secondary" className="bg-slate-100">🎓 {post.researchYears || '35+'} yrs research</Badge></span>
+                    <span className="flex items-center gap-1"><Badge variant="secondary" className="bg-slate-100">📋 {post.publishedStudies || '120+'} studies</Badge></span>
+                    <span className="flex items-center gap-1"><Badge variant="secondary" className="bg-slate-100">✅ verified expert</Badge></span>
+                  </div>
+                </div>
+
+                <div className="relative pt-6 md:pt-0 md:pl-8 md:border-l border-slate-100 text-slate-400 text-[10px] font-bold uppercase tracking-tighter w-full md:w-auto">
+                  <div className="mb-2">Last reviewed: <span className="text-slate-900">{post.lastReviewed || 'Jan 2026'}</span></div>
+                  <div>Next review: <span className="text-slate-900">{post.nextReview || 'Nov 2026'}</span></div>
                 </div>
               </div>
-            </div>
-          )}
 
-          {/* Article Content */}
-          <div className="prose prose-lg md:prose-xl max-w-none prose-green prose-img:rounded-xl">
-            {post.content ? (
-              <ReactMarkdown>{post.content}</ReactMarkdown>
-            ) : (
-              <p className="text-gray-500 italic">Content coming soon...</p>
-            )}
-          </div>
+              {/* TL;DR Box */}
+              {post.tldr && (
+                <div className="bg-green-50/50 rounded-3xl p-8 mb-16 border-2 border-green-200/50 relative">
+                  <div className="absolute -top-5 left-8 bg-green-600 text-white px-6 py-2 rounded-full font-black text-sm uppercase tracking-widest shadow-lg shadow-green-600/30">
+                    TL;DR Summary
+                  </div>
+                  <div className="space-y-4 mt-2">
+                    {Array.isArray(post.tldr) ? post.tldr.map((item, i) => (
+                      <div key={i} className="flex items-start gap-4">
+                        <CheckCircle2 className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
+                        <p className="text-slate-700 font-medium text-lg">{item}</p>
+                      </div>
+                    )) : (
+                      <p className="text-slate-700 font-medium text-lg">{post.tldr}</p>
+                    )}
+                  </div>
+                </div>
+              )}
 
-          {/* FAQ Section */}
-          {post.faqs && post.faqs.length > 0 && (
-            <div className="mt-12 md:mt-16 p-6 md:p-10 bg-gray-50 rounded-xl md:rounded-2xl">
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6 md:mb-8">Frequently Asked Questions</h2>
-              <div className="space-y-4">
-                {post.faqs.map((faq, index) => (
-                  <details key={index} className="bg-white rounded-lg p-4 md:p-6 shadow-sm">
-                    <summary className="font-semibold text-lg md:text-xl text-gray-900 cursor-pointer hover:text-green-700 transition-colors">
-                      {faq.question}
-                    </summary>
-                    <p className="mt-3 md:mt-4 text-gray-700 leading-relaxed text-sm md:text-base">
-                      {faq.answer}
-                    </p>
-                  </details>
-                ))}
+              {/* Main Article Content */}
+              <div className="prose prose-slate prose-lg md:prose-xl max-w-none 
+                prose-headings:text-slate-900 prose-headings:font-black
+                prose-h2:text-3xl prose-h2:border-b prose-h2:border-slate-100 prose-h2:pb-4 prose-h2:mt-16
+                prose-p:text-slate-600 prose-p:leading-relaxed
+                prose-strong:text-slate-900 prose-strong:font-bold
+                prose-a:text-green-600 prose-a:font-bold prose-a:no-underline hover:prose-a:underline
+                prose-li:text-slate-600
+                prose-img:rounded-3xl prose-img:shadow-xl
+              ">
+                <ReactMarkdown
+                  components={{
+                    h2: ({node, ...props}) => <h2 id={props.children.toString().toLowerCase().replace(/\s+/g, '-')} {...props} />
+                  }}
+                >
+                  {post.content}
+                </ReactMarkdown>
               </div>
-            </div>
-          )}
 
-          {/* CTA Section */}
-          <div className="mt-12 md:mt-16 p-8 md:p-12 bg-green-700 rounded-xl md:rounded-2xl text-center">
-            <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
-              Avoid Surgery - Book Your Non-Surgical Assessment Today
-            </h3>
-            <p className="text-green-100 mb-6 md:mb-8 text-sm md:text-base">
-              Join 100,000+ patients who avoided surgery with OPTM Protocol
-            </p>
-            <Button 
-              size="lg" 
-              className="bg-white text-green-700 hover:bg-green-50 font-semibold px-8 py-3 text-base"
-              onClick={() => window.location.href = '/#book-appointment'}
-            >
-              Book ₹990 Assessment
-            </Button>
-          </div>
-        </motion.div>
-      </article>
+              {/* Key Takeaways Box (From Screenshot) */}
+              {post.keyTakeaways && (
+                <div className="bg-slate-900 rounded-3xl p-8 md:p-12 my-16 text-white relative overflow-hidden">
+                  <div className="absolute top-0 right-0 w-64 h-64 bg-green-500/10 rounded-full blur-[100px]"></div>
+                  <h3 className="text-2xl font-black mb-8 flex items-center">
+                    <CheckCircle2 className="w-8 h-8 text-green-500 mr-4" /> Key Takeaways
+                  </h3>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6">
+                    {post.keyTakeaways.map((item, i) => (
+                      <div key={i} className="flex items-start gap-4">
+                        <div className="w-6 h-6 bg-green-500/20 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                          <CheckCircle2 className="w-4 h-4 text-green-500" />
+                        </div>
+                        <p className="text-slate-300 font-medium">{item}</p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* Download Guide Form Section */}
+              <div className="my-20">
+                <DownloadGuideForm />
+              </div>
+
+              {/* FAQ Section */}
+              {post.faqs && post.faqs.length > 0 && (
+                <div className="my-20 p-10 bg-white rounded-3xl border border-slate-100 shadow-xl shadow-slate-200/40">
+                  <h2 className="text-3xl font-black text-slate-900 mb-10 flex items-center">
+                    <span className="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center mr-4">
+                      <BookOpen className="w-6 h-6 text-green-600" />
+                    </span>
+                    Frequently Asked Questions
+                  </h2>
+                  <div className="space-y-4">
+                    {post.faqs.map((faq, index) => (
+                      <details key={index} className="group bg-slate-50/50 rounded-2xl border border-transparent hover:border-green-200 transition-all">
+                        <summary className="p-6 font-bold text-xl text-slate-800 cursor-pointer flex items-center justify-between list-none">
+                          {faq.question}
+                          <ChevronRight className="w-5 h-5 text-slate-400 group-open:rotate-90 transition-transform" />
+                        </summary>
+                        <div className="px-6 pb-6 text-slate-600 leading-relaxed text-lg animate-in fade-in slide-in-from-top-2 duration-300">
+                          {faq.answer}
+                        </div>
+                      </details>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* Bottom CTA: Your Next Step */}
+              <div className="mt-20">
+                <NextStepsCTA />
+              </div>
+
+            </motion.div>
+          </main>
+        </div>
+      </div>
     </div>
   );
 }
