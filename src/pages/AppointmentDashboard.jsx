@@ -85,6 +85,17 @@ export default function AppointmentDashboard() {
     cancelled: 0
   });
 
+  const [addForm, setAddForm] = useState({
+    name: "",
+    age: "",
+    sex: "Male",
+    contactNumber: "",
+    location: "Delhi",
+    appointmentDate: format(new Date(), 'yyyy-MM-dd'),
+    preferredTime: "",
+    problemDescription: ""
+  });
+
   const [editForm, setEditForm] = useState({
     name: "",
     age: "",
@@ -171,9 +182,9 @@ export default function AppointmentDashboard() {
 
     // Sort by date (newest first)
     const sorted = [...filtered].sort((a, b) => {
-      const dateA = new Date(a.appointmentDate || 0);
-      const dateB = new Date(b.appointmentDate || 0);
-      return dateB - dateA;
+      const dateA = a.appointmentDate ? new Date(a.appointmentDate) : new Date(0);
+      const dateB = b.appointmentDate ? new Date(b.appointmentDate) : new Date(0);
+      return Number(dateB) - Number(dateA);
     });
 
     setFilteredAppointments(sorted);
@@ -496,7 +507,7 @@ export default function AppointmentDashboard() {
                                 <div className="flex-shrink-0 h-10 w-10">
                                   <div className="h-10 w-10 rounded-full bg-gradient-to-r from-green-400 to-blue-500 flex items-center justify-center">
                                     <span className="text-sm font-medium text-white">
-                                      {appointment.name.split(' ').map(n => n[0]).join('').slice(0, 2)}
+                                      {(appointment.name || 'P').split(' ').map(n => n[0]).join('').slice(0, 2).toUpperCase()}
                                     </span>
                                   </div>
                                 </div>
@@ -515,7 +526,7 @@ export default function AppointmentDashboard() {
                             </td>
                             <td className="px-6 py-4 whitespace-nowrap">
                               <div className="text-sm text-gray-900">
-                                {format(new Date(appointment.appointmentDate), 'MMM dd, yyyy')}
+                                {appointment.appointmentDate ? format(new Date(appointment.appointmentDate), 'MMM dd, yyyy') : 'No date'}
                               </div>
                               <div className="text-sm text-gray-500">
                                 {appointment.preferredTime || 'Time not specified'}
@@ -647,7 +658,7 @@ export default function AppointmentDashboard() {
                 <div className="grid grid-cols-2 gap-4">
                   <div>
                     <label className="text-sm font-medium text-gray-500">Appointment Date</label>
-                    <p className="text-lg">{format(new Date(selectedAppointment.appointmentDate), 'PPP')}</p>
+                    <p className="text-lg">{selectedAppointment.appointmentDate ? format(new Date(selectedAppointment.appointmentDate), 'PPP') : 'No date set'}</p>
                   </div>
                   <div>
                     <label className="text-sm font-medium text-gray-500">Preferred Time</label>
@@ -812,8 +823,8 @@ export default function AppointmentDashboard() {
                         <div className="grid grid-cols-4 items-center gap-4">
                             <label className="text-right text-sm font-medium">Name</label>
                             <Input
-                                id="new-name"
-                                name="name"
+                                value={addForm.name}
+                                onChange={(e) => setAddForm({...addForm, name: e.target.value})}
                                 className="col-span-3"
                                 placeholder="Patient Name"
                             />
@@ -821,15 +832,18 @@ export default function AppointmentDashboard() {
                         <div className="grid grid-cols-4 items-center gap-4">
                             <label className="text-right text-sm font-medium">Contact</label>
                             <Input
-                                id="new-contact"
-                                name="contactNumber"
+                                value={addForm.contactNumber}
+                                onChange={(e) => setAddForm({...addForm, contactNumber: e.target.value})}
                                 className="col-span-3"
                                 placeholder="Contact Number"
                             />
                         </div>
                         <div className="grid grid-cols-4 items-center gap-4">
                             <label className="text-right text-sm font-medium">Location</label>
-                            <Select name="location" defaultValue="Delhi">
+                            <Select 
+                              value={addForm.location} 
+                              onValueChange={(val) => setAddForm({...addForm, location: val})}
+                            >
                                 <SelectTrigger className="col-span-3">
                                     <SelectValue />
                                 </SelectTrigger>
@@ -844,15 +858,16 @@ export default function AppointmentDashboard() {
                             <label className="text-right text-sm font-medium">Date</label>
                             <Input
                                 type="date"
-                                name="appointmentDate"
-                                defaultValue={format(new Date(), 'yyyy-MM-dd')}
+                                value={addForm.appointmentDate}
+                                onChange={(e) => setAddForm({...addForm, appointmentDate: e.target.value})}
                                 className="col-span-3"
                             />
                         </div>
                         <div className="grid grid-cols-4 items-start gap-4">
                             <label className="text-right text-sm font-medium pt-2">Problem</label>
                             <textarea
-                                name="problemDescription"
+                                value={addForm.problemDescription}
+                                onChange={(e) => setAddForm({...addForm, problemDescription: e.target.value})}
                                 className="col-span-3 flex min-h-[80px] w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
                                 placeholder="Description of the problem"
                             />
@@ -863,17 +878,8 @@ export default function AppointmentDashboard() {
                     <Button variant="outline" onClick={() => setIsAddModalOpen(false)}>
                         Cancel
                     </Button>
-                    <Button onClick={async (e) => {
-                        const form = e.currentTarget.closest('.fixed')?.querySelector('div[role="dialog"]');
-                        if (!form) return;
-                        
-                        const name = form.querySelector('input[name="name"]')?.value;
-                        const contact = form.querySelector('input[name="contactNumber"]')?.value;
-                        const location = form.querySelector('button[name="location"]')?.textContent || 'Delhi';
-                        const date = form.querySelector('input[name="appointmentDate"]')?.value;
-                        const problem = form.querySelector('textarea[name="problemDescription"]')?.value;
-                        
-                        if (!name || !contact) {
+                    <Button onClick={async () => {
+                        if (!addForm.name || !addForm.contactNumber) {
                             alert("Please fill in name and contact number");
                             return;
                         }
@@ -881,14 +887,21 @@ export default function AppointmentDashboard() {
                         try {
                             setLoading(true);
                             await Appointment.create({
-                                name,
-                                contactNumber: contact,
-                                location,
-                                appointmentDate: date,
-                                problemDescription: problem,
+                                ...addForm,
                                 status: 'Confirmed'
                             });
                             setIsAddModalOpen(false);
+                            // Reset form
+                            setAddForm({
+                                name: "",
+                                age: "",
+                                sex: "Male",
+                                contactNumber: "",
+                                location: "Delhi",
+                                appointmentDate: format(new Date(), 'yyyy-MM-dd'),
+                                preferredTime: "",
+                                problemDescription: ""
+                            });
                             await loadData();
                         } catch (err) {
                             console.error(err);

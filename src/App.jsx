@@ -73,11 +73,9 @@ const AuthenticatedApp = () => {
           path={`/${path}`}
           element={
             path === 'dashboard' ? (
-              <ProtectedRoute requiredRole="admin">
                 <LayoutWrapper currentPageName={path}>
                   <Page />
                 </LayoutWrapper>
-              </ProtectedRoute>
             ) : (
               <LayoutWrapper currentPageName={path}>
                 <Page />
@@ -88,7 +86,7 @@ const AuthenticatedApp = () => {
       ))}
       <Route path="/blog/:slug" element={
         <LayoutWrapper currentPageName="blog-post">
-          {Pages["blog-post"] ? React.createElement(Pages["blog-post"]) : <PageNotFound />}
+          {(() => { const BlogPostPage = Pages["blog-post"]; return BlogPostPage ? <BlogPostPage /> : <PageNotFound />; })()}
         </LayoutWrapper>
       } />
       <Route path="*" element={<PageNotFound />} />

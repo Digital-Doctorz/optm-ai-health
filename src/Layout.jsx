@@ -444,7 +444,6 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <li><Link to="/PatientStories" className="hover:text-white transition-colors">{t('nav.successStories')}</Link></li>
                   <li><Link to="/blog" className="hover:text-white transition-colors">{t('nav.blog')}</Link></li>
                   <li><Link to="/Expertise" className="hover:text-white transition-colors">{t('nav.ourExpertise')}</Link></li>
-                  <li><Link to="/dashboard" className="hover:text-white transition-colors text-green-400 font-semibold">Appointment Dashboard</Link></li>
                   <li><Link to="/LlmsTxt" className="hover:text-white transition-colors text-gray-500 text-xs">AI Crawler Reference</Link></li>
                 </ul>
               </div>
