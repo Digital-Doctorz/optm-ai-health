@@ -12,11 +12,12 @@ import {
   AlertCircle,
   RefreshCw,
   CalendarCheck,
-  Shield, // Added Shield icon
-  LogIn // Added LogIn icon
+  Shield,
+  LogIn
 } from "lucide-react";
 import { base44 } from '@/api/base44Client';
 import { Appointment } from "@/entities/Appointment";
+import { useAuth } from "@/lib/AuthContext";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
@@ -64,10 +65,10 @@ const LoadingSpinner = () => (
 );
 
 export default function AppointmentDashboard() {
+  const { user } = useAuth();
   const [appointments, setAppointments] = useState([]);
   const [filteredAppointments, setFilteredAppointments] = useState([]);
   const [loading, setLoading] = useState(true); // Manages loading state for data fetching
-  const [authStatus, setAuthStatus] = useState('loading'); // Manages authentication status: loading, authorized, unauthorized
   const [searchTerm, setSearchTerm] = useState("");
   const [statusFilter, setStatusFilter] = useState("All");
   const [locationFilter, setLocationFilter] = useState("All");
@@ -75,7 +76,6 @@ export default function AppointmentDashboard() {
   const [selectedAppointment, setSelectedAppointment] = useState(null);
   const [isViewModalOpen, setIsViewModalOpen] = useState(false);
   const [isEditModalOpen, setIsEditModalOpen] = useState(false); // State for a potential future edit modal
-  const [currentUser, setCurrentUser] = useState(null);
   const [stats, setStats] = useState({
     total: 0,
     pending: 0,
@@ -98,39 +98,21 @@ export default function AppointmentDashboard() {
   const loadData = async () => {
     try {
       setLoading(true);
-      let user = null;
-      try {
-        user = await base44.auth.me();
-      } catch (authError) {
-        setAuthStatus('unauthorized');
-        setLoading(false);
-        return;
-      }
-      if (user && user.role === 'admin') {
-        setCurrentUser(user);
-        setAuthStatus('authorized');
+      const appointmentData = await Appointment.list('-created_date');
+      setAppointments(appointmentData);
 
-        const appointmentData = await Appointment.list('-created_date');
-        setAppointments(appointmentData);
-        // Apply initial filtering after loading data
-        // This will be handled by the useEffect watching `appointments` and filters
-
-        const statsData = {
-          total: appointmentData.length,
-          pending: appointmentData.filter(apt => apt.status === 'Pending').length,
-          confirmed: appointmentData.filter(apt => apt.status === 'Confirmed').length,
-          completed: appointmentData.filter(apt => apt.status === 'Completed').length,
-          cancelled: appointmentData.filter(apt => apt.status === 'Cancelled').length,
-        };
-        setStats(statsData);
-      } else {
-        setAuthStatus('unauthorized');
-      }
+      const statsData = {
+        total: appointmentData.length,
+        pending: appointmentData.filter(apt => apt.status === 'Pending').length,
+        confirmed: appointmentData.filter(apt => apt.status === 'Confirmed').length,
+        completed: appointmentData.filter(apt => apt.status === 'Completed').length,
+        cancelled: appointmentData.filter(apt => apt.status === 'Cancelled').length,
+      };
+      setStats(statsData);
     } catch (error) {
-      console.error('Authentication or data loading error:', error);
-      setAuthStatus('unauthorized'); // Set unauthorized on error
+      console.error('Data loading error:', error);
     } finally {
-      setLoading(false); // End data loading spinner
+      setLoading(false);
     }
   };
 
@@ -273,13 +255,9 @@ export default function AppointmentDashboard() {
     window.URL.revokeObjectURL(url);
   };
 
-  // Conditional rendering based on authentication status
-  if (authStatus === 'loading') {
+  // Since we use ProtectedRoute in App.jsx, we know the user is an admin here
+  if (loading && appointments.length === 0) {
     return <LoadingSpinner />;
-  }
-
-  if (authStatus === 'unauthorized') {
-    return <AuthorizationScreen />;
   }
   
   return (
@@ -295,7 +273,7 @@ export default function AppointmentDashboard() {
             <div>
               <h1 className="text-3xl font-bold text-gray-900 mb-2">Appointment Management</h1>
               <p className="text-gray-600">
-                Welcome back, {currentUser?.full_name || 'Admin'}. Manage and track patient appointments.
+                Welcome back, {user?.full_name || 'Admin'}. Manage and track patient appointments.
               </p>
             </div>
             <div className="mt-4 sm:mt-0 flex gap-3">
