@@ -1,3 +1,4 @@
+import React from 'react';
 import { Toaster } from "@/components/ui/toaster"
 import { QueryClientProvider } from '@tanstack/react-query'
 import { queryClientInstance } from '@/lib/query-client'
@@ -59,7 +60,11 @@ const AuthenticatedApp = () => {
           }
         />
       ))}
-      <Route path="/blog-post" element={<Navigate to="/blog" replace />} />
+      <Route path="/blog/:slug" element={
+        <LayoutWrapper currentPageName="blog-post">
+          {Pages["blog-post"] ? React.createElement(Pages["blog-post"]) : <PageNotFound />}
+        </LayoutWrapper>
+      } />
       <Route path="*" element={<PageNotFound />} />
     </Routes>
   );
@@ -71,7 +76,7 @@ function App() {
   return (
     <AuthProvider>
       <QueryClientProvider client={queryClientInstance}>
-        <Router>
+        <Router future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
           <NavigationTracker />
           <AuthenticatedApp />
         </Router>

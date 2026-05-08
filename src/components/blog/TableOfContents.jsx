@@ -1,13 +1,23 @@
 import React, { useState, useEffect } from 'react';
 import { List, ChevronRight } from 'lucide-react';
+import { motion } from 'framer-motion';
 
 /**
  * Sticky Table of Contents Component
- * Auto-generates from H2 headings
+ * Premium design with scroll spy and smooth transitions
  */
-export default function TableOfContents({ headings = [] }) {
+export default function TableOfContents({ 
+  headings = [
+    { id: 'overview', title: 'Scientific Overview' },
+    { id: 'research', title: 'The Research Journey' },
+    { id: 'science', title: 'Why OPTM Works' },
+    { id: 'proof', title: 'Clinical Proof' },
+    { id: 'comparison', title: 'Why We Are Better' },
+    { id: 'locations', title: 'Our Clinics' },
+    { id: 'faq', title: 'Common Questions' },
+  ] 
+}) {
   const [activeId, setActiveId] = useState('');
-  const [isVisible, setIsVisible] = useState(true);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -18,7 +28,10 @@ export default function TableOfContents({ headings = [] }) {
           }
         });
       },
-      { rootMargin: '-20% 0px -80% 0px' }
+      { 
+        rootMargin: '-20% 0px -70% 0px',
+        threshold: 0.1
+      }
     );
 
     headings.forEach(({ id }) => {
@@ -32,7 +45,7 @@ export default function TableOfContents({ headings = [] }) {
   const scrollToSection = (id) => {
     const element = document.getElementById(id);
     if (element) {
-      const offset = 100;
+      const offset = 140;
       const elementPosition = element.getBoundingClientRect().top;
       const offsetPosition = elementPosition + window.pageYOffset - offset;
       
@@ -46,31 +59,63 @@ export default function TableOfContents({ headings = [] }) {
   if (headings.length === 0) return null;
 
   return (
-    <div className="hidden lg:block">
-      <div className="sticky top-24 bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
-        <div className="flex items-center mb-4">
-          <List className="w-5 h-5 text-green-600 mr-2" />
-          <h3 className="font-bold text-gray-900">Table of Contents</h3>
+    <div className="bg-white border border-slate-200 rounded-2xl p-6 shadow-[0_8px_30px_rgb(0,0,0,0.04)] backdrop-blur-sm bg-white/80">
+      <div className="flex items-center mb-6">
+        <div className="bg-green-100 p-2 rounded-lg mr-3">
+          <List className="w-5 h-5 text-green-700" />
         </div>
-        
-        <nav className="space-y-2">
-          {headings.map(({ id, title }, index) => (
+        <h3 className="font-bold text-slate-900 text-lg">In this article</h3>
+      </div>
+      
+      <nav className="space-y-1">
+        {headings.map(({ id, title }, index) => {
+          const isActive = activeId === id;
+          return (
             <button
               key={id}
               onClick={() => scrollToSection(id)}
-              className={`w-full text-left px-3 py-2 rounded-lg text-sm transition-all flex items-center group ${
-                activeId === id 
-                  ? 'bg-green-100 text-green-800 font-semibold' 
-                  : 'text-gray-600 hover:bg-gray-100 hover:text-gray-900'
+              className={`w-full text-left px-4 py-2.5 rounded-xl text-sm transition-all flex items-center group relative ${
+                isActive 
+                  ? 'text-green-700 font-bold' 
+                  : 'text-slate-500 hover:text-slate-900 hover:bg-slate-50'
               }`}
             >
-              <ChevronRight className={`w-4 h-4 mr-2 flex-shrink-0 transition-transform ${
-                activeId === id ? 'text-green-600' : 'text-gray-400 group-hover:text-gray-600'
-              }`} />
-              <span className="line-clamp-2">{title}</span>
+              {isActive && (
+                <motion.div
+                  layoutId="active-toc"
+                  className="absolute left-0 w-1 h-6 bg-green-600 rounded-full"
+                  transition={{ type: "spring", stiffness: 300, damping: 30 }}
+                />
+              )}
+              <span className={`transition-transform duration-200 ${isActive ? 'translate-x-2' : 'group-hover:translate-x-1'}`}>
+                {title}
+              </span>
+              {isActive && (
+                <ChevronRight className="w-4 h-4 ml-auto text-green-600 animate-pulse" />
+              )}
             </button>
-          ))}
-        </nav>
+          );
+        })}
+      </nav>
+
+      {/* Quick Progress Indicator */}
+      <div className="mt-8 pt-6 border-t border-slate-100">
+        <div className="flex items-center justify-between text-xs text-slate-400 mb-2">
+          <span>Read progress</span>
+          <span className="font-medium text-green-600">
+            {Math.round(((headings.findIndex(h => h.id === activeId) + 1) / headings.length) * 100) || 0}%
+          </span>
+        </div>
+        <div className="h-1 w-full bg-slate-100 rounded-full overflow-hidden">
+          <motion.div 
+            className="h-full bg-green-600"
+            initial={{ width: 0 }}
+            animate={{ 
+              width: `${((headings.findIndex(h => h.id === activeId) + 1) / headings.length) * 100}%` 
+            }}
+            transition={{ type: "spring", stiffness: 100, damping: 20 }}
+          />
+        </div>
       </div>
     </div>
   );

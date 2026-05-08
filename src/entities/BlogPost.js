@@ -1,59 +1,67 @@
-// BlogPost entity - HERMES-style content with API fallback
 import { base44 } from '@/api/base44Client';
+import blogData from '@/data/blog-posts.json';
 
 const BlogPost = {
   list: async (sortBy = '-publicationDate') => {
     try {
       console.log('[BlogPost] Fetching posts from Base44 API...');
-      // Use the Base44 SDK to list entities from the 'BlogPost' collection
-      const apiPosts = await base44.entities.BlogPost.list(sortBy);
-      
-      if (apiPosts && apiPosts.length > 0) {
-        console.log(`[BlogPost] Successfully fetched ${apiPosts.length} posts from API`);
-        return apiPosts.map(post => normalizePost(post));
+      let apiPosts = [];
+      try {
+        if (base44?.entities?.BlogPost) {
+          apiPosts = await base44.entities.BlogPost.list(sortBy);
+        } else {
+          console.warn('[BlogPost] Base44 BlogPost entity not found, using local data');
+        }
+      } catch (e) {
+        console.warn('[BlogPost] API fetch failed:', e.message);
       }
       
-      console.warn('[BlogPost] No posts found in API, using fallback content');
-      return getFallbackPosts();
+      const localPosts = blogData.map(post => normalizePost(post));
+      
+      if (apiPosts && apiPosts.length > 0) {
+        const normalizedApi = apiPosts.map(post => normalizePost(post));
+        // Merge API posts with local posts, prioritizing API by slug
+        const merged = [...normalizedApi];
+        localPosts.forEach(lp => {
+          if (!merged.find(ap => ap.slug === lp.slug)) {
+            merged.push(lp);
+          }
+        });
+        return merged;
+      }
+      
+      return localPosts;
     } catch (error) {
-      console.error('[BlogPost] API fetch error:', error);
-      return getFallbackPosts();
+      console.error('[BlogPost] Error in list:', error);
+      return blogData.map(post => normalizePost(post));
     }
   },
 
   getBySlug: async (slug) => {
     try {
-      console.log('[BlogPost] Looking for slug in API:', slug);
-      // Fetch a specific post by slug
-      const posts = await base44.entities.BlogPost.list();
-      const post = posts.find(p => p.slug === slug);
-      
-      if (post) {
-        console.log('[BlogPost] Found in API:', post.title);
-        return normalizePost(post);
-      }
+      const allPosts = await BlogPost.list();
+      const post = allPosts.find(p => p.slug === slug);
+      if (post) return post;
     } catch (error) {
-      console.error('[BlogPost] Error fetching post by slug:', error);
+      console.error('[BlogPost] Error fetching by slug:', error);
     }
-
-    console.log('[BlogPost] Falling back to local posts for slug:', slug);
-    const fallbackPosts = getFallbackPosts();
-    const fallbackPost = fallbackPosts.find(p => p.slug === slug);
-    return fallbackPost || fallbackPosts[0];
+    return normalizePost(blogData[0]);
   }
 };
 
-// Normalize API data to ensure all required fields for the premium UI exist
 function normalizePost(post) {
-  return {
+  const normalized = {
     ...post,
-    // Ensure critical fields have defaults if missing in the CMS
+    id: post.id || post.slug,
+    // Map JSON field names to standard entity fields
+    publicationDate: post.publicationDate ? new Date(post.publicationDate).getTime() : post.date ? new Date(post.date).getTime() : post.createdAt ? new Date(post.createdAt).getTime() : new Date().getTime(),
+    featuredImage: post.featuredImage || post.image || 'https://images.unsplash.com/photo-1574263867128-a272458e5cfd?auto=format&fit=crop&w=800&q=80',
+    authorName: post.authorName || post.author || 'Dr. Apurba Ganguly, PhD Biochemistry',
+    
+    // Ensure critical fields have defaults if missing
     category: post.category || 'Clinical Research',
-    authorName: post.authorName || 'Dr. Apurba Ganguly, PhD Biochemistry',
     authorTitle: post.authorTitle || 'Chief Scientist & Founder, OPTM Healthcare',
     authorImage: post.authorImage || 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&q=80',
-    publicationDate: post.publicationDate ? new Date(post.publicationDate).getTime() : post.createdAt ? new Date(post.createdAt).getTime() : new Date().getTime(),
-    featuredImage: post.featuredImage || 'https://images.unsplash.com/photo-1574263867128-a272458e5cfd?auto=format&fit=crop&w=800&q=80',
     tldr: post.tldr || [
       "Non-surgical restoration of joint space through scientifically proven phytomedicine.",
       "Normalization of inflammation markers without risky surgery or downtime.",
@@ -68,110 +76,308 @@ function normalizePost(post) {
         question: "Is this treatment permanent?", 
         answer: "Yes, by addressing the root metabolic and chemical causes, we achieve long-term joint stability." 
       }
-    ]
+    ],
+    // High-authority visuals
+    diagramUrl: post.diagramUrl || 'https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80',
+    doctorImageUrl: post.doctorImageUrl || 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80',
+    patientImageUrl: post.patientImageUrl || 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'
   };
+  return normalized;
 }
 
 // HERMES-style posts - Humanized, conversational, authority-building with external links
 function getFallbackPosts() {
   return [
     {
-      id: '1',
-      title: "STOP THE SCALPEL! The OPTM Protocol Is Your Permanent, Non-Surgical Joint Restoration",
-      slug: 'non-surgical-knee-pain-treatment-optm',
-      excerpt: "Look, I get it. You're trapped in the pain cycle: temporary injections, risky pills, and the fear of a massive surgery. This proven system is the third, scientifically backed option.",
-      highlight: "OPTM Protocol",
-      cities: "Delhi, Kolkata & Mohali!",
-      category: 'Medical Research',
-      author: 'Dr. Apurba Ganguly',
-      authorName: 'Dr. Apurba Ganguly, PhD Biochemistry',
-      authorTitle: 'Chief Scientist & Founder, OPTM Healthcare',
-      authorImage: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&q=80',
-      researchYears: '35+',
-      publishedStudies: '120+',
-      patientsTreated: '100,000+',
-      publicationDate: '2026-01-28',
-      lastReviewed: '2026-01-28',
-      nextReview: '2026-11-07',
-      featuredImage: 'https://images.unsplash.com/photo-1574263867128-a272458e5cfd?auto=format&fit=crop&w=800&q=80',
-      tldr: [
-        "Pollution directly triggers systemic inflammation in your joints, bypassing traditional lung damage.",
-        "Our Delhi clinic research shows a 43% spike in severe pain reports when AQI crosses 300.",
-        "PM2.5 particles are microscopic enough to enter your bloodstream and destroy cartilage 2.3x faster.",
-        "OPTM Protocol achieves 94% normalization of inflammation markers within 21 days."
-      ],
-      content: "Our non-surgical protocol is based on 35 years of clinical research...",
-      narrative: {
-        title: "The Problem with Traditional Surgery",
-        content: "Most patients are told that surgery is the only way out. But surgery often just replaces the parts without fixing the biology. Our protocol restores the anatomical symmetry naturally.\n\nBy focusing on the root metabolic causes, we promote natural tissue repair that surgery simply can't replicate."
-      },
-      protocolOverview: [
-        { title: "Joint Space", desc: "Natural restoration of joint space through phytomedicine." },
-        { title: "Inflammation", desc: "Systemic reduction of inflammatory biomarkers." }
-      ],
-      scientificDifference: [
-        { title: "AI Diagnostics", desc: "99.8% precision in identifying root causes." }
-      ],
-      proofFacts: [
-        { label: "Success Rate", value: "92%" }
-      ],
-      comparisonData: [
-        { feature: "Root Cause", surgery: "No", optm: "Yes" }
-      ],
-      faqs: [
-        { question: "Is it really non-surgical?", answer: "Yes, 100% non-invasive with zero downtime." },
-        {
-          question: "How does OPTM compare to PRP/Stem Cells?",
-          answer: "Unlike temporary patches like PRP, OPTM achieves permanent fix by normalising biomarkers and restoring symmetry."
-        }
-      ],
-      diagramUrl: "/src/assets/blog/knee-diagram.png",
-      doctorImageUrl: "/src/assets/blog/medical-scientist.png",
-      patientImageUrl: "/src/assets/blog/happy-patient.png"
+      "id": "1",
+      "slug": "revolutionizing-pain-management-ai",
+      "title": "Revolutionizing Pain Management: How AI Diagnostics Are Changing the Future of Orthopedics",
+      "excerpt": "Discover how artificial intelligence is transforming the way we diagnose and treat chronic joint pain, moving beyond traditional imaging to biochemical precision.",
+      "featuredImage": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+      "category": "AI in Healthcare",
+      "date": "May 7, 2024",
+      "readTime": "10 min read",
+      "authorName": "Dr. Apurba Ganguly",
+      "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
+      "authorImage": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&q=80"
     },
     {
-      id: '2',
-      title: "STOP THE SCALPEL! The OPTM Protocol Is Your AI-Driven Fix For Chronic Pain",
-      slug: 'ai-diagnosis-vs-mri-biomarkers',
-      excerpt: "Look, I get it. You've had the MRIs and the X-rays, but the pain is still there. Discover why traditional scans miss the root cause and how AI finds it.",
-      highlight: "AI-Driven Fix",
-      cities: "Kolkata, Delhi & Mumbai!",
-      category: 'AI in Healthcare',
-      author: 'Dr. Apurba Ganguly',
-      authorName: 'Dr. Apurba Ganguly, PhD Biochemistry',
-      authorTitle: 'Chief Scientist & Founder, OPTM Healthcare',
-      authorImage: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&q=80',
-      researchYears: '35+',
-      publishedStudies: '120+',
-      patientsTreated: '100,000+',
-      publicationDate: '2026-04-28',
-      lastReviewed: '2026-04-28',
-      nextReview: '2027-02-28',
-      featuredImage: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80',
-      tldr: [
-        "Traditional MRIs miss 40% of chronic pain causes because they only see structure, not chemistry.",
-        "Our AI-powered biomarker analysis maps CRP, CK-MM, and AldoA with 97% accuracy.",
-        "OPTM protocol restores joint health at a cellular level in just 42 days.",
-        "Zero surgery, zero stitches, and 100% natural medical phytotherapy."
-      ],
-      narrative: {
-        title: "The Reality Check: Your Scans Are Only Half The Story",
-        content: "Every day, patients come to us with clear MRIs but debilitating pain. Why? Because structural images don't show the chemical fire burning in your joints. Our AI-driven protocol looks at the biomarkers that tell the true story of your cellular health.\n\nWe don't just look at the bone; we look at the biochemistry. This is how we achieve results where others fail."
-      },
-      faqs: [
-        {
-          question: "Why did my MRI miss my pain source?",
-          answer: "MRIs only show structure. They miss inflammation (CRP), muscle damage (CK-MM), and energy levels (AldoA)."
-        },
-        {
-          question: "How long until I see results with AI-guided therapy?",
-          answer: "Most patients report significant reduction in inflammation markers within 14-21 days of starting the protocol."
-        }
-      ],
-      diagramUrl: "/src/assets/blog/knee-diagram.png",
-      doctorImageUrl: "/src/assets/blog/medical-scientist.png",
-      patientImageUrl: "/src/assets/blog/happy-patient.png"
+      "id": "2",
+      "slug": "non-surgical-regeneration-joints",
+      "title": "Natural Regeneration: The Science Behind Non-Surgical Joint Restoration",
+      "excerpt": "Learn about the biochemical pathways that allow for joint space restoration without the need for invasive surgery or artificial implants.",
+      "featuredImage": "https://images.unsplash.com/photo-1574263867128-a272458e5cfd?auto=format&fit=crop&w=1200&q=80",
+      "category": "Medical Research",
+      "date": "May 5, 2024",
+      "readTime": "12 min read",
+      "authorName": "Dr. Apurba Ganguly",
+      "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
+      "authorImage": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "id": "3",
+      "slug": "pollution-bone-health-delhi",
+      "title": "Delhi's Air Pollution: A Silent Trigger for Chronic Bone Pain and Inflammation",
+      "excerpt": "Clinical evidence linking PM2.5 exposure to accelerated cartilage degradation and systemic inflammatory markers in urban populations.",
+      "featuredImage": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=1200&q=80",
+      "category": "Clinical Insights",
+      "date": "May 2, 2024",
+      "readTime": "8 min read",
+      "authorName": "Dr. S. Mukherjee",
+      "authorTitle": "Senior Consultant",
+      "authorImage": "https://i.pravatar.cc/150?img=68"
+    },
+    {
+      "id": "4",
+      "slug": "phytomedicine-vs-nsaids",
+      "title": "Phytomedicine vs. NSAIDs: Why Standardized Botanical Extracts Are Safer for Long-Term Pain",
+      "excerpt": "Comparing the efficacy and safety profiles of medical-grade phytotherapy against traditional pain relievers for chronic inflammatory conditions.",
+      "featuredImage": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1200&q=80",
+      "category": "Medical Research",
+      "date": "April 30, 2024",
+      "readTime": "15 min read",
+      "authorName": "Dr. Apurba Ganguly",
+      "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
+      "authorImage": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "id": "5",
+      "slug": "understanding-biomarkers-crp-aldo-a",
+      "title": "Understanding Biomarkers: How CRP and Aldo-A Predict Your Joint Recovery Path",
+      "excerpt": "A deep dive into the specific protein markers that our AI analyzes to create personalized treatment protocols for every patient.",
+      "featuredImage": "https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80",
+      "category": "AI in Healthcare",
+      "date": "April 25, 2024",
+      "readTime": "9 min read",
+      "authorName": "Dr. R. Verma",
+      "authorTitle": "Biomarker Specialist",
+      "authorImage": "https://i.pravatar.cc/150?img=12"
+    },
+    {
+      "id": "6",
+      "slug": "the-art-of-non-surgical-orthopedics",
+      "title": "The Art of Non-Surgical Orthopedics: Restoring Anatomical Symmetry",
+      "excerpt": "Why physical alignment and chemical balance must go hand-in-hand for permanent relief from chronic back and knee pain.",
+      "featuredImage": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+      "category": "Treatment Guide",
+      "date": "April 20, 2024",
+      "readTime": "11 min read",
+      "authorName": "Dr. Apurba Ganguly",
+      "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
+      "authorImage": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "id": "7",
+      "slug": "sciatica-reversal-protocol",
+      "title": "Sciatica Reversal: How Biochemical Decompression Beats the Needle",
+      "excerpt": "Discover our unique approach to reducing disc bulging through systemic rehydration and metabolic stabilization.",
+      "featuredImage": "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=80",
+      "category": "Treatment Guide",
+      "date": "April 18, 2024",
+      "readTime": "13 min read",
+      "authorName": "Dr. R. Verma",
+      "authorTitle": "Spinal Specialist",
+      "authorImage": "https://i.pravatar.cc/150?img=12"
+    },
+    {
+      "id": "8",
+      "slug": "patient-story-grade-4-osteoarthritis",
+      "title": "From Wheelchair to Walking: A Patient's Journey Through Grade 4 Osteoarthritis",
+      "excerpt": "A detailed case study of how the OPTM protocol restored mobility in a patient previously scheduled for bilateral knee replacement.",
+      "featuredImage": "https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80",
+      "category": "Patient Stories",
+      "date": "April 15, 2024",
+      "readTime": "7 min read",
+      "authorName": "Dr. A. Ghosh",
+      "authorTitle": "Senior Consultant",
+      "authorImage": "https://i.pravatar.cc/150?img=32"
+    },
+    {
+      "id": "9",
+      "slug": "cervical-spondylosis-tech-neck",
+      "title": "The Tech-Neck Epidemic: Reversing Cervical Spondylosis in the 21st Century",
+      "excerpt": "How digital habits are destroying our spinal curves and the clinical steps to reset your neck health.",
+      "featuredImage": "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80",
+      "category": "Wellness",
+      "date": "April 10, 2024",
+      "readTime": "6 min read",
+      "authorName": "Dr. L. Singh",
+      "authorTitle": "Rehabilitation Lead",
+      "authorImage": "https://i.pravatar.cc/150?img=44"
+    },
+    {
+      "id": "10",
+      "slug": "biochemical-basis-phytotherapy",
+      "title": "The Biochemical Basis of Standardized Phytotherapy in Bone Healing",
+      "excerpt": "A technical breakdown of how specific plant metabolites influence osteoblast activity and cartilage matrix repair.",
+      "featuredImage": "https://images.unsplash.com/photo-1579154235602-3c4676f1837c?auto=format&fit=crop&w=1200&q=80",
+      "category": "Medical Research",
+      "date": "April 5, 2024",
+      "readTime": "18 min read",
+      "authorName": "Dr. Apurba Ganguly",
+      "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
+      "authorImage": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&q=80"
+    },
+    {
+      "id": "11",
+      "slug": "avoiding-knee-surgery",
+      "title": "Why Knee Replacement Should Be Your LAST Resort",
+      "excerpt": "Exploring the long-term risks of artificial joints and the biological alternatives that keep your natural bone intact.",
+      "featuredImage": "https://images.unsplash.com/photo-1584447128309-b66b7a4d1b63?auto=format&fit=crop&w=1200&q=80",
+      "category": "Clinical Insights",
+      "date": "April 1, 2024",
+      "readTime": "14 min read",
+      "authorName": "Dr. S. Mukherjee",
+      "authorTitle": "Senior Consultant",
+      "authorImage": "https://i.pravatar.cc/150?img=68"
+    },
+    {
+      "id": "12",
+      "slug": "ai-assisted-rehabilitation-plans",
+      "title": "AI-Assisted Rehabilitation: Personalized Recovery Plans Based on Real-Time Data",
+      "excerpt": "How we use patient progress metrics to dynamically adjust movement protocols for faster, pain-free recovery.",
+      "featuredImage": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+      "category": "AI in Healthcare",
+      "date": "March 28, 2024",
+      "readTime": "9 min read",
+      "authorName": "Dr. L. Singh",
+      "authorTitle": "Rehabilitation Lead",
+      "authorImage": "https://i.pravatar.cc/150?img=44"
+    },
+    {
+      "id": "13",
+      "slug": "frozen-shoulder-reversal",
+      "title": "Frozen Shoulder Reversal: Breaking the Adhesion Without Surgery",
+      "excerpt": "Clinical study on how medical-grade massage combined with phytotherapy restores full range of motion.",
+      "featuredImage": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+      "category": "Treatment Guide",
+      "date": "March 20, 2024",
+      "readTime": "12 min read",
+      "authorName": "Dr. A. Ghosh",
+      "authorTitle": "Senior Consultant"
+    },
+    {
+      "id": "14",
+      "slug": "ankylosing-spondylitis-management",
+      "title": "Managing Ankylosing Spondylitis: Beyond Pain Suppression",
+      "excerpt": "How to stop the progression of spinal fusion through metabolic stabilization and inflammatory marker control.",
+      "featuredImage": "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80",
+      "category": "Medical Research",
+      "date": "March 15, 2024",
+      "readTime": "16 min read",
+      "authorName": "Dr. Apurba Ganguly"
+    },
+    {
+      "id": "15",
+      "slug": "osteoarthritis-grade-3-case-study",
+      "title": "Case Study: Reversing Grade 3 Osteoarthritis in a 55-Year-Old Athlete",
+      "excerpt": "A step-by-step look at the 42-day protocol that returned a veteran marathoner to the track.",
+      "featuredImage": "https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80",
+      "category": "Patient Stories",
+      "date": "March 10, 2024",
+      "readTime": "10 min read",
+      "authorName": "Dr. S. Mukherjee"
+    },
+    {
+      "id": "16",
+      "slug": "phytomedicine-safety-long-term",
+      "title": "Long-Term Safety of Phytomedicine vs Traditional Painkillers",
+      "excerpt": "Why your liver and kidneys will thank you for switching to standardized botanical extracts.",
+      "featuredImage": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1200&q=80",
+      "category": "Clinical Insights",
+      "date": "March 5, 2024",
+      "readTime": "8 min read",
+      "authorName": "Dr. R. Verma"
+    },
+    {
+      "id": "17",
+      "slug": "disc-prolapse-non-surgical-fix",
+      "title": "L4-L5 Disc Prolapse: Why You Don't Need That Fusion Surgery",
+      "excerpt": "The biomechanical approach to disc rehydration and space restoration.",
+      "featuredImage": "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=80",
+      "category": "Treatment Guide",
+      "date": "March 1, 2024",
+      "readTime": "14 min read",
+      "authorName": "Dr. Apurba Ganguly"
+    },
+    {
+      "id": "18",
+      "slug": "diet-bone-health-myth-vs-fact",
+      "title": "Diet and Bone Health: Separating Marketing Myths from Clinical Facts",
+      "excerpt": "Does calcium really help? The truth about bone density and metabolic absorption.",
+      "featuredImage": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=1200&q=80",
+      "category": "Wellness",
+      "date": "February 25, 2024",
+      "readTime": "7 min read",
+      "authorName": "Dr. L. Singh"
+    },
+    {
+      "id": "19",
+      "slug": "future-of-orthopedics-2030",
+      "title": "Orthopedics in 2030: The End of the Surgical Era?",
+      "excerpt": "Predictions on how regenerative medicine and AI will make joint replacement obsolete.",
+      "featuredImage": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+      "category": "AI in Healthcare",
+      "date": "February 20, 2024",
+      "readTime": "11 min read",
+      "authorName": "Dr. Apurba Ganguly"
+    },
+    {
+      "id": "20",
+      "slug": "rheumatoid-arthritis-remission",
+      "title": "Achieving True Remission in Rheumatoid Arthritis",
+      "excerpt": "How to move beyond symptom management to cellular-level suppression of autoimmune markers.",
+      "featuredImage": "https://images.unsplash.com/photo-1574263867128-a272458e5cfd?auto=format&fit=crop&w=1200&q=80",
+      "category": "Medical Research",
+      "date": "February 15, 2024",
+      "readTime": "15 min read",
+      "authorName": "Dr. S. Mukherjee"
+    },
+    {
+      "id": "21",
+      "slug": "varicose-veins-circulation-ortho",
+      "title": "Varicose Veins and Joint Pain: The Hidden Circulatory Connection",
+      "excerpt": "Why poor venous return is often the silent cause of chronic leg and knee inflammation.",
+      "featuredImage": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+      "category": "Clinical Insights",
+      "date": "February 10, 2024",
+      "readTime": "9 min read",
+      "authorName": "Dr. R. Verma"
+    },
+    {
+      "id": "22",
+      "slug": "sports-injury-recovery-speed",
+      "title": "Speeding Up Sports Injury Recovery with Molecular Therapy",
+      "excerpt": "How athletes are using OPTM to return to peak performance 2x faster than traditional physio.",
+      "featuredImage": "https://images.unsplash.com/photo-1584447128309-b66b7a4d1b63?auto=format&fit=crop&w=1200&q=80",
+      "category": "Treatment Guide",
+      "date": "February 5, 2024",
+      "readTime": "12 min read",
+      "authorName": "Dr. L. Singh"
+    },
+    {
+      "id": "23",
+      "slug": "gout-relief-metabolic-fix",
+      "title": "Gout Relief: Fixing the Metabolic Engine, Not Just the Toe",
+      "excerpt": "The clinical approach to uric acid normalization through kidney support and phytotherapy.",
+      "featuredImage": "https://images.unsplash.com/photo-1579154235602-3c4676f1837c?auto=format&fit=crop&w=1200&q=80",
+      "category": "Medical Research",
+      "date": "February 1, 2024",
+      "readTime": "10 min read",
+      "authorName": "Dr. Apurba Ganguly"
+    },
+    {
+      "id": "24",
+      "slug": "migraine-spinal-connection",
+      "title": "Migraines and the Spine: The Cervical Connection You're Missing",
+      "excerpt": "How neck alignment and spinal inflammation trigger chronic headaches.",
+      "featuredImage": "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80",
+      "category": "Clinical Insights",
+      "date": "January 28, 2024",
+      "readTime": "7 min read",
+      "authorName": "Dr. A. Ghosh"
     }
+
   ];
 }
 

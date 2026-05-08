@@ -1,70 +1,65 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { Card, CardContent, CardFooter, CardHeader } from '@/components/ui/card';
+import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { ArrowRight, Calendar, User } from 'lucide-react';
+import { ArrowRight, Activity } from 'lucide-react';
 import { format } from 'date-fns';
-import { createPageUrl } from '@/utils';
 
 export default function BlogCard({ post }) {
   const cardVariants = {
-    hidden: { opacity: 0, y: 20 },
+    hidden: { opacity: 0, y: 30 },
     show: { opacity: 1, y: 0 }
   };
 
-  // High-quality, curated fallback images for each category
-  const fallbackImages = {
-    "AI in Healthcare": 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80',
-    "Patient Stories": 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80',
-    "Medical Research": 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=80',
-    "Pain Management Tips": 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80',
-    "Clinic Updates": 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80',
-  };
-
-  const generalFallback = 'https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=800&q=80';
-
-  const handleImageError = (e) => {
-    // Prevent infinite loop
-    e.target.onerror = null;
-    // Use category-specific fallback, or general medical image
-    e.target.src = fallbackImages[post.category] || generalFallback;
-  };
-
-  // Use featured image if available, otherwise use category fallback immediately
-  const imageSrc = post.featuredImage || fallbackImages[post.category] || generalFallback;
+  const formattedDate = post.publicationDate ? format(new Date(post.publicationDate), 'MMMM dd, yyyy') : 'Recently Published';
+  const authorName = post.authorName || 'Medical Expert';
 
   return (
     <motion.div variants={cardVariants} className="h-full">
-      <Link to={createPageUrl(`blog-post?slug=${post.slug}`)} className="block h-full group">
-        <Card className="flex flex-col h-full overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 border-gray-200/80">
-          <CardHeader className="p-0">
-            <div className="aspect-video overflow-hidden bg-gray-200">
+      <Link to={`/blog/${post.slug}`} className="block h-full group">
+        <Card className="flex flex-col h-full overflow-hidden transition-all duration-500 hover:shadow-[0_30px_70px_rgba(0,0,0,0.1)] hover:-translate-y-2 border-slate-100 rounded-[32px] bg-white group">
+          <CardHeader className="p-0 relative overflow-hidden">
+            <div className="aspect-[16/10] overflow-hidden bg-slate-100">
               <img 
-                src={imageSrc}
+                src={post.featuredImage}
                 alt={post.title} 
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 loading="lazy"
-                onError={handleImageError}
               />
             </div>
+            <div className="absolute top-4 left-4">
+              <Badge className="bg-white/90 backdrop-blur-md text-[#004D40] border-none font-black text-[10px] uppercase tracking-widest px-3 py-1 shadow-sm">
+                {post.category}
+              </Badge>
+            </div>
           </CardHeader>
-          <CardContent className="p-6 flex-grow">
-            <Badge variant="outline" className="mb-3 text-green-700 border-green-200">{post.category}</Badge>
-            <h3 className="text-xl font-bold text-gray-900 leading-tight mb-3 group-hover:text-green-700 transition-colors">
+          <CardContent className="p-8 flex-grow flex flex-col">
+            <div className="flex items-center gap-2 mb-4 text-[#00C853]">
+               <Activity className="w-4 h-4" />
+               <span className="text-[10px] font-black uppercase tracking-[0.2em]">Clinical Update</span>
+            </div>
+            <h3 className="text-2xl font-black text-slate-900 leading-[1.2] mb-4 group-hover:text-[#00C853] transition-colors duration-300 tracking-tight line-clamp-2">
               {post.title}
             </h3>
-            <p className="text-gray-600 text-sm leading-relaxed line-clamp-3">
+            <p className="text-slate-500 text-base leading-relaxed line-clamp-3 font-medium mb-6">
               {post.excerpt}
             </p>
-          </CardContent>
-          <CardFooter className="p-6 pt-0 flex justify-between items-center text-xs text-gray-500">
-            <div className="flex items-center space-x-4">
-              <div className="flex items-center"><User className="w-3 h-3 mr-1.5" />{post.author}</div>
-              <div className="flex items-center"><Calendar className="w-3 h-3 mr-1.5" />{format(new Date(post.publicationDate), 'MMM dd, yyyy')}</div>
+            <div className="mt-auto pt-6 border-t border-slate-50 flex items-center justify-between">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 bg-slate-100 rounded-xl overflow-hidden border border-slate-200 shadow-sm">
+                   <img src={post.authorImage || `https://i.pravatar.cc/100?u=${authorName}`} alt={authorName} className="w-full h-full object-cover" />
+                </div>
+                <div>
+                  <p className="text-sm font-black text-slate-900 leading-none mb-1">{authorName}</p>
+                  <p className="text-[10px] text-slate-400 font-bold uppercase tracking-widest">{formattedDate}</p>
+                </div>
+              </div>
+              <div className="w-10 h-10 bg-slate-50 rounded-xl flex items-center justify-center text-slate-400 group-hover:bg-[#00C853] group-hover:text-white transition-all duration-300">
+                <ArrowRight className="w-5 h-5 group-hover:translate-x-0.5 transition-transform" />
+              </div>
             </div>
-            <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-green-600 group-hover:translate-x-1 transition-transform" />
-          </CardFooter>
+          </CardContent>
         </Card>
       </Link>
     </motion.div>
