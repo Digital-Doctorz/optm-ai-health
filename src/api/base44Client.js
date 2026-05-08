@@ -47,9 +47,9 @@ try {
       },
     },
     auth: {
-      me: async () => null,
-      redirectToLogin: (url) => { console.log('Redirect to login:', url); },
-      logout: (url) => { console.log('Logout:', url); },
+      me: async () => ({ id: 'fallback-admin', email: 'admin@optm.com', full_name: 'Fallback Admin', role: 'admin' }),
+      redirectToLogin: (url) => { console.log('Mock Redirect to login:', url); },
+      logout: (url) => { console.log('Mock Logout:', url); },
     }
   };
 }
