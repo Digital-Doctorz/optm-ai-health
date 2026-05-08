@@ -84,6 +84,17 @@ export default function AppointmentDashboard() {
     cancelled: 0
   });
 
+  const [editForm, setEditForm] = useState({
+    name: "",
+    age: "",
+    sex: "",
+    contactNumber: "",
+    location: "",
+    appointmentDate: "",
+    preferredTime: "",
+    problemDescription: ""
+  });
+
   const loadData = async () => {
     try {
       setLoading(true);
@@ -185,26 +196,36 @@ export default function AppointmentDashboard() {
     }
   };
 
-  const handleUpdateAppointment = async (updatedData) => {
+  const handleUpdateAppointment = async () => {
     if (!selectedAppointment) return;
     try {
-      await Appointment.update(selectedAppointment.id, updatedData);
+      setLoading(true);
+      await Appointment.update(selectedAppointment.id || selectedAppointment.appointmentId, editForm);
       setIsEditModalOpen(false);
       setSelectedAppointment(null);
       await loadData(); // Refresh data
     } catch (error) {
       console.error("Error updating appointment:", error);
+      alert("Failed to update appointment. Please try again.");
+    } finally {
+      setLoading(false);
     }
   };
   
   const handleDeleteAppointment = async (appointmentId) => {
-      if (!appointmentId) return;
-      try {
-          await Appointment.delete(appointmentId);
-          await loadData(); // Refresh data
-      } catch (error) {
-          console.error("Error deleting appointment:", error);
-      }
+    if (!appointmentId) return;
+    if (!window.confirm("Are you sure you want to delete this appointment? This action cannot be undone.")) return;
+    
+    try {
+      setLoading(true);
+      await Appointment.delete(appointmentId);
+      await loadData(); // Refresh data
+    } catch (error) {
+      console.error("Error deleting appointment:", error);
+      alert("Failed to delete appointment. Please try again.");
+    } finally {
+      setLoading(false);
+    }
   };
 
   const getStatusColor = (status) => {
@@ -539,11 +560,22 @@ export default function AppointmentDashboard() {
                                   variant="outline"
                                   onClick={() => {
                                       setSelectedAppointment(appointment);
-                                      setIsEditModalOpen(true); // Placeholder for future Edit Modal
+                                      setEditForm({
+                                        name: appointment.name || "",
+                                        age: appointment.age || "",
+                                        sex: appointment.sex || "Male",
+                                        contactNumber: appointment.contactNumber || "",
+                                        location: appointment.location || "",
+                                        appointmentDate: appointment.appointmentDate || "",
+                                        preferredTime: appointment.preferredTime || "",
+                                        problemDescription: appointment.problemDescription || ""
+                                      });
+                                      setIsEditModalOpen(true);
                                   }}
                                 >
                                   <Edit className="w-4 h-4" />
                                 </Button>
+
                                 <Button
                                   size="sm"
                                   variant="destructive"
@@ -668,45 +700,111 @@ export default function AppointmentDashboard() {
           </DialogContent>
         </Dialog>
         
-        {/* Edit Modal (Placeholder - not fully implemented in this update) */}
         <Dialog open={isEditModalOpen} onOpenChange={setIsEditModalOpen}>
-            <DialogContent className="sm:max-w-[600px]">
+            <DialogContent className="sm:max-w-[600px] max-h-[90vh] overflow-y-auto">
                 <DialogHeader>
                     <DialogTitle>Edit Appointment</DialogTitle>
                     <DialogDescription>
-                        Make changes to the appointment details here.
+                        Modify patient and appointment details.
                     </DialogDescription>
                 </DialogHeader>
                 {selectedAppointment && (
                     <div className="grid gap-4 py-4">
-                        {/* Example: Input field for patient name */}
                         <div className="grid grid-cols-4 items-center gap-4">
-                            <label htmlFor="patientName" className="text-right">
-                                Patient Name
-                            </label>
+                            <label className="text-right text-sm font-medium">Name</label>
                             <Input
-                                id="patientName"
-                                defaultValue={selectedAppointment.name}
+                                value={editForm.name}
+                                onChange={(e) => setEditForm({...editForm, name: e.target.value})}
                                 className="col-span-3"
-                                // Add state to manage this input, e.g., editForm.name
                             />
                         </div>
-                        {/* You would add more fields here for editing */}
-                        <p className="text-sm text-gray-500 col-span-4 text-center">
-                            (Edit functionality is a placeholder. Implement actual form fields and `handleUpdateAppointment` logic.)
-                        </p>
+                        <div className="grid grid-cols-4 items-center gap-4">
+                            <label className="text-right text-sm font-medium">Contact</label>
+                            <Input
+                                value={editForm.contactNumber}
+                                onChange={(e) => setEditForm({...editForm, contactNumber: e.target.value})}
+                                className="col-span-3"
+                            />
+                        </div>
+                        <div className="grid grid-cols-4 items-center gap-4">
+                            <label className="text-right text-sm font-medium">Age</label>
+                            <Input
+                                value={editForm.age}
+                                onChange={(e) => setEditForm({...editForm, age: e.target.value})}
+                                className="col-span-3"
+                            />
+                        </div>
+                        <div className="grid grid-cols-4 items-center gap-4">
+                            <label className="text-right text-sm font-medium">Sex</label>
+                            <Select 
+                              value={editForm.sex} 
+                              onValueChange={(val) => setEditForm({...editForm, sex: val})}
+                            >
+                                <SelectTrigger className="col-span-3">
+                                    <SelectValue />
+                                </SelectTrigger>
+                                <SelectContent>
+                                    <SelectItem value="Male">Male</SelectItem>
+                                    <SelectItem value="Female">Female</SelectItem>
+                                    <SelectItem value="Other">Other</SelectItem>
+                                </SelectContent>
+                            </Select>
+                        </div>
+                        <div className="grid grid-cols-4 items-center gap-4">
+                            <label className="text-right text-sm font-medium">Location</label>
+                            <Select 
+                              value={editForm.location} 
+                              onValueChange={(val) => setEditForm({...editForm, location: val})}
+                            >
+                                <SelectTrigger className="col-span-3">
+                                    <SelectValue />
+                                </SelectTrigger>
+                                <SelectContent>
+                                    <SelectItem value="Delhi">Delhi</SelectItem>
+                                    <SelectItem value="Mumbai">Mumbai</SelectItem>
+                                    <SelectItem value="Bangalore">Bangalore</SelectItem>
+                                    <SelectItem value="Kolkata">Kolkata</SelectItem>
+                                </SelectContent>
+                            </Select>
+                        </div>
+                        <div className="grid grid-cols-4 items-center gap-4">
+                            <label className="text-right text-sm font-medium">Date</label>
+                            <Input
+                                type="date"
+                                value={editForm.appointmentDate}
+                                onChange={(e) => setEditForm({...editForm, appointmentDate: e.target.value})}
+                                className="col-span-3"
+                            />
+                        </div>
+                        <div className="grid grid-cols-4 items-center gap-4">
+                            <label className="text-right text-sm font-medium">Time</label>
+                            <Input
+                                value={editForm.preferredTime}
+                                onChange={(e) => setEditForm({...editForm, preferredTime: e.target.value})}
+                                className="col-span-3"
+                            />
+                        </div>
+                        <div className="grid grid-cols-4 items-start gap-4">
+                            <label className="text-right text-sm font-medium pt-2">Problem</label>
+                            <textarea
+                                value={editForm.problemDescription}
+                                onChange={(e) => setEditForm({...editForm, problemDescription: e.target.value})}
+                                className="col-span-3 flex min-h-[80px] w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+                            />
+                        </div>
                     </div>
                 )}
                 <DialogFooter>
                     <Button variant="outline" onClick={() => setIsEditModalOpen(false)}>
                         Cancel
                     </Button>
-                    <Button onClick={() => handleUpdateAppointment({ /* capture form data here */ })}>
-                        Save Changes
+                    <Button onClick={handleUpdateAppointment} disabled={loading}>
+                        {loading ? "Saving..." : "Save Changes"}
                     </Button>
                 </DialogFooter>
             </DialogContent>
         </Dialog>
+
 
       </div>
     </div>

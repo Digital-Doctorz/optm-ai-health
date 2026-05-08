@@ -2,16 +2,8 @@ import { useEffect } from 'react';
 
 export default function LCPOptimizer() {
   useEffect(() => {
-    // Preload LCP image
-    const lcpImageUrl = 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png';
-    if (!document.querySelector(`link[rel="preload"][href="${lcpImageUrl}"]`)) {
-      const preloadLCP = document.createElement('link');
-      preloadLCP.rel = 'preload';
-      preloadLCP.as = 'image';
-      preloadLCP.href = lcpImageUrl;
-      preloadLCP.fetchPriority = 'high';
-      document.head.appendChild(preloadLCP);
-    }
+    // LCP optimization is managed via component-level priority props
+    // Global manual preloads removed to prevent redundant network requests and console warnings
 
     // Add supabase preconnect
     const hints = [

@@ -1,10 +1,14 @@
+// @ts-nocheck
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { BlogPost } from '@/entities/BlogPost';
 import { Input } from '@/components/ui/input';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
-import { Search, SlidersHorizontal } from 'lucide-react';
+import { Search, SlidersHorizontal, Activity, Users as UsersIcon, Award, ChevronRight } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { Badge } from '@/components/ui/badge';
 import BlogCard from '../components/blog/BlogCard';
+import { Link } from 'react-router-dom';
 
 export default function BlogPage() {
   const [posts, setPosts] = useState([]);
@@ -16,37 +20,14 @@ export default function BlogPage() {
   const categories = ["All", "AI in Healthcare", "Patient Stories", "Medical Research", "Pain Management Tips", "Clinic Updates"];
 
   useEffect(() => {
-    // SEO optimization for surgery alternatives
-    document.title = "Non-Surgical Pain Relief Blog | Avoid Surgery with AI & Natural Healing";
-    
-    const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) {
-      metaDescription.setAttribute("content", "Discover proven alternatives to knee surgery, PRP injections, and painkillers. Expert insights on AI-driven pain diagnosis, natural phytotherapy, and 100% non-surgical recovery for arthritis, osteoarthritis, and chronic pain.");
-    }
-    
-    // Add keywords meta for SEO
-    let keywordsMeta = document.querySelector('meta[name="keywords"]');
-    if (!keywordsMeta) {
-      keywordsMeta = document.createElement('meta');
-      keywordsMeta.name = 'keywords';
-      document.head.appendChild(keywordsMeta);
-    }
-    keywordsMeta.content = 'avoid knee surgery, non-surgical pain relief, arthritis alternative treatment, AI pain diagnosis, natural knee cartilage repair, OPTM protocol, avoid knee replacement Delhi, avoid surgery Kolkata';
-    
-    // Add canonical URL
-    let canonical = document.querySelector('link[rel="canonical"]');
-    if (!canonical) {
-      canonical = document.createElement('link');
-      canonical.rel = 'canonical';
-      document.head.appendChild(canonical);
-    }
-    canonical.href = 'https://www.optmhealthcare.com/blog';
+    document.title = "Medical Knowledge Hub | AI-Driven Non-Surgical Solutions | OPTM Healthcare";
     
     // Fetch posts
     const fetchPosts = async () => {
       setLoading(true);
       try {
         const allPosts = await BlogPost.list('-publicationDate');
+        console.log('Blog posts fetched:', allPosts);
         setPosts(allPosts);
         setFilteredPosts(allPosts);
       } catch (error) {
@@ -61,64 +42,164 @@ export default function BlogPage() {
 
   useEffect(() => {
     let result = posts;
-    
     if (searchTerm) {
       result = result.filter(post =>
         post.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
         post.excerpt.toLowerCase().includes(searchTerm.toLowerCase())
       );
     }
-    
     if (categoryFilter !== 'All') {
       result = result.filter(post => post.category === categoryFilter);
     }
-    
     setFilteredPosts(result);
   }, [searchTerm, categoryFilter, posts]);
 
-  return (
-    <div className="bg-gray-50 min-h-screen">
-      {/* Header */}
-      <motion.section 
-        initial={{ opacity: 0, y: -20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5 }}
-        className="py-20 sm:py-24 text-center bg-gradient-to-br from-white to-green-50"
-      >
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900">
-            The OPTM <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">Health Hub</span>
-          </h1>
-          <p className="mt-6 text-lg sm:text-xl text-gray-600 leading-relaxed">
-            Your source for the latest insights in AI-driven pain management, medical research, and natural healing from our team of experts.
-          </p>
-        </div>
-      </motion.section>
+  const featuredPost = posts[0];
 
-      {/* Filters */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 mb-12 sticky top-20 z-20">
-        <div className="bg-white/80 backdrop-blur-sm rounded-xl shadow-lg p-4 flex flex-col md:flex-row items-center gap-4 border">
+  return (
+    <div className="bg-[#F8FAFC] min-h-screen font-sans selection:bg-[#00C853] selection:text-white">
+      {/* 1. Ultra-Premium Hero Section */}
+      <section className="relative pt-24 pb-24 bg-[#004D40] overflow-hidden">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(0,200,83,0.15),transparent)]"></div>
+        <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-20"></div>
+        
+        <div className="max-w-7xl mx-auto px-4 relative z-10">
+          <div className="max-w-4xl">
+            <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8 }}
+            >
+              <Badge className="bg-[#00C853] text-white border-none mb-8 px-6 py-2.5 text-sm font-black uppercase tracking-[0.2em] shadow-[0_0_20px_rgba(0,200,83,0.4)]">
+                Evidence-Based Clinical Intelligence
+              </Badge>
+              <h1 className="text-5xl md:text-7xl font-black text-white mb-8 tracking-tighter leading-[0.95]">
+                Medical <span className="text-[#00C853]">Knowledge</span> Hub
+              </h1>
+              <p className="text-lg md:text-xl text-green-50/80 max-w-2xl mb-12 font-medium leading-relaxed border-l-4 border-[#00C853] pl-8">
+                Access 35 years of peer-reviewed clinical research on non-surgical joint restoration and AI-driven biomarker diagnostics.
+              </p>
+              
+              <div className="flex flex-wrap gap-5">
+                <Button className="bg-[#00C853] hover:bg-[#00E676] text-[#004D40] font-black px-10 py-7 text-base rounded-2xl uppercase tracking-wider shadow-[0_10px_40px_rgba(0,200,83,0.3)] transition-all hover:scale-105 active:scale-95">
+                  Book Clinical Assessment
+                </Button>
+                <Button variant="outline" className="bg-white/5 text-white border-white/20 hover:bg-white/10 px-10 py-7 text-base rounded-2xl uppercase tracking-wider backdrop-blur-md">
+                  View Research Papers
+                </Button>
+              </div>
+            </motion.div>
+          </div>
+        </div>
+        
+        {/* Abstract medical animation element */}
+        <div className="absolute right-0 bottom-0 w-1/3 h-full opacity-20 pointer-events-none hidden lg:block">
+           <div className="w-full h-full bg-[radial-gradient(circle_at_center,rgba(0,200,83,0.4),transparent)] animate-pulse"></div>
+        </div>
+      </section>
+
+      {/* 2. Enhanced Trust Metrics Bar */}
+      <div className="max-w-7xl mx-auto px-4 -mt-16 relative z-20">
+        <div className="bg-white/80 backdrop-blur-2xl rounded-[40px] shadow-[0_20px_60px_rgba(0,0,0,0.08)] border border-white/50 p-10 grid grid-cols-1 md:grid-cols-3 gap-12">
+          <div className="flex items-center gap-8 group">
+            <div className="w-20 h-20 bg-[#004D40] rounded-[24px] flex items-center justify-center text-[#00C853] shadow-lg group-hover:scale-110 transition-transform">
+              <Activity className="w-10 h-10" />
+            </div>
+            <div>
+              <p className="text-4xl font-black text-slate-900 leading-none mb-1">1.2 Lakh+</p>
+              <p className="text-xs font-black uppercase tracking-[0.2em] text-slate-400">Patients Restored</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-8 group border-x border-slate-100 px-8">
+            <div className="w-20 h-20 bg-[#00C853] rounded-[24px] flex items-center justify-center text-white shadow-lg group-hover:scale-110 transition-transform">
+              <Activity className="w-10 h-10" />
+            </div>
+            <div>
+              <p className="text-4xl font-black text-slate-900 leading-none mb-1">92%</p>
+              <p className="text-xs font-black uppercase tracking-[0.2em] text-slate-400">Clinical Success Rate</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-8 group">
+            <div className="w-20 h-20 bg-slate-900 rounded-[24px] flex items-center justify-center text-white shadow-lg group-hover:scale-110 transition-transform">
+              <Award className="w-10 h-10" />
+            </div>
+            <div>
+              <p className="text-4xl font-black text-slate-900 leading-none mb-1">120+</p>
+              <p className="text-xs font-black uppercase tracking-[0.2em] text-slate-400">Global Research Papers</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* 3. High-Authority Featured Article */}
+      {!searchTerm && categoryFilter === 'All' && featuredPost && (
+        <section className="py-32 max-w-7xl mx-auto px-4">
+          <div className="group relative grid grid-cols-1 lg:grid-cols-12 gap-0 bg-white rounded-[56px] overflow-hidden shadow-[0_40px_100px_rgba(0,0,0,0.06)] border border-slate-100 hover:shadow-[0_40px_120px_rgba(0,200,83,0.1)] transition-all duration-700">
+            <div className="lg:col-span-7 relative overflow-hidden">
+              <img 
+                src={featuredPost.featuredImage} 
+                alt={featuredPost.title}
+                className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+              />
+              <div className="absolute inset-0 bg-gradient-to-r from-black/20 to-transparent"></div>
+              <div className="absolute top-10 left-10">
+                <Badge className="bg-[#00C853] text-white px-6 py-2 text-sm font-black tracking-wider uppercase">LATEST AUTHORITY PIECE</Badge>
+              </div>
+            </div>
+            <div className="lg:col-span-5 p-12 lg:p-20 flex flex-col justify-center">
+              <Badge variant="outline" className="w-fit mb-8 border-[#00C853] text-[#00C853] font-black px-4 py-1 uppercase tracking-widest text-xs">
+                {featuredPost.category}
+              </Badge>
+              <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-8 leading-[1.1] group-hover:text-[#00C853] transition-colors duration-500">
+                <Link to={`/blog/${featuredPost.slug}`}>{featuredPost.title}</Link>
+              </h2>
+              <p className="text-xl text-slate-500 mb-12 leading-relaxed font-medium italic relative pl-8 border-l-2 border-slate-100">
+                "{featuredPost.excerpt}"
+              </p>
+              
+              <div className="flex items-center gap-5 mb-12 p-6 bg-slate-50 rounded-3xl w-fit">
+                <div className="w-14 h-14 bg-[#004D40] rounded-2xl overflow-hidden shadow-lg border-2 border-white">
+                   <img src={featuredPost.authorImage} alt={featuredPost.authorName} className="w-full h-full object-cover" />
+                </div>
+                <div>
+                  <p className="font-black text-slate-900 text-lg">{featuredPost.authorName}</p>
+                  <p className="text-[10px] font-black uppercase tracking-[0.2em] text-[#00C853]">Senior Clinical Expert</p>
+                </div>
+              </div>
+
+              <Button asChild className="bg-slate-900 hover:bg-black text-white px-10 py-8 rounded-[20px] font-black uppercase tracking-[0.2em] w-fit shadow-xl hover:-translate-y-1 transition-all">
+                <Link to={`/blog/${featuredPost.slug}`} className="flex items-center gap-4">
+                  READ SCIENTIFIC BREAKDOWN <ChevronRight className="w-5 h-5 text-[#00C853]" />
+                </Link>
+              </Button>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* 4. Intelligent Search & Navigation */}
+      <div className="max-w-7xl mx-auto px-4 mb-24 sticky top-24 z-40">
+        <div className="bg-white/80 backdrop-blur-2xl rounded-3xl shadow-[0_20px_50px_rgba(0,0,0,0.05)] p-5 flex flex-col md:flex-row items-center gap-5 border border-white/50">
           <div className="relative w-full md:flex-1">
-            <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400" />
-            <label htmlFor="blog-search" className="sr-only">Search articles</label>
+            <Search className="absolute left-6 top-1/2 -translate-y-1/2 w-6 h-6 text-[#00C853]" />
             <Input
-              id="blog-search"
-              name="search"
-              placeholder="Search articles..."
-              className="pl-10"
+              placeholder="Search medical resources, treatments, or symptoms..."
+              className="pl-16 h-16 text-xl border-none focus:ring-0 bg-slate-100/50 rounded-2xl placeholder:text-slate-400 font-medium"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
             />
           </div>
-          <div className="flex items-center gap-2 w-full md:w-auto">
-             <SlidersHorizontal className="w-5 h-5 text-gray-400" />
+          <div className="flex items-center gap-3 w-full md:w-auto">
+             <div className="p-4 bg-slate-100 rounded-2xl text-slate-500">
+               <SlidersHorizontal className="w-6 h-6" />
+             </div>
             <Select value={categoryFilter} onValueChange={setCategoryFilter}>
-              <SelectTrigger className="w-full md:w-[240px]">
-                <SelectValue placeholder="Filter by category" />
+              <SelectTrigger className="w-full md:w-[280px] h-16 bg-slate-900 text-white border-none rounded-2xl text-lg font-black uppercase tracking-widest px-8 shadow-xl">
+                <SelectValue placeholder="All Categories" />
               </SelectTrigger>
-              <SelectContent>
+              <SelectContent className="rounded-2xl border-none shadow-2xl">
                 {categories.map(cat => (
-                  <SelectItem key={cat} value={cat}>{cat}</SelectItem>
+                  <SelectItem key={cat} value={cat} className="py-4 font-bold text-slate-700 focus:bg-[#00C853] focus:text-white transition-colors cursor-pointer">{cat}</SelectItem>
                 ))}
               </SelectContent>
             </Select>
@@ -126,41 +207,72 @@ export default function BlogPage() {
         </div>
       </div>
       
-      {/* Blog Grid */}
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      {/* 5. Medical Knowledge Grid */}
+      <main className="max-w-7xl mx-auto px-4 pb-40">
         {loading ? (
-          <div className="text-center py-20">
-            <div className="w-8 h-8 border-4 border-green-600 border-t-transparent rounded-full animate-spin mx-auto"></div>
-            <p className="mt-4 text-gray-600">Loading Posts...</p>
+          <div className="text-center py-40">
+            <div className="w-20 h-20 border-8 border-[#00C853] border-t-transparent rounded-full animate-spin mx-auto shadow-2xl"></div>
+            <p className="mt-10 text-slate-400 font-black uppercase tracking-[0.3em] text-sm animate-pulse">Synchronizing Medical Database...</p>
           </div>
         ) : (
           <motion.div 
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
-            variants={{
-              hidden: { opacity: 0 },
-              show: {
-                opacity: 1,
-                transition: {
-                  staggerChildren: 0.1
-                }
-              }
-            }}
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12"
             initial="hidden"
             animate="show"
+            variants={{
+              hidden: { opacity: 0 },
+              show: { opacity: 1, transition: { staggerChildren: 0.1 } }
+            }}
           >
             {filteredPosts.length > 0 ? (
               filteredPosts.map(post => (
                 <BlogCard key={post.id} post={post} />
               ))
             ) : (
-              <div className="md:col-span-2 lg:col-span-3 text-center py-20 bg-white rounded-xl shadow-sm">
-                <h3 className="text-xl font-semibold text-gray-800">No Posts Found</h3>
-                <p className="text-gray-500 mt-2">Try adjusting your search or filter criteria.</p>
+              <div className="md:col-span-2 lg:col-span-3 text-center py-40 bg-white rounded-[64px] border-4 border-dashed border-slate-100 shadow-inner">
+                <div className="text-8xl mb-8 grayscale opacity-30">🧬</div>
+                <h3 className="text-3xl font-black text-slate-900 mb-4">No Medical Resources Found</h3>
+                <p className="text-slate-400 text-xl font-medium">Try searching for generic symptoms or clear your filters.</p>
+                <Button onClick={() => {setSearchTerm(''); setCategoryFilter('All');}} variant="outline" className="mt-12 h-16 px-12 rounded-2xl font-black uppercase tracking-widest border-2 hover:bg-[#00C853] hover:text-white hover:border-[#00C853] transition-all">Clear All Filters</Button>
               </div>
             )}
           </motion.div>
         )}
       </main>
+
+      {/* 6. High-Conversion Newsletter Section */}
+      <section className="bg-[#004D40] py-32 px-4 text-white relative overflow-hidden">
+        <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-[#00C853]/10 rounded-full blur-[150px] -mr-96 -mt-96"></div>
+        <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-[#00C853]/10 rounded-full blur-[120px] -ml-64 -mb-64"></div>
+        
+        <div className="max-w-5xl mx-auto text-center relative z-10">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            <h2 className="text-5xl md:text-7xl font-black mb-10 leading-[0.9] tracking-tighter">
+              Join Our Global <span className="text-[#00C853]">Medical Intelligence</span> Network
+            </h2>
+            <p className="text-xl md:text-2xl text-green-50/60 mb-16 max-w-3xl mx-auto font-medium leading-relaxed">
+              Get peer-reviewed insights on cellular regeneration and non-surgical recovery delivered straight to your inbox.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-5 max-w-2xl mx-auto bg-white/10 p-4 rounded-[32px] backdrop-blur-xl border border-white/10 shadow-2xl">
+              <Input 
+                placeholder="Enter your professional email" 
+                className="bg-transparent border-none h-16 text-xl rounded-2xl focus:ring-0 placeholder:text-white/40 font-medium px-6" 
+              />
+              <Button className="bg-[#00C853] hover:bg-[#00E676] text-[#004D40] font-black h-16 px-12 rounded-2xl uppercase tracking-[0.2em] text-sm shadow-xl transition-all hover:scale-105 active:scale-95">
+                SUBSCRIBE NOW
+              </Button>
+            </div>
+            <p className="mt-8 text-white/30 text-xs font-black uppercase tracking-[0.3em]">
+              Trusted by 50,000+ medical professionals and patients worldwide.
+            </p>
+          </motion.div>
+        </div>
+      </section>
     </div>
+
   );
 }

@@ -1,9 +1,10 @@
+// @ts-nocheck
 // Base44 SDK client - NOW CONFIGURED with API key
 import { createClient } from '@base44/sdk';
 
 // Initialize with environment variables
 const API_KEY = import.meta.env.VITE_BASE44_API_KEY || '678f8c91204748789397f70dee09dd16';
-const BASE_URL = import.meta.env.VITE_BASE44_APP_BASE_URL || 'https://app.base44.com';
+const SERVER_URL = import.meta.env.VITE_BASE44_APP_BASE_URL || 'https://base44.app';
 const APP_ID = import.meta.env.VITE_BASE44_APP_ID || 'optm-healthcare';
 
 console.log('[Base44] Initializing with API key...');
@@ -13,8 +14,8 @@ let base44;
 try {
   base44 = createClient({
     appId: APP_ID,
-    baseUrl: BASE_URL,
-    apiKey: API_KEY,
+    serverUrl: SERVER_URL,
+    token: API_KEY,
   });
   console.log('[Base44] SDK initialized successfully');
 } catch (error) {

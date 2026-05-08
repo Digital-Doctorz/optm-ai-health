@@ -2,48 +2,84 @@ import * as React from "react"
 
 import { cn } from "@/lib/utils"
 
-const Card = React.forwardRef(({ className, ...props }, ref) => (
+/**
+ * @param {{ className?: string, children?: React.ReactNode }} props
+ * @param {React.ForwardedRef<HTMLDivElement>} ref
+ */
+const Card = React.forwardRef(({ className, children, ...props }, ref) => (
   <div
     ref={ref}
     className={cn("rounded-xl border bg-card text-card-foreground shadow", className)}
-    {...props} />
+    {...props}>
+    {children}
+  </div>
 ))
 Card.displayName = "Card"
 
-const CardHeader = React.forwardRef(({ className, ...props }, ref) => (
+/**
+ * @param {{ className?: string, children?: React.ReactNode }} props
+ * @param {React.ForwardedRef<HTMLDivElement>} ref
+ */
+const CardHeader = React.forwardRef(({ className, children, ...props }, ref) => (
   <div
     ref={ref}
     className={cn("flex flex-col space-y-1.5 p-6", className)}
-    {...props} />
+    {...props}>
+    {children}
+  </div>
 ))
 CardHeader.displayName = "CardHeader"
 
-const CardTitle = React.forwardRef(({ className, ...props }, ref) => (
+/**
+ * @param {{ className?: string, children?: React.ReactNode }} props
+ * @param {React.ForwardedRef<HTMLDivElement>} ref
+ */
+const CardTitle = React.forwardRef(({ className, children, ...props }, ref) => (
   <div
     ref={ref}
     className={cn("font-semibold leading-none tracking-tight", className)}
-    {...props} />
+    {...props}>
+    {children}
+  </div>
 ))
 CardTitle.displayName = "CardTitle"
 
-const CardDescription = React.forwardRef(({ className, ...props }, ref) => (
+/**
+ * @param {{ className?: string, children?: React.ReactNode }} props
+ * @param {React.ForwardedRef<HTMLDivElement>} ref
+ */
+const CardDescription = React.forwardRef(({ className, children, ...props }, ref) => (
   <div
     ref={ref}
     className={cn("text-sm text-muted-foreground", className)}
-    {...props} />
+    {...props}>
+    {children}
+  </div>
 ))
 CardDescription.displayName = "CardDescription"
 
-const CardContent = React.forwardRef(({ className, ...props }, ref) => (
-  <div ref={ref} className={cn("p-6 pt-0", className)} {...props} />
+/**
+ * @param {{ className?: string, children?: React.ReactNode }} props
+ * @param {React.ForwardedRef<HTMLDivElement>} ref
+ */
+const CardContent = React.forwardRef(({ className, children, ...props }, ref) => (
+  <div ref={ref} className={cn("p-6 pt-0", className)} {...props}>
+    {children}
+  </div>
 ))
 CardContent.displayName = "CardContent"
 
-const CardFooter = React.forwardRef(({ className, ...props }, ref) => (
+/**
+ * @param {{ className?: string, children?: React.ReactNode }} props
+ * @param {React.ForwardedRef<HTMLDivElement>} ref
+ */
+const CardFooter = React.forwardRef(({ className, children, ...props }, ref) => (
   <div
     ref={ref}
     className={cn("flex items-center p-6 pt-0", className)}
-    {...props} />
+    {...props}>
+    {children}
+  </div>
 ))
 CardFooter.displayName = "CardFooter"
 
