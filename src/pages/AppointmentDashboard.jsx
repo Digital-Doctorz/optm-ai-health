@@ -23,7 +23,7 @@ import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-// Keep Textarea for potential future use in Edit Modal
+import { Textarea } from "@/components/ui/textarea";
 import {
   Dialog,
   DialogContent,
@@ -76,7 +76,8 @@ export default function AppointmentDashboard() {
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
   const [selectedAppointment, setSelectedAppointment] = useState(null);
   const [isViewModalOpen, setIsViewModalOpen] = useState(false);
-  const [isEditModalOpen, setIsEditModalOpen] = useState(false); // State for a potential future edit modal
+  const [isDeleteModalOpen, setIsDeleteModalOpen] = useState(false);
+  const [appointmentToDelete, setAppointmentToDelete] = useState(null);
   const [stats, setStats] = useState({
     total: 0,
     pending: 0,
@@ -216,13 +217,15 @@ export default function AppointmentDashboard() {
     }
   };
   
-  const handleDeleteAppointment = async (appointmentId) => {
+  const handleDeleteAppointment = async () => {
+    const appointmentId = appointmentToDelete?.id || appointmentToDelete?.appointmentId;
     if (!appointmentId) return;
-    if (!window.confirm("Are you sure you want to delete this appointment? This action cannot be undone.")) return;
     
     try {
       setLoading(true);
       await Appointment.delete(appointmentId);
+      setIsDeleteModalOpen(false);
+      setAppointmentToDelete(null);
       await loadData(); // Refresh data
     } catch (error) {
       console.error("Error deleting appointment:", error);
@@ -583,7 +586,10 @@ export default function AppointmentDashboard() {
                                 <Button
                                   size="sm"
                                   variant="destructive"
-                                  onClick={() => handleDeleteAppointment(appointment.id)}
+                                  onClick={() => {
+                                      setAppointmentToDelete(appointment);
+                                      setIsDeleteModalOpen(true);
+                                  }}
                                 >
                                   <Trash2 className="w-4 h-4" />
                                 </Button>
@@ -789,10 +795,10 @@ export default function AppointmentDashboard() {
                         </div>
                         <div className="grid grid-cols-4 items-start gap-4">
                             <label className="text-right text-sm font-medium pt-2">Problem</label>
-                            <textarea
+                            <Textarea
                                 value={editForm.problemDescription}
                                 onChange={(e) => setEditForm({...editForm, problemDescription: e.target.value})}
-                                className="col-span-3 flex min-h-[80px] w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+                                className="col-span-3 min-h-[80px]"
                             />
                         </div>
                     </div>
@@ -809,6 +815,28 @@ export default function AppointmentDashboard() {
         </Dialog>
 
 
+
+        <Dialog open={isDeleteModalOpen} onOpenChange={setIsDeleteModalOpen}>
+            <DialogContent className="sm:max-w-[425px]">
+                <DialogHeader>
+                    <DialogTitle className="flex items-center gap-2 text-red-600">
+                        <AlertCircle className="w-5 h-5" />
+                        Confirm Deletion
+                    </DialogTitle>
+                    <DialogDescription>
+                        Are you sure you want to delete the appointment for <span className="font-semibold">{appointmentToDelete?.name}</span>? This action cannot be undone.
+                    </DialogDescription>
+                </DialogHeader>
+                <DialogFooter className="gap-2 sm:gap-0">
+                    <Button variant="outline" onClick={() => setIsDeleteModalOpen(false)}>
+                        Cancel
+                    </Button>
+                    <Button variant="destructive" onClick={handleDeleteAppointment} disabled={loading}>
+                        {loading ? "Deleting..." : "Delete Appointment"}
+                    </Button>
+                </DialogFooter>
+            </DialogContent>
+        </Dialog>
 
         <Dialog open={isAddModalOpen} onOpenChange={setIsAddModalOpen}>
             <DialogContent className="sm:max-w-[600px] max-h-[90vh] overflow-y-auto">
@@ -865,10 +893,10 @@ export default function AppointmentDashboard() {
                         </div>
                         <div className="grid grid-cols-4 items-start gap-4">
                             <label className="text-right text-sm font-medium pt-2">Problem</label>
-                            <textarea
+                            <Textarea
                                 value={addForm.problemDescription}
                                 onChange={(e) => setAddForm({...addForm, problemDescription: e.target.value})}
-                                className="col-span-3 flex min-h-[80px] w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                                className="col-span-3 min-h-[80px]"
                                 placeholder="Description of the problem"
                             />
                         </div>
