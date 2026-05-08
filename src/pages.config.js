@@ -143,7 +143,7 @@ export const PAGES = {
     "AIPoweredDiagnosis": AIPoweredDiagnosis,
     "AboutUs": AboutUs,
     "AdvancedPhytotherapy": AdvancedPhytotherapy,
-    "AppointmentDashboard": AppointmentDashboard,
+    "dashboard": AppointmentDashboard,
     "BioMusculoIndex": BioMusculoIndex,
     "CervicalSpondylosis": CervicalSpondylosis,
     "DegenerativeDiscDisease": DegenerativeDiscDisease,
