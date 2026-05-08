@@ -100,32 +100,32 @@ export default function BlogPage() {
 
       {/* 2. Enhanced Trust Metrics Bar */}
       <div className="max-w-7xl mx-auto px-4 -mt-16 relative z-20">
-        <div className="bg-white/80 backdrop-blur-2xl rounded-[40px] shadow-[0_20px_60px_rgba(0,0,0,0.08)] border border-white/50 p-10 grid grid-cols-1 md:grid-cols-3 gap-12">
-          <div className="flex items-center gap-8 group">
-            <div className="w-20 h-20 bg-[#004D40] rounded-[24px] flex items-center justify-center text-[#00C853] shadow-lg group-hover:scale-110 transition-transform">
-              <Activity className="w-10 h-10" />
+        <div className="bg-white/80 backdrop-blur-2xl rounded-[40px] shadow-[0_20px_60px_rgba(0,0,0,0.08)] border border-white/50 p-6 md:p-10 grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+          <div className="flex items-center gap-5 md:gap-8 group">
+            <div className="w-16 h-16 md:w-20 md:h-20 bg-[#004D40] rounded-[24px] flex-shrink-0 flex items-center justify-center text-[#00C853] shadow-lg group-hover:scale-110 transition-transform">
+              <Activity className="w-8 h-8 md:w-10 md:h-10" />
             </div>
             <div>
-              <p className="text-4xl font-black text-slate-900 leading-none mb-1">1.2 Lakh+</p>
-              <p className="text-xs font-black uppercase tracking-[0.2em] text-slate-400">Patients Restored</p>
+              <p className="text-2xl md:text-4xl font-black text-slate-900 leading-none mb-1">1.2 Lakh+</p>
+              <p className="text-[10px] md:text-xs font-black uppercase tracking-[0.2em] text-slate-400">Patients Restored</p>
             </div>
           </div>
-          <div className="flex items-center gap-8 group border-x border-slate-100 px-8">
-            <div className="w-20 h-20 bg-[#00C853] rounded-[24px] flex items-center justify-center text-white shadow-lg group-hover:scale-110 transition-transform">
-              <Activity className="w-10 h-10" />
+          <div className="flex items-center gap-5 md:gap-8 group border-y md:border-y-0 md:border-x border-slate-100 py-6 md:py-0 md:px-8">
+            <div className="w-16 h-16 md:w-20 md:h-20 bg-[#00C853] rounded-[24px] flex-shrink-0 flex items-center justify-center text-white shadow-lg group-hover:scale-110 transition-transform">
+              <Activity className="w-8 h-8 md:w-10 md:h-10" />
             </div>
             <div>
-              <p className="text-4xl font-black text-slate-900 leading-none mb-1">92%</p>
-              <p className="text-xs font-black uppercase tracking-[0.2em] text-slate-400">Clinical Success Rate</p>
+              <p className="text-2xl md:text-4xl font-black text-slate-900 leading-none mb-1">92%</p>
+              <p className="text-[10px] md:text-xs font-black uppercase tracking-[0.2em] text-slate-400">Clinical Success Rate</p>
             </div>
           </div>
-          <div className="flex items-center gap-8 group">
-            <div className="w-20 h-20 bg-slate-900 rounded-[24px] flex items-center justify-center text-white shadow-lg group-hover:scale-110 transition-transform">
-              <Award className="w-10 h-10" />
+          <div className="flex items-center gap-5 md:gap-8 group">
+            <div className="w-16 h-16 md:w-20 md:h-20 bg-slate-900 rounded-[24px] flex-shrink-0 flex items-center justify-center text-white shadow-lg group-hover:scale-110 transition-transform">
+              <Award className="w-8 h-8 md:w-10 md:h-10" />
             </div>
             <div>
-              <p className="text-4xl font-black text-slate-900 leading-none mb-1">120+</p>
-              <p className="text-xs font-black uppercase tracking-[0.2em] text-slate-400">Global Research Papers</p>
+              <p className="text-2xl md:text-4xl font-black text-slate-900 leading-none mb-1">120+</p>
+              <p className="text-[10px] md:text-xs font-black uppercase tracking-[0.2em] text-slate-400">Global Research Papers</p>
             </div>
           </div>
         </div>

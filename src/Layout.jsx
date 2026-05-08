@@ -107,13 +107,6 @@ const LayoutContent = ({ children, currentPageName }) => {
         <ScriptOptimizer />
       </React.Suspense>
 
-      {/* Language Selector */}
-      <div className="fixed top-24 right-4 z-[70]" aria-label={t('common.languageOptions') || "Language options"}>
-        <React.Suspense fallback={<div className="w-8 h-8 bg-gray-200 rounded animate-pulse"></div>}>
-          <LanguageSelector />
-        </React.Suspense>
-      </div>
-
       {/* Navigation */}
       <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-md border-b border-gray-100 z-[60] transition-all duration-300 shadow-sm gpu-accelerated" role="navigation" aria-label={t('header.mainNavigation')}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -259,8 +252,12 @@ const LayoutContent = ({ children, currentPageName }) => {
               </div>
             </div>
 
-            {/* Phone - desktop only, compact */}
-            <div className="hidden xl:flex items-center flex-shrink-0">
+            {/* Phone & Language - desktop only, compact */}
+            <div className="hidden xl:flex items-center gap-4 flex-shrink-0">
+              <React.Suspense fallback={<div className="w-8 h-8 bg-gray-200 rounded animate-pulse"></div>}>
+                <LanguageSelector />
+              </React.Suspense>
+              
               <a
                 href="tel:+919555955595"
                 className="flex items-center gap-1.5 text-xs font-semibold text-green-700 hover:text-green-800 bg-green-50 hover:bg-green-100 px-3 py-2 rounded-lg transition-colors whitespace-nowrap"
@@ -271,7 +268,12 @@ const LayoutContent = ({ children, currentPageName }) => {
             </div>
 
             {/* Mobile Menu Button */}
-            <div className="md:hidden flex items-center gap-2">
+            <div className="lg:hidden flex items-center gap-2">
+              <div className="mr-2">
+                <React.Suspense fallback={null}>
+                  <LanguageSelector />
+                </React.Suspense>
+              </div>
               <button
                 onClick={handleBookAppointmentClick}
                 className="bg-green-600 text-white text-xs font-semibold px-3 py-1.5 rounded-full whitespace-nowrap">
@@ -295,9 +297,9 @@ const LayoutContent = ({ children, currentPageName }) => {
                 animate={{ opacity: 1, height: "auto" }}
                 exit={{ opacity: 0, height: 0 }}
                 transition={{ duration: 0.2 }}
-                className="md:hidden fixed top-20 left-0 right-0 bg-white shadow-lg border-t z-40 gpu-accelerated max-h-[calc(100vh-5rem)] overflow-y-auto"
+                className="lg:hidden fixed top-20 left-0 right-0 bg-white shadow-lg border-t z-40 gpu-accelerated max-h-[calc(100vh-5rem)] overflow-y-auto"
               >
-                <div className="px-4 pt-4 pb-8 space-y-1" role="menu">
+                <div className="px-4 pt-4 pb-8 space-y-1 lg:hidden" role="menu">
 
                   {/* Phone CTA */}
                   <a

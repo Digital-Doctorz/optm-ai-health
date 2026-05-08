@@ -35,15 +35,15 @@ export default function StickyCTA({
         >
           <div className="max-w-5xl mx-auto">
             <div className="bg-white/90 backdrop-blur-xl border border-white/20 shadow-[0_-20px_60px_-15px_rgba(0,0,0,0.3)] rounded-3xl overflow-hidden">
-              <div className="flex flex-col md:flex-row items-center gap-4 p-4 md:px-8 md:py-5">
+              <div className="flex flex-col md:flex-row items-center gap-4 px-6 py-4">
                 
                 {/* Text Content */}
                 <div className="flex-1 text-center md:text-left">
-                  <div className="flex items-center justify-center md:justify-start space-x-2 mb-1">
-                    <ShieldCheck className="w-4 h-4 text-green-600" />
-                    <span className="text-[10px] font-bold uppercase tracking-widest text-green-700">Non-Surgical Guarantee</span>
+                  <div className="flex items-center justify-center md:justify-start space-x-2 mb-0.5">
+                    <ShieldCheck className="w-3.5 h-3.5 text-green-600" />
+                    <span className="text-[9px] font-bold uppercase tracking-widest text-green-700">Non-Surgical Guarantee</span>
                   </div>
-                  <h4 className="text-slate-900 font-extrabold text-lg sm:text-xl leading-tight">
+                  <h4 className="text-slate-900 font-extrabold text-base sm:text-lg leading-tight">
                     End Chronic Pain <span className="text-green-600">Without Surgery</span>
                   </h4>
                 </div>
@@ -53,24 +53,24 @@ export default function StickyCTA({
                   {/* Call Button - Secondary */}
                   <a 
                     href={`tel:${phoneNumber.replace(/\s/g, '')}`}
-                    className="flex items-center justify-center bg-slate-100 hover:bg-slate-200 text-slate-900 px-6 py-3 rounded-2xl font-bold text-sm transition-all group border border-slate-200"
+                    className="flex items-center justify-center bg-slate-100 hover:bg-slate-200 text-slate-900 px-5 py-2.5 rounded-xl font-bold text-xs transition-all group border border-slate-200"
                   >
-                    <Phone className="w-4 h-4 mr-2 text-green-600 group-hover:rotate-12 transition-transform" />
+                    <Phone className="w-3.5 h-3.5 mr-2 text-green-600 group-hover:rotate-12 transition-transform" />
                     Talk to Doctor
                   </a>
                   
                   {/* Booking Button - Primary Action */}
                   <button
                     onClick={onBookingClick}
-                    className="flex-1 sm:flex-none relative group overflow-hidden bg-green-600 hover:bg-green-700 text-white px-8 py-3 rounded-2xl font-black text-sm shadow-lg shadow-green-200 transition-all active:scale-95"
+                    className="flex-1 sm:flex-none relative group overflow-hidden bg-green-600 hover:bg-green-700 text-white px-6 py-2.5 rounded-xl font-black text-xs shadow-lg shadow-green-200 transition-all active:scale-95"
                   >
                     <div className="relative z-10 flex items-center justify-center">
-                      <Calendar className="w-4 h-4 mr-2" />
+                      <Calendar className="w-3.5 h-3.5 mr-2" />
                       Book Assessment (Rs. 990)
-                      <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
+                      <ArrowRight className="w-3.5 h-3.5 ml-2 group-hover:translate-x-1 transition-transform" />
                     </div>
                     {/* Shine effect */}
-                    <div className="absolute top-0 -inset-full h-full w-1/2 z-5 block transform -skew-x-12 bg-gradient-to-r from-transparent to-white/20 opacity-40 group-hover:animate-shine" />
+                    <div className="absolute top-0 -inset-full h-full w-1/2 z-50 block transform -skew-x-12 bg-gradient-to-r from-transparent to-white/20 opacity-40 group-hover:animate-shine" />
                   </button>
                 </div>
 

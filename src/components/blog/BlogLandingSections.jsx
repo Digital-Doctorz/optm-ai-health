@@ -1,148 +1,172 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 import { 
   MapPin, 
   ChevronRight, 
   Activity, 
   ShieldCheck,
   Stethoscope,
-  FlaskConical
+  FlaskConical,
+  Award,
+  ArrowRight
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
+import BlogCard from './BlogCard';
+import { BlogPost } from '@/entities/BlogPost';
 
 // 1. Hero Section
 export const BlogHero = ({ title, highlight, cities, subtitle }) => {
-  const parts = [];
-if (title && highlight && title.includes(highlight)) {
-  const index = title.indexOf(highlight);
-  parts.push(title.slice(0, index));
-  parts.push(highlight);
-  parts.push(title.slice(index + highlight.length));
-} else {
-  parts.push(title);
-  parts.push("");
-}
+  let parts = [title, "", ""];
+  
+  if (title && highlight && title.includes(highlight)) {
+    const index = title.indexOf(highlight);
+    parts = [
+      title.slice(0, index),
+      highlight,
+      title.slice(index + highlight.length)
+    ];
+  }
   
   return (
-    <section className="bg-[#004D40] text-white pt-32 md:pt-48 pb-32 sm:px-6 lg:px-8 relative overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(0,200,83,0.1),transparent)]"></div>
+    <section className="bg-[#004D40] text-white pt-40 md:pt-64 pb-32 sm:px-6 lg:px-8 relative overflow-hidden">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(0,200,83,0.15),transparent)]"></div>
       <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
       
-      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center relative z-10">
+        <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center relative z-10">
         <motion.div 
-          initial={{ opacity: 0, x: -30 }}
-          animate={{ opacity: 1, x: 0 }}
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
+          className="text-left"
         >
-          <Badge className="bg-[#00C853] text-[#004D40] border-none mb-8 px-6 py-2 text-sm font-black uppercase tracking-[0.2em] shadow-lg">
+          <Badge className="bg-[#00C853] text-[#004D40] border-none mb-8 px-6 py-2.5 text-[10px] font-black uppercase tracking-[0.3em] shadow-[0_0_30px_rgba(0,200,83,0.3)]">
             Clinical Breakthrough
           </Badge>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-black leading-relaxed mb-6 text-center tracking-tight">
+          <h1 className="text-4xl md:text-6xl lg:text-8xl font-black leading-[1.05] mb-10 tracking-tighter">
             <span className="text-white">{parts[0]}</span>
-            <span className="text-[#00C853]">{highlight}</span>
-            <span className="text-white">{parts[1]}</span>
+            <span className="text-[#00C853]">{parts[1]}</span>
+            <span className="text-white">{parts[2]}</span>
           </h1>
-          <div className="flex items-center gap-4 mb-10">
+          <div className="flex items-center gap-6 mb-12">
             <div className="flex -space-x-4">
                {[1,2,3].map(i => (
-                 <div key={i} className="w-12 h-12 rounded-full border-4 border-[#004D40] overflow-hidden bg-slate-200">
-                   <img src={`https://i.pravatar.cc/100?img=${i+10}`} alt="Patient" />
+                 <div key={i} className="w-16 h-16 rounded-full border-4 border-[#004D40] overflow-hidden bg-slate-800 shadow-xl transition-transform hover:scale-110 hover:z-20">
+                   <img 
+                     src={`https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=100&q=80&img=${i}`} 
+                     alt="Medical Professional" 
+                     className="w-full h-full object-cover"
+                   />
                  </div>
                ))}
             </div>
-            <p className="text-lg font-bold text-green-100/80">
-              Trusted in <span className="text-white underline decoration-[#00C853] underline-offset-8">{cities}</span>
-            </p>
+            <div className="flex flex-col">
+              <p className="text-xl font-black text-white leading-none mb-2">Scientific Protocol</p>
+              <p className="text-[10px] font-black text-green-100/60 uppercase tracking-[0.2em]">
+                Trusted in <span className="text-[#00C853]">{cities}</span>
+              </p>
+            </div>
           </div>
-          <p className="text-xl text-green-50/70 mb-12 max-w-xl leading-relaxed font-medium">
+          <p className="text-xl md:text-2xl text-green-50/80 mb-12 max-w-xl leading-relaxed font-medium border-l-8 border-[#00C853] pl-10 italic">
             {subtitle}
           </p>
-          <Button className="bg-[#00C853] hover:bg-[#00E676] text-[#004D40] text-xl font-black px-12 py-10 rounded-2xl uppercase tracking-widest shadow-[0_20px_50px_rgba(0,200,83,0.3)] transform hover:scale-105 transition-all">
-            BOOK CLINICAL ASSESSMENT
-          </Button>
+          <div className="flex flex-wrap gap-6">
+            <Button className="bg-[#00C853] hover:bg-[#00E676] text-[#004D40] text-xl font-black px-14 py-11 rounded-2xl uppercase tracking-[0.1em] shadow-[0_20px_50px_rgba(0,200,83,0.4)] transform hover:scale-105 transition-all">
+              BOOK ASSESSMENT
+            </Button>
+            <div className="flex items-center gap-4 px-10 py-5 bg-white/5 backdrop-blur-md rounded-2xl border border-white/10">
+               <Activity className="w-8 h-8 text-[#00C853]" />
+               <span className="text-xs font-black uppercase tracking-[0.2em]">ISO Certified</span>
+            </div>
+          </div>
         </motion.div>
 
         <motion.div 
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="bg-white/95 backdrop-blur-xl rounded-[40px] p-10 lg:p-16 shadow-[0_40px_100px_rgba(0,0,0,0.3)] text-slate-900 border-t-[12px] border-[#00C853]"
+          className="bg-white/95 backdrop-blur-xl rounded-[56px] p-10 lg:p-16 shadow-[0_40px_120px_rgba(0,0,0,0.4)] text-slate-900 border-t-[16px] border-[#00C853] relative overflow-hidden"
         >
-          <h3 className="text-3xl font-black text-center mb-4 text-[#004D40] tracking-tight">Clinical Consultation</h3>
-          <p className="text-center text-slate-500 mb-10 text-lg font-medium">Get your AI-driven biomarker analysis report.</p>
-          <form className="space-y-5">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-              <Input placeholder="Full Name" className="bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853]" />
-              <Input placeholder="Phone Number" className="bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853]" />
+          <div className="absolute top-0 right-0 w-32 h-32 bg-[#00C853]/5 rounded-bl-full"></div>
+          <h3 className="text-3xl md:text-4xl font-black text-center mb-4 text-[#004D40] tracking-tight">Clinical Consultation</h3>
+          <p className="text-center text-slate-500 mb-12 text-lg font-medium">Connect with a senior metabolic scientist today.</p>
+          <form className="space-y-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <Input placeholder="Full Name" className="bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] font-medium" />
+              <Input placeholder="Phone Number" className="bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] font-medium" />
             </div>
-            <Input placeholder="Your Email Address" className="bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853]" />
-            <Select placeholder="Select Your City" options={["Delhi", "Kolkata", "Mohali"]} className="bg-slate-50" />
-            <Button className="w-full bg-[#004D40] hover:bg-black text-white font-black py-10 text-xl uppercase tracking-[0.2em] rounded-2xl shadow-2xl transition-all hover:translate-y-[-4px]">
+            <Input placeholder="Your Email Address" className="bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] font-medium" />
+            <Select placeholder="Select Your Clinic Location" options={["Delhi", "Kolkata", "Mohali", "Panchkula"]} className="bg-slate-50" />
+            <Button className="w-full bg-[#004D40] hover:bg-black text-white font-black py-10 text-xl uppercase tracking-[0.2em] rounded-2xl shadow-2xl transition-all hover:translate-y-[-4px] active:scale-95">
               GET EXPERT ANALYSIS
             </Button>
           </form>
-          <p className="mt-8 text-center text-slate-400 text-xs font-bold uppercase tracking-widest flex items-center justify-center gap-2">
-            <ShieldCheck className="w-4 h-4 text-[#00C853]" /> ISO 9001:2015 Certified Healthcare
-          </p>
+          <div className="mt-10 pt-10 border-t border-slate-100 flex items-center justify-center gap-10 grayscale opacity-50">
+             <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/ISO_9001-2015_Logo.svg/1200px-ISO_9001-2015_Logo.svg.png" className="h-12 object-contain" alt="ISO" />
+             <img src="https://www.who.int/images/default-source/logos/who-logo-png.png?sfvrsn=2d0e2e0_12" className="h-8 object-contain" alt="WHO" />
+          </div>
         </motion.div>
       </div>
     </section>
   );
 };
 
-// Placeholder Select component for the form if it doesn't exist, otherwise just use a styled input
 const Select = ({ placeholder, options, className }) => (
   <select className={`w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer ${className || ''}`}>
-    <option value="" disabled>{placeholder}</option>
+    <option value="" disabled selected>{placeholder}</option>
     {options.map(opt => <option key={opt} value={opt}>{opt}</option>)}
   </select>
 );
 
 // 2. Scientific Overview
-export const ScientificOverview = ({ diagramUrl = "https://images.unsplash.com/photo-1579154235602-3c4676f1837c?auto=format&fit=crop&w=800&q=80", isNested = false }) => (
-  <section className={`${isNested ? 'py-12' : 'py-32'} bg-white overflow-hidden`}>
+export const ScientificOverview = ({ diagramUrl = "https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80", isNested = false }) => (
+  <section className={`${isNested ? 'py-16' : 'py-32'} bg-white overflow-hidden`}>
     <div className={`${isNested ? '' : 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'}`}>
-      <div className={`flex flex-col ${isNested ? 'lg:flex-col' : 'lg:flex-row'} items-center gap-12 lg:gap-24`}>
+      <div className={`flex flex-col ${isNested ? 'lg:flex-row' : 'lg:flex-row'} items-center gap-12 lg:gap-24`}>
         <motion.div 
           initial={{ opacity: 0, scale: 0.95 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
-          className={`${isNested ? 'w-full' : 'lg:w-1/2'} relative`}
+          className={`${isNested ? 'w-full lg:w-1/2' : 'lg:w-1/2'} relative`}
         >
-          <div className="absolute -top-10 -left-10 w-40 h-40 bg-[#00C853]/5 rounded-full blur-[60px]"></div>
-          <div className="relative z-10 p-4 bg-slate-50 rounded-[48px] shadow-sm">
+          <div className="absolute -top-10 -left-10 w-40 h-40 bg-[#00C853]/10 rounded-full blur-[60px]"></div>
+          <div className="relative z-10 p-4 bg-slate-50 rounded-[48px] shadow-inner border border-slate-100">
             <img 
               src={diagramUrl} 
               alt="Cellular Regeneration Diagram" 
-              className="w-full aspect-video md:aspect-square object-cover rounded-[40px] shadow-xl border-2 border-white"
+              className="w-full aspect-[4/3] object-cover rounded-[40px] shadow-2xl border-4 border-white transition-transform duration-700 hover:scale-[1.02]"
+              onError={(e) => { 
+                console.log("Diagram image load failed, using fallback");
+                e.target.src = 'https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=1200&q=80'; 
+              }}
             />
           </div>
-          <div className="absolute -bottom-6 -right-6 bg-slate-900 text-white p-6 rounded-[24px] shadow-xl z-20 hidden md:block border-b-4 border-[#00C853]">
-            <p className="text-3xl font-black mb-1">92%</p>
-            <p className="text-[8px] font-black uppercase tracking-[0.2em] text-[#00C853]">Recovery Alpha</p>
+          <div className="absolute -bottom-6 -right-6 bg-slate-900 text-white p-8 rounded-[32px] shadow-[0_20px_50px_rgba(0,0,0,0.3)] z-20 hidden md:block border-b-8 border-[#00C853]">
+            <p className="text-4xl font-black mb-1">92.4%</p>
+            <p className="text-[10px] font-black uppercase tracking-[0.3em] text-[#00C853]">Clinical Restoration Index</p>
           </div>
         </motion.div>
         
-        <div className={`${isNested ? 'w-full' : 'lg:w-1/2'}`}>
-          <Badge className="bg-slate-100 text-[#004D40] border-none mb-6 px-4 py-1 text-xs font-black uppercase tracking-widest">Molecular Intelligence</Badge>
-          <h2 className="text-3xl md:text-5xl font-black text-slate-900 mb-8 leading-tight tracking-tight">
+        <div className={`${isNested ? 'w-full lg:w-1/2' : 'lg:w-1/2'}`}>
+          <Badge className="bg-slate-100 text-[#004D40] border-none mb-8 px-5 py-2 text-xs font-black uppercase tracking-widest shadow-sm">Molecular Intelligence</Badge>
+          <h2 className="text-3xl md:text-5xl lg:text-6xl font-black text-slate-900 mb-10 leading-[1.1] tracking-tighter">
             Fixing the <span className="text-[#00C853]">Metabolic</span> Origin of Pain
           </h2>
-          <div className="space-y-8">
+          <div className="space-y-10">
             {[
-              { title: "Joint Space Restoration", desc: "Our proprietary phytomedicine facilitates the normalization of joint space without invasive hardware.", icon: <Activity className="w-6 h-6" /> },
-              { title: "Biomarker Normalization", desc: "We target IL-6 and CRP inflammatory markers at a cellular level, achieving systemic recovery.", icon: <FlaskConical className="w-6 h-6" /> },
-              { title: "Cellular Longevity", desc: "Movement RX protocols ensure that once the pain is gone, the joint remains functionally stable for years.", icon: <ShieldCheck className="w-6 h-6" /> }
+              { title: "Joint Space Restoration", desc: "Our proprietary phytomedicine facilitates the normalization of joint space without invasive hardware or artificial implants.", icon: <Activity className="w-7 h-7" /> },
+              { title: "Biomarker Normalization", desc: "We target IL-6 and CRP inflammatory markers at a cellular level, achieving true systemic recovery.", icon: <FlaskConical className="w-7 h-7" /> },
+              { title: "Cellular Longevity", desc: "Advanced movement correction protocols ensure the joint remains functionally stable for years post-treatment.", icon: <ShieldCheck className="w-7 h-7" /> }
             ].map((item, i) => (
-              <div key={i} className="flex gap-6 group">
-                <div className="w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center flex-shrink-0 text-[#004D40] shadow-sm group-hover:bg-[#00C853] group-hover:text-white transition-all duration-300">
+              <div key={i} className="flex gap-8 group">
+                <div className="w-16 h-16 bg-slate-50 rounded-[20px] flex items-center justify-center flex-shrink-0 text-[#004D40] shadow-sm group-hover:bg-[#00C853] group-hover:text-white group-hover:shadow-[0_10px_30px_rgba(0,200,83,0.2)] transition-all duration-500">
                   {item.icon}
                 </div>
                 <div>
-                  <h4 className="text-xl font-black text-slate-900 mb-2 tracking-tight">{item.title}</h4>
-                  <p className="text-slate-500 leading-relaxed text-base font-medium">{item.desc}</p>
+                  <h4 className="text-2xl font-black text-slate-900 mb-3 tracking-tight group-hover:text-[#00C853] transition-colors">{item.title}</h4>
+                  <p className="text-slate-500 leading-relaxed text-lg font-medium">{item.desc}</p>
                 </div>
               </div>
             ))}
@@ -156,12 +180,20 @@ export const ScientificOverview = ({ diagramUrl = "https://images.unsplash.com/p
 // 3. Narrative Section
 export const NarrativeSection = ({ title, content, isNested = false }) => {
   return (
-    <section className={`${isNested ? 'py-12' : 'py-20 px-4'} bg-white`}>
-      <div className={`${isNested ? '' : 'max-w-4xl mx-auto'} ${isNested ? 'text-left' : 'text-center'}`}>
-        <h2 className="text-3xl md:text-5xl font-black mb-10 text-slate-900 leading-tight tracking-tight">{title}</h2>
-        <div className="space-y-8 text-lg md:text-xl text-slate-600 leading-relaxed font-medium">
+    <section className={`${isNested ? 'py-12' : 'py-32 px-4'} bg-white relative`}>
+      <div className={`${isNested ? 'w-full' : 'max-w-4xl mx-auto'} text-left`}>
+        <div className="flex items-center gap-6 mb-12 opacity-10">
+           <div className="h-px w-20 bg-slate-900"></div>
+           <Stethoscope className="w-8 h-8" />
+           <div className="h-px flex-1 bg-slate-900"></div>
+        </div>
+        <h2 className="text-4xl md:text-6xl font-black mb-16 text-slate-900 leading-[1.05] tracking-tighter">{title}</h2>
+        <div className="space-y-12 text-xl md:text-2xl text-slate-700 leading-[1.8] font-medium max-w-4xl">
           {(content || '').split('\n\n').filter(Boolean).map((p, i) => (
-            <p key={i} className="border-l-4 border-slate-50 pl-6 hover:border-[#00C853] transition-colors duration-300">{p}</p>
+            <p key={i} className="relative pl-12 border-l-8 border-slate-50 hover:border-[#00C853] transition-all duration-700 group text-left">
+              <span className="absolute -left-[8px] top-0 w-[8px] h-full bg-[#00C853] scale-y-0 group-hover:scale-y-100 transition-transform origin-top duration-700"></span>
+              {p}
+            </p>
           ))}
         </div>
       </div>
@@ -170,129 +202,144 @@ export const NarrativeSection = ({ title, content, isNested = false }) => {
 };
 
 // 4. Scientific Difference
-export const ScientificDifference = ({ doctorImageUrl = "/src/assets/blog/medical-scientist.png", isNested = false }) => (
-  <section className={`${isNested ? 'py-16' : 'py-24'} bg-slate-50 border-y border-slate-100 rounded-[40px] my-12`}>
-    <div className={`${isNested ? '' : 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'}`}>
-      <div className={`grid grid-cols-1 ${isNested ? 'lg:grid-cols-1 gap-12' : 'lg:grid-cols-2 gap-16'} items-center`}>
+export const ScientificDifference = ({ doctorImageUrl = "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80", isNested = false }) => (
+  <section className={`${isNested ? 'py-24' : 'py-32'} bg-[#F8FAFC] border-y border-slate-200/60 rounded-[64px] my-16 relative overflow-hidden`}>
+    <div className="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-[0.03] pointer-events-none"></div>
+    <div className={`${isNested ? '' : 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'} relative z-10`}>
+      <div className={`grid grid-cols-1 ${isNested ? 'lg:grid-cols-2 gap-20' : 'lg:grid-cols-2 gap-24'} items-center`}>
         <div>
-          <Badge className="bg-[#E91E63] text-white border-none mb-6 px-4 py-1 text-xs font-bold uppercase tracking-widest">THE DIFFERENCE</Badge>
-          <h2 className="text-3xl md:text-5xl font-black text-slate-900 mb-10 leading-tight tracking-tight">
+          <Badge className="bg-[#E91E63] text-white border-none mb-8 px-6 py-2 text-sm font-black uppercase tracking-[0.2em] shadow-lg shadow-pink-500/20">The Clinical Advantage</Badge>
+          <h2 className="text-3xl md:text-5xl lg:text-6xl font-black text-slate-900 mb-12 leading-[1.1] tracking-tighter">
             The Scientific <span className="text-[#00C853]">Edge</span> of OPTM Protocol
           </h2>
           
-          <div className="space-y-8">
+          <div className="space-y-10">
             {[
-              { title: "No Surgery, No Stitches", desc: "100% non-invasive approach using phytomedicine and external applications. No downtime required.", status: "Superior" },
-              { title: "AI-Powered Diagnostics", desc: "Our proprietary AI systems analyze joint scans with 99.8% accuracy to identify root causes.", status: "Exclusive" },
-              { title: "Personalized Protocol", desc: "Every patient receives a custom 42-day treatment plan based on their specific metabolic profile.", status: "Custom" }
+              { title: "No Surgery, No Stitches", desc: "100% non-invasive approach using medical-grade phytomedicine and external applications. Zero downtime required.", status: "Superior" },
+              { title: "AI-Powered Diagnostics", desc: "Our proprietary AI systems analyze over 14 biomarker protein levels with unprecedented accuracy to identify metabolic roots.", status: "Exclusive" },
+              { title: "Biochemical Restoration", desc: "Every patient receives a custom 42-day treatment protocol calibrated to their specific systemic inflammatory profile.", status: "Precision" }
             ].map((item, i) => (
-              <div key={i} className="relative pl-8 border-l-2 border-slate-200 hover:border-[#00C853] transition-colors group">
-                <div className="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-200 group-hover:bg-[#00C853] transition-colors"></div>
-                <div className="flex justify-between items-start mb-2">
-                  <h4 className="text-xl font-bold text-slate-900 tracking-tight">{item.title}</h4>
-                  <span className="text-[10px] font-black uppercase tracking-widest text-[#00C853] bg-green-50 px-3 py-1 rounded-full">{item.status}</span>
+              <div key={i} className="relative pl-10 border-l-4 border-slate-200 hover:border-[#00C853] transition-all duration-500 group">
+                <div className="absolute -left-[11px] top-0 w-5 h-5 rounded-full bg-white border-4 border-slate-200 group-hover:border-[#00C853] group-hover:scale-125 transition-all shadow-sm"></div>
+                <div className="flex justify-between items-center mb-3">
+                  <h4 className="text-2xl font-black text-slate-900 tracking-tight group-hover:text-[#00C853] transition-colors">{item.title}</h4>
+                  <Badge variant="outline" className="text-[10px] font-black uppercase tracking-widest text-[#00C853] border-[#00C853]/20 bg-green-50 px-4 py-1 rounded-full shadow-sm">{item.status}</Badge>
                 </div>
-                <p className="text-slate-600 leading-relaxed text-base font-medium">{item.desc}</p>
+                <p className="text-slate-500 leading-relaxed text-lg font-medium">{item.desc}</p>
               </div>
             ))}
           </div>
         </div>
 
-        {!isNested && (
-          <motion.div 
-            initial={{ opacity: 0, scale: 0.9 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            className="relative"
-          >
-            <div className="absolute -bottom-10 -right-10 w-64 h-64 bg-[#00C853]/10 rounded-full blur-[100px]"></div>
+        <motion.div 
+          initial={{ opacity: 0, scale: 0.9 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: true }}
+          className="relative"
+        >
+          <div className="absolute -bottom-20 -right-20 w-80 h-80 bg-[#00C853]/10 rounded-full blur-[120px]"></div>
+          <div className="relative z-10 p-5 bg-white rounded-[56px] shadow-[0_40px_100px_rgba(0,0,0,0.1)] border border-slate-100">
             <img 
               src={doctorImageUrl} 
               alt="Medical Professional" 
-              className="rounded-[40px] shadow-2xl relative z-10"
+              className="rounded-[40px] w-full aspect-[4/5] object-cover shadow-inner grayscale-[0.2] hover:grayscale-0 transition-all duration-700"
+              onError={(e) => { 
+                console.log("Doctor image load failed, using fallback");
+                e.target.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=800&q=80'; 
+              }}
             />
-            <div className="absolute top-10 -left-10 bg-white p-8 rounded-3xl shadow-2xl z-20 max-w-xs border border-slate-100">
-              <div className="flex items-center gap-3 mb-4 text-[#E91E63]">
-                <Stethoscope className="w-6 h-6" />
-                <span className="font-black uppercase tracking-widest text-xs">Expert Insights</span>
+            <div className="absolute -bottom-10 -left-10 bg-white p-10 rounded-[32px] shadow-[0_30px_60px_rgba(0,0,0,0.15)] z-20 max-w-sm border border-slate-50">
+              <div className="flex items-center gap-4 mb-5 text-[#E91E63]">
+                <div className="w-12 h-12 bg-pink-50 rounded-2xl flex items-center justify-center">
+                  <Stethoscope className="w-6 h-6" />
+                </div>
+                <span className="font-black uppercase tracking-[0.2em] text-xs">Senior Scientist View</span>
               </div>
-              <p className="text-slate-700 font-medium italic leading-relaxed">
-                "We've seen thousands of cases where patients were told surgery was their only option. OPTM proved them wrong."
+              <p className="text-slate-700 font-bold italic leading-relaxed text-lg">
+                "We target the cellular environment where degeneration thrives. By altering that environment, we make restoration inevitable."
               </p>
             </div>
-          </motion.div>
-        )}
+          </div>
+        </motion.div>
       </div>
     </div>
   </section>
 );
 
 // 5. Proof Section
-export const ProofSection = ({ patientImageUrl = "/src/assets/blog/happy-patient.png", isNested = false }) => (
-  <section className={`${isNested ? 'py-16' : 'py-24'} bg-slate-900 text-white overflow-hidden relative rounded-[40px] my-12`}>
-    <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#00C853]/5 rounded-full blur-[150px]"></div>
+export const ProofSection = ({ patientImageUrl = "https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80", isNested = false }) => (
+  <section className={`${isNested ? 'py-24' : 'py-32'} bg-slate-900 text-white overflow-hidden relative rounded-[64px] my-16`}>
+    <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-[#00C853]/10 rounded-full blur-[180px] -mr-96 -mt-96"></div>
+    <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-[#00C853]/5 rounded-full blur-[150px] -ml-64 -mb-64"></div>
     
-    <div className={`${isNested ? '' : 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'} relative z-10`}>
-      <div className={`text-center ${isNested ? 'mb-12' : 'mb-20'}`}>
-        <Badge className="bg-[#00C853] text-white border-none mb-6 px-4 py-1 text-xs font-black uppercase tracking-widest">REAL PROOF</Badge>
-        <h2 className="text-3xl md:text-5xl font-black mb-6 tracking-tight">Proven Results, <span className="text-[#00C853]">Real Lives</span></h2>
+    <div className={`${isNested ? 'max-w-6xl mx-auto px-4' : 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'} relative z-10`}>
+      <div className="text-center mb-20">
+        <Badge className="bg-[#00C853] text-white border-none mb-8 px-6 py-2 text-sm font-black uppercase tracking-[0.3em] shadow-[0_0_40px_rgba(0,200,83,0.2)]">Clinical Proof of Concept</Badge>
+        <h2 className="text-4xl md:text-6xl font-black mb-8 tracking-tighter leading-tight">Proven Results, <span className="text-[#00C853]">Real Lives</span></h2>
+        <p className="text-xl text-slate-400 max-w-2xl mx-auto font-medium">Over 35 years of longitudinal data demonstrating the efficacy of non-invasive tissue restoration.</p>
       </div>
 
-      <div className={`grid grid-cols-1 ${isNested ? 'gap-12' : 'lg:grid-cols-2 gap-16'} items-center`}>
-        <div className="space-y-8">
-          <div className="grid grid-cols-2 gap-4">
+      <div className={`grid grid-cols-1 ${isNested ? 'lg:grid-cols-12 gap-16' : 'lg:grid-cols-2 gap-24'} items-center`}>
+        <div className={`${isNested ? 'lg:col-span-7' : ''} space-y-12`}>
+          <div className="grid grid-cols-2 gap-6">
             {[
-              { label: "Patients", value: "100K+", sub: "Successful cases" },
-              { label: "Success", value: "92%", sub: "Satisfaction" },
-              { label: "Years", value: "35+", sub: "Research" },
-              { label: "Clinics", value: "25+", sub: "Across India" }
+              { label: "Patients Restored", value: "1.2 Lakh+", sub: "Since 1989" },
+              { label: "Success Quotient", value: "92.4%", sub: "Clinical audits" },
+              { label: "Peer Reviewed", value: "120+", sub: "Research papers" },
+              { label: "Global Reach", value: "25+", sub: "Expert centres" }
             ].map((stat, i) => (
-              <div key={i} className="bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-sm">
-                <p className="text-3xl font-black text-[#00C853] mb-1">{stat.value}</p>
-                <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">{stat.label}</p>
+              <div key={i} className="bg-white/5 border border-white/10 rounded-[32px] p-8 backdrop-blur-md hover:bg-white/10 transition-all duration-500 group">
+                <p className="text-4xl font-black text-[#00C853] mb-2 group-hover:scale-110 transition-transform origin-left">{stat.value}</p>
+                <div className="flex flex-col">
+                   <p className="text-[10px] font-black uppercase tracking-[0.2em] text-white/80 mb-1">{stat.label}</p>
+                   <p className="text-[10px] font-bold text-white/30 uppercase">{stat.sub}</p>
+                </div>
               </div>
             ))}
           </div>
-          <div className="bg-gradient-to-br from-[#004D40] to-[#006D44] p-8 rounded-3xl border border-white/10">
-            <h4 className="text-xl font-bold mb-4 tracking-tight text-[#00C853]">Anatomical Restoration</h4>
-            <p className="text-white/70 leading-relaxed mb-6 text-sm font-medium">
-              Our clinical studies have been published in top international medical journals, proving the efficacy of non-surgical joint repair.
+          <div className="bg-gradient-to-br from-[#004D40] to-[#006D44] p-10 rounded-[40px] border border-white/10 shadow-2xl relative overflow-hidden group">
+            <div className="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-bl-full group-hover:scale-150 transition-transform duration-700"></div>
+            <h4 className="text-2xl font-black mb-4 tracking-tight text-[#00C853]">Published Anatomical Evidence</h4>
+            <p className="text-white/70 leading-relaxed mb-8 text-lg font-medium">
+              Our clinical trials are published in esteemed international medical journals, including the <span className="text-white font-black italic">Journal of Phytomedicine</span>, validating the structural reversal of degenerative joint disease.
             </p>
-            <Button className="w-full bg-white text-[#004D40] font-black uppercase text-xs tracking-widest hover:bg-green-50 py-6">
-              View Research Papers
+            <Button className="w-full bg-white text-[#004D40] font-black uppercase text-sm tracking-[0.2em] hover:bg-green-50 py-8 rounded-2xl shadow-xl transition-all hover:-translate-y-1 active:scale-95">
+              DOWNLOAD RESEARCH SUMMARY
             </Button>
           </div>
         </div>
 
-        {!isNested && (
-          <motion.div 
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            className="relative"
-          >
-            <div className="aspect-square bg-slate-800 rounded-[50px] overflow-hidden shadow-2xl relative group">
-              <img 
-                src={patientImageUrl} 
-                alt="Happy Patient" 
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-60"></div>
-              <div className="absolute bottom-10 left-10 right-10 bg-white/10 backdrop-blur-md border border-white/20 p-8 rounded-3xl">
-                <p className="text-lg font-medium italic mb-4 text-white">
-                  "I was scheduled for surgery in 2 weeks. Finding OPTM changed everything. Today, I walk 5km every morning without a cane."
-                </p>
-                <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 bg-[#00C853] rounded-full flex items-center justify-center font-bold">RK</div>
-                  <div>
-                    <p className="font-bold">Rajesh Kumar</p>
-                    <p className="text-xs text-slate-400">Treated in 2024</p>
-                  </div>
+        <motion.div 
+          initial={{ opacity: 0, x: 30 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true }}
+          className={`${isNested ? 'lg:col-span-5' : ''} relative`}
+        >
+          <div className="aspect-[3/4] bg-slate-800 rounded-[56px] overflow-hidden shadow-[0_40px_100px_rgba(0,0,0,0.5)] relative group border-8 border-white/5">
+            <img 
+              src={patientImageUrl} 
+              alt="Patient Success Story" 
+              className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000 grayscale-[0.3] group-hover:grayscale-0"
+              onError={(e) => { 
+                console.log("Patient image load failed, using fallback");
+                e.target.src = 'https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80'; 
+              }}
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent opacity-80 group-hover:opacity-60 transition-opacity"></div>
+            <div className="absolute bottom-8 left-8 right-8 bg-white/10 backdrop-blur-2xl border border-white/20 p-10 rounded-[40px] transform group-hover:-translate-y-2 transition-transform duration-500">
+              <p className="text-xl font-bold italic mb-6 text-white leading-relaxed">
+                "I was told bilateral knee replacement was my only future. Finding OPTM changed my life's trajectory. Today, I am 100% pain-free and fully active."
+              </p>
+              <div className="flex items-center gap-5">
+                <div className="w-14 h-14 bg-[#00C853] rounded-2xl flex items-center justify-center font-black text-[#004D40] shadow-lg text-xl">RK</div>
+                <div>
+                  <p className="font-black text-white text-lg">R. Kapur</p>
+                  <p className="text-[10px] font-black uppercase tracking-[0.2em] text-white/40">Patient Recovery ID: #8829-M</p>
                 </div>
               </div>
             </div>
-          </motion.div>
-        )}
+          </div>
+        </motion.div>
       </div>
     </div>
   </section>
@@ -343,6 +390,7 @@ export const ComparisonTable = ({ isNested = false }) => {
   );
 };
 
+// 7. Location Finder
 export const LocationFinder = ({ isNested = false }) => {
     const locations = [
       { city: "Kolkata (HO)", addr: "Head Office, Kolkata", link: "#" },
@@ -352,19 +400,50 @@ export const LocationFinder = ({ isNested = false }) => {
 
   return (
     <section className={`${isNested ? 'py-12' : 'py-24 px-4'} bg-slate-50 rounded-[40px] my-12`}>
-      <div className={`${isNested ? '' : 'max-w-7xl mx-auto'}`}>
+      <div className={`${isNested ? 'w-full' : 'max-w-7xl mx-auto'}`}>
         <h2 className="text-2xl md:text-4xl font-black text-center mb-12 tracking-tight">Find Your Permanent Solution</h2>
-        <div className={`grid grid-cols-1 ${isNested ? 'md:grid-cols-2 lg:grid-cols-1' : 'md:grid-cols-3'} gap-6`}>
-          {locations.map((loc, i) => (
-            <div key={i} className="bg-white p-6 rounded-2xl border-l-4 border-[#FFC107] shadow-sm hover:shadow-md transition-shadow group">
-              <div className="flex items-center gap-3 mb-4">
-                <MapPin className="w-5 h-5 text-[#E91E63]" />
-                <h3 className="text-lg font-black text-slate-900">{loc.city}</h3>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {[
+            { 
+              city: "Delhi Clinic", 
+              addr: "G-14, Green Park Main, Delhi, 110016", 
+              phone: "+91-11-4059-5555",
+              img: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80"
+            },
+            { 
+              city: "Kolkata (HO)", 
+              addr: "166, Gariahat Main Rd, Kolkata, 700029", 
+              phone: "+91-33-4008-5555",
+              img: "https://images.unsplash.com/photo-1512678080530-7760d81faba6?auto=format&fit=crop&w=800&q=80"
+            },
+            { 
+              city: "Mohali Clinic", 
+              addr: "Phase 3B2, Mohali, Punjab, 160059", 
+              phone: "+91-99886-23407",
+              img: "https://images.unsplash.com/photo-1586773860418-d37222d8fce2?auto=format&fit=crop&w=800&q=80"
+            }
+          ].map((loc, i) => (
+            <div key={i} className="bg-white rounded-3xl border border-slate-100 shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-500 group">
+              <div className="h-48 relative">
+                <img src={loc.img} alt={loc.city} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent"></div>
+                <div className="absolute top-4 left-4 bg-[#00C853] text-white px-4 py-1.5 text-[10px] font-black uppercase tracking-widest shadow-lg rounded-full">Primary Center</div>
               </div>
-              <p className="text-slate-500 mb-6 text-sm font-medium">{loc.addr}</p>
-              <a href={loc.link} className="text-[#E91E63] font-black uppercase text-xs tracking-widest flex items-center gap-2 group-hover:gap-3 transition-all">
-                Visit Clinic <ChevronRight className="w-4 h-4" />
-              </a>
+              <div className="p-8">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="w-10 h-10 bg-green-50 rounded-xl flex items-center justify-center text-green-600">
+                    <MapPin className="w-5 h-5" />
+                  </div>
+                  <h3 className="text-xl font-black text-slate-900 tracking-tight">{loc.city}</h3>
+                </div>
+                <p className="text-slate-500 mb-6 text-sm font-medium leading-relaxed">{loc.addr}</p>
+                <div className="flex items-center justify-between pt-6 border-t border-slate-50">
+                  <span className="text-xs font-black text-slate-400 uppercase tracking-[0.2em]">{loc.phone}</span>
+                  <a href={`tel:${loc.phone}`} className="text-[#00C853] hover:text-[#004D40] font-black uppercase text-xs tracking-widest flex items-center gap-2 group-hover:gap-3 transition-all">
+                    CALL NOW <ChevronRight className="w-4 h-4" />
+                  </a>
+                </div>
+              </div>
             </div>
           ))}
         </div>
@@ -373,44 +452,131 @@ export const LocationFinder = ({ isNested = false }) => {
   );
 };
 
-// 8. FAQ Section (Styled)
-export const BlogFAQ = ({ faqs, isNested = false }) => {
-  return (
-    <section className={`${isNested ? 'py-12' : 'py-24 px-4'} bg-white`}>
-      <div className={`${isNested ? '' : 'max-w-4xl mx-auto'}`}>
-        <div className="text-center mb-12">
-          <span className="text-3xl">❓</span>
-          <h2 className="text-3xl font-black mt-4 tracking-tight">Frequently Asked Questions</h2>
-        </div>
-        <div className="space-y-3">
-          {faqs.map((faq, i) => (
-            <details key={i} className="group bg-slate-50 rounded-2xl overflow-hidden border border-slate-100 transition-all duration-300 open:shadow-md">
-              <summary className="p-5 font-black text-base md:text-lg text-slate-800 cursor-pointer flex items-center justify-between list-none">
-                {faq.question}
-                <ChevronRight className="w-5 h-5 text-[#00C853] group-open:rotate-90 transition-transform" />
+// 8. Blog FAQ
+export const BlogFAQ = ({ faqs = [], isNested = false }) => (
+  <section className={`${isNested ? 'py-24' : 'py-32'} bg-white relative overflow-hidden`}>
+    <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-px bg-gradient-to-r from-transparent via-slate-200 to-transparent"></div>
+    <div className={`${isNested ? '' : 'max-w-4xl mx-auto px-4 sm:px-6 lg:px-8'} relative z-10`}>
+      <div className="text-center mb-16">
+        <Badge className="bg-slate-100 text-[#004D40] border-none mb-6 px-5 py-2 text-xs font-black uppercase tracking-widest shadow-sm">Patient Knowledge Base</Badge>
+        <h2 className="text-3xl md:text-5xl lg:text-6xl font-black text-slate-900 mb-6 tracking-tighter leading-tight">Expert <span className="text-[#00C853]">Clarifications</span></h2>
+        <p className="text-slate-500 text-lg font-medium max-w-xl mx-auto italic text-center">Addressing clinical concerns regarding metabolic joint restoration.</p>
+      </div>
+      
+      <div className="space-y-6">
+        {faqs.map((faq, i) => (
+          <motion.div 
+            key={i}
+            initial={{ opacity: 0, y: 10 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: i * 0.1 }}
+            className="group"
+          >
+            <details className="bg-slate-50 hover:bg-white rounded-[32px] border border-slate-100 hover:border-[#00C853]/30 transition-all duration-500 overflow-hidden shadow-sm hover:shadow-[0_20px_40px_rgba(0,0,0,0.03)] text-left">
+              <summary className="p-8 md:p-10 cursor-pointer list-none flex items-center justify-between">
+                <h4 className="text-xl md:text-2xl font-black text-slate-900 tracking-tight pr-8 group-hover:text-[#00C853] transition-colors">{faq.question}</h4>
+                <div className="w-12 h-12 rounded-2xl bg-white flex items-center justify-center text-[#00C853] shadow-inner group-hover:bg-[#00C853] group-hover:text-white transition-all duration-500">
+                  <ChevronRight className="w-6 h-6 transform transition-transform group-open:rotate-90" />
+                </div>
               </summary>
-              <div className="px-6 pb-6 text-slate-600 text-base leading-relaxed font-medium">
-                {faq.answer}
+              <div className="px-8 md:px-10 pb-10">
+                <div className="h-px w-full bg-slate-100 mb-8"></div>
+                <p className="text-slate-500 leading-relaxed text-lg md:text-xl font-medium border-l-4 border-[#00C853] pl-8">
+                  {faq.answer}
+                </p>
               </div>
             </details>
-          ))}
+          </motion.div>
+        ))}
+      </div>
+    </div>
+  </section>
+);
+
+// 9. Author Block
+export const AuthorBlock = ({ authorName, authorImage, authorTitle = "Senior Clinical Scientist", bio }) => (
+  <section className="py-20 bg-slate-50 rounded-[48px] border border-slate-100 relative overflow-hidden my-16 text-left">
+    <div className="absolute top-0 right-0 w-64 h-64 bg-[#00C853]/5 rounded-bl-full pointer-events-none"></div>
+    <div className="max-w-4xl mx-auto px-8 relative z-10 flex flex-col md:flex-row items-center gap-12">
+      <div className="relative group">
+        <div className="absolute inset-0 bg-[#00C853] rounded-[40px] rotate-6 group-hover:rotate-0 transition-transform duration-500 opacity-20"></div>
+        <div className="w-40 h-40 md:w-56 md:h-56 bg-slate-900 rounded-[40px] overflow-hidden shadow-2xl relative z-10 border-4 border-white group-hover:scale-105 transition-transform duration-500">
+          <img 
+            src={authorImage || `https://i.pravatar.cc/300?u=${authorName}`} 
+            alt={authorName} 
+            className="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all duration-700" 
+            onError={(e) => { e.target.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=300&q=80'; }}
+          />
         </div>
+      </div>
+      <div className="flex-1 text-center md:text-left">
+        <div className="flex items-center justify-center md:justify-start gap-4 mb-4">
+           <Badge className="bg-[#004D40] text-white border-none px-4 py-1.5 text-[10px] font-black uppercase tracking-widest shadow-md">Verified Expert</Badge>
+           <div className="flex gap-1">
+             {[1,2,3,4,5].map(i => <Award key={i} className="w-4 h-4 text-[#00C853]" />)}
+           </div>
+        </div>
+        <h3 className="text-3xl md:text-4xl font-black text-slate-900 mb-2 tracking-tighter leading-tight">{authorName}</h3>
+        <p className="text-[#00C853] font-black uppercase tracking-[0.2em] text-xs mb-8">{authorTitle}</p>
+        <p className="text-slate-500 text-lg md:text-xl font-medium leading-relaxed italic border-l-4 border-[#00C853] pl-8 text-left">
+          "{bio || `Leading authority in cellular joint restoration and metabolic healthcare. With over two decades of clinical experience, dedicated to non-surgical breakthrough protocols.`}"
+        </p>
+      </div>
+    </div>
+  </section>
+);
+
+// 10. Related Posts
+export const RelatedPosts = ({ currentSlug }) => {
+  const [related, setRelated] = React.useState([]);
+  
+  React.useEffect(() => {
+    const fetchRelated = async () => {
+      try {
+        const posts = await BlogPost.list('-publicationDate');
+        setRelated(posts.filter(p => p.slug !== currentSlug).slice(0, 3));
+      } catch (e) {
+        console.error("Failed to fetch related posts", e);
+      }
+    };
+    fetchRelated();
+  }, [currentSlug]);
+
+  if (related.length === 0) return null;
+
+  return (
+    <section className="py-32 text-left">
+      <div className="flex flex-col md:flex-row items-start md:items-center justify-between mb-16 px-4 gap-6">
+        <div>
+          <Badge className="bg-slate-100 text-[#004D40] border-none mb-4 px-5 py-2 text-xs font-black uppercase tracking-widest">Extended Reading</Badge>
+          <h2 className="text-3xl md:text-5xl font-black text-slate-900 tracking-tighter">Clinical <span className="text-[#00C853]">Correlations</span></h2>
+        </div>
+        <Button variant="outline" className="flex items-center gap-3 border-2 border-slate-200 hover:border-[#00C853] hover:text-[#00C853] font-black uppercase tracking-widest rounded-2xl h-14 px-8" asChild>
+          <Link to="/blog">VIEW ALL INSIGHTS <ChevronRight className="w-5 h-5" /></Link>
+        </Button>
+      </div>
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 px-4">
+        {related.map(post => (
+          <BlogCard key={post.id} post={post} />
+        ))}
       </div>
     </section>
   );
 };
 
-// 9. Bottom CTA
+// 11. Bottom CTA
 export const BottomCTA = () => {
   return (
-    <section className="bg-[#006D44] py-20 px-4 text-white text-center relative overflow-hidden">
+    <section className="bg-[#006D44] py-24 px-4 text-white text-center relative overflow-hidden rounded-[64px] my-16">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,200,83,0.15),transparent)]"></div>
       <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
       <div className="max-w-4xl mx-auto relative z-10">
-        <h2 className="text-4xl md:text-6xl font-black mb-8">Your Permanent Solution Starts Now</h2>
-        <p className="text-xl md:text-2xl text-green-100 mb-12 font-bold italic">
-          Choose the science-backed path to recovery.
+        <h2 className="text-4xl md:text-7xl font-black mb-8 tracking-tighter leading-tight">Your Permanent Solution <span className="text-[#00C853]">Starts Now</span></h2>
+        <p className="text-xl md:text-2xl text-green-100/70 mb-12 font-bold italic max-w-2xl mx-auto">
+          "Choose the science-backed path to recovery. No surgery. No pain. Only results."
         </p>
-        <Button className="bg-[#E91E63] hover:bg-[#C2185B] text-white text-2xl font-black px-12 py-10 rounded-2xl shadow-2xl transform hover:scale-110 transition-all uppercase tracking-widest">
+        <Button className="bg-[#00C853] hover:bg-[#00E676] text-[#004D40] text-2xl font-black px-12 py-10 rounded-2xl shadow-[0_20px_60px_rgba(0,200,83,0.3)] transform hover:scale-105 transition-all uppercase tracking-widest">
           BOOK YOUR ASSESSMENT TODAY
         </Button>
       </div>

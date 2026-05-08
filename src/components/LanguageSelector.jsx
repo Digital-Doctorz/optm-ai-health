@@ -17,11 +17,11 @@ export default function LanguageSelector() {
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
         <button
-          className="flex items-center gap-2 px-4 py-2 bg-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-200 hover:border-green-500"
+          className="flex items-center gap-1.5 px-2.5 py-1.5 bg-slate-50 hover:bg-slate-100 rounded-lg transition-all duration-300 border border-slate-200 hover:border-green-500 group"
           aria-label="Change language"
         >
-          <Globe className="w-4 h-4 text-green-600" />
-          <span className="text-sm font-semibold text-gray-700">
+          <Globe className="w-3.5 h-3.5 text-green-600 group-hover:rotate-12 transition-transform" />
+          <span className="text-[10px] font-black uppercase tracking-widest text-slate-600">
             {currentLanguage?.nativeName || 'English'}
           </span>
         </button>
