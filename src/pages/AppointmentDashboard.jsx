@@ -16,7 +16,7 @@ import {
   LogIn
 } from "lucide-react";
 import { base44 } from '@/api/base44Client';
-import { Appointment } from "@/entities/Appointment";
+import { Appointment } from "../entities/Appointment";
 import { useAuth } from "@/lib/AuthContext";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -74,6 +74,7 @@ export default function AppointmentDashboard() {
   const [locationFilter, setLocationFilter] = useState("All");
   const [dateFilter, setDateFilter] = useState("All");
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
+  const [isEditModalOpen, setIsEditModalOpen] = useState(false);
   const [selectedAppointment, setSelectedAppointment] = useState(null);
   const [isViewModalOpen, setIsViewModalOpen] = useState(false);
   const [isDeleteModalOpen, setIsDeleteModalOpen] = useState(false);
@@ -542,7 +543,7 @@ export default function AppointmentDashboard() {
                               </div>
                             </td>
                             <td className="px-6 py-4 whitespace-nowrap">
-                              <Badge className={`${getStatusColor(appointment.status)} border`}>
+                              <Badge variant="outline" className={`${getStatusColor(appointment.status)} border`}>
                                 <div className="flex items-center">
                                   {getStatusIcon(appointment.status)}
                                   <span className="ml-1">{appointment.status}</span>
@@ -679,7 +680,7 @@ export default function AppointmentDashboard() {
                   </div>
                   <div>
                     <label className="text-sm font-medium text-gray-500">Status</label>
-                    <Badge className={`${getStatusColor(selectedAppointment.status)} border mt-1`}>
+                    <Badge variant="outline" className={`${getStatusColor(selectedAppointment.status)} border mt-1`}>
                       <div className="flex items-center">
                         {getStatusIcon(selectedAppointment.status)}
                         <span className="ml-1">{selectedAppointment.status}</span>
