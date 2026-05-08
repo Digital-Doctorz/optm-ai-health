@@ -44,7 +44,12 @@ try {
         ExtractDataFromUploadedFile: async (...args) => {
           return { data: null };
         },
-      }
+      },
+    },
+    auth: {
+      me: async () => null,
+      redirectToLogin: (url) => { console.log('Redirect to login:', url); },
+      logout: (url) => { console.log('Logout:', url); },
     }
   };
 }

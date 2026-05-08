@@ -18,9 +18,9 @@ export const AuthProvider = ({ children }) => {
   }, []);
 
   const checkAppState = async () => {
-    // Public website — skip auth checks, render immediately
+    // Check user authentication status on app start
+    await checkUserAuth();
     setIsLoadingPublicSettings(false);
-    setIsLoadingAuth(false);
   };
 
   const checkUserAuth = async () => {
