@@ -15,7 +15,8 @@ import {
   ScientificDifference, 
   ProofSection, 
   ComparisonTable, 
-  BlogFAQ 
+  BlogFAQ,
+  LocationFinder
 } from '@/components/blog/BlogLandingSections';
 import { generateBlogPostSchema, generateFAQSchema } from '@/components/blog/BlogPostSEO';
 import { BlogPost } from '@/entities/BlogPost';

@@ -160,7 +160,7 @@ export const NarrativeSection = ({ title, content, isNested = false }) => {
       <div className={`${isNested ? '' : 'max-w-4xl mx-auto'} ${isNested ? 'text-left' : 'text-center'}`}>
         <h2 className="text-3xl md:text-5xl font-black mb-10 text-slate-900 leading-tight tracking-tight">{title}</h2>
         <div className="space-y-8 text-lg md:text-xl text-slate-600 leading-relaxed font-medium">
-          {content.split('\n\n').map((p, i) => (
+          {(content || '').split('\n\n').filter(Boolean).map((p, i) => (
             <p key={i} className="border-l-4 border-slate-50 pl-6 hover:border-[#00C853] transition-colors duration-300">{p}</p>
           ))}
         </div>

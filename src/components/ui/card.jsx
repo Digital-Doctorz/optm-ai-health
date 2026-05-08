@@ -2,10 +2,7 @@ import * as React from "react"
 
 import { cn } from "@/lib/utils"
 
-/**
- * @param {{ className?: string, children?: React.ReactNode }} props
- * @param {React.ForwardedRef<HTMLDivElement>} ref
- */
+/** @type {React.ForwardRefExoticComponent<React.HTMLAttributes<HTMLDivElement>>} */
 const Card = React.forwardRef(({ className, children, ...props }, ref) => (
   <div
     ref={ref}
@@ -16,10 +13,7 @@ const Card = React.forwardRef(({ className, children, ...props }, ref) => (
 ))
 Card.displayName = "Card"
 
-/**
- * @param {{ className?: string, children?: React.ReactNode }} props
- * @param {React.ForwardedRef<HTMLDivElement>} ref
- */
+/** @type {React.ForwardRefExoticComponent<React.HTMLAttributes<HTMLDivElement>>} */
 const CardHeader = React.forwardRef(({ className, children, ...props }, ref) => (
   <div
     ref={ref}
@@ -30,10 +24,7 @@ const CardHeader = React.forwardRef(({ className, children, ...props }, ref) => 
 ))
 CardHeader.displayName = "CardHeader"
 
-/**
- * @param {{ className?: string, children?: React.ReactNode }} props
- * @param {React.ForwardedRef<HTMLDivElement>} ref
- */
+/** @type {React.ForwardRefExoticComponent<React.HTMLAttributes<HTMLDivElement>>} */
 const CardTitle = React.forwardRef(({ className, children, ...props }, ref) => (
   <div
     ref={ref}
@@ -44,10 +35,7 @@ const CardTitle = React.forwardRef(({ className, children, ...props }, ref) => (
 ))
 CardTitle.displayName = "CardTitle"
 
-/**
- * @param {{ className?: string, children?: React.ReactNode }} props
- * @param {React.ForwardedRef<HTMLDivElement>} ref
- */
+/** @type {React.ForwardRefExoticComponent<React.HTMLAttributes<HTMLDivElement>>} */
 const CardDescription = React.forwardRef(({ className, children, ...props }, ref) => (
   <div
     ref={ref}
@@ -58,10 +46,7 @@ const CardDescription = React.forwardRef(({ className, children, ...props }, ref
 ))
 CardDescription.displayName = "CardDescription"
 
-/**
- * @param {{ className?: string, children?: React.ReactNode }} props
- * @param {React.ForwardedRef<HTMLDivElement>} ref
- */
+/** @type {React.ForwardRefExoticComponent<React.HTMLAttributes<HTMLDivElement>>} */
 const CardContent = React.forwardRef(({ className, children, ...props }, ref) => (
   <div ref={ref} className={cn("p-6 pt-0", className)} {...props}>
     {children}
@@ -69,10 +54,7 @@ const CardContent = React.forwardRef(({ className, children, ...props }, ref) =>
 ))
 CardContent.displayName = "CardContent"
 
-/**
- * @param {{ className?: string, children?: React.ReactNode }} props
- * @param {React.ForwardedRef<HTMLDivElement>} ref
- */
+/** @type {React.ForwardRefExoticComponent<React.HTMLAttributes<HTMLDivElement>>} */
 const CardFooter = React.forwardRef(({ className, children, ...props }, ref) => (
   <div
     ref={ref}

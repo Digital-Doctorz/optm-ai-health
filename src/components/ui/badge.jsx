@@ -23,7 +23,7 @@ const badgeVariants = cva(
   }
 )
 
-/** @param {{ className?: string, variant?: "default" | "secondary" | "destructive" | "outline" } & React.HTMLAttributes<HTMLDivElement>} props */
+/** @type {React.FC<React.HTMLAttributes<HTMLDivElement> & { variant?: "default" | "secondary" | "destructive" | "outline" }>} */
 function Badge({
   className,
   variant,

@@ -8,6 +8,7 @@ export const SITE_NAME = 'OPTM Healthcare';
 
 // Pages that must NEVER be indexed or appear in sitemap
 export const INTERNAL_PATHS = [
+  '/dashboard',
   '/AppointmentDashboard',
   '/BioMusculoIndex',
   '/LanguageTest',
