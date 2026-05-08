@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import { BlogPost } from '@/entities/BlogPost';
 import { Input } from '@/components/ui/input';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
-import { Search, SlidersHorizontal, Activity, Users as UsersIcon, Award, ChevronRight } from 'lucide-react';
+import { Search, SlidersHorizontal, Activity, Award, ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import BlogCard from '../components/blog/BlogCard';
