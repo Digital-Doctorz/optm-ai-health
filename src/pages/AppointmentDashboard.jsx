@@ -73,6 +73,7 @@ export default function AppointmentDashboard() {
   const [statusFilter, setStatusFilter] = useState("All");
   const [locationFilter, setLocationFilter] = useState("All");
   const [dateFilter, setDateFilter] = useState("All");
+  const [isAddModalOpen, setIsAddModalOpen] = useState(false);
   const [selectedAppointment, setSelectedAppointment] = useState(null);
   const [isViewModalOpen, setIsViewModalOpen] = useState(false);
   const [isEditModalOpen, setIsEditModalOpen] = useState(false); // State for a potential future edit modal
@@ -147,15 +148,18 @@ export default function AppointmentDashboard() {
     // Date filter
     if (dateFilter !== "All") {
       const today = new Date();
+      today.setHours(0, 0, 0, 0);
       const todayStr = format(today, 'yyyy-MM-dd');
       
       if (dateFilter === "Today") {
         filtered = filtered.filter(apt => apt.appointmentDate === todayStr);
       } else if (dateFilter === "This Week") {
-        const weekFromNow = new Date(today.getTime() + 7 * 24 * 60 * 60 * 1000);
+        const nextWeek = new Date(today);
+        nextWeek.setDate(today.getDate() + 7);
         filtered = filtered.filter(apt => {
           const aptDate = new Date(apt.appointmentDate);
-          return aptDate >= today && aptDate <= weekFromNow;
+          aptDate.setHours(0, 0, 0, 0);
+          return aptDate >= today && aptDate <= nextWeek;
         });
       } else if (dateFilter === "This Month") {
         filtered = filtered.filter(apt => {
@@ -165,7 +169,14 @@ export default function AppointmentDashboard() {
       }
     }
 
-    setFilteredAppointments(filtered);
+    // Sort by date (newest first)
+    const sorted = [...filtered].sort((a, b) => {
+      const dateA = new Date(a.appointmentDate || 0);
+      const dateB = new Date(b.appointmentDate || 0);
+      return dateB - dateA;
+    });
+
+    setFilteredAppointments(sorted);
   }, [appointments, searchTerm, statusFilter, locationFilter, dateFilter]);
 
   const handleStatusUpdate = async (appointmentId, newStatus) => {
@@ -276,7 +287,11 @@ export default function AppointmentDashboard() {
                 Welcome back, {user?.full_name || 'Admin'}. Manage and track patient appointments.
               </p>
             </div>
-            <div className="mt-4 sm:mt-0 flex gap-3">
+            <div className="mt-4 sm:mt-0 flex flex-wrap gap-3">
+              <Button onClick={() => setIsAddModalOpen(true)} className="bg-green-600 hover:bg-green-700">
+                <CalendarCheck className="w-4 h-4 mr-2" />
+                New Appointment
+              </Button>
               <Button onClick={loadData} variant="outline" disabled={loading}>
                 <RefreshCw className={`w-4 h-4 mr-2 ${loading ? 'animate-spin' : ''}`} />
                 Refresh
@@ -399,7 +414,7 @@ export default function AppointmentDashboard() {
                 <SelectItem value="All">All Locations</SelectItem>
                 <SelectItem value="Delhi">Delhi</SelectItem>
                 <SelectItem value="Kolkata">Kolkata</SelectItem>
-                <SelectItem value="Mohali">Mohali</SelectItem>
+                <SelectItem value="Panchkula">Panchkula</SelectItem>
               </SelectContent>
             </Select>
 
@@ -739,9 +754,8 @@ export default function AppointmentDashboard() {
                                 </SelectTrigger>
                                 <SelectContent>
                                     <SelectItem value="Delhi">Delhi</SelectItem>
-                                    <SelectItem value="Mumbai">Mumbai</SelectItem>
-                                    <SelectItem value="Bangalore">Bangalore</SelectItem>
                                     <SelectItem value="Kolkata">Kolkata</SelectItem>
+                                    <SelectItem value="Panchkula">Panchkula</SelectItem>
                                 </SelectContent>
                             </Select>
                         </div>
@@ -783,6 +797,111 @@ export default function AppointmentDashboard() {
             </DialogContent>
         </Dialog>
 
+
+
+        <Dialog open={isAddModalOpen} onOpenChange={setIsAddModalOpen}>
+            <DialogContent className="sm:max-w-[600px] max-h-[90vh] overflow-y-auto">
+                <DialogHeader>
+                    <DialogTitle>Add New Appointment</DialogTitle>
+                    <DialogDescription>
+                        Enter details to create a new appointment manually.
+                    </DialogDescription>
+                </DialogHeader>
+                <div className="py-4">
+                   <div className="grid gap-4 py-4">
+                        <div className="grid grid-cols-4 items-center gap-4">
+                            <label className="text-right text-sm font-medium">Name</label>
+                            <Input
+                                id="new-name"
+                                name="name"
+                                className="col-span-3"
+                                placeholder="Patient Name"
+                            />
+                        </div>
+                        <div className="grid grid-cols-4 items-center gap-4">
+                            <label className="text-right text-sm font-medium">Contact</label>
+                            <Input
+                                id="new-contact"
+                                name="contactNumber"
+                                className="col-span-3"
+                                placeholder="Contact Number"
+                            />
+                        </div>
+                        <div className="grid grid-cols-4 items-center gap-4">
+                            <label className="text-right text-sm font-medium">Location</label>
+                            <Select name="location" defaultValue="Delhi">
+                                <SelectTrigger className="col-span-3">
+                                    <SelectValue />
+                                </SelectTrigger>
+                                <SelectContent>
+                                    <SelectItem value="Delhi">Delhi</SelectItem>
+                                    <SelectItem value="Kolkata">Kolkata</SelectItem>
+                                    <SelectItem value="Panchkula">Panchkula</SelectItem>
+                                </SelectContent>
+                            </Select>
+                        </div>
+                        <div className="grid grid-cols-4 items-center gap-4">
+                            <label className="text-right text-sm font-medium">Date</label>
+                            <Input
+                                type="date"
+                                name="appointmentDate"
+                                defaultValue={format(new Date(), 'yyyy-MM-dd')}
+                                className="col-span-3"
+                            />
+                        </div>
+                        <div className="grid grid-cols-4 items-start gap-4">
+                            <label className="text-right text-sm font-medium pt-2">Problem</label>
+                            <textarea
+                                name="problemDescription"
+                                className="col-span-3 flex min-h-[80px] w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                                placeholder="Description of the problem"
+                            />
+                        </div>
+                   </div>
+                </div>
+                <DialogFooter>
+                    <Button variant="outline" onClick={() => setIsAddModalOpen(false)}>
+                        Cancel
+                    </Button>
+                    <Button onClick={async (e) => {
+                        const form = e.currentTarget.closest('.fixed')?.querySelector('div[role="dialog"]');
+                        if (!form) return;
+                        
+                        const name = form.querySelector('input[name="name"]')?.value;
+                        const contact = form.querySelector('input[name="contactNumber"]')?.value;
+                        const location = form.querySelector('button[name="location"]')?.textContent || 'Delhi';
+                        const date = form.querySelector('input[name="appointmentDate"]')?.value;
+                        const problem = form.querySelector('textarea[name="problemDescription"]')?.value;
+                        
+                        if (!name || !contact) {
+                            alert("Please fill in name and contact number");
+                            return;
+                        }
+                        
+                        try {
+                            setLoading(true);
+                            await Appointment.create({
+                                name,
+                                contactNumber: contact,
+                                location,
+                                appointmentDate: date,
+                                problemDescription: problem,
+                                status: 'Confirmed'
+                            });
+                            setIsAddModalOpen(false);
+                            await loadData();
+                        } catch (err) {
+                            console.error(err);
+                            alert("Failed to create appointment");
+                        } finally {
+                            setLoading(false);
+                        }
+                    }}>
+                        Create Appointment
+                    </Button>
+                </DialogFooter>
+            </DialogContent>
+        </Dialog>
 
       </div>
     </div>
