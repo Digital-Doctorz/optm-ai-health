@@ -78,7 +78,7 @@ export default function FibrosisMassageSafety() {
 
         {/* Video Explainer */}
         <ExplainerVideo 
-          videoId="sJ04X_L8Wfo" // Placeholder ID for a relevant video
+          videoId="RTz-cI4yxrQ"
           title="Understanding Scar Tissue & Fibrosis Recovery"
           description="A visual guide to how scar tissue forms after surgery and how specialized therapy safely breaks it down."
         />

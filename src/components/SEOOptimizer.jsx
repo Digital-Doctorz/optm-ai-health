@@ -154,10 +154,11 @@ export default function SEOOptimizer({
     // Aggregate Rating Schema (if reviews provided)
     let aggregateRatingSchema = null;
     if (reviews && reviews.length > 0) {
-      const avgRating = reviews.reduce((acc, curr) => acc + curr.rating, 0) / reviews.length;
+const totalRating = reviews.reduce((acc, curr) => acc + (curr.rating || 0), 0);
+      const avgRating = reviews.length > 0 ? totalRating / reviews.length : 0;
       aggregateRatingSchema = {
         "@context": "https://schema.org",
-        "@type": "MedicalClinic",
+        "@type": "AggregateRating",
         "@id": "https://www.optmhealthcare.com/#reviews",
         "name": "OPTM Healthcare Patient Reviews",
         "aggregateRating": {

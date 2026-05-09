@@ -189,6 +189,7 @@ export default function VideoTestimonialsSection() {
                           decoding="async"
                           width="480"
                           height="360"
+                          onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=480&q=80'; }}
                         />
                         <div className="absolute inset-0 bg-black bg-opacity-20 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
                           <div className="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300" aria-label="Play video">
@@ -223,7 +224,7 @@ export default function VideoTestimonialsSection() {
                             Verified Patient
                           </div>
                           <div className="text-gray-400 text-xs">
-                            {new Date(video.uploadDate).toLocaleDateString('en-IN', { year: 'numeric', month: 'short' })}
+                            {video.uploadDate ? new Date(video.uploadDate).toLocaleDateString('en-IN', { year: 'numeric', month: 'short' }) : 'Recently added'}
                           </div>
                         </div>
 

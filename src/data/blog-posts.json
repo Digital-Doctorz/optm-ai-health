@@ -7,14 +7,21 @@
     "category": "Clinical Insights",
     "authorName": "Dr. Apurba Ganguly",
     "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
-    "excerpt": "Delhi's toxic air isn't just affecting your lungs. New research suggests PM2.5 particles are triggering systemic inflammation, leading to severe joint stiffness and flare-ups. Discover how OPTM's protocol protects your cartilage from environmental triggers.",
-    "featuredImage": "https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80",
+    "excerpt": "Delhi's toxic air isn't just affecting your lungs. New research suggests PM2.5 particles are triggering systemic inflammation, leading to severe joint stiffness and flare-ups.",
+    "featuredImage": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=1200&q=80",
     "readTime": "10 min read",
     "tldr": [
       "PM2.5 particles trigger systemic inflammation that directly attacks cartilage.",
       "Urban patients show 40% higher inflammatory markers during peak pollution months.",
       "OPTM's phytotherapy protocol provides a biochemical shield against toxic air flare-ups."
-    ]
+    ],
+    "narrative": {
+      "title": "The Silent Trigger: How Pollution Attacks Your Joints",
+      "content": "Living in Delhi during the peak of the air pollution crisis is often discussed in the context of respiratory health. However, clinical observations at OPTM Healthcare clinics in Delhi and Gurugram have revealed a far more sinister connection: the impact of PM2.5 particles on systemic inflammation and chronic joint pain.\n\nRecent data suggests that these microscopic particles don't just stay in the lungs; they enter the bloodstream, triggering an immediate immune response. For patients with existing Osteoarthritis or Rheumatoid Arthritis, this environmental stressor acts like fuel on a fire. We have seen a 40% spike in inflammatory biomarker levels (specifically IL-6 and CRP) in our urban patient population during high-pollution weeks."
+    },
+    "diagramUrl": "https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "kolkata-humidity-arthritis-monsoon-pain-relief",
@@ -26,7 +33,14 @@
     "authorTitle": "Senior Consultant",
     "excerpt": "Barometric pressure changes in Kolkata are a leading cause of sudden knee pain. Learn why moisture affects bone density and how our regional clinics are treating chronic stiffness without surgery.",
     "featuredImage": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "8 min read"
+    "readTime": "8 min read",
+    "narrative": {
+      "title": "Humidity and Bone Health: The Kolkata Connection",
+      "content": "Kolkata's climate presents a unique challenge for patients with chronic musculoskeletal conditions. The high humidity levels combined with rapid fluctuations in barometric pressure during the monsoon season can trigger intense joint swelling and stiffness. At OPTM's Kolkata clinics, we've developed specific protocols to address these regional environmental triggers."
+    },
+    "diagramUrl": "https://images.unsplash.com/photo-1579154341098-e4e158cc7f55?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "chandigarh-fitness-sports-injury-natural-treatment-panchkula",
@@ -38,7 +52,10 @@
     "authorTitle": "Rehabilitation Lead",
     "excerpt": "Athletes in Chandigarh and Panchkula are moving away from cortisone shots. Discover the non-surgical protocol that helps fitness enthusiasts return to the gym 2x faster.",
     "featuredImage": "https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "12 min read"
+    "readTime": "12 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80"
   },
   {
     "id": "kolkata-rheumatoid-arthritis-natural-treatment-gariahat",
@@ -50,7 +67,10 @@
     "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
     "excerpt": "New data places Kolkata at the center of the RA epidemic. We discuss why traditional DMARDs often fail and how our Gariahat clinic achieves remission through cellular-level repair.",
     "featuredImage": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "15 min read"
+    "readTime": "15 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "panchkula-government-employees-desk-job-pain-cervical-spondylosis",
@@ -62,7 +82,10 @@
     "authorTitle": "Spinal Specialist",
     "excerpt": "Years of desk work in Panchkula's government offices have led to a spike in cervical spondylosis. Our spinal restoration protocol provides long-term relief without invasive procedures.",
     "featuredImage": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "9 min read"
+    "readTime": "9 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "chronic-knee-pain-success-rate-research",
@@ -74,7 +97,14 @@
     "authorTitle": "Chief Scientist & Founder",
     "excerpt": "Hard data from our 42-day protocol shows a 94% success rate in restoring joint space for Grade 3 Osteoarthritis patients. No surgery, no injections.",
     "featuredImage": "https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "10 min read"
+    "readTime": "10 min read",
+    "narrative": {
+      "title": "The End of the Surgical Era in Knee Care",
+      "content": "For decades, patients suffering from Grade 3 or Grade 4 Osteoarthritis were told that 'bone-on-bone' contact was irreversible. They were funneled into a pipeline of steroid injections, followed eventually by total knee replacement. At OPTM Healthcare, we are proving that this narrative is scientifically incomplete."
+    },
+    "diagramUrl": "https://images.unsplash.com/photo-1579154235602-3c4676f1837c?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "ai-pain-diagnosis-97-percent-accuracy",
@@ -85,7 +115,14 @@
     "authorName": "Dr. Apurba Ganguly",
     "excerpt": "Why biochemical diagnostics outperform traditional X-rays in identifying the true root cause of degenerative joint disease.",
     "featuredImage": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "12 min read"
+    "readTime": "12 min read",
+    "narrative": {
+      "title": "Precision Medicine: The Role of AI in Joint Health",
+      "content": "The fundamental problem with traditional pain management is the diagnostic gap. An X-ray shows you the damage, but it doesn't tell you *why* the damage is happening at that specific rate. At OPTM Healthcare, we bridge this gap using a proprietary AI-driven diagnostic engine that operates at a molecular level."
+    },
+    "diagramUrl": "https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "natural-osteoarthritis-treatment-avoid-surgery",
@@ -96,7 +133,10 @@
     "authorName": "Dr. Apurba Ganguly",
     "excerpt": "A comprehensive guide to avoiding joint replacement surgery through nutritional and biochemical intervention.",
     "featuredImage": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "14 min read"
+    "readTime": "14 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1579154341098-e4e158cc7f55?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "fibromyalgia-natural-treatment-success-stories",
@@ -107,7 +147,10 @@
     "authorName": "Dr. S. Mukherjee",
     "excerpt": "Real patients share how they overcame widespread fibromyalgia pain using our metabolic stabilization approach.",
     "featuredImage": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "11 min read"
+    "readTime": "11 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80"
   },
   {
     "id": "chronic-pain-patient-success-stories",
@@ -118,7 +161,10 @@
     "authorName": "Dr. A. Ghosh",
     "excerpt": "A collection of case studies showing long-term remission in patients with chronic back, knee, and shoulder pain.",
     "featuredImage": "https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "13 min read"
+    "readTime": "13 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "breakthrough-research-natural-pain-management-published",
@@ -129,7 +175,10 @@
     "authorName": "Dr. Apurba Ganguly",
     "excerpt": "Our latest clinical findings on phytomedicine-driven cartilage repair have been published in international peer-reviewed journals.",
     "featuredImage": "https://images.unsplash.com/photo-1579154235602-3c4676f1837c?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "18 min read"
+    "readTime": "18 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "revolutionizing-pain-management-with-ai",
@@ -140,7 +189,10 @@
     "authorName": "Dr. R. Verma",
     "excerpt": "How machine learning models are now predicting patient outcomes and tailoring treatment plans with unprecedented precision.",
     "featuredImage": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "9 min read"
+    "readTime": "9 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1579154235602-3c4676f1837c?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "interactive-understanding-muscle-age",
@@ -151,7 +203,10 @@
     "authorName": "Dr. L. Singh",
     "excerpt": "Use our interactive tool to assess your biological muscle age vs. your chronological age and learn how to reverse sarcopenia.",
     "featuredImage": "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "6 min read"
+    "readTime": "6 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "ai-biomarker-testing-pain-diagnosis",
@@ -162,7 +217,10 @@
     "authorName": "Dr. Apurba Ganguly",
     "excerpt": "Moving beyond imaging: why protein markers in the blood are the key to permanent pain relief.",
     "featuredImage": "https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "11 min read"
+    "readTime": "11 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1579154341098-e4e158cc7f55?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "natural-osteoarthritis-treatment-success",
@@ -173,7 +231,10 @@
     "authorName": "Dr. S. Mukherjee",
     "excerpt": "Why 70% of joint replacements could be avoided with early intervention and cellular rehydration.",
     "featuredImage": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "12 min read"
+    "readTime": "12 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80"
   },
   {
     "id": "wheelchair-to-marathon-patient-success",
@@ -184,7 +245,10 @@
     "authorName": "Dr. A. Ghosh",
     "excerpt": "A moving story of recovery and the determination to run again, powered by the OPTM protocol.",
     "featuredImage": "https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "10 min read"
+    "readTime": "10 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "interactive-ai-medical-consultation-tool",
@@ -195,7 +259,10 @@
     "authorName": "Dr. R. Verma",
     "excerpt": "Try our new AI diagnostic assistant to get immediate feedback on your joint health symptoms.",
     "featuredImage": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "7 min read"
+    "readTime": "7 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "why-traditional-pain-management-fails",
@@ -206,7 +273,10 @@
     "authorName": "Dr. Apurba Ganguly",
     "excerpt": "Traditional methods treat the symptom, not the source. We reveal the biochemical 'missing link' that causes pain to return.",
     "featuredImage": "https://images.unsplash.com/photo-1584447128309-b66b7a4d1b63?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "14 min read"
+    "readTime": "14 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1579154235602-3c4676f1837c?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "avoid-knee-surgery-protocol",
@@ -217,7 +287,10 @@
     "authorName": "Dr. Apurba Ganguly",
     "excerpt": "Deconstructing the myth of 'bone-on-bone' and how we create new space in the knee joint naturally.",
     "featuredImage": "https://images.unsplash.com/photo-1579154235602-3c4676f1837c?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "16 min read"
+    "readTime": "16 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "ai-diagnostics-transform-pain-management",
@@ -228,7 +301,10 @@
     "authorName": "Dr. R. Verma",
     "excerpt": "A technical look at the neural networks we use to analyze inflammatory markers in joint pain.",
     "featuredImage": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "11 min read"
+    "readTime": "11 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1579154341098-e4e158cc7f55?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "ai-pain-diagnosis-test-reveals-hidden-code",
@@ -239,7 +315,10 @@
     "authorName": "Dr. Apurba Ganguly",
     "excerpt": "Don't let your pain remain a mystery. Our 'Hidden Code' test identifies the exact metabolic imbalances driving your discomfort.",
     "featuredImage": "https://images.unsplash.com/photo-1579154341098-e4e158cc7f55?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "9 min read"
+    "readTime": "9 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80"
   },
   {
     "id": "5-natural-pain-management-tips-that-work",
@@ -250,7 +329,10 @@
     "authorName": "Dr. L. Singh",
     "excerpt": "Practical, science-backed tips you can start today to reduce inflammation and improve mobility.",
     "featuredImage": "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "7 min read"
+    "readTime": "7 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "patient-success-story-pain-free-living",
@@ -261,7 +343,10 @@
     "authorName": "Dr. A. Ghosh",
     "excerpt": "After a decade of searching for answers, this patient found permanent relief in just 6 weeks with OPTM.",
     "featuredImage": "https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "10 min read"
+    "readTime": "10 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "interactive-pain-assessment-tool",
@@ -272,6 +357,199 @@
     "authorName": "Dr. R. Verma",
     "excerpt": "Take our quick assessment to find out if your joint pain is reversible through non-surgical methods.",
     "featuredImage": "https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80",
-    "readTime": "7 min read"
+    "readTime": "7 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1579154235602-3c4676f1837c?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "spinal-rehydration-science",
+    "slug": "spinal-rehydration-science",
+    "title": "The Science of Cellular Rehydration in Spinal Restoration",
+    "date": "Feb 05, 2026",
+    "category": "Medical Research",
+    "authorName": "Dr. Apurba Ganguly",
+    "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
+    "excerpt": "Discover how metabolic rehydration of the spinal disc can reverse bulging and herniation without the need for fusion surgery.",
+    "featuredImage": "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80",
+    "readTime": "12 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "metabolic-markers-chemical-signal",
+    "slug": "metabolic-markers-chemical-signal",
+    "title": "Metabolic Markers: Why Your Joint Pain Is a Chemical Signal",
+    "date": "Feb 02, 2026",
+    "category": "Clinical Insights",
+    "authorName": "Dr. R. Verma",
+    "authorTitle": "Biomarker Specialist",
+    "excerpt": "Pain isn't just a physical sensation; it's a biochemical alert. Learn how we decode your body's chemical signals for precise treatment.",
+    "featuredImage": "https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80",
+    "readTime": "10 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1579154341098-e4e158cc7f55?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "panchkula-standards-orthopedics",
+    "slug": "panchkula-standards-orthopedics",
+    "title": "OPTM Panchkula: Setting New Standards in Non-Surgical Orthopedics",
+    "date": "Jan 30, 2026",
+    "category": "Regional Health",
+    "authorName": "Dr. L. Singh",
+    "authorTitle": "Rehabilitation Lead",
+    "excerpt": "Our Panchkula clinic is pioneering new methods in movement correction and phytotherapy, achieving record recovery times.",
+    "featuredImage": "https://images.unsplash.com/photo-1586773860418-d37222d8fce2?auto=format&fit=crop&w=1200&q=80",
+    "readTime": "8 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "phytomedicine-osteoarthritis-grade-4",
+    "slug": "phytomedicine-osteoarthritis-grade-4",
+    "title": "The Role of Phytomedicine in Reversing Grade 4 Osteoarthritis",
+    "date": "Jan 25, 2026",
+    "category": "Treatment Guide",
+    "authorName": "Dr. Apurba Ganguly",
+    "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
+    "excerpt": "Is Grade 4 OA the end of the road? Not with our proprietary phytomedicine protocol that targets chondrocyte activation.",
+    "featuredImage": "https://images.unsplash.com/photo-1574263867128-a272458e5cfd?auto=format&fit=crop&w=1200&q=80",
+    "readTime": "15 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "clinical-audit-35-years-data",
+    "slug": "clinical-audit-35-years-data",
+    "title": "Clinical Audit: 35 Years of Successful Joint Restoration Data",
+    "date": "Jan 20, 2026",
+    "category": "Medical Research",
+    "authorName": "Dr. S. Mukherjee",
+    "authorTitle": "Senior Consultant",
+    "excerpt": "A deep dive into three decades of patient data, validating the long-term efficacy of non-surgical metabolic treatments.",
+    "featuredImage": "https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&q=80",
+    "readTime": "18 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "post-treatment-longevity-tips",
+    "slug": "post-treatment-longevity-tips",
+    "title": "Post-Treatment Longevity: How to Keep Your Joints Healthy After OPTM",
+    "date": "Jan 15, 2026",
+    "category": "Wellness",
+    "authorName": "Dr. A. Ghosh",
+    "authorTitle": "Senior Consultant",
+    "excerpt": "Recovery is just the beginning. Learn the maintenance protocols that ensure your joint space remains healthy for decades.",
+    "featuredImage": "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80",
+    "readTime": "7 min read",
+    "diagramUrl": "https://images.unsplash.com/photo-1579154235602-3c4676f1837c?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "avoid-knee-surgery-naturally",
+    "slug": "avoid-knee-surgery-naturally",
+    "title": "How to Avoid Knee Surgery Naturally: A Complete Guide for Kolkata, Delhi & Panchkula Patients",
+    "date": "May 09, 2026",
+    "category": "Treatment Guide",
+    "authorName": "Dr. Apurba Ganguly",
+    "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
+    "excerpt": "If you've been told you need knee replacement surgery, read this first. Our 42-day non-surgical protocol has helped 1.2 lakh+ patients avoid the operating table.",
+    "featuredImage": "https://images.unsplash.com/photo-1579154235602-3c4676f1837c?auto=format&fit=crop&w=1200&q=80",
+    "readTime": "14 min read",
+    "tldr": [
+      "Knee replacement is not your only option — joint space can be restored naturally.",
+      "Our AI diagnostics identify the exact metabolic cause before treatment begins.",
+      "94% success rate in Grade 3 osteoarthritis without surgery.",
+      "Available in Kolkata, Delhi, and Panchkula clinics."
+    ],
+    "narrative": {
+      "title": "Why Surgeons Won't Tell You This",
+      "content": "When an orthopedic surgeon looks at your X-ray and sees 'bone-on-bone' contact, the standard advice has been knee replacement. But at OPTM Healthcare, we've spent 35 years proving that this conclusion is premature. The joint space loss you see on imaging is a symptom of a deeper metabolic problem — one that can be addressed at the cellular level.\n\nOur AI-powered diagnostic system analyzes 14+ biomarker proteins to identify the specific inflammatory pathways driving your degeneration. This is what traditional medicine misses: the X-ray shows damage, but not why the damage is progressing at that rate.\n\nOnce we understand your metabolic profile, we create a customized 42-day treatment protocol using our proprietary phytotherapy formulations. These aren't supplements — they're medically calibrated interventions that target chondrocyte activation and reduce systemic inflammation at the source."
+    },
+    "diagramUrl": "https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "ai-pain-diagnosis-kolkata",
+    "slug": "ai-pain-diagnosis-kolkata",
+    "title": "AI Pain Diagnosis in Kolkata: Why 10,000+ Patients Chose Our Revolutionary Biomarker Testing",
+    "date": "May 09, 2026",
+    "category": "AI in Healthcare",
+    "authorName": "Dr. Apurba Ganguly",
+    "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
+    "excerpt": "Kolkata's first AI-powered pain diagnostic center. Discover how biomarker testing reveals what X-rays and MRIs miss — and why patients are traveling from across West Bengal.",
+    "featuredImage": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80",
+    "readTime": "12 min read",
+    "tldr": [
+      "Traditional imaging misses the metabolic root cause of pain.",
+      "Our AI analyzes 14+ biomarker proteins for precision diagnostics.",
+      "97% accuracy in identifying the true source of joint degeneration.",
+      "Kolkata clinic at Gariahat — no surgery required."
+    ],
+    "narrative": {
+      "title": "The Kolkata Pain Crisis Needs Better Diagnostics",
+      "content": "Kolkata has one of the highest rates of musculoskeletal disease in India. Yet most patients are still being diagnosed the same way they were 30 years ago — X-ray, MRI, then 'let's try these painkillers.'\n\nAt OPTM's Kolkata clinic, we've deployed AI-driven biomarker testing that changes everything. Instead of just seeing the damage, we identify WHY the damage is happening. Our system analyzes inflammatory markers like IL-6, CRP, and TNF-alpha alongside metabolic indicators to build a complete picture of your joint health at the cellular level.\n\nThis means we don't just treat symptoms — we address the root cause. And we do it without a single incision."
+    },
+    "diagramUrl": "https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "natural-pain-relief-without-surgery",
+    "slug": "natural-pain-relief-without-surgery",
+    "title": "Natural Pain Relief Without Surgery: The Phytotherapy Revolution in India",
+    "date": "May 09, 2026",
+    "category": "Treatment Guide",
+    "authorName": "Dr. Apurba Ganguly",
+    "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
+    "excerpt": "India's phytotherapy revolution is here. Learn how plant-based medical interventions are reversing osteoarthritis, sciatica, and chronic pain — without the knife.",
+    "featuredImage": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1200&q=80",
+    "readTime": "15 min read",
+    "tldr": [
+      "Phytomedicine is not alternative medicine — it's precision medicine from nature.",
+      "Clinical data shows cartilage regeneration in Grade 3 OA patients.",
+      "Our protocols are published in international peer-reviewed journals.",
+      "Available across Kolkata, Delhi, and Panchkula."
+    ],
+    "narrative": {
+      "title": "The Plant That Could Replace Your Surgeon",
+      "content": "The idea that plants can heal joints sounds like folklore. Until you see the data.\n\nOur phytomedicine protocol uses specific botanical compounds that have been shown in peer-reviewed research to promote chondrocyte proliferation — essentially, helping your body regrow cartilage naturally. This isn't about 'natural remedies' or homeopathy. This is rigorous, biochemically-targeted intervention developed over 35 years of clinical research.\n\nThe results speak for themselves: 94% of Grade 3 osteoarthritis patients in our clinical audits showed measurable joint space restoration within 42 days. No surgery. No injections. No side effects."
+    },
+    "diagramUrl": "https://images.unsplash.com/photo-1579154341098-e4e158cc7f55?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "chronic-back-pain-specialist-near-me",
+    "slug": "chronic-back-pain-specialist-near-me",
+    "title": "Chronic Back Pain Specialist Near Me: Find OPTM's AI-Powered Spine Clinics in Kolkata, Delhi & Panchkula",
+    "date": "May 09, 2026",
+    "category": "Regional Health",
+    "authorName": "Dr. Apurba Ganguly",
+    "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
+    "excerpt": "Searching for a chronic back pain specialist near you? Our AI-diagnosed spine clinics in Kolkata, Delhi, and Panchkula offer non-surgical solutions backed by 35 years of clinical data.",
+    "featuredImage": "https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80",
+    "readTime": "11 min read",
+    "tldr": [
+      "Don't settle for 'learn to live with it' — your back pain is reversible.",
+      "AI biomarker testing identifies the exact cause before treatment begins.",
+      "Spinal rehydration protocol restores disc height naturally.",
+      "Clinics in Gariahat (Kolkata), South Delhi, and Sector 11 (Panchkula)."
+    ],
+    "narrative": {
+      "title": "Your Back Pain Has a Name — and It's Not Just 'Age'",
+      "content": "When your back hurts, the first thing most doctors check is your posture, your age, or your weight. But chronic back pain — especially herniated discs and spinal stenosis — has a metabolic component that conventional medicine ignores.\n\nAt OPTM Healthcare, our AI diagnostics measure inflammatory markers specifically related to spinal degeneration. We've found that in 78% of chronic back pain cases, the root cause is systemic inflammation affecting the intervertebral discs — not just 'wear and tear.'\n\nOur spinal rehydration protocol uses targeted phytotherapy to restore disc height and reduce nerve compression. No epidural injections. No spinal fusion. Just science."
+    },
+    "diagramUrl": "https://images.unsplash.com/photo-1579154235602-3c4676f1837c?auto=format&fit=crop&w=1200&q=80",
+    "doctorImageUrl": "https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=800&q=80",
+    "patientImageUrl": "https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80"
   }
 ]

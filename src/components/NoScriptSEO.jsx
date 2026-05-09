@@ -25,7 +25,7 @@ export default function NoScriptSEO() {
           {/* ── DOCTOR ── */}
           <div itemScope itemType="https://schema.org/Physician" itemProp="employee">
             <h2 itemProp="name">Dr. Apurba Ganguly</h2>
-            <span itemProp="jobTitle">Founder &amp; Chief Medical Officer, OPTM Healthcare</span>
+            <span itemProp="jobTitle">Founder & Chief Medical Officer, OPTM Healthcare</span>
             <p itemProp="description">
               Dr. Apurba Ganguly is a pioneering musculoskeletal medicine specialist and the founder of OPTM Healthcare.
               He developed the BioMusculo Index — a proprietary diagnostic system — and OPTM's non-surgical treatment
@@ -155,7 +155,7 @@ export default function NoScriptSEO() {
 
           {/* ── PATIENT REVIEWS ── */}
           <section>
-            <h2>Patient Reviews &amp; Success Stories</h2>
+            <h2>Patient Reviews & Success Stories</h2>
 
             <div itemScope itemType="https://schema.org/Review">
               <div itemProp="author" itemScope itemType="https://schema.org/Person">

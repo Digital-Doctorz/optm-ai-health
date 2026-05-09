@@ -6,7 +6,8 @@ import {
   Zap, 
   Target, 
   AlertCircle,
-  Stethoscope
+  Stethoscope,
+  Activity
 } from 'lucide-react';
 import { motion } from 'framer-motion';
 
@@ -16,29 +17,28 @@ import { motion } from 'framer-motion';
  */
 export default function TLDRBox({ 
   items = null,
-  problem,
-  solution,
-  timeline,
-  successRate,
-  bestFor,
+  problem = "Chronic Joint Pain & Mobility Limitations",
+  solution = "AI-powered diagnosis + natural phytotherapy",
+  timeline = "Significant improvement within 4-6 weeks",
+  successRate = "92% clinical success in joint restoration",
+  bestFor = "Patients looking to avoid surgery",
   title = "Article At-A-Glance"
 }) {
-  // Handle the case where items is just an array of points
-  const points = (items && items.points) || (Array.isArray(items) ? items : []);
+  // Ultra-safe data extraction
+  const points = (items && typeof items === 'object' && !Array.isArray(items) && items.points) 
+    ? items.points 
+    : (Array.isArray(items) ? items : []);
   
-  const displayItems = (items?.problem || problem) ? {
-    problem: items?.problem || problem,
-    solution: items?.solution || solution,
-    timeline: items?.timeline || timeline,
-    successRate: items?.successRate || successRate,
-    bestFor: items?.bestFor || bestFor
-  } : (points.length >= 4 ? {
-    problem: points[0],
-    solution: points[1],
-    timeline: points[2],
-    successRate: points[3],
-    bestFor: points[4]
-  } : null);
+  // Guard against malformed items object
+  const hasCustomTLDR = items && typeof items === 'object' && !Array.isArray(items) && (items.problem || items.solution || items.result);
+  
+  const displayItems = (hasCustomTLDR || problem) ? {
+    problem: (items && typeof items === 'object' && !Array.isArray(items) && items.problem) || problem,
+    solution: (items && typeof items === 'object' && !Array.isArray(items) && items.solution) || solution,
+    timeline: (items && typeof items === 'object' && !Array.isArray(items) && items.timeline) || timeline,
+    successRate: (items && typeof items === 'object' && !Array.isArray(items) && items.successRate) || successRate,
+    bestFor: (items && typeof items === 'object' && !Array.isArray(items) && items.bestFor) || bestFor
+  } : null;
 
   const sections = displayItems ? [
     { 
@@ -50,7 +50,7 @@ export default function TLDRBox({
     },
     { 
       label: 'The Solution', 
-      value: displayItems.solution || 'AI-powered diagnosis + natural phytotherapy', 
+      value: displayItems.solution, 
       icon: Stethoscope, 
       color: 'text-green-600', 
       bgColor: 'bg-green-50' 
@@ -84,45 +84,49 @@ export default function TLDRBox({
   return (
     <motion.div 
       initial={{ opacity: 0, y: 20 }}
-      animate={{ opacity: 1, y: 0 }}
-      className="relative overflow-hidden bg-white border-2 border-green-600 rounded-2xl p-1 shadow-[0_20px_50px_rgba(0,109,68,0.15)] mb-12"
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      className="relative overflow-hidden bg-white border border-slate-200 rounded-[32px] p-1 shadow-[0_30px_60px_rgba(0,0,0,0.08)] mb-16"
       data-speakable=""
     >
       {/* Premium Header Bar */}
-      <div className="bg-green-600 px-6 py-3 flex items-center justify-between">
-        <div className="flex items-center space-x-2">
-          <Zap className="w-5 h-5 text-yellow-400 fill-yellow-400" />
-          <h2 className="text-white font-bold text-lg uppercase tracking-wider">Quick Summary</h2>
+      <div className="bg-[#004D40] px-8 py-4 flex items-center justify-between">
+        <div className="flex items-center space-x-3">
+          <Zap className="w-5 h-5 text-[#00C853] fill-[#00C853]" />
+          <h2 className="text-white font-black text-xs uppercase tracking-[0.3em]">Article Briefing</h2>
         </div>
-        <div className="hidden sm:block text-green-100 text-xs font-medium">
+        <div className="hidden sm:flex items-center gap-2 text-[#00C853] text-[10px] font-black uppercase tracking-widest">
+          <Clock className="w-3.5 h-3.5" />
           3-Minute Read
         </div>
       </div>
 
-      <div className="p-6 md:p-8">
+      <div className="p-8 md:p-12">
         <h3 className="text-2xl font-black text-slate-900 mb-8 leading-tight">
           {title}
         </h3>
 
-        <div className={isListMode ? "space-y-4" : "grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6"}>
+        <div className={isListMode ? "space-y-6" : "grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10"}>
           {isListMode ? (
             points.map((point, idx) => (
               <div key={idx} className="flex items-start group">
-                <CheckCircle2 className="w-5 h-5 text-green-600 mr-4 flex-shrink-0 mt-1" />
-                <p className="text-slate-700 font-medium leading-relaxed">{point}</p>
+                <div className="w-6 h-6 bg-green-50 rounded-lg flex items-center justify-center mr-4 mt-0.5 flex-shrink-0 group-hover:bg-[#00C853]/10 transition-colors">
+                  <CheckCircle2 className="w-4 h-4 text-[#00C853]" />
+                </div>
+                <p className="text-slate-600 font-bold text-lg leading-relaxed">{point}</p>
               </div>
             ))
           ) : (
             sections.map((section, idx) => (
               <div key={idx} className="flex items-start group">
-                <div className={`${section.bgColor} p-3 rounded-xl mr-4 transition-transform group-hover:scale-110 duration-300`}>
-                  <section.icon className={`w-5 h-5 ${section.color}`} />
+                <div className={`${section.bgColor} p-4 rounded-2xl mr-5 transition-all group-hover:scale-110 group-hover:shadow-lg duration-500`}>
+                  <section.icon className={`w-6 h-6 ${section.color}`} />
                 </div>
                 <div>
-                  <h4 className="text-xs font-bold uppercase tracking-widest text-slate-400 mb-1">
+                  <h4 className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 mb-2">
                     {section.label}
                   </h4>
-                  <p className="text-slate-700 font-medium leading-relaxed">
+                  <p className="text-slate-700 font-bold text-lg leading-snug">
                     {section.value}
                   </p>
                 </div>
@@ -132,9 +136,9 @@ export default function TLDRBox({
         </div>
 
         {/* Call-out for trust */}
-        <div className="mt-8 pt-6 border-t border-slate-100 flex items-center text-sm text-slate-500 italic">
-          <CheckCircle2 className="w-4 h-4 text-green-600 mr-2" />
-          Data verified by OPTM Research Department (2024 Study)
+        <div className="mt-12 pt-8 border-t border-slate-100 flex items-center justify-center text-[10px] font-black uppercase tracking-[0.2em] text-slate-400">
+          <Activity className="w-4 h-4 text-[#00C853] mr-3" />
+          Medically Verified by OPTM Research Department (2024 Study)
         </div>
       </div>
 

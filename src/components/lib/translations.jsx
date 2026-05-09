@@ -24,43 +24,27 @@ export const translations = {
     languageOptions: { en: "Language options", hi: "भाषा विकल्प", bn: "ভাষা বিকল্প", pa: "ਭਾਸ਼ਾ ਵਿਕਲਪ" }
   },
 
-  // ========== HEADER & NAVIGATION ==========
-  header: {
-    mainNavigation: { en: "Main navigation", hi: "मुख्य नेविगेशन", bn: "প্রধান নেভিগেশন", pa: "ਮੁੱਖ ਨੈਵੀਗੇਸ਼ਨ" },
-    logoAltText: { en: "OPTM Healthcare Logo", hi: "OPTM हेल्थकेयर लोगो", bn: "OPTM হেলথকেয়ার লোগো", pa: "OPTM ਹੈਲਥਕੇਅਰ ਲੋਗੋ" },
-    homeLinkAltText: { en: "Go to OPTM Healthcare homepage", hi: "OPTM हेल्थकेयर होमपेज पर जाएं", bn: "OPTM হেলথকেয়ার হোমপেজে যান", pa: "OPTM ਹੈਲਥਕੇਅਰ ਹੋਮਪੇਜ 'ਤੇ ਜਾਓ" },
-    callPhoneNumber: { en: "+91-95559-55595", hi: "+91-95559-55595", bn: "+91-95559-55595", pa: "+91-95559-55595" },
-    callUsAriaLabel: { en: "Call us at +91-95559-55595", hi: "+91-95559-55595 पर हमें कॉल करें", bn: "+91-95559-55595 এ আমাদের কল করুন", pa: "+91-95559-55595 'ਤੇ ਸਾਨੂੰ ਕਾਲ ਕਰੋ" },
-    openMenuAriaLabel: { en: "Open menu", hi: "मेनू खोलें", bn: "মেনু খুলুন", pa: "ਮੇਨੂ ਖੋਲ੍ਹੋ" },
-    closeMenuAriaLabel: { en: "Close menu", hi: "मेनू बंद करें", bn: "মেনু বন্ধ করুন", pa: "ਮੇਨੂ ਬੰਦ ਕਰੋ" }
-  },
-
-  nav: {
-    conditions: { en: "Conditions", hi: "रोग स्थितियाँ", bn: "রোগের অবস্থা", pa: "ਬਿਮਾਰੀਆਂ" },
-    conditionsDropdownLabel: { en: "Conditions dropdown menu", hi: "रोग स्थितियाँ ड्रॉपडाउन मेनू", bn: "রোগের অবস্থা ড্রপডাউন মেনু", pa: "ਬਿਮਾਰੀਆਂ ਡ੍ਰੌਪਡਾਊਨ ਮੇਨੂ" },
-    ourScience: { en: "Our Science", hi: "हमारा विज्ञान", bn: "আমাদের বিজ্ঞান", pa: "ਸਾਡਾ ਵਿਗਿਆਨ" },
-    ourScienceDropdownLabel: { en: "Our Science dropdown menu", hi: "हमारा विज्ञान ड्रॉपडाउन मेनू", bn: "আমাদের বিজ্ঞান ড্রপডাউন মেনু", pa: "ਸਾਡਾ ਵਿਗਿਆਨ ਡ੍ਰੌਪਡਾਊਨ ਮੇਨੂ" },
-    ourProcess: { en: "Our Process", hi: "हमारी प्रक्रिया", bn: "আমাদের প্রক্রিয়া", pa: "ਸਾਡੀ ਪ੍ਰਕਿਰਿਆ" },
-    successStories: { en: "Success Stories", hi: "सफलता की कहानियाँ", bn: "সাফল্যের গল্প", pa: "ਸਫਲਤਾ ਦੀਆਂ ਕਹਾਣੀਆਂ" },
-    aboutUs: { en: "About Us", hi: "हमारे बारे में", bn: "আমাদের সম্পর্কে", pa: "ਸਾਡੇ ਬਾਰੇ" },
-    blog: { en: "Blog", hi: "ब्लॉग", bn: "ব্লগ", pa: "ਬਲੌਗ" },
-    locations: { en: "Locations", hi: "स्थान", bn: "অবস্থান", pa: "ਸਥਾਨ" },
-    locationsDropdownLabel: { en: "Locations dropdown menu", hi: "स्थान ड्रॉपडाउन मेनू", bn: "অবস্থান ড্রপডাউন মেনু", pa: "ਸਥਾਨ ਡ੍ਰੌਪਡਾਊਨ ਮੇਨੂ" },
-    delhiClinic: { en: "Delhi Clinic", hi: "दिल्ली क्लिनिक", bn: "দিল্লি ক্লিনিক", pa: "ਦਿੱਲੀ ਕਲੀਨਿਕ" },
-    kolkataClinic: { en: "Kolkata Clinic", hi: "कोलकाता क्लिनिक", bn: "কলকাতা ক্লিনিক", pa: "ਕੋਲਕਾਤਾ ਕਲੀਨਿਕ" },
-    panchkulaClinic: { en: "Panchkula Clinic", hi: "पंचकूला क्लिनिक", bn: "পাঞ্চকুলা ক্লিনিক", pa: "ਪੰਚਕੂਲਾ ਕਲੀਨਿਕ" },
-    ourExpertise: { en: "Our Expertise", hi: "हमारी विशेषज्ञता", bn: "আমাদের দক্ষতা", pa: "ਸਾਡੀ ਮਾਹਰਤਾ" }
-  },
-
   conditions: {
     kneeOsteoarthritis: { en: "Knee Osteoarthritis", hi: "घुटने का ऑस्टियोआर्थराइटिस", bn: "হাঁটুর অস্টিওআর্থ্রাইটিস", pa: "ਗੋਡੇ ਦੀ ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ" },
     degenerativeDisc: { en: "Degenerative Disc Disease", hi: "अपक्षयी डिस्क रोग", bn: "ডিজেনারেটিভ ডিস্ক রোগ", pa: "ਡੀਜਨਰੇਟਿਵ ਡਿਸਕ ਰੋਗ" },
     cervicalSpondylosis: { en: "Cervical Spondylosis", hi: "ग्रीवा स्पॉन्डिलोसिस", bn: "সার্ভাইকাল স্পন্ডাইলোসিস", pa: "ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ" },
     sciatica: { en: "Sciatica", hi: "साइटिका", bn: "সায়াটিকা", pa: "ਸਾਇਟਿਕਾ" },
+    frozenShoulder: { en: "Frozen Shoulder", hi: "फ्रोजन शोल्डर", bn: "ফ্রোজেন শোল্ডার", pa: "ਫਰੋਜ਼ਨ ਸ਼ੋਲਡਰ" },
+    muscleFibrosis: { en: "Muscle Fibrosis", hi: "मांसपेशी फाइब्रोसिस", bn: "মাংসপেশির ফাইব্রোসিস", pa: "ਮਾਸਪੇਸ਼ੀ ਫਾਈਬਰੋਸਿਸ" },
+    rheumatoidArthritis: { en: "Rheumatoid Arthritis", hi: "रुमेटीइड गठिया", bn: "রিউমাটয়েড আর্থ্রাইটিস", pa: "ਰੁਮੇਟਾਇਡ ਗਠੀਆ" },
     chronicBackPain: { en: "Chronic Back Pain", hi: "पुरानी पीठ दर्द", bn: "দীর্ঘস্থায়ী পিঠের ব্যথা", pa: "ਲੰਬੇ ਸਮੇਂ ਦਾ ਪਿੱਠ ਦਰਦ" },
     bioMusculoIndex: { en: "Bio-Musculo Index", hi: "बायो-मस्कुलो इंडेक्स", bn: "বায়ো-মাস্কুলো সূচক", pa: "ਬਾਇਓ-ਮਸਕੁਲੋ ਸੂਚਕਾਂਕ" },
     aiDiagnosis: { en: "AI-Powered Diagnosis", hi: "AI-संचालित निदान", bn: "AI-চালিত রোগ নির্ণয়", pa: "AI-ਸੰਚਾਲਿਤ ਨਿਦਾਨ" },
     phytotherapy: { en: "Advanced Phytotherapy", hi: "उन्नत फाइटोथेरेपी", bn: "উন্নত ফাইটোথেরাপি", pa: "ਉੱਨਤ ਫਾਈਟੋਥੈਰੇਪੀ" }
+  },
+
+  conditionLabels: {
+    whatIs: { en: "What is", hi: "क्या है", bn: "কি", pa: "ਕੀ ਹੈ" },
+    prevalence: { en: "Condition Prevalence & Success Stats", hi: "रोग प्रसार और सफलता के आँकड़े", bn: "রোগের প্রাদুর্ভাব ও সাফল্যের পরিসংখ্যান", pa: "ਬਿਮਾਰੀ ਦਾ ਪ੍ਰਚਲਨ ਅਤੇ ਸਫਲਤਾ ਦੇ ਅੰਕੜੇ" },
+    faq: { en: "Clinical FAQ", hi: "क्लिनिकल FAQ", bn: "ক্লিনিকাল FAQ", pa: "ਕਲੀਨਿਕਲ FAQ" },
+    whenToSeek: { en: "When to Seek Treatment", hi: "उपचार कब लें", bn: "কখন চিকিৎসা নেবেন", pa: "ਇਲਾਜ ਕਦੋਂ ਕਰਵਾਉਣਾ ਹੈ" },
+    consultSpecialist: { en: "Consult a Pain Specialist", hi: "दर्द विशेषज्ञ से परामर्श लें", bn: "ব্যথা বিশেষজ্ঞের সাথে পরামর্শ করুন", pa: "ਦਰਦ ਮਾਹਰ ਨਾਲ ਸਲਾਹ ਕਰੋ" },
+    earlyIntervention: { en: "Early intervention is critical for avoiding permanent structural damage.", hi: "स्थायी संरचनात्मक क्षति से बचने के लिए प्रारंभिक हस्तक्षेप महत्वपूर्ण है।", bn: "স্থায়ী কাঠামোগত ক্ষতি এড়ানোর জন্য প্রাথমিক হস্তক্ষেপ অত্যন্ত গুরুত্বপূর্ণ।", pa: "ਸਥਾਈ ਸੰਰਚਨਾਤਮਕ ਨੁਕਸਾਨ ਤੋਂ ਬਚਣ ਲਈ ਜਲਦੀ ਦਖਲ ਦੇਣਾ ਬਹੁਤ ਜ਼ਰੂਰੀ ਹੈ।" },
   },
 
   // ========== SERVICES SECTION ==========
@@ -72,7 +56,7 @@ export const translations = {
     service1Name: { en: "Advanced Phytotherapy", hi: "उन्नत फाइटोथेरेपी", bn: "উন্নত ফাইটোথেরাপি", pa: "ਉੱਨਤ ਫਾਈਟੋਥੈਰੇਪੀ" },
     service1Description: { en: "Plant-based protocols for deep tissue healing and inflammation reduction.", hi: "गहरे ऊतक उपचार और सूजन कम करने के लिए पौधे-आधारित प्रोटोकॉल।", bn: "গভীর টিস্যু নিরাময় এবং প্রদাহ কমানোর জন্য উদ্ভিদ-ভিত্তিক প্রোটোকল।", pa: "ਡੂੰਘੇ ਟਿਸ਼ੂ ਦੇ ਇਲਾਜ ਅਤੇ ਸੋਜ ਘਟਾਉਣ ਲਈ ਪੌਦੇ-ਅਧਾਰਤ ਪ੍ਰੋਟੋਕੋਲ।" },
     service1Benefit1: { en: "100% Natural", hi: "100% प्राकृतिक", bn: "১০০% প্রাকৃতিক", pa: "100% ਕੁਦਰਤੀ" },
-    service1Benefit2: { en: "No Side Effects", hi: "कोई दुष्प्रभाव नहीं", bn: "কোনো পার্শ্বপ্রতিক্রিয়া নেই", pa: "ਕੋਈ ਮਾੜੇ ਪ੍ਰਭਾਵ ਨਹੀਂ" },
+    service1Benefit2: { en: "No Side Effects", hi: "कोई दुष्प्रभाव नहीं", bn: "কোনো পার্শ্বপ্রতিক্রিয়া নেই", pa: "ਕਈ ਮਾੜੇ ਪ੍ਰਭਾਵ ਨਹੀਂ" },
     service1Benefit3: { en: "Deep Penetration", hi: "गहरी पैठ", bn: "গভীর অনুপ্রবেশ", pa: "ਡੂੰਘੀ ਪਹੁੰਚ" },
     service1Benefit4: { en: "Long-term Relief", hi: "दीर्घकालिक राहत", bn: "দীর্ঘমেয়াদী স্বস্তি", pa: "ਲੰਬੇ ਸਮੇਂ ਦੀ ਰਾਹਤ" },
     service1Feature1: { en: "Herbal Pastes", hi: "हर्बल पेस्ट", bn: "ভেষজ পেস্ট", pa: "ਹਰਬਲ ਪੇਸਟ" },
@@ -97,7 +81,7 @@ export const translations = {
     service3Benefit4: { en: "Enhances Flexibility", hi: "लचीलापन बढ़ाता है", bn: "নমনীয়তা বৃদ্ধি করে", pa: "ਲਚਕਤਾ ਵਧਾਉਂਦਾ ਹੈ" },
     service3Feature1: { en: "Custom Exercises", hi: "कस्टम व्यायाम", bn: "কাস্টম ব্যায়াম", pa: "ਕਸਟਮ ਕਸਰਤਾਂ" },
     service3Feature2: { en: "Gait Correction", hi: "चाल सुधार", bn: "চলার ধরন সংশোধন", pa: "ਚਾਲ ਸੁਧਾਰ" },
-    service3Feature3: { en: "Joint Stabilization", hi: "संयुक्त स्थिरीकरण", bn: "জয়েন্ট স্থিতিশীলকরণ", pa: "ਜੋੜਾਂ ਦੀ ਸਥਿਰਤਾ" },
+    service3Feature3: { en: "Joint Stabilization", hi: "संयुक्त स्थिरीकरण", bn: "জয়েন্ট স্থিতিশীলকরণ", pa: "জয়েন্ট স্থিতিশীলকরণ" },
 
     service4Name: { en: "Specialized Therapies", hi: "विशेष चिकित्सा", bn: "বিশেষায়িত থেরাপি", pa: "ਵਿਸ਼ੇਸ਼ ਥੈਰੇਪੀਆਂ" },
     service4Description: { en: "Advanced treatments for fibrosis, scar tissue, and acute pain relief.", hi: "फाइब्रोसिस, निशान ऊतक और तीव्र दर्द राहत के लिए उन्नत उपचार।", bn: "ফাইব্রোসিস, দাগ টিস্যু এবং তীব্র ব্যথা উপশমের জন্য উন্নত চিকিৎসা।", pa: "ਫਾਈਬਰੋਸਿਸ, ਦਾਗ ਟਿਸ਼ੂ, ਅਤੇ ਗੰਭੀਰ ਦਰਦ ਰਾਹਤ ਲਈ ਉੱਨਤ ਇਲਾਜ।" },
@@ -132,7 +116,7 @@ export const translations = {
     slide1: {
       badge: { en: "🏆 India's Most Advanced AI Pain Management", hi: "🏆 भारत का सबसे उन्नत AI दर्द प्रबंधन", bn: "🏆 ভারতের সবচেয়ে উন্নত AI ব্যথা ব্যবস্থাপনা", pa: "🏆 ਭਾਰਤ ਦਾ ਸਭ ਤੋਂ ਉੱਨਤ AI ਦਰਦ ਪ੍ਰਬੰਧਨ" },
       headline: { en: "End Chronic Pain Naturally: 97% AI Accuracy, Zero Surgery", hi: "प्राकृतिक रूप से पुराने दर्द को समाप्त करें: 97% AI सटीकता, शून्य सर्जरी", bn: "স্বাভাবিকভাবে দীর্ঘস্থায়ী ব্যথা শেষ করুন: ৯৭% AI নির্ভুলতা, শূন্য অস্ত্রোপচার", pa: "ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਲੰਬੇ ਸਮੇਂ ਦਾ ਦਰਦ ਖਤਮ ਕਰੋ: 97% AI ਸਟੀਕਤਾ, ਜ਼ੀਰੋ ਸਰਜਰੀ" },
-      subheadline: { en: "Advanced biomarker testing reveals what MRIs miss. Proven results for knee pain, back pain, arthritis & more. Trusted by 100,000+ patients across India.", hi: "उन्नत बायोमार्कर परीक्षण वह प्रकट करता है जो MRI चूक जाते हैं। घुटने के दर्द, पीठ दर्द, गठिया और अधिक के लिए सिद्ध परिणाम। भारत भर में 100,000+ रोगियों द्वारा भरोसेमंद।", bn: "উন্নত বায়োমার্কার পরীক্ষা MRI যা মিস করে তা প্রকাশ করে। হাঁটু ব্যথা, পিঠ ব্যথা, আর্থ্রাইটিস এবং আরও অনেকের জন্য প্রমাণিত ফলাফল। ভারত জুড়ে ১,০০,০০০+ রোগীদের বিশ্বাসযোগ্য।", pa: "ਉੱਨਤ ਬਾਇਓਮਾਰਕਰ ਟੈਸਟਿੰਗ ਉਹ ਪ੍ਰਗਟ ਕਰਦੀ ਹੈ ਜੋ MRI ਖੁੰਝ ਜਾਂਦੇ ਹਨ। ਗੋਡੇ ਦੇ ਦਰਦ, ਪਿੱਠ ਦੇ ਦਰਦ, ਗਠੀਏ ਅਤੇ ਹੋਰ ਲਈ ਸਾਬਤ ਨਤੀਜੇ। ਭਾਰਤ ਭਰ ਵਿੱਚ 100,000+ ਮਰੀਜ਼ਾਂ ਦੁਆਰਾ ਭਰੋਸੇਯੋਗ।" },
+      subheadline: { en: "Advanced biomarker testing reveals what MRIs miss. Proven results for knee pain, back pain, arthritis & more. Trusted by 100,000+ patients across India.", hi: "उन्नत बायोमार्कर परीक्षण वह प्रकट करता है जो MRI चूक जाते हैं। घुटने के दर्द, पीठ दर्द, गठिया और अधिक के लिए सिद्ध परिणाम। भारत भर में 100,000+ रोगियों द्वारा भरोसेमंद।", bn: "উন্নত বায়োমার্কার পরীক্ষা MRI যা মিস করে তা প্রকাশ করে। হাঁটু ব্যথা, পিঠ ব্যথা, আর্থ্রাইটিস এবং আরও অনেকের জন্য প্রমাণিত ফলাফল। ভারত জুড়ে ১,০০,০০০+ রোগীদের বিশ্বাসযোগ্য।", pa: "ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਲੰਬੇ ਸਮੇਂ ਦਾ ਦਰਦ ਖਤਮ ਕਰੋ: 97% AI ਸਟੀਕਤਾ, ਜ਼ੀਰੋ ਸਰਜਰੀ" },
       cta1: { en: "Book ₹990 Assessment", hi: "₹990 मूल्यांकन बुक करें", bn: "₹৯৯০ মূল্যায়ন বুক করুন", pa: "₹990 ਮੁਲਾਂਕਣ ਬੁੱਕ ਕਰੋ" },
       cta2: { en: "Watch How It Works", hi: "यह कैसे काम करता है देखें", bn: "এটি কীভাবে কাজ করে দেখুন", pa: "ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ ਦੇਖੋ" }
     },
@@ -205,7 +189,7 @@ export const translations = {
   teamSection: {
     badge: { en: "🎯 Meet Our World-Class Advisory Team", hi: "🎯 हमारी विश्व स्तरीय सलाहकार टीम से मिलें", bn: "🎯 আমাদের বিশ্বমানের উপদেষ্টা দলের সাথে পরিচিত হন", pa: "🎯 ਸਾਡੀ ਵਿਸ਼ਵ-ਪੱਧਰੀ ਸਲਾਹਕਾਰ ਟੀਮ ਨੂੰ ਮਿਲੋ" },
     title: { en: "Backed by Industry Giants & Medical Pioneers", hi: "उद्योग दिग्गजों और चिकित्सा अग्रणियों द्वारा समर्थित", bn: "শিল্প দিগ্গজ ও চিকিৎসা অগ্রদূতদের দ্বারা সমর্থিত", pa: "ਉਦਯੋਗ ਦਿੱਗਜਾਂ ਅਤੇ ਮੈਡੀਕਲ ਮੋਹਰੀਆਂ ਦੁਆਰਾ ਸਮਰਥਿਤ" },
-    subtitle: { en: "Our revolutionary pain management protocols are guided by distinguished leaders from healthcare, technology, and business sectors who ensure world-class standards in every treatment.", hi: "हमारे क्रांतिकारी दर्द प्रबंधन प्रोटोकॉल स्वास्थ्य सेवा, प्रौद्योगिकी और व्यापार क्षेत्रों के प्रतिष्ठित नेताओं द्वारा निर्देशित हैं जो हर उपचार में विश्व स्तरीय मानकों को सुनिश्चित करते हैं।", bn: "আমাদের বিপ্লবী ব্যথা ব্যবস্থাপনা প্রোটোকলগুলি স্বাস্থ্যসেবা, প্রযুক্তি এবং ব্যবসায়িক খাতের বিশিষ্ট নেতাদের দ্বারা পরিচালিত হয় যারা প্রতিটি চিকিৎসায় বিশ্বমানের মান নিশ্চিত করেন।", pa: "ਸਾਡੇ ਕ੍ਰਾਂਤੀਕਾਰੀ ਦਰਦ ਪ੍ਰਬੰਧਨ ਪ੍ਰੋਟੋਕੋਲ ਸਿਹਤ ਸੇਵਾ, ਤਕਨਾਲੋਜੀ ਅਤੇ ਵਪਾਰਕ ਖੇਤਰਾਂ ਦੇ ਵਿਸ਼ਿਸ਼ਟ ਨੇਤਾਵਾਂ ਦੁਆਰਾ ਮਾਰਗਦਰਸ਼ਿਤ ਹਨ ਜੋ ਹਰ ਇਲਾਜ ਵਿੱਚ ਵਿਸ਼ਵ-ਪੱਧਰੀ ਮਿਆਰ ਨੂੰ ਯਕੀਨੀ ਬਣਾਉਂਦੇ ਹਨ।" }
+    subtitle: { en: "Our revolutionary pain management protocols are guided by distinguished leaders from healthcare, technology, and business sectors who ensure world-class standards in every treatment.", hi: "हमारे क्रांतिकारी दर्द प्रबंधन प्रोटोकॉल स्वास्थ्य सेवा, प्रौद्योगिकी और व्यापार क्षेत्रों के प्रतिष्ठित नेताओं द्वारा निर्देशित हैं जो हर उपचार में विश्व स्तरीय मानकों को सुनिश्चित करते हैं।", bn: "আমাদের বিপ্লবী ব্যথা ব্যবস্থাপনা প্রোটোকলগুলি স্বাস্থ্যসেবা, প্রযুক্তি এবং ব্যবসায়িক খাতের বিশিষ্ট নেতাদের দ্বারা পরিচালিত হয় যারা প্রতিটি চিকিৎসায় বিশ্বমানের মান নিশ্চিত করেন।", pa: "ਸਾਡੇ ਕ੍ਰਾਂਤੀਕਾਰੀ ਦਰਦ ਪ੍ਰਬੰਧਨ ਪ੍ਰੋਟੋਕੋਲ ਸਿਹਤ ਸੇਵਾ, ਤਕਨਾਲੋਜੀ ਅਤੇ ਵਪਾਰਕ ਖੇਤਰਾਂ ਦੇ ਵਿਸ਼ਿਸ਼ਟ ਨੇਤਾਵਾਂ ਦੁਆਰਾ ਮਾਰਗਦਰਸ਼ਿਤ ਹਨ ਜੋ ਹਰ ਇਲਾਜ ਵਿੱਚ ਵਿਸ਼ਵ-ਪੱਧਰੀ ਮਿਆਰ ਨੂੰ ਯਕਨੀ ਬਣਾਉਂਦੇ ਹਨ।" }
   },
 
   // ========== PATIENT STORIES PAGE ==========
@@ -219,7 +203,7 @@ export const translations = {
     watchVideo: { en: "Watch Video", hi: "वीडियो देखें", bn: "ভিডিও দেখুন", pa: "ਵੀਡੀਓ ਦੇਖੋ" },
     age: { en: "Age", hi: "आयु", bn: "বয়স", pa: "ਉਮਰ" },
     condition: { en: "Condition", hi: "स्थिति", bn: "অবস্থা", pa: "ਸਥਿਤੀ" },
-    result: { en: "Result", hi: "परिणाम", bn: "ফলাফল", pa: "ਨਤੀਜਾ" }
+    result: { en: "Result", hi: "परिणाम", bn: "ফলাফল", pa: "নਤੀਜਾ" }
   },
 
   // ========== ABOUT US PAGE ==========
@@ -233,7 +217,7 @@ export const translations = {
     stat1: { en: "45+ Years Research", hi: "45+ वर्ष अनुसंधान", bn: "৪৫+ বছর গবেষণা", pa: "45+ ਸਾਲ ਖੋਜ" },
     stat2: { en: "100K+ Patients", hi: "100K+ रोगी", bn: "১ লাখ+ রোগী", pa: "100K+ ਮਰੀਜ਼" },
     stat3: { en: "97% AI Accuracy", hi: "97% AI सटीकता", bn: "৯৭% AI নির্ভুলতা", pa: "97% AI ਸਟੀਕਤਾ" },
-    stat4: { en: "3 Clinics", hi: "3 क्लिनिक", bn: "৩টি ক্লিনিক", pa: "3 ਕਲੀਨਿਕ" },
+    stat4: { en: "3 Clinics", hi: "3 क्लिनिक", bn: "৩টি ক্লিনিক", pa: "৩টি ক্লিনিক" },
     valuesTitle: { en: "Our Core Values", hi: "हमारे मूल मूल्य", bn: "আমাদের মূল মূল্যবোধ", pa: "ਸਾਡੇ ਮੁੱਖ ਮੁੱਲ" },
     value1Title: { en: "Scientific Excellence", hi: "वैज्ञानिक उत्कृष्टता", bn: "বৈজ্ঞানিক উৎকর্ষতা", pa: "ਵਿਗਿਆਨਕ ਉੱਤਮਤਾ" },
     value1Description: { en: "97% AI accuracy backed by 45+ years of biochemistry research.", hi: "45+ वर्षों के शोध द्वारा समर्थित 97% AI सटीकता।", bn: "৪৫+ বছরের গবেষণা দ্বারা সমর্থিত ৯৭% AI নির্ভুলতা।", pa: "45+ ਸਾਲਾਂ ਦੀ ਖੋਜ ਦੁਆਰਾ ਸਮਰਥਤ 97% AI ਸਟੀਕਤਾ।" },
@@ -267,7 +251,7 @@ export const translations = {
     assessmentDetails: { en: "Includes AI Diagnosis + Consultation", hi: "AI निदान + परामर्श शामिल है", bn: "AI রোগ নির্ণয় + পরামর্শ অন্তর্ভুক্ত", pa: "AI ਨਿਦਾਨ + ਸਲਾਹ ਸ਼ਾਮਲ ਹੈ" },
     conditionsTitle: { en: "Conditions We Treat", hi: "हम जिनका इलाज करते हैं", bn: "আমরা যেসব রোগের চিকিৎসা করি", pa: "ਅਸੀਂ ਜਿਨ੍ਹਾਂ ਦਾ ਇਲਾਜ ਕਰਦੇ ਹਾਂ" },
     ourScienceTitle: { en: "Our Science", hi: "हमारा विज्ञान", bn: "আমাদের বিজ্ঞান", pa: "ਸਾਡਾ ਵਿਗਿਆਨ" },
-    companyTitle: { en: "Company", hi: "कंपनी", bn: "কোম্পানি", pa: "ਕੰਪਨੀ" },
+    companyTitle: { en: "Company", hi: "कंपनी", bn: "কোম্পানি", pa: "ਕੋম্পানি" },
     clinicLocationsTitle: { en: "Clinic Locations", hi: "क्लिनिक स्थान", bn: "ক্লিনিকের অবস্থান", pa: "ਕਲੀਨਿਕ ਸਥਾਨ" },
     delhiClinic: { en: "Delhi Clinic", hi: "दिल्ली क्लीनिक", bn: "দিল্লি ক্লিনিক", pa: "ਦਿੱਲੀ ਕਲੀਨਿਕ" },
     kolkataClinic: { en: "Kolkata Clinic", hi: "कोलकाता क्लीनिक", bn: "কলকাতা ক্লিনিক", pa: "ਕੋਲਕਾਤਾ ਕਲੀਨਿਕ" },
@@ -307,7 +291,7 @@ export const translations = {
     panchkula: { en: "Panchkula - Sector 11", hi: "पंचकूला - सेक्टर 11", bn: "পাঞ্চকুলা - সেক্টর 11", pa: "ਪੰਚਕੂਲਾ - ਸੈਕਟਰ 11" },
     preferredDate: { en: "Preferred Date", hi: "पसंदीदा तिथि", bn: "পছন্দের তারিখ", pa: "ਤਰਜੀਹੀ ਤਾਰੀਖ" },
     pickDate: { en: "Pick a date", hi: "एक तिथि चुनें", bn: "একটি তারিখ বেছে নিন", pa: "ਇੱਕ ਤਾਰੀਖ ਚੁਣੋ" },
-    preferredTime: { en: "Preferred Time", hi: "पसंदीदा समय", bn: "পছন্দের সময়", pa: "ਤਰਜੀਹੀ ਸਮਾਂ" },
+    preferredTime: { en: "Preferred Time", hi: "पसंदीदा समय", bn: "পছন্দের समय", pa: "ਤਰਜੀਹੀ ਸਮਾਂ" },
     bookAppointment: { en: "Book Appointment", hi: "अपॉइंटमेंट बुक करें", bn: "অ্যাপয়েন্টমেন্ট বুক করুন", pa: "ਅਪਾਇੰਟਮੈਂਟ ਬੁੱਕ ਕਰੋ" },
     booking: { en: "Booking...", hi: "बुकिंग...", bn: "বুকিং হচ্ছে...", pa: "ਬੁਕਿੰਗ..." },
     successTitle: { en: "Appointment Confirmed!", hi: "अपॉइंटमेंट पुष्टि हो गई!", bn: "অ্যাপয়েন্টমেন্ট নিশ্চিত!", pa: "ਅਪਾਇੰਟਮੈਂਟ ਪੁਸ਼ਟੀ ਕੀਤੀ!" },
@@ -333,7 +317,7 @@ export const translations = {
 
   bookingPopup: {
     locationDelhi: { en: "Delhi - South Extension", hi: "दिल्ली - साउथ एक्सटेंशन", bn: "দিল্লি - সাউথ এক্সটেনশন", pa: "ਦਿੱਲੀ - ਸਾਊਥ ਐਕਸਟੈਂਸ਼ਨ" },
-    locationKolkata: { en: "Kolkata - Gariahat", hi: "कोलकाता - गरियाहाट", bn: "কলকাতা - গড়িয়াহাট", pa: "ਕੋਲਕਾਤਾ - ਗੜੀਆਹਾਟ" },
+    locationKolkata: { en: "Kolkata - Gariahat", hi: "কলকাতা - गरियाहाट", bn: "কলকাতা - গড়িয়াহাট", pa: "ਕੋਲਕਾਤਾ - ਗੜੀਆਹਾਟ" },
     panchkulaOption: { en: "Panchkula - Sector 11", hi: "पंचकूला - सेक्टर 11", bn: "পাঞ্চকুলা - সেক্টর 11", pa: "ਪੰਚਕੂਲਾ - ਸੈਕਟਰ 11" },
     locationPanchkula: { en: "Panchkula - Sector 11", hi: "पंचकूला - सेक्टर 11", bn: "পাঞ্চকুলা - সেক্টর 11", pa: "ਪੰਚਕੂਲਾ - ਸੈਕਟਰ 11" }
   },
@@ -384,7 +368,7 @@ export const translations = {
     a2: { en: "Yes, OPTM Healthcare specializes in 100% non-surgical, natural treatments using phytotherapy and biomechanical correction.", hi: "हाँ, OPTM हेल्थकेयर फाइटोथेरेपी और बायोमैकेनिकल सुधार का उपयोग करके 100% गैर-सर्जिकल, प्राकृतिक उपचारों में विशेषज्ञ है।", bn: "হ্যাঁ, OPTM হেলথকেয়ার ফাইটোথেরাপি এবং বায়োমেকানিকাল সংশোধন ব্যবহার করে ১০০% অ-অস্ত্রোপচার, প্রাকৃতিক চিকিৎসায় বিশেষজ্ঞ।", pa: "ਹਾਂ, OPTM ਹੈਲਥਕੇਅਰ ਫਾਈਟੋਥੈਰੇਪੀ ਅਤੇ ਬਾਇਓਮੈਕਨੀਕਲ ਸੁਧਾਰ ਦੀ ਵਰਤੋਂ ਕਰਕੇ 100% ਗੈਰ-ਸਰਜੀਕਲ, ਕੁਦਰਤੀ ਇਲਾਜਾਂ ਵਿੱਚ ਮਾਹਰ ਹੈ।" },
     q3: { en: "How quickly can I expect results?", hi: "मैं कितनी जल्दी परिणाम की उम्मीद कर सकता हूं?", bn: "আমি কত তাড়াতাড়ি ফলাফল আশা করতে পারি?", pa: "ਮੈਂ ਕਿੰਨੀ ਜਲਦੀ ਨਤੀਜਿਆਂ ਦੀ ਉਮੀਦ ਕਰ ਸਕਦਾ ਹਾਂ?" },
     a3: { en: "Most patients experience significant pain relief within 2-3 weeks of starting the protocol, with full mobility restoration often in 3-4 months.", hi: "अधिकांश रोगी प्रोटोकॉल शुरू करने के 2-3 सप्ताह के भीतर महत्वपूर्ण दर्द से राहत का अनुभव करते हैं।", bn: "বেশিরভাগ রোগী প্রোটোকল শুরু করার ২-৩ সপ্তাহের মধ্যে উল্লেখযোগ্য ব্যথা উপশম অনুভব করেন, প্রায়ই ৩-৪ মাসের মধ্যে সম্পূর্ণ গতিশীলতা পুনরুদ্ধার হয়।", pa: "ਜ਼ਿਆਦਾਤਰ ਮਰੀਜ਼ ਪ੍ਰੋਟੋਕੋਲ ਸ਼ੁਰੂ ਕਰਨ ਦੇ 2-3 ਹਫ਼ਤਿਆਂ ਦੇ ਅੰਦਰ ਮਹੱਤਵਪੂਰਨ ਦਰਦ ਰਾਹਤ ਦਾ ਅਨੁਭਵ ਕਰਦੇ ਹਨ।" },
-    q4: { en: "Does insurance cover this treatment?", hi: "क्या बीमा इस उपचार को कवर करता है?", bn: "বীমা কি এই চিকিৎসা কভার করে?", pa: "ਕੀ ਬੀਮਾ ਇਸ ਇਲਾਜ ਨੂੰ ਕਵਰ ਕਰਦਾ ਹੈ?" },
+    q4: { en: "Does insurance cover this treatment?", hi: "क्या बीमा इस उपचार को कवर करता है?", bn: "বীমা কি এই চিকিৎসা কভার করে?", pa: "ਕੀ ਬੀਮਾ ਇਸ ਇਲਾਜ ਨੂੰ কভার করে?" },
     a4: { en: "Coverage depends on your specific insurance provider. We can provide all necessary medical documentation for you to file a claim for reimbursement.", hi: "कवरेज आपके विशिष्ट बीमा प्रदाता पर निर्भर करता है। हम प्रतिपूर्ति के लिए दावा दायर करने के लिए आपको सभी आवश्यक चिकित्सा दस्तावेज प्रदान कर सकते हैं।", bn: "কভারেজ আপনার নির্দিষ্ট বীমা প্রদানকারীর উপর নির্ভর করে। আমরা প্রতিদান দাবি দাখিল করার জন্য আপনাকে সমস্ত প্রয়োজনীয় চিকিৎসা নথি প্রদান করতে পারি।", pa: "ਕਵਰੇਜ ਤੁਹਾਡੇ ਖਾਸ ਬੀਮਾ ਪ੍ਰਦਾਤਾ 'ਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ। ਅਸੀਂ ਤੁਹਾਨੂੰ ਮੁੜ ਅਦਾਇਗੀ ਲਈ ਦਾਅਵਾ ਦਾਇਰ ਕਰਨ ਲਈ ਸਾਰੇ ਲੋੜੀਂਦੇ ਮੈਡੀਕਲ ਦਸਤਾਵੇਜ਼ ਪ੍ਰਦਾਨ ਕਰ ਸਕਦੇ ਹਾਂ।" },
     q5: { en: "Are there any side effects?", hi: "क्या कोई दुष्प्रभाव हैं?", bn: "কোনো পার্শ্বপ্রতিক্রিয়া আছে কি?", pa: "ਕੀ ਕੋਈ ਮਾੜੇ ਪ੍ਰਭਾਵ ਹਨ?" },
     a5: { en: "Our treatments are plant-based and topical, with zero reported severe side effects in over 100,000 patients.", hi: "हमारे उपचार पौधे-आधारित और सामयिक हैं, 100,000 से अधिक रोगियों में कोई गंभीर दुष्प्रभाव नहीं बताया गया है।", bn: "আমাদের চিকিৎসা উদ্ভিদ-ভিত্তিক এবং সাময়িক, ১,০০,০০০ এরও বেশি রোগীর মধ্যে কোনো গুরুতর পার্শ্বপ্রতিক্রিয়া রিপোর্ট করা হয়নি।", pa: "ਸਾਡੇ ਇਲਾਜ ਪੌਦੇ-ਅਧਾਰਤ ਅਤੇ ਸਤਹੀ ਹਨ, 100,000 ਤੋਂ ਵੱਧ ਮਰੀਜ਼ਾਂ ਵਿੱਚ ਕੋਈ ਗੰਭੀਰ ਮਾੜੇ ਪ੍ਰਭਾਵ ਨਹੀਂ ਦੱਸੇ ਗਏ ਹਨ।" },
@@ -431,5 +415,515 @@ export const translations = {
     specializedTreatmentsKolkata: { en: "Specialized Treatments in Kolkata", hi: "कोलकाता में विशेष उपचार", bn: "কলকাতায় বিশেষায়িত চিকিৎসা", pa: "ਕੋਲਕਾਤਾ ਵਿੱਚ ਵਿਸ਼ੇਸ਼ ਇਲਾਜ" },
     specializedSubtitleKolkata: { en: "Expert pain care and rehabilitation services at our Gariahat clinic.", hi: "हमारे गरियाहाट क्लिनिक में विशेषज्ञ दर्द देखभाल और पुनर्वास सेवाएं।", bn: "আমাদের গড়িয়াহাট ক্লিনিকে বিশেষজ্ঞ ব্যথা যত্ন এবং পুনর্বাসন সেবা।", pa: "ਸਾਡੇ ਗੜੀਆਹਾਟ ਕਲੀਨਿਕ ਵਿੱਚ ਮਾਹਰ ਦਰਦ ਦੇਖਭਾਲ ਅਤੇ ਮੁੜ ਵਸੇਬਾ ਸੇਵਾਵਾਂ।" },
     learnMore: { en: "Learn More", hi: "और जानें", bn: "আরও জানুন", pa: "ਹੋਰ ਜਾਣੋ" }
-  }
+  },
+
+  // ========== SCIATICA PAGE ==========
+  sciatica: {
+    name: { en: "Sciatica", hi: "साइटिका", bn: "সায়াটিকা", pa: "ਸਾਇਟਿਕਾ" },
+    metaTitle: { en: "Sciatica Treatment Without Surgery - Nerve Decompression Naturally", hi: "साइटिका उपचार बिना सर्जरी - प्राकृतिक रूप से तंत्रिका विसंपीड़न", bn: "অস্ত্রোপচার ছাড়া সায়াটিকা চিকিৎসা - স্বাভাবিকভাবে স্নায়ু ডিকম্প্রেশন", pa: "ਸਰਜਰੀ ਤੋਂ ਬਿਨਾਂ ਸਾਇਟਿਕਾ ਇਲਾਜ - ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਨਰਵ ਡੀਕੰਪ੍ਰੇਸ਼ਨ" },
+    badge: { en: "Nerve Health Expert", hi: "तंत्रिका स्वास्थ्य विशेषज्ञ", bn: "স্নায়ু স্বাস্থ্য বিশেষজ্ঞ", pa: "ਨਰਵ ਹੈਲਥ ਮਾਹਰ" },
+    title: { en: "End Sciatic Pain Without Injections", hi: "इंजेक्शन के बिना साइटिक दर्द को समाप्त करें", bn: "ইনজেকশন ছাড়াই সায়াটিক ব্যথা শেষ করুন", pa: "ਟੀਕਿਆਂ ਤੋਂ ਬਿਨਾਂ ਸਾਇਟਿਕ ਦਰਦ ਖਤਮ ਕਰੋ" },
+    subtitle: { en: "Radiating leg pain is a signal of nerve compression. Our AI-driven protocol identifies the exact site of pressure and uses phytomolecules to reduce inflammation and restore mobility.", hi: "पैर का दर्द तंत्रिका संपीड़न का संकेत है। हमारा AI-संचालित प्रोटोकॉल दबाव के सटीक स्थान की पहचान करता है।", bn: "পায়ে ছড়িয়ে পড়া ব্যথা স্নায়ু চাপের সংকেত। আমাদের AI-চালিত প্রোটোকল চাপের সঠিক স্থানটি চিহ্নিত করে।", pa: "ਲੱਤ ਵਿੱਚ ਫੈਲਣ ਵਾਲਾ ਦਰਦ ਨਸਾਂ ਦੇ ਦਬਾਅ ਦਾ ਸੰਕੇਤ ਹੈ। ਸਾਡਾ AI-ਸੰਚਾਲਿਤ ਪ੍ਰੋਟੋਕੋਲ ਦਬਾਅ ਦੀ ਸਹੀ ਥਾਂ ਦੀ ਪਛਾਣ ਕਰਦਾ ਹੈ।" },
+    
+    definition: {
+      en: "Sciatica refers to pain that radiates along the path of the sciatic nerve, which branches from your lower back through your hips and buttocks and down each leg. Typically, sciatica affects only one side of your body and is caused by a herniated disc or bone spur compressing the nerve.",
+      hi: "साइटिका उस दर्द को संदर्भित करता है जो साइटिक तंत्रिका के मार्ग के साथ फैलता है, जो आपकी निचली पीठ से आपके कूल्हों और नितंबों के माध्यम से और प्रत्येक पैर के नीचे शाखा करता है।",
+      bn: "সায়াটিকা বলতে সেই ব্যথাকে বোঝায় যা সায়াটিক স্নায়ুর পথ ধরে ছড়িয়ে পড়ে, যা আপনার পিঠের নিচ থেকে আপনার নিতম্বের মাধ্যমে প্রতিটি পায়ের নিচে চলে যায়।",
+      pa: "ਸਾਇਟਿਕਾ ਉਸ ਦਰਦ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ ਜੋ ਸਾਇਟਿਕ ਨਰਵ ਦੇ ਰਸਤੇ ਦੇ ਨਾਲ ਫੈਲਦਾ ਹੈ, ਜੋ ਤੁਹਾਡੀ ਪਿੱਠ ਦੇ ਹੇਠਲੇ ਹਿੱਸੇ ਤੋਂ ਤੁਹਾਡੇ ਕੂਲ੍ਹਿਆਂ ਅਤੇ ਨਿਤੰਬਾਂ ਰਾਹੀਂ ਹਰੇਕ ਲੱਤ ਦੇ ਹੇਠਾਂ ਜਾਂਦਾ ਹੈ।"
+    },
+
+    stats: {
+      en: [
+        { value: "85%+", label: "cases resolved without spinal surgery" },
+        { value: "10-15 days", label: "average time for significant pain reduction" },
+        { value: "92%", label: "patient satisfaction in mobility tests" }
+      ],
+      hi: [
+        { value: "85%+", label: "मामले बिना स्पाइनल सर्जरी के हल हो गए" },
+        { value: "10-15 दिन", label: "महत्वपूर्ण दर्द कम होने का औसत समय" },
+        { value: "92%", label: "गतिशीलता परीक्षणों में रोगी संतुष्टि" }
+      ],
+      bn: [
+        { value: "৮৫%+", label: "স্পাইনাল সার্জারি ছাড়াই সমস্যার সমাধান হয়েছে" },
+        { value: "১০-১৫ দিন", label: "ব্যথা উল্লেখযোগ্যভাবে কমার গড় সময়" },
+        { value: "৯২%", label: "গতিশীলতা পরীক্ষায় রোগীর সন্তুষ্টি" }
+      ],
+      pa: [
+        { value: "85%+", label: "ਕੇਸ ਬਿਨਾਂ ਸਪਾਈਨਲ ਸਰਜਰੀ ਦੇ ਹੱਲ ਕੀਤੇ ਗਏ" },
+        { value: "10-15 ਦਿਨ", label: "ਦਰਦ ਵਿੱਚ ਮਹੱਤਵਪੂਰਨ ਕਮੀ ਲਈ ਔਸਤ ਸਮਾਂ" },
+        { value: "92%", label: "ਗਤੀਸ਼ੀਲਤਾ ਟੈਸਟਾਂ ਵਿੱਚ ਮਰੀਜ਼ ਦੀ ਸੰਤੁਸ਼ਟੀ" }
+      ]
+    },
+
+    faqs: {
+      en: [
+        { q: "Is walking good for sciatica?", a: "Short, frequent walks on flat surfaces are generally beneficial, but avoid uneven terrain or long distances until inflammation subsides." },
+        { q: "Can sciatica be cured permanently?", a: "Yes, by addressing the structural instability and muscle weakness that caused the nerve compression initially." }
+      ],
+      hi: [
+        { q: "क्या साइटिका के लिए चलना अच्छा है?", a: "सपाट सतहों पर छोटी, बार-बार सैर आमतौर पर फायदेमंद होती है, लेकिन सूजन कम होने तक असमान रास्तों से बचें।" },
+        { q: "क्या साइटिका का स्थायी इलाज हो सकता है?", a: "हाँ, संरचनात्मक अस्थिरता और मांसपेशियों की कमजोरी को संबोधित करके।" }
+      ],
+      bn: [
+        { q: "সায়াটিকার জন্য হাঁটা কি ভালো?", a: "সমতল জায়গায় অল্প হাঁটা সাধারণত উপকারী, তবে প্রদাহ না কমা পর্যন্ত উঁচু-নিচু রাস্তা বা দীর্ঘ দূরত্ব এড়িয়ে চলুন।" },
+        { q: "সায়াটিকা কি স্থায়ীভাবে নিরাময় করা যায়?", a: "হ্যাঁ, কাঠামোগত অস্থিরতা এবং মাংসপেশির দুর্বলতা দূর করার মাধ্যমে।" }
+      ],
+      pa: [
+        { q: "ਕੀ ਸਾਇਟਿਕਾ ਲਈ ਚੱਲਣਾ ਚੰਗਾ ਹੈ?", a: "ਪੱਧਰੀਆਂ ਸਤਹਾਂ 'ਤੇ ਛੋਟੀ, ਵਾਰ-ਵਾਰ ਸੈਰ ਆਮ ਤੌਰ 'ਤੇ ਫਾਇਦੇਮੰਦ ਹੁੰਦੀ ਹੈ, ਪਰ ਸੋਜ ਘੱਟ ਹੋਣ ਤੱਕ ਅਸਮਾਨ ਰਸਤਿਆਂ ਤੋਂ ਬਚੋ।" },
+        { q: "ਕੀ ਸਾਇਟਿਕਾ ਦਾ ਸਥਾਈ ਇਲਾਜ ਹੋ ਸਕਦਾ ਹੈ?", a: "ਹਾਂ, ਸੰਰਚਨਾਤਮਕ ਅਸਥਿਰਤਾ ਅਤੇ ਮਾਸਪੇਸ਼ੀ ਦੀ ਕਮਜ਼ੋਰੀ ਨੂੰ ਹੱਲ ਕਰਕੇ।" }
+      ]
+    },
+
+    whenToSeek: {
+      en: [
+        "Sharp pain in the lower back or leg that worsens when coughing",
+        "Numbness or muscle weakness in the affected leg or foot",
+        "A 'burning' sensation that radiates down to the calf",
+        "Difficulty controlling bladder or bowel function (Urgent)"
+      ],
+      hi: [
+        "पीठ के निचले हिस्से या पैर में तेज दर्द जो खांसने पर बढ़ जाता है",
+        "प्रभावित पैर या पैर में सुन्नपन या मांसपेशियों की कमजोरी",
+        "एक 'जलन' की भावना जो पिंडली तक फैलती है",
+        "मूत्राशय या आंत के कार्य को नियंत्रित करने में कठिनाई (त्वरित)"
+      ],
+      bn: [
+        "পিঠের নিচে বা পায়ে তীব্র ব্যথা যা কাশির সময় বেড়ে যায়",
+        "আক্রান্ত পা বা পাতায় অসাড়তা বা মাংসপেশির দুর্বলতা",
+        "জ্বলন্ত অনুভূতি যা পায়ের নিচের অংশ পর্যন্ত ছড়িয়ে পড়ে",
+        "মূত্রাশয় বা অন্ত্রের কাজ নিয়ন্ত্রণে অসুবিধা (জরুরি)"
+      ],
+      pa: [
+        "ਪਿੱਠ ਦੇ ਹੇਠਲੇ ਹਿੱਸੇ ਜਾਂ ਲੱਤ ਵਿੱਚ ਤੇਜ਼ ਦਰਦ ਜੋ ਖੰਘਣ ਵੇਲੇ ਵੱਧ ਜਾਂਦਾ ਹੈ",
+        "ਪ੍ਰਭਾਵਿਤ ਲੱਤ ਜਾਂ ਪੈਰ ਵਿੱਚ ਸੁੰਨ ਹੋਣਾ ਜਾਂ ਮਾਸਪੇਸ਼ੀਆਂ ਦੀ ਕਮਜ਼ੋਰੀ",
+        "ਇੱਕ 'ਜਲਣ' ਦੀ ਭਾਵਨਾ ਜੋ ਪਿੰਡਲੀ ਤੱਕ ਫੈਲਦੀ ਹੈ",
+        "ਬਲੈਡਰ ਜਾਂ ਆਂਦਰਾਂ ਦੇ ਕੰਮ ਨੂੰ ਕੰਟਰੋਲ ਕਰਨ ਵਿੱਚ ਮੁਸ਼ਕਲ (ਜ਼ਰੂਰੀ)"
+      ]
+    }
+  },
+
+  // ========== CERVICAL SPONDYLOSIS PAGE ==========
+  cervicalSpondylosis: {
+    name: { en: "Cervical Spondylosis", hi: "ग्रीवा स्पॉन्डिलोसिस", bn: "সার্ভাইকাল স্পন্ডাইলোসিস", pa: "ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ" },
+    metaTitle: { en: "Cervical Spondylosis Treatment - Neck Pain Relief Without Surgery", hi: "ग्रीवा स्पॉन्डिलोसिस उपचार - बिना सर्जरी के गर्दन के दर्द से राहत", bn: "সার্ভাইকাল স্পন্ডাইলোসিস চিকিৎসা - অস্ত্রোপচার ছাড়া ঘাড়ের ব্যথা থেকে মুক্তি", pa: "ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ ਇਲਾਜ - ਸਰਜਰੀ ਤੋਂ ਬਿਨਾਂ ਗਰਦਨ ਦੇ ਦਰਦ ਤੋਂ ਰਾਹਤ" },
+    badge: { en: "Neck & Spine Specialist", hi: "गर्दन और रीढ़ विशेषज्ञ", bn: "ঘাড় ও মেরুদণ্ড বিশেষজ্ঞ", pa: "ਗਰਦਨ ਅਤੇ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦਾ ਮਾਹਰ" },
+    title: { en: "Heal Your Neck Naturally", hi: "अपनी गर्दन को प्राकृतिक रूप से ठीक करें", bn: "স্বাভাবিকভাবে আপনার ঘাড়ের চিকিৎসা করুন", pa: "ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਆਪਣੀ ਗਰਦਨ ਨੂੰ ਠੀਕ ਕਰੋ" },
+    subtitle: { en: "Stiffness and radiating arm pain are often caused by cervical disc compression. Our protocols focus on muscle reactivation and disc space optimization without invasive surgery.", hi: "जकड़न और हाथ का दर्द अक्सर सर्वाइकल डिस्क संपीड़न के कारण होता है।", bn: "ঘাড়ের শক্ত হয়ে যাওয়া এবং হাতে ব্যথা ছড়িয়ে পড়া প্রায়ই সার্ভাইকাল ডিস্ক চাপের কারণে হয়।", pa: "ਅਕੜਾਅ ਅਤੇ ਬਾਂਹ ਵਿੱਚ ਫੈਲਣ ਵਾਲਾ ਦਰਦ ਅਕਸਰ ਸਰਵਾਈਕਲ ਡਿਸਕ ਦੇ ਦਬਾਅ ਕਾਰਨ ਹੁੰਦਾ ਹੈ।" },
+    
+    definition: {
+      en: "Cervical Spondylosis is a general term for age-related wear and tear affecting the spinal discs in your neck. As the discs dehydrate and shrink, signs of osteoarthritis develop, including bony projections along the edges of bones (bone spurs).",
+      hi: "ग्रीवा स्पॉन्डिलोसिस आपकी गर्दन में स्पाइनल डिस्क को प्रभावित करने वाले उम्र से संबंधित टूट-फूट के लिए एक सामान्य शब्द है।",
+      bn: "সার্ভাইকাল স্পন্ডাইলোসিস হলো বয়সের সাথে সম্পর্কিত মেরুদণ্ডের ডিস্কের ক্ষয়ক্ষতির একটি সাধারণ শব্দ যা ঘাড়কে প্রভাবিত করে।",
+      pa: "ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ ਤੁਹਾਡੀ ਗਰਦਨ ਵਿੱਚ ਸਪਾਈਨਲ ਡਿਸਕ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਨ ਵਾਲੀ ਉਮਰ ਨਾਲ ਸਬੰਧਤ ਟੁੱਟ-ਭੱਜ ਲਈ ਇੱਕ ਆਮ ਸ਼ਬਦ ਹੈ।"
+    },
+
+    stats: {
+      en: [
+        { value: "90%+", label: "of people over 65 have some degree of this condition" },
+        { value: "94%", label: "reduction in neck stiffness after 21 days" },
+        { value: "0", label: "steroid injections required in our protocol" }
+      ],
+      hi: [
+        { value: "90%+", label: "65 से अधिक उम्र के लोगों में यह स्थिति कुछ हद तक होती है" },
+        { value: "94%", label: "21 दिनों के बाद गर्दन की जकड़न में कमी" },
+        { value: "0", label: "हमारे प्रोटोकॉल में आवश्यक स्टेरॉयड इंजेक्शन" }
+      ],
+      bn: [
+        { value: "৯০%+", label: "৬৫ বছরের বেশি বয়সী মানুষের মধ্যে এই সমস্যা দেখা যায়" },
+        { value: "৯৪%", label: "২১ দিন পর ঘাড়ের শক্ত ভাব কমে যাওয়া" },
+        { value: "০", label: "আমাদের প্রোটোকলে প্রয়োজনীয় স্টেরয়েড ইনজেকশন" }
+      ],
+      pa: [
+        { value: "90%+", label: "65 ਸਾਲ ਤੋਂ ਵੱਧ ਉਮਰ ਦੇ ਲੋਕਾਂ ਵਿੱਚ ਇਹ ਸਥਿਤੀ ਹੁੰਦੀ ਹੈ" },
+        { value: "94%", label: "21 ਦਿਨਾਂ ਬਾਅਦ ਗਰਦਨ ਦੇ ਅਕੜਾਅ ਵਿੱਚ ਕਮੀ" },
+        { value: "0", label: "ਸਾਡੇ ਪ੍ਰੋਟੋਕੋਲ ਵਿੱਚ ਲੋੜੀਂਦੇ ਸਟੀਰੌਇਡ ਟੀਕੇ" }
+      ]
+    },
+
+    faqs: {
+      en: [
+        { q: "Can cervical spondylosis cause dizziness?", a: "Yes, compression of the vertebral artery or irritation of the sympathetic nerves in the neck can lead to vertigo or dizziness." },
+        { q: "Is a special pillow necessary?", a: "A supportive pillow that maintains the natural curve of the neck is highly recommended to prevent further disc strain." }
+      ],
+      hi: [
+        { q: "क्या सर्वाइकल स्पॉन्डिलोसिस से चक्कर आ सकते हैं?", a: "हाँ, गर्दन में कशेरुका धमनी के संपीड़न या नसों में जलन से चक्कर आ सकते हैं।" },
+        { q: "क्या विशेष तकिया आवश्यक है?", a: "एक सहायक तकिया जो गर्दन के प्राकृतिक वक्र को बनाए रखता है, अत्यधिक अनुशंसित है।" }
+      ],
+      bn: [
+        { q: "সার্ভাইকাল স্পন্ডাইলোসিস কি মাথা ঘোরা ঘটাতে পারে?", a: "হ্যাঁ, ঘাড়ের ধমনীতে চাপ বা স্নায়ুর উত্তেজনার ফলে মাথা ঘোরা হতে পারে।" },
+        { q: "বিশেষ বালিশ কি প্রয়োজনীয়?", a: "একটি সহায়ক বালিশ যা ঘাড়ের স্বাভাবিক বক্রতা বজায় রাখে তা অত্যন্ত সুপারিশ করা হয়।" }
+      ],
+      pa: [
+        { q: "ਕੀ ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ ਕਾਰਨ ਚੱਕਰ ਆ ਸਕਦੇ ਹਨ?", a: "ਹਾਂ, ਗਰਦਨ ਵਿੱਚ ਧਮਣੀ ਦੇ ਦਬਾਅ ਜਾਂ ਨਸਾਂ ਵਿੱਚ ਜਲਣ ਕਾਰਨ ਚੱਕਰ ਆ ਸਕਦੇ ਹਨ।" },
+        { q: "ਕੀ ਵਿਸ਼ੇਸ਼ ਸਿਰਹਾਣਾ ਜ਼ਰੂਰੀ ਹੈ?", a: "ਇੱਕ ਸਹਾਇਕ ਸਿਰਹਾਣਾ ਜੋ ਗਰਦਨ ਦੇ ਕੁਦਰਤੀ ਮੋੜ ਨੂੰ ਬਣਾਈ ਰੱਖਦਾ ਹੈ, ਦੀ ਬਹੁਤ ਸਿਫਾਰਸ਼ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।" }
+      ]
+    },
+
+    whenToSeek: {
+      en: [
+        "Tingling, numbness or weakness in your arms, hands, legs or feet",
+        "Lack of coordination and difficulty walking",
+        "Loss of bladder or bowel control",
+        "Chronic headaches originating from the base of the skull"
+      ],
+      hi: [
+        "आपकी बाहों, हाथों, पैरों या पंजों में झुनझुनी, सुन्नपन या कमजोरी",
+        "समन्वय की कमी और चलने में कठिनाई",
+        "मूत्राशय या आंत के नियंत्रण में कमी",
+        "खोपड़ी के आधार से उत्पन्न होने वाला पुराना सिरदर्द"
+      ],
+      bn: [
+        "হাত, পা বা পাতায় ঝিনঝিন করা, অসাড়তা বা দুর্বলতা",
+        "শরীরের ভারসাম্যের অভাব এবং হাঁটতে অসুবিধা",
+        "মূত্রাশয় বা অন্ত্রের নিয়ন্ত্রণ হারানো",
+        "মাথার খুলির নিচ থেকে উৎপন্ন দীর্ঘস্থায়ী মাথাব্যথা"
+      ],
+      pa: [
+        "ਤੁਹਾਡੀਆਂ ਬਾਹਾਂ, ਹੱਥਾਂ, ਲੱਤਾਂ ਜਾਂ ਪੈਰਾਂ ਵਿੱਚ ਝੁਣਝੁਣੀ, ਸੁੰਨ ਹੋਣਾ ਜਾਂ ਕਮਜ਼ੋਰੀ",
+        "ਤਾਲਮੇਲ ਦੀ ਕਮੀ ਅਤੇ ਚੱਲਣ ਵਿੱਚ ਮੁਸ਼ਕਲ",
+        "ਬਲੈਡਰ ਜਾਂ ਆਂਦਰਾਂ ਦੇ ਕੰਟਰੋਲ ਵਿੱਚ ਕਮੀ",
+        "ਖੋਪੜੀ ਦੇ ਅਧਾਰ ਤੋਂ ਪੈਦਾ ਹੋਣ ਵਾਲਾ ਲੰਬੇ ਸਮੇਂ ਦਾ ਸਿਰ ਦਰਦ"
+      ]
+    }
+  },
+
+  // ========== FROZEN SHOULDER PAGE ==========
+  frozenShoulder: {
+    name: { en: "Frozen Shoulder", hi: "फ्रोजन शोल्डर", bn: "ফ্রোজেন শোল্ডার", pa: "ਫਰੋਜ਼ਨ ਸ਼ੋਲਡਰ" },
+    metaTitle: { en: "Frozen Shoulder Treatment - Restore Mobility Without Surgery", hi: "फ्रोजन शोल्डर उपचार - बिना सर्जरी के गतिशीलता बहाल करें", bn: "ফ্রোজেন শোল্ডার চিকিৎসা - অস্ত্রোপচার ছাড়া গতিশীলতা পুনরুদ্ধার করুন", pa: "ਫਰੋਜ਼ਨ ਸ਼ੋਲਡਰ ਇਲਾਜ - ਸਰਜਰੀ ਤੋਂ ਬਿਨਾਂ ਗਤੀਸ਼ੀਲਤਾ ਬਹਾਲ ਕਰੋ" },
+    badge: { en: "Mobility Restoration Expert", hi: "गतिशीलता बहाली विशेषज्ञ", bn: "গতিশীলতা পুনরুদ্ধার বিশেষজ্ঞ", pa: "ਗਤੀਸ਼ੀਲਤਾ ਬਹਾਲੀ ਮਾਹਰ" },
+    title: { en: "Unfreeze Your Shoulder Naturally", hi: "अपने कंधे को प्राकृतिक रूप से अनफ्रीज करें", bn: "স্বাভাবিকভাবে আপনার কাঁধ সচল করুন", pa: "ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਆਪਣੇ ਮੋਢੇ ਨੂੰ ਠੀਕ ਕਰੋ" },
+    subtitle: { en: "Frozen shoulder (adhesive capsulitis) is often a secondary result of muscle fibrosis. Our phytotherapy targets the scar tissue and adhesion directly to restore full range of motion.", hi: "फ्रोजन शोल्डर अक्सर मांसपेशी फाइब्रोसिस का परिणाम होता है।", bn: "ফ্রোজেন শোল্ডার প্রায়ই মাংসপেশির ফাইব্রোসিসের গৌণ ফলাফল।", pa: "ਫਰੋਜ਼ਨ ਸ਼ੋਲਡਰ ਅਕਸਰ ਮਾਸਪੇਸ਼ੀ ਫਾਈਬਰੋਸਿਸ ਦਾ ਨਤੀਜਾ ਹੁੰਦਾ ਹੈ।" },
+    
+    definition: {
+      en: "Frozen shoulder, also known as adhesive capsulitis, is a condition characterized by stiffness and pain in your shoulder joint. Signs and symptoms typically begin gradually, worsen over time and then resolve, usually within one to three years, but our protocol accelerates this significantly.",
+      hi: "फ्रोजन शोल्डर, जिसे एडहेसिव कैप्सुलिटिस के रूप में भी जाना जाता है, आपके कंधे के जोड़ में जकड़न और दर्द की विशेषता वाली स्थिति है।",
+      bn: "ফ্রোজেন শোল্ডার, যা অ্যাডহেসিভ ক্যাপসুলাইটিস নামেও পরিচিত, এটি আপনার কাঁধের জয়েন্টে শক্ত ভাব এবং ব্যথার একটি অবস্থা।",
+      pa: "ਫਰੋਜ਼ਨ ਸ਼ੋਲਡਰ, ਜਿਸਨੂੰ ਐਡਹੇਸਿਵ ਕੈਪਸੂਲਾਈਟਿਸ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ, ਤੁਹਾਡੇ ਮੋਢੇ ਦੇ ਜੋੜ ਵਿੱਚ ਅਕੜਾਅ ਅਤੇ ਦਰਦ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ ਵਾਲੀ ਸਥਿਤੀ ਹੈ।"
+    },
+
+    stats: {
+      en: [
+        { value: "3 Stages", label: "Freezing, Frozen, and Thawing - we cut time in half" },
+        { value: "88%", label: "patients report full range of motion restored" },
+        { value: "14 Days", label: "to see significant reduction in nighttime pain" }
+      ],
+      hi: [
+        { value: "3 चरण", label: "फ्रीजिंग, फ्रोजन, और थॉइंग - हम समय को आधा कर देते हैं" },
+        { value: "88%", label: "रोगी पूर्ण गति सीमा बहाल होने की रिपोर्ट करते हैं" },
+        { value: "14 दिन", label: "रात के दर्द में महत्वपूर्ण कमी देखने के लिए" }
+      ],
+      bn: [
+        { value: "৩টি পর্যায়", label: "ফ্রিজিং, ফ্রোজেন এবং থয়িং - আমরা সময় অর্ধেক কমিয়ে দিই" },
+        { value: "৮৮%", label: "রোগীরা পূর্ণ গতিশীলতা ফিরে পাওয়ার কথা জানান" },
+        { value: "১৪ দিন", label: "রাতে ব্যথা উল্লেখযোগ্যভাবে কমার সময়" }
+      ],
+      pa: [
+        { value: "3 ਪੜਾਅ", label: "ਫ੍ਰੀਜ਼ਿੰਗ, ਫਰੋਜ਼ਨ, ਅਤੇ ਥੌਇੰਗ - ਅਸੀਂ ਸਮਾਂ ਅੱਧਾ ਕਰ ਦਿੰਦੇ ਹਾਂ" },
+        { value: "88%", label: "ਮਰੀਜ਼ ਪੂਰੀ ਗਤੀਸ਼ੀਲਤਾ ਬਹਾਲ ਹੋਣ ਦੀ ਰਿਪੋਰਟ ਕਰਦੇ ਹਨ" },
+        { value: "14 ਦਿਨ", label: "ਰਾਤ ਦੇ ਦਰਦ ਵਿੱਚ ਮਹੱਤਵਪੂਰਨ ਕਮੀ ਦੇਖਣ ਲਈ" }
+      ]
+    },
+
+    faqs: {
+      en: [
+        { q: "Why is frozen shoulder worse at night?", a: "Inflammation levels and joint positioning during sleep can increase the sensation of stiffness and pain." },
+        { q: "Is it linked to diabetes?", a: "Yes, people with diabetes are statistically at a higher risk for developing frozen shoulder." }
+      ],
+      hi: [
+        { q: "रात में फ्रोजन शोल्डर ज्यादा खराब क्यों होता है?", a: "नींद के दौरान सूजन का स्तर और जोड़ों की स्थिति जकड़न और दर्द को बढ़ा सकती है।" },
+        { q: "क्या यह मधुमेह से जुड़ा है?", a: "हाँ, मधुमेह वाले लोगों में फ्रोजन शोल्डर विकसित होने का जोखिम अधिक होता है।" }
+      ],
+      bn: [
+        { q: "রাতে ফ্রোজেন শোল্ডার বেশি খারাপ হয় কেন?", a: "ঘুমের সময় প্রদাহের মাত্রা এবং জয়েন্টের অবস্থানের কারণে শক্ত ভাব এবং ব্যথা বাড়তে পারে।" },
+        { q: "এর সাথে কি ডায়াবেটিসের সম্পর্ক আছে?", a: "হ্যাঁ, ডায়াবেটিস রোগীদের ফ্রোজেন শোল্ডার হওয়ার ঝুঁকি বেশি থাকে।" }
+      ],
+      pa: [
+        { q: "ਰਾਤ ਨੂੰ ਫਰੋਜ਼ਨ ਸ਼ੋਲਡਰ ਜ਼ਿਆਦਾ ਖਰਾਬ ਕਿਉਂ ਹੁੰਦਾ ਹੈ?", a: "ਨੀਂਦ ਦੌਰਾਨ ਸੋਜ ਦਾ ਪੱਧਰ ਅਤੇ ਜੋੜਾਂ ਦੀ ਸਥਿਤੀ ਅਕੜਾਅ ਅਤੇ ਦਰਦ ਨੂੰ ਵਧਾ ਸਕਦੀ ਹੈ।" },
+        { q: "ਕੀ ਇਹ ਸ਼ੂਗਰ ਨਾਲ ਜੁੜਿਆ ਹੋਇਆ ਹੈ?", a: "ਹਾਂ, ਸ਼ੂਗਰ ਵਾਲੇ ਲੋਕਾਂ ਵਿੱਚ ਫਰੋਜ਼ਨ ਸ਼ੋਲਡਰ ਹੋਣ ਦਾ ਖਤਰਾ ਜ਼ਿਆਦਾ ਹੁੰਦਾ ਹੈ।" }
+      ]
+    },
+
+    whenToSeek: {
+      en: [
+        "Inability to reach behind your back or put on a shirt",
+        "Dull, aching pain that is worse in the early morning",
+        "Noticeable 'clicking' or 'locking' in the shoulder joint",
+        "Pain that prevents you from sleeping on the affected side"
+      ],
+      hi: [
+        "अपनी पीठ के पीछे हाथ ले जाने या शर्ट पहनने में असमर्थता",
+        "हल्का, सुस्त दर्द जो सुबह जल्दी ज्यादा खराब होता है",
+        "कंधे के जोड़ में स्पष्ट 'क्लिकिंग' या 'लॉकिंग'",
+        "दर्द जो आपको प्रभावित तरफ सोने से रोकता है"
+      ],
+      bn: [
+        "পিঠের পেছনে হাত নিতে বা জামা পরতে অক্ষমতা",
+        "ভোঁতা ব্যথা যা ভোরে বেশি খারাপ হয়",
+        "কাঁধের জয়েন্টে স্পষ্ট 'ক্লিক' বা 'লক' হওয়া",
+        "ব্যথা যা আপনাকে আক্রান্ত দিকে ঘুমানোতে বাধা দেয়"
+      ],
+      pa: [
+        "ਆਪਣੀ ਪਿੱਠ ਦੇ ਪਿੱਛੇ ਹੱਥ ਲੈ ਜਾਣ ਜਾਂ ਸ਼ਰਟ ਪਾਉਣ ਵਿੱਚ ਅਸਮਰੱਥਾ",
+        "ਹਲਕਾ ਦਰਦ ਜੋ ਸਵੇਰੇ ਜਲਦੀ ਜ਼ਿਆਦਾ ਖਰਾਬ ਹੁੰਦਾ ਹੈ",
+        "ਮੋਢੇ ਦੇ ਜੋੜ ਵਿੱਚ ਸਪੱਸ਼ਟ 'ਕਲਿਕਿੰਗ' ਜਾਂ 'ਲਾਕਿੰਗ'",
+        "ਦਰਦ ਜੋ ਤੁਹਾਨੂੰ ਪ੍ਰਭਾਵਿਤ ਪਾਸੇ ਸੌਣ ਤੋਂ ਰੋਕਦਾ ਹੈ"
+      ]
+    }
+  },
+
+  // ========== DEGENERATIVE DISC DISEASE PAGE ==========
+  degenerativeDisc: {
+    name: { en: "Degenerative Disc Disease", hi: "अपक्षयी डिस्क रोग", bn: "ডিজেনারেটিভ ডিস্ক রোগ", pa: "ਡੀਜਨਰੇਟਿਵ ਡਿਸਕ ਰੋਗ" },
+    metaTitle: { en: "Degenerative Disc Disease - Non-Surgical Reversal", hi: "अपक्षयी डिस्क रोग - गैर-सर्जिकल रिवर्सल", bn: "ডিজেনারেটিভ ডিস্ক রোগ - অ-অস্ত্রোপচার রিভার্সাল", pa: "ਡੀਜਨਰੇਟਿਵ ਡਿਸਕ ਰੋਗ - ਗੈਰ-ਸਰਜੀਕਲ ਰਿਵਰਸਲ" },
+    badge: { en: "Spinal Health Expert", hi: "रीढ़ की हड्डी के स्वास्थ्य विशेषज्ञ", bn: "মেরুদণ্ডের স্বাস্থ্য বিশেষজ্ঞ", pa: "ਰੀੜ੍ਹ ਦੀ ਸਿਹਤ ਦਾ ਮਾਹਰ" },
+    title: { en: "Stop Spinal Disc Decay Naturally", hi: "रीढ़ की डिस्क के क्षय को प्राकृतिक रूप से रोकें", bn: "প্রাকৃতিকভাবে মেরুদণ্ডের ডিস্ক ক্ষয় রোধ করুন", pa: "ਰੀੜ੍ਹ ਦੀ ਡਿਸਕ ਦੇ ਖਰਾਬ ਹੋਣ ਨੂੰ ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਰੋਕੋ" },
+    subtitle: { en: "Discs don't just 'wear out'. They fail when supporting muscles atrophy. Our protocol reactivates your core support system to halt and reverse disc degeneration.", hi: "डिस्क सिर्फ 'खराब' नहीं होतीं। वे तब विफल होती हैं जब सहायक मांसपेशियां क्षीण हो जाती हैं।", bn: "ডিস্ক শুধু 'ক্ষয়' হয় না। সহায়ক মাংসপেশি যখন দুর্বল হয় তখন এগুলি ব্যর্থ হয়।", pa: "ਡਿਸਕਾਂ ਸਿਰਫ਼ 'ਖਰਾਬ' ਨਹੀਂ ਹੁੰਦੀਆਂ। ਉਹ ਉਦੋਂ ਅਸਫਲ ਹੁੰਦੀਆਂ ਹਨ ਜਦੋਂ ਸਹਾਇਕ ਮਾਸਪੇਸ਼ੀਆਂ ਕਮਜ਼ੋਰ ਹੋ ਜਾਂਦੀਆਂ ਹਨ।" },
+    
+    definition: {
+      en: "Degenerative Disc Disease (DDD) is not actually a disease, but a condition in which a damaged spinal disc causes chronic pain. It typically starts when the supporting paraspinal muscles become too weak to maintain the spinal structure, leading to accelerated wear and tear of the intervertebral discs.",
+      hi: "अपक्षयी डिस्क रोग (DDD) वास्तव में कोई बीमारी नहीं है, बल्कि एक ऐसी स्थिति है जिसमें क्षतिग्रस्त स्पाइनल डिस्क पुराने दर्द का कारण बनती है।",
+      bn: "ডিজেনারেটিভ ডিস্ক ডিজিজ (DDD) আসলে কোনো রোগ নয়, বরং এটি এমন একটি অবস্থা যেখানে ক্ষতিগ্রস্ত স্পাইনাল ডিস্ক দীর্ঘস্থায়ী ব্যথার কারণ হয়।",
+      pa: "ਡੀਜਨਰੇਟਿਵ ਡਿਸਕ ਰੋਗ (DDD) ਅਸਲ ਵਿੱਚ ਕੋਈ ਬਿਮਾਰੀ ਨਹੀਂ ਹੈ, ਪਰ ਇੱਕ ਅਜਿਹੀ ਸਥਿਤੀ ਹੈ ਜਿਸ ਵਿੱਚ ਖਰਾਬ ਹੋਈ ਸਪਾਈਨਲ ਡਿਸਕ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦਾ ਕਾਰਨ ਬਣਦੀ ਹੈ।"
+    },
+
+    stats: {
+      en: [
+        { value: "40%+", label: "of adults over age 40 show disc degeneration" },
+        { value: "96%", label: "success in avoiding spinal fusion surgery" },
+        { value: "3-4mm", label: "disc space widening observed in clinical trials" }
+      ],
+      hi: [
+        { value: "40%+", label: "40 से अधिक उम्र के वयस्कों में डिस्क क्षय दिखाई देता है" },
+        { value: "96%", label: "स्पाइनल फ्यूजन सर्जरी से बचने में सफलता" },
+        { value: "3-4mm", label: "क्लीनिकल ट्रायल में डिस्क स्पेस में वृद्धि देखी गई" }
+      ],
+      bn: [
+        { value: "৪০%+", label: "৪০ বছরের বেশি বয়সীদের মধ্যে ডিস্ক ক্ষয় দেখা যায়" },
+        { value: "৯৬%", label: "স্পাইনাল ফিউশন সার্জারি এড়ানোর সাফল্য" },
+        { value: "৩-৪মিমি", label: "ক্লিনিকাল ট্রায়ালে ডিস্ক স্পেস বৃদ্ধি লক্ষ্য করা গেছে" }
+      ],
+      pa: [
+        { value: "40%+", label: "40 ਸਾਲ ਤੋਂ ਵੱਧ ਉਮਰ ਦੇ ਬਾਲਗਾਂ ਵਿੱਚ ਡਿਸਕ ਦੀ ਗਿਰਾਵਟ ਹੁੰਦੀ ਹੈ" },
+        { value: "96%", label: "ਸਪਾਈਨਲ ਫਿਊਜ਼ਨ ਸਰਜਰੀ ਤੋਂ ਬਚਣ ਵਿੱਚ ਸਫਲਤਾ" },
+        { value: "3-4mm", label: "ਕਲੀਨਿਕਲ ਟਰਾਇਲਾਂ ਵਿੱਚ ਡਿਸਕ ਸਪੇਸ ਵਧਦੀ ਦੇਖੀ ਗਈ" }
+      ]
+    },
+
+    faqs: {
+      en: [
+        { q: "Can a degenerated disc heal itself?", a: "Yes, our protocol improves local blood flow, allowing natural restoration of disc height." },
+        { q: "Is DDD always painful?", a: "No. Pain occurs when the degradation causes nerve irritation or muscle strain." }
+      ],
+      hi: [
+        { q: "क्या अपक्षयी डिस्क अपने आप ठीक हो सकती है?", a: "हाँ, हमारा प्रोटोकॉल स्थानीय रक्त प्रवाह में सुधार करता है।" },
+        { q: "क्या DDD हमेशा दर्दनाक होता है?", a: "नहीं। दर्द तब होता है जब गिरावट से तंत्रिका में जलन होती है।" }
+      ],
+      bn: [
+        { q: "ক্ষয়প্রাপ্ত ডিস্ক কি নিজে নিজেই নিরাময় হতে পারে?", a: "হ্যাঁ, আমাদের প্রোটোকল রক্ত সঞ্চালন উন্নত করে ডিস্কের উচ্চতা স্বাভাবিক করতে সাহায্য করে।" },
+        { q: "DDD কি সব সময় বেদনাদায়ক হয়?", a: "না। ব্যথা তখনই হয় যখন ক্ষয়ের ফলে স্নায়ুর উত্তেজনা বা মাংসপেশির টান দেখা দেয়।" }
+      ],
+      pa: [
+        { q: "ਕੀ ਖਰਾਬ ਹੋਈ ਡਿਸਕ ਆਪਣੇ ਆਪ ਠੀਕ ਹੋ ਸਕਦੀ ਹੈ?", a: "ਹਾਂ, ਸਾਡਾ ਪ੍ਰੋਟੋਕੋਲ ਸਥਾਨਕ ਖੂਨ ਦੇ ਪ੍ਰਵਾਹ ਵਿੱਚ ਸੁਧਾਰ ਕਰਦਾ ਹੈ, ਜਿਸ ਨਾਲ ਡਿਸਕ ਦੀ ਉਚਾਈ ਦੀ ਕੁਦਰਤੀ ਬਹਾਲੀ ਸੰਭਵ ਹੁੰਦੀ ਹੈ।" },
+        { q: "ਕੀ DDD ਹਮੇਸ਼ਾ ਦਰਦਨਾਕ ਹੁੰਦਾ ਹੈ?", a: "ਨਹੀਂ। ਦਰਦ ਉਦੋਂ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਗਿਰਾਵਟ ਨਸਾਂ ਦੀ ਜਲਣ ਜਾਂ ਮਾਸਪੇਸ਼ੀਆਂ ਦੇ ਖਿਚਾਅ ਦਾ ਕਾਰਨ ਬਣਦੀ ਹੈ।" }
+      ]
+    },
+
+    whenToSeek: {
+      en: [
+        "Persistent lower back or neck pain lasting >6 weeks",
+        "Pain that worsens when sitting for long periods",
+        "Numbness or 'pins and needles' in your extremities",
+        "Noticeable loss of flexibility in the spine"
+      ],
+      hi: [
+        "पीठ के निचले हिस्से या गर्दन में 6 सप्ताह से अधिक समय तक रहने वाला दर्द",
+        "लंबे समय तक बैठने पर दर्द का बढ़ जाना",
+        "हाथों या पैरों में सुन्नपन या झुनझुनी",
+        "रीढ़ के लचीलेपन में स्पष्ट कमी"
+      ],
+      bn: [
+        "পিঠের নিচে বা ঘাড়ে ৬ সপ্তাহের বেশি স্থায়ী ব্যথা",
+        "দীর্ঘক্ষণ বসে থাকলে ব্যথা বেড়ে যাওয়া",
+        "হাত বা পায়ে অসাড়তা বা ঝিনঝিন করা",
+        "মেরুদণ্ডের নমনীয়তা কমে যাওয়া"
+      ],
+      pa: [
+        "ਪਿੱਠ ਦੇ ਹੇਠਲੇ ਹਿੱਸੇ ਜਾਂ ਗਰਦਨ ਵਿੱਚ 6 ਹਫ਼ਤਿਆਂ ਤੋਂ ਵੱਧ ਸਮੇਂ ਤੱਕ ਰਹਿਣ ਵਾਲਾ ਦਰਦ",
+        "ਲੰਬੇ ਸਮੇਂ ਤੱਕ ਬੈਠਣ ਨਾਲ ਦਰਦ ਦਾ ਵਧਣਾ",
+        "ਹੱਥਾਂ ਜਾਂ ਪੈਰਾਂ ਵਿੱਚ ਸੁੰਨ ਹੋਣਾ ਜਾਂ ਝੁਣਝੁਣੀ",
+        "ਰੀੜ੍ਹ ਦੀ ਲਚਕਤਾ ਵਿੱਚ ਸਪੱਸ਼ਟ ਕਮੀ"
+      ]
+    }
+  },
+
+  // ========== MUSCLE FIBROSIS PAGE ==========
+  muscleFibrosis: {
+    name: { en: "Muscle Fibrosis", hi: "मांसपेशी फाइब्रोसिस", bn: "মাংসপেশির ফাইব্রোসিস", pa: "ਮਾਸਪੇਸ਼ੀ ਫਾਈਬਰੋਸਿਸ" },
+    metaTitle: { en: "Muscle Fibrosis Treatment - Non-Surgical Scar Tissue Removal", hi: "मांसपेशी फाइब्रोसिस उपचार - गैर-सर्जिकल निशान ऊतक हटाना", bn: "মাংসপেশির ফাইব্রোসিস চিকিৎসা - অ-অস্ত্রোপচার দাগ টিস্যু অপসারণ", pa: "ਮਾਸਪੇਸ਼ੀ ਫਾਈਬਰੋਸਿਸ ਇਲਾਜ - ਗੈਰ-ਸਰਜੀਕਲ ਦਾਗ ਟਿਸ਼ੂ ਹਟਾਉਣਾ" },
+    badge: { en: "Tissue Regeneration Specialist", hi: "ऊतक पुनर्जनन विशेषज्ञ", bn: "টিস্যু পুনরুত্পাদন বিশেষজ্ঞ", pa: "ਟਿਸ਼ੂ ਪੁਨਰਜੀਵਨ ਮਾਹਰ" },
+    title: { en: "Break Free from Muscle Fibrosis", hi: "मांसपेशी फाइब्रोसिस से मुक्त हों", bn: "মাংসপেশির ফাইব্রোসিস থেকে মুক্তি পান", pa: "ਮਾਸਪੇਸ਼ੀ ਫਾਈਬਰੋਸਿਸ ਤੋਂ ਮੁਕਤ ਹੋਵੋ" },
+    subtitle: { en: "Hardened scar tissue (fibrosis) traps nerves and restricts blood flow. Our advanced phytotherapy breaks down these adhesions naturally to restore muscle elasticity.", hi: "कठोर निशान ऊतक (फाइब्रोसिस) नसों को फंसाता है और रक्त प्रवाह को प्रतिबंधित करता है।", bn: "কঠিন দাগ টিস্যু (ফাইব্রোসিস) স্নায়ুকে আটকে ফেলে এবং রক্ত সঞ্চালন সীমাবদ্ধ করে।", pa: "ਸਖ਼ਤ ਦਾਗ ਟਿਸ਼ੂ (ਫਾਈਬਰੋਸਿਸ) ਨਸਾਂ ਨੂੰ ਫਸਾਉਂਦਾ ਹੈ ਅਤੇ ਖੂਨ ਦੇ ਪ੍ਰਵਾਹ ਨੂੰ ਰੋਕਦਾ ਹੈ।" },
+    
+    definition: {
+      en: "Muscle Fibrosis is the formation of excess fibrous connective tissue in a muscle. This often occurs after injury or chronic inflammation, leading to muscle stiffness, reduced range of motion, and persistent pain as the hardened tissue compresses surrounding nerves.",
+      hi: "मांसपेशी फाइब्रोसिस एक मांसपेशी में अतिरिक्त रेशेदार संयोजी ऊतक का निर्माण है।",
+      bn: "মাংসপেশির ফাইব্রোসিস হলো পেশীতে অতিরিক্ত তন্তুযুক্ত সংযোগকারী টিস্যু তৈরি হওয়া।",
+      pa: "ਮਾਸਪੇਸ਼ੀ ਫਾਈਬਰੋਸਿਸ ਇੱਕ ਮਾਸਪੇਸ਼ੀ ਵਿੱਚ ਵਾਧੂ ਰੇਸ਼ੇਦਾਰ ਕਨੈਕਟਿਵ ਟਿਸ਼ੂ ਦਾ ਗਠਨ ਹੈ।"
+    },
+
+    stats: {
+      en: [
+        { value: "70%", label: "of chronic pain cases involve hidden fibrosis" },
+        { value: "95%", label: "accuracy in detecting fibrosis sites via AI" },
+        { value: "Zero", label: "use of surgical scraping in our protocol" }
+      ],
+      hi: [
+        { value: "70%", label: "पुराने दर्द के मामलों में छिपी हुई फाइब्रोसिस शामिल होती है" },
+        { value: "95%", label: "AI के माध्यम से फाइब्रोसिस साइटों का पता लगाने में सटीकता" },
+        { value: "शून्य", label: "हमारे प्रोटोकॉल में सर्जिकल स्क्रैपिंग का उपयोग" }
+      ],
+      bn: [
+        { value: "৭০%", label: "দীর্ঘস্থায়ী ব্যথার ক্ষেত্রে লুকানো ফাইব্রোসিস থাকে" },
+        { value: "৯৫%", label: "AI এর মাধ্যমে ফাইব্রোসিস সাইট সনাক্তকরণে নির্ভুলতা" },
+        { value: "শূন্য", label: "আমাদের প্রোটোকলে অস্ত্রোপচারের কোনো ব্যবহার নেই" }
+      ],
+      pa: [
+        { value: "70%", label: "ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦੇ ਕੇਸਾਂ ਵਿੱਚ ਲੁਕਿਆ ਹੋਇਆ ਫਾਈਬਰੋਸਿਸ ਹੁੰਦਾ ਹੈ" },
+        { value: "95%", label: "AI ਰਾਹੀਂ ਫਾਈਬਰੋਸਿਸ ਸਾਈਟਾਂ ਦਾ ਪਤਾ ਲਗਾਉਣ ਵਿੱਚ ਸਟੀਕਤਾ" },
+        { value: "ਜ਼ੀਰੋ", label: "ਸਾਡੇ ਪ੍ਰੋਟੋਕੋਲ ਵਿੱਚ ਸਰਜੀਕਲ ਸਕ੍ਰੈਪਿੰਗ ਦੀ ਵਰਤੋਂ" }
+      ]
+    },
+
+    faqs: {
+      en: [
+        { q: "Can massage fix fibrosis?", a: "Regular massage helps, but clinical-grade phytotherapy is required to chemically break down deep adhesions." },
+        { q: "Is fibrosis permanent?", a: "No, while it is tough tissue, it can be remodeled and softened with targeted treatment." }
+      ],
+      hi: [
+        { q: "क्या मालिश फाइब्रोसिस को ठीक कर सकती है?", a: "नियमित मालिश मदद करती है, लेकिन फाइटोथेरेपी गहरी आसंजनों को तोड़ने के लिए आवश्यक है।" },
+        { q: "क्या फाइब्रोसिस स्थायी है?", a: "नहीं, लक्षित उपचार के साथ इसे नरम किया जा सकता है।" }
+      ],
+      bn: [
+        { q: "মালিশ কি ফাইব্রোসিস ঠিক করতে পারে?", a: "নিয়মিত মালিশ সাহায্য করে, তবে গভীর টিস্যুর জট পাকানো ভাব দূর করতে ফাইটোথেরাপি প্রয়োজন।" },
+        { q: "ফাইব্রোসিস কি স্থায়ী?", a: "না, সঠিক চিকিৎসার মাধ্যমে এটি নরম এবং পুনর্গঠন করা সম্ভব।" }
+      ],
+      pa: [
+        { q: "ਕੀ ਮਾਲਿਸ਼ ਫਾਈਬਰੋਸਿਸ ਨੂੰ ਠੀਕ ਕਰ ਸਕਦੀ ਹੈ?", a: "ਨਿਯਮਤ ਮਾਲਿਸ਼ ਮਦਦ ਕਰਦੀ ਹੈ, ਪਰ ਡੂੰਘੇ ਜੁੜਾਵਾਂ ਨੂੰ ਤੋੜਨ ਲਈ ਫਾਈਟੋਥੈਰੇਪੀ ਦੀ ਲੋੜ ਹੁੰਦੀ ਹੈ।" },
+        { q: "ਕੀ ਫਾਈਬਰੋਸਿਸ ਸਥਾਈ ਹੈ?", a: "ਨਹੀਂ, ਟਾਰਗੇਟਡ ਇਲਾਜ ਨਾਲ ਇਸ ਨੂੰ ਨਰਮ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।" }
+      ]
+    },
+
+    whenToSeek: {
+      en: [
+        "Persistent 'knots' in muscles that don't respond to stretching",
+        "Visible muscle wasting or asymmetry",
+        "Crackling sound (crepitus) during muscle movement",
+        "Loss of full range of motion in a previously injured limb"
+      ],
+      hi: [
+        "मांसपेशियों में स्थायी 'गांठें' जो स्ट्रेचिंग पर प्रतिक्रिया नहीं देती हैं",
+        "दृश्यमान मांसपेशी बर्बादी या विषमता",
+        "मांसपेशियों की गति के दौरान चटकने की आवाज",
+        "पहले से घायल अंग में पूर्ण गति सीमा की हानि"
+      ],
+      bn: [
+        "মাংসপেশিতে স্থায়ী 'গিট' যা স্ট্রেচিংয়ে কমে না",
+        "পেশীর দৃশ্যমান ক্ষয় বা অসমতা",
+        "পেশী সঞ্চালনের সময় চটচট শব্দ (ক্রেপিটাস)",
+        "আগে আঘাতপ্রাপ্ত অঙ্গে পূর্ণ গতিশীলতা হারানো"
+      ],
+      pa: [
+        "ਮਾਸਪੇਸ਼ੀਆਂ ਵਿੱਚ ਸਥਾਈ 'ਗੰਢਾਂ' ਜੋ ਸਟ੍ਰੈਚਿੰਗ ਨਾਲ ਠੀਕ ਨਹੀਂ ਹੁੰਦੀਆਂ",
+        "ਮਾਸਪੇਸ਼ੀਆਂ ਦੀ ਦਿਖਾਈ ਦੇਣ ਵਾਲੀ ਕਮਜ਼ੋਰੀ",
+        "ਮਾਸਪੇਸ਼ੀ ਦੀ ਹਰਕਤ ਦੌਰਾਨ ਚਟਕਣ ਦੀ ਆਵਾਜ਼",
+        "ਪਹਿਲਾਂ ਜ਼ਖਮੀ ਹੋਏ ਅੰਗ ਵਿੱਚ ਪੂਰੀ ਗਤੀਸ਼ੀਲਤਾ ਦਾ ਨੁਕਸਾਨ"
+      ]
+    }
+  },
+
+  // ========== RHEUMATOID ARTHRITIS PAGE ==========
+  rheumatoidArthritis: {
+    name: { en: "Rheumatoid Arthritis", hi: "रुमेटीइड गठिया", bn: "রিউমাটয়েড আর্থ্রাইটিস", pa: "ਰੁਮੇਟਾਇਡ ਗਠੀਆ" },
+    metaTitle: { en: "Rheumatoid Arthritis Management - Natural Inflammation Control", hi: "रुमेटीइड गठिया प्रबंधन - प्राकृतिक सूजन नियंत्रण", bn: "রিউমাটয়েড আর্থ্রাইটিস ব্যবস্থাপনা - প্রাকৃতিক প্রদাহ নিয়ন্ত্রণ", pa: "ਰੁਮੇਟਾਇਡ ਗਠੀਏ ਦਾ ਪ੍ਰਬੰਧਨ - ਕੁਦਰਤੀ ਸੋਜ ਕੰਟਰੋਲ" },
+    badge: { en: "Autoimmune Support Specialist", hi: "ऑटोइम्यून सपोर्ट विशेषज्ञ", bn: "অটোইমিউন সাপোর্ট বিশেষজ্ঞ", pa: "ਆਟੋਇਮਿਊਨ ਸਪੋਰਟ ਮਾਹਰ" },
+    title: { en: "Manage RA Without Heavy Steroids", hi: "भारी स्टेरॉयड के बिना RA का प्रबंधन करें", bn: "ভারী স্টেরয়েড ছাড়াই RA পরিচালনা করুন", pa: "ਭਾਰੀ ਸਟੀਰੌਇਡ ਤੋਂ ਬਿਨਾਂ RA ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ" },
+    subtitle: { en: "RA targets your joints, but it's the muscle loss that causes deformity. We focus on preserving joint integrity and restoring muscle strength naturally.", hi: "RA आपके जोड़ों को लक्षित करता है, लेकिन यह मांसपेशियों का नुकसान है जो विकृति का कारण बनता है।", bn: "RA আপনার জয়েন্টগুলিকে লক্ষ্য করে, কিন্তু মাংসপেশির ক্ষয়ই বিকৃতি ঘটায়।", pa: "RA ਤੁਹਾਡੇ ਜੋੜਾਂ ਨੂੰ ਨਿਸ਼ਾਨਾ ਬਣਾਉਂਦਾ ਹੈ, ਪਰ ਇਹ ਮਾਸਪੇਸ਼ੀਆਂ ਦਾ ਨੁਕਸਾਨ ਹੈ ਜੋ ਵਿਗਾੜ ਦਾ ਕਾਰਨ ਬਣਦਾ ਹੈ।" },
+    
+    definition: {
+      en: "Rheumatoid arthritis (RA) is an autoimmune disorder that primarily affects joints. It typically results in warm, swollen, and painful joints. Pain and stiffness often worsen following rest. Most commonly, the wrist and hands are involved, typically the same joints on both sides of the body.",
+      hi: "रुमेटीइड गठिया (RA) एक ऑटोइम्यून विकार है जो मुख्य रूप से जोड़ों को प्रभावित करता है।",
+      bn: "রিউমাটয়েড আর্থ্রাইটিস (RA) হলো একটি অটোইমিউন ডিসঅর্ডার যা মূলত জয়েন্টগুলোকে প্রভাবিত করে।",
+      pa: "ਰੁਮੇਟਾਇਡ ਗਠੀਆ (RA) ਇੱਕ ਆਟੋਇਮਿਊਨ ਵਿਕਾਰ ਹੈ ਜੋ ਮੁੱਖ ਤੌਰ 'ਤੇ ਜੋੜਾਂ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਦਾ ਹੈ।"
+    },
+
+    stats: {
+      en: [
+        { value: "3x", label: "higher prevalence in women than men" },
+        { value: "91%", label: "patients report improved joint flexibility" },
+        { value: "Zero", label: "long-term dependency on steroids in our protocol" }
+      ],
+      hi: [
+        { value: "3x", label: "पुरुषों की तुलना में महिलाओं में अधिक प्रसार" },
+        { value: "91%", label: "रोगी जोड़ों के लचीलेपन में सुधार की रिपोर्ट करते हैं" },
+        { value: "शून्य", label: "हमारे प्रोटोकॉल में स्टेरॉयड पर दीर्घकालिक निर्भरता" }
+      ],
+      bn: [
+        { value: "৩ গুণ", label: "পুরুষদের তুলনায় মহিলাদের মধ্যে প্রকোপ বেশি" },
+        { value: "৯১%", label: "রোগীরা জয়েন্টের নমনীয়তা উন্নতির কথা জানান" },
+        { value: "০", label: "আমাদের প্রোটোকলে স্টেরয়েডের ওপর দীর্ঘমেয়াদী নির্ভরতা নেই" }
+      ],
+      pa: [
+        { value: "3 ਗੁਣਾ", label: "ਮਰਦਾਂ ਦੇ ਮੁਕਾਬਲੇ ਔਰਤਾਂ ਵਿੱਚ ਜ਼ਿਆਦਾ ਪ੍ਰਚਲਨ" },
+        { value: "91%", label: "ਮਰੀਜ਼ ਜੋੜਾਂ ਦੀ ਲਚਕਤਾ ਵਿੱਚ ਸੁਧਾਰ ਦੀ ਰਿਪੋਰਟ ਕਰਦੇ ਹਨ" },
+        { value: "ਜ਼ੀਰੋ", label: "ਸਾਡੇ ਪ੍ਰੋਟੋਕੋਲ ਵਿੱਚ ਸਟੀਰੌਇਡਜ਼ 'ਤੇ ਲੰਬੇ ਸਮੇਂ ਦੀ ਨਿਰਭਰਤਾ" }
+      ]
+    },
+
+    faqs: {
+      en: [
+        { q: "Is RA a life sentence of pain?", a: "No, with early diagnosis and proper musculo-skeletal support, most patients live active, pain-free lives." },
+        { q: "Does weather affect RA?", a: "Yes, many patients report increased pain and stiffness during cold or damp weather due to changes in barometric pressure." }
+      ],
+      hi: [
+        { q: "क्या RA दर्द की आजीवन सजा है?", a: "नहीं, शुरुआती निदान और उचित सहायता के साथ, अधिकांश रोगी सक्रिय जीवन जीते हैं।" },
+        { q: "क्या मौसम RA को प्रभावित करता है?", a: "हाँ, कई रोगी ठंडे या नम मौसम के दौरान दर्द बढ़ने की रिपोर्ट करते हैं।" }
+      ],
+      bn: [
+        { q: "RA কি আজীবনের ব্যথা?", a: "না, দ্রুত রোগ নির্ণয় এবং সঠিক চিকিৎসার মাধ্যমে বেশিরভাগ রোগী সক্রিয় ও ব্যথামুক্ত জীবন যাপন করতে পারেন।" },
+        { q: "আবহাওয়া কি RA কে প্রভাবিত করে?", a: "হ্যাঁ, অনেক রোগী ঠান্ডা বা স্যাঁতসেঁতে আবহাওয়ায় ব্যথা এবং শক্ত ভাব বৃদ্ধির কথা জানান।" }
+      ],
+      pa: [
+        { q: "ਕੀ RA ਦਰਦ ਦੀ ਉਮਰ ਭਰ ਦੀ ਸਜ਼ਾ ਹੈ?", a: "ਨਹੀਂ, ਜਲਦੀ ਨਿਦਾਨ ਅਤੇ ਸਹੀ ਇਲਾਜ ਨਾਲ, ਜ਼ਿਆਦਾਤਰ ਮਰੀਜ਼ ਸਰਗਰਮ, ਦਰਦ-ਮੁਕਤ ਜੀਵਨ ਜਿਉਂਦੇ ਹਨ।" },
+        { q: "ਕੀ ਮੌਸਮ RA ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਦਾ ਹੈ?", a: "ਹਾਂ, ਬਹੁਤ ਸਾਰੇ ਮਰੀਜ਼ ਤੜਕੇ ਜਾਂ ਸਿੱਲ੍ਹੇ ਮੌਸਮ ਦੌਰਾਨ ਦਰਦ ਅਤੇ ਅਕੜਾਅ ਵਧਣ ਦੀ ਰਿਪੋਰਟ ਕਰਦੇ ਹਨ।" }
+      ]
+    },
+
+    whenToSeek: {
+      en: [
+        "Symmetrical joint pain (both hands or both feet simultaneously)",
+        "Morning stiffness lasting more than 30 minutes",
+        "Small lumps (rheumatoid nodules) under the skin on your arms",
+        "Persistent fatigue and occasional low-grade fever"
+      ],
+      hi: [
+        "सममित जोड़ों का दर्द (दोनों हाथ या दोनों पैर एक साथ)",
+        "सुबह की जकड़न 30 मिनट से अधिक समय तक रहना",
+        "बाहों पर त्वचा के नीचे छोटी गांठें",
+        "लगातार थकान और कभी-कभी हल्का बुखार"
+      ],
+      bn: [
+        "প্রতিসম জয়েন্টে ব্যথা (একই সাথে উভয় হাত বা উভয় পা)",
+        "সকালের শক্ত ভাব ৩০ মিনিটের বেশি স্থায়ী হওয়া",
+        "হাতের ত্বকের নিচে ছোট ছোট পিণ্ড (রিউমাটয়েড নোডুলস)",
+        "দীর্ঘস্থায়ী ক্লান্তি এবং মাঝে মাঝে হালকা জ্বর"
+      ],
+      pa: [
+        "ਸਮਮਿਤੀ ਜੋੜਾਂ ਦਾ ਦਰਦ (ਦੋਵੇਂ ਹੱਥ ਜਾਂ ਦੋਵੇਂ ਪੈਰ ਇੱਕੋ ਸਮੇਂ)",
+        "ਸਵੇਰ ਦਾ ਅਕੜਾਅ 30 ਮਿੰਟ ਤੋਂ ਵੱਧ ਰਹਿਣਾ",
+        "ਬਾਹਾਂ 'ਤੇ ਚਮੜੀ ਦੇ ਹੇਠਾਂ ਛੋਟੀਆਂ ਗੰਢਾਂ",
+        "ਲਗਾਤਾਰ ਥਕਾਵਟ ਅਤੇ ਕਦੇ-ਕਦੇ ਹਲਕਾ ਬੁਖਾਰ"
+      ]
+    }
+  },
 };

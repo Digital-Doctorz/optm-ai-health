@@ -623,7 +623,7 @@ export default function PainManagementPanchkula() {
                       <div className="text-gray-700">1003 Sector 11</div>
                       <div className="text-gray-700">Panchkula, Haryana - 134109</div>
                       <a
-                        href="https://goo.gl/maps/YOUR_MAP_LINK"
+                        href="https://www.google.com/maps/search/?api=1&query=OPTM+Healthcare+Panchkula+Sector+11"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-green-600 hover:text-green-700 font-semibold mt-2 inline-flex items-center"
@@ -677,7 +677,7 @@ export default function PainManagementPanchkula() {
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
-                  allowFullScreen=""
+                  allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                   title="OPTM Healthcare Panchkula Location"

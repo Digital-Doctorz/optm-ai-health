@@ -42,6 +42,7 @@ export default function AwardsCarousel() {
                   alt={award.alt}
                   className="h-16 w-auto object-contain filter grayscale group-hover:grayscale-0 transition-all duration-300"
                   loading="lazy"
+                  onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
                 />
                 <div>
                   <p className="font-semibold text-gray-800 text-base leading-tight group-hover:text-green-700 transition-colors mb-1">
@@ -74,6 +75,7 @@ export default function AwardsCarousel() {
                   alt={award.alt}
                   className="h-12 w-16 object-contain filter grayscale group-hover:grayscale-0 transition-all duration-300 flex-shrink-0"
                   loading="lazy"
+                  onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
                 />
                 <div className="min-w-[240px]">
                   <p className="font-semibold text-gray-800 text-sm leading-tight group-hover:text-green-700 transition-colors">

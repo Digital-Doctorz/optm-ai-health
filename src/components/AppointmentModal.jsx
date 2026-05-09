@@ -8,7 +8,7 @@ import { Calendar } from '@/components/ui/calendar';
 import { Textarea } from '@/components/ui/textarea';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { format } from 'date-fns';
-import { Appointment } from '@/entities/Appointment';
+import { Appointment } from '../entities/Appointment';
 import { useLanguage } from './hooks/useLanguage';
 
 export default function AppointmentModal({ isOpen, onClose, defaultLocation = "" }) {

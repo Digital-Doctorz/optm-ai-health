@@ -1,6 +1,6 @@
 import React from 'react';
 
-export default function ExplainerVideo({ videoId, title, description, uploadDate, duration }) {
+export default function ExplainerVideo({ videoId, title, description, uploadDate = new Date().toISOString(), duration = "PT5M" }) {
   // Schema for VideoObject
   const videoSchema = {
     "@context": "https://schema.org",
@@ -8,8 +8,8 @@ export default function ExplainerVideo({ videoId, title, description, uploadDate
     "name": title,
     "description": description,
     "thumbnailUrl": `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`,
-    "uploadDate": uploadDate || new Date().toISOString(),
-    "duration": duration || "PT5M", // Default ISO 8601 duration
+    "uploadDate": uploadDate,
+    "duration": duration,
     "embedUrl": `https://www.youtube.com/embed/${videoId}`
   };
 

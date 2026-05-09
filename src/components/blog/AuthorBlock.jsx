@@ -1,6 +1,13 @@
 import React from 'react';
 import { Calendar, Award, Users } from 'lucide-react';
 
+const isValidDate = (d) => d && !isNaN(new Date(d).getTime());
+
+const formatDate = (d) => {
+  if (!isValidDate(d)) return null;
+  return new Date(d).toLocaleDateString('en-IN', { year: 'numeric', month: 'long', day: 'numeric' });
+};
+
 /**
  * Medical Authority Block for Blog Posts
  * E-E-A-T compliance
@@ -45,11 +52,11 @@ export default function AuthorBlock({
             </div>
           </div>
 
-          {(lastReviewed || datePublished) && (
+          {(isValidDate(datePublished) || isValidDate(lastReviewed)) && (
             <div className="text-xs text-gray-500 border-t pt-3">
-              {datePublished && <p>Published: {new Date(datePublished).toLocaleDateString('en-IN', { year: 'numeric', month: 'long', day: 'numeric' })}</p>}
-              {lastReviewed && <p>Last medically reviewed: {new Date(lastReviewed).toLocaleDateString('en-IN', { year: 'numeric', month: 'long', day: 'numeric' })}</p>}
-              {nextReview && <p>Next review: {new Date(nextReview).toLocaleDateString('en-IN', { year: 'numeric', month: 'long', day: 'numeric' })}</p>}
+              {formatDate(datePublished) && <p>Published: {formatDate(datePublished)}</p>}
+              {formatDate(lastReviewed) && <p>Last medically reviewed: {formatDate(lastReviewed)}</p>}
+              {formatDate(nextReview) && <p>Next review: {formatDate(nextReview)}</p>}
             </div>
           )}
         </div>

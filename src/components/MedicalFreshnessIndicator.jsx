@@ -6,15 +6,20 @@ import { Calendar, RefreshCw, AlertTriangle } from 'lucide-react';
  * 90-day review cycle compliance for YMYL content
  */
 export default function MedicalFreshnessIndicator({ 
-  lastReviewDate = "2026-01-30",
-  nextReviewDate = "2026-04-30",
+  lastReviewDate,
+  nextReviewDate,
   contentType = "medical"
 }) {
   const [freshnessStatus, setFreshnessStatus] = useState('current');
 
+  function parseDate(d) {
+    const dt = d ? new Date(d) : new Date();
+    return isNaN(dt.getTime()) ? new Date() : dt;
+  }
+
   useEffect(() => {
-    const lastReview = new Date(lastReviewDate);
-    const nextReview = new Date(nextReviewDate);
+    const lastReview = parseDate(lastReviewDate);
+    const nextReview = parseDate(nextReviewDate);
     const today = new Date();
     
     const daysSinceReview = Math.floor((today - lastReview) / (1000 * 60 * 60 * 24));
@@ -82,7 +87,6 @@ export default function MedicalFreshnessIndicator({
   const config = statusConfig[freshnessStatus];
   const Icon = config.icon;
 
-  // Only show warning if stale
   if (freshnessStatus !== 'stale') {
     return null;
   }

@@ -97,22 +97,22 @@ export default function ReviewManagementSystem() {
     // Update the review with response
     setReviews(prevReviews => {
       const newReviews = { ...prevReviews };
-      
+
       // Find and move review from pending to responded
       const reviewIndex = newReviews.pending.findIndex(r => r.id === reviewId);
       if (reviewIndex !== -1) {
-        const review = newReviews.pending[reviewIndex];
+        const review = { ...newReviews.pending[reviewIndex] };
         review.response = responseText;
         review.responseDate = new Date().toISOString().split('T')[0];
         review.needsResponse = false;
-        
+
         newReviews.responded.push(review);
         newReviews.pending.splice(reviewIndex, 1);
       }
-      
+
       return newReviews;
     });
-    
+
     setResponseText('');
     setRespondingTo(null);
   };

@@ -149,6 +149,7 @@ export default function PlantBasedMuscleHealingStudy() {
               alt="Clinical research showing phyto-molecular therapy effectiveness in muscle regeneration and biomarker normalization for chronic pain treatment"
               className="w-full max-w-4xl mx-auto rounded-2xl shadow-2xl mb-8"
               loading="eager"
+              onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
             />
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
@@ -318,6 +319,7 @@ export default function PlantBasedMuscleHealingStudy() {
                       alt={`${plant.name} - ${plant.mechanism} - medicinal plant used in phyto-molecular therapy for muscle regeneration and chronic pain treatment`}
                       className="w-full h-64 md:h-full object-cover"
                       loading="lazy"
+                      onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
                     />
                   </div>
                   <div className="md:w-2/3 p-6">
@@ -641,6 +643,7 @@ export default function PlantBasedMuscleHealingStudy() {
                 alt="Dr. Apurba Ganguly, PhD Biochemistry - Founder of OPTM Healthcare and lead researcher in phyto-molecular therapy for chronic pain management"
                 className="w-32 h-32 rounded-full object-cover border-4 border-green-100"
                 loading="lazy"
+                onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
               />
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-2">Dr. Apurba Ganguly, PhD</h3>

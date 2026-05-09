@@ -236,6 +236,7 @@ export default function CervicalSpondylosisPage() {
                 alt="Patient suffering from cervical spondylosis with chronic neck pain and stiffness"
                 className="rounded-2xl shadow-2xl"
                 loading="lazy"
+                onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.currentTarget); img.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
               />
             </motion.div>
           </div>
@@ -273,6 +274,7 @@ export default function CervicalSpondylosisPage() {
                 alt="Illustration of cervical spine showing muscle degeneration leading to spondylosis"
                 className="rounded-2xl shadow-xl"
                 loading="lazy"
+                onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.currentTarget); img.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
               />
             </motion.div>
 
