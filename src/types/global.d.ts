@@ -5,9 +5,39 @@ interface Window {
   gtag?: (...args: any[]) => void;
   trackingFunctions?: {
     push: (fn: () => void) => void;
+    onLoad?: (config: { appId: string }) => void;
   };
   dataLayer?: any[];
   fbq?: (...args: any[]) => void;
+}
+
+// LanguageContext
+declare module '@/components/hooks/useLanguage' {
+  export const LanguageContext: React.Context<any>;
+  export function LanguageProvider(props: { children: React.ReactNode }): JSX.Element;
+  export function useLanguage(): {
+    language: string;
+    setLanguage: (lang: string) => void;
+    t: (key: string) => string;
+    availableLanguages: Array<{ code: string; name: string; nativeName: string }>;
+  };
+}
+
+// DropdownMenu components
+declare module '@/components/ui/dropdown-menu' {
+  export function DropdownMenu(props: any): JSX.Element;
+  export function DropdownMenuContent(props: any): JSX.Element;
+  export function DropdownMenuItem(props: any): JSX.Element;
+  export function DropdownMenuTrigger(props: any): JSX.Element;
+  export function DropdownMenuSeparator(props: any): JSX.Element;
+  export function DropdownMenuLabel(props: any): JSX.Element;
+  export function DropdownMenuGroup(props: any): JSX.Element;
+  export function DropdownMenuSub(props: any): JSX.Element;
+  export function DropdownMenuSubContent(props: any): JSX.Element;
+  export function DropdownMenuSubTrigger(props: any): JSX.Element;
+  export function DropdownMenuCheckboxItem(props: any): JSX.Element;
+  export function DropdownMenuRadioItem(props: any): JSX.Element;
+  export function DropdownMenuRadioGroup(props: any): JSX.Element;
 }
 
 // Calendar component props
@@ -137,12 +167,13 @@ declare module '@/components/InternalLinkingHelper' {
   export const keywordUrls: Record<string, string>;
 }
 
-// TreeWalker
-declare class TreeWalker {
-  constructor(root: Node, whatToShow: number, filter: any, entityReferenceExpansion: boolean);
-  nextNode(): Node | null;
-  currentNode: Node | null;
-}
+// TreeWalker - use native NodeFilter
+declare const NodeFilter: {
+  SHOW_TEXT: number;
+  SHOW_ELEMENT: number;
+  SHOW_COMMENT: number;
+  acceptNode: (node: Node) => number;
+};
 
 // Recharts
 declare module 'recharts' {
@@ -159,6 +190,25 @@ declare module 'recharts' {
   export function Legend(props: any): JSX.Element;
   export function PieChart(props: any): JSX.Element;
   export function Pie(props: any): JSX.Element;
+}
+
+// Meta element interface
+interface HTMLMetaElement {
+  name: string;
+  content: string;
+}
+
+// Link element interface
+interface HTMLLinkElement {
+  rel: string;
+  href: string;
+}
+
+// Script element interface
+interface HTMLScriptElement {
+  src: string;
+  defer: boolean;
+  dataset: DOMStringMap;
 }
 
 // Review management system
