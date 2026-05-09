@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, Award, Microscope } from 'lucide-react';
+import { ArrowRight, Award, Microscope, Activity } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import AppointmentModal from '@/components/AppointmentModal';
 import ConditionPageSEOContent from '../components/ConditionPageSEOContent';
@@ -216,7 +216,7 @@ export default function DegenerativeDiscDiseasePage() {
       </section>
 
       {/* Citation-Ready SEO Content Block */}
-      <ConditionPageSEOContent condition="ddd" />
+      <ConditionPageSEOContent condition="degenerativeDisc" />
     </div>
   );
 }

@@ -10,10 +10,10 @@ export const keywordUrls = {
   "Natural Pain Relief": "/natural-pain-relief",
   "Non-Surgical Pain Management": "/non-surgical-pain-management",
   "Biomarker Diagnostics": "/biomarker-diagnostics",
-  "Root Cause of Pain": "/Root-Cause-of-Pain",
+  "Root Cause of Pain": "/ai-pain-diagnosis-test",
   
   // Expertise keywords
-  "Dr. Apurba Ganguly": "/Dr-Apurba-Ganguly",
+  "Dr. Apurba Ganguly": "/Expertise",
   "Pain Management Specialist": "/Expertise",
   "Medical Expertise": "/Expertise", 
   "Our Treatment Process": "/OurProcess",

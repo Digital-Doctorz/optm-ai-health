@@ -42,7 +42,7 @@ export default function EmailCaptureForm({
       
       // Redirect after 2 seconds
       setTimeout(() => {
-        window.location.href = form._next || '/thank-you-download/';
+        window.location.href = form._next || '/blog';
       }, 2000);
     } catch (error) {
       console.error('Form submission error:', error);
