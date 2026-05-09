@@ -109,10 +109,51 @@ export default function DegenerativeDiscDiseasePage() {
         </div>
       </section>
 
-      {/* Additional sections would follow the same comprehensive structure as KneeOsteoarthritis page */}
-      {/* For brevity, showing just the hero - full implementation would include all sections */}
+      {/* The BioMusculo Advantage */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">The BioMusculo Advantage for Disc Health</h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Our proprietary approach combines biological repair with mechanical alignment to achieve lasting results.
+            </p>
+          </div>
 
-      {/* NEW: Add before final CTA section */}
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-lg transition-all duration-300">
+              <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mb-6">
+                <Microscope className="w-6 h-6 text-blue-700" />
+              </div>
+              <h3 className="text-xl font-bold text-gray-900 mb-4">Precision Biomarkers</h3>
+              <p className="text-gray-600 leading-relaxed">
+                We track CK-MM and AldoA levels to measure actual muscle degeneration around the spine, moving beyond just structural MRI findings.
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-lg transition-all duration-300">
+              <div className="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mb-6">
+                <Award className="w-6 h-6 text-purple-700" />
+              </div>
+              <h3 className="text-xl font-bold text-gray-900 mb-4">Phyto-Molecular Repair</h3>
+              <p className="text-gray-600 leading-relaxed">
+                Our evidence-based plant extracts penetrate deep into the spinal paraspinal muscles, reducing inflammation and promoting natural repair.
+              </p>
+            </div>
+
+            <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-lg transition-all duration-300">
+              <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-6">
+                <Activity className="w-6 h-6 text-green-700" />
+              </div>
+              <h3 className="text-xl font-bold text-gray-900 mb-4">Kinetic Alignment</h3>
+              <p className="text-gray-600 leading-relaxed">
+                By restoring muscular balance, we normalize the mechanical load on your discs, halting the degenerative cycle and preventing surgery.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Research Section */}
       <section className="py-12 bg-gradient-to-r from-blue-50 to-indigo-50">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -122,7 +163,7 @@ export default function DegenerativeDiscDiseasePage() {
             viewport={{ once: true }}
             className="bg-white rounded-2xl p-8 shadow-xl border-2 border-blue-200"
           >
-            <div className="flex items-start gap-4">
+            <div className="flex flex-col md:flex-row items-start gap-6">
               <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
                 <Microscope className="w-6 h-6 text-blue-700" />
               </div>

@@ -123,6 +123,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                     height="40"
                     loading="eager"
                     decoding="async"
+                    onError={(e) => { e.target.style.display = 'none'; }}
                   />
                   <div className="min-w-0 hidden md:block">
                     <span className="font-bold text-sm sm:text-xl text-gray-900 leading-tight block truncate">OPTM Health Care</span>
@@ -392,6 +393,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                     width="144"
                     height="48"
                     loading="lazy"
+                    onError={(e) => { e.target.style.display = 'none'; }}
                   />
                   <div>
                     <span className="font-bold text-xl">OPTM Health Care</span>
@@ -442,7 +444,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                 <h3 className="font-semibold mb-4 text-green-400">{t('footer.companyTitle')}</h3>
                 <ul className="space-y-2 text-gray-400 text-sm">
                   <li><Link to="/AboutUs" className="hover:text-white transition-colors">{t('nav.aboutUs')}</Link></li>
-                  <li><Link to="/OurProcess" className="hover:text-white transition-colors">{t('nav.ourProcess')}</Link></li>
+                  <li><Link to="/OurProcess" className="hover:text-white transition-colors">{t('nav.process')}</Link></li>
                   <li><Link to="/PatientStories" className="hover:text-white transition-colors">{t('nav.successStories')}</Link></li>
                   <li><Link to="/blog" className="hover:text-white transition-colors">{t('nav.blog')}</Link></li>
                   <li><Link to="/Expertise" className="hover:text-white transition-colors">{t('nav.ourExpertise')}</Link></li>
@@ -490,7 +492,7 @@ const LayoutContent = ({ children, currentPageName }) => {
 
             {/* Copyright */}
             <div className="border-t border-gray-800 mt-8 pt-6 text-center text-gray-400 text-sm">
-              <p>&copy; {new Date().getFullYear()} OPTM Healthcare. {t('footer.copyright')}</p>
+              <p>© {new Date().getFullYear()} OPTM Healthcare. {t('footer.copyright')}</p>
             </div>
           </div>
         </footer>

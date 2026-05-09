@@ -29,11 +29,10 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
 
-# Environment variables (set these in Netlify dashboard)
-# VITE_BASE44_APP_ID
-# VITE_BASE44_APP_BASE_URL
-# Or remove Base44 entirely if not needed
-
-# Handle form submissions if using Netlify Forms
+# Environment variables for Base44
 [build.environment]
   NODE_VERSION = "18"
+  VITE_BASE44_APP_ID = "optm-healthcare"
+  VITE_BASE44_APP_BASE_URL = "https://base44.app"
+
+# Handle form submissions if using Netlify Forms

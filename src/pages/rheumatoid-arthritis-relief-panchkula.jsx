@@ -354,7 +354,7 @@ export default function RheumatoidArthritisReliefPanchkula() {
               <h2 className="text-2xl font-bold text-white">Don't Ignore These Warning Signs</h2>
             </div>
             <p className="text-white text-lg">
-              Symmetrical joint swelling (both hands/feet), morning stiffness &gt;1 hour, persistent fatigue, low-grade fever
+              Symmetrical joint swelling (both hands/feet), morning stiffness {'>'}1 hour, persistent fatigue, low-grade fever
             </p>
             <p className="text-white/90 text-sm mt-2">
               Early treatment prevents permanent joint damage • RA can cause irreversible disability if left untreated

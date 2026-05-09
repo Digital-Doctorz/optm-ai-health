@@ -180,7 +180,7 @@ Focus on musculoskeletal and chronic pain conditions. Be conservative with confi
 
           {error && (
             <div className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded mb-4">
-              {error}
+              {typeof error === 'string' ? error : error?.message || 'An unexpected error occurred'}
             </div>
           )}
 

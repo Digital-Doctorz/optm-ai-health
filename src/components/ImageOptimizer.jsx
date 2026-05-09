@@ -87,6 +87,7 @@ export default function ImageOptimizer({
           loading={priority ? 'eager' : 'lazy'}
           decoding={priority ? 'sync' : 'async'}
           onLoad={handleLoad}
+          onError={() => setIsLoaded(true)}
           className={`${className} transition-opacity duration-300 ${
             isLoaded ? 'opacity-100' : 'opacity-0'
           }`}

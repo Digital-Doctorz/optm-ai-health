@@ -76,7 +76,7 @@ const pageData = {
       "name": "Non-Surgical Sports Injury Treatment",
       "description": "An advanced, non-invasive treatment for sports injuries like ligament tears, muscle strains, and more, using AI-diagnostics and phytotherapy in Mohali."
     },
-    "hasMap": "https://www.google.com/maps?cid=YOUR_GOOGLE_MAPS_CID_FOR_MOHALI"
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=OPTM+Healthcare+Mohali"
   }
 };
 

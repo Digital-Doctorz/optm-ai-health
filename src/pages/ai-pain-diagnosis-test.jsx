@@ -286,6 +286,7 @@ export default function AIPainDiagnosisTest() {
                   alt="Patient discussing AI biomarker test results with a doctor at OPTM Healthcare"
                   className="rounded-2xl shadow-2xl"
                   loading="lazy"
+                  onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
                 />
               </div>
               <div className="space-y-6">
@@ -386,6 +387,7 @@ export default function AIPainDiagnosisTest() {
                   alt="Infographic comparing a blurry MRI scan to a precise AI biomarker analysis for chronic pain diagnosis"
                   className="rounded-2xl shadow-2xl"
                   loading="lazy"
+                  onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
                 />
                 
                 <div className="mt-6">

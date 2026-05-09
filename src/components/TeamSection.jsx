@@ -157,7 +157,7 @@ export default function TeamSection() {
                           backgroundImage: `url(${member.image})`
                         }}
                       >
-                         <img src={member.image} alt={`Profile of ${member.name}, ${member.title} at OPTM Healthcare`} className="w-full h-full rounded-full object-cover" loading="lazy" />
+                         <img src={member.image} alt={`Profile of ${member.name}, ${member.title} at OPTM Healthcare`} className="w-full h-full rounded-full object-cover" loading="lazy" onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }} />
                       </div>
                       <div className="absolute -bottom-2 -right-2 w-7 h-7 bg-blue-600 rounded flex items-center justify-center shadow-lg">
                         <Linkedin className="w-3 h-3 text-white" />
@@ -249,7 +249,7 @@ export default function TeamSection() {
                                 backgroundImage: `url(${teamMembers[currentCard].image})`
                               }}
                             >
-                              <img src={teamMembers[currentCard].image} alt={`Profile of ${teamMembers[currentCard].name}, ${teamMembers[currentCard].title} at OPTM Healthcare`} className="w-full h-full rounded-full object-cover" loading="lazy" />
+                              <img src={teamMembers[currentCard].image} alt={`Profile of ${teamMembers[currentCard].name}, ${teamMembers[currentCard].title} at OPTM Healthcare`} className="w-full h-full rounded-full object-cover" loading="lazy" onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }} />
                             </div>
                             <div className="absolute -bottom-3 -right-3 w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center shadow-lg">
                               <Linkedin className="w-6 h-6 text-white" />

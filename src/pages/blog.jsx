@@ -1,7 +1,6 @@
-// @ts-nocheck
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { BlogPost } from '@/entities/BlogPost';
+import { BlogPost } from '../entities/BlogPost';
 import { Input } from '@/components/ui/input';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Search, SlidersHorizontal, Activity, Award, ChevronRight } from 'lucide-react';
@@ -17,7 +16,7 @@ export default function BlogPage() {
   const [searchTerm, setSearchTerm] = useState('');
   const [categoryFilter, setCategoryFilter] = useState('All');
   
-  const categories = ["All", "AI in Healthcare", "Patient Stories", "Medical Research", "Pain Management Tips", "Clinic Updates"];
+  const categories = ["All", "Clinical Insights", "Treatment Guide", "Patient Stories", "Medical Research", "Wellness", "AI in Healthcare", "Regional Health", "Sports Medicine", "Clinical News", "Occupational Health"];
 
   useEffect(() => {
     document.title = "Medical Knowledge Hub | AI-Driven Non-Surgical Solutions | OPTM Healthcare";
@@ -59,42 +58,36 @@ export default function BlogPage() {
   return (
     <div className="bg-[#F8FAFC] min-h-screen font-sans selection:bg-[#00C853] selection:text-white">
       {/* 1. Ultra-Premium Hero Section */}
-      <section className="relative pt-24 pb-24 bg-[#004D40] overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(0,200,83,0.15),transparent)]"></div>
-        <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-20"></div>
+      {/* 1. Professional Medical Hero Section */}
+      <section className="relative pt-32 pb-40 bg-[#004D40] overflow-hidden text-center">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,200,83,0.1),transparent)]"></div>
+        <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
         
-        <div className="max-w-7xl mx-auto px-4 relative z-10">
-          <div className="max-w-4xl">
-            <motion.div
-              initial={{ opacity: 0, x: -30 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.8 }}
-            >
-              <Badge className="bg-[#00C853] text-white border-none mb-8 px-6 py-2.5 text-sm font-black uppercase tracking-[0.2em] shadow-[0_0_20px_rgba(0,200,83,0.4)]">
-                Evidence-Based Clinical Intelligence
-              </Badge>
-              <h1 className="text-5xl md:text-7xl font-black text-white mb-8 tracking-tighter leading-[0.95]">
-                Medical <span className="text-[#00C853]">Knowledge</span> Hub
-              </h1>
-              <p className="text-lg md:text-xl text-green-50/80 max-w-2xl mb-12 font-medium leading-relaxed border-l-4 border-[#00C853] pl-8">
-                Access 35 years of peer-reviewed clinical research on non-surgical joint restoration and AI-driven biomarker diagnostics.
-              </p>
-              
-              <div className="flex flex-wrap gap-5">
-                <Button className="bg-[#00C853] hover:bg-[#00E676] text-[#004D40] font-black px-10 py-7 text-base rounded-2xl uppercase tracking-wider shadow-[0_10px_40px_rgba(0,200,83,0.3)] transition-all hover:scale-105 active:scale-95">
-                  Book Clinical Assessment
-                </Button>
-                <Button variant="outline" className="bg-white/5 text-white border-white/20 hover:bg-white/10 px-10 py-7 text-base rounded-2xl uppercase tracking-wider backdrop-blur-md">
-                  View Research Papers
-                </Button>
-              </div>
-            </motion.div>
-          </div>
-        </div>
-        
-        {/* Abstract medical animation element */}
-        <div className="absolute right-0 bottom-0 w-1/3 h-full opacity-20 pointer-events-none hidden lg:block">
-           <div className="w-full h-full bg-[radial-gradient(circle_at_center,rgba(0,200,83,0.4),transparent)] animate-pulse"></div>
+        <div className="max-w-5xl mx-auto px-4 relative z-10">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+          >
+            <Badge className="bg-[#00C853] text-white border-none mb-8 px-6 py-2 text-[10px] font-black uppercase tracking-[0.3em] shadow-[0_0_30px_rgba(0,200,83,0.2)]">
+              Clinical Knowledge Hub
+            </Badge>
+            <h1 className="text-4xl md:text-6xl font-black text-white mb-8 tracking-tighter leading-tight">
+              Medical <span className="text-[#00C853]">Intelligence</span> & Research
+            </h1>
+            <p className="text-lg md:text-xl text-green-50/70 max-w-2xl mx-auto mb-12 font-medium leading-relaxed italic">
+              "Access 35 years of peer-reviewed clinical research on non-surgical joint restoration and AI-driven biomarker diagnostics."
+            </p>
+            
+            <div className="flex flex-wrap justify-center gap-6">
+              <Button className="bg-[#00C853] hover:bg-[#00E676] text-[#004D40] font-black px-12 py-8 text-sm rounded-2xl uppercase tracking-widest shadow-xl transition-all hover:scale-105 active:scale-95">
+                Book Assessment
+              </Button>
+              <Button variant="outline" className="bg-white/5 text-white border-white/20 hover:bg-white/10 px-12 py-8 text-sm rounded-2xl uppercase tracking-widest backdrop-blur-md">
+                Research Papers
+              </Button>
+            </div>
+          </motion.div>
         </div>
       </section>
 
@@ -140,6 +133,7 @@ export default function BlogPage() {
                 src={featuredPost.featuredImage} 
                 alt={featuredPost.title}
                 className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80'; }}
               />
               <div className="absolute inset-0 bg-gradient-to-r from-black/20 to-transparent"></div>
               <div className="absolute top-10 left-10">
@@ -159,7 +153,7 @@ export default function BlogPage() {
               
               <div className="flex items-center gap-5 mb-12 p-6 bg-slate-50 rounded-3xl w-fit">
                 <div className="w-14 h-14 bg-[#004D40] rounded-2xl overflow-hidden shadow-lg border-2 border-white">
-                   <img src={featuredPost.authorImage} alt={featuredPost.authorName} className="w-full h-full object-cover" />
+                   <img src={featuredPost.authorImage} alt={featuredPost.authorName} className="w-full h-full object-cover" onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=100&q=80'; }} />
                 </div>
                 <div>
                   <p className="font-black text-slate-900 text-lg">{featuredPost.authorName}</p>

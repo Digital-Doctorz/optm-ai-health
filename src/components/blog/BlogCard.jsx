@@ -26,7 +26,7 @@ export default function BlogCard({ post }) {
                 alt={post.title} 
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 loading="lazy"
-                onError={(e) => { e.target.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
+                onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
               />
             </div>
             <div className="absolute top-4 left-4">
@@ -53,7 +53,7 @@ export default function BlogCard({ post }) {
                      src={post.authorImage || `https://i.pravatar.cc/100?u=${authorName}`} 
                      alt={authorName} 
                      className="w-full h-full object-cover"
-                     onError={(e) => { e.target.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=100&q=80'; }}
+                     onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=100&q=80'; }}
                    />
                 </div>
                 <div>

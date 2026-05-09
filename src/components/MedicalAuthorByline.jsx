@@ -1,6 +1,12 @@
 import React from 'react';
 import { User, ShieldCheck, Calendar, RefreshCw } from 'lucide-react';
 
+const isValidDate = (d) => d && !isNaN(new Date(d).getTime());
+const formatDate = (d) => {
+  if (!isValidDate(d)) return 'Date unavailable';
+  return new Date(d).toLocaleDateString('en-IN', { year: 'numeric', month: 'short', day: 'numeric' });
+};
+
 /**
  * Medical Author Byline Component - YMYL E-E-A-T Compliance
  * Displays medical credentials, review status, and content freshness
@@ -12,8 +18,8 @@ export default function MedicalAuthorByline({
   nextReviewDue = "2025-04-30",
   readTime = "5 min"
 }) {
-  const lastUpdateDate = new Date(lastUpdated);
-  const reviewDueDate = new Date(nextReviewDue);
+  const lastUpdateDate = isValidDate(lastUpdated) ? new Date(lastUpdated) : new Date();
+  const reviewDueDate = isValidDate(nextReviewDue) ? new Date(nextReviewDue) : new Date();
   const today = new Date();
   
   // Calculate freshness indicator
@@ -63,7 +69,7 @@ export default function MedicalAuthorByline({
           <Calendar className="w-4 h-4 text-blue-600 mr-2" />
           <span className="text-gray-600">Last Updated:</span>
           <span className="font-semibold text-gray-900 ml-2">
-            {lastUpdateDate.toLocaleDateString('en-IN', { year: 'numeric', month: 'short', day: 'numeric' })}
+            {formatDate(lastUpdated)}
           </span>
         </div>
 
@@ -71,7 +77,7 @@ export default function MedicalAuthorByline({
           <RefreshCw className="w-4 h-4 text-blue-600 mr-2" />
           <span className="text-gray-600">Next Review Due:</span>
           <span className="font-semibold text-gray-900 ml-2">
-            {reviewDueDate.toLocaleDateString('en-IN', { year: 'numeric', month: 'short', day: 'numeric' })}
+            {formatDate(nextReviewDue)}
           </span>
         </div>
       </div>

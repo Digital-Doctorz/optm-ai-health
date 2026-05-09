@@ -185,6 +185,7 @@ export default function BioMusculoIndexPage() {
                 alt="AI-powered biomarker analysis and muscle age testing at OPTM Healthcare"
                 className="rounded-2xl shadow-2xl"
                 loading="lazy"
+                onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
               />
             </motion.div>
           </div>

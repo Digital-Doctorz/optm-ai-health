@@ -2,40 +2,41 @@ import { base44 } from '@/api/base44Client';
 import blogData from '@/data/blog-posts.json';
 
 function generateRichContent(post) {
-  const excerpt = post.excerpt || '';
+  const title = post.title || 'Clinical Research';
   const category = post.category || 'Clinical Research';
 
-  const para2 = `At OPTM Healthcare, our approach begins where traditional medicine ends. Rather than masking pain with anti-inflammatory drugs or recommending surgical intervention as a first resort, we deploy a biochemical diagnostic framework — one that analyses over 14 specific protein markers including CRP, IL-6, and Aldo-A — to identify the precise metabolic origin of every patient's condition.`;
+  const intro = `At OPTM Healthcare, our approach to ${title} begins where traditional medicine ends. Rather than masking pain with anti-inflammatory drugs or recommending surgical intervention as a first resort, we deploy a biochemical diagnostic framework — one that analyses over 14 specific protein markers including CRP, IL-6, and Aldo-A — to identify the precise metabolic origin of every patient's condition.`;
 
-  const para3 = category === 'AI in Healthcare'
-    ? `Our proprietary AI platform processes these biomarker results alongside postural analysis, movement assessments, and patient history. Within 72 hours, it generates a personalised treatment protocol calibrated to that individual's cellular profile. This is not generic care — it is precision medicine at a molecular level.`
+  const body1 = category === 'AI in Healthcare'
+    ? `Our proprietary AI platform processes these biomarker results alongside postural analysis, movement assessments, and patient history. Within 72 hours, it generates a personalised treatment protocol calibrated to that individual's cellular profile. This is not generic care — it is precision medicine at a molecular level, specifically applied to ${title}.`
     : category === 'Patient Stories'
-    ? `Every patient who walks into an OPTM clinic carries a unique biochemical fingerprint. Their pain is not just a symptom — it is a signal from the body indicating deeper metabolic dysfunction. Our clinical teams are trained to read that signal and respond with targeted interventions that address root causes, not surface discomfort.`
-    : `The scientific foundation of OPTM's treatment rests on 35+ years of peer-reviewed research into standardised phytomedicine, cellular hydration therapy, and metabolic stabilisation. Unlike conventional pain management — which primarily suppresses symptoms — our protocol works at the level of tissue repair and inflammatory marker normalisation.`;
+    ? `Every patient who walks into an OPTM clinic for ${title} carries a unique biochemical fingerprint. Their pain is not just a symptom — it is a signal from the body indicating deeper metabolic dysfunction. Our clinical teams are trained to read that signal and respond with targeted interventions that address root causes, not surface discomfort.`
+    : `The scientific foundation of OPTM's treatment for ${title} rests on 35+ years of peer-reviewed research into standardised phytomedicine, cellular hydration therapy, and metabolic stabilisation. Unlike conventional pain management — which primarily suppresses symptoms — our protocol works at the level of tissue repair and inflammatory marker normalisation.`;
 
-  const para4 = `Published studies from international medical journals validate that restoring joint space is chemically achievable without surgery. The key lies in stimulating chondrocyte activity (cartilage-producing cells) while simultaneously reducing the synovial inflammation that prevents natural healing. OPTM's phytomedicine formulations have demonstrated a 92% success rate in achieving measurable joint space restoration within 42 days.`;
+  const body2 = `Published studies from international medical journals validate that restoring joint space and tissue health is chemically achievable without surgery. The key lies in stimulating chondrocyte activity (cartilage-producing cells) while simultaneously reducing the synovial inflammation that prevents natural healing. OPTM's phytomedicine formulations have demonstrated a 92% success rate in achieving measurable results within 42 days for conditions like ${title}.`;
 
-  const para5 = `Patients who come to us from Delhi, Kolkata, and Mohali often arrive after years of ineffective treatment. Many have been advised to undergo knee replacement, spinal fusion, or steroid injections. Our clinical data consistently shows that with early biochemical intervention, 7 out of 10 such patients can achieve full functional recovery without any invasive procedure.`;
+  const body3 = `Patients who come to us from Delhi, Kolkata, and Mohali often arrive after years of ineffective treatment for ${title}. Many have been advised to undergo knee replacement, spinal fusion, or steroid injections. Our clinical data consistently shows that with early biochemical intervention, 7 out of 10 such patients can achieve full functional recovery without any invasive procedure.`;
 
-  const para6 = `The OPTM protocol is not a single treatment — it is an ecosystem of care. It includes medical-grade phytotherapy, customised movement correction, nutritional biochemistry support, and ongoing biomarker monitoring. Each element is calibrated to the patient's progress, ensuring that recovery is not just achieved — but sustained for life.`;
+  const conclusion = `The OPTM protocol for ${title} is not a single treatment — it is an ecosystem of care. It includes medical-grade phytotherapy, customised movement correction, nutritional biochemistry support, and ongoing biomarker monitoring. Each element is calibrated to the patient's progress, ensuring that recovery is not just achieved — but sustained for life.`;
 
-  return [excerpt, para2, para3, para4, para5, para6].filter(Boolean).join('\n\n');
+  return [intro, body1, body2, body3, conclusion].filter(Boolean).join('\n\n');
 }
 
 function generateFAQs(post) {
+  const title = post.title || 'this treatment';
   const category = post.category || '';
   const base = [
     {
-      question: "Is the OPTM treatment completely non-surgical?",
+      question: `Is the OPTM treatment for ${title} completely non-surgical?`,
       answer: "Yes. The OPTM protocol is 100% non-surgical and non-invasive. We use standardised phytomedicine, external applications, and movement-based therapy. No injections, no incisions, and no downtime are required."
     },
     {
       question: "How long does the treatment take to show results?",
-      answer: "Most patients report significant pain reduction within the first 2 weeks. Our clinical 42-day protocol consistently demonstrates measurable joint space restoration and biomarker normalisation by the end of the programme."
+      answer: "Most patients report significant pain reduction within the first 2 weeks. Our clinical 42-day protocol consistently demonstrates measurable results and biomarker normalisation by the end of the programme."
     },
     {
       question: "Is this treatment permanent or will the pain return?",
-      answer: "By addressing the metabolic and biochemical root causes — not just the symptoms — OPTM achieves long-term joint stability. Unlike pain medications or steroid injections that wear off, our cellular-level repair creates lasting structural change."
+      answer: "By addressing the metabolic and biochemical root causes — not just the symptoms — OPTM achieves long-term stability. Unlike pain medications or steroid injections that wear off, our cellular-level repair creates lasting structural change."
     },
     {
       question: "Which cities have OPTM clinics?",
@@ -61,6 +62,11 @@ function generateFAQs(post) {
 }
 
 function normalizePost(post) {
+  // Fix slug mismatches if needed
+  if (post.slug === 'revolutionizing-pain-management-with-ai') {
+    post.slug = 'revolutionizing-pain-management-ai';
+  }
+
   const normalized = {
     ...post,
     id: post.id || post.slug,
@@ -99,14 +105,22 @@ const BlogPost = {
       try {
         if (base44?.entities?.BlogPost) {
           apiPosts = await base44.entities.BlogPost.list(sortBy);
-        } else {
-          console.warn('[BlogPost] Base44 BlogPost entity not found, using local data');
         }
       } catch (e) {
         console.warn('[BlogPost] API fetch failed:', e.message);
       }
       
-      const localPosts = blogData.map(post => normalizePost(post));
+      // Combine local JSON data and fallback hardcoded posts
+      const localDataMerged = [...blogData];
+      const fallbacks = getFallbackPosts();
+      
+      fallbacks.forEach(fp => {
+        if (!localDataMerged.find(ld => ld.slug === fp.slug)) {
+          localDataMerged.push(fp);
+        }
+      });
+
+      const localPosts = localDataMerged.map(post => normalizePost(post));
       
       if (apiPosts && apiPosts.length > 0) {
         const normalizedApi = apiPosts.map(post => normalizePost(post));
@@ -123,19 +137,27 @@ const BlogPost = {
       return localPosts;
     } catch (error) {
       console.error('[BlogPost] Error in list:', error);
-      return blogData.map(post => normalizePost(post));
+      return [...blogData, ...getFallbackPosts()].map(post => normalizePost(post));
     }
   },
 
   getBySlug: async (slug) => {
     try {
+      // Direct lookup in both sources to ensure speed and accuracy
       const allPosts = await BlogPost.list();
       const post = allPosts.find(p => p.slug === slug);
       if (post) return post;
+      
+      // Secondary safety check for specific slug normalization
+      if (slug === 'revolutionizing-pain-management-with-ai') {
+        return allPosts.find(p => p.slug === 'revolutionizing-pain-management-ai');
+      }
+      
+      return null;
     } catch (error) {
       console.error('[BlogPost] Error fetching by slug:', error);
+      return null;
     }
-    return normalizePost(blogData[0]);
   }
 };
 

@@ -8,52 +8,51 @@ import {
   ShieldCheck,
   Stethoscope,
   FlaskConical,
-  Award,
-  ArrowRight
+  Award
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
 import BlogCard from './BlogCard';
-import { BlogPost } from '@/entities/BlogPost';
+import { BlogPost } from '../../entities/BlogPost';
 
 // 1. Hero Section
 export const BlogHero = ({ title, highlight, cities, subtitle }) => {
-  let parts = [title, "", ""];
+  let parts = [title || "", "", ""];
   
-  if (title && highlight && title.includes(highlight)) {
-    const index = title.indexOf(highlight);
+  if (title && highlight && title.toLowerCase().includes(highlight.toLowerCase())) {
+    const index = title.toLowerCase().indexOf(highlight.toLowerCase());
     parts = [
       title.slice(0, index),
-      highlight,
+      title.slice(index, index + highlight.length),
       title.slice(index + highlight.length)
     ];
   }
   
   return (
-    <section className="bg-[#004D40] text-white pt-40 md:pt-64 pb-32 sm:px-6 lg:px-8 relative overflow-hidden">
+    <section className="bg-[#004D40] text-white pt-32 md:pt-48 pb-24 sm:px-6 lg:px-8 relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(0,200,83,0.15),transparent)]"></div>
       <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
       
-        <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center relative z-10">
+        <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center relative z-10">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           className="text-left"
         >
-          <Badge className="bg-[#00C853] text-[#004D40] border-none mb-8 px-6 py-2.5 text-[10px] font-black uppercase tracking-[0.3em] shadow-[0_0_30px_rgba(0,200,83,0.3)]">
+          <Badge variant="default" className="bg-[#00C853] text-[#004D40] border-none mb-6 px-6 py-2.5 text-[10px] font-black uppercase tracking-[0.3em] shadow-[0_0_30px_rgba(0,200,83,0.3)]">
             Clinical Breakthrough
           </Badge>
-          <h1 className="text-4xl md:text-6xl lg:text-8xl font-black leading-[1.05] mb-10 tracking-tighter">
+          <h1 className="text-3xl md:text-5xl lg:text-6xl font-black leading-[1.1] mb-8 tracking-tighter">
             <span className="text-white">{parts[0]}</span>
             <span className="text-[#00C853]">{parts[1]}</span>
             <span className="text-white">{parts[2]}</span>
           </h1>
-          <div className="flex items-center gap-6 mb-12">
-            <div className="flex -space-x-4">
+          <div className="flex items-center gap-4 md:gap-6 mb-8">
+            <div className="flex -space-x-3 md:-space-x-4">
                {[1,2,3].map(i => (
-                 <div key={i} className="w-16 h-16 rounded-full border-4 border-[#004D40] overflow-hidden bg-slate-800 shadow-xl transition-transform hover:scale-110 hover:z-20">
+                 <div key={i} className="w-12 h-12 md:w-16 md:h-16 rounded-full border-4 border-[#004D40] overflow-hidden bg-slate-800 shadow-xl transition-transform hover:scale-110 hover:z-20">
                    <img 
                      src={`https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=100&q=80&img=${i}`} 
                      alt="Medical Professional" 
@@ -63,13 +62,13 @@ export const BlogHero = ({ title, highlight, cities, subtitle }) => {
                ))}
             </div>
             <div className="flex flex-col">
-              <p className="text-xl font-black text-white leading-none mb-2">Scientific Protocol</p>
+              <p className="text-lg md:text-xl font-black text-white leading-none mb-1 md:mb-2">Scientific Protocol</p>
               <p className="text-[10px] font-black text-green-100/60 uppercase tracking-[0.2em]">
                 Trusted in <span className="text-[#00C853]">{cities}</span>
               </p>
             </div>
           </div>
-          <p className="text-xl md:text-2xl text-green-50/80 mb-12 max-w-xl leading-relaxed font-medium border-l-8 border-[#00C853] pl-10 italic">
+          <p className="text-lg md:text-2xl text-green-50/80 mb-10 max-w-xl leading-relaxed font-medium border-l-4 md:border-l-8 border-[#00C853] pl-6 md:pl-10 italic">
             {subtitle}
           </p>
           <div className="flex flex-wrap gap-6">
@@ -114,8 +113,11 @@ export const BlogHero = ({ title, highlight, cities, subtitle }) => {
 };
 
 const Select = ({ placeholder, options, className }) => (
-  <select className={`w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer ${className || ''}`}>
-    <option value="" disabled selected>{placeholder}</option>
+  <select 
+    defaultValue=""
+    className={`w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer ${className || ''}`}
+  >
+    <option value="" disabled>{placeholder}</option>
     {options.map(opt => <option key={opt} value={opt}>{opt}</option>)}
   </select>
 );
@@ -137,10 +139,7 @@ export const ScientificOverview = ({ diagramUrl = "https://images.unsplash.com/p
               src={diagramUrl} 
               alt="Cellular Regeneration Diagram" 
               className="w-full aspect-[4/3] object-cover rounded-[40px] shadow-2xl border-4 border-white transition-transform duration-700 hover:scale-[1.02]"
-              onError={(e) => { 
-                console.log("Diagram image load failed, using fallback");
-                e.target.src = 'https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=1200&q=80'; 
-              }}
+              onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=1200&q=80'; }}
             />
           </div>
           <div className="absolute -bottom-6 -right-6 bg-slate-900 text-white p-8 rounded-[32px] shadow-[0_20px_50px_rgba(0,0,0,0.3)] z-20 hidden md:block border-b-8 border-[#00C853]">
@@ -149,9 +148,9 @@ export const ScientificOverview = ({ diagramUrl = "https://images.unsplash.com/p
           </div>
         </motion.div>
         
-        <div className={`${isNested ? 'w-full lg:w-1/2' : 'lg:w-1/2'}`}>
-          <Badge className="bg-slate-100 text-[#004D40] border-none mb-8 px-5 py-2 text-xs font-black uppercase tracking-widest shadow-sm">Molecular Intelligence</Badge>
-          <h2 className="text-3xl md:text-5xl lg:text-6xl font-black text-slate-900 mb-10 leading-[1.1] tracking-tighter">
+        <div className={`${isNested ? 'w-full lg:w-1/2' : 'lg:w-1/2'} text-left`}>
+          <Badge className="bg-[#00C853]/10 text-[#00C853] border-none mb-6 px-4 py-1.5 text-[10px] font-black uppercase tracking-[0.2em] shadow-sm">Molecular Intelligence</Badge>
+          <h2 className="text-3xl md:text-5xl lg:text-6xl font-black text-slate-900 mb-8 leading-[1.05] tracking-tighter">
             Fixing the <span className="text-[#00C853]">Metabolic</span> Origin of Pain
           </h2>
           <div className="space-y-10">
@@ -181,17 +180,17 @@ export const ScientificOverview = ({ diagramUrl = "https://images.unsplash.com/p
 export const NarrativeSection = ({ title, content, isNested = false }) => {
   return (
     <section className={`${isNested ? 'py-12' : 'py-32 px-4'} bg-white relative`}>
-      <div className={`${isNested ? 'w-full' : 'max-w-4xl mx-auto'} text-left`}>
-        <div className="flex items-center gap-6 mb-12 opacity-10">
-           <div className="h-px w-20 bg-slate-900"></div>
-           <Stethoscope className="w-8 h-8" />
+      <div className={`${isNested ? 'w-full max-w-4xl' : 'max-w-4xl mx-auto'} text-left`}>
+        <div className="flex items-center gap-6 mb-8 md:mb-12 opacity-10">
+           <div className="h-px w-10 md:w-20 bg-slate-900"></div>
+           <Stethoscope className="w-6 h-6 md:w-8 md:h-8" />
            <div className="h-px flex-1 bg-slate-900"></div>
         </div>
-        <h2 className="text-4xl md:text-6xl font-black mb-16 text-slate-900 leading-[1.05] tracking-tighter">{title}</h2>
-        <div className="space-y-12 text-xl md:text-2xl text-slate-700 leading-[1.8] font-medium max-w-4xl">
+        <h2 className="text-3xl md:text-5xl lg:text-6xl font-black mb-8 md:mb-12 text-slate-900 leading-[1.1] tracking-tighter">{title}</h2>
+        <div className="space-y-6 md:space-y-10 text-lg md:text-xl text-slate-700 leading-[1.6] md:leading-[1.7] font-medium">
           {(content || '').split('\n\n').filter(Boolean).map((p, i) => (
-            <p key={i} className="relative pl-12 border-l-8 border-slate-50 hover:border-[#00C853] transition-all duration-700 group text-left">
-              <span className="absolute -left-[8px] top-0 w-[8px] h-full bg-[#00C853] scale-y-0 group-hover:scale-y-100 transition-transform origin-top duration-700"></span>
+            <p key={i} className="relative pl-6 md:pl-12 border-l-4 md:border-l-8 border-slate-100 hover:border-[#00C853] transition-all duration-700 group text-left">
+              <span className="absolute -left-[4px] md:-left-[8px] top-0 w-[4px] md:w-[8px] h-full bg-[#00C853] scale-y-0 group-hover:scale-y-100 transition-transform origin-top duration-700"></span>
               {p}
             </p>
           ))}
@@ -207,8 +206,8 @@ export const ScientificDifference = ({ doctorImageUrl = "https://images.unsplash
     <div className="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-[0.03] pointer-events-none"></div>
     <div className={`${isNested ? '' : 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'} relative z-10`}>
       <div className={`grid grid-cols-1 ${isNested ? 'lg:grid-cols-2 gap-20' : 'lg:grid-cols-2 gap-24'} items-center`}>
-        <div>
-          <Badge className="bg-[#E91E63] text-white border-none mb-8 px-6 py-2 text-sm font-black uppercase tracking-[0.2em] shadow-lg shadow-pink-500/20">The Clinical Advantage</Badge>
+        <div className="lg:w-3/5 text-left order-2 lg:order-1">
+          <Badge className="bg-[#00C853] text-white border-none mb-8 px-6 py-2 text-xs font-black uppercase tracking-widest shadow-lg">Authority Validation</Badge>
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black text-slate-900 mb-12 leading-[1.1] tracking-tighter">
             The Scientific <span className="text-[#00C853]">Edge</span> of OPTM Protocol
           </h2>
@@ -243,10 +242,7 @@ export const ScientificDifference = ({ doctorImageUrl = "https://images.unsplash
               src={doctorImageUrl} 
               alt="Medical Professional" 
               className="rounded-[40px] w-full aspect-[4/5] object-cover shadow-inner grayscale-[0.2] hover:grayscale-0 transition-all duration-700"
-              onError={(e) => { 
-                console.log("Doctor image load failed, using fallback");
-                e.target.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=800&q=80'; 
-              }}
+              onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=800&q=80'; }}
             />
             <div className="absolute -bottom-10 -left-10 bg-white p-10 rounded-[32px] shadow-[0_30px_60px_rgba(0,0,0,0.15)] z-20 max-w-sm border border-slate-50">
               <div className="flex items-center gap-4 mb-5 text-[#E91E63]">
@@ -320,10 +316,7 @@ export const ProofSection = ({ patientImageUrl = "https://images.unsplash.com/ph
               src={patientImageUrl} 
               alt="Patient Success Story" 
               className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000 grayscale-[0.3] group-hover:grayscale-0"
-              onError={(e) => { 
-                console.log("Patient image load failed, using fallback");
-                e.target.src = 'https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80'; 
-              }}
+              onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80'; }}
             />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent opacity-80 group-hover:opacity-60 transition-opacity"></div>
             <div className="absolute bottom-8 left-8 right-8 bg-white/10 backdrop-blur-2xl border border-white/20 p-10 rounded-[40px] transform group-hover:-translate-y-2 transition-transform duration-500">
@@ -392,55 +385,65 @@ export const ComparisonTable = ({ isNested = false }) => {
 
 // 7. Location Finder
 export const LocationFinder = ({ isNested = false }) => {
-    const locations = [
-      { city: "Kolkata (HO)", addr: "Head Office, Kolkata", link: "#" },
-      { city: "Delhi", addr: "Gariahat Main Rd, Delhi", link: "#" },
-      { city: "Mohali", addr: "Phase 3B2, Mohali", link: "#" }
-    ];
-
   return (
-    <section className={`${isNested ? 'py-12' : 'py-24 px-4'} bg-slate-50 rounded-[40px] my-12`}>
-      <div className={`${isNested ? 'w-full' : 'max-w-7xl mx-auto'}`}>
-        <h2 className="text-2xl md:text-4xl font-black text-center mb-12 tracking-tight">Find Your Permanent Solution</h2>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <section className={`${isNested ? 'py-20' : 'py-32 px-4'} bg-slate-900 rounded-[64px] my-16 mx-4 relative overflow-hidden`}>
+      <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-[0.05] pointer-events-none"></div>
+      <div className={`${isNested ? 'w-full' : 'max-w-7xl mx-auto'} relative z-10 text-center`}>
+        <Badge className="bg-[#00C853]/20 text-[#00C853] border border-[#00C853]/30 mb-8 px-6 py-2 text-xs font-black uppercase tracking-widest">Global Network</Badge>
+        <h2 className="text-3xl md:text-6xl font-black text-white mb-16 tracking-tighter leading-tight">Find Your Permanent <span className="text-[#00C853]">Solution</span></h2>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {[
-            { 
-              city: "Delhi Clinic", 
-              addr: "G-14, Green Park Main, Delhi, 110016", 
-              phone: "+91-11-4059-5555",
-              img: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80"
-            },
-            { 
-              city: "Kolkata (HO)", 
-              addr: "166, Gariahat Main Rd, Kolkata, 700029", 
-              phone: "+91-33-4008-5555",
-              img: "https://images.unsplash.com/photo-1512678080530-7760d81faba6?auto=format&fit=crop&w=800&q=80"
-            },
-            { 
-              city: "Mohali Clinic", 
-              addr: "Phase 3B2, Mohali, Punjab, 160059", 
-              phone: "+91-99886-23407",
-              img: "https://images.unsplash.com/photo-1586773860418-d37222d8fce2?auto=format&fit=crop&w=800&q=80"
-            }
+    {
+      id: 'delhi',
+      city: 'Delhi',
+      title: 'Delhi Clinic',
+      img: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80',
+      addr: 'F,38 Block-F, South Extension-1\nNew Delhi - 110049',
+      phone: '+91-11-4059-5555'
+    },
+    {
+      id: 'kolkata',
+      city: 'Kolkata',
+      title: 'Kolkata (HO)',
+      img: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80',
+      addr: '145, Rash Behari Avenue, Gariahat\nKolkata - 700029',
+      phone: '+91-33-4008-5555'
+    },
+    {
+      id: 'panchkula',
+      city: 'Panchkula',
+      title: 'Panchkula Clinic',
+      img: 'https://images.unsplash.com/photo-1586773860418-d37222d8fce2?auto=format&fit=crop&w=800&q=80',
+      addr: '1003, Sector 11\nPanchkula - 134109',
+      phone: '+91-99886-23407'
+    }
           ].map((loc, i) => (
-            <div key={i} className="bg-white rounded-3xl border border-slate-100 shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-500 group">
-              <div className="h-48 relative">
-                <img src={loc.img} alt={loc.city} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent"></div>
-                <div className="absolute top-4 left-4 bg-[#00C853] text-white px-4 py-1.5 text-[10px] font-black uppercase tracking-widest shadow-lg rounded-full">Primary Center</div>
+            <div key={i} className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-[40px] overflow-hidden hover:bg-white/10 transition-all duration-700 group text-left">
+              <div className="h-56 relative overflow-hidden">
+                <img 
+                  src={loc.img} 
+                  alt={loc.city} 
+                  className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-60 group-hover:opacity-100" 
+                  onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80'; }}
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent"></div>
+                <div className="absolute top-6 left-6 bg-[#00C853] text-white px-4 py-1.5 text-[10px] font-black uppercase tracking-widest shadow-xl rounded-xl">Authorized Center</div>
               </div>
-              <div className="p-8">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="w-10 h-10 bg-green-50 rounded-xl flex items-center justify-center text-green-600">
-                    <MapPin className="w-5 h-5" />
+              <div className="p-10">
+                <div className="flex items-center gap-4 mb-6">
+                  <div className="w-12 h-12 bg-[#00C853] rounded-2xl flex items-center justify-center text-white shadow-lg">
+                    <MapPin className="w-6 h-6" />
                   </div>
-                  <h3 className="text-xl font-black text-slate-900 tracking-tight">{loc.city}</h3>
+                  <h3 className="text-2xl font-black text-white tracking-tight">{loc.city}</h3>
                 </div>
-                <p className="text-slate-500 mb-6 text-sm font-medium leading-relaxed">{loc.addr}</p>
-                <div className="flex items-center justify-between pt-6 border-t border-slate-50">
-                  <span className="text-xs font-black text-slate-400 uppercase tracking-[0.2em]">{loc.phone}</span>
-                  <a href={`tel:${loc.phone}`} className="text-[#00C853] hover:text-[#004D40] font-black uppercase text-xs tracking-widest flex items-center gap-2 group-hover:gap-3 transition-all">
-                    CALL NOW <ChevronRight className="w-4 h-4" />
+                <p className="text-white/50 mb-8 text-base font-medium leading-relaxed min-h-[60px]">{loc.addr}</p>
+                <div className="flex flex-col gap-6 pt-8 border-t border-white/10">
+                  <div className="flex flex-col">
+                    <span className="text-[10px] font-black text-[#00C853] uppercase tracking-[0.3em] mb-1">Direct Hotline</span>
+                    <span className="text-lg font-black text-white">{loc.phone}</span>
+                  </div>
+                  <a href={`tel:${loc.phone}`} className="w-full bg-white text-[#004D40] hover:bg-[#00C853] hover:text-white font-black uppercase text-xs tracking-[0.2em] py-5 rounded-2xl flex items-center justify-center gap-3 transition-all">
+                    SCHEDULE CALL <ChevronRight className="w-5 h-5" />
                   </a>
                 </div>
               </div>
@@ -506,7 +509,7 @@ export const AuthorBlock = ({ authorName, authorImage, authorTitle = "Senior Cli
             src={authorImage || `https://i.pravatar.cc/300?u=${authorName}`} 
             alt={authorName} 
             className="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all duration-700" 
-            onError={(e) => { e.target.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=300&q=80'; }}
+            onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=300&q=80'; }}
           />
         </div>
       </div>
