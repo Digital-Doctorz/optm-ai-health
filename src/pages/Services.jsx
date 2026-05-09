@@ -3,10 +3,17 @@ import { motion } from "framer-motion";
 import { Leaf, Brain, Activity, Snowflake, CheckCircle, ArrowRight } from "lucide-react";
 import { useLanguage } from '@/components/hooks/useLanguage';
 import { Link } from "react-router-dom";
-import { createPageUrl } from '@/utils';
+
 
 export default function ServicesPage() {
   const { t } = useLanguage();
+
+  const servicePageMap = {
+    'ai-assessment': '/ai-pain-diagnosis-test',
+    'phytotherapy': '/AdvancedPhytotherapy',
+    'movement-rx': '/treatments',
+    'cryotherapy': '/treatments',
+  };
 
   const services = [
     {
@@ -95,7 +102,7 @@ export default function ServicesPage() {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-12 mb-12 sm:mb-16">
           {services.map((service, index) => (
-            <Link to={createPageUrl(`ServiceDetail?id=${service.id}`)} key={index} className="group h-full block">
+            <Link to={servicePageMap[service.id] || '/Services'} key={index} className="group h-full block">
               <motion.div
                 initial={{ opacity: 0, y: 50, scale: 0.95 }}
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}
