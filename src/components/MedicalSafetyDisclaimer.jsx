@@ -26,6 +26,11 @@ export default function MedicalSafetyDisclaimer({
     "Active cancer or immunosuppressive therapy"
   ]
 }) {
+  // Ensure all props are arrays to prevent .map errors
+  const safeEmergencySymptoms = Array.isArray(emergencySymptoms) ? emergencySymptoms : [];
+  const safeSurgeryIndications = Array.isArray(surgeryIndications) ? surgeryIndications : [];
+  const safeContraindications = Array.isArray(contraindications) ? contraindications : [];
+
   return (
     <div className="space-y-6 my-12">
       {/* Emergency Red Flags - Highest Priority */}
@@ -45,7 +50,7 @@ export default function MedicalSafetyDisclaimer({
         </div>
 
         <ul className="space-y-2 ml-16">
-          {emergencySymptoms.map((symptom, index) => (
+          {safeEmergencySymptoms.map((symptom, index) => (
             <li key={index} className="flex items-start text-red-900">
               <span className="inline-block w-2 h-2 bg-red-500 rounded-full mr-3 mt-2 flex-shrink-0"></span>
               <span className="font-medium">{symptom}</span>
@@ -84,7 +89,7 @@ export default function MedicalSafetyDisclaimer({
             Conditions that typically require surgical consultation:
           </p>
           <ul className="space-y-2">
-            {surgeryIndications.map((indication, index) => (
+            {safeSurgeryIndications.map((indication, index) => (
               <li key={index} className="flex items-start text-gray-700">
                 <span className="inline-block w-1.5 h-1.5 bg-amber-500 rounded-full mr-3 mt-2 flex-shrink-0"></span>
                 <span className="text-sm">{indication}</span>
@@ -109,7 +114,7 @@ export default function MedicalSafetyDisclaimer({
 
         <div className="bg-white rounded-lg p-4 border border-blue-200">
           <ul className="space-y-2">
-            {contraindications.map((item, index) => (
+            {safeContraindications.map((item, index) => (
               <li key={index} className="flex items-start text-gray-700">
                 <span className="inline-block w-1.5 h-1.5 bg-blue-500 rounded-full mr-3 mt-2 flex-shrink-0"></span>
                 <span className="text-sm">{item}</span>

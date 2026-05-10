@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, Award, Users, TrendingUp, Shield } from 'lucide-react';
+import { ArrowRight, Award, Users, TrendingUp, Shield, Activity } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { createPageUrl } from '@/utils';
 import AppointmentModal from '@/components/AppointmentModal';
@@ -8,7 +9,7 @@ import ConditionPageSEOContent from '../components/ConditionPageSEOContent';
 import { useLanguage } from '../components/hooks/useLanguage';
 
 export default function CervicalSpondylosisPage() {
-  const [isBookingModalOpen, setIsBookingModalOpen] = React.useState(false);
+  const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const { t, language } = useLanguage();
 
   useEffect(() => {
