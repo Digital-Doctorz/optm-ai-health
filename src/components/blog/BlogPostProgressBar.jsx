@@ -19,7 +19,7 @@ export default function BlogPostProgressBar() {
   }, []);
 
   return (
-    <div className="fixed top-20 left-0 right-0 z-[100]">
+    <div className="fixed top-[6.25rem] left-0 right-0 z-[55]">
       <div 
         className="h-1 bg-gradient-to-r from-green-600 to-blue-600 transition-all duration-150"
         style={{ width: `${progress}%` }}
