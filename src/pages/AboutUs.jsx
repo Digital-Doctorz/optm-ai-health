@@ -5,6 +5,7 @@ import { Award, Users, Target, TrendingUp, Heart, Microscope, CheckCircle } from
 import AppointmentModal from '../components/AppointmentModal';
 import SEOOptimizer from '../components/SEOOptimizer';
 import ImageOptimizer from '../components/ImageOptimizer';
+import PublishedJournalsSection from '../components/PublishedJournalsSection';
 
 export default function AboutUs() {
   const { t } = useLanguage();
@@ -280,6 +281,9 @@ export default function AboutUs() {
           </div>
         </div>
       </section>
+
+      {/* Published Journals */}
+      <PublishedJournalsSection />
 
       {/* CTA Section */}
       <section className="py-20">
