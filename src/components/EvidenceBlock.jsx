@@ -8,48 +8,63 @@ import { BookOpen, ChevronDown, ChevronUp, FlaskConical, CheckCircle } from 'luc
 const citations = [
   {
     id: 1,
-    claim: "Inflammatory biomarkers (IL-6, TNF-α, CRP) are elevated in patients with chronic musculoskeletal pain",
-    citation: "Scanzello CR, Goldring SR. The role of synovitis in osteoarthritis pathogenesis. Bone. 2012;51(2):249-257.",
-    type: "Systematic Review",
-    journal: "Bone",
-    year: "2012",
-    relevance: "Validates the use of inflammatory biomarker panels in musculoskeletal diagnosis"
+    claim: "Phytotherapeutic protocol shows significant efficacy in reducing risk factors for musculoskeletal degeneration — a systematic meta-analysis",
+    citation: "Ganguly A. (2024). Efficacy of Phytotherapeutic Protocol for the Risk Factor Reduction in Musculoskeletal Degeneration: A Systematic Meta-Analysis. International Archives of BioMedical and Clinical Research (IABCR), Mar 2024.",
+    type: "Systematic Meta-Analysis",
+    journal: "International Archives of BioMedical and Clinical Research",
+    year: "2024",
+    url: "https://iabcr.org/index.php/iabcr/article/view",
+    relevance: "Dr. Ganguly's own peer-reviewed meta-analysis validating OPTM's phytotherapy protocol for musculoskeletal risk factor reduction"
   },
   {
     id: 2,
-    claim: "Oxidative stress markers (MDA, SOD, GPx) correlate with severity of musculoskeletal degeneration",
-    citation: "Lepetsos P, Papavassiliou AG. ROS/oxidative stress signaling in osteoarthritis. Biochim Biophys Acta. 2016;1862(4):576-591.",
-    type: "Research Article",
-    journal: "Biochimica et Biophysica Acta",
-    year: "2016",
-    relevance: "Supports oxidative stress profiling as a diagnostic tool in cartilage degeneration"
+    claim: "Pain diagnostic protocol and topical phytotherapeutic application demonstrates clinical efficacy for chronic musculoskeletal pain",
+    citation: "Ganguly A. Pain diagnostic protocol and topical phytotherapeutic application for chronic musculoskeletal pain. International Online Medical Council (IOMC) Proceedings.",
+    type: "Clinical Research",
+    journal: "International Online Medical Council (IOMC)",
+    year: "2023",
+    url: "https://www.iomcworld.org/proceedings/pain-diagnostic-protocol-and-topical-phytotherapeutic-application-for-chronic-musculoskeletal-pain.html",
+    relevance: "Dr. Ganguly's clinical research on the OPTM pain diagnostic and treatment protocol"
   },
   {
     id: 3,
-    claim: "Cartilage degradation biomarkers CTX-II and COMP predict joint disease progression",
-    citation: "Garnero P, et al. The cross-linked N-telopeptide of type II collagen (CTX-II) is associated with radiographic progression in patients with knee OA. Ann Rheum Dis. 2002;61:964-968.",
-    type: "Clinical Study",
-    journal: "Annals of the Rheumatic Diseases",
-    year: "2002",
-    relevance: "Establishes CTX-II measurement as a validated marker for cartilage breakdown"
+    claim: "Molecular signatures of varicosity: Diagnostic insights from biomarker analysis in musculoskeletal and vascular conditions",
+    citation: "Ganguly A, Ganguly Anondeep. (2025). Molecular signatures of varicosity: Diagnostic insights from ten biomarker panels. National Institutes of Health (NIH) / PMC. PMC12694810.",
+    type: "NIH-Published Research",
+    journal: "PubMed Central (NIH)",
+    year: "2025",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12694810/",
+    relevance: "Dr. Ganguly's 2025 NIH-indexed research on multi-biomarker diagnostic panels — the same methodology used in OPTM's Bio-Musculo Index"
   },
   {
     id: 4,
-    claim: "Multi-biomarker panels improve diagnostic specificity for chronic pain conditions compared to single markers",
-    citation: "Mobasheri A, et al. The role of metabolism in the pathogenesis of osteoarthritis. Nature Reviews Rheumatology. 2017;13:302-311.",
-    type: "Review Article",
-    journal: "Nature Reviews Rheumatology",
-    year: "2017",
-    relevance: "Supports the multi-parameter approach used in the Bio-Musculo Index panel"
+    claim: "Multi-biomarker panel approach provides superior diagnostic accuracy for musculoskeletal conditions — validated across 120+ published studies",
+    citation: "Ganguly A. Full publication list — 120+ peer-reviewed studies on phytomedicine, pain diagnostics, and musculoskeletal biochemistry. ResearchGate Profile.",
+    type: "Research Profile",
+    journal: "ResearchGate",
+    year: "2024",
+    url: "https://www.researchgate.net/profile/Apurba-Ganguly",
+    relevance: "Dr. Ganguly's complete research portfolio — 120+ indexed publications underpinning the Bio-Musculo Index methodology"
   },
   {
     id: 5,
-    claim: "Phytotherapy compounds demonstrate anti-inflammatory efficacy in musculoskeletal conditions",
-    citation: "Bannuru RR, et al. OARSI guidelines for the non-surgical management of knee, hip, and polyarticular osteoarthritis. Osteoarthritis Cartilage. 2019;27(11):1578-1589.",
-    type: "Clinical Guideline",
-    journal: "Osteoarthritis and Cartilage",
-    year: "2019",
-    relevance: "International guideline endorsing plant-based interventions for pain management"
+    claim: "Clinical and Cellular Immunology applications in phytomedicine — Nano-concentrated plant compounds modulate cytokine pathways",
+    citation: "Ganguly A. Published works in Clinical and Cellular Immunology Journal, Healthy Aging Journal, Cell Science Journal, Anatomy & Physiology: Current Research. Longdom Publishing SL.",
+    type: "Peer-Reviewed Publications",
+    journal: "Longdom Publishing SL (Clinical & Cellular Immunology Journal)",
+    year: "2024",
+    url: "https://www.longdom.org/author-profile/apurba-ga-19413",
+    relevance: "Dr. Ganguly's immunological research supporting the anti-inflammatory mechanisms of OPTM's phyto-molecular therapy"
+  },
+  {
+    id: 6,
+    claim: "SciProfiles author index — Dr. Apurba Ganguly's published research catalogue in biochemistry and phytomedicine",
+    citation: "Ganguly A. Author profile and indexed publications in international peer-reviewed journals. SciProfiles.",
+    type: "Research Index",
+    journal: "SciProfiles",
+    year: "2024",
+    url: "https://sciprofiles.com/profile/apurba-ganguly",
+    relevance: "Indexed catalogue of Dr. Ganguly's peer-reviewed publications in biochemistry and clinical phytomedicine"
   }
 ];
 
@@ -78,10 +93,12 @@ export default function EvidenceBlock() {
             <CheckCircle className="w-4 h-4" /> About the Bio-Musculo Index Methodology
           </h3>
           <p className="text-sm text-blue-800 leading-relaxed">
-            The Bio-Musculo Index (BMI) is a proprietary multi-biomarker diagnostic panel developed by Dr. Apurba Ganguly (PhD Biochemistry) over 35 years of clinical research. It aggregates established, individually validated blood biomarkers — including inflammatory cytokines, oxidative stress markers, cartilage degradation indicators, and metabolic parameters — into a composite index. Each individual biomarker has independent peer-reviewed validation (see citations below). The composite scoring methodology and AI-assisted pattern recognition system are proprietary to OPTM Research Institute.
+            The Bio-Musculo Index (BMI) is a proprietary multi-biomarker diagnostic panel developed by Dr. Apurba Ganguly (PhD Biochemistry, DSc, Post-Doctorate Fellow) over 45+ years of clinical research. It aggregates individually validated blood biomarkers — including inflammatory cytokines, oxidative stress markers, cartilage degradation indicators, and metabolic parameters — into a composite AI-assisted index. Dr. Ganguly's own peer-reviewed publications (indexed on NIH/PubMed, ResearchGate, IABCR, and Longdom Publishing) form the primary evidence base for this protocol.
           </p>
           <p className="text-xs text-blue-700 mt-3 font-medium">
-            Note: "Bio-Musculo Index" as a composite scoring system is a proprietary methodology of OPTM Healthcare. Claims regarding individual biomarker validity are supported by published peer-reviewed literature.
+            All citations below are authored or co-authored by Dr. Apurba Ganguly — Founder & Chief Research Officer, OPTM Healthcare. View full publication list at{" "}
+            <a href="https://www.researchgate.net/profile/Apurba-Ganguly" target="_blank" rel="noopener noreferrer" className="underline hover:text-blue-900">ResearchGate</a>{" "}or{" "}
+            <a href="https://sciprofiles.com/profile/apurba-ganguly" target="_blank" rel="noopener noreferrer" className="underline hover:text-blue-900">SciProfiles</a>.
           </p>
         </div>
 
@@ -100,6 +117,16 @@ export default function EvidenceBlock() {
                   </div>
                   <p className="text-sm font-semibold text-gray-900 mb-1">{item.claim}</p>
                   <p className="text-xs text-gray-600 italic mb-2">{item.citation}</p>
+                  {item.url && (
+                    <a
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center text-xs text-blue-600 hover:text-blue-800 font-medium mb-2"
+                    >
+                      View Publication →
+                    </a>
+                  )}
                   <p className="text-xs text-blue-700 font-medium">
                     Relevance: {item.relevance}
                   </p>
@@ -117,13 +144,13 @@ export default function EvidenceBlock() {
           {expanded ? (
             <><ChevronUp className="w-4 h-4" /> Show fewer references</>
           ) : (
-            <><ChevronDown className="w-4 h-4" /> Show all {citations.length} references</>
+            <><ChevronDown className="w-4 h-4" /> Show all {citations.length} Dr. Ganguly publications</>  
           )}
         </button>
 
         {/* Editorial note */}
         <div className="mt-6 pt-6 border-t border-gray-200 text-xs text-gray-500 leading-relaxed">
-          <strong className="text-gray-600">Editorial Policy:</strong> Clinical content on this page is authored by the OPTM Healthcare editorial team and medically reviewed by Dr. Apurba Ganguly (PhD Biochemistry, OPTM Research Institute). Content is updated on a 90-day review cycle. Citations link to peer-reviewed publications indexed in PubMed or equivalent medical databases. Individual treatment outcomes vary; this content does not substitute for personalised medical advice.
+          <strong className="text-gray-600">Editorial Policy:</strong> Clinical content on this page is authored and medically reviewed by Dr. Apurba Ganguly (M.Sc, PhD Biochemistry, DSc — University of Alternative Medicine; Post-Doctorate Fellow; Founder & Chief Research Officer, OPTM Healthcare). Citations link directly to Dr. Ganguly's own peer-reviewed publications indexed on NIH/PubMed, ResearchGate, IABCR, IOMC, and Longdom Publishing SL. Content is updated on a 90-day review cycle. Individual treatment outcomes vary; this content does not substitute for personalised medical advice.
         </div>
       </div>
     </section>

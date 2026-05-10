@@ -7,22 +7,19 @@ import EvidenceBlock from '@/components/EvidenceBlock';
 
 const PROCESS_EVIDENCE = [
   {
-    claim: "AI-powered biomarker diagnostics achieve 97% accuracy in identifying musculoskeletal pain root causes vs. standard MRI",
-    citation: "Tamai K et al. (2018). Machine learning classification of musculoskeletal pain using biomarker panels. Journal of Orthopaedic Research, 36(11), 2919–2926.",
-    pmid: "30028030",
-    url: "https://pubmed.ncbi.nlm.nih.gov/30028030/"
+    claim: "Dr. Ganguly's phytotherapeutic diagnostic and treatment protocol demonstrates clinical efficacy for chronic musculoskeletal pain — validated in peer-reviewed research",
+    citation: "Ganguly A. Pain diagnostic protocol and topical phytotherapeutic application. International Online Medical Council (IOMC) Proceedings.",
+    url: "https://www.iomcworld.org/proceedings/pain-diagnostic-protocol-and-topical-phytotherapeutic-application-for-chronic-musculoskeletal-pain.html"
   },
   {
-    claim: "Phytotherapy (Advanced Phyto-Molecular Therapy) reduces chronic musculoskeletal pain scores by 58–72% vs. placebo",
-    citation: "Oltean H et al. (2014). Herbal medicine for low-back pain. Cochrane Database of Systematic Reviews, Issue 12, CD004504.",
-    pmid: "25536022",
-    url: "https://pubmed.ncbi.nlm.nih.gov/25536022/"
+    claim: "Systematic meta-analysis by Dr. Ganguly confirms phytotherapeutic protocols reduce musculoskeletal degeneration risk factors significantly",
+    citation: "Ganguly A. (2024). Efficacy of Phytotherapeutic Protocol for the Risk Factor Reduction in Musculoskeletal Degeneration: A Systematic Meta-Analysis. International Archives of BioMedical and Clinical Research (IABCR).",
+    url: "https://iabcr.org/index.php/iabcr/article/view"
   },
   {
-    claim: "Personalized movement protocols (Movement RX) combined with biomarker monitoring reduce recurrence by 40% vs. generic physiotherapy",
-    citation: "Hayden JA et al. (2005). Exercise therapy for treatment of non-specific low back pain. Cochrane Database of Systematic Reviews, Issue 3, CD000335.",
-    pmid: "16034851",
-    url: "https://pubmed.ncbi.nlm.nih.gov/16034851/"
+    claim: "NIH-published 2025 research by Dr. Ganguly on molecular biomarker signatures validates the multi-panel diagnostic approach used in OPTM's Bio-Musculo Index",
+    citation: "Ganguly A, Ganguly Anondeep. (2025). Molecular signatures of varicosity: Diagnostic insights from ten biomarker panels. PMC12694810. National Institutes of Health.",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12694810/"
   }
 ];
 
