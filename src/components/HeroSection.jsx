@@ -37,23 +37,23 @@ export default function HeroSection() {
 
   const slides = useMemo(() => [
     {
-      badge: t('hero.slide1.badge'),
-      headline: t('hero.slide1.headline'),
-      subheadline: t('hero.slide1.subheadline'),
+      badge: "🏆 Rose of Paracelsus Winner — Europe's Highest Medical Honour",
+      headline: "Still In Pain After Years of Treatment? There's a Reason — And a Fix.",
+      subheadline: "Most chronic pain isn't treated. It's managed. Pills, injections, repeat visits — none of them fix the underlying muscle degeneration that's destroying your joints. We do. 100,000+ patients. 35 years of research. Zero surgery.",
       cta1: t('bookingButton.text'),
       cta2: t('hero.slide1.cta2')
     },
     {
-      badge: t('hero.slide2.badge'),
-      headline: t('hero.slide2.headline'),
-      subheadline: t('hero.slide2.subheadline'),
+      badge: "🔬 AI Biomarker Testing — 40+ Markers Standard MRIs Miss",
+      headline: "Your MRI Is Normal But Your Pain Is a 9/10. We Know Why.",
+      subheadline: "MRIs show structure. They don't show muscle age, cytokine levels, or inflammatory markers — the real drivers of chronic pain. Our AI reads 40+ biomarkers to find what's actually wrong, in one visit, for ₹990.",
       cta1: t('bookingButton.text'),
       cta2: t('hero.slide2.cta2')
     },
     {
-      badge: t('hero.slide3.badge'),
-      headline: t('hero.slide3.headline'),
-      subheadline: t('hero.slide3.subheadline'),
+      badge: "🌿 Ministry of AYUSH Recognised — NIH-Published Research",
+      headline: "89% of Our Patients Were Told Surgery Was Their Only Option. They Were Wrong.",
+      subheadline: "Plant-derived compounds. Cellular-level healing. No steroids, no scalpels, no side effects. Just your body doing what it was built to do — with the precise biological support it's been missing.",
       cta1: t('bookingButton.text'),
       cta2: t('hero.slide3.cta2')
     }
@@ -67,9 +67,9 @@ export default function HeroSection() {
   }, [slides.length]);
 
   const trustIndicators = useMemo(() => [
-    { icon: Award, text: t('hero.trust1') },
-    { icon: Users, text: t('hero.trust2') },
-    { icon: TrendingUp, text: t('hero.trust3') }
+    { icon: Award, text: "Rose of Paracelsus Recipient" },
+    { icon: Users, text: "100,000+ Patients Healed" },
+    { icon: TrendingUp, text: "97% Diagnostic Accuracy" }
   ], [t]);
 
   return (

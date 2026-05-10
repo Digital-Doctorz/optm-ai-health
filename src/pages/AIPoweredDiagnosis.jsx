@@ -101,18 +101,17 @@ export default function AIPoweredDiagnosisPage() {
             </div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              {t('aiDiagnosis.heroHeading')}
+              Your MRI Shows "Nothing Serious." But Your Pain Says Otherwise. Here's Why.
             </h1>
             
-            {/* Direct Answer Block - 40-60 words */}
             <div className="bg-purple-50 border-2 border-purple-200 rounded-xl p-6 max-w-4xl mx-auto mb-6">
               <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
-                {t('aiDiagnosis.answerBlock')}
+                MRIs and X-rays show bones, discs, and gross structural damage. What they <em>don't</em> show: muscle enzyme levels, cytokine panels, inflammatory biomarkers, and muscle biological age — the actual drivers of 80% of chronic musculoskeletal pain. Our AI reads 40+ of these markers in one blood test and cross-references them against 100,000+ patient cases to find what's <strong>actually wrong with you</strong>. With 97% accuracy.
               </p>
             </div>
             
             <p className="text-lg text-gray-600 max-w-4xl mx-auto leading-relaxed mb-8">
-              {t('aiDiagnosis.subHeadline')}
+              This is why our patients finally get answers after years of being told "everything looks normal." Because we're looking in the right place.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
@@ -175,7 +174,7 @@ export default function AIPoweredDiagnosisPage() {
             className="text-center mb-12"
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-              {t('aiDiagnosis.problemTitle')}
+              Why Every Test You've Had So Far Has Failed to Find the Answer
             </h2>
           </motion.div>
 
@@ -228,10 +227,10 @@ export default function AIPoweredDiagnosisPage() {
             className="text-center mb-12"
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-              {t('aiDiagnosis.howItWorksTitle')}
+              How Our AI Finds What 10 Years of Specialists Missed — In One Session
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              {t('aiDiagnosis.howItWorksDesc')}
+              It's not magic. It's pattern recognition at a scale no human doctor can match — 100,000+ patient profiles, 40+ simultaneous biomarker signals, cross-referenced in seconds. Here's what happens when you walk in for your ₹990 assessment.
             </p>
           </motion.div>
 
@@ -432,11 +431,11 @@ export default function AIPoweredDiagnosisPage() {
             transition={{ duration: 0.8 }}
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-              {t('aiDiagnosis.ctaTitle')}
+              Stop Guessing. Start Knowing. For ₹990.
             </h2>
             
             <p className="text-xl text-purple-100 mb-8 leading-relaxed">
-              {t('aiDiagnosis.ctaDesc')}
+              Most of our patients spent years and lakhs of rupees getting answers that still didn't explain their pain. One AI biomarker session at OPTM changed that. We'll show you — in plain language — exactly what's driving your pain and what it will take to fix it. No jargon. No false hope. Just clarity.
             </p>
 
             <motion.button
@@ -445,7 +444,7 @@ export default function AIPoweredDiagnosisPage() {
               onClick={() => setIsBookingModalOpen(true)}
               className="bg-white text-purple-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-purple-50 transition-all duration-300 shadow-xl inline-flex items-center group"
             >
-              {t('aiDiagnosis.ctaButton')}
+              Book My AI Biomarker Assessment — ₹990
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </motion.button>
 

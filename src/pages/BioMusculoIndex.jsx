@@ -77,12 +77,11 @@ export default function BioMusculoIndexPage() {
             </div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              The <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-700 to-indigo-600">Bio-Musculo Index</span>
-              <br />Reveals Your True Muscle Age
+              Your Muscles May Be 20 Years Older Than You Are. <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-700 to-indigo-600">The Bio-Musculo Index Proves It.</span>
             </h1>
             
             <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed mb-8">
-              While traditional medicine looks at symptoms, our revolutionary Bio-Musculo Index (BMI) uses AI to analyze 40+ blood biomarkers, revealing your muscles' biological age and the exact metabolic dysfunctions causing your chronic pain.
+              A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 40+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
@@ -142,7 +141,7 @@ export default function BioMusculoIndexPage() {
               </h2>
               
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                The Bio-Musculo Index is Dr. Apurba Ganguly's groundbreaking diagnostic system that determines your muscles' biological age by analyzing specific blood biomarkers. Unlike chronological age, muscle age reveals the true health and functional capacity of your musculoskeletal system.
+                The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 40+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate.
               </p>
 
               <div className="space-y-4">
@@ -435,11 +434,11 @@ export default function BioMusculoIndexPage() {
             transition={{ duration: 0.8 }}
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-              Discover Your True Muscle Age
+              Find Out Your Muscle Age. Finally Understand Your Pain.
             </h2>
             
             <p className="text-xl text-blue-100 mb-8 leading-relaxed">
-              Get your comprehensive Bio-Musculo Index assessment and discover exactly why you're in pain—and how to fix it permanently.
+              In one blood test, our AI will tell you more about why you're in pain than years of MRIs and specialist visits. Your muscle age. Your inflammation cascade. Your specific cellular dysfunctions. And precisely which treatment will reverse them. For ₹990. With no obligation. Just the most important health data you've ever had.
             </p>
 
             <motion.button

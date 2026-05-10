@@ -129,14 +129,14 @@ export default function SciaticaPage() {
             </div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              Eliminate Sciatica Pain{' '}
+              That Shooting Pain Down Your Leg?{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-700 to-red-600">
-                Without Surgery
+                It's Not the Disc. It's the Muscles.
               </span>
             </h1>
             
             <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed mb-8">
-              Stop the shooting pain down your leg. Our AI-powered diagnosis pinpoints exactly why your sciatic nerve is compressed, and our natural treatment eliminates the root cause—no surgery, no steroids, no epidurals.
+              Every epidural, every pain pill, every round of physio — they all target the wrong thing. Sciatica isn't a nerve problem. It's a muscle problem that's compressing your nerve. Fix the muscles, and the pain stops. Our AI finds exactly which muscles are failing, and our therapy reverses it. No surgery. No steroids. No guessing.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
@@ -194,11 +194,11 @@ export default function SciaticaPage() {
               viewport={{ once: true }}
             >
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-                If You're Suffering From <span className="text-orange-700">Sciatica</span>...
+                If You Have Sciatica, You Already Know This Isn't Just "Back Pain."
               </h2>
               
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                You know the agony. That sharp, shooting pain from your lower back down through your leg. The burning sensation that makes it impossible to sit comfortably. The numbness and tingling that won't go away. The constant fear of sudden flare-ups.
+                It's the lightning bolt that shoots from your lower back down through your buttock, your leg, sometimes into your foot. It's the burning that makes sitting at a dinner table feel like torture. It's lying awake at 2am, trying to find one position that doesn't hurt. And the cruelest part? Every scan shows the same thing: "mild disc bulge." As if that explains why you can barely walk to the bathroom.
               </p>
 
               <div className="space-y-4 mb-8">
@@ -220,7 +220,7 @@ export default function SciaticaPage() {
 
               <div className="bg-orange-50 border-l-4 border-orange-500 p-6 rounded-r-lg">
                 <p className="text-orange-900 font-semibold">
-                  Here's what doctors don't tell you: Sciatica isn't about the disc. It's about the muscles around your spine failing to support it properly. Fix the muscles, and the nerve compression goes away.
+                  Here's the uncomfortable truth: the disc didn't just decide to herniate one day. The muscles surrounding your lumbar spine weakened over months or years — silently — until the disc had no support left and gave way. <a href="https://pubmed.ncbi.nlm.nih.gov/25536022/" target="_blank" rel="noopener noreferrer" className="underline hover:text-orange-800">Cochrane Library evidence</a> confirms muscle rehabilitation outperforms epidurals for long-term sciatica relief. We fix the muscles. The nerve decompresses. The pain stops.
                 </p>
               </div>
             </motion.div>
@@ -436,11 +436,11 @@ export default function SciaticaPage() {
             transition={{ duration: 0.8 }}
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-              Ready to End Your Sciatica Pain Forever?
+              You Don't Have to Live Like This. Book the Test That Finds the Real Cause.
             </h2>
             
             <p className="text-xl text-orange-100 mb-8 leading-relaxed">
-              Discover the exact muscle imbalances causing your sciatic nerve compression and get a personalized treatment plan.
+              For ₹990, our AI analyses 40+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.
             </p>
 
             <motion.button

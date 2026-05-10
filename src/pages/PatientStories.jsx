@@ -120,11 +120,12 @@ export default function PatientStories() {
             </motion.div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
-              {t('patientStories.title')}
+              These People Were Told to "Learn to Live With It."
+              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600 mt-2">They Didn't.</span>
             </h1>
             
             <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
-              {t('patientStories.subtitle')}
+              Watch real patients — in their own words — describe what years of pain, failed treatments, and nearly giving up felt like. And then what happened when they found us. Warning: these are not polished ads. They're real stories.
             </p>
 
             {/* Filter Buttons */}
@@ -226,18 +227,19 @@ export default function PatientStories() {
 
               <div className="relative z-10">
                 <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-                  {t('hero.slide1.cta1')}
+                  Their Story Could Be Yours Next.
                 </h2>
                 <p className="text-green-100 mb-8 text-lg max-w-2xl mx-auto">
-                  {t('patientStories.subtitle')}
+                  Every person in these videos came to us frustrated, exhausted, and out of options. Most had tried physio, injections, and multiple consultations. For ₹990, they finally got their answer. You can too.
                 </p>
 
                 <button
                   onClick={() => setIsBookingModalOpen(true)}
                   className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-xl"
                 >
-                  {t('bookingButton.text')}
+                  Book My ₹990 Assessment — Start My Story
                 </button>
+                <p className="text-green-200 text-sm mt-3">AI Diagnosis + Expert Consult + Personalised Report</p>
               </div>
             </div>
           </motion.div>
