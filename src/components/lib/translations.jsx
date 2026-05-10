@@ -1,7 +1,11 @@
 export const translations = {
   // ========== COMMON TRANSLATIONS ==========
   common: {
-    loading: { en: "Loading...", hi: "लोड हो रहा है...", bn: "লোড হচ্ছে...", pa: "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ..." },
+  zero: { en: "Zero", hi: "शून्य", bn: "শূন্য", pa: "ਜ਼ੀਰੋ" },
+  weeks: { en: "Weeks", hi: "सप्ताह", bn: "সপ্তাহ", pa: "ਹਫ਼ਤੇ" },
+  initialImprovement: { en: "Initial Improvement", hi: "प्रारंभिक सुधार", bn: "প্রাথমিক উন্নতি", pa: "ਸ਼ੁਰੂਆਤੀ ਸੁਧਾਰ" },
+  bookAssessment: { en: "Book ₹990 Assessment", hi: "₹990 मूल्यांकन बुक करें", bn: "₹৯৯০ মূল্যায়ন বুক করুন", pa: "₹990 ਮੁਲਾਂਕਣ ਬੁੱਕ ਕਰੋ" },
+  loading: { en: "Loading...", hi: "लोड हो रहा है...", bn: "লোড হচ্ছে...", pa: "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ..." },
     error: { en: "Error", hi: "त्रुटि", bn: "ত্রুটি", pa: "ਗਲਤੀ" },
     success: { en: "Success", hi: "सफलता", bn: "সাফল্য", pa: "ਸਫਲਤਾ" },
     yes: { en: "Yes", hi: "हाँ", bn: "হ্যাঁ", pa: "ਹਾਂ" },
@@ -51,7 +55,7 @@ export const translations = {
     logoAltText: { en: "OPTM Healthcare Logo", hi: "OPTM हेल्थकेयर लोगो", bn: "OPTM হেলথকেয়ার লোগো", pa: "OPTM ਹੈਲਥਕੇਅਰ ਲੋਗੋ" },
     closeMenu: { en: "Close menu", hi: "मेनू बंद करें", bn: "মেনু বন্ধ করুন", pa: "ਮੀਨੂ ਬੰਦ ਕਰੋ" },
     openMenu: { en: "Open menu", hi: "मेनू खोलें", bn: "মেনু খুলুন", pa: "ਮੀਨੂ ਖੋਲ੍ਹੋ" },
-    callPhoneNumber: { en: "Call: +91 9333515725", hi: "कॉल: +91 9333515725", bn: "কল: +91 9333515725", pa: "ਕਾਲ: +91 9333515725" }
+    callPhoneNumber: { en: "Call: +91-95559-55595", hi: "कॉल: +91-95559-55595", bn: "কল: +91-95559-55595", pa: "ਕਾਲ: +91-95559-55595" }
   },
 
   conditions: {
@@ -381,7 +385,13 @@ export const translations = {
     painPoint2: { en: "Stiffness after sitting for long periods", hi: "लंबे समय तक बैठने के बाद अकड़न", bn: "দীর্ঘক্ষণ বসে থাকার পরে শক্ত হয়ে যাওয়া", pa: "ਲੰਬੇ ਸਮੇਂ ਤੱਕ ਬੈਠਣ ਤੋਂ ਬਾਅਦ ਜਕੜਨ" },
     painPoint3: { en: "Swelling and warmth around the knee joint", hi: "घुटने के जोड़ के आसपास सूजन और गर्मी", bn: "হাঁটুর জয়েন্টের চারপাশে ফোলাভাব ও তাপ", pa: "ਗੋਡੇ ਦੇ ਜੋੜ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਸੋਜ ਅਤੇ ਗਰਮੀ" },
     painPoint4: { en: "Grinding or clicking sounds when moving", hi: "चलने पर घिसाई या क्लिक करने की आवाज़", bn: "নড়াচড়া করার সময় ঘষা বা ক্লিক করার শব্দ", pa: "ਹਿੱਲਣ 'ਤੇ ਰਗੜ ਜਾਂ ਕਲਿਕ ਕਰਨ ਦੀ ਆਵਾਜ਼" },
-    painPoint5: { en: "Difficulty bending or straightening the knee", hi: "घुटने को मोड़ने या सीधा करने में कठिनाई", bn: "হাঁটু বাঁকানো বা সোজা করতে অসুবিধা", pa: "ਗੋਡੇ ਨੂੰ ਮੋੜਨ ਜਾਂ ਸਿੱਧਾ ਕਰਨ ਵਿੱਚ ਮੁਸ਼ਕਲ" }
+    painPoint5: { en: "Difficulty bending or straightening the knee", hi: "घुटने को मोड़ने या सीधा करने में कठिनाई", bn: "হাঁটু বাঁকানো বা সোজা করতে অসুবিধা", pa: "ਗੋਡੇ ਨੂੰ ਮੋੜਨ ਜਾਂ ਸਿੱਧਾ ਕਰਨ ਵਿੱਚ ਮੁਸ਼ਕਲ" },
+    faqQ1: { en: "How long does it take to see results with OPTM's knee OA treatment?", hi: "OPTM के घुटने OA उपचार से परिणाम देखने में कितना समय लगता है?", bn: "OPTM-এর হাঁটু OA চিকিৎসায় ফলাফল দেখতে কতক্ষণ লাগে?", pa: "OPTM ਦੇ ਗੋਡੇ OA ਇਲਾਜ ਨਾਲ ਨਤੀਜੇ ਦੇਖਣ ਵਿੱਚ ਕਿੰਨਾ ਸਮਾਂ ਲੱਗਦਾ ਹੈ?" },
+    faqA1: { en: "Most patients experience significant pain reduction within 2-3 weeks. Complete healing typically occurs within 12-16 weeks.", hi: "अधिकांश रोगी 2-3 सप्ताह के भीतर महत्वपूर्ण दर्द कमी का अनुभव करते हैं। पूर्ण उपचार आमतौर पर 12-16 सप्ताह के भीतर होता है।", bn: "বেশিরভাগ রোগী ২-৩ সপ্তাহের মধ্যে উল্লেখযোগ্য ব্যথা কমা অনুভব করেন। সম্পূর্ণ নিরাময় সাধারণত ১২-১৬ সপ্তাহের মধ্যে হয়।", pa: "ਜ਼ਿਆਦਾਤਰ ਮਰੀਜ਼ 2-3 ਹਫ਼ਤਿਆਂ ਦੇ ਅੰਦਰ ਮਹੱਤਵਪੂਰਨ ਦਰਦ ਘਟਣ ਦਾ ਅਨੁਭਵ ਕਰਦੇ ਹਨ। ਪੂਰੀ ਤਰ੍ਹਾਂ ਠੀਕ ਹੋਣਾ ਆਮ ਤੌਰ 'ਤੇ 12-16 ਹਫ਼ਤਿਆਂ ਦੇ ਅੰਦਰ ਹੁੰਦਾ ਹੈ।" },
+    faqQ2: { en: "Can OPTM's treatment work for Grade 3-4 osteoarthritis?", hi: "क्या OPTM का उपचार ग्रेड 3-4 ऑस्टियोआर्थराइटिस के लिए काम कर सकता है?", bn: "OPTM-এর চিকিৎসা কি গ্রেড ৩-৪ অস্টিওআর্থ্রাইটিসের জন্য কাজ করতে পারে?", pa: "ਕੀ OPTM ਦਾ ਇਲਾਜ ਗ੍ਰੇਡ 3-4 ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ ਲਈ ਕੰਮ ਕਰ ਸਕਦਾ ਹੈ?" },
+    faqA2: { en: "Yes. Our natural cartilage regeneration protocols have successfully treated even Grade 3-4 osteoarthritis cases, helping patients avoid surgery.", hi: "हाँ। हमारे प्राकृतिक उपास्थि पुनर्जनन प्रोटोकॉल ने ग्रेड 3-4 ऑस्टियोआर्थराइटिस मामलों का भी सफलतापूर्वक इलाज किया है।", bn: "হ্যাঁ। আমাদের প্রাকৃতিক কার্টিলেজ পুনরুদ্ধার প্রোটোকল গ্রেড ৩-৪ অস্টিওআর্থ্রাইটিস ক্ষেত্রেও সফলভাবে চিকিৎসা করেছে।", pa: "ਹਾਂ। ਸਾਡੇ ਕੁਦਰਤੀ ਕਾਰਟੀਲੇਜ ਪੁਨਰਜੀਵਨ ਪ੍ਰੋਟੋਕੋਲ ਨੇ ਗ੍ਰੇਡ 3-4 ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ ਮਾਮਲਿਆਂ ਦਾ ਵੀ ਸਫਲਤਾਪੂਰਵਕ ਇਲਾਜ ਕੀਤਾ ਹੈ।" },
+    faqQ3: { en: "What makes OPTM's approach different?", hi: "OPTM का दृष्टिकोण क्या अलग बनाता है?", bn: "OPTM-এর পদ্ধতি কী আলাদা করে?", pa: "OPTM ਦਾ ਤਰੀਕਾ ਕੀ ਵੱਖਰਾ ਬਣਾਉਂਦਾ ਹੈ?" },
+    faqA3: { en: "We focus on the root cause — muscle degeneration — using AI biomarker testing to reverse the condition naturally, rather than just masking symptoms.", hi: "हम मूल कारण पर ध्यान केंद्रित करते हैं — मांसपेशी अध:पतन — AI बायोमार्कर परीक्षण का उपयोग करके स्थिति को प्राकृतिक रूप से उलटने के लिए।", bn: "আমরা মূল কারণে মনোযোগ দিই — মাংসপেশির ক্ষয় — AI বায়োমার্কার পরীক্ষা ব্যবহার করে স্বাভাবিকভাবে অবস্থাটি ঠিক করতে।", pa: "ਅਸੀਂ ਮੂਲ ਕਾਰਨ 'ਤੇ ਧਿਆਨ ਕੇਂਦ੍ਰਿਤ ਕਰਦੇ ਹਾਂ — ਮਾਸਪੇਸ਼ੀ ਗਿਰਾਵਟ — AI ਬਾਇਓਮਾਰਕਰ ਟੈਸਟ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਸਥਿਤੀ ਨੂੰ ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਉਲਟਾਉਣ ਲਈ।" }
   },
 
   // ========== PROCESS SECTION ==========
@@ -617,6 +627,44 @@ export const translations = {
     ctaDesc: { en: "Stop guessing. Get AI-powered precision diagnosis that reveals exactly why you're in pain and how to fix it.", hi: "अनुमान लगाना बंद करें। AI-संचालित सटीक निदान प्राप्त करें।", bn: "অনুমান করা বন্ধ করুন। AI-চালিত সুনির্দিষ্ট নির্ণয় পান যা ঠিক কারণ প্রকাশ করে।", pa: "ਅੰਦਾਜ਼ਾ ਲਗਾਉਣਾ ਬੰਦ ਕਰੋ। AI-ਸੰਚਾਲਿਤ ਸਟੀਕ ਨਿਦਾਨ ਪ੍ਰਾਪਤ ਕਰੋ।" }
   },
 
+  // ========== CERVICAL SPONDYLOSIS PAGE ==========
+  cervicalSpondylosis: {
+    name: { en: "Cervical Spondylosis", hi: "ग्रीवा स्पॉन्डिलोसिस", bn: "সার্ভাইকাল স্পন্ডাইলোসিস", pa: "ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ" },
+    metaTitle: { en: "Cervical Spondylosis Treatment - Relieve Neck Pain Naturally | OPTM", hi: "ग्रीवा स्पॉन्डिलोसिस उपचार - प्राकृतिक रूप से गर्दन दर्द से राहत | OPTM", bn: "সার্ভাইকাল স্পন্ডাইলোসিস চিকিৎসা - স্বাভাবিকভাবে ঘাড়ের ব্যথা উপশম | OPTM", pa: "ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ ਇਲਾਜ - ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਗਰਦਨ ਦਰਦ ਤੋਂ ਰਾਹਤ | OPTM" },
+    badge: { en: "93% Success Rate — End Chronic Neck Pain", hi: "93% सफलता दर — पुराने गर्दन दर्द को समाप्त करें", bn: "৯৩% সাফল্যের হার — দীর্ঘস্থায়ী ঘাড়ের ব্যথা শেষ করুন", pa: "93% ਸਫਲਤਾ ਦਰ — ਪੁਰਾਣੇ ਗਰਦਨ ਦਰਦ ਨੂੰ ਖਤਮ ਕਰੋ" },
+    heroTitle: { en: "Eliminate Cervical Spondylosis Without Surgery", hi: "बिना सर्जरी के ग्रीवा स्पॉन्डिलोसिस को समाप्त करें", bn: "অস্ত্রোপচার ছাড়াই সার্ভাইকাল স্পন্ডাইলোসিস দূর করুন", pa: "ਸਰਜਰੀ ਤੋਂ ਬਿਨਾਂ ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ ਨੂੰ ਖਤਮ ਕਰੋ" },
+    subtitle: { en: "Neck pain, stiffness, and radiating arm pain from cervical spondylosis can be reversed naturally. Our AI diagnostics identify the exact cause and our phytomolecular therapy restores disc health without surgery.", hi: "ग्रीवा स्पॉन्डिलोसिस से गर्दन दर्द, अकड़न और बाहों में फैलने वाले दर्द को प्राकृतिक रूप से उलटा किया जा सकता है।", bn: "সার্ভাইকাল স্পন্ডাইলোসিস থেকে ঘাড়ের ব্যথা, শক্ত ভাব এবং হাতে ছড়িয়ে পড়া ব্যথা স্বাভাবিকভাবে ঠিক করা যায়।", pa: "ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ ਤੋਂ ਗਰਦਨ ਦਾ ਦਰਦ, ਅਕੜਾਅ ਅਤੇ ਬਾਹਾਂ ਵਿੱਚ ਫੈਲਦਾ ਦਰਦ ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਠੀਕ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।" },
+    metrics: {
+      successRate: {
+        label: { en: "Success Rate", hi: "सफलता दर", bn: "সাফল্যের হার", pa: "ਸਫਲਤਾ ਦਰ" },
+        desc: { en: "Avoiding surgery", hi: "सर्जरी से बचना", bn: "অস্ত্রোপচার এড়ানো", pa: "ਸਰਜਰੀ ਤੋਂ ਬਚਣਾ" }
+      },
+      patients: {
+        label: { en: "Patients Treated", hi: "रोगियों का इलाज", bn: "চিকিৎসিত রোগী", pa: "ਮਰੀਜ਼ਾਂ ਦਾ ਇਲਾਜ" },
+        desc: { en: "For cervical spondylosis", hi: "ग्रीवा स्पॉन्डिलोसिस के लिए", bn: "সার্ভাইকাল স্পন্ডাইলোসিসের জন্য", pa: "ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ ਲਈ" }
+      },
+      relief: {
+        label: { en: "Pain Relief", hi: "दर्द से राहत", bn: "ব্যথা উপশম", pa: "ਦਰਦ ਤੋਂ ਰਾਹਤ" },
+        desc: { en: "Initial improvement", hi: "प्रारंभिक सुधार", bn: "প্রাথমিক উন্নতি", pa: "ਸ਼ੁਰੂਆਤੀ ਸੁਧਾਰ" }
+      },
+      sideEffects: {
+        label: { en: "Side Effects", hi: "दुष्प्रभाव", bn: "পার্শ্বপ্রতিক্রিয়া", pa: "ਮਾੜੇ ਪ੍ਰਭਾਵ" },
+        desc: { en: "100% natural therapy", hi: "100% प्राकृतिक चिकित्सा", bn: "১০০% প্রাকৃতিক থেরাপি", pa: "100% ਕੁਦਰਤੀ ਥੈਰੇਪੀ" }
+      }
+    },
+    strugglePoints: {
+      title: { en: "Does Cervical Spondylosis Control Your Daily Life?", hi: "क्या ग्रीवा स्पॉन्डिलोसिस आपके दैनिक जीवन को नियंत्रित करती है?", bn: "সার্ভাইকাল স্পন্ডাইলোসিস কি আপনার দৈনন্দিন জীবন নিয়ন্ত্রণ করছে?", pa: "ਕੀ ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ ਤੁਹਾਡੇ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਨੂੰ ਕਾਬੂ ਕਰ ਰਿਹਾ ਹੈ?" },
+      desc: { en: "Cervical spondylosis is more than just neck pain. It is a progressive condition that affects your nerves, your sleep, your concentration, and your ability to enjoy life.", hi: "ग्रीवा स्पॉन्डिलोसिस सिर्फ गर्दन दर्द से अधिक है। यह एक प्रगतिशील स्थिति है जो आपकी नसों, नींद, एकाग्रता और जीवन का आनंद लेने की क्षमता को प्रभावित करती है।", bn: "সার্ভাইকাল স্পন্ডাইলোসিস শুধু ঘাড়ের ব্যথার চেয়ে বেশি। এটি একটি প্রগতিশীল অবস্থা যা আপনার স্নায়ু, ঘুম, মনোযোগ এবং জীবন উপভোগের ক্ষমতাকে প্রভাবিত করে।", pa: "ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ ਸਿਰਫ਼ ਗਰਦਨ ਦੇ ਦਰਦ ਤੋਂ ਵੱਧ ਹੈ। ਇਹ ਇੱਕ ਵਧਦੀ ਸਥਿਤੀ ਹੈ ਜੋ ਤੁਹਾਡੀਆਂ ਨਸਾਂ, ਨੀਂਦ, ਇਕਾਗਰਤਾ ਅਤੇ ਜੀਵਨ ਦਾ ਆਨੰਦ ਲੈਣ ਦੀ ਸਮਰੱਥਾ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਦੀ ਹੈ।" },
+      items: {
+        en: ["Persistent neck pain and stiffness that worsens in the morning", "Radiating pain, numbness, or tingling into the shoulders and arms", "Headaches originating from the base of the skull", "Dizziness or balance problems when turning the head", "Difficulty concentrating due to constant discomfort"],
+        hi: ["सुबह बढ़ने वाला लगातार गर्दन दर्द और अकड़न", "कंधों और बाहों में फैलने वाला दर्द, सुन्नपन या झुनझुनी", "खोपड़ी के आधार से शुरू होने वाला सिरदर्द", "सिर घुमाने पर चक्कर आना या संतुलन की समस्याएं", "लगातार असुविधा के कारण ध्यान केंद्रित करने में कठिनाई"],
+        bn: ["সকালে আরও খারাপ হওয়া ক্রমাগত ঘাড়ের ব্যথা ও শক্ত ভাব", "কাঁধ ও বাহুতে ছড়িয়ে পড়া ব্যথা, অসাড়তা বা ঝিনঝিন", "মাথার খুলির গোড়া থেকে শুরু হওয়া মাথাব্যথা", "মাথা ঘোরানোর সময় মাথা ঘোরা বা ভারসাম্যের সমস্যা", "অবিরাম অস্বস্তির কারণে মনোযোগ দিতে অসুবিধা"],
+        pa: ["ਸਵੇਰੇ ਵੱਧਣ ਵਾਲਾ ਲਗਾਤਾਰ ਗਰਦਨ ਦਾ ਦਰਦ ਅਤੇ ਅਕੜਾਅ", "ਮੋਢਿਆਂ ਅਤੇ ਬਾਹਾਂ ਵਿੱਚ ਫੈਲਦਾ ਦਰਦ, ਸੁੰਨ ਹੋਣਾ ਜਾਂ ਝਣਝਣਾਹਟ", "ਖੋਪੜੀ ਦੇ ਆਧਾਰ ਤੋਂ ਸ਼ੁਰੂ ਹੋਣ ਵਾਲਾ ਸਿਰਦਰਦ", "ਸਿਰ ਮੋੜਨ ਵੇਲੇ ਚੱਕਰ ਆਉਣਾ ਜਾਂ ਸੰਤੁਲਨ ਸਮੱਸਿਆਵਾਂ", "ਲਗਾਤਾਰ ਬੇਅਰਾਮੀ ਕਾਰਨ ਧਿਆਨ ਕੇਂਦ੍ਰਿਤ ਕਰਨ ਵਿੱਚ ਮੁਸ਼ਕਲ"]
+      },
+      truth: { en: "The truth is that cervical spondylosis is not simply age-related wear. It begins when the deep cervical muscles lose their ability to support the neck, placing abnormal load on the discs and joints. Restore those muscles and the degeneration stops.", hi: "सच यह है कि ग्रीवा स्पॉन्डिलोसिस केवल उम्र से संबंधित घिसाव नहीं है। यह तब शुरू होती है जब गहरी ग्रीवा मांसपेशियां गर्दन को सहारा देने की क्षमता खो देती हैं।", bn: "সত্য হলো সার্ভাইকাল স্পন্ডাইলোসিস শুধু বয়সজনিত ক্ষয় নয়। এটি শুরু হয় যখন গভীর সার্ভাইকাল মাংসপেশি ঘাড় ধরে রাখার ক্ষমতা হারিয়ে ফেলে।", pa: "ਸੱਚ ਇਹ ਹੈ ਕਿ ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ ਸਿਰਫ਼ ਉਮਰ-ਸੰਬੰਧੀ ਖਰਾਬੀ ਨਹੀਂ ਹੈ। ਇਹ ਉਦੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ ਜਦੋਂ ਡੂੰਘੀਆਂ ਸਰਵਾਈਕਲ ਮਾਸਪੇਸ਼ੀਆਂ ਗਰਦਨ ਨੂੰ ਸਹਾਰਾ ਦੇਣ ਦੀ ਸਮਰੱਥਾ ਗੁਆ ਦਿੰਦੀਆਂ ਹਨ।" }
+    }
+  },
+
   // ========== EXPERTISE PAGE ==========
   expertise: {
     joinIndiaLeaders: { en: "Join India's Leaders in Choosing OPTM", hi: "OPTM चुनने में भारत के नेताओं के साथ शामिल हों", bn: "OPTM বেছে নেওয়ায় ভারতের নেতাদের সাথে যোগ দিন", pa: "OPTM ਚੁਣਨ ਵਿੱਚ ਭਾਰਤ ਦੇ ਨੇਤਾਵਾਂ ਨਾਲ ਸ਼ਾਮਲ ਹੋਵੋ" },
@@ -722,10 +770,15 @@ export const translations = {
       ]
     },
     strugglePoints: {
-      desc: { en: "Desc", hi: "Desc", bn: "Desc", pa: "Desc" },
-      items: { en: "Items", hi: "Items", bn: "Items", pa: "Items" },
-      title: { en: "Title", hi: "Title", bn: "Title", pa: "Title" },
-      truth: { en: "Truth", hi: "Truth", bn: "Truth", pa: "Truth" },
+      title: { en: "Living with Sciatica Is Exhausting", hi: "साइटिका के साथ जीना थका देने वाला है", bn: "সায়াটিকা নিয়ে বেঁচে থাকা ক্লান্তিকর", pa: "ਸਾਇਟਿਕਾ ਦੇ ਨਾਲ ਜਿਉਣਾ ਥਕਾ ਦੇਣ ਵਾਲਾ ਹੈ" },
+      desc: { en: "If you are suffering from sciatica, you know how debilitating this condition can be. The shooting pain, tingling, and numbness that travel from your lower back down through your leg can make even simple tasks feel impossible.", hi: "यदि आप साइटिका से पीड़ित हैं, तो आप जानते हैं कि यह स्थिति कितनी दुर्बल करने वाली हो सकती है।", bn: "যদি আপনি সায়াটিকায় ভুগছেন, তাহলে আপনি জানেন এই অবস্থা কতটা দুর্বল করে দিতে পারে।", pa: "ਜੇ ਤੁਸੀਂ ਸਾਇਟਿਕਾ ਤੋਂ ਪੀੜਿਤ ਹੋ, ਤਾਂ ਤੁਸੀਂ ਜਾਣਦੇ ਹੋ ਕਿ ਇਹ ਸਥਿਤੀ ਕਿੰਨੀ ਕਮਜ਼ੋਰ ਕਰ ਸਕਦੀ ਹੈ।" },
+      items: {
+        en: ["Sharp, shooting pain down one leg that worsens with sitting", "Numbness or tingling in the leg, ankle, or foot", "Burning sensation that makes walking or standing unbearable", "Difficulty sleeping due to constant nerve pain", "Failed epidural injections providing only temporary relief"],
+        hi: ["बैठने पर एक पैर में तेज, शूटिंग दर्द जो बढ़ जाता है", "पैर, टखने या पैर में सुन्नपन या झुनझुनी", "जलन जो चलना या खड़े होना असहनीय बनाती है", "लगातार तंत्रिका दर्द के कारण सोने में कठिनाई", "केवल अस्थायी राहत प्रदान करने वाले विफल एपिड्यूरल इंजेक्शन"],
+        bn: ["বসলে একটি পায়ে তীব্র ব্যথা বাড়ে", "পা, গোড়ালি বা পাতায় অসাড়তা বা ঝিনঝিন", "হাঁটা বা দাঁড়ানো অসহনীয় করে দেওয়া জ্বলন", "ক্রমাগত স্নায়ু ব্যথার কারণে ঘুমাতে কষ্ট", "ব্যর্থ এপিডিউরাল ইনজেকশন যা শুধু সাময়িক আরাম দেয়"],
+        pa: ["ਬੈਠਣ ਨਾਲ ਇੱਕ ਲੱਤ ਵਿੱਚ ਤਿੱਖਾ ਦਰਦ ਵੱਧਦਾ ਹੈ", "ਲੱਤ, ਗਿੱਟੇ ਜਾਂ ਪੈਰ ਵਿੱਚ ਸੁੰਨ ਜਾਂ ਝਣਝਣਾਹਟ", "ਜਲਣ ਜੋ ਤੁਰਨਾ ਜਾਂ ਖੜ੍ਹੇ ਹੋਣਾ ਅਸਹਿ ਬਣਾਉਂਦੀ ਹੈ", "ਲਗਾਤਾਰ ਨਸਾਂ ਦੇ ਦਰਦ ਕਾਰਨ ਸੌਣ ਵਿੱਚ ਮੁਸ਼ਕਲ", "ਅਸਫਲ ਐਪੀਡਿਊਰਲ ਟੀਕੇ ਜੋ ਸਿਰਫ਼ ਅਸਥਾਈ ਰਾਹਤ ਦਿੰਦੇ ਹਨ"]
+      },
+      truth: { en: "The truth is that sciatica is not just a disc problem. It starts with muscle degeneration around the lumbar spine that creates abnormal pressure. Our AI biomarker test identifies exactly which muscles are failing — and our phytotherapy reverses that degeneration.", hi: "सच यह है कि साइटिका केवल डिस्क की समस्या नहीं है। यह लम्बर स्पाइन के चारों ओर मांसपेशियों के क्षरण से शुरू होती है।", bn: "সত্য হলো সায়াটিকা শুধু ডিস্কের সমস্যা নয়। এটি কটিদেশীয় মেরুদণ্ডের চারপাশের মাংসপেশির ক্ষয় থেকে শুরু হয়।", pa: "ਸੱਚ ਇਹ ਹੈ ਕਿ ਸਾਇਟਿਕਾ ਸਿਰਫ਼ ਡਿਸਕ ਦੀ ਸਮੱਸਿਆ ਨਹੀਂ ਹੈ। ਇਹ ਕਮਰ ਦੀ ਰੀੜ੍ਹ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਮਾਸਪੇਸ਼ੀਆਂ ਦੀ ਗਿਰਾਵਟ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ।" }
     },
   },
 
@@ -898,10 +951,15 @@ export const translations = {
       ]
     },
     strugglePoints: {
-      desc: { en: "Desc", hi: "Desc", bn: "Desc", pa: "Desc" },
-      items: { en: "Items", hi: "Items", bn: "Items", pa: "Items" },
-      title: { en: "Title", hi: "Title", bn: "Title", pa: "Title" },
-      truth: { en: "Truth", hi: "Truth", bn: "Truth", pa: "Truth" },
+      title: { en: "Is Degenerative Disc Disease Ruining Your Life?", hi: "क्या अपक्षयी डिस्क रोग आपकी जिंदगी बर्बाद कर रहा है?", bn: "ডিজেনারেটিভ ডিস্ক রোগ কি আপনার জীবন নষ্ট করছে?", pa: "ਕੀ ਡੀਜਨਰੇਟਿਵ ਡਿਸਕ ਰੋਗ ਤੁਹਾਡੀ ਜ਼ਿੰਦਗੀ ਬਰਬਾਦ ਕਰ ਰਿਹਾ ਹੈ?" },
+      desc: { en: "Degenerative disc disease causes debilitating chronic pain that affects every aspect of your daily life. The burning, aching, and stabbing sensations in your back or neck can make even the simplest activities feel impossible.", hi: "अपक्षयी डिस्क रोग कष्टदायक पुराने दर्द का कारण बनता है जो आपके दैनिक जीवन के हर पहलू को प्रभावित करता है।", bn: "ডিজেনারেটিভ ডিস্ক রোগ দীর্ঘস্থায়ী ব্যথার কারণ হয় যা আপনার দৈনন্দিন জীবনের প্রতিটি দিককে প্রভাবিত করে।", pa: "ਡੀਜਨਰੇਟਿਵ ਡਿਸਕ ਰੋਗ ਕਮਜ਼ੋਰ ਕਰਨ ਵਾਲੇ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦਾ ਕਾਰਨ ਬਣਦਾ ਹੈ ਜੋ ਤੁਹਾਡੇ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਦੇ ਹਰ ਪਹਿਲੂ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਦਾ ਹੈ।" },
+      items: {
+        en: ["Constant back or neck pain that limits your movement", "Radiating pain into arms or legs due to nerve compression", "Stiffness after sitting or lying down for extended periods", "Failed physiotherapy providing only temporary relief", "Fear of permanent disability or surgical intervention"],
+        hi: ["लगातार पीठ या गर्दन का दर्द जो आपकी गतिविधि को सीमित करता है", "तंत्रिका संपीड़न के कारण बाहों या पैरों में फैलने वाला दर्द", "लंबे समय तक बैठने या लेटने के बाद अकड़न", "केवल अस्थायी राहत देने वाली विफल फिजियोथेरेपी", "स्थायी विकलांगता या सर्जिकल हस्तक्षेप का डर"],
+        bn: ["ক্রমাগত পিঠ বা ঘাড়ের ব্যথা যা আপনার চলাফেরা সীমিত করে", "স্নায়ু চাপের কারণে হাত বা পায়ে ছড়িয়ে পড়া ব্যথা", "দীর্ঘক্ষণ বসা বা শুয়ে থাকার পরে শক্ত ভাব", "সাময়িক আরাম দেওয়া ব্যর্থ ফিজিওথেরাপি", "স্থায়ী প্রতিবন্ধকতা বা অস্ত্রোপচারের ভয়"],
+        pa: ["ਲਗਾਤਾਰ ਪਿੱਠ ਜਾਂ ਗਰਦਨ ਦਾ ਦਰਦ ਜੋ ਤੁਹਾਡੀ ਹਰਕਤ ਨੂੰ ਸੀਮਿਤ ਕਰਦਾ ਹੈ", "ਨਸਾਂ ਦੇ ਦਬਾਅ ਕਾਰਨ ਬਾਹਾਂ ਜਾਂ ਲੱਤਾਂ ਵਿੱਚ ਫੈਲਦਾ ਦਰਦ", "ਲੰਬੇ ਸਮੇਂ ਤੱਕ ਬੈਠਣ ਜਾਂ ਲੇਟਣ ਤੋਂ ਬਾਅਦ ਜਕੜਨ", "ਸਿਰਫ਼ ਅਸਥਾਈ ਰਾਹਤ ਦੇਣ ਵਾਲੀ ਅਸਫਲ ਫਿਜ਼ੀਓਥੈਰੇਪੀ", "ਸਥਾਈ ਅਪੰਗਤਾ ਜਾਂ ਸਰਜਰੀ ਦਾ ਡਰ"]
+      },
+      truth: { en: "The truth is that disc degeneration is not inevitable aging. The real cause is muscle weakness around the spine. When core and paraspinal muscles lose their strength, the discs bear abnormal load and break down faster. Restore the muscles, and the discs stop degenerating.", hi: "सच यह है कि डिस्क अध:पतन अपरिहार्य उम्र बढ़ने की प्रक्रिया नहीं है। असली कारण रीढ़ के चारों ओर मांसपेशियों की कमजोरी है।", bn: "সত্য হলো ডিস্ক অবক্ষয় অনিবার্য বার্ধক্য নয়। আসল কারণ হলো মেরুদণ্ডের চারপাশের মাংসপেশির দুর্বলতা।", pa: "ਸੱਚ ਇਹ ਹੈ ਕਿ ਡਿਸਕ ਦੀ ਗਿਰਾਵਟ ਅਟੱਲ ਬੁਢਾਪਾ ਨਹੀਂ ਹੈ। ਅਸਲ ਕਾਰਨ ਰੀੜ੍ਹ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਮਾਸਪੇਸ਼ੀਆਂ ਦੀ ਕਮਜ਼ੋਰੀ ਹੈ।" }
     },
   },
 

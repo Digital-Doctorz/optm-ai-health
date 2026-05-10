@@ -72,15 +72,9 @@ const AuthenticatedApp = () => {
           key={path}
           path={`/${path}`}
           element={
-            path === 'dashboard' ? (
-                <LayoutWrapper currentPageName={path}>
-                  <Page />
-                </LayoutWrapper>
-            ) : (
-              <LayoutWrapper currentPageName={path}>
-                <Page />
-              </LayoutWrapper>
-            )
+            <LayoutWrapper currentPageName={path}>
+              <Page />
+            </LayoutWrapper>
           }
         />
       ))}
