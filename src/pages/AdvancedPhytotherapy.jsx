@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Leaf, Shield, Target, Award, CheckCircle, ArrowRight, Sparkles, Heart, Activity, Microscope } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -12,7 +12,7 @@ import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import EnhancedLocalBusinessSchema from '@/components/EnhancedLocalBusinessSchema';
 
 export default function AdvancedPhytotherapyPage() {
-  const [isBookingModalOpen, setIsBookingModalOpen] = React.useState(false);
+  const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   useEffect(() => {
     document.title = "Advanced Phytotherapy | Natural Pain Relief | OPTM Healthcare";

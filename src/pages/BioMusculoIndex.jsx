@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Brain, Target, TrendingUp, Award, CheckCircle, ArrowRight, Activity, Shield, Zap } from 'lucide-react';
 import AppointmentModal from '@/components/AppointmentModal';
@@ -6,7 +6,7 @@ import MedicalAuthorByline from '../components/MedicalAuthorByline';
 import EvidenceBlock from '../components/EvidenceBlock';
 
 export default function BioMusculoIndexPage() {
-  const [isBookingModalOpen, setIsBookingModalOpen] = React.useState(false);
+  const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   useEffect(() => {
     document.title = "Bio-Musculo Index | AI-Powered Muscle Age Testing | OPTM Healthcare";

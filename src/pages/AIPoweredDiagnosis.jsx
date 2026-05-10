@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Brain, Target, TrendingUp, Award, CheckCircle, ArrowRight, Sparkles, Database, GitBranch } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -16,7 +16,7 @@ import VideoObjectSchema from '@/components/VideoObjectSchema';
 
 export default function AIPoweredDiagnosisPage() {
   const { t } = useLanguage();
-  const [isBookingModalOpen, setIsBookingModalOpen] = React.useState(false);
+  const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   useEffect(() => {
     document.title = t('aiDiagnosis.metaTitle');

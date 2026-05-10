@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Award, Users, TrendingUp, Heart, Shield, Activity, Microscope } from 'lucide-react'; // Added Microscope icon
 import { Link } from 'react-router-dom';
@@ -7,7 +7,7 @@ import AppointmentModal from '@/components/AppointmentModal';
 import ConditionPageSEOContent from '../components/ConditionPageSEOContent';
 
 export default function SciaticaPage() {
-  const [isBookingModalOpen, setIsBookingModalOpen] = React.useState(false);
+  const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   useEffect(() => {
     document.title = "Sciatica Treatment Without Surgery | OPTM Healthcare India";
