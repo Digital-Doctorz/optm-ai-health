@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Award, Activity, Shield, Users, TrendingUp } from 'lucide-react';
 import AppointmentModal from '@/components/AppointmentModal';
@@ -6,7 +6,7 @@ import ConditionPageSEOContent from '../components/ConditionPageSEOContent';
 import { useLanguage } from '../components/hooks/useLanguage';
 
 export default function DegenerativeDiscDiseasePage() {
-  const [isBookingModalOpen, setIsBookingModalOpen] = React.useState(false);
+  const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const { t, language } = useLanguage();
 
   useEffect(() => {
