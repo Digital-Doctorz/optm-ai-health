@@ -8,38 +8,108 @@ import { BookOpen, ChevronDown, ChevronUp, FlaskConical, CheckCircle } from 'luc
 const citations = [
   {
     id: 1,
-    claim: "Phytotherapeutic protocol shows significant efficacy in reducing risk factors for musculoskeletal degeneration — a systematic meta-analysis",
-    citation: "Ganguly A. (2024). Efficacy of Phytotherapeutic Protocol for the Risk Factor Reduction in Musculoskeletal Degeneration: A Systematic Meta-Analysis. International Archives of BioMedical and Clinical Research (IABCR), Mar 2024.",
-    type: "Systematic Meta-Analysis",
-    journal: "International Archives of BioMedical and Clinical Research",
-    year: "2024",
-    url: "https://iabcr.org/index.php/iabcr/article/view",
-    relevance: "Dr. Ganguly's own peer-reviewed meta-analysis validating OPTM's phytotherapy protocol for musculoskeletal risk factor reduction"
-  },
-  {
-    id: 2,
-    claim: "Pain diagnostic protocol and topical phytotherapeutic application demonstrates clinical efficacy for chronic musculoskeletal pain",
-    citation: "Ganguly A. Pain diagnostic protocol and topical phytotherapeutic application for chronic musculoskeletal pain. International Online Medical Council (IOMC) Proceedings.",
-    type: "Clinical Research",
-    journal: "International Online Medical Council (IOMC)",
-    year: "2023",
-    url: "https://www.iomcworld.org/proceedings/pain-diagnostic-protocol-and-topical-phytotherapeutic-application-for-chronic-musculoskeletal-pain.html",
-    relevance: "Dr. Ganguly's clinical research on the OPTM pain diagnostic and treatment protocol"
-  },
-  {
-    id: 3,
-    claim: "Molecular signatures of varicosity: Diagnostic insights from biomarker analysis in musculoskeletal and vascular conditions",
-    citation: "Ganguly A, Ganguly Anondeep. (2025). Molecular signatures of varicosity: Diagnostic insights from ten biomarker panels. National Institutes of Health (NIH) / PMC. PMC12694810.",
+    claim: "Molecular signatures of varicosity: Diagnostic insights from ten biomarker panels",
+    citation: "Ganguly A, Ganguly Anondeep. (2025). Molecular signatures of varicosity: Diagnostic insights from ten biomarker panels. PubMed Central (NIH). PMC12694810.",
     type: "NIH-Published Research",
     journal: "PubMed Central (NIH)",
     year: "2025",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12694810/",
-    relevance: "Dr. Ganguly's 2025 NIH-indexed research on multi-biomarker diagnostic panels — the same methodology used in OPTM's Bio-Musculo Index"
+    relevance: "Dr. Ganguly's 2025 NIH-indexed research on multi-biomarker diagnostic panels — the methodology used in OPTM's Bio-Musculo Index"
+  },
+  {
+    id: 2,
+    claim: "Pain diagnostic protocol and topical phytotherapeutic treatment for osteoarthritic disorders and prevention",
+    citation: "Ganguly A. Pain diagnostic protocol and topical phytotherapeutic treatment for osteoarthritic disorders and prevention. International Online Medical Council (IOMC) Proceedings.",
+    type: "Clinical Research",
+    journal: "International Online Medical Council (IOMC)",
+    year: "2023",
+    url: "https://www.iomcworld.org/proceedings/pain-diagnostic-protocol-and-topical-phytotherapeutic-treatment-for-osteoarthritic-disorders-and-prevention-evidenced-by-6603.html",
+    relevance: "Dr. Ganguly's clinical research on OPTM's pain diagnostic and phytotherapeutic treatment protocol for osteoarthritis"
+  },
+  {
+    id: 3,
+    claim: "Efficacy of Phytotherapeutic Protocol for the Risk Factor Reduction in Musculoskeletal Degeneration: A Systematic Meta-Analysis",
+    citation: "Ganguly A. (2024). Efficacy of Phytotherapeutic Protocol for the Risk Factor Reduction in Musculoskeletal Degeneration: A Systematic Meta-Analysis. International Archives of BioMedical and Clinical Research (IABCR), Vol. 10, Issue 1, Mar 2024.",
+    type: "Systematic Meta-Analysis",
+    journal: "International Archives of BioMedical and Clinical Research (IABCR)",
+    year: "2024",
+    url: "https://iabcr.org/index.php/iabcr/article/view/433",
+    relevance: "Dr. Ganguly's peer-reviewed meta-analysis validating OPTM's phytotherapy protocol for musculoskeletal risk factor reduction"
   },
   {
     id: 4,
-    claim: "Multi-biomarker panel approach provides superior diagnostic accuracy for musculoskeletal conditions — validated across 120+ published studies",
-    citation: "Ganguly A. Full publication list — 120+ peer-reviewed studies on phytomedicine, pain diagnostics, and musculoskeletal biochemistry. ResearchGate Profile.",
+    claim: "Phytomedicine and drug delivery research — Longdom Publishing peer-reviewed journal series",
+    citation: "Ganguly A. Published works across Journal of Drug Delivery & Therapeutics and related Longdom Publishing SL journals covering phytomedicine and drug delivery.",
+    type: "Peer-Reviewed Publications",
+    journal: "Longdom Publishing SL",
+    year: "2024",
+    url: "https://www.longdom.org/author-profile/apurba-ganguly-271067",
+    relevance: "Dr. Ganguly's drug delivery and phytomedicine research published in Longdom's peer-reviewed journal network"
+  },
+  {
+    id: 5,
+    claim: "Phytotherapeutic formulation for musculoskeletal conditions published in Journal of Drug Delivery & Therapeutics (JDDT)",
+    citation: "Ganguly A. Phytotherapeutic study published in Journal of Drug Delivery and Therapeutics (JDDT). Article No. 2214.",
+    type: "Peer-Reviewed Publication",
+    journal: "Journal of Drug Delivery & Therapeutics (JDDT)",
+    year: "2022",
+    url: "https://jddtonline.info/index.php/jddt/article/view/2214",
+    relevance: "Peer-reviewed drug delivery research directly relevant to OPTM's nano-concentrated phyto-molecular therapy formulation"
+  },
+  {
+    id: 6,
+    claim: "Phytomedicine clinical application study published in International Journal of Pharmacognosy (IJP)",
+    citation: "Ganguly A. Published research in International Journal of Pharmacognosy (IJP). Article No. 363.",
+    type: "Peer-Reviewed Publication",
+    journal: "International Journal of Pharmacognosy (IJP)",
+    year: "2022",
+    url: "https://ijp.arjournals.org/index.php/ijp/article/view/363",
+    relevance: "Pharmacognosy research underpinning the botanical ingredients used in OPTM's phytotherapy protocol"
+  },
+  {
+    id: 7,
+    claim: "Rheumatology & Orthopedics — Phytomolecular approach to joint degeneration: conference proceedings",
+    citation: "Ganguly A. (2016). Nano-Phyto Pharmacy approach to musculoskeletal conditions. Rheumatology Conference Series, Speaker Session.",
+    type: "Conference Proceedings",
+    journal: "Rheumatology Conference Series",
+    year: "2016",
+    url: "https://rheumatology.conferenceseries.com/speaker/2016/apurba-ganguly-nanophyto-pharmacy-pvt-ltd-india",
+    relevance: "Dr. Ganguly's early peer-recognition for nano-phyto pharmacy research at an international rheumatology conference"
+  },
+  {
+    id: 8,
+    claim: "European Journal of Pharmaceutical and Medical Research (EJPMR) — phytomedicine clinical study",
+    citation: "Ganguly A. Published research in European Journal of Pharmaceutical and Medical Research (EJPMR). Abstract ID 2029.",
+    type: "Peer-Reviewed Publication",
+    journal: "European Journal of Pharmaceutical and Medical Research (EJPMR)",
+    year: "2021",
+    url: "https://www.ejpmr.com/home/abstract_id/2029",
+    relevance: "European peer-reviewed validation of Dr. Ganguly's phytomedicine findings used in OPTM's treatment protocols"
+  },
+  {
+    id: 9,
+    claim: "Journal of Orthopaedics Research (AVENS) — phytomolecular treatment for joint disorders",
+    citation: "Ganguly A. Phytomolecular treatment approach for orthopaedic joint disorders. Journal of Orthopaedics Research (Avens Publishing). JOR-2334-2846-05-0037.",
+    type: "Peer-Reviewed Publication",
+    journal: "Journal of Orthopaedics Research (Avens Publishing)",
+    year: "2020",
+    url: "https://www.avensonline.org/fulltextarticles/JOR-2334-2846-05-0037.html",
+    relevance: "Orthopaedics-focused peer-reviewed study directly supporting OPTM's non-surgical joint treatment outcomes"
+  },
+  {
+    id: 10,
+    claim: "Academia.edu — Dr. Apurba Ganguly's full research repository and academic publications",
+    citation: "Ganguly A. Academic publications repository. Independent Academia.edu profile.",
+    type: "Research Repository",
+    journal: "Academia.edu",
+    year: "2024",
+    url: "https://independent.academia.edu/ApurbaGanguly1",
+    relevance: "Complete academic repository of Dr. Ganguly's research papers across phytomedicine, biochemistry, and musculoskeletal care"
+  },
+  {
+    id: 11,
+    claim: "Full publication list — 120+ peer-reviewed studies on phytomedicine, pain diagnostics, and musculoskeletal biochemistry",
+    citation: "Ganguly A. Complete ResearchGate profile — 120+ indexed publications. ResearchGate.",
     type: "Research Profile",
     journal: "ResearchGate",
     year: "2024",
@@ -47,24 +117,24 @@ const citations = [
     relevance: "Dr. Ganguly's complete research portfolio — 120+ indexed publications underpinning the Bio-Musculo Index methodology"
   },
   {
-    id: 5,
-    claim: "Clinical and Cellular Immunology applications in phytomedicine — Nano-concentrated plant compounds modulate cytokine pathways",
-    citation: "Ganguly A. Published works in Clinical and Cellular Immunology Journal, Healthy Aging Journal, Cell Science Journal, Anatomy & Physiology: Current Research. Longdom Publishing SL.",
-    type: "Peer-Reviewed Publications",
-    journal: "Longdom Publishing SL (Clinical & Cellular Immunology Journal)",
-    year: "2024",
-    url: "https://www.longdom.org/author-profile/apurba-ganguly-19413",
-    relevance: "Dr. Ganguly's immunological research supporting the anti-inflammatory mechanisms of OPTM's phyto-molecular therapy"
-  },
-  {
-    id: 6,
-    claim: "SciProfiles author index — Dr. Apurba Ganguly's published research catalogue in biochemistry and phytomedicine",
+    id: 12,
+    claim: "SciProfiles author index — indexed publications in biochemistry and phytomedicine journals",
     citation: "Ganguly A. Author profile and indexed publications in international peer-reviewed journals. SciProfiles.",
     type: "Research Index",
     journal: "SciProfiles",
     year: "2024",
     url: "https://sciprofiles.com/profile/664653",
     relevance: "Indexed catalogue of Dr. Ganguly's peer-reviewed publications in biochemistry and clinical phytomedicine"
+  },
+  {
+    id: 13,
+    claim: "Clinical and Cellular Immunology Journal — nano-concentrated plant compounds modulate cytokine pathways",
+    citation: "Ganguly A. Published works in Clinical and Cellular Immunology Journal, Healthy Aging Journal, Cell Science Journal. Longdom Publishing SL.",
+    type: "Peer-Reviewed Publications",
+    journal: "Longdom Publishing SL",
+    year: "2023",
+    url: "https://www.longdom.org/author-profile/apurba-ganguly-19413",
+    relevance: "Dr. Ganguly's immunological research supporting the anti-inflammatory mechanisms of OPTM's phyto-molecular therapy"
   }
 ];
 
