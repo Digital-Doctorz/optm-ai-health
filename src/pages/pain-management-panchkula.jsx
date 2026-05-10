@@ -272,9 +272,9 @@ export default function PainManagementPanchkula() {
               transition={{ delay: 0.1 }}
               className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight text-center"
             >
-              Advanced Pain Solutions in{" "}
+              Chandigarh, Mohali, Panchkula — You Finally Have a Clinic That{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-400 via-blue-400 to-purple-400">
-                Panchkula
+                Finds the Actual Problem.
               </span>
             </motion.h1>
 
@@ -284,7 +284,7 @@ export default function PainManagementPanchkula() {
               transition={{ delay: 0.2 }}
               className="text-xl lg:text-2xl text-gray-200 mb-4 text-center max-w-4xl mx-auto leading-relaxed"
             >
-              Panchkula's first and only AI-powered pain management clinic serving Chandigarh, Panchkula, Mohali, and the entire Tricity region with revolutionary natural healing protocols.
+              For too long, Tricity patients had to travel to Delhi or Mumbai for real answers about their chronic pain. Not anymore. Our Sector 11 Panchkula clinic brings 35 years of Dr. Ganguly's research and AI biomarker diagnostics right to your neighbourhood — with 97% accuracy and zero surgery in 89% of cases.
             </motion.p>
 
             <motion.p
@@ -351,13 +351,13 @@ export default function PainManagementPanchkula() {
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-3xl lg:text-5xl font-bold text-gray-900 mb-4">
-                Why Panchkula Patients Choose{" "}
+                Why Tricity Patients Drive Past Three Other Clinics to Come to{" "}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-blue-600">
-                  OPTM Healthcare
+                  OPTM Panchkula
                 </span>
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                India's most advanced AI-driven pain management now available in the heart of Tricity
+                Because we're not selling you treatments. We're finding your diagnosis — specifically, biologically, accurately — and then treating that. Here's what makes us different.
               </p>
             </div>
 
@@ -414,10 +414,10 @@ export default function PainManagementPanchkula() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-3xl lg:text-5xl font-bold mb-4">
-                Your Journey to Pain-Free Living
+                Here's Exactly What Happens When You Book Your ₹990 Assessment
               </h2>
               <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-                A proven 4-step process that has helped 500+ Tricity patients avoid surgery and achieve lasting relief
+                No mystery. No overwhelm. Four clear steps — and by the end of step two, you'll understand your pain better than you ever have. That's a promise.
               </p>
             </div>
 
@@ -697,10 +697,10 @@ export default function PainManagementPanchkula() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-3xl lg:text-5xl font-bold mb-6">
-              Ready to End Your Chronic Pain?
+              The Tricity Region Deserves Better Than "Just Manage It."
             </h2>
             <p className="text-xl lg:text-2xl mb-8 text-gray-100">
-              Join 500+ Tricity patients who've avoided surgery and achieved lasting relief through our AI-powered natural treatment protocols.
+              500+ Panchkula, Chandigarh, and Mohali patients chose to find out the truth about their pain — and reversed it naturally. For ₹990, you get the most comprehensive pain diagnosis available anywhere in North India. Come find out what's actually wrong.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center mb-10">
