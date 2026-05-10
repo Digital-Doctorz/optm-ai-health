@@ -108,173 +108,134 @@ const LayoutContent = ({ children, currentPageName }) => {
       </React.Suspense>
 
       {/* Navigation */}
-      <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-md border-b border-gray-100 z-[60] transition-all duration-300 shadow-sm gpu-accelerated" role="navigation" aria-label={t('header.mainNavigation')}>
+      <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-md border-b border-gray-100 z-[60] shadow-sm" role="navigation" aria-label={t('header.mainNavigation')}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-16 md:h-18 lg:h-20">
+          <div className="flex items-center justify-between h-16">
+
             {/* Logo */}
-            <div className="flex items-center flex-shrink-0 w-auto md:w-36 lg:w-56 xl:w-64">
-              <Link to="/" className="flex-shrink-0" aria-label={t('header.homeLinkAltText')}>
-                <div className="flex items-center space-x-2 sm:space-x-3">
+            <div className="flex items-center flex-shrink-0">
+              <Link to="/" aria-label={t('header.homeLinkAltText')}>
+                <div className="flex items-center gap-2">
                   <img
                     src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png"
                     alt={t('header.logoAltText')}
-                    className="h-8 sm:h-10 w-auto flex-shrink-0"
-                    width="120"
-                    height="40"
-                    loading="eager"
-                    decoding="async"
+                    className="h-9 w-auto flex-shrink-0"
+                    width="120" height="40"
+                    loading="eager" decoding="async"
                     onError={(e) => { e.target.style.display = 'none'; }}
                   />
-                  <div className="min-w-0 hidden md:block">
-                    <span className="font-bold text-sm lg:text-lg xl:text-xl text-gray-900 leading-tight block truncate">OPTM Health Care</span>
-                    <div className="text-xs text-green-700 font-medium leading-tight hidden lg:block">{t('footer.tagline')}</div>
+                  <div className="hidden lg:block">
+                    <span className="font-bold text-base text-gray-900 leading-tight block">OPTM Health Care</span>
+                    <div className="text-xs text-green-700 font-medium leading-tight">{t('footer.tagline')}</div>
                   </div>
                 </div>
               </Link>
             </div>
 
-            {/* Desktop Navigation */}
-            <div className="hidden md:flex flex-1 items-center justify-center h-full min-w-0">
-              <div className="flex items-center gap-0 lg:gap-0.5 h-full">
+            {/* Desktop Navigation — shown from lg upward */}
+            <div className="hidden lg:flex items-center gap-0.5 h-16 flex-1 justify-center min-w-0 overflow-hidden">
 
-                {/* Conditions Dropdown */}
-                <div 
-                  className="relative h-full flex items-center" 
-                  onMouseEnter={() => handleOpenMenu('conditions')}
-                  onMouseLeave={handleCloseMenu}
-                >
-                  <button
-                    onClick={() => setActiveMenu(activeMenu === 'conditions' ? null : 'conditions')}
-                    className="flex items-center gap-0.5 text-gray-700 hover:text-green-700 px-2 lg:px-3 py-2 text-xs lg:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50"
-                    aria-expanded={activeMenu === 'conditions'}>
-                    {t('nav.conditions')} <ChevronDown className={`w-3.5 h-3.5 transition-transform ${activeMenu === 'conditions' ? 'rotate-180' : ''}`} />
-                  </button>
-                  {activeMenu === 'conditions' && (
-                    <>
-                      {/* Invisible bridge to prevent mouse-out flicker */}
-                      <div className="absolute top-full left-0 w-full h-2 z-50"></div>
-                      <div className="absolute top-[calc(100%-4px)] left-0 w-56 bg-white rounded-xl shadow-xl ring-1 ring-black/5 z-50 overflow-hidden">
-                        <div className="p-1 bg-white rounded-xl shadow-lg border border-gray-100">
-                          {conditions.map((condition) =>
-                            <Link key={condition.href} to={condition.href} onClick={() => setActiveMenu(null)} className="block px-3 py-2.5 text-sm text-gray-700 hover:bg-green-50 hover:text-green-700 rounded-lg transition-colors" role="menuitem">{condition.name}</Link>
-                          )}
-                        </div>
+              {/* Conditions Dropdown */}
+              <div className="relative h-full flex items-center" onMouseEnter={() => handleOpenMenu('conditions')} onMouseLeave={handleCloseMenu}>
+                <button
+                  onClick={() => setActiveMenu(activeMenu === 'conditions' ? null : 'conditions')}
+                  className="flex items-center gap-0.5 text-gray-700 hover:text-green-700 px-2.5 py-2 text-xs xl:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50"
+                  aria-expanded={activeMenu === 'conditions'}>
+                  {t('nav.conditions')} <ChevronDown className={`w-3 h-3 transition-transform ${activeMenu === 'conditions' ? 'rotate-180' : ''}`} />
+                </button>
+                {activeMenu === 'conditions' && (
+                  <>
+                    <div className="absolute top-full left-0 w-full h-2 z-50" />
+                    <div className="absolute top-full left-0 w-56 bg-white rounded-xl shadow-xl ring-1 ring-black/5 z-50">
+                      <div className="p-1">
+                        {conditions.map((c) => <Link key={c.href} to={c.href} onClick={() => setActiveMenu(null)} className="block px-3 py-2.5 text-sm text-gray-700 hover:bg-green-50 hover:text-green-700 rounded-lg transition-colors" role="menuitem">{c.name}</Link>)}
                       </div>
-                    </>
-                  )}
-                </div>
-
-                {/* Our Science Dropdown */}
-                <div 
-                  className="relative h-full flex items-center"
-                  onMouseEnter={() => handleOpenMenu('science')}
-                  onMouseLeave={handleCloseMenu}
-                >
-                  <button
-                    onClick={() => setActiveMenu(activeMenu === 'science' ? null : 'science')}
-                    className="flex items-center gap-0.5 text-gray-700 hover:text-green-700 px-2 lg:px-3 py-2 text-xs lg:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50"
-                    aria-expanded={activeMenu === 'science'}>
-                    {t('nav.ourScience')} <ChevronDown className={`w-3.5 h-3.5 transition-transform ${activeMenu === 'science' ? 'rotate-180' : ''}`} />
-                  </button>
-                  {activeMenu === 'science' && (
-                    <>
-                      {/* Invisible bridge */}
-                      <div className="absolute top-full left-0 w-full h-2 z-50"></div>
-                      <div className="absolute top-[calc(100%-4px)] left-0 w-52 bg-white rounded-xl shadow-xl ring-1 ring-black/5 z-50 overflow-hidden">
-                        <div className="p-1 bg-white rounded-xl shadow-lg border border-gray-100">
-                          {sciencePages.map((page) =>
-                            <Link key={page.href} to={page.href} onClick={() => setActiveMenu(null)} className="block px-3 py-2.5 text-sm text-gray-700 hover:bg-green-50 hover:text-green-700 rounded-lg transition-colors" role="menuitem">{page.name}</Link>
-                          )}
-                        </div>
-                      </div>
-                    </>
-                  )}
-                </div>
-
-                <Link to="/OurProcess" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-2 lg:px-3 py-2 text-xs lg:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">
-                  {t('nav.process')}
-                </Link>
-
-                <Link to="/PatientStories" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-2 lg:px-3 py-2 text-xs lg:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">
-                  {t('nav.successStories')}
-                </Link>
-
-                <Link to="/AboutUs" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-2 lg:px-3 py-2 text-xs lg:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">
-                  {t('nav.aboutUs')}
-                </Link>
-
-                <Link to="/blog" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-2 lg:px-3 py-2 text-xs lg:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">
-                  {t('nav.blog')}
-                </Link>
-
-                <div className="h-full flex items-center">
-                  <button
-                    onClick={handleBookAppointmentClick}
-                    className="ml-1 bg-gradient-to-r from-green-700 to-green-800 text-white px-3 lg:px-4 py-2 rounded-full text-xs lg:text-sm font-semibold hover:from-green-800 hover:to-green-900 transition-all whitespace-nowrap shadow-md">
-                    {t('nav.bookOffer')}
-                  </button>
-                </div>
-
-                {/* Our Clinics Dropdown — at the END */}
-                <div 
-                  className="relative h-full flex items-center ml-0.5"
-                  onMouseEnter={() => handleOpenMenu('locations')}
-                  onMouseLeave={handleCloseMenu}
-                >
-                  <button
-                    onClick={() => setActiveMenu(activeMenu === 'locations' ? null : 'locations')}
-                    className="flex items-center gap-1 bg-green-600 hover:bg-green-700 text-white px-3 lg:px-4 py-2 rounded-full text-xs lg:text-sm font-semibold transition-colors whitespace-nowrap shadow-sm"
-                    aria-expanded={activeMenu === 'locations'}>
-                    {t('nav.ourClinics')} <ChevronDown className={`w-3 h-3 lg:w-3.5 lg:h-3.5 transition-transform ${activeMenu === 'locations' ? 'rotate-180' : ''}`} />
-                  </button>
-                  {activeMenu === 'locations' && (
-                    <>
-                      {/* Invisible bridge */}
-                      <div className="absolute top-full left-0 w-full h-2 z-50"></div>
-                      <div className="absolute top-[calc(100%-4px)] right-0 w-52 bg-white rounded-xl shadow-xl ring-1 ring-black/5 z-50 overflow-hidden">
-                        <div className="p-1 bg-white rounded-xl shadow-lg border border-gray-100">
-                          {locations.map((loc) =>
-                            <Link
-                              key={loc.href}
-                              to={loc.href}
-                              onClick={() => setActiveMenu(null)}
-                              className="flex items-center gap-2 px-3 py-2.5 text-sm text-gray-700 hover:bg-green-50 hover:text-green-700 rounded-lg transition-colors font-medium"
-                              role="menuitem">
-                              <span className="w-2 h-2 rounded-full bg-green-500 flex-shrink-0"></span>
-                              {loc.name}
-                            </Link>
-                          )}
-                        </div>
-                      </div>
-                    </>
-                  )}
-                </div>
-
+                    </div>
+                  </>
+                )}
               </div>
+
+              {/* Our Science Dropdown */}
+              <div className="relative h-full flex items-center" onMouseEnter={() => handleOpenMenu('science')} onMouseLeave={handleCloseMenu}>
+                <button
+                  onClick={() => setActiveMenu(activeMenu === 'science' ? null : 'science')}
+                  className="flex items-center gap-0.5 text-gray-700 hover:text-green-700 px-2.5 py-2 text-xs xl:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50"
+                  aria-expanded={activeMenu === 'science'}>
+                  {t('nav.ourScience')} <ChevronDown className={`w-3 h-3 transition-transform ${activeMenu === 'science' ? 'rotate-180' : ''}`} />
+                </button>
+                {activeMenu === 'science' && (
+                  <>
+                    <div className="absolute top-full left-0 w-full h-2 z-50" />
+                    <div className="absolute top-full left-0 w-52 bg-white rounded-xl shadow-xl ring-1 ring-black/5 z-50">
+                      <div className="p-1">
+                        {sciencePages.map((p) => <Link key={p.href} to={p.href} onClick={() => setActiveMenu(null)} className="block px-3 py-2.5 text-sm text-gray-700 hover:bg-green-50 hover:text-green-700 rounded-lg transition-colors" role="menuitem">{p.name}</Link>)}
+                      </div>
+                    </div>
+                  </>
+                )}
+              </div>
+
+              <Link to="/OurProcess" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-2.5 py-2 text-xs xl:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">{t('nav.process')}</Link>
+              <Link to="/PatientStories" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-2.5 py-2 text-xs xl:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">{t('nav.successStories')}</Link>
+              <Link to="/AboutUs" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-2.5 py-2 text-xs xl:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">{t('nav.aboutUs')}</Link>
+              <Link to="/blog" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-2.5 py-2 text-xs xl:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">{t('nav.blog')}</Link>
+
             </div>
 
-            {/* Phone & Language - desktop only, compact */}
-            <div className="hidden xl:flex items-center gap-2 flex-shrink-0">
-              <React.Suspense fallback={<div className="w-8 h-8 bg-gray-200 rounded animate-pulse"></div>}>
+            {/* Right side — actions always visible on desktop */}
+            <div className="hidden lg:flex items-center gap-2 flex-shrink-0">
+
+              {/* Language Selector — always visible on desktop */}
+              <React.Suspense fallback={<div className="w-16 h-7 bg-gray-100 rounded animate-pulse" />}>
                 <LanguageSelector />
               </React.Suspense>
-              
-              <a
-                href="tel:+919555955595"
-                className="flex items-center gap-1.5 text-xs font-semibold text-green-700 hover:text-green-800 bg-green-50 hover:bg-green-100 px-3 py-2 rounded-lg transition-colors whitespace-nowrap"
-              >
+
+              {/* Book CTA */}
+              <button
+                onClick={handleBookAppointmentClick}
+                className="bg-gradient-to-r from-green-700 to-green-800 text-white px-3 xl:px-4 py-2 rounded-full text-xs xl:text-sm font-semibold hover:from-green-800 hover:to-green-900 transition-all whitespace-nowrap shadow-md">
+                {t('nav.bookOffer')}
+              </button>
+
+              {/* Our Clinics Dropdown */}
+              <div className="relative h-full flex items-center" onMouseEnter={() => handleOpenMenu('locations')} onMouseLeave={handleCloseMenu}>
+                <button
+                  onClick={() => setActiveMenu(activeMenu === 'locations' ? null : 'locations')}
+                  className="flex items-center gap-1 bg-green-600 hover:bg-green-700 text-white px-3 xl:px-4 py-2 rounded-full text-xs xl:text-sm font-semibold transition-colors whitespace-nowrap shadow-sm"
+                  aria-expanded={activeMenu === 'locations'}>
+                  {t('nav.ourClinics')} <ChevronDown className={`w-3 h-3 transition-transform ${activeMenu === 'locations' ? 'rotate-180' : ''}`} />
+                </button>
+                {activeMenu === 'locations' && (
+                  <>
+                    <div className="absolute top-full left-0 w-full h-2 z-50" />
+                    <div className="absolute top-full right-0 w-52 bg-white rounded-xl shadow-xl ring-1 ring-black/5 z-50">
+                      <div className="p-1">
+                        {locations.map((loc) => (
+                          <Link key={loc.href} to={loc.href} onClick={() => setActiveMenu(null)}
+                            className="flex items-center gap-2 px-3 py-2.5 text-sm text-gray-700 hover:bg-green-50 hover:text-green-700 rounded-lg transition-colors font-medium" role="menuitem">
+                            <span className="w-2 h-2 rounded-full bg-green-500 flex-shrink-0" />
+                            {loc.name}
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                  </>
+                )}
+              </div>
+
+              {/* Phone — xl+ only */}
+              <a href="tel:+919555955595"
+                className="hidden xl:flex items-center gap-1.5 text-xs font-semibold text-green-700 hover:text-green-800 bg-green-50 hover:bg-green-100 px-3 py-2 rounded-lg transition-colors whitespace-nowrap">
                 <Phone className="w-3.5 h-3.5 flex-shrink-0" />
                 +91-95559-55595
               </a>
             </div>
 
-            {/* Mobile Menu Button */}
-            <div className="lg:hidden flex items-center gap-2">
-              <div className="mr-2">
-                <React.Suspense fallback={null}>
-                  <LanguageSelector />
-                </React.Suspense>
-              </div>
+            {/* Mobile / Tablet controls (< lg) */}
+            <div className="flex lg:hidden items-center gap-2">
+              <React.Suspense fallback={null}>
+                <LanguageSelector />
+              </React.Suspense>
               <button
                 onClick={handleBookAppointmentClick}
                 className="bg-green-600 text-white text-xs font-semibold px-3 py-1.5 rounded-full whitespace-nowrap">
@@ -288,6 +249,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                 {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
               </button>
             </div>
+
           </div>
 
           {/* Mobile Menu */}
@@ -298,7 +260,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                 animate={{ opacity: 1, height: "auto" }}
                 exit={{ opacity: 0, height: 0 }}
                 transition={{ duration: 0.2 }}
-                className="lg:hidden fixed top-20 left-0 right-0 bg-white shadow-lg border-t z-40 gpu-accelerated max-h-[calc(100vh-5rem)] overflow-y-auto"
+                className="lg:hidden fixed top-16 left-0 right-0 bg-white shadow-lg border-t z-40 max-h-[calc(100vh-4rem)] overflow-y-auto"
               >
                 <div className="px-4 pt-4 pb-8 space-y-1 lg:hidden" role="menu">
 
@@ -374,7 +336,7 @@ const LayoutContent = ({ children, currentPageName }) => {
       </div>
 
       {/* Main Content */}
-      <main className="pt-20 lg:pt-24" role="main">
+      <main className="pt-16" role="main">
         {children}
       </main>
 
