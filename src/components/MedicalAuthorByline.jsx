@@ -1,5 +1,7 @@
 import React from 'react';
-import { User, ShieldCheck, Calendar, RefreshCw } from 'lucide-react';
+import { ShieldCheck, Calendar, RefreshCw } from 'lucide-react';
+
+const DR_GANGULY_IMAGE = "https://media.base44.com/images/public/6894ab36c7e29d8ce11389cf/32a54df26_image.png";
 
 const isValidDate = (d) => d && !isNaN(new Date(d).getTime());
 const formatDate = (d) => {
@@ -38,8 +40,7 @@ export default function MedicalAuthorByline({
       <div className="flex items-start justify-between mb-4 flex-wrap gap-4">
         <div className="flex-1 min-w-[250px]">
           <div className="flex items-center mb-2">
-            <User className="w-5 h-5 text-blue-600 mr-2" />
-            <span className="text-sm text-gray-600 font-medium">Written by:</span>
+            <span className="text-sm text-gray-600 font-medium">✍️ Written by:</span>
           </div>
           <p className="text-gray-900 font-semibold ml-7">{author}</p>
         </div>
@@ -52,9 +53,16 @@ export default function MedicalAuthorByline({
       {/* Medical Reviewer Credentials */}
       <div className="bg-white rounded-lg p-4 border border-blue-100 mb-4">
         <div className="flex items-start">
-          <ShieldCheck className="w-5 h-5 text-green-600 mr-3 mt-0.5 flex-shrink-0" />
+          <img
+            src={DR_GANGULY_IMAGE}
+            alt="Dr. Apurba Ganguly"
+            className="w-12 h-12 rounded-full object-cover object-top mr-3 flex-shrink-0 border-2 border-green-200"
+          />
           <div>
-            <p className="text-sm text-gray-600 font-medium mb-1">Medically Reviewed by:</p>
+            <div className="flex items-center gap-1 mb-0.5">
+              <ShieldCheck className="w-4 h-4 text-green-600" />
+              <p className="text-sm text-gray-600 font-medium">Medically Reviewed by:</p>
+            </div>
             <p className="text-gray-900 font-semibold">{reviewedBy}</p>
             <p className="text-xs text-gray-500 mt-1">
               EMA Rose of Paracelsus Award Recipient | 120+ Published Studies | 45+ Years Research

@@ -60,6 +60,7 @@ export default function PhysicianSchema({
         "name": spec
       })),
       "award": awards,
+      "image": "https://media.base44.com/images/public/6894ab36c7e29d8ce11389cf/32a54df26_image.png",
       "description": `${credentials} with ${yearsExperience}+ years of research in biochemistry and phytomedicine. ${publications}+ peer-reviewed publications focused on natural pain management and muscle degeneration reversal.`,
       "knowsAbout": [
         "AI Biomarker Diagnostics",
