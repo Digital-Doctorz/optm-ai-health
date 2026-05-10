@@ -70,15 +70,14 @@ export default function ScientificRevolutionSection() {
           </motion.div>
 
           <h2 className="text-3xl sm:text-4xl lg:text-5xl 2xl:text-6xl font-bold text-gray-900 mb-6">
-            {t('scientificRevolution.titlePart1')}{" "}
+            The Science Sounds Complex.{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">
-              {t('scientificRevolution.titlePart2')}
+              The Results Are Simple: You Stop Hurting.
             </span>
           </h2>
-          <p 
-            className="text-lg sm:text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed"
-            dangerouslySetInnerHTML={{ __html: t('scientificRevolution.description') }}
-          />
+          <p className="text-lg sm:text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
+            Here's the thing about science — it doesn't need to be complicated to be powerful. Over <strong>35+ years of research</strong> into muscle biology, Dr. Apurba Ganguly's team cracked a code that mainstream medicine was too busy to look for: <em>chronic pain almost always starts in your muscles, not your joints.</em> Their breakthrough <strong>OPTM Protocol</strong> — recognised by the <strong>Ministry of AYUSH</strong> and published in <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer" className="text-green-700 underline hover:text-green-800">NIH-indexed international journals</a> — uses plant-derived molecules to literally rebuild what your body has been losing. No scalpels. No steroids. Just biology doing what it was always meant to do.
+          </p>
         </motion.div>
 
         {/* Research Highlights Grid */}
@@ -129,10 +128,10 @@ export default function ScientificRevolutionSection() {
             
             <div className="relative z-10">
               <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-4">
-                {t('scientificRevolution.ctaTitle')}
+                Skeptical? Good. We'd Rather Prove It Than Pitch It.
               </h3>
               <p className="text-blue-100 mb-8 text-lg max-w-3xl mx-auto">
-                {t('scientificRevolution.ctaDesc')}
+                We don't ask you to believe us. We ask you to come in for ₹990, let our AI run 40+ biomarker tests on your blood, and see with your own eyes what's actually driving your pain. Then we'll talk. Most patients walk out of that first session understanding their body better than they have in years — and finally feeling hope.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">

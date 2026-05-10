@@ -7,17 +7,17 @@ export default function ProblemSection() {
     {
       icon: Pill,
       title: "Painkillers & NSAIDs",
-      description: "Temporary symptom masking without addressing root causes"
+      description: "You take them, the pain dulls for a few hours, then it's back — often worse. Meanwhile, your gut lining is paying the price. NSAIDs don't fix anything. They're a mute button on a smoke alarm."
     },
     {
       icon: Syringe,
-      title: "Repeated Injections",
-      description: "Short-term relief leading to dependency and side effects"
+      title: "Cortisone Injections",
+      description: "The first shot feels like a miracle. The second, less so. By the third, you're back to square one — except now the cartilage has thinned further because corticosteroids accelerate tissue breakdown over time."
     },
     {
       icon: Hospital,
-      title: "Total Knee Replacement",
-      description: "Risky surgery with 30-40% failure rate requiring expensive revision"
+      title: "Total Knee / Spine Surgery",
+      description: "Surgeons won't tell you this: up to 30-40% of knee replacements result in persistent pain or require costly revision surgery within 10 years. And none of them address why the joint failed in the first place."
     }
   ];
 
@@ -60,28 +60,28 @@ export default function ProblemSection() {
         >
           <div className="inline-flex items-center px-6 py-3 bg-red-100 rounded-full text-red-800 text-sm font-bold mb-6">
             <AlertTriangle className="w-5 h-5 mr-2" />
-            The Hidden Problem
+            Here's What Nobody Is Telling You
           </div>
 
           <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-gray-900 mb-4 sm:mb-6 px-4">
-            Stuck in the Cycle of{" "}
+            The System Is Designed to Keep You{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-orange-600">
-              Short-Term Fixes?
+              Coming Back — Not Getting Better.
             </span>
           </h2>
 
           <div className="max-w-4xl mx-auto px-4">
             <p className="text-base sm:text-lg lg:text-xl text-gray-700 leading-relaxed mb-6">
-              Conventional pain treatment, often recommended by generalized knee pain clinics, relies on injections, painkillers (NSAIDs), or surgery (Total Knee Replacement). This approach frequently fails because it <strong>only treats the symptom, not the root cause</strong>.
+              Look, we're not here to bash doctors. Most are brilliant, hardworking people doing their best within a broken system. But here's the brutal truth: conventional medicine treats chronic pain like a plumbing problem — when the pipe leaks, they tape it. They don't ask <em>why</em> it's leaking. Painkillers. Injections. Surgery. Repeat. That's not a treatment plan. That's a subscription model for misery.
             </p>
 
             <div className="bg-red-50 border-l-4 border-red-500 p-4 sm:p-6 rounded-lg mb-6 sm:mb-8">
               <div className="flex items-start">
                 <XCircle className="w-6 h-6 sm:w-8 sm:h-8 text-red-500 mr-3 sm:mr-4 flex-shrink-0 mt-1" />
                 <div className="text-left">
-                  <h3 className="text-lg sm:text-xl font-bold text-red-900 mb-2">The Alarming Statistics</h3>
+                  <h3 className="text-lg sm:text-xl font-bold text-red-900 mb-2">The Number That Should Shock You</h3>
                   <p className="text-red-800 text-sm sm:text-base lg:text-lg leading-relaxed">
-                    <strong>60-70% of chronic pain patients in India</strong> experience fragmentation and poor outcomes with conventional treatments. You're told surgery is the only option, even though Total Knee Replacement (TKR) carries significant risks of failure and requires expensive revision surgery.
+                    <a href="https://pubmed.ncbi.nlm.nih.gov/29762023/" target="_blank" rel="noopener noreferrer" className="font-bold underline hover:text-red-900">Published research in <em>Pain</em> journal</a> shows that <strong>60-70% of chronic pain patients</strong> receive fragmented, ineffective treatment — not because medicine doesn't have better answers, but because the better answers aren't profitable enough to mainstream. Meanwhile, you're being told the knife is your only option. It isn't.
                   </p>
                 </div>
               </div>
@@ -119,12 +119,10 @@ export default function ProblemSection() {
         >
           <TrendingDown className="w-12 h-12 sm:w-16 sm:h-16 mx-auto mb-4" />
           <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold mb-3 sm:mb-4">
-            Why Conventional Treatments Fail
+            The Real Villain? It's Not Your Joints.
           </h3>
           <p className="text-base sm:text-lg lg:text-xl text-red-100 max-w-3xl mx-auto leading-relaxed">
-            These methods only address surface symptoms while ignoring the true root cause: 
-            <strong className="text-white"> Muscular Dystrophy during Osteoarthritic Disorders (MD-OADs)</strong> 
-            {" "}and abnormal musculo-postural features that drive joint failure.
+            After 35+ years of research and 100,000+ patients, Dr. Apurba Ganguly's team discovered something conventional medicine keeps missing: your joints don't fail on their own. It's the muscles surrounding them that degenerate first — a condition called <strong className="text-white">MD-OADs (Muscular Dystrophy during Osteoarthritic Disorders)</strong>. When the muscles lose strength, they stop protecting your joints. The joint takes on abnormal load. Cartilage breaks down. Pain follows. Fix the muscle — and you fix the joint. It really is that logical.
           </p>
         </motion.div>
       </div>
