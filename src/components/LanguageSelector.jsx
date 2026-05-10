@@ -26,7 +26,7 @@ export default function LanguageSelector() {
           </span>
         </button>
       </DropdownMenuTrigger>
-      <DropdownMenuContent align="end" className="w-48">
+      <DropdownMenuContent align="end" side="bottom" sideOffset={8} className="w-48 z-[200]">
         {availableLanguages.map((lang) => (
           <DropdownMenuItem
             key={lang.code}
