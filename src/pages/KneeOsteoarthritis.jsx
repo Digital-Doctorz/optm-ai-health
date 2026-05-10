@@ -117,7 +117,7 @@ export default function KneeOsteoarthritis() {
         faqData={faqData}
       />
       
-      <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white">
+      <div className="bg-gradient-to-b from-blue-50 to-white">
         {/* Medical Author Byline - YMYL Compliance */}
         <div className="max-w-6xl mx-auto px-4 pt-8">
           <MedicalAuthorByline

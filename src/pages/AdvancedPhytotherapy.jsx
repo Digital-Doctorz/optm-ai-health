@@ -46,7 +46,7 @@ export default function AdvancedPhytotherapyPage() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-white">
+    <div className="bg-gradient-to-br from-gray-50 to-white">
       <BreadcrumbSchema 
         breadcrumbs={[
           { name: "Our Science", url: "/treatments" },
