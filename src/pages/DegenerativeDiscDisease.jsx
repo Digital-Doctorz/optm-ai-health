@@ -18,12 +18,33 @@ export default function DegenerativeDiscDiseasePage() {
     }
   }, [language, t]);
 
-  const successMetrics = [
-    { icon: TrendingUp, label: t('degenerativeDisc.metrics.successRate.label'), value: "96%", description: t('degenerativeDisc.metrics.successRate.desc') },
-    { icon: Users, label: t('degenerativeDisc.metrics.patients.label'), value: "12,000+", description: t('degenerativeDisc.metrics.patients.desc') },
-    { icon: Activity, label: t('degenerativeDisc.metrics.relief.label'), value: t('degenerativeDisc.metrics.relief.desc'), description: t('common.initialImprovement') },
-    { icon: Shield, label: t('degenerativeDisc.metrics.sideEffects.label'), value: t('common.zero'), description: t('degenerativeDisc.metrics.sideEffects.desc') }
-  ];
+  const metricsData = {
+    en: [
+      { icon: TrendingUp, value: "96%", label: "Success Rate", description: "Avoiding spinal surgery" },
+      { icon: Users, value: "12,000+", label: "Patients Treated", description: "For disc disease" },
+      { icon: Activity, value: "In 2–3 Weeks", label: "Pain Relief", description: "Initial improvement" },
+      { icon: Shield, value: "Zero", label: "Side Effects", description: "100% natural therapy" },
+    ],
+    hi: [
+      { icon: TrendingUp, value: "96%", label: "सफलता दर", description: "स्पाइनल सर्जरी से बचना" },
+      { icon: Users, value: "12,000+", label: "रोगियों का इलाज", description: "डिस्क रोग के लिए" },
+      { icon: Activity, value: "2–3 सप्ताह में", label: "दर्द से राहत", description: "प्रारंभिक सुधार" },
+      { icon: Shield, value: "शून्य", label: "दुष्प्रभाव", description: "100% प्राकृतिक चिकित्सा" },
+    ],
+    bn: [
+      { icon: TrendingUp, value: "৯৬%", label: "সাফল্যের হার", description: "স্পাইনাল সার্জারি এড়ানো" },
+      { icon: Users, value: "১২,০০০+", label: "চিকিৎসিত রোগী", description: "ডিস্ক রোগের জন্য" },
+      { icon: Activity, value: "২–৩ সপ্তাহে", label: "ব্যথা উপশম", description: "প্রাথমিক উন্নতি" },
+      { icon: Shield, value: "শূন্য", label: "পার্শ্বপ্রতিক্রিয়া", description: "১০০% প্রাকৃতিক থেরাপি" },
+    ],
+    pa: [
+      { icon: TrendingUp, value: "96%", label: "ਸਫਲਤਾ ਦਰ", description: "ਸਪਾਈਨਲ ਸਰਜਰੀ ਤੋਂ ਬਚਣਾ" },
+      { icon: Users, value: "12,000+", label: "ਮਰੀਜ਼ਾਂ ਦਾ ਇਲਾਜ", description: "ਡਿਸਕ ਰੋਗ ਲਈ" },
+      { icon: Activity, value: "2–3 ਹਫ਼ਤਿਆਂ ਵਿੱਚ", label: "ਦਰਦ ਤੋਂ ਰਾਹਤ", description: "ਸ਼ੁਰੂਆਤੀ ਸੁਧਾਰ" },
+      { icon: Shield, value: "ਜ਼ੀਰੋ", label: "ਮਾੜੇ ਪ੍ਰਭਾਵ", description: "100% ਕੁਦਰਤੀ ਥੈਰੇਪੀ" },
+    ],
+  };
+  const successMetrics = metricsData[language] || metricsData.en;
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-50 to-white">
@@ -45,7 +66,7 @@ export default function DegenerativeDiscDiseasePage() {
             </div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              {t('degenerativeDisc.heroTitle')}
+              {t('degenerativeDisc.title')}
             </h1>
             
             <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed mb-8">
