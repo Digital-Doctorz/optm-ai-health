@@ -110,9 +110,9 @@ const LayoutContent = ({ children, currentPageName }) => {
       {/* Navigation */}
       <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-md border-b border-gray-100 z-[60] transition-all duration-300 shadow-sm gpu-accelerated" role="navigation" aria-label={t('header.mainNavigation')}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-20">
+          <div className="flex justify-between items-center h-16 md:h-18 lg:h-20">
             {/* Logo */}
-            <div className="flex items-center flex-shrink-0 w-auto md:w-48 lg:w-64">
+            <div className="flex items-center flex-shrink-0 w-auto md:w-36 lg:w-56 xl:w-64">
               <Link to="/" className="flex-shrink-0" aria-label={t('header.homeLinkAltText')}>
                 <div className="flex items-center space-x-2 sm:space-x-3">
                   <img
@@ -126,16 +126,16 @@ const LayoutContent = ({ children, currentPageName }) => {
                     onError={(e) => { e.target.style.display = 'none'; }}
                   />
                   <div className="min-w-0 hidden md:block">
-                    <span className="font-bold text-sm sm:text-xl text-gray-900 leading-tight block truncate">OPTM Health Care</span>
-                    <div className="text-xs text-green-700 font-medium leading-tight hidden sm:block">{t('footer.tagline')}</div>
+                    <span className="font-bold text-sm lg:text-lg xl:text-xl text-gray-900 leading-tight block truncate">OPTM Health Care</span>
+                    <div className="text-xs text-green-700 font-medium leading-tight hidden lg:block">{t('footer.tagline')}</div>
                   </div>
                 </div>
               </Link>
             </div>
 
             {/* Desktop Navigation */}
-            <div className="hidden md:flex flex-1 items-center justify-center h-full">
-              <div className="flex items-center gap-0.5 lg:gap-1 h-full">
+            <div className="hidden md:flex flex-1 items-center justify-center h-full min-w-0">
+              <div className="flex items-center gap-0 lg:gap-0.5 h-full">
 
                 {/* Conditions Dropdown */}
                 <div 
@@ -145,7 +145,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                 >
                   <button
                     onClick={() => setActiveMenu(activeMenu === 'conditions' ? null : 'conditions')}
-                    className="flex items-center gap-1 text-gray-700 hover:text-green-700 px-3 py-2 text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50"
+                    className="flex items-center gap-0.5 text-gray-700 hover:text-green-700 px-2 lg:px-3 py-2 text-xs lg:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50"
                     aria-expanded={activeMenu === 'conditions'}>
                     {t('nav.conditions')} <ChevronDown className={`w-3.5 h-3.5 transition-transform ${activeMenu === 'conditions' ? 'rotate-180' : ''}`} />
                   </button>
@@ -172,7 +172,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                 >
                   <button
                     onClick={() => setActiveMenu(activeMenu === 'science' ? null : 'science')}
-                    className="flex items-center gap-1 text-gray-700 hover:text-green-700 px-3 py-2 text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50"
+                    className="flex items-center gap-0.5 text-gray-700 hover:text-green-700 px-2 lg:px-3 py-2 text-xs lg:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50"
                     aria-expanded={activeMenu === 'science'}>
                     {t('nav.ourScience')} <ChevronDown className={`w-3.5 h-3.5 transition-transform ${activeMenu === 'science' ? 'rotate-180' : ''}`} />
                   </button>
@@ -191,41 +191,41 @@ const LayoutContent = ({ children, currentPageName }) => {
                   )}
                 </div>
 
-                <Link to="/OurProcess" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-3 py-2 text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">
+                <Link to="/OurProcess" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-2 lg:px-3 py-2 text-xs lg:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">
                   {t('nav.process')}
                 </Link>
 
-                <Link to="/PatientStories" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-3 py-2 text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">
+                <Link to="/PatientStories" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-2 lg:px-3 py-2 text-xs lg:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">
                   {t('nav.successStories')}
                 </Link>
 
-                <Link to="/AboutUs" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-3 py-2 text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">
+                <Link to="/AboutUs" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-2 lg:px-3 py-2 text-xs lg:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">
                   {t('nav.aboutUs')}
                 </Link>
 
-                <Link to="/blog" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-3 py-2 text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">
+                <Link to="/blog" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-2 lg:px-3 py-2 text-xs lg:text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">
                   {t('nav.blog')}
                 </Link>
 
                 <div className="h-full flex items-center">
                   <button
                     onClick={handleBookAppointmentClick}
-                    className="ml-2 bg-gradient-to-r from-green-700 to-green-800 text-white px-4 py-2 rounded-full text-sm font-semibold hover:from-green-800 hover:to-green-900 transition-all whitespace-nowrap shadow-md">
+                    className="ml-1 bg-gradient-to-r from-green-700 to-green-800 text-white px-3 lg:px-4 py-2 rounded-full text-xs lg:text-sm font-semibold hover:from-green-800 hover:to-green-900 transition-all whitespace-nowrap shadow-md">
                     {t('nav.bookOffer')}
                   </button>
                 </div>
 
                 {/* Our Clinics Dropdown — at the END */}
                 <div 
-                  className="relative h-full flex items-center ml-1"
+                  className="relative h-full flex items-center ml-0.5"
                   onMouseEnter={() => handleOpenMenu('locations')}
                   onMouseLeave={handleCloseMenu}
                 >
                   <button
                     onClick={() => setActiveMenu(activeMenu === 'locations' ? null : 'locations')}
-                    className="flex items-center gap-1.5 bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-full text-sm font-semibold transition-colors whitespace-nowrap shadow-sm"
+                    className="flex items-center gap-1 bg-green-600 hover:bg-green-700 text-white px-3 lg:px-4 py-2 rounded-full text-xs lg:text-sm font-semibold transition-colors whitespace-nowrap shadow-sm"
                     aria-expanded={activeMenu === 'locations'}>
-                    {t('nav.ourClinics')} <ChevronDown className={`w-3.5 h-3.5 transition-transform ${activeMenu === 'locations' ? 'rotate-180' : ''}`} />
+                    {t('nav.ourClinics')} <ChevronDown className={`w-3 h-3 lg:w-3.5 lg:h-3.5 transition-transform ${activeMenu === 'locations' ? 'rotate-180' : ''}`} />
                   </button>
                   {activeMenu === 'locations' && (
                     <>
@@ -254,7 +254,7 @@ const LayoutContent = ({ children, currentPageName }) => {
             </div>
 
             {/* Phone & Language - desktop only, compact */}
-            <div className="hidden xl:flex items-center gap-4 flex-shrink-0">
+            <div className="hidden xl:flex items-center gap-2 flex-shrink-0">
               <React.Suspense fallback={<div className="w-8 h-8 bg-gray-200 rounded animate-pulse"></div>}>
                 <LanguageSelector />
               </React.Suspense>
