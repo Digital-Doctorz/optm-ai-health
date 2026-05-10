@@ -66,10 +66,10 @@ const LayoutContent = ({ children, currentPageName }) => {
   }, [pathname]);
 
   const locations = [
-    { name: "Delhi Clinic", href: "/pain-management-delhi" },
-    { name: "Kolkata Clinic", href: "/pain-management-kolkata" },
-    { name: "Panchkula Clinic", href: "/pain-management-panchkula" },
-    { name: "Mohali Clinic", href: "/pain-management-mohali" },
+    { name: t('nav.delhiClinic'), href: "/pain-management-delhi" },
+    { name: t('nav.kolkataClinic'), href: "/pain-management-kolkata" },
+    { name: t('nav.panchkulaClinic'), href: "/pain-management-panchkula" },
+    { name: t('nav.mohaliClinic'), href: "/pain-management-mohali" },
   ];
 
   const conditions = [
@@ -147,7 +147,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                     onClick={() => setActiveMenu(activeMenu === 'conditions' ? null : 'conditions')}
                     className="flex items-center gap-1 text-gray-700 hover:text-green-700 px-3 py-2 text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50"
                     aria-expanded={activeMenu === 'conditions'}>
-                    Conditions <ChevronDown className={`w-3.5 h-3.5 transition-transform ${activeMenu === 'conditions' ? 'rotate-180' : ''}`} />
+                    {t('nav.conditions')} <ChevronDown className={`w-3.5 h-3.5 transition-transform ${activeMenu === 'conditions' ? 'rotate-180' : ''}`} />
                   </button>
                   {activeMenu === 'conditions' && (
                     <>
@@ -174,7 +174,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                     onClick={() => setActiveMenu(activeMenu === 'science' ? null : 'science')}
                     className="flex items-center gap-1 text-gray-700 hover:text-green-700 px-3 py-2 text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50"
                     aria-expanded={activeMenu === 'science'}>
-                    Our Science <ChevronDown className={`w-3.5 h-3.5 transition-transform ${activeMenu === 'science' ? 'rotate-180' : ''}`} />
+                    {t('nav.ourScience')} <ChevronDown className={`w-3.5 h-3.5 transition-transform ${activeMenu === 'science' ? 'rotate-180' : ''}`} />
                   </button>
                   {activeMenu === 'science' && (
                     <>
@@ -192,26 +192,26 @@ const LayoutContent = ({ children, currentPageName }) => {
                 </div>
 
                 <Link to="/OurProcess" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-3 py-2 text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">
-                  Process
+                  {t('nav.process')}
                 </Link>
 
                 <Link to="/PatientStories" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-3 py-2 text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">
-                  Stories
+                  {t('nav.successStories')}
                 </Link>
 
                 <Link to="/AboutUs" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-3 py-2 text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">
-                  About
+                  {t('nav.aboutUs')}
                 </Link>
 
                 <Link to="/blog" onClick={() => setActiveMenu(null)} className="text-gray-700 hover:text-green-700 px-3 py-2 text-sm font-medium transition-colors whitespace-nowrap rounded-lg hover:bg-gray-50">
-                  Blog
+                  {t('nav.blog')}
                 </Link>
 
                 <div className="h-full flex items-center">
                   <button
                     onClick={handleBookAppointmentClick}
                     className="ml-2 bg-gradient-to-r from-green-700 to-green-800 text-white px-4 py-2 rounded-full text-sm font-semibold hover:from-green-800 hover:to-green-900 transition-all whitespace-nowrap shadow-md">
-                    Book ₹990
+                    {t('nav.bookOffer')}
                   </button>
                 </div>
 
@@ -225,7 +225,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                     onClick={() => setActiveMenu(activeMenu === 'locations' ? null : 'locations')}
                     className="flex items-center gap-1.5 bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-full text-sm font-semibold transition-colors whitespace-nowrap shadow-sm"
                     aria-expanded={activeMenu === 'locations'}>
-                    Our Clinics <ChevronDown className={`w-3.5 h-3.5 transition-transform ${activeMenu === 'locations' ? 'rotate-180' : ''}`} />
+                    {t('nav.ourClinics')} <ChevronDown className={`w-3.5 h-3.5 transition-transform ${activeMenu === 'locations' ? 'rotate-180' : ''}`} />
                   </button>
                   {activeMenu === 'locations' && (
                     <>
@@ -278,13 +278,13 @@ const LayoutContent = ({ children, currentPageName }) => {
               <button
                 onClick={handleBookAppointmentClick}
                 className="bg-green-600 text-white text-xs font-semibold px-3 py-1.5 rounded-full whitespace-nowrap">
-                Book ₹990
+                {t('nav.book990')}
               </button>
               <button
                 onClick={() => setIsMenuOpen(!isMenuOpen)}
                 className="text-gray-700 hover:text-green-700 p-2"
                 aria-expanded={isMenuOpen}
-                aria-label={isMenuOpen ? "Close menu" : "Open menu"}>
+                aria-label={isMenuOpen ? t('header.closeMenu') : t('header.openMenu')}>
                 {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
               </button>
             </div>
@@ -313,7 +313,7 @@ const LayoutContent = ({ children, currentPageName }) => {
 
                   {/* Our Clinics — TOP PRIORITY */}
                   <div className="bg-green-50 rounded-xl p-3 mb-2">
-                    <h3 className="px-1 pb-2 text-xs font-bold text-green-700 uppercase tracking-widest">Our Clinics</h3>
+                    <h3 className="px-1 pb-2 text-xs font-bold text-green-700 uppercase tracking-widest">{t('nav.ourClinics')}</h3>
                     <div className="grid grid-cols-2 gap-1">
                       {locations.map((loc) =>
                         <Link
@@ -331,7 +331,7 @@ const LayoutContent = ({ children, currentPageName }) => {
 
                   {/* Conditions */}
                   <div className="border-t pt-3">
-                    <h3 className="px-3 pb-1 text-xs font-bold text-gray-500 uppercase tracking-widest">Conditions</h3>
+                    <h3 className="px-3 pb-1 text-xs font-bold text-gray-500 uppercase tracking-widest">{t('nav.conditions')}</h3>
                     {conditions.map((condition) =>
                       <Link key={condition.href} to={condition.href} onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg" role="menuitem">{condition.name}</Link>
                     )}
@@ -339,7 +339,7 @@ const LayoutContent = ({ children, currentPageName }) => {
 
                   {/* Our Science */}
                   <div className="border-t pt-3">
-                    <h3 className="px-3 pb-1 text-xs font-bold text-gray-500 uppercase tracking-widest">Our Science</h3>
+                    <h3 className="px-3 pb-1 text-xs font-bold text-gray-500 uppercase tracking-widest">{t('nav.ourScience')}</h3>
                     {sciencePages.map((page) =>
                       <Link key={page.href} to={page.href} onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg" role="menuitem">{page.name}</Link>
                     )}
@@ -347,10 +347,10 @@ const LayoutContent = ({ children, currentPageName }) => {
 
                   {/* Other Links */}
                   <div className="border-t pt-3 grid grid-cols-2 gap-1">
-                    <Link to="/OurProcess" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">Our Process</Link>
-                    <Link to="/PatientStories" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">Success Stories</Link>
-                    <Link to="/AboutUs" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">About Us</Link>
-                    <Link to="/blog" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">Blog</Link>
+                    <Link to="/OurProcess" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.process')}</Link>
+                    <Link to="/PatientStories" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.successStories')}</Link>
+                    <Link to="/AboutUs" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.aboutUs')}</Link>
+                    <Link to="/blog" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.blog')}</Link>
                   </div>
 
                   {/* Book CTA */}
@@ -358,7 +358,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                     <button
                       onClick={handleBookAppointmentClick}
                       className="w-full bg-gradient-to-r from-green-700 to-green-800 text-white py-3 rounded-xl font-bold text-base hover:from-green-800 hover:to-green-900 transition-all shadow-lg">
-                      Book ₹990 Assessment
+                      {t('common.bookAssessment')}
                     </button>
                   </div>
                 </div>

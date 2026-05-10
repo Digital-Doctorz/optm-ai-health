@@ -198,10 +198,7 @@ export default function KneeOsteoarthritis() {
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
               <h2 className="text-3xl lg:text-4xl font-bold text-center mb-12 text-gray-900">
-                {language === 'en' ? 'Do You Experience These' : 
-                 language === 'hi' ? 'क्या आप इनका अनुभव करते हैं' :
-                 language === 'bn' ? 'আপনি কি এগুলি অনুভব করেন' :
-                 'ਕੀ ਤੁਸੀਂ ਇਹਨਾਂ ਦਾ ਅਨੁਭਵ ਕਰਦੇ ਹੋ'}?
+                {t('kneeOA.experienceThese')}
               </h2>
               
               <div className="grid md:grid-cols-2 gap-6">
@@ -217,11 +214,8 @@ export default function KneeOsteoarthritis() {
 
               <div className="mt-8 p-6 bg-yellow-50 border-l-4 border-yellow-500 rounded-lg">
                 <p className="text-lg text-gray-800">
-                  <strong>{language === 'en' ? 'The Truth: ' : language === 'hi' ? 'सच्चाई: ' : language === 'bn' ? 'সত্য: ' : 'ਸੱਚਾਈ: '}</strong>
-                  {language === 'en' ? "These aren't normal signs of aging. They're symptoms of progressive knee osteoarthritis that can be reversed with the right treatment." :
-                   language === 'hi' ? "ये उम्र बढ़ने के सामान्य लक्षण नहीं हैं। ये प्रगतिशील घुटने ऑस्टियोआर्थराइटिस के लक्षण हैं जिन्हें सही उपचार से उल्टा किया जा सकता है।" :
-                   language === 'bn' ? "এগুলি বার্ধক্যের স্বাভাবিক লক্ষণ নয়। এগুলি প্রগতিশীল হাঁটুর অস্টিওআর্থ্রাইটিসের লক্ষণ যা সঠিক চিকিত্সার মাধ্যমে বিপরীত করা যেতে পারে।" :
-                   "ਇਹ ਉਮਰ ਵਧਣ ਦੇ ਆਮ ਲੱਛਣ ਨਹੀਂ ਹਨ। ਇਹ ਤਰੱਕੀਸ਼ੀਲ ਗੋਡੇ ਦੀ ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ ਦੇ ਲੱਛਣ ਹਨ ਜਿਨ੍ਹਾਂ ਨੂੰ ਸਹੀ ਇਲਾਜ ਨਾਲ ਉਲਟਾ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।"}
+                  <strong>{t('kneeOA.truthLabel')}</strong>
+                  {t('kneeOA.truthContent')}
                 </p>
               </div>
             </div>

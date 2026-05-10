@@ -35,7 +35,7 @@ export default function PatientStories() {
       condition: t('patientStories.filterKnee'),
       result: t('patientStories.result'),
       category: "knee",
-      quote: "I avoided knee replacement surgery thanks to OPTM Healthcare. Within 3 months, I was pain-free and walking normally!"
+      quote: t('patientStories.quoteSharma')
     },
     {
       id: "N6wcH7dAxu0",
@@ -45,7 +45,7 @@ export default function PatientStories() {
       condition: t('patientStories.filterBack'),
       result: t('patientStories.result'),
       category: "back",
-      quote: "After suffering from chronic back pain for 10 years, OPTM's natural treatment gave me my life back without surgery."
+      quote: t('patientStories.quoteBanerjee')
     },
     {
       id: "udzLFMiYb4Y",
@@ -55,7 +55,7 @@ export default function PatientStories() {
       condition: t('patientStories.filterShoulder'),
       result: t('patientStories.result'),
       category: "shoulder",
-      quote: "As a medical professional myself, I was impressed by OPTM's scientific approach. Their AI diagnosis revealed what MRIs missed."
+      quote: t('patientStories.quoteKumar')
     },
     {
       id: "hcDEnkWIn5E",
@@ -65,7 +65,7 @@ export default function PatientStories() {
       condition: t('patientStories.filterKnee'),
       result: t('patientStories.result'),
       category: "knee",
-      quote: "Grade 4 osteoarthritis reversed naturally. I can now walk without pain after just 6 weeks of treatment."
+      quote: t('patientStories.quotePatel')
     },
     {
       id: "7lqhVo2wyB0",
@@ -75,7 +75,7 @@ export default function PatientStories() {
       condition: t('patientStories.filterBack'),
       result: t('patientStories.result'),
       category: "back",
-      quote: "OPTM Healthcare's personalized phytotherapy protocol eliminated my chronic pain completely. Life-changing experience!"
+      quote: t('patientStories.quoteChabbra')
     },
     {
       id: "4NmyRp7E-KU",
@@ -85,7 +85,7 @@ export default function PatientStories() {
       condition: t('patientStories.filterKnee'),
       result: t('patientStories.result'),
       category: "knee",
-      quote: "From wheelchair to walking pain-free in 12 weeks. OPTM's natural approach works when everything else fails."
+      quote: t('patientStories.quoteSingh')
     }
   ];
 

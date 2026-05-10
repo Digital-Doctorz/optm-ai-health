@@ -24,6 +24,36 @@ export const translations = {
     languageOptions: { en: "Language options", hi: "भाषा विकल्प", bn: "ভাষা বিকল্প", pa: "ਭਾਸ਼ਾ ਵਿਕਲਪ" }
   },
 
+  // ========== NAVIGATION ==========
+  nav: {
+    home: { en: "Home", hi: "होम", bn: "হোম", pa: "ਹੋਮ" },
+    delhiClinic: { en: "Delhi - South Extension", hi: "दिल्ली - साउथ एक्सटेंशन", bn: "দিল্লি - সাউথ এক্সটেনশন", pa: "ਦਿੱਲੀ - ਸਾਊਥ ਐਕਸਟੈਂਸ਼ਨ" },
+    kolkataClinic: { en: "Kolkata - Gariahat", hi: "कोलकाता - गरियाहाट", bn: "কলকাতা - গড়িয়াহাট", pa: "ਕੋਲਕਾਤਾ - ਗੜੀਆਹਾਟ" },
+    panchkulaClinic: { en: "Panchkula", hi: "पंचकूला", bn: "পঞ্চকুলা", pa: "ਪੰਚਕੂਲਾ" },
+    mohaliClinic: { en: "Mohali", hi: "मोहाली", bn: "মোহালি", pa: "ਮੋਹਾਲੀ" },
+    conditions: { en: "Conditions", hi: "स्थितियां", bn: "অবস্থা", pa: "ਸਥਿਤੀਆਂ" },
+    ourScience: { en: "Our Science", hi: "हमारा विज्ञान", bn: "আমাদের বিজ্ঞান", pa: "ਸਾਡਾ ਵਿਗਿਆਨ" },
+    process: { en: "Our Process", hi: "हमारी प्रक्रिया", bn: "আমাদের প্রক্রিয়া", pa: "ਸਾਡੀ ਪ੍ਰਕਿਰਿਆ" },
+    successStories: { en: "Success Stories", hi: "सफलता की कहानियां", bn: "সাফল্যের গল্প", pa: "ਸਫਲਤਾ ਦੀਆਂ ਕਹਾਣੀਆਂ" },
+    aboutUs: { en: "About Us", hi: "हमारे बारे में", bn: "আমাদের সম্পর্কে", pa: "ਸਾਡੇ ਬਾਰੇ" },
+    blog: { en: "Blog", hi: "ब्लॉग", bn: "ব্লগ", pa: "ਬਲੌਗ" },
+    bookOffer: { en: "Book Your ₹990 Consultation", hi: "अपना ₹990 परामर्श बुक करें", bn: "আপনার ₹৯৯০ পরামর্শ বুক করুন", pa: "ਆਪਣੀ ₹990 ਸਲਾਹ ਬੁੱਕ ਕਰੋ" },
+    ourClinics: { en: "Our Clinics", hi: "हमारे क्लिनिक", bn: "আমাদের ক্লিনিক", pa: "ਸਾਡੇ ਕਲੀਨਿਕ" },
+    ourExpertise: { en: "Our Expertise", hi: "हमारी विशेषज्ञता", bn: "আমাদের দক্ষতা", pa: "ਸਾਡੀ ਮੁਹਾਰਤ" },
+    locations: { en: "Locations", hi: "स्थान", bn: "অবস্থান", pa: "ਸਥਾਨ" },
+    book990: { en: "Book @₹990", hi: "₹990 पर बुक करें", bn: "₹৯৯০-এ বুক করুন", pa: "₹990 'ਤੇ ਬੁੱਕ ਕਰੋ" }
+  },
+
+  // ========== HEADER ==========
+  header: {
+    mainNavigation: { en: "Main Navigation", hi: "मुख्य नेविगेशन", bn: "প্রধান নেভিগেশন", pa: "ਮੁੱਖ ਨੇਵੀਗੇਸ਼ਨ" },
+    homeLinkAltText: { en: "Go to homepage", hi: "होमपेज पर जाएं", bn: "হোমপেজে যান", pa: "ਹੋਮਪੇਜ 'ਤੇ ਜਾਓ" },
+    logoAltText: { en: "OPTM Healthcare Logo", hi: "OPTM हेल्थकेयर लोगो", bn: "OPTM হেলথকেয়ার লোগো", pa: "OPTM ਹੈਲਥਕੇਅਰ ਲੋਗੋ" },
+    closeMenu: { en: "Close menu", hi: "मेनू बंद करें", bn: "মেনু বন্ধ করুন", pa: "ਮੀਨੂ ਬੰਦ ਕਰੋ" },
+    openMenu: { en: "Open menu", hi: "मेनू खोलें", bn: "মেনু খুলুন", pa: "ਮੀਨੂ ਖੋਲ੍ਹੋ" },
+    callPhoneNumber: { en: "Call: +91 9333515725", hi: "कॉल: +91 9333515725", bn: "কল: +91 9333515725", pa: "ਕਾਲ: +91 9333515725" }
+  },
+
   conditions: {
     kneeOsteoarthritis: { en: "Knee Osteoarthritis", hi: "घुटने का ऑस्टियोआर्थराइटिस", bn: "হাঁটুর অস্টিওআর্থ্রাইটিস", pa: "ਗੋਡੇ ਦੀ ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ" },
     degenerativeDisc: { en: "Degenerative Disc Disease", hi: "अपक्षयी डिस्क रोग", bn: "ডিজেনারেটিভ ডিস্ক রোগ", pa: "ਡੀਜਨਰੇਟਿਵ ਡਿਸਕ ਰੋਗ" },
@@ -103,7 +133,7 @@ export const translations = {
     downloadGuideButton: { en: "Download Guide", hi: "गाइड डाउनलोड करें", bn: "গাইড ডাউনলোড করুন", pa: "ਗਾਈਡ ਡਾਊਨਲੋਡ ਕਰੋ" },
     trustIndicator1: { en: "Clinically Proven", hi: "नैदानिक रूप से सिद्ध", bn: "ক্লিনিকালি প্রমাণিত", pa: "ਕਲੀਨਿਕਲ ਤੌਰ 'ਤੇ ਸਾਬਤ" },
     trustIndicator2: { en: "Expert Doctors", hi: "विशेषज्ञ डॉक्टर", bn: "বিশেষজ্ঞ ডাক্তার", pa: "ਮਾਹਰ ਡਾਕਟਰ" },
-    trustIndicator3: { en: "Natural Healing", hi: "प्राकृतिक उपचार", bn: "প্রাকৃতিক নিরাময়", pa: "ਕੁਦਰਤੀ ਇਲਾਜ" }
+    trustIndicator3: { en: "Natural Healing", hi: "प्राकृतिक उपचार", bn: "প্রাকৃতিক নিরাময়", pa: "ਕੁਦਰਤੀ ਇਲਾਜ" },
   },
 
   // ========== BOOKING BUTTON ==========
@@ -194,6 +224,8 @@ export const translations = {
 
   // ========== PATIENT STORIES PAGE ==========
   patientStories: {
+    metaTitle: { en: "Patient Success Stories - OPTM Healthcare", hi: "रोगी सफलता की कहानियां - OPTM हेल्थकेयर", bn: "রোগীর সাফল্যের গল্প - OPTM হেলথকেয়ার", pa: "ਮਰੀਜ਼ਾਂ ਦੀਆਂ ਸਫਲਤਾ ਦੀਆਂ ਕਹਾਣੀਆਂ - OPTM ਹੈਲਥਕੇਅਰ" },
+    metaDescription: { en: "Real patient testimonials and success stories from OPTM Healthcare. Watch video reviews from patients who found natural, drug-free pain relief.", hi: "OPTM हेल्थकेयर से वास्तविक रोगी प्रशंसापत्र और सफलता की कहानियां। प्राकृतिक, दवा-मुक्त दर्द राहत पाने वाले रोगियों के वीडियो समीक्षाएं देखें।", bn: "OPTM হেলথকেয়ার থেকে বাস্তব রোগীর প্রশংসাপত্র এবং সাফল্যের গল্প। প্রাকৃতিক, ওষুধ-মুক্ত ব্যথা উপশম পাওয়া রোগীদের ভিডিও পর্যালোচনা দেখুন।", pa: "OPTM ਹੈਲਥਕੇਅਰ ਤੋਂ ਅਸਲ ਮਰੀਜ਼ਾਂ ਦੀਆਂ ਪ੍ਰਸ਼ੰਸਾਪੱਤਰ ਅਤੇ ਸਫਲਤਾ ਦੀਆਂ ਕਹਾਣੀਆਂ। ਕੁਦਰਤੀ, ਦਵਾਈ-ਮੁਕਤ ਦਰਦ ਰਾਹਤ ਪਾਉਣ ਵਾਲੇ ਮਰੀਜ਼ਾਂ ਦੀਆਂ ਵੀਡੀਓ ਸਮੀਖਿਆਵਾਂ ਦੇਖੋ।" },
     title: { en: "Real Patients, Real Results", hi: "वास्तविक रोगी, वास्तविक परिणाम", bn: "বাস্তব রোগী, বাস্তব ফলাফল", pa: "ਅਸਲ ਮਰੀਜ਼, ਅਸਲ ਨਤੀਜੇ" },
     subtitle: { en: "Watch video testimonials from patients who chose natural healing over surgery", hi: "उन रोगियों के वीडियो प्रशंसापत्र देखें जिन्होंने सर्जरी पर प्राकृतिक उपचार को चुना", bn: "সেই রোগীদের ভিডিও প্রশংসাপত্র দেখুন যারা অস্ত্রোপচারের চেয়ে প্রাকৃতিক নিরাময় বেছে নিয়েছিলেন", pa: "ਮਰੀਜ਼ਾਂ ਤੋਂ ਵੀਡੀਓ ਪ੍ਰਸ਼ੰਸਾਪੱਤਰ ਦੇਖੋ ਜਿਨ੍ਹਾਂ ਨੇ ਸਰਜਰੀ ਤੋਂ ਵੱਧ ਕੁਦਰਤੀ ਇਲਾਜ ਚੁਣਿਆ" },
     filterAll: { en: "All Stories", hi: "सभी कहानियाँ", bn: "সমস্ত গল্প", pa: "ਸਾਰੀਆਂ ਕਹਾਣੀਆਂ" },
@@ -201,7 +233,8 @@ export const translations = {
     filterBack: { en: "Back Pain", hi: "पीठ दर्द", bn: "পিঠের ব্যথা", pa: "ਪਿੱਠ ਦਾ ਦਰਦ" },
     filterShoulder: { en: "Shoulder", hi: "कंधा", bn: "কাঁধ", pa: "ਮੋਢਾ" },
     watchVideo: { en: "Watch Video", hi: "वीडियो देखें", bn: "ভিডিও দেখুন", pa: "ਵੀਡੀਓ ਦੇਖੋ" },
-    age: { en: "Age", hi: "आयु", bn: "বয়স", pa: "ਉਮਰ" },
+ 
+    age: { en: "Age", hi: "आयु", bn: "বয়স", pa: "উমর" },
     condition: { en: "Condition", hi: "स्थिति", bn: "অবস্থা", pa: "ਸਥਿਤੀ" },
     result: { en: "Result", hi: "परिणाम", bn: "ফলাফল", pa: "নਤੀਜਾ" }
   },
@@ -238,7 +271,7 @@ export const translations = {
     experienceValue: { en: "45+ Years", hi: "45+ वर्ष", bn: "৪৫+ বছর", pa: "45+ ਸਾਲ" },
     recognitionTitle: { en: "International Recognition", hi: "अंतर्राष्ट्रीय मान्यता", bn: "আন্তর্জাতিক স্বীকৃতি", pa: "ਅੰਤਰਰਾਸ਼ਟਰੀ ਮਾਨਤਾ" },
     recognition1: { en: "Rose of Paracelsus Award - European Medical Association", hi: "रोज़ ऑफ पैरासेल्सस पुरस्कार - यूरोपीय चिकित्सा संघ", bn: "রোজ অফ প্যারাসেলসাস পুরস্কার - ইউরোপীয় মেডিকেল অ্যাসোসিয়েশন", pa: "ਰੋਜ਼ ਆਫ਼ ਪੈਰਾਸੇਲਸਸ ਪੁਰਸਕਾਰ - ਯੂਰੋਪੀਅਨ ਮੈਡੀਕਲ ਐਸੋਸਿਏਸ਼ਨ" },
-    recognition2: { en: "Ministry of AYUSH Accreditation", hi: "आयुष मंत्रालय मान्यता", bn: "আয়ুষ মন্ত্রণালয় স্বীকৃতি", pa: "ਆਯੁਸ਼ ਮੰਤਰਾਲਾ ਮਾਨਤਾ" },
+    recognition2: { en: "Ministry of AYUSH Accreditation", hi: "आयुष मंत्रालय मान्यता", bn: "আযুষ মন্ত্রণালয় স্বীকৃতি", pa: "ਆયੁਸ ਮੰਤਰਾਲਾ ਮਾਨਤਾ" },
     recognition3: { en: "Published in NIH Journals", hi: "NIH जर्नल में प्रकाशित", bn: "NIH জার্নালে প্রকাশিত", pa: "NIH ਜਰਨਲ ਵਿੱਚ ਪ੍ਰਕਾਸ਼ਿਤ" }
   },
 
@@ -340,7 +373,15 @@ export const translations = {
     step4Title: { en: "Chronic Inflammation", hi: "पुरानी सूजन", bn: "দীর্ঘস্থায়ী প্রদাহ", pa: "ਲੰਬੇ ਸਮੇਂ ਦੀ ਸੋਜਸ਼" },
     treatmentStep1: { en: "AI Assessment & Muscle Age Diagnosis", hi: "AI मूल्यांकन और मांसपेशी आयु निदान", bn: "AI মূল্যায়ন ও মাংসপেশির বয়স নির্ণয়", pa: "AI ਮੁਲਾਂਕਣ ਅਤੇ ਮਾਸਪੇਸ਼ੀ ਉਮਰ ਨਿਦਾਨ" },
     treatmentStep2: { en: "Advanced Phyto-Molecular Therapy", hi: "उन्नत फाइटो-आणविक चिकित्सा", bn: "উন্নত ফাইটো-মলিকিউলার থেরাপি", pa: "ਉੱਨਤ ਫਾਈਟੋ-ਮੌਲੀਕਿਊਲਰ ਥੈਰੇਪੀ" },
-    treatmentStep3: { en: "Movement RX & Joint Stabilization", hi: "मूवमेंट RX और संयुक्त स्थिरीकरण", bn: "মুভমেন্ট RX ও জয়েন্ট স্থিতিশীলকরণ", pa: "ਮੂਵਮੈਂਟ RX ਅਤੇ ਜੋੜਾਂ ਦੀ ਸਥਿਰਤਾ" }
+    treatmentStep3: { en: "Movement RX & Joint Stabilization", hi: "मूवमेंट RX और संयुक्त स्थिरीकरण", bn: "মুভমেন্ট RX ও জয়েন্ট স্থিতিশীলকরণ", pa: "ਮੂਵਮੈਂਟ RX ਅਤੇ ਜੋੜਾਂ ਦੀ ਸਥਿਰਤਾ" },
+    experienceThese: { en: "Are You Experiencing These Knee Pain Symptoms?", hi: "क्या आप घुटने के दर्द के ये लक्षण अनुभव कर रहे हैं?", bn: "আপনি কি এই হাঁটুর ব্যথার লক্ষণগুলি অনুভব করছেন?", pa: "ਕੀ ਤੁਸੀਂ ਗੋਡੇ ਦੇ ਦਰਦ ਦੇ ਇਹ ਲੱਛਣ ਅਨੁਭਵ ਕਰ ਰਹੇ ਹੋ?" },
+    truthLabel: { en: "The Truth: ", hi: "सच्चाई: ", bn: "সত্য: ", pa: "ਸੱਚਾਈ: " },
+    truthContent: { en: "Your knee pain isn't just about worn-out cartilage. Most cases of knee osteoarthritis actually begin with hidden muscle degeneration (MD-OADs). Standard MRIs miss this entirely — which is why 60% of patients receive incorrect treatment before finding real relief at OPTM.", hi: "आपका घुटने का दर्द सिर्फ खराब उपास्थि के बारे में नहीं है। घुटने के ऑस्टियोआर्थराइटिस के अधिकांश मामले वास्तव में छिपे हुए मांसपेशी अध:पतन (MD-OADs) से शुरू होते हैं। मानक MRI इसे पूरी तरह से याद करते हैं।", bn: "আপনার হাঁটুর ব্যথা শুধু ক্ষয়প্রাপ্ত কার্টিলেজের কারণে নয়। হাঁটুর অস্টিওআর্থ্রাইটিসের বেশিরভাগ ক্ষেত্রেই শুরু হয় লুকানো পেশী ক্ষয় (MD-OADs) থেকে। স্ট্যান্ডার্ড MRI এটি সম্পূর্ণভাবে মিস করে।", pa: "ਤੁਹਾਡਾ ਗੋਡੇ ਦਾ ਦਰਦ ਸਿਰਫ ਘਸੀਆਂ ਹੋਈ ਕਾਰਟੀਲੇਜ ਬਾਰੇ ਨਹੀਂ ਹੈ। ਗੋਡੇ ਦੇ ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ ਦੇ ਜ਼ਿਆਦਾਤਰ ਮਾਮਲੇ ਅਸਲ ਵਿੱਚ ਲੁਕਵੇਂ ਮਾਸਪੇਸ਼ੀ ਗਿਰਾਵਟ (MD-OADs) ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ। ਸਟੈਂਡਰਡ MRI ਇਸਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਗੁਆ ਦਿੰਦੇ ਹਨ।" },
+    painPoint1: { en: "Pain when climbing stairs or walking", hi: "सीढ़ियाँ चढ़ने या चलने पर दर्द", bn: "সিঁড়ি বেয়ে ওঠা বা হাঁটার সময় ব্যথা", pa: "ਪੌੜੀਆਂ ਚੜ੍ਹਨ ਜਾਂ ਤੁਰਨ ਵੇਲੇ ਦਰਦ" },
+    painPoint2: { en: "Stiffness after sitting for long periods", hi: "लंबे समय तक बैठने के बाद अकड़न", bn: "দীর্ঘক্ষণ বসে থাকার পরে শক্ত হয়ে যাওয়া", pa: "ਲੰਬੇ ਸਮੇਂ ਤੱਕ ਬੈਠਣ ਤੋਂ ਬਾਅਦ ਜਕੜਨ" },
+    painPoint3: { en: "Swelling and warmth around the knee joint", hi: "घुटने के जोड़ के आसपास सूजन और गर्मी", bn: "হাঁটুর জয়েন্টের চারপাশে ফোলাভাব ও তাপ", pa: "ਗੋਡੇ ਦੇ ਜੋੜ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਸੋਜ ਅਤੇ ਗਰਮੀ" },
+    painPoint4: { en: "Grinding or clicking sounds when moving", hi: "चलने पर घिसाई या क्लिक करने की आवाज़", bn: "নড়াচড়া করার সময় ঘষা বা ক্লিক করার শব্দ", pa: "ਹਿੱਲਣ 'ਤੇ ਰਗੜ ਜਾਂ ਕਲਿਕ ਕਰਨ ਦੀ ਆਵਾਜ਼" },
+    painPoint5: { en: "Difficulty bending or straightening the knee", hi: "घुटने को मोड़ने या सीधा करने में कठिनाई", bn: "হাঁটু বাঁকানো বা সোজা করতে অসুবিধা", pa: "ਗੋਡੇ ਨੂੰ ਮੋੜਨ ਜਾਂ ਸਿੱਧਾ ਕਰਨ ਵਿੱਚ ਮੁਸ਼ਕਲ" }
   },
 
   // ========== PROCESS SECTION ==========
@@ -429,6 +470,150 @@ export const translations = {
     description: { en: "While conventional medicine guesses based on symptoms, our proprietary AI analyzes 40+ biomarkers to pinpoint exactly why you're in pain—with unprecedented precision.", hi: "जबकि पारंपरिक चिकित्सा लक्षणों के आधार पर अनुमान लगाती है, हमारी स्वामित्व AI 40+ बायोमार्कर का विश्लेषण करती है।", bn: "যখন প্রচলিত চিকিৎসা লক্ষণের ভিত্তিতে অনুমান করে, আমাদের AI ৪০+ বায়োমার্কার বিশ্লেষণ করে সঠিকভাবে কারণ চিহ্নিত করে।", pa: "ਜਦੋਂ ਕਿ ਰਵਾਇਤੀ ਦਵਾਈ ਲੱਛਣਾਂ ਦੇ ਆਧਾਰ 'ਤੇ ਅੰਦਾਜ਼ਾ ਲਗਾਉਂਦੀ ਹੈ, ਸਾਡੀ AI 40+ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦੀ ਹੈ।" },
     ctaButton: { en: "Experience AI Diagnosis - ₹990", hi: "AI निदान का अनुभव करें - ₹990", bn: "AI রোগ নির্ণয় অনুভব করুন - ₹৯৯০", pa: "AI ਨਿਦਾਨ ਦਾ ਅਨੁਭਵ ਕਰੋ - ₹990" },
     ctaTitle: { en: "Experience the Future of Pain Diagnosis", hi: "दर्द निदान के भविष्य का अनुभव करें", bn: "ব্যথা নির্ণয়ের ভবিষ্যৎ অনুভব করুন", pa: "ਦਰਦ ਨਿਦਾਨ ਦੇ ਭਵਿੱਖ ਦਾ ਅਨੁਭਵ ਕਰੋ" },
+    answerBlock: { en: "Unlike conventional medicine that merely treats symptoms, OPTM's AI-Powered Diagnosis system analyzes 40+ biomarkers to identify the true root cause of your chronic pain. Using advanced machine learning algorithms, our system detects MD-OADs (Muscular Dystrophy during Osteoarthritic Disorders) and abnormal musculo-postural features that standard MRIs and X-rays routinely miss.", hi: "पारंपरिक चिकित्सा के विपरीत जो केवल लक्षणों का इलाज करती है, OPTM का AI-संचालित निदान प्रणाली आपके पुराने दर्द के वास्तविक मूल कारण की पहचान करने के लिए 40+ बायोमार्कर का विश्लेषण करती है।", bn: "প্রচলিত চিকিৎসার বিপরীতে যা শুধুমাত্র লক্ষণের চিকিৎসা করে, OPTM-এর AI-চালিত রোগ নির্ণয় সিস্টেম আপনার দীর্ঘস্থায়ী ব্যথার প্রকৃত মূল কারণ সনাক্ত করতে ৪০+ বায়োমার্কার বিশ্লেষণ করে।", pa: "ਰਵਾਇਤੀ ਦਵਾਈ ਦੇ ਉਲਟ ਜੋ ਸਿਰਫ ਲੱਛਣਾਂ ਦਾ ਇਲਾਜ ਕਰਦੀ ਹੈ, OPTM ਦੀ AI-ਸੰਚਾਲਿਤ ਨਿਦਾਨ ਪ੍ਰਣਾਲੀ ਤੁਹਾਡੇ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦੇ ਅਸਲ ਮੂਲ ਕਾਰਨ ਦੀ ਪਛਾਣ ਕਰਨ ਲਈ 40+ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦੀ ਹੈ।" },
+    biomarkers: {
+      en: [
+        "Inflammatory Markers (CRP, ESR)",
+        "Muscle Enzyme Panel (CK, LDH)",
+        "Joint Inflammation Profile",
+        "Cytokine Analysis (IL-6, TNF-α)",
+        "Oxidative Stress Markers",
+        "Bone Metabolism Markers",
+        "Cartilage Degradation Markers",
+        "Autoimmune Antibody Panel",
+        "Vitamin & Mineral Status",
+        "Thyroid Function Panel",
+        "Hormonal Balance Profile",
+        "Metabolic Syndrome Markers",
+        "Nerve Conduction Markers",
+        "Muscle Atrophy Assessment",
+        "Postural Alignment Metrics",
+        "Gait Analysis Parameters",
+        "Soft Tissue Ultrasound Markers",
+        "Bio-Musculo Index Calculation"
+      ],
+      hi: [
+        "इंफ्लेमेटरी मार्कर (CRP, ESR)",
+        "मसल एंजाइम पैनल (CK, LDH)",
+        "जॉइंट इंफ्लेमेशन प्रोफाइल",
+        "साइटोकाइन विश्लेषण (IL-6, TNF-α)",
+        "ऑक्सीडेटिव स्ट्रेस मार्कर",
+        "हड्डी चयापचय मार्कर",
+        "कार्टिलेज डिग्रेडेशन मार्कर",
+        "ऑटोइम्यून एंटीबॉडी पैनल",
+        "विटामिन और खनिज स्थिति",
+        "थायरॉइड फंक्शन पैनल",
+        "हार्मोनल संतुलन प्रोफाइल",
+        "मेटाबोलिक सिंड्रोम मार्कर",
+        "नर्व कंडक्शन मार्कर",
+        "मांसपेशी शोष मूल्यांकन",
+        "पोस्चरल अलाइनमेंट मेट्रिक्स",
+        "गेट विश्लेषण पैरामीटर",
+        "सॉफ्ट टिशू अल्ट्रासाउंड मार्कर",
+        "बायो-मस्कुलो इंडेक्स गणना"
+      ],
+      bn: [
+        "ইনফ্ল্যামেটরি মার্কার (CRP, ESR)",
+        "মাসল এনজাইম প্যানেল (CK, LDH)",
+        "জয়েন্ট ইনফ্লেমেশন প্রোফাইল",
+        "সাইটোকাইন বিশ্লেষণ (IL-6, TNF-α)",
+        "অক্সিডেটিভ স্ট্রেস মার্কার",
+        "হাড়ের বিপাক মার্কার",
+        "কার্টিলেজ ডিগ্রেডেশন মার্কার",
+        "অটোইমিউন অ্যান্টিবডি প্যানেল",
+        "ভিটামিন ও মিনারেল স্ট্যাটাস",
+        "থাইরয়েড ফাংশন প্যানেল",
+        "হরমোনাল ব্যালেন্স প্রোফাইল",
+        "মেটাবলিক সিনড্রোম মার্কার",
+        "নার্ভ কন্ডাকশন মার্কার",
+        "পেশী অ্যাট্রোফি মূল্যায়ন",
+        "ভঙ্গি সারিবদ্ধকরণ মেট্রিক্স",
+        "গেইট বিশ্লেষণ প্যারামিটার",
+        "সফট টিস্যু আল্ট্রাসাউন্ড মার্কার",
+        "বায়ো-মাস্কুলো ইনডেক্স গণনা"
+      ],
+      pa: [
+        "ਇਨਫਲਾਮੇਟਰੀ ਮਾਰਕਰ (CRP, ESR)",
+        "ਮਸਲ ਐਂਜ਼ਾਈਮ ਪੈਨਲ (CK, LDH)",
+        "ਜੁਆਇੰਟ ਇਨਫਲੇਮੇਸ਼ਨ ਪ੍ਰੋਫਾਈਲ",
+        "ਸਾਈਟੋਕਾਈਨ ਵਿਸ਼ਲੇਸ਼ਣ (IL-6, TNF-α)",
+        "ਆਕਸੀਡੇਟਿਵ ਸਟ੍ਰੈੱਸ ਮਾਰਕਰ",
+        "ਹੱਡੀ ਮੈਟਾਬੋਲਿਜ਼ਮ ਮਾਰਕਰ",
+        "ਕਾਰਟੀਲੇਜ ਡੀਗਰੇਡੇਸ਼ਨ ਮਾਰਕਰ",
+        "ਆਟੋਇਮਿਊਨ ਐਂਟੀਬਾਡੀ ਪੈਨਲ",
+        "ਵਿਟਾਮਿਨ ਅਤੇ ਖਣਿਜ ਸਥਿਤੀ",
+        "ਥਾਇਰਾਇਡ ਫੰਕਸ਼ਨ ਪੈਨਲ",
+        "ਹਾਰਮੋਨਲ ਸੰਤੁਲਨ ਪ੍ਰੋਫਾਈਲ",
+        "ਮੈਟਾਬੋਲਿਕ ਸਿੰਡਰੋਮ ਮਾਰਕਰ",
+        "ਨਰਵ ਕੰਡਕਸ਼ਨ ਮਾਰਕਰ",
+        "ਮਾਸਪੇਸ਼ੀ ਐਟ੍ਰੋਫੀ ਮੁਲਾਂਕਣ",
+        "ਪੋਸਚਰਲ ਅਲਾਈਨਮੈਂਟ ਮੈਟ੍ਰਿਕਸ",
+        "ਗੇਟ ਵਿਸ਼ਲੇਸ਼ਣ ਪੈਰਾਮੀਟਰ",
+        "ਸਾਫਟ ਟਿਸ਼ੂ ਅਲਟ੍ਰਾਸਾਉਂਡ ਮਾਰਕਰ",
+        "ਬਾਇਓ-ਮਸਕੁਲੋ ਇੰਡੈਕਸ ਗਣਨਾ"
+      ]
+    },
+    detailedGuideLink: { en: "Read our detailed AI diagnosis guide →", hi: "हमारी विस्तृत AI निदान मार्गदर्शिका पढ़ें →", bn: "আমাদের বিস্তারিত AI রোগ নির্ণয় নির্দেশিকা পড়ুন →", pa: "ਸਾਡੀ ਵਿਸਤ੍ਰਿਤ AI ਨਿਦਾਨ ਗਾਈਡ ਪੜ੍ਹੋ →" },
+    heroHeading: { en: "Find the True Root Cause of Your Chronic Pain", hi: "अपने पुराने दर्द का वास्तविक मूल कारण खोजें", bn: "আপনার দীর্ঘস্থায়ী ব্যথার প্রকৃত মূল কারণ খুঁজুন", pa: "ਆਪਣੇ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦਾ ਅਸਲ ਮੂਲ ਕਾਰਨ ਲੱਭੋ" },
+    howItWorksDesc: { en: "Our proprietary AI system combines biomarker analysis with advanced pattern recognition to deliver unprecedented diagnostic accuracy.", hi: "हमारा स्वामित्व AI सिस्टम बायोमार्कर विश्लेषण को उन्नत पैटर्न पहचान के साथ जोड़ता है।", bn: "আমাদের মালিকানাধীন AI সিস্টেম বায়োমার্কার বিশ্লেষণকে উন্নত প্যাটার্ন স্বীকৃতির সাথে একত্রিত করে।", pa: "ਸਾਡਾ ਮਾਲਕੀਅਤ AI ਸਿਸਟਮ ਬਾਇਓਮਾਰਕਰ ਵਿਸ਼ਲੇਸ਼ਣ ਨੂੰ ਉੱਨਤ ਪੈਟਰਨ ਪਛਾਣ ਨਾਲ ਜੋੜਦਾ ਹੈ।" },
+    howItWorksTitle: { en: "How OPTM's AI Diagnosis Works", hi: "OPTM का AI निदान कैसे काम करता है", bn: "OPTM-এর AI রোগ নির্ণয় কীভাবে কাজ করে", pa: "OPTM ਦਾ AI ਨਿਦਾਨ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ" },
+    metaDescription: { en: "Experience India's most advanced AI-powered diagnosis system. Analyze 40+ biomarkers to pinpoint the root cause of chronic pain with 97% accuracy.", hi: "भारत की सबसे उन्नत AI-संचालित निदान प्रणाली का अनुभव करें। 40+ बायोमार्कर का विश्लेषण करें।", bn: "ভারতের সবচেয়ে উন্নত AI-চালিত রোগ নির্ণয় সিস্টেম অনুভব করুন। ৪০+ বায়োমার্কার বিশ্লেষণ করুন।", pa: "ਭਾਰਤ ਦੀ ਸਭ ਤੋਂ ਉੱਨਤ AI-ਸੰਚਾਲਿਤ ਨਿਦਾਨ ਪ੍ਰਣਾਲੀ ਦਾ ਅਨੁਭਵ ਕਰੋ। 40+ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰੋ।" },
+    metaTitle: { en: "AI-Powered Chronic Pain Diagnosis | 97% Accuracy | OPTM Healthcare", hi: "AI-संचालित पुराने दर्द निदान | 97% सटीकता | OPTM हेल्थकेयर", bn: "AI-চালিত দীর্ঘস্থায়ী ব্যথা নির্ণয় | ৯৭% নির্ভুলতা | OPTM হেলথকেয়ার", pa: "AI-ਸੰਚਾਲਿਤ ਲੰਬੇ ਸਮੇਂ ਦਾ ਦਰਦ ਨਿਦਾਨ | 97% ਸਟੀਕਤਾ | OPTM ਹੈਲਥਕੇਅਰ" },
+    problem1Accuracy: { en: "Only 40% diagnostic accuracy", hi: "केवल 40% नैदानिक सटीकता", bn: "মাত্র ৪০% ডায়াগনস্টিক নির্ভুলতা", pa: "ਸਿਰਫ 40% ਨਿਦਾਨ ਸਟੀਕਤਾ" },
+    problem1Desc: { en: "Most doctors rely on symptom-based guesswork, leading to misdiagnosis and ineffective treatment that fails to address the root cause.", hi: "अधिकांश डॉक्टर लक्षण-आधारित अनुमान पर निर्भर होते हैं, जिससे गलत निदान और अप्रभावी उपचार होता है।", bn: "বেশিরভাগ ডাক্তার লক্ষণ-ভিত্তিক অনুমানের উপর নির্ভর করেন, যার ফলে ভুল নির্ণয় এবং অকার্যকর চিকিৎসা হয়।", pa: "ਜ਼ਿਆਦਾਤਰ ਡਾਕਟਰ ਲੱਛਣ-ਆਧਾਰਿਤ ਅੰਦਾਜ਼ੇ 'ਤੇ ਨਿਰਭਰ ਕਰਦੇ ਹਨ, ਜਿਸ ਨਾਲ ਗਲਤ ਨਿਦਾਨ ਅਤੇ ਬੇਅਸਰ ਇਲਾਜ ਹੁੰਦਾ ਹੈ।" },
+    problem1Title: { en: "Guesswork-Based Diagnosis", hi: "अनुमान-आधारित निदान", bn: "অনুমান-ভিত্তিক নির্ণয়", pa: "ਅੰਦਾਜ਼ੇ-ਆਧਾਰਿਤ ਨਿਦਾਨ" },
+    problem2Accuracy: { en: "Misses 60% of root causes", hi: "60% मूल कारणों को याद करता है", bn: "৬০% মূল কারণ মিস করে", pa: "60% ਮੂਲ ਕਾਰਨਾਂ ਨੂੰ ਗੁਆ ਦਿੰਦਾ ਹੈ" },
+    problem2Desc: { en: "Standard MRIs and X-rays miss crucial soft tissue abnormalities and muscular imbalances that are often the true source of chronic pain.", hi: "मानक MRI और X-रे महत्वपूर्ण नरम ऊतक असामान्यताओं और मांसपेशियों के असंतुलन को याद करते हैं।", bn: "স্ট্যান্ডার্ড MRI এবং X-ray গুরুত্বপূর্ণ নরম টিস্যু অস্বাভাবিকতা এবং পেশী ভারসাম্যহীনতা মিস করে।", pa: "ਸਟੈਂਡਰਡ MRI ਅਤੇ X-ਰੇ ਮਹੱਤਵਪੂਰਨ ਨਰਮ ਟਿਸ਼ੂ ਅਸਧਾਰਨਤਾਵਾਂ ਅਤੇ ਮਾਸਪੇਸ਼ੀ ਅਸੰਤੁਲਨ ਨੂੰ ਗੁਆ ਦਿੰਦੇ ਹਨ।" },
+    problem2Title: { en: "MRI Blind Spots", hi: "MRI अंधे धब्बे", bn: "MRI অন্ধ দাগ", pa: "MRI ਅੰਨ੍ਹੇ ਧੱਬੇ" },
+    problem3Accuracy: { en: "Average 3.2 years delayed", hi: "औसतन 3.2 वर्ष विलंबित", bn: "গড় ৩.২ বছর বিলম্বিত", pa: "ਔਸਤ 3.2 ਸਾਲ ਦੇਰੀ" },
+    problem3Desc: { en: "Without precise diagnosis, patients waste months or years on ineffective treatments while their underlying condition continues to worsen.", hi: "सटीक निदान के बिना, मरीज अप्रभावी उपचारों पर महीनों या साल बर्बाद करते हैं।", bn: "সঠিক নির্ণয় ছাড়া, রোগীরা অকার্যকর চিকিৎসায় মাস বা বছর নষ্ট করে।", pa: "ਸਟੀਕ ਨਿਦਾਨ ਤੋਂ ਬਿਨਾਂ, ਮਰੀਜ਼ ਬੇਅਸਰ ਇਲਾਜਾਂ 'ਤੇ ਮਹੀਨੇ ਜਾਂ ਸਾਲ ਬਰਬਾਦ ਕਰਦੇ ਹਨ।" },
+    problem3Title: { en: "Delayed Treatment", hi: "विलंबित उपचार", bn: "বিলম্বিত চিকিৎসা", pa: "ਦੇਰੀ ਨਾਲ ਇਲਾਜ" },
+    problemTitle: { en: "Why Traditional Diagnosis Fails", hi: "पारंपरिक निदान क्यों विफल होता है", bn: "কেন ঐতিহ্যগত নির্ণয় ব্যর্থ হয়", pa: "ਰਵਾਇਤੀ ਨਿਦਾਨ ਕਿਉਂ ਅਸਫਲ ਹੁੰਦਾ ਹੈ" },
+    stat1Description: { en: "Comprehensive biomarker panel", hi: "व्यापक बायोमार्कर पैनल", bn: "ব্যাপক বায়োমার্কার প্যানেল", pa: "ਵਿਆਪਕ ਬਾਇਓਮਾਰਕਰ ਪੈਨਲ" },
+    stat1Label: { en: "Biomarkers Analyzed", hi: "बायोमार्कर विश्लेषित", bn: "বায়োমার্কার বিশ্লেষিত", pa: "ਬਾਇਓਮਾਰਕਰ ਵਿਸ਼ਲੇਸ਼ਿਤ" },
+    stat1Value: { en: "40+", hi: "40+", bn: "৪০+", pa: "40+" },
+    stat2Description: { en: "Clinically validated precision", hi: "चिकित्सकीय रूप से मान्य सटीकता", bn: "চিকিৎসাগতভাবে বৈধ নির্ভুলতা", pa: "ਕਲੀਨਿਕਲ ਤੌਰ 'ਤੇ ਪ੍ਰਮਾਣਿਤ ਸਟੀਕਤਾ" },
+    stat2Label: { en: "Diagnostic Accuracy", hi: "नैदानिक सटीकता", bn: "ডায়াগনস্টিক নির্ভুলতা", pa: "ਨਿਦਾਨ ਸਟੀਕਤਾ" },
+    stat2Value: { en: "97%", hi: "97%", bn: "৯৭%", pa: "97%" },
+    stat3Description: { en: "Successful diagnoses", hi: "सफल निदान", bn: "সফল রোগ নির্ণয়", pa: "ਸਫਲ ਨਿਦਾਨ" },
+    stat3Label: { en: "Patients Diagnosed", hi: "रोगी निदान", bn: "রোগী নির্ণয়", pa: "ਮਰੀਜ਼ਾਂ ਦਾ ਨਿਦਾਨ" },
+    stat3Value: { en: "100K+", hi: "100K+", bn: "১ লক্ষ+", pa: "100K+" },
+    stat4Description: { en: "Clinical excellence", hi: "नैदानिक उत्कृष्टता", bn: "ক্লিনিকাল উৎকর্ষতা", pa: "ਕਲੀਨਿਕਲ ਉੱਤਮਤਾ" },
+    stat4Label: { en: "Years of Research", hi: "शोध के वर्ष", bn: "গবেষণার বছর", pa: "ਖੋਜ ਦੇ ਸਾਲ" },
+    stat4Value: { en: "15+", hi: "15+", bn: "১৫+", pa: "15+" },
+    step1: { en: "Biomarker Collection", hi: "बायोमार्कर संग्रह", bn: "বায়োমার্কার সংগ্রহ", pa: "ਬਾਇਓਮਾਰਕਰ ਸੰਗ੍ਰਹਿ" },
+    step1Desc: { en: "We collect 40+ biomarkers through advanced diagnostic tests, analyzing inflammatory markers, muscle enzymes, and joint health indicators.", hi: "हम उन्नत नैदानिक परीक्षणों के माध्यम से 40+ बायोमार्कर एकत्र करते हैं।", bn: "আমরা উন্নত ডায়াগনস্টিক পরীক্ষার মাধ্যমে ৪০+ বায়োমার্কার সংগ্রহ করি।", pa: "ਅਸੀਂ ਉੱਨਤ ਨਿਦਾਨ ਟੈਸਟਾਂ ਰਾਹੀਂ 40+ ਬਾਇਓਮਾਰਕਰ ਇਕੱਠੇ ਕਰਦੇ ਹਾਂ।" },
+    step2: { en: "AI Pattern Analysis", hi: "AI पैटर्न विश्लेषण", bn: "AI প্যাটার্ন বিশ্লেষণ", pa: "AI ਪੈਟਰਨ ਵਿਸ਼ਲੇਸ਼ਣ" },
+    step2Desc: { en: "Our machine learning algorithms analyze thousands of data points, identifying patterns invisible to the human eye.", hi: "हमारे मशीन लर्निंग एल्गोरिदम हजारों डेटा बिंदुओं का विश्लेषण करते हैं।", bn: "আমাদের মেশিন লার্নিং অ্যালগরিদম হাজার হাজার ডেটা পয়েন্ট বিশ্লেষণ করে।", pa: "ਸਾਡੇ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਐਲਗੋਰਿਥਮ ਹਜ਼ਾਰਾਂ ਡੇਟਾ ਪੁਆਇੰਟਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦੇ ਹਨ।" },
+    step3: { en: "Root Cause Detection", hi: "मूल कारण का पता लगाना", bn: "মূল কারণ সনাক্তকরণ", pa: "ਮੂਲ ਕਾਰਨ ਦਾ ਪਤਾ ਲਗਾਉਣਾ" },
+    step3Desc: { en: "The AI pinpoints the exact root cause of your pain, identifying MD-OADs and abnormal postural features.", hi: "AI आपके दर्द के सटीक मूल कारण का पता लगाता है।", bn: "AI আপনার ব্যথার সঠিক মূল কারণ চিহ্নিত করে।", pa: "AI ਤੁਹਾਡੇ ਦਰਦ ਦੇ ਸਹੀ ਮੂਲ ਕਾਰਨ ਦਾ ਪਤਾ ਲਗਾਉਂਦਾ ਹੈ।" },
+    step4: { en: "Personalized Treatment Plan", hi: "व्यक्तिगत उपचार योजना", bn: "ব্যক্তিগতকৃত চিকিৎসা পরিকল্পনা", pa: "ਨਿੱਜੀ ਇਲਾਜ ਯੋਜਨਾ" },
+    step4Desc: { en: "Receive a customized treatment protocol designed specifically for your unique biomarker profile and condition.", hi: "अपने अद्वितीय बायोमार्कर प्रोफाइल के लिए विशेष रूप से डिज़ाइन की गई उपचार प्रोटोकॉल प्राप्त करें।", bn: "আপনার অনন্য বায়োমার্কার প্রোফাইলের জন্য বিশেষভাবে ডিজাইন করা চিকিৎসা প্রোটোকল গ্রহণ করুন।", pa: "ਆਪਣੇ ਵਿਲੱਖਣ ਬਾਇਓਮਾਰਕਰ ਪ੍ਰੋਫਾਈਲ ਲਈ ਵਿਸ਼ੇਸ਼ ਤੌਰ 'ਤੇ ਤਿਆਰ ਕੀਤਾ ਗਿਆ ਇਲਾਜ ਪ੍ਰੋਟੋਕੋਲ ਪ੍ਰਾਪਤ ਕਰੋ।" },
+    subHeadline: { en: "Backed by 15+ years of clinical research and 100,000+ successfully diagnosed patients", hi: "15+ वर्षों के नैदानिक शोध और 100,000+ सफलतापूर्वक निदान रोगियों द्वारा समर्थित", bn: "১৫+ বছর ক্লিনিকাল গবেষণা এবং ১,০০,০০০+ সফলভাবে নির্ণয়কৃত রোগী দ্বারা সমর্থিত", pa: "15+ ਸਾਲਾਂ ਦੀ ਕਲੀਨਿਕਲ ਖੋਜ ਅਤੇ 100,000+ ਸਫਲਤਾਪੂਰਵਕ ਨਿਦਾਨ ਕੀਤੇ ਮਰੀਜ਼ਾਂ ਦੁਆਰਾ ਸਮਰਥਿਤ" },
+    trust1: { en: "100% Pain-Free Guarantee", hi: "100% दर्द-मुक्त गारंटी", bn: "১০০% ব্যথা-মুক্ত গ্যারান্টি", pa: "100% ਦਰਦ-ਮੁਕਤ ਗਾਰੰਟੀ" },
+    trust2: { en: "ISO 9001:2015 Certified", hi: "ISO 9001:2015 प्रमाणित", bn: "ISO 9001:2015 প্রত্যয়িত", pa: "ISO 9001:2015 ਪ੍ਰਮਾਣਿਤ" },
+    trust3: { en: "10,000+ Verified Patient Reviews", hi: "10,000+ सत्यापित रोगी समीक्षाएं", bn: "১০,০০০+ যাচাইকৃত রোগী পর্যালোচনা", pa: "10,000+ ਪ੍ਰਮਾਣਿਤ ਮਰੀਜ਼ ਸਮੀਖਿਆਵਾਂ" },
+    validation1Desc: { en: "Our AI system achieves 97% accuracy in identifying the root cause of chronic pain, validated across 1,450+ clinical cases over 4 years.", hi: "हमारा AI सिस्टम पुराने दर्द के मूल कारण की पहचान में 97% सटीकता प्राप्त करता है।", bn: "আমাদের AI সিস্টেম দীর্ঘস্থায়ী ব্যথার মূল কারণ সনাক্তে ৯৭% নির্ভুলতা অর্জন করে।", pa: "ਸਾਡਾ AI ਸਿਸਟਮ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦੇ ਮੂਲ ਕਾਰਨ ਦੀ ਪਛਾਣ ਵਿੱਚ 97% ਸਟੀਕਤਾ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ।" },
+    validation1Title: { en: "97% Diagnostic Accuracy", hi: "97% नैदानिक सटीकता", bn: "৯৭% ডায়াগনস্টিক নির্ভুলতা", pa: "97% ਨਿਦਾਨ ਸਟੀਕਤਾ" },
+    validation2Desc: { en: "Average diagnosis time reduced from 3.2 years to under 2 hours with our AI-powered biomarker analysis and pattern recognition.", hi: "हमारे AI-संचालित विश्लेषण से औसत निदान समय 3.2 वर्ष से घटकर 2 घंटे से कम हो गया।", bn: "আমাদের AI-চালিত বিশ্লেষণের সাথে গড় নির্ণয়ের সময় ৩.২ বছর থেকে ২ ঘন্টার নিচে হ্রাস পেয়েছে।", pa: "ਸਾਡੇ AI-ਸੰਚਾਲਿਤ ਵਿਸ਼ਲੇਸ਼ਣ ਨਾਲ ਔਸਤ ਨਿਦਾਨ ਸਮਾਂ 3.2 ਸਾਲ ਤੋਂ ਘਟ ਕੇ 2 ਘੰਟੇ ਤੋਂ ਘੱਟ ਹੋ ਗਿਆ।" },
+    validation2Title: { en: "3× Faster Diagnosis", hi: "3× तेज निदान", bn: "৩× দ্রুত নির্ণয়", pa: "3× ਤੇਜ਼ ਨਿਦਾਨ" },
+    validation3Desc: { en: "96% of patients report significant improvement after treatment based on our AI-guided diagnostic and therapeutic protocols.", hi: "हमारे AI-निर्देशित प्रोटोकॉल के आधार पर उपचार के बाद 96% रोगी महत्वपूर्ण सुधार की रिपोर्ट करते हैं।", bn: "আমাদের AI-নির্দেশিত প্রোটোকলের উপর ভিত্তি করে চিকিৎসার পরে ৯৬% রোগী উল্লেখযোগ্য উন্নতির রিপোর্ট করে।", pa: "ਸਾਡੇ AI-ਨਿਰਦੇਸ਼ਿਤ ਪ੍ਰੋਟੋਕੋਲ ਦੇ ਆਧਾਰ 'ਤੇ ਇਲਾਜ ਤੋਂ ਬਾਅਦ 96% ਮਰੀਜ਼ ਮਹੱਤਵਪੂਰਨ ਸੁਧਾਰ ਦੀ ਰਿਪੋਰਟ ਕਰਦੇ ਹਨ।" },
+    validation3Title: { en: "96% Patient Satisfaction", hi: "96% रोगी संतुष्टि", bn: "৯৬% রোগী সন্তুষ্টি", pa: "96% ਮਰੀਜ਼ ਸੰਤੁਸ਼ਟੀ" },
+    validationTitle: { en: "Clinically Validated Results", hi: "चिकित्सकीय रूप से मान्य परिणाम", bn: "চিকিৎসাগতভাবে বৈধ ফলাফল", pa: "ਕਲੀਨਿਕਲ ਤੌਰ 'ਤੇ ਪ੍ਰਮਾਣਿਤ ਨਤੀਜੇ" },
+    whatAIAnalyzesTitle: { en: "What Our AI Analyzes", hi: "हमारा AI क्या विश्लेषण करता है", bn: "আমাদের AI কী বিশ্লেষণ করে", pa: "ਸਾਡਾ AI ਕੀ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦਾ ਹੈ" },
+    authorByline: {
+      author: { en: "Dr. Apurba Ganguly, MD", hi: "डॉ. अपूर्ब गांगुली, MD", bn: "ডা. অপূর্ব গাঙ্গুলি, MD", pa: "ਡਾ. ਅਪੂਰਬਾ ਗਾਂਗੁਲੀ, MD" },
+      readTime: { en: "read", hi: "पढ़ने का समय", bn: "পড়ার সময়", pa: "ਪੜ੍ਹਨ ਦਾ ਸਮਾਂ" },
+      reviewedBy: { en: "Reviewed by OPTM Medical Board", hi: "OPTM मेडिकल बोर्ड द्वारा समीक्षित", bn: "OPTM মেডিকেল বোর্ড দ্বারা পর্যালোচিত", pa: "OPTM ਮੈਡੀਕਲ ਬੋਰਡ ਦੁਆਰਾ ਸਮੀਖਿਅਤ" },
+    },
+    citationInternal: {
+      description: { en: "Internal clinical data from 1,450+ patients (2020-2024) demonstrating the diagnostic accuracy of OPTM's AI-powered biomarker analysis system across multiple chronic pain conditions.", hi: "1,450+ रोगियों (2020-2024) से आंतरिक नैदानिक डेटा जो विभिन्न पुराने दर्द स्थितियों में OPTM के AI-संचालित बायोमार्कर विश्लेषण प्रणाली की नैदानिक सटीकता प्रदर्शित करता है।", bn: "১,৪৫০+ রোগীর (২০২০-২০২৪) অভ্যন্তরীণ ক্লিনিকাল ডেটা যা একাধিক দীর্ঘস্থায়ী ব্যথা অবস্থায় OPTM-এর AI-চালিত বায়োমার্কার বিশ্লেষণ সিস্টেমের ডায়াগনস্টিক নির্ভুলতা প্রদর্শন করে।", pa: "1,450+ ਮਰੀਜ਼ਾਂ (2020-2024) ਦਾ ਅੰਦਰੂਨੀ ਕਲੀਨਿਕਲ ਡੇਟਾ ਜੋ ਕਈ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਸਥਿਤੀਆਂ ਵਿੱਚ OPTM ਦੇ AI-ਸੰਚਾਲਿਤ ਬਾਇਓਮਾਰਕਰ ਵਿਸ਼ਲੇਸ਼ਣ ਸਿਸਟਮ ਦੀ ਨਿਦਾਨ ਸਟੀਕਤਾ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ।" },
+      limitations: { en: "Results may vary based on individual patient factors. This data represents clinical outcomes from our South Extension (Delhi), Gariahat (Kolkata), and Panchkula clinics between 2020-2024.", hi: "व्यक्तिगत रोगी कारकों के आधार पर परिणाम भिन्न हो सकते हैं। यह डेटा 2020-2024 के बीच हमारे साउथ एक्सटेंशन (दिल्ली), गरियाहाट (कोलकाता) और पंचकुला क्लीनिकों से नैदानिक परिणामों का प्रतिनिधित्व करता है।", bn: "ব্যক্তিগত রোগীর কারণের উপর ভিত্তি করে ফলাফল পরিবর্তিত হতে পারে। এই ডেটা ২০২০-২০২৪ সালের মধ্যে আমাদের সাউথ এক্সটেনশন (দিল্লি), গড়িয়াহাট (কলকাতা) এবং পঞ্চকুলা ক্লিনিক থেকে ক্লিনিকাল ফলাফল উপস্থাপন করে।", pa: "ਵਿਅਕਤੀਗਤ ਮਰੀਜ਼ ਕਾਰਕਾਂ ਦੇ ਆਧਾਰ 'ਤੇ ਨਤੀਜੇ ਵੱਖ-ਵੱਖ ਹੋ ਸਕਦੇ ਹਨ। ਇਹ ਡੇਟਾ 2020-2024 ਦੇ ਵਿਚਕਾਰ ਸਾਡੇ ਸਾਊਥ ਐਕਸਟੈਂਸ਼ਨ (ਦਿੱਲੀ), ਗੜੀਆਹਾਟ (ਕੋਲਕਾਤਾ) ਅਤੇ ਪੰਚਕੂਲਾ ਕਲੀਨਿਕਾਂ ਤੋਂ ਕਲੀਨਿਕਲ ਨਤੀਜਿਆਂ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ।" },
+    },
+    safetyDisclaimer: {
+      condition: { en: "chronic pain conditions including knee osteoarthritis, sciatica, cervical spondylosis, frozen shoulder, and chronic back pain", hi: "पुराने दर्द की स्थितियां जिनमें घुटने का ऑस्टियोआर्थराइटिस, साइटिका, ग्रीवा स्पॉन्डिलोसिस, फ्रोजन शोल्डर और पुरानी पीठ दर्द शामिल हैं", bn: "দীর্ঘস্থায়ী ব্যথার অবস্থা যার মধ্যে হাঁটুর অস্টিওআর্থ্রাইটিস, সায়াটিকা, সার্ভাইকাল স্পন্ডাইলোসিস, ফ্রোজেন শোল্ডার এবং দীর্ঘস্থায়ী পিঠের ব্যথা অন্তর্ভুক্ত", pa: "ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦੀਆਂ ਸਥਿਤੀਆਂ ਜਿਸ ਵਿੱਚ ਗੋਡੇ ਦਾ ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ, ਸਾਇਟਿਕਾ, ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ, ਫਰੋਜ਼ਨ ਸ਼ੋਲਡਰ ਅਤੇ ਲੰਬੇ ਸਮੇਂ ਦਾ ਪਿੱਠ ਦਰਦ ਸ਼ਾਮਲ ਹਨ" },
+      emergencySymptoms: { en: "sudden severe pain, loss of bladder or bowel control, numbness in the groin area, unexplained weight loss, or persistent fever", hi: "अचानक गंभीर दर्द, मूत्राशय या आंत्र नियंत्रण की हानि, कमर क्षेत्र में सुन्नता, अस्पष्टीकृत वजन घटाने, या लगातार बुखार", bn: "হঠাৎ তীব্র ব্যথা, মূত্রাশয় বা অন্ত্রের নিয়ন্ত্রণ হারানো, কুঁচকি এলাকায় অসাড়তা, অব্যক্ত ওজন হ্রাস, বা ক্রমাগত জ্বর", pa: "ਅਚਾਨਕ ਗੰਭੀਰ ਦਰਦ, ਪਿਸ਼ਾਬ ਜਾਂ ਅੰਤੜੀ ਨਿਯੰਤਰਣ ਦਾ ਨੁਕਸਾਨ, ਨਿੱਤੰਬ ਖੇਤਰ ਵਿੱਚ ਸੁੰਨ ਹੋਣਾ, ਅਣਜਾਣ ਭਾਰ ਘਟਣਾ, ਜਾਂ ਲਗਾਤਾਰ ਬੁਖਾਰ" },
+    },
     ctaDesc: { en: "Stop guessing. Get AI-powered precision diagnosis that reveals exactly why you're in pain and how to fix it.", hi: "अनुमान लगाना बंद करें। AI-संचालित सटीक निदान प्राप्त करें।", bn: "অনুমান করা বন্ধ করুন। AI-চালিত সুনির্দিষ্ট নির্ণয় পান যা ঠিক কারণ প্রকাশ করে।", pa: "ਅੰਦਾਜ਼ਾ ਲਗਾਉਣਾ ਬੰਦ ਕਰੋ। AI-ਸੰਚਾਲਿਤ ਸਟੀਕ ਨਿਦਾਨ ਪ੍ਰਾਪਤ ਕਰੋ।" }
   },
 
@@ -535,92 +720,13 @@ export const translations = {
         "ਇੱਕ 'ਜਲਣ' ਦੀ ਭਾਵਨਾ ਜੋ ਪਿੰਡਲੀ ਤੱਕ ਫੈਲਦੀ ਹੈ",
         "ਬਲੈਡਰ ਜਾਂ ਆਂਦਰਾਂ ਦੇ ਕੰਮ ਨੂੰ ਕੰਟਰੋਲ ਕਰਨ ਵਿੱਚ ਮੁਸ਼ਕਲ (ਜ਼ਰੂਰੀ)"
       ]
-    }
-  },
-
-  // ========== CERVICAL SPONDYLOSIS PAGE ==========
-  cervicalSpondylosis: {
-    name: { en: "Cervical Spondylosis", hi: "ग्रीवा स्पॉन्डिलोसिस", bn: "সার্ভাইকাল স্পন্ডাইলোসিস", pa: "ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ" },
-    metaTitle: { en: "Cervical Spondylosis Treatment - Neck Pain Relief Without Surgery", hi: "ग्रीवा स्पॉन्डिलोसिस उपचार - बिना सर्जरी के गर्दन के दर्द से राहत", bn: "সার্ভাইকাল স্পন্ডাইলোসিস চিকিৎসা - অস্ত্রোপচার ছাড়া ঘাড়ের ব্যথা থেকে মুক্তি", pa: "ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ ਇਲਾਜ - ਸਰਜਰੀ ਤੋਂ ਬਿਨਾਂ ਗਰਦਨ ਦੇ ਦਰਦ ਤੋਂ ਰਾਹਤ" },
-    badge: { en: "Neck & Spine Specialist", hi: "गर्दन और रीढ़ विशेषज्ञ", bn: "ঘাড় ও মেরুদণ্ড বিশেষজ্ঞ", pa: "ਗਰਦਨ ਅਤੇ ਰੀੜ੍ਹ ਦੀ ਹੱਡੀ ਦਾ ਮਾਹਰ" },
-    title: { en: "Heal Your Neck Naturally", hi: "अपनी गर्दन को प्राकृतिक रूप से ठीक करें", bn: "স্বাভাবিকভাবে আপনার ঘাড়ের চিকিৎসা করুন", pa: "ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਆਪਣੀ ਗਰਦਨ ਨੂੰ ਠੀਕ ਕਰੋ" },
-    subtitle: { en: "Stiffness and radiating arm pain are often caused by cervical disc compression. Our protocols focus on muscle reactivation and disc space optimization without invasive surgery.", hi: "जकड़न और हाथ का दर्द अक्सर सर्वाइकल डिस्क संपीड़न के कारण होता है।", bn: "ঘাড়ের শক্ত হয়ে যাওয়া এবং হাতে ব্যথা ছড়িয়ে পড়া প্রায়ই সার্ভাইকাল ডিস্ক চাপের কারণে হয়।", pa: "ਅਕੜਾਅ ਅਤੇ ਬਾਂਹ ਵਿੱਚ ਫੈਲਣ ਵਾਲਾ ਦਰਦ ਅਕਸਰ ਸਰਵਾਈਕਲ ਡਿਸਕ ਦੇ ਦਬਾਅ ਕਾਰਨ ਹੁੰਦਾ ਹੈ।" },
-    
-    definition: {
-      en: "Cervical Spondylosis is a general term for age-related wear and tear affecting the spinal discs in your neck. As the discs dehydrate and shrink, signs of osteoarthritis develop, including bony projections along the edges of bones (bone spurs).",
-      hi: "ग्रीवा स्पॉन्डिलोसिस आपकी गर्दन में स्पाइनल डिस्क को प्रभावित करने वाले उम्र से संबंधित टूट-फूट के लिए एक सामान्य शब्द है।",
-      bn: "সার্ভাইকাল স্পন্ডাইলোসিস হলো বয়সের সাথে সম্পর্কিত মেরুদণ্ডের ডিস্কের ক্ষয়ক্ষতির একটি সাধারণ শব্দ যা ঘাড়কে প্রভাবিত করে।",
-      pa: "ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ ਤੁਹਾਡੀ ਗਰਦਨ ਵਿੱਚ ਸਪਾਈਨਲ ਡਿਸਕ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਨ ਵਾਲੀ ਉਮਰ ਨਾਲ ਸਬੰਧਤ ਟੁੱਟ-ਭੱਜ ਲਈ ਇੱਕ ਆਮ ਸ਼ਬਦ ਹੈ।"
     },
-
-    stats: {
-      en: [
-        { value: "90%+", label: "of people over 65 have some degree of this condition" },
-        { value: "94%", label: "reduction in neck stiffness after 21 days" },
-        { value: "0", label: "steroid injections required in our protocol" }
-      ],
-      hi: [
-        { value: "90%+", label: "65 से अधिक उम्र के लोगों में यह स्थिति कुछ हद तक होती है" },
-        { value: "94%", label: "21 दिनों के बाद गर्दन की जकड़न में कमी" },
-        { value: "0", label: "हमारे प्रोटोकॉल में आवश्यक स्टेरॉयड इंजेक्शन" }
-      ],
-      bn: [
-        { value: "৯০%+", label: "৬৫ বছরের বেশি বয়সী মানুষের মধ্যে এই সমস্যা দেখা যায়" },
-        { value: "৯৪%", label: "২১ দিন পর ঘাড়ের শক্ত ভাব কমে যাওয়া" },
-        { value: "০", label: "আমাদের প্রোটোকলে প্রয়োজনীয় স্টেরয়েড ইনজেকশন" }
-      ],
-      pa: [
-        { value: "90%+", label: "65 ਸਾਲ ਤੋਂ ਵੱਧ ਉਮਰ ਦੇ ਲੋਕਾਂ ਵਿੱਚ ਇਹ ਸਥਿਤੀ ਹੁੰਦੀ ਹੈ" },
-        { value: "94%", label: "21 ਦਿਨਾਂ ਬਾਅਦ ਗਰਦਨ ਦੇ ਅਕੜਾਅ ਵਿੱਚ ਕਮੀ" },
-        { value: "0", label: "ਸਾਡੇ ਪ੍ਰੋਟੋਕੋਲ ਵਿੱਚ ਲੋੜੀਂਦੇ ਸਟੀਰੌਇਡ ਟੀਕੇ" }
-      ]
+    strugglePoints: {
+      desc: { en: "Desc", hi: "Desc", bn: "Desc", pa: "Desc" },
+      items: { en: "Items", hi: "Items", bn: "Items", pa: "Items" },
+      title: { en: "Title", hi: "Title", bn: "Title", pa: "Title" },
+      truth: { en: "Truth", hi: "Truth", bn: "Truth", pa: "Truth" },
     },
-
-    faqs: {
-      en: [
-        { q: "Can cervical spondylosis cause dizziness?", a: "Yes, compression of the vertebral artery or irritation of the sympathetic nerves in the neck can lead to vertigo or dizziness." },
-        { q: "Is a special pillow necessary?", a: "A supportive pillow that maintains the natural curve of the neck is highly recommended to prevent further disc strain." }
-      ],
-      hi: [
-        { q: "क्या सर्वाइकल स्पॉन्डिलोसिस से चक्कर आ सकते हैं?", a: "हाँ, गर्दन में कशेरुका धमनी के संपीड़न या नसों में जलन से चक्कर आ सकते हैं।" },
-        { q: "क्या विशेष तकिया आवश्यक है?", a: "एक सहायक तकिया जो गर्दन के प्राकृतिक वक्र को बनाए रखता है, अत्यधिक अनुशंसित है।" }
-      ],
-      bn: [
-        { q: "সার্ভাইকাল স্পন্ডাইলোসিস কি মাথা ঘোরা ঘটাতে পারে?", a: "হ্যাঁ, ঘাড়ের ধমনীতে চাপ বা স্নায়ুর উত্তেজনার ফলে মাথা ঘোরা হতে পারে।" },
-        { q: "বিশেষ বালিশ কি প্রয়োজনীয়?", a: "একটি সহায়ক বালিশ যা ঘাড়ের স্বাভাবিক বক্রতা বজায় রাখে তা অত্যন্ত সুপারিশ করা হয়।" }
-      ],
-      pa: [
-        { q: "ਕੀ ਸਰਵਾਈਕਲ ਸਪੌਂਡੀਲੋਸਿਸ ਕਾਰਨ ਚੱਕਰ ਆ ਸਕਦੇ ਹਨ?", a: "ਹਾਂ, ਗਰਦਨ ਵਿੱਚ ਧਮਣੀ ਦੇ ਦਬਾਅ ਜਾਂ ਨਸਾਂ ਵਿੱਚ ਜਲਣ ਕਾਰਨ ਚੱਕਰ ਆ ਸਕਦੇ ਹਨ।" },
-        { q: "ਕੀ ਵਿਸ਼ੇਸ਼ ਸਿਰਹਾਣਾ ਜ਼ਰੂਰੀ ਹੈ?", a: "ਇੱਕ ਸਹਾਇਕ ਸਿਰਹਾਣਾ ਜੋ ਗਰਦਨ ਦੇ ਕੁਦਰਤੀ ਮੋੜ ਨੂੰ ਬਣਾਈ ਰੱਖਦਾ ਹੈ, ਦੀ ਬਹੁਤ ਸਿਫਾਰਸ਼ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।" }
-      ]
-    },
-
-    whenToSeek: {
-      en: [
-        "Tingling, numbness or weakness in your arms, hands, legs or feet",
-        "Lack of coordination and difficulty walking",
-        "Loss of bladder or bowel control",
-        "Chronic headaches originating from the base of the skull"
-      ],
-      hi: [
-        "आपकी बाहों, हाथों, पैरों या पंजों में झुनझुनी, सुन्नपन या कमजोरी",
-        "समन्वय की कमी और चलने में कठिनाई",
-        "मूत्राशय या आंत के नियंत्रण में कमी",
-        "खोपड़ी के आधार से उत्पन्न होने वाला पुराना सिरदर्द"
-      ],
-      bn: [
-        "হাত, পা বা পাতায় ঝিনঝিন করা, অসাড়তা বা দুর্বলতা",
-        "শরীরের ভারসাম্যের অভাব এবং হাঁটতে অসুবিধা",
-        "মূত্রাশয় বা অন্ত্রের নিয়ন্ত্রণ হারানো",
-        "মাথার খুলির নিচ থেকে উৎপন্ন দীর্ঘস্থায়ী মাথাব্যথা"
-      ],
-      pa: [
-        "ਤੁਹਾਡੀਆਂ ਬਾਹਾਂ, ਹੱਥਾਂ, ਲੱਤਾਂ ਜਾਂ ਪੈਰਾਂ ਵਿੱਚ ਝੁਣਝੁਣੀ, ਸੁੰਨ ਹੋਣਾ ਜਾਂ ਕਮਜ਼ੋਰੀ",
-        "ਤਾਲਮੇਲ ਦੀ ਕਮੀ ਅਤੇ ਚੱਲਣ ਵਿੱਚ ਮੁਸ਼ਕਲ",
-        "ਬਲੈਡਰ ਜਾਂ ਆਂਦਰਾਂ ਦੇ ਕੰਟਰੋਲ ਵਿੱਚ ਕਮੀ",
-        "ਖੋਪੜੀ ਦੇ ਅਧਾਰ ਤੋਂ ਪੈਦਾ ਹੋਣ ਵਾਲਾ ਲੰਬੇ ਸਮੇਂ ਦਾ ਸਿਰ ਦਰਦ"
-      ]
-    }
   },
 
   // ========== FROZEN SHOULDER PAGE ==========
@@ -770,7 +876,7 @@ export const translations = {
         "Persistent lower back or neck pain lasting >6 weeks",
         "Pain that worsens when sitting for long periods",
         "Numbness or 'pins and needles' in your extremities",
-        "Noticeable loss of flexibility in the spine"
+      "Noticeable loss of flexibility in the spine"
       ],
       hi: [
         "पीठ के निचले हिस्से या गर्दन में 6 सप्ताह से अधिक समय तक रहने वाला दर्द",
@@ -790,7 +896,13 @@ export const translations = {
         "ਹੱਥਾਂ ਜਾਂ ਪੈਰਾਂ ਵਿੱਚ ਸੁੰਨ ਹੋਣਾ ਜਾਂ ਝੁਣਝੁਣੀ",
         "ਰੀੜ੍ਹ ਦੀ ਲਚਕਤਾ ਵਿੱਚ ਸਪੱਸ਼ਟ ਕਮੀ"
       ]
-    }
+    },
+    strugglePoints: {
+      desc: { en: "Desc", hi: "Desc", bn: "Desc", pa: "Desc" },
+      items: { en: "Items", hi: "Items", bn: "Items", pa: "Items" },
+      title: { en: "Title", hi: "Title", bn: "Title", pa: "Title" },
+      truth: { en: "Truth", hi: "Truth", bn: "Truth", pa: "Truth" },
+    },
   },
 
   // ========== MUSCLE FIBROSIS PAGE ==========

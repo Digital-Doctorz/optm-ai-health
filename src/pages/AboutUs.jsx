@@ -233,17 +233,17 @@ export default function AboutUs() {
           <div className="grid md:grid-cols-2 gap-12">
              <div className="bg-blue-50 rounded-2xl p-8 lg:p-10 border border-blue-100">
                <Target className="w-12 h-12 text-blue-600 mb-6" />
-               <h3 className="text-2xl font-bold text-gray-900 mb-4">Our Mission</h3>
+               <h3 className="text-2xl font-bold text-gray-900 mb-4">{t('aboutUs.missionTitle')}</h3>
                <p className="text-lg text-gray-700 leading-relaxed">
-                 To eliminate chronic pain without surgery by harnessing the power of Artificial Intelligence and Phytomedicine. We strive to provide a natural, safe, and effective alternative to painkillers and invasive procedures, restoring quality of life for patients worldwide.
+                 {t('aboutUs.missionDesc')}
                </p>
              </div>
              
              <div className="bg-green-50 rounded-2xl p-8 lg:p-10 border border-green-100">
                <Heart className="w-12 h-12 text-green-600 mb-6" />
-               <h3 className="text-2xl font-bold text-gray-900 mb-4">Our Vision</h3>
+               <h3 className="text-2xl font-bold text-gray-900 mb-4">{t('aboutUs.visionTitle')}</h3>
                <p className="text-lg text-gray-700 leading-relaxed">
-                 A world where chronic pain is no longer a life sentence. We envision a future where advanced diagnostics prevent irreversible damage, and natural healing protocols are the first line of defense against musculoskeletal disorders.
+                 {t('aboutUs.visionDesc')}
                </p>
              </div>
           </div>

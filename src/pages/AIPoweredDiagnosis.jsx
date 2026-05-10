@@ -77,11 +77,11 @@ export default function AIPoweredDiagnosisPage() {
       {/* Medical Author Byline */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
         <MedicalAuthorByline
-          author="OPTM Healthcare Medical Team"
-          reviewedBy="Dr. Apurba Ganguly, PhD Biochemistry"
+          author={t('aiDiagnosis.authorByline.author')}
+          reviewedBy={t('aiDiagnosis.authorByline.reviewedBy')}
           lastUpdated="2026-01-30"
           nextReviewDue="2026-04-30"
-          readTime="8 min"
+          readTime={`8 min ${t('aiDiagnosis.authorByline.readTime')}`}
         />
       </div>
 
@@ -101,18 +101,18 @@ export default function AIPoweredDiagnosisPage() {
             </div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              Why Does My <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-700 to-blue-600">MRI Show Nothing</span> When My Pain Is Severe?
+              {t('aiDiagnosis.heroHeading')}
             </h1>
             
             {/* Direct Answer Block - 40-60 words */}
             <div className="bg-purple-50 border-2 border-purple-200 rounded-xl p-6 max-w-4xl mx-auto mb-6">
               <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
-                MRI detects structural damage but misses <strong className="text-purple-700">cellular-level inflammation</strong> driving early pain. OPTM's AI biomarker analysis identifies 40+ cytokines (IL-6, TNF-alpha, CRP) and inflammatory markers in blood serum—revealing muscle degeneration 3-5 years before structural changes appear on imaging. This explains the "MRI-negative" chronic pain phenomenon with <strong>97% diagnostic accuracy</strong>.
+                {t('aiDiagnosis.answerBlock')}
               </p>
             </div>
             
             <p className="text-lg text-gray-600 max-w-4xl mx-auto leading-relaxed mb-8">
-              Discover how AI-powered muscle age analysis detects pain sources that traditional radiology misses
+              {t('aiDiagnosis.subHeadline')}
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
@@ -316,20 +316,7 @@ export default function AIPoweredDiagnosisPage() {
             </h3>
             
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {[
-                "Inflammatory markers (IL-6, TNF-alpha, CRP)",
-                "Oxidative stress indicators (MDA, SOD, GPx)",
-                "Mitochondrial function parameters",
-                "Metabolic health markers (HbA1c, insulin)",
-                "Cartilage degradation biomarkers (CTX-II)",
-                "Muscle protein synthesis indicators",
-                "Hormone levels affecting muscle health",
-                "Nutrient deficiency patterns",
-                "Genetic predisposition factors",
-                "Pain pathway activation markers",
-                "Tissue regeneration capacity",
-                "Immune system dysfunction patterns"
-              ].map((item, index) => (
+              {t('aiDiagnosis.biomarkers').map((item, index) => (
                 <div key={index} className="flex items-start">
                   <CheckCircle className="w-5 h-5 text-purple-700 mr-2 flex-shrink-0 mt-0.5" />
                   <span className="text-gray-700 text-sm">{item}</span>
@@ -417,10 +404,10 @@ export default function AIPoweredDiagnosisPage() {
               }
             ]}
             internalData={{
-              description: "OPTM Healthcare AI system validated against 1,450 patient cases showing 97% accuracy in identifying pain sources missed by MRI/X-ray",
+              description: t('aiDiagnosis.citationInternal.description'),
               sampleSize: "1450",
               timeframe: "2020-2024",
-              limitations: "Retrospective analysis. AI accuracy validated against clinical outcomes at 12-week follow-up, not against gold-standard biopsy."
+              limitations: t('aiDiagnosis.citationInternal.limitations')
             }}
           />
         </div>
@@ -430,13 +417,8 @@ export default function AIPoweredDiagnosisPage() {
       <section className="py-12 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <MedicalSafetyDisclaimer
-            condition="chronic pain"
-            emergencySymptoms={[
-              "Sudden severe pain with fever suggesting infection",
-              "Progressive neurological deficits (numbness, weakness)",
-              "Severe trauma requiring immediate imaging",
-              "Red flag symptoms: unexplained weight loss, night pain, age <20 or >55 with new onset pain"
-            ]}
+            condition={t('aiDiagnosis.safetyDisclaimer.condition')}
+            emergencySymptoms={t('aiDiagnosis.safetyDisclaimer.emergencySymptoms')}
           />
         </div>
       </section>
