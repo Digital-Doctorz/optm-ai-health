@@ -53,7 +53,7 @@ const citations = [
     type: "Peer-Reviewed Publications",
     journal: "Longdom Publishing SL (Clinical & Cellular Immunology Journal)",
     year: "2024",
-    url: "https://www.longdom.org/author-profile/apurba-ga-19413",
+    url: "https://www.longdom.org/author-profile/apurba-ganguly-19413",
     relevance: "Dr. Ganguly's immunological research supporting the anti-inflammatory mechanisms of OPTM's phyto-molecular therapy"
   },
   {
@@ -63,7 +63,7 @@ const citations = [
     type: "Research Index",
     journal: "SciProfiles",
     year: "2024",
-    url: "https://sciprofiles.com/profile/apurba-ganguly",
+    url: "https://sciprofiles.com/profile/664653",
     relevance: "Indexed catalogue of Dr. Ganguly's peer-reviewed publications in biochemistry and clinical phytomedicine"
   }
 ];
@@ -98,7 +98,7 @@ export default function EvidenceBlock() {
           <p className="text-xs text-blue-700 mt-3 font-medium">
             All citations below are authored or co-authored by Dr. Apurba Ganguly — Founder & Chief Research Officer, OPTM Healthcare. View full publication list at{" "}
             <a href="https://www.researchgate.net/profile/Apurba-Ganguly" target="_blank" rel="noopener noreferrer" className="underline hover:text-blue-900">ResearchGate</a>{" "}or{" "}
-            <a href="https://sciprofiles.com/profile/apurba-ganguly" target="_blank" rel="noopener noreferrer" className="underline hover:text-blue-900">SciProfiles</a>.
+            <a href="https://sciprofiles.com/profile/664653" target="_blank" rel="noopener noreferrer" className="underline hover:text-blue-900">SciProfiles</a>.
           </p>
         </div>
 
