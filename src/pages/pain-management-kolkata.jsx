@@ -58,14 +58,14 @@ export default function PainManagementKolkataPage() {
   // Hero slides with SEO-optimized content for Kolkata
   const heroSlides = [
     {
-      badge: "97% AI Diagnostic Accuracy",
+      badge: "🔬 Kolkata's Only AI Biomarker Pain Clinic — Gariahat",
       title: {
-        main: "AI Muscle Testing",
-        highlight: "Revolutionary Diagnostics",
-        location: "in Gariahat",
+        main: "Decades of Pain.",
+        highlight: "Answers in One Visit.",
+        location: "Gariahat, Kolkata.",
       },
-      description: "Our revolutionary AI system at the Gariahat clinic analyzes biomarkers from simple blood tests to determine muscle age and identify pain sources with 97% accuracy. This precision diagnostic approach far exceeds traditional MRI scans, revealing the true biological age of your muscles.",
-      stats: { value: "10K+", label: "Kolkata Patients Treated" },
+      description: "Most Kolkata patients come to us after 3–5 specialists, years of pain medication, and sometimes a surgery that didn't fix anything. Our AI reads 40+ biomarkers from your blood and finds what everyone else missed — in one session, for ₹990. 10,000+ Kolkata patients. 97% diagnostic accuracy.",
+      stats: { value: "10K+", label: "Kolkata Patients Healed" },
       icon: Brain
     }
   ];
@@ -465,13 +465,10 @@ export default function PainManagementKolkataPage() {
               className="text-center mb-12"
             >
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-                Advanced Pain Management Treatments in{" "}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">
-                  Kolkata
-                </span>
+                This Isn't "Alternative Medicine." It's Biochemistry That Works.
               </h2>
               <p className="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto">
-                Experience cutting-edge medical technology combined with natural healing methods at our Gariahat clinic
+                At our Gariahat clinic, every treatment decision is backed by your blood data — not intuition, not generic protocols. Here's what we actually do for you.
               </p>
             </motion.div>
 
@@ -523,13 +520,10 @@ export default function PainManagementKolkataPage() {
               className="text-center mb-12"
             >
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-                Conditions We Treat Successfully{" "}
-                <span className="text-gray-900">
-                  at Our Kolkata Clinic
-                </span>
+                Conditions We Reverse — Not Just Manage — at Our Kolkata Clinic
               </h2>
               <p className="text-center text-gray-600 mt-4 max-w-3xl mx-auto">
-                Our advanced AI diagnostics and natural treatments have helped thousands of patients overcome chronic pain conditions
+                Management means living with it. Reversal means fixing it. These are the conditions our Kolkata patients have walked away from — permanently, without surgery.
               </p>
             </motion.div>
 
@@ -778,7 +772,7 @@ export default function PainManagementKolkataPage() {
               className="text-center mb-12"
             >
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-                Frequently Asked Questions
+                What Kolkata Patients Ask Before Their First Visit
               </h2>
             </motion.div>
 

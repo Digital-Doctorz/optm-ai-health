@@ -66,11 +66,11 @@ export default function DegenerativeDiscDiseasePage() {
             </div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              {t('degenerativeDisc.title')}
+              Your Disc Didn't Just "Slip." Your Spine Lost Its Support System — Here's What That Means for You.
             </h1>
             
             <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed mb-8">
-              {t('degenerativeDisc.subtitle')}
+              Degenerative disc disease sounds terrifying. It isn't a disease, and it isn't a life sentence. It's what happens when the muscles holding your spine together weaken silently over years — until one day the disc gives way and takes the blame. Fix the muscles, and the disc heals. Our AI finds exactly which ones are failing. 96% of patients avoid surgery.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
@@ -121,11 +121,11 @@ export default function DegenerativeDiscDiseasePage() {
               viewport={{ once: true }}
             >
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-                {t('degenerativeDisc.strugglePoints.title')}
+                If Your Back Pain Has Been Going On for More Than 3 Months — This Is Exactly Why.
               </h2>
               
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                {t('degenerativeDisc.strugglePoints.desc')}
+                Look, you didn't get degenerative disc disease overnight. It built up quietly — years of weakening spinal muscles, poor posture, metabolic changes your GP never tested for. By the time the pain becomes unbearable, the structural damage is real. But here's what nobody tells you: the structural damage isn't what's causing 80% of your pain. The inflammation and muscle dysfunction around it is. And that, we can reverse.
               </p>
 
               <div className="space-y-4 mb-8">
@@ -176,11 +176,9 @@ export default function DegenerativeDiscDiseasePage() {
             transition={{ duration: 0.8 }}
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-              {language === 'en' ? 'Ready to Live Without Chronic Back Pain?' : 
-               language === 'hi' ? 'क्या आप पीठ के पुराने दर्द के बिना जीने के लिए तैयार हैं?' :
-               language === 'bn' ? 'আপনি কি পিঠের ব্যথা ছাড়াই বাঁচতে প্রস্তুত?' :
-               'ਕੀ ਤੁਸੀਂ ਪਿੱਠ ਦੇ ਪੁਰਾਣੇ ਦਰਦ ਤੋਂ ਬਿਨਾਂ ਜੀਣ ਲਈ ਤਿਆਰ ਹੋ?'}
+              You've Tried Everything Else. Try the One Thing That Actually Looks for the Root Cause.
             </h2>
+            <p className="text-blue-100 text-lg mb-6 max-w-2xl mx-auto">For ₹990 — a complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for.</p>
             
             <motion.button
               whileHover={{ scale: 1.05 }}
