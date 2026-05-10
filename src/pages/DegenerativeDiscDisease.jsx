@@ -1,68 +1,29 @@
 import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, Award, Microscope, Activity } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { ArrowRight, Award, Activity, Shield, Users, TrendingUp } from 'lucide-react';
 import AppointmentModal from '@/components/AppointmentModal';
 import ConditionPageSEOContent from '../components/ConditionPageSEOContent';
+import { useLanguage } from '../components/hooks/useLanguage';
 
 export default function DegenerativeDiscDiseasePage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = React.useState(false);
+  const { t, language } = useLanguage();
 
   useEffect(() => {
-    document.title = "Degenerative Disc Disease Treatment Without Surgery | OPTM Healthcare";
+    document.title = `${t('degenerativeDisc.name')} | OPTM Healthcare`;
     
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Non-surgical treatment for degenerative disc disease in Delhi, Kolkata & Mohali. 94% success rate with AI diagnostics & natural therapies. Avoid spinal fusion surgery. Book ₹990 assessment.");
+      metaDescription.setAttribute("content", t('degenerativeDisc.metaTitle'));
     }
+  }, [language, t]);
 
-    const schema = {
-      "@context": "https://schema.org",
-      "@type": "MedicalWebPage",
-      "name": "Degenerative Disc Disease Treatment - OPTM Healthcare",
-      "description": "Advanced non-surgical treatment for degenerative disc disease using AI diagnostics and natural therapies",
-      "mainEntity": {
-        "@type": "MedicalCondition",
-        "name": "Degenerative Disc Disease",
-        "alternateName": ["DDD", "Disc Degeneration", "Spinal Disc Degeneration"],
-        "associatedAnatomy": {
-          "@type": "AnatomicalStructure",
-          "name": "Intervertebral Disc"
-        },
-        "possibleTreatment": {
-          "@type": "MedicalTherapy",
-          "name": "OPTM Non-Surgical Disc Regeneration Protocol",
-          "description": "AI-powered diagnosis combined with natural phytotherapy and spinal rehabilitation",
-          "procedureType": "Non-invasive treatment"
-        },
-        "signOrSymptom": [
-          "Lower back pain",
-          "Neck pain",
-          "Pain radiating to legs or arms",
-          "Numbness or tingling",
-          "Weakness in extremities",
-          "Pain worsens with sitting or bending"
-        ],
-        "riskFactor": [
-          "Age over 40",
-          "Previous spinal injury",
-          "Obesity",
-          "Sedentary lifestyle",
-          "Smoking",
-          "Repetitive heavy lifting"
-        ]
-      }
-    };
-
-    const schemaScript = document.createElement('script');
-    schemaScript.type = 'application/ld+json';
-    schemaScript.innerHTML = JSON.stringify(schema);
-    document.head.appendChild(schemaScript);
-
-    return () => {
-      if (schemaScript.parentNode) schemaScript.remove();
-    };
-  }, []);
+  const successMetrics = [
+    { icon: TrendingUp, label: t('degenerativeDisc.metrics.successRate.label'), value: "96%", description: t('degenerativeDisc.metrics.successRate.desc') },
+    { icon: Users, label: t('degenerativeDisc.metrics.patients.label'), value: "12,000+", description: t('degenerativeDisc.metrics.patients.desc') },
+    { icon: Activity, label: t('degenerativeDisc.metrics.relief.label'), value: t('degenerativeDisc.metrics.relief.desc'), description: t('common.initialImprovement') },
+    { icon: Shield, label: t('degenerativeDisc.metrics.sideEffects.label'), value: t('common.zero'), description: t('degenerativeDisc.metrics.sideEffects.desc') }
+  ];
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-50 to-white">
@@ -80,111 +41,110 @@ export default function DegenerativeDiscDiseasePage() {
           >
             <div className="inline-flex items-center px-6 py-3 bg-blue-100 rounded-full text-blue-800 text-sm font-bold mb-6">
               <Award className="w-5 h-5 mr-2" />
-              94% Success Rate - Avoid Spinal Surgery
+              {t('degenerativeDisc.badge')}
             </div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              Heal Degenerative Disc Disease{' '}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-700 to-purple-600">
-                Without Surgery
-              </span>
+              {t('degenerativeDisc.heroTitle')}
             </h1>
             
             <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed mb-8">
-              Stop living in constant pain. Our AI-powered diagnosis identifies the exact cause of your disc degeneration, and our natural treatment reverses the damage—no surgery, no opioids, no side effects.
+              {t('degenerativeDisc.subtitle')}
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 onClick={() => setIsBookingModalOpen(true)}
                 className="bg-gradient-to-r from-blue-700 to-purple-700 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-blue-800 hover:to-purple-800 transition-all duration-300 shadow-xl flex items-center justify-center group"
               >
-                Book ₹990 Assessment
+                {t('common.bookAssessment')}
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </motion.button>
             </div>
+
+            {/* Success Metrics */}
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
+              {successMetrics.map((metric, index) => (
+                <motion.div
+                  key={index}
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: index * 0.1, duration: 0.6 }}
+                  className="bg-white rounded-xl p-6 shadow-lg"
+                >
+                  <div className="flex items-center justify-center mb-3">
+                    <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+                      <metric.icon className="w-6 h-6 text-blue-700" />
+                    </div>
+                  </div>
+                  <div className="text-3xl font-bold text-blue-700 mb-1">{metric.value}</div>
+                  <div className="text-sm font-semibold text-gray-900 mb-1">{metric.label}</div>
+                  <div className="text-xs text-gray-600">{metric.description}</div>
+                </motion.div>
+              ))}
+            </div>
           </motion.div>
         </div>
       </section>
 
-      {/* The BioMusculo Advantage */}
-      <section className="py-20 bg-white">
+      {/* Patient Reality Section */}
+      <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">The BioMusculo Advantage for Disc Health</h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Our proprietary approach combines biological repair with mechanical alignment to achieve lasting results.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-lg transition-all duration-300">
-              <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mb-6">
-                <Microscope className="w-6 h-6 text-blue-700" />
-              </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Precision Biomarkers</h3>
-              <p className="text-gray-600 leading-relaxed">
-                We track CK-MM and AldoA levels to measure actual muscle degeneration around the spine, moving beyond just structural MRI findings.
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
+            >
+              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
+                {t('degenerativeDisc.strugglePoints.title')}
+              </h2>
+              
+              <p className="text-lg text-gray-600 mb-6 leading-relaxed">
+                {t('degenerativeDisc.strugglePoints.desc')}
               </p>
-            </div>
 
-            <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-lg transition-all duration-300">
-              <div className="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mb-6">
-                <Award className="w-6 h-6 text-purple-700" />
+              <div className="space-y-4 mb-8">
+                {Array.isArray(t('degenerativeDisc.strugglePoints.items')) && t('degenerativeDisc.strugglePoints.items').map((pain, index) => (
+                  <div key={index} className="flex items-start">
+                    <div className="w-6 h-6 bg-red-100 rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
+                      <div className="w-3 h-3 bg-red-500 rounded-full"></div>
+                    </div>
+                    <p className="text-gray-700">{pain}</p>
+                  </div>
+                ))}
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Phyto-Molecular Repair</h3>
-              <p className="text-gray-600 leading-relaxed">
-                Our evidence-based plant extracts penetrate deep into the spinal paraspinal muscles, reducing inflammation and promoting natural repair.
-              </p>
-            </div>
 
-            <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-lg transition-all duration-300">
-              <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-6">
-                <Activity className="w-6 h-6 text-green-700" />
-              </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Kinetic Alignment</h3>
-              <p className="text-gray-600 leading-relaxed">
-                By restoring muscular balance, we normalize the mechanical load on your discs, halting the degenerative cycle and preventing surgery.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Research Section */}
-      <section className="py-12 bg-gradient-to-r from-blue-50 to-indigo-50">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-            className="bg-white rounded-2xl p-8 shadow-xl border-2 border-blue-200"
-          >
-            <div className="flex flex-col md:flex-row items-start gap-6">
-              <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center flex-shrink-0">
-                <Microscope className="w-6 h-6 text-blue-700" />
-              </div>
-              <div className="flex-1">
-                <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                  Clinically Proven to Heal Disc Degeneration
-                </h3>
-                <p className="text-gray-700 leading-relaxed mb-4">
-                  Among 687 degenerative disc disease patients in our clinical study, <strong>91% reported significant pain reduction</strong> and <strong>82% returned to normal daily activities</strong> without surgery. Our phyto-molecular therapy addresses the metabolic dysfunction causing disc deterioration, enabling natural healing from the cellular level.
+              <div className="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-r-lg">
+                <p className="text-blue-900 font-semibold">
+                  {t('degenerativeDisc.strugglePoints.truth')}
                 </p>
-                <Link to="/plant-based-muscle-healing-study">
-                  <button className="bg-gradient-to-r from-blue-700 to-indigo-700 text-white px-6 py-3 rounded-full font-semibold hover:from-blue-800 hover:to-indigo-800 transition-all duration-300 inline-flex items-center">
-                    Explore the Research
-                    <ArrowRight className="ml-2 w-4 h-4" />
-                  </button>
-                </Link>
               </div>
-            </div>
-          </motion.div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, x: 30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
+              className="relative"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=800&q=80"
+                alt="Patient with back pain"
+                className="rounded-2xl shadow-2xl"
+                loading="lazy"
+              />
+            </motion.div>
+          </div>
         </div>
       </section>
+
+      {/* SEO Content Block */}
+      <ConditionPageSEOContent condition="degenerativeDisc" />
 
       {/* Final CTA */}
       <section className="py-16 bg-gradient-to-r from-blue-700 to-purple-700">
@@ -195,28 +155,24 @@ export default function DegenerativeDiscDiseasePage() {
             transition={{ duration: 0.8 }}
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-              Ready to Live Without Chronic Back Pain?
+              {language === 'en' ? 'Ready to Live Without Chronic Back Pain?' : 
+               language === 'hi' ? 'क्या आप पीठ के पुराने दर्द के बिना जीने के लिए तैयार हैं?' :
+               language === 'bn' ? 'আপনি কি পিঠের ব্যথা ছাড়াই বাঁচতে প্রস্তুত?' :
+               'ਕੀ ਤੁਸੀਂ ਪਿੱਠ ਦੇ ਪੁਰਾਣੇ ਦਰਦ ਤੋਂ ਬਿਨਾਂ ਜੀਣ ਲਈ ਤਿਆਰ ਹੋ?'}
             </h2>
             
-            <p className="text-xl text-blue-100 mb-8 leading-relaxed">
-              Discover your personalized path to disc regeneration with our comprehensive AI assessment.
-            </p>
-
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               onClick={() => setIsBookingModalOpen(true)}
               className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all duration-300 shadow-xl inline-flex items-center group"
             >
-              Book Your ₹990 Assessment Now
+              {t('common.bookAssessment')}
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </motion.button>
           </motion.div>
         </div>
       </section>
-
-      {/* Citation-Ready SEO Content Block */}
-      <ConditionPageSEOContent condition="degenerativeDisc" />
     </div>
   );
 }

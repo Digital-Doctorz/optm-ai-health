@@ -26,12 +26,12 @@ export function LanguageProvider({ children }) {
   }, [language]);
 
   const t = useMemo(() => {
-    const translate = (keys) => {
+    const translate = (keys, params = {}) => {
       const keyParts = keys.split('.');
       let result = translations;
       
       for (const part of keyParts) {
-        if (result[part]) {
+        if (result && result[part] !== undefined) {
           result = result[part];
         } else {
           console.warn(`Translation key not found: ${keys}`);
@@ -39,15 +39,42 @@ export function LanguageProvider({ children }) {
         }
       }
       
-      // Return the translation for the current language or fallback to English
-      if (typeof result === 'object' && result[language]) {
-        return result[language];
-      } else if (typeof result === 'object' && result['en']) {
-        console.warn(`Translation missing for language '${language}' at key '${keys}', falling back to English`);
-        return result['en'];
-      }
+      const getTranslation = (val) => {
+        if (val === null || val === undefined) return val;
+        
+        // If it's a direct translation object {en: '...', hi: '...'}
+        if (typeof val === 'object' && !Array.isArray(val)) {
+          // Check if this object is a translation leaf
+          if (val[language] !== undefined || val['en'] !== undefined) {
+             return val[language] !== undefined ? val[language] : val['en'];
+          }
+          
+          // If it's a nested structure (like an object of translations)
+          const translatedObj = {};
+          for (const [k, v] of Object.entries(val)) {
+            translatedObj[k] = getTranslation(v);
+          }
+          return translatedObj;
+        }
+        
+        // If it's an array (like stats or faqs)
+        if (Array.isArray(val)) {
+          return val.map(item => getTranslation(item));
+        }
+        
+        // If it's a string, handle params
+        if (typeof val === 'string' && params) {
+          let str = val;
+          Object.entries(params).forEach(([key, value]) => {
+            str = str.replace(new RegExp(`{${key}}`, 'g'), value);
+          });
+          return str;
+        }
+        
+        return val;
+      };
       
-      return keys;
+      return getTranslation(result);
     };
     return translate;
   }, [language]);
