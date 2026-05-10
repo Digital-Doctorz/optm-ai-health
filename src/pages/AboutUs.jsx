@@ -196,10 +196,13 @@ export default function AboutUs() {
                   {t('aboutUs.founderBadge')}
                 </div>
                 <h2 className="text-3xl font-bold text-gray-900 mb-6">
-                  A Visionary in <span className="text-purple-600">Pain Management</span>
+                  He Was Told It Couldn't Be Done. <span className="text-purple-600">He Did It Anyway.</span>
                 </h2>
+                <p className="text-lg text-gray-600 mb-4 leading-relaxed">
+                  In the 1980s, Dr. Apurba Ganguly — a PhD biochemist with a relentless obsession with <em>why</em> — started asking a question nobody else was asking: "What if chronic joint pain isn't primarily a joint problem?" Three decades, 100,000+ patients, and a European Medical Association award later, he has his answer. And yours.
+                </p>
                 <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-                  {t('aboutUs.founderBio')}
+                  His research uncovered that most musculoskeletal pain begins with hidden muscle degeneration — a condition he termed <strong>MD-OADs</strong> — that standard MRIs and X-rays completely miss. His response? Build an AI that doesn't miss it. And then develop the world's most targeted plant-molecular therapy to reverse it.
                 </p>
                 
                 <div className="space-y-4 mb-8">
@@ -226,24 +229,24 @@ export default function AboutUs() {
       <section id="our-story" className="py-20">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">{t('aboutUs.title')}</h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">{t('aboutUs.subtitle')}</p>
+            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">We Started Because the System Was Failing Real People</h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">Since 1989, one question has driven everything we do: <em>what if we could give people their lives back — without surgery, without steroids, and without a lifetime of painkillers?</em></p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-12">
              <div className="bg-blue-50 rounded-2xl p-8 lg:p-10 border border-blue-100">
                <Target className="w-12 h-12 text-blue-600 mb-6" />
-               <h3 className="text-2xl font-bold text-gray-900 mb-4">{t('aboutUs.missionTitle')}</h3>
+               <h3 className="text-2xl font-bold text-gray-900 mb-4">Our Mission</h3>
                <p className="text-lg text-gray-700 leading-relaxed">
-                 {t('aboutUs.missionDesc')}
+                 To make precision, AI-driven pain treatment accessible to every patient across India — not just the privileged few. We believe nobody should have to choose between living in pain and risking their life on an operating table. So we built a third option: <strong>science-backed, root-cause treatment that works.</strong> For real people. With real results.
                </p>
              </div>
              
              <div className="bg-green-50 rounded-2xl p-8 lg:p-10 border border-green-100">
                <Heart className="w-12 h-12 text-green-600 mb-6" />
-               <h3 className="text-2xl font-bold text-gray-900 mb-4">{t('aboutUs.visionTitle')}</h3>
+               <h3 className="text-2xl font-bold text-gray-900 mb-4">Our Vision</h3>
                <p className="text-lg text-gray-700 leading-relaxed">
-                 {t('aboutUs.visionDesc')}
+                 A world where <em>"you'll just have to live with it"</em> is no longer an acceptable medical answer. We envision a future where every person with chronic pain gets a precise biological diagnosis — not a guess — and a personalised treatment plan that gives them back their mobility, their sleep, and their joy. That future exists today at OPTM.
                </p>
              </div>
           </div>
@@ -254,7 +257,8 @@ export default function AboutUs() {
       <section className="py-20 bg-gray-900 text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl lg:text-4xl font-bold mb-6">{t('aboutUs.valuesTitle')}</h2>
+            <h2 className="text-3xl lg:text-4xl font-bold mb-4">The Four Things We'll Never Compromise On</h2>
+            <p className="text-gray-400 max-w-2xl mx-auto mb-6">These aren't values we put on a poster. They're the reason 100,000+ patients trusted us with their health.</p>
             <div className="h-1 w-20 bg-green-500 mx-auto rounded-full"></div>
           </div>
           
@@ -287,17 +291,18 @@ export default function AboutUs() {
             
             <div className="relative z-10 max-w-3xl mx-auto">
               <h2 className="text-3xl lg:text-5xl font-bold mb-6">
-                {t('scientificRevolution.ctaTitle')}
+                Ready to Find Out What's Actually Causing Your Pain?
               </h2>
               <p className="text-green-100 text-xl mb-10 leading-relaxed">
-                {t('scientificRevolution.ctaDesc')}
+                For ₹990, you get a complete AI biomarker assessment, a one-on-one consultation with a pain specialist, and a personalised report that explains — in plain language — exactly what's going on in your body and what we can do about it. No pressure. No obligation. Just answers.
               </p>
               <button
                 onClick={() => setIsBookingModalOpen(true)}
                 className="bg-white text-green-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-green-50 transition-all shadow-xl transform hover:scale-105"
               >
-                {t('bookingButton.text')}
+                Book My ₹990 Assessment
               </button>
+              <p className="text-green-200 text-sm mt-4">Includes AI Diagnosis + Expert Consultation + Full Health Report</p>
             </div>
           </div>
         </div>

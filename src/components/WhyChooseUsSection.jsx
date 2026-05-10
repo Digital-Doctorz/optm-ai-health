@@ -16,23 +16,23 @@ export default function WhyChooseUsSection() {
 
   const problemSolutions = [
     {
-      problem: "Traditional treatments that ignore your unique body chemistry and pain patterns.",
-      solution: "Personalized treatment protocols designed specifically for your biomarker profile.",
+      problem: "You've seen 3 doctors. Done physio. Tried every supplement. And you're still waking up at 3am in pain, wondering if this is just your life now.",
+      solution: "We run 40+ biomarker tests that most doctors have never heard of. In one visit, we know more about your muscle biology than years of X-rays and MRIs told you. That's where real treatment starts.",
       icon: Target
     },
     {
-      problem: "Generic treatments that only mask symptoms, not addressing the root cause of chronic pain.",
-      solution: "Our AI diagnostics identify the exact root cause with 97% accuracy for targeted healing.",
+      problem: "Your MRI said 'mild degeneration.' Your doctor shrugged. But your pain is a 8 out of 10. Something doesn't add up — and nobody's explaining it to you.",
+      solution: "Our AI cross-references your biomarkers against a database of 100,000+ cases to pinpoint exactly what's causing your pain — with 97% diagnostic accuracy. No more guessing. No more 'come back in 6 weeks.'",
       icon: Shield
     },
     {
-      problem: "Reliance on harmful drugs and risky surgeries with long recovery times.",
-      solution: "100% natural, non-surgical therapies with zero side effects, promoting true healing.",
+      problem: "You're terrified of surgery. You've heard the stories — 6 months recovery, complications, revision surgeries. But you're also scared the pain will never go away.",
+      solution: "89% of our patients who were told surgery was their only option avoided it completely. Our phytomolecular therapy works at the cellular level — rebuilding tissue, reducing inflammation, and restoring strength. Naturally.",
       icon: Zap
     },
     {
-      problem: "A one-size-fits-all approach that fails to deliver lasting results.",
-      solution: "Internationally awarded and scientifically validated protocols for sustainable pain relief.",
+      problem: "You've spent a small fortune on treatments that gave you 2 good weeks, then nothing. You're exhausted and you don't know who to trust anymore.",
+      solution: "OPTM's protocol is recognised by the Ministry of AYUSH, published in NIH-indexed journals, and has earned the Rose of Paracelsus — Europe's highest medical honour. This isn't alternative medicine. This is evidence-based science.",
       icon: Award
     },
   ];
@@ -104,7 +104,7 @@ export default function WhyChooseUsSection() {
             viewport={{ once: true }}
             className="inline-flex items-center px-4 sm:px-6 py-2 sm:py-3 bg-gradient-to-r from-green-100 to-emerald-100 rounded-full text-green-800 text-xs sm:text-sm font-bold mb-4 sm:mb-6 shadow-lg will-change-transform"
           >
-            Why Choose OPTM Healthcare?
+            Real Talk: What Makes Us Different
           </motion.div>
 
           <motion.h2
@@ -114,9 +114,9 @@ export default function WhyChooseUsSection() {
             viewport={{ once: true }}
             className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight px-2"
           >
-            The Smart Choice for{" "}
+            We Don't Treat Pain.{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">
-              Lasting Pain Relief
+              We Eliminate Its Cause.
             </span>
           </motion.h2>
           <motion.p
@@ -126,10 +126,10 @@ export default function WhyChooseUsSection() {
             viewport={{ once: true }}
             className="text-base sm:text-lg lg:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed px-2"
           >
-            Experience India's most advanced AI-driven pain management with personalized natural healing protocols. Available in{' '}
+            Think of your pain like a fire alarm going off. Most treatments throw water on the alarm — they silence the noise. We find where the fire actually started. That's why our results last. Available at our clinics in{' '}
             <Link to="/pain-management-delhi" className="text-green-700 hover:underline font-semibold will-change-transform">Delhi - South Extension</Link>,{' '}
             <Link to="/pain-management-kolkata" className="text-green-700 hover:underline font-semibold will-change-transform">Kolkata - Gariahat</Link>, and{' '}
-            <Link to="/pain-management-panchkula" className="text-green-700 hover:underline font-semibold will-change-transform">Panchkula - Sector 11</Link> clinics.
+            <Link to="/pain-management-panchkula" className="text-green-700 hover:underline font-semibold will-change-transform">Panchkula - Sector 11</Link>.
           </motion.p>
         </motion.div>
 
@@ -199,13 +199,13 @@ export default function WhyChooseUsSection() {
             onClick={() => setIsBookingModalOpen(true)}
             className="inline-flex items-center bg-gradient-to-r from-green-600 to-emerald-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-700 hover:to-emerald-700 transition-all shadow-xl transform hover:scale-105"
           >
-            Start Your Pain-Free Journey Today
+            Book Your ₹990 Assessment — Stop Guessing, Start Healing
             <ArrowRight className="ml-2 w-5 h-5" />
           </button>
           
           <p className="mt-4 text-sm text-gray-600">
             <CheckCircle className="w-4 h-4 inline text-green-600 mr-1" />
-            Complimentary AI Pain Assessment • No Obligation
+            Includes AI Biomarker Test + Expert Consultation + Personalised Report — All for ₹990
           </p>
         </motion.div>
       </div>
