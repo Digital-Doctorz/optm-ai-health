@@ -207,17 +207,17 @@ export default function OurProcessPage() {
             viewport={{ once: true }}
             className="inline-flex items-center px-4 sm:px-6 py-2 sm:py-3 bg-green-100 rounded-full text-green-800 text-xs sm:text-sm font-bold mb-4 sm:mb-6"
           >
-            {t('process.badge')}
+            No Guesswork. No Generic Physio. No Surgery Referrals.
           </motion.div>
 
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight">
-            {t('process.title').split(' ').slice(0, -3).join(' ')}{" "}
+            Four Steps That Actually{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">
-              {t('process.title').split(' ').slice(-3).join(' ')}
+              Fix the Problem — Not Just the Pain.
             </span>
           </h2>
           <p className="text-lg sm:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
-            {t('process.subtitle')}
+            Every step in our protocol is evidence-based, biomarker-driven, and designed around one goal: finding the exact biological reason your body is in pain — and reversing it. No guessing. No filler. Just precise, targeted healing that sticks.
           </p>
         </motion.div>
 
@@ -303,12 +303,12 @@ export default function OurProcessPage() {
               <div className="flex items-center justify-center mb-4 sm:mb-6">
                 <MapPin className="w-5 h-5 sm:w-6 sm:h-6 text-green-200 mr-2" />
                 <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold">
-                  {t('process.provenResultsTitle')}
+                  Real Numbers. Real Patients. Real Results.
                 </h3>
               </div>
 
               <p className="text-green-100 text-base sm:text-lg mb-6 sm:mb-8 max-w-3xl mx-auto">
-                {t('process.provenResultsSubtitle')}
+                We don't ask you to trust us blindly. These numbers come from 35 years of treating real patients — in Delhi, Kolkata, and Panchkula — many of whom came to us after being told surgery was their only option.
               </p>
 
               <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8 mb-6 sm:mb-8">

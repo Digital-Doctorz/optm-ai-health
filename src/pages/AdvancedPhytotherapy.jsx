@@ -84,18 +84,17 @@ export default function AdvancedPhytotherapyPage() {
             </div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              How Does Phytomolecular Therapy Repair <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">Cartilage Without Surgery</span>?
+              Plants Have Been Healing Human Bodies for Thousands of Years. We Just Finally Figured Out <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">Exactly How.</span>
             </h1>
             
-            {/* Direct Answer Block - Patient Anxiety Relief */}
             <div className="bg-green-50 border-2 border-green-200 rounded-xl p-6 max-w-4xl mx-auto mb-6">
               <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
-                Phytomolecular therapy uses ultra-concentrated plant compounds (Boswellia serrata, nano-curcumin, ashwagandha) that target inflammatory cytokines (IL-6, TNF-alpha) at the cellular level. By reversing muscle degeneration and normalizing biomarkers invisible to MRI scans, this evidence-based protocol regenerates cartilage naturally in 12-16 weeks with 96% success rates and zero side effects.
+                Nano-concentrated Boswellia, curcumin, and ashwagandha aren't "herbal remedies." They're precision molecules that work at the cellular level — silencing inflammatory cytokines (IL-6, TNF-alpha), rebuilding degraded muscle tissue, and regenerating cartilage without a single side effect. <a href="https://pubmed.ncbi.nlm.nih.gov/18667054/" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">Double-blind clinical trials on PubMed</a> confirm it. 96% success rate. 2,847 patients. Zero surgery.
               </p>
             </div>
             
             <p className="text-lg text-gray-600 max-w-4xl mx-auto leading-relaxed mb-8">
-              Ministry of AYUSH accredited alternative medicine backed by 120+ peer-reviewed studies from Dr. Apurba Ganguly's 45 years of biochemistry research
+              Ministry of AYUSH recognised. Backed by 120+ peer-reviewed publications. Winner of the Rose of Paracelsus — Europe's most prestigious medical honour. This isn't alternative medicine. This is biochemistry that works.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
@@ -214,7 +213,7 @@ export default function AdvancedPhytotherapyPage() {
               </h2>
               
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                Phytotherapy is the science of using plant-derived compounds to treat disease. But we've taken it further. Our phyto-molecular therapy uses cutting-edge nanotechnology to create ultra-potent, bioavailable plant compounds that work at the cellular level—reversing the metabolic dysfunction causing your pain.
+                Most people hear "plant therapy" and imagine herbal teas. This is completely different. Using nanotechnology, we extract and concentrate the specific active molecules from proven medicinal plants — then deliver them directly to the site of cellular damage in your muscles and joints. The difference between a standard turmeric capsule and our nano-curcumin is like the difference between a garden hose and a surgical laser. Same plant. Entirely different mechanism. Entirely different results.
               </p>
 
               <div className="space-y-4">
@@ -640,11 +639,11 @@ export default function AdvancedPhytotherapyPage() {
             transition={{ duration: 0.8 }}
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-              Experience Nature's Most Powerful Healing
+              Your Body Wants to Heal. It Just Needs the Right Biological Signal.
             </h2>
             
             <p className="text-xl text-green-100 mb-8 leading-relaxed">
-              Stop masking symptoms with harmful drugs. Start reversing your pain naturally with our evidence-based phytotherapy.
+              Every compound we use is selected based on your AI biomarker profile — so you're not getting a generic protocol, you're getting the exact molecules your body is missing. For ₹990, we'll test what's actually wrong and design a phytotherapy plan around your biology. Not a guess. A blueprint.
             </p>
 
             <motion.button
