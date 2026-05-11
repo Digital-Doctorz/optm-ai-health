@@ -224,6 +224,9 @@ export const getPageDescription = (pathname, pageData = {}) => {
     '/plant-based-muscle-healing-study': "Read OPTM's clinical findings on plant-based compounds for muscle regeneration. Evidence-based results from our research team at OPTM Healthcare.",
     '/spinepaintreatment': 'Non-surgical spine pain treatment at OPTM. Treat slipped disc, spondylosis & spinal stenosis with AI diagnostics + phytotherapy. Clinics across India.',
     '/sitemap': 'Full sitemap of OPTM Healthcare. Find all condition pages, clinic locations, treatment guides & resources for non-surgical pain management.',
+    '/biomusculoindex': 'OPTM\'s Bio-Musculo Index (BMI) measures muscle biological age using AI biomarker analysis. Discover your true musculoskeletal health status.',
+    '/symptomsChecker': 'Free musculoskeletal symptom checker by OPTM Healthcare. Identify the likely cause of your pain and get an AI-powered treatment recommendation.',
+    '/research': 'Clinical research and peer-reviewed publications by OPTM Healthcare. Evidence-based phytotherapy and AI biomarker diagnostics for pain management.',
   };
 
   if (staticDescriptions[path]) return truncate(staticDescriptions[path]);
