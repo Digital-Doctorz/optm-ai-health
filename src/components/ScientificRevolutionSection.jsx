@@ -74,8 +74,11 @@ export default function ScientificRevolutionSection() {
             <span className="block mt-2 text-transparent bg-clip-text bg-gradient-to-r from-green-700 via-emerald-600 to-teal-600">
               The Results Are Simple:
             </span>
-            <span className="block mt-1 text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-green-600 to-green-700">
-              We Give You A Pain&#8209;Free Life.
+            <span className="block mt-1 text-gray-900">
+              We Give You A{" "}
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-red-500">
+                Pain&#8209;Free Life.
+              </span>
             </span>
           </h2>
           <p className="text-lg sm:text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
