@@ -229,15 +229,15 @@ export default function BlogPostPage() {
                 <div className="absolute top-0 left-0 w-1 h-full bg-[#00C853]"></div>
                 <h4 className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 mb-8 flex items-center">
                   <Activity className="w-4 h-4 mr-2 text-[#00C853]" />
-                  Clinical Pathways
+                  Related Clinical Resources
                 </h4>
                 <div className="space-y-6">
-                  {[
+                  {(post.relatedLinks || [
                     { label: "Knee Joint Degeneration", href: "/knee-joint-degeneration-therapy-delhi" },
-                    { label: "Sciatica & Nerve Compression", href: "/sciatica" },
-                    { label: "Spinal Health Protocol", href: "/spine-pain-treatment" },
+                    { label: "Sciatica & Nerve Compression", href: "/Sciatica" },
+                    { label: "Spinal Health Protocol", href: "/SpinePainTreatment" },
                     { label: "Biomarker Diagnostics", href: "/biomarker-diagnostics" }
-                  ].map((link, i) => (
+                  ]).map((link, i) => (
                     <a key={i} href={link.href} className="flex items-center text-slate-600 hover:text-[#004D40] font-black text-[11px] group/link transition-all uppercase tracking-wider text-left" aria-label={link.label}>
                       <ChevronRight className="w-4 h-4 mr-1 opacity-0 -ml-5 group-hover/link:opacity-100 group-hover/link:ml-0 transition-all text-[#00C853]" />
                       {link.label}
