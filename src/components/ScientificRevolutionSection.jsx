@@ -72,7 +72,7 @@ export default function ScientificRevolutionSection() {
           <h2 className="text-3xl sm:text-4xl lg:text-5xl 2xl:text-6xl font-bold text-gray-900 mb-6">
             The Science Sounds Complex.{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">
-              The Results Are Simple: You Stop Hurting.
+              The Results Are Simple: We Give You A Pain Free Life.
             </span>
           </h2>
           <p className="text-lg sm:text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
