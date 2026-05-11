@@ -69,10 +69,13 @@ export default function ScientificRevolutionSection() {
             {t('scientificRevolution.badge')}
           </motion.div>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl 2xl:text-6xl font-bold text-gray-900 mb-6">
-            The Science Sounds Complex.{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">
-              The Results Are Simple: We Give You A Pain Free Life.
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl 2xl:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+            <span className="block">The Science Sounds Complex.</span>
+            <span className="block mt-2 text-transparent bg-clip-text bg-gradient-to-r from-green-700 via-emerald-600 to-teal-600">
+              The Results Are Simple:
+            </span>
+            <span className="block mt-1 text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-green-600 to-green-700">
+              We Give You A Pain&#8209;Free Life.
             </span>
           </h2>
           <p className="text-lg sm:text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
