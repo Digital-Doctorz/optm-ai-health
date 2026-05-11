@@ -123,8 +123,93 @@ export default function MetaTagsManager() {
     const description = getPageDescription(currentPath);
     const keywords = (pageKeywords[location.pathname] || pageKeywords[currentPath] || {}).keywords || '';
     const canonicalUrl = `${SITE_BASE_URL}${currentPath === '/' ? '' : currentPath}`;
-    const ogImage = 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png';
     const indexable = shouldIndexPage(location.pathname);
+
+    // Per-page OG images — each diagnostic/condition page gets a relevant visual
+    const ogImageMap = {
+      '/': 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png',
+      '/aipowereddiagnosis': 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/biomarker-diagnostics': 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/ai-powered-pain-management': 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/ai-pain-diagnosis-test': 'https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/kneeosteoarthritis': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/avoid-knee-surgery-protocol': 'https://images.unsplash.com/photo-1579154235602-3c4676f1837c?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/knee-joint-degeneration-therapy-delhi': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/knee-joint-degeneration-therapy-kolkata': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/knee-joint-degeneration-therapy-panchkula': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/knee-joint-degeneration-therapy-mohali': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/delhi-osteoarthritis-clinic': 'https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/kolkata-osteoarthritis-clinic': 'https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/mohali-osteoarthritis-clinic': 'https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/sciatica': 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/sciatica-treatment-panchkula': 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/degenerativediscdisease': 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/best-slipped-disc-treatment-delhi': 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/best-slipped-disc-treatment-kolkata': 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/best-slipped-disc-treatment-panchkula': 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/best-slipped-disc-treatment-mohali': 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/cervicalspondylosis': 'https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/neck-spondylosis-doctor-mohali': 'https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/frozen-shoulder-therapy-delhi': 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/frozen-shoulder-therapy-kolkata': 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/frozen-shoulder-therapy-panchkula': 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/frozen-shoulder-therapy-mohali': 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/adhesive-capsulitis-treatment-mohali': 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/advancedphytotherapy': 'https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/plant-based-muscle-healing-study': 'https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/natural-pain-relief': 'https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/fibrosistherapy': 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/fibrosis-massage-delhi': 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/fibrosis-massage-kolkata': 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/fibrosis-massage-mohali': 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/fibrosis-massage-safety': 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/spinepaintreatment': 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/non-surgical-pain-management': 'https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/chronic-pain-treatment': 'https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/chronic-back-pain-treatment-delhi': 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/chronic-back-pain-treatment-kolkata': 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/chronic-back-pain-treatment-panchkula': 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/chronic-back-pain-treatment-mohali': 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/rheumatoid-arthritis-relief-panchkula': 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/rheumatoid-arthritis-relief-kolkata': 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/rheumatoid-arthritis-relief-mohali': 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/migraine-specialist-delhi': 'https://images.unsplash.com/photo-1541199249251-f713e6145474?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/migraine-specialist-kolkata': 'https://images.unsplash.com/photo-1541199249251-f713e6145474?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/migraine-specialist-mohali': 'https://images.unsplash.com/photo-1541199249251-f713e6145474?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/varicose-vein-relief-delhi': 'https://images.unsplash.com/photo-1571772996211-2f02c9727629?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/varicose-vein-relief-kolkata': 'https://images.unsplash.com/photo-1571772996211-2f02c9727629?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/varicose-vein-relief-mohali': 'https://images.unsplash.com/photo-1571772996211-2f02c9727629?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/pcos-natural-treatment-delhi': 'https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/pcos-natural-treatment-kolkata': 'https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/pcos-natural-treatment-mohali': 'https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/pain-management-delhi': 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/pain-management-kolkata': 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/pain-management-panchkula': 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/pain-management-mohali': 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/patientstories': 'https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/aboutus': 'https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/ourprocess': 'https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/blog': 'https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/research': 'https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&h=630&q=80',
+    };
+
+    // Per-page OG image alt text for accessibility & Twitter card
+    const ogImageAltMap = {
+      '/aipowereddiagnosis': 'AI biomarker testing for chronic pain diagnosis at OPTM Healthcare',
+      '/kneeosteoarthritis': 'Knee osteoarthritis natural treatment without surgery at OPTM Healthcare',
+      '/sciatica': 'Sciatica nerve pain relief without surgery at OPTM Healthcare',
+      '/degenerativediscdisease': 'Degenerative disc disease treatment at OPTM Healthcare',
+      '/cervicalspondylosis': 'Cervical spondylosis neck pain treatment at OPTM Healthcare',
+      '/frozen-shoulder-therapy-delhi': 'Frozen shoulder treatment in Delhi at OPTM Healthcare',
+      '/advancedphytotherapy': 'Advanced plant-based phytotherapy for pain at OPTM Healthcare',
+      '/fibrosistherapy': 'Fibrosis therapy and scar tissue treatment at OPTM Healthcare',
+      '/patientstories': 'Real patient success stories from OPTM Healthcare',
+      '/aboutus': 'Dr. Apurba Ganguly — Founder of OPTM Healthcare',
+      '/blog': 'Pain management blog by OPTM Healthcare experts',
+    };
+
+    const ogImage = ogImageMap[currentPath] || ogImageMap[location.pathname] || ogImageMap['/'];
+    const ogImageAlt = ogImageAltMap[currentPath] || ogImageAltMap[location.pathname] || `${title} — OPTM Healthcare`;
 
     document.title = title;
 
@@ -166,6 +251,7 @@ export default function MetaTagsManager() {
       { property: 'og:image', content: ogImage },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
+      { property: 'og:image:alt', content: ogImageAlt },
       { property: 'og:locale', content: 'en_IN' },
     ];
     ogTags.forEach(tag => {
@@ -181,6 +267,7 @@ export default function MetaTagsManager() {
       { name: 'twitter:title', content: title },
       { name: 'twitter:description', content: description },
       { name: 'twitter:image', content: ogImage },
+      { name: 'twitter:image:alt', content: ogImageAlt },
       { name: 'twitter:url', content: canonicalUrl },
     ];
     twitterTags.forEach(tag => {
