@@ -155,9 +155,10 @@ export default function MetaTagsManager() {
     if (!canonical) { canonical = document.createElement('link'); canonical.rel = 'canonical'; document.head.appendChild(canonical); }
     canonical.href = canonicalUrl;
 
-    // OG tags
+    // OG tags — use 'article' type for blog posts
+    const isBlogPost = location.pathname.startsWith('/blog/');
     const ogTags = [
-      { property: 'og:type', content: 'website' },
+      { property: 'og:type', content: isBlogPost ? 'article' : 'website' },
       { property: 'og:site_name', content: 'OPTM Healthcare' },
       { property: 'og:title', content: title },
       { property: 'og:description', content: description },
@@ -187,6 +188,20 @@ export default function MetaTagsManager() {
       if (!el) { el = document.createElement('meta'); el.name = tag.name; document.head.appendChild(el); }
       el.content = tag.content;
     });
+
+    // Blog-specific Open Graph article tags
+    if (isBlogPost) {
+      const articleTags = [
+        { property: 'article:publisher', content: 'https://www.facebook.com/OPTMHealthCare/' },
+        { property: 'article:section', content: 'Pain Management' },
+        { property: 'article:tag', content: 'pain management, non-surgical, AI diagnosis, phytotherapy' },
+      ];
+      articleTags.forEach(tag => {
+        let el = document.querySelector(`meta[property="${tag.property}"]`);
+        if (!el) { el = document.createElement('meta'); el.setAttribute('property', tag.property); document.head.appendChild(el); }
+        el.content = tag.content;
+      });
+    }
 
     // Author tags for AIO trust signals
     const authorTags = [

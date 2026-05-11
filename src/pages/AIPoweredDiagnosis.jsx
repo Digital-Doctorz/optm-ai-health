@@ -19,34 +19,116 @@ export default function AIPoweredDiagnosisPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   useEffect(() => {
-    document.title = t('aiDiagnosis.metaTitle');
-    
-    const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) {
-      metaDescription.setAttribute("content", t('aiDiagnosis.metaDescription'));
-    }
-
-    const schema = {
-      "@context": "https://schema.org",
-      "@type": "MedicalWebPage",
-      "name": "AI-Powered Diagnosis - OPTM Healthcare",
-      "description": "Revolutionary artificial intelligence system for diagnosing chronic pain with unprecedented accuracy",
-      "mainEntity": {
-        "@type": "MedicalProcedure",
-        "name": "AI-Powered Pain Diagnosis",
-        "description": "Advanced artificial intelligence analysis of biomarkers to identify root causes of chronic pain"
+    // Rich schema for AI diagnosis page — MedicalProcedure + HowTo for AIO/featured snippets
+    const schemas = [
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "@id": "https://www.optmhealthcare.com/AIPoweredDiagnosis#webpage",
+        "name": "AI-Powered Pain Diagnosis | 97% Accuracy | OPTM Healthcare",
+        "description": "OPTM's AI diagnostic system analyses 50+ biomarkers to identify the root cause of chronic pain. Personalised treatment starts with precise diagnosis.",
+        "url": "https://www.optmhealthcare.com/AIPoweredDiagnosis",
+        "author": { "@type": "Person", "name": "Dr. Apurba Ganguly" },
+        "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
+        "mainEntity": {
+          "@type": "MedicalProcedure",
+          "name": "AI-Powered Biomarker Pain Diagnosis",
+          "procedureType": "Diagnostic",
+          "description": "Advanced AI analysis of 50+ blood and metabolic biomarkers to identify the root cause of chronic musculoskeletal pain with 97% accuracy.",
+          "followup": "Personalised phytotherapy protocol prescribed based on biomarker profile",
+          "preparation": "No fasting required. Simple blood draw takes 10 minutes.",
+          "howPerformed": "Blood sample analysed against 1.2 lakh+ patient database using machine learning pattern recognition.",
+          "status": "http://hl7.org/fhir/event-status#completed",
+          "bodyLocation": "Musculoskeletal system",
+          "outcome": "Precise identification of pain root cause with personalised treatment recommendation"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "How OPTM's AI Pain Diagnosis Works",
+        "description": "Step-by-step guide to OPTM Healthcare's AI-powered biomarker pain diagnosis process",
+        "totalTime": "PT2H",
+        "estimatedCost": { "@type": "MonetaryAmount", "currency": "INR", "value": "990" },
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Biomarker Collection",
+            "text": "A simple blood draw collects samples for 50+ inflammatory, metabolic, and musculoskeletal biomarkers — no fasting required.",
+            "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "AI Pattern Analysis",
+            "text": "Our machine learning engine cross-references your biomarker profile against 1.2 lakh+ patient cases to identify patterns invisible to conventional tests."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Root Cause Detection",
+            "text": "The AI pinpoints the exact biochemical drivers of your pain — including muscle degeneration, cytokine dysregulation, and vitamin deficiencies."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Personalised Treatment Plan",
+            "text": "A customised phytomedicine protocol is generated specifically for your biomarker profile, with a predicted healing timeline."
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is AI-powered pain diagnosis?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "OPTM's AI diagnostic system analyses 50+ blood biomarkers — including inflammatory cytokines, muscle enzymes, and metabolic markers — using machine learning to identify the precise root cause of chronic pain. It achieves 97% diagnostic accuracy by cross-referencing your profile against 1.2 lakh+ patient cases."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do MRI and X-rays miss the cause of my pain?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MRI and X-ray show bones, discs, and gross structural damage. They cannot detect muscle enzyme levels, cytokine panels, inflammatory biomarkers, or muscle biological age — the actual biochemical drivers of 80% of chronic musculoskeletal pain. OPTM's biomarker panel captures what imaging cannot."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does an OPTM AI biomarker assessment cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "OPTM's comprehensive AI biomarker assessment costs ₹990. This includes the full 50+ biomarker panel, AI analysis, consultation with a pain specialist, and a personalised treatment plan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the AI diagnosis available at all OPTM clinics?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. OPTM's AI diagnostic system is available at all three clinics — Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11)."
+            }
+          }
+        ]
       }
-    };
+    ];
 
-    const schemaScript = document.createElement('script');
-    schemaScript.type = 'application/ld+json';
-    schemaScript.innerHTML = JSON.stringify(schema);
-    document.head.appendChild(schemaScript);
+    const scripts = schemas.map(schema => {
+      const script = document.createElement('script');
+      script.type = 'application/ld+json';
+      script.setAttribute('data-ai-diagnosis-schema', 'true');
+      script.textContent = JSON.stringify(schema);
+      document.head.appendChild(script);
+      return script;
+    });
 
-    return () => {
-    if (schemaScript.parentNode) schemaScript.remove();
-    };
-    }, [t]);
+    return () => scripts.forEach(s => { if (s.parentNode) s.remove(); });
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <div className="bg-gradient-to-br from-gray-50 to-white">
