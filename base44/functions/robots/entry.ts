@@ -14,8 +14,6 @@ Disallow: /SymptomChecker
 Disallow: /local-seo-dashboard
 Disallow: /directory-submission
 Disallow: /google-business-setup
-Disallow: /blog-post
-
 # System paths
 Disallow: /admin
 Disallow: /api
@@ -49,7 +47,7 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-# Sitemap
+# Sitemaps
 Sitemap: https://www.optmhealthcare.com/sitemap.xml
 `;
 
