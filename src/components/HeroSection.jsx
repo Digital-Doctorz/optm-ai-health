@@ -72,7 +72,7 @@ export default function HeroSection() {
   ];
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-[#0a1f0f] via-[#0d2a14] to-[#0f3319] min-h-screen flex flex-col justify-center">
+    <section className="relative bg-gradient-to-br from-[#0a1f0f] via-[#0d2a14] to-[#0f3319] min-h-screen flex flex-col justify-center" style={{overflow: 'clip'}}>
 
       {/* Atmospheric background layers */}
       <div className="absolute inset-0 pointer-events-none">
