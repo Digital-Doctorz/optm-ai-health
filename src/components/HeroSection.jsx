@@ -35,7 +35,7 @@ export default function HeroSection() {
     {
       eyebrow: "Rose of Paracelsus — Europe's Highest Medical Honour",
       headline: "Still In Pain After Years of Treatment?",
-      highlight: "There's a Reason — And a Fix.",
+      highlight: "There's a Reason —\nAnd a Fix.",
       subheadline: "Pills, injections, repeat visits — none fix the underlying muscle degeneration destroying your joints. We do. 100,000+ patients healed. 35 years of research. Zero surgery.",
       cta1: t('bookingButton.text'),
       cta2: t('hero.slide1.cta2')
@@ -125,7 +125,7 @@ export default function HeroSection() {
                   <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-4xl xl:text-5xl font-black text-white leading-[1.1] tracking-tight">
                     {slides[activeSlide].headline}
                   </h1>
-                  <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-4xl xl:text-5xl font-black leading-[1.1] tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-green-300 to-teal-300">
+                  <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-4xl xl:text-5xl font-black leading-[1.1] tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-green-300 to-teal-300 whitespace-pre-line">
                     {slides[activeSlide].highlight}
                   </h2>
                 </div>
