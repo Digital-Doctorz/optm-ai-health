@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { Phone, Menu, ChevronDown, X } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { LanguageProvider, useLanguage } from './components/hooks/useLanguage';
@@ -109,7 +109,7 @@ const LayoutContent = ({ children, currentPageName }) => {
       </React.Suspense>
 
       {/* Navigation — Two-tier desktop, hamburger mobile */}
-      <nav className="fixed top-0 w-full bg-white border-b border-gray-200 z-[100] shadow-sm" role="navigation" aria-label={t('header.mainNavigation')}>
+      <nav className="fixed top-0 w-full bg-white border-b border-gray-200 z-[200] shadow-sm isolate" role="navigation" aria-label={t('header.mainNavigation')}>
 
         {/* ── TOP BAR: Logo | Language | Phone | Book CTA ── */}
         <div className="bg-white border-b border-gray-100">
@@ -275,7 +275,7 @@ const LayoutContent = ({ children, currentPageName }) => {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.15 }}
-              className="lg:hidden fixed inset-0 bg-black/40 z-[150]"
+              className="lg:hidden fixed inset-0 bg-black/40 z-[250]"
               onClick={() => setIsMenuOpen(false)}
             />
             {/* Panel */}
@@ -284,7 +284,7 @@ const LayoutContent = ({ children, currentPageName }) => {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -12 }}
               transition={{ duration: 0.18 }}
-              className="lg:hidden fixed top-14 left-0 right-0 bg-white shadow-2xl border-t border-gray-100 z-[160] max-h-[calc(100vh-3.5rem)] overflow-y-auto"
+              className="lg:hidden fixed top-14 left-0 right-0 bg-white shadow-2xl border-t border-gray-100 z-[260] max-h-[calc(100vh-3.5rem)] overflow-y-auto"
             >
               <div className="px-4 pt-4 pb-8 space-y-2" role="menu">
 
