@@ -14,6 +14,7 @@ import TableOfContents from '@/components/blog/TableOfContents';
 import StickyCTA from '@/components/blog/StickyCTA';
 import TLDRBox from '@/components/blog/TLDRBox';
 import TreatmentIndex from '@/components/blog/TreatmentIndex';
+import BlogKeyStats from '@/components/blog/BlogKeyStats';
 import { 
   BlogHero, 
   ScientificOverview, 
@@ -157,6 +158,11 @@ export default function BlogPostPage() {
         </div>
       </div>
 
+      {/* Key Stats Band */}
+      <div className="max-w-6xl mx-auto px-4 mt-6 mb-2">
+        <BlogKeyStats category={post.category} tldr={post.tldr} />
+      </div>
+
       {/* 3. Featured Image & Scientific Overview */}
       <div id="overview" className="scroll-mt-32 w-full space-y-24">
         <div className="max-w-6xl mx-auto px-4">
@@ -254,7 +260,8 @@ export default function BlogPostPage() {
               <div id="research" className="scroll-mt-32">
                 <NarrativeSection 
                   title={post.narrative?.title || "The Scientific Revolution in Pain Care"} 
-                  content={post.narrative?.content || post.content} 
+                  content={post.narrative?.content || post.content}
+                  relatedLinks={post.relatedLinks || []}
                   isNested={true}
                 />
               </div>
