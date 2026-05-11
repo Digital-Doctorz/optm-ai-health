@@ -10,6 +10,7 @@ import {
   FlaskConical,
   Award
 } from 'lucide-react';
+import BlogNarrativeRenderer from './BlogNarrativeRenderer';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
@@ -177,24 +178,11 @@ export const ScientificOverview = ({ diagramUrl = "https://images.unsplash.com/p
 );
 
 // 3. Narrative Section
-export const NarrativeSection = ({ title, content, isNested = false }) => {
+export const NarrativeSection = ({ title, content, relatedLinks = [], isNested = false }) => {
   return (
     <section className={`${isNested ? 'py-12' : 'py-32 px-4'} bg-white relative`}>
       <div className={`${isNested ? 'w-full max-w-4xl' : 'max-w-4xl mx-auto'} text-left`}>
-        <div className="flex items-center gap-6 mb-8 md:mb-12 opacity-10">
-           <div className="h-px w-10 md:w-20 bg-slate-900"></div>
-           <Stethoscope className="w-6 h-6 md:w-8 md:h-8" />
-           <div className="h-px flex-1 bg-slate-900"></div>
-        </div>
-        <h2 className="text-3xl md:text-5xl lg:text-6xl font-black mb-8 md:mb-12 text-slate-900 leading-[1.1] tracking-tighter">{title}</h2>
-        <div className="space-y-6 md:space-y-10 text-lg md:text-xl text-slate-700 leading-[1.6] md:leading-[1.7] font-medium">
-          {(content || '').split('\n\n').filter(Boolean).map((p, i) => (
-            <p key={i} className="relative pl-6 md:pl-12 border-l-4 md:border-l-8 border-slate-100 hover:border-[#00C853] transition-all duration-700 group text-left">
-              <span className="absolute -left-[4px] md:-left-[8px] top-0 w-[4px] md:w-[8px] h-full bg-[#00C853] scale-y-0 group-hover:scale-y-100 transition-transform origin-top duration-700"></span>
-              {p}
-            </p>
-          ))}
-        </div>
+        <BlogNarrativeRenderer title={title} content={content} relatedLinks={relatedLinks} />
       </div>
     </section>
   );
