@@ -108,7 +108,7 @@ const LayoutContent = ({ children, currentPageName }) => {
       </React.Suspense>
 
       {/* Navigation — Two-tier desktop, hamburger mobile */}
-      <nav className="fixed top-0 w-full bg-white border-b border-gray-200 z-[60] shadow-sm" role="navigation" aria-label={t('header.mainNavigation')}>
+      <nav className="fixed top-0 w-full bg-white border-b border-gray-200 z-[100] shadow-sm" role="navigation" aria-label={t('header.mainNavigation')}>
 
         {/* ── TOP BAR: Logo | Language | Phone | Book CTA ── */}
         <div className="bg-white border-b border-gray-100">
@@ -270,7 +270,7 @@ const LayoutContent = ({ children, currentPageName }) => {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -8 }}
               transition={{ duration: 0.18 }}
-              className="lg:hidden fixed top-14 left-0 right-0 bg-white shadow-xl border-t border-gray-100 z-50 max-h-[calc(100vh-3.5rem)] overflow-y-auto"
+              className="lg:hidden fixed top-14 left-0 right-0 bg-white shadow-xl border-t border-gray-100 z-[200] max-h-[calc(100vh-3.5rem)] overflow-y-auto"
             >
               <div className="px-4 pt-4 pb-8 space-y-2" role="menu">
 
