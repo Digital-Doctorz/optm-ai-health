@@ -63,6 +63,7 @@ const LayoutContent = ({ children, currentPageName }) => {
   const { pathname } = useLocation();
   useEffect(() => {
     window.scrollTo(0, 0);
+    setIsMenuOpen(false); // close mobile menu on navigation
   }, [pathname]);
 
   const locations = [
@@ -262,15 +263,28 @@ const LayoutContent = ({ children, currentPageName }) => {
           </div>
         </div>
 
-        {/* ── MOBILE MENU ── */}
-        <AnimatePresence>
-          {isMenuOpen && (
+      </nav>
+
+      {/* ── MOBILE MENU — rendered outside <nav> to avoid stacking context issues ── */}
+      <AnimatePresence>
+        {isMenuOpen && (
+          <>
+            {/* Backdrop */}
             <motion.div
-              initial={{ opacity: 0, y: -8 }}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.15 }}
+              className="lg:hidden fixed inset-0 bg-black/40 z-[150]"
+              onClick={() => setIsMenuOpen(false)}
+            />
+            {/* Panel */}
+            <motion.div
+              initial={{ opacity: 0, y: -12 }}
               animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -8 }}
+              exit={{ opacity: 0, y: -12 }}
               transition={{ duration: 0.18 }}
-              className="lg:hidden fixed top-14 left-0 right-0 bg-white shadow-xl border-t border-gray-100 z-[200] max-h-[calc(100vh-3.5rem)] overflow-y-auto"
+              className="lg:hidden fixed top-14 left-0 right-0 bg-white shadow-2xl border-t border-gray-100 z-[160] max-h-[calc(100vh-3.5rem)] overflow-y-auto"
             >
               <div className="px-4 pt-4 pb-8 space-y-2" role="menu">
 
@@ -335,10 +349,9 @@ const LayoutContent = ({ children, currentPageName }) => {
                 </div>
               </div>
             </motion.div>
-          )}
-        </AnimatePresence>
-
-      </nav>
+          </>
+        )}
+      </AnimatePresence>
 
       {/* Floating CTA Button */}
       <div className="fixed bottom-6 right-6 z-40">
