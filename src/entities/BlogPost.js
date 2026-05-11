@@ -89,6 +89,12 @@ function normalizePost(post) {
       content: generateRichContent(post)
     },
     faqs: post.faqs || generateFAQs(post),
+    relatedLinks: post.relatedLinks || [
+      { label: "AI-Powered Diagnosis", href: "/AIPoweredDiagnosis" },
+      { label: "Knee Osteoarthritis", href: "/KneeOsteoarthritis" },
+      { label: "Advanced Phytotherapy", href: "/AdvancedPhytotherapy" },
+      { label: "Our Treatment Process", href: "/OurProcess" }
+    ],
     // High-authority visuals
     diagramUrl: post.diagramUrl || 'https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80',
     doctorImageUrl: post.doctorImageUrl || 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80',
