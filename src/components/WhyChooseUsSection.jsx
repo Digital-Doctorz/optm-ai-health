@@ -116,7 +116,7 @@ export default function WhyChooseUsSection() {
           >
             We Don't Treat Pain.{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">
-              We Eliminate Its Cause.
+              We Eliminate Its Root Cause.
             </span>
           </motion.h2>
           <motion.p
