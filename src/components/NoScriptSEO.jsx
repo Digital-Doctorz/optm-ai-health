@@ -103,7 +103,7 @@ export default function NoScriptSEO() {
 
             <div itemScope itemType="https://schema.org/MedicalCondition">
               <h3 itemProp="name">Slipped Disc / Degenerative Disc Disease</h3>
-              <p itemProp="description">Herniated or bulging disc causing spinal pain and nerve compression. OPTM provides the best slipped disc treatment in Delhi, Kolkata, Panchkula, and Mohali without surgery.</p>
+              <p itemProp="description">Herniated or bulging disc causing spinal pain and nerve compression. OPTM provides the best slipped disc treatment in Delhi, Kolkata, and Panchkula without surgery.</p>
               <div itemProp="possibleTreatment" itemScope itemType="https://schema.org/MedicalTherapy">
                 <span itemProp="name">Non-Surgical Slipped Disc and Herniated Disc Treatment</span>
               </div>
@@ -119,7 +119,7 @@ export default function NoScriptSEO() {
 
             <div itemScope itemType="https://schema.org/MedicalCondition">
               <h3 itemProp="name">Frozen Shoulder (Adhesive Capsulitis)</h3>
-              <p itemProp="description">Severe shoulder stiffness and pain limiting range of motion. OPTM provides non-surgical frozen shoulder therapy in Delhi, Kolkata, Panchkula, and Mohali.</p>
+              <p itemProp="description">Severe shoulder stiffness and pain limiting range of motion. OPTM provides non-surgical frozen shoulder therapy in Delhi, Kolkata, and Panchkula.</p>
             </div>
 
             <div itemScope itemType="https://schema.org/MedicalCondition">
@@ -129,7 +129,7 @@ export default function NoScriptSEO() {
 
             <div itemScope itemType="https://schema.org/MedicalCondition">
               <h3 itemProp="name">Chronic Back Pain</h3>
-              <p itemProp="description">Persistent lower back pain treated without surgery at OPTM clinics in Delhi, Kolkata, Panchkula, and Mohali.</p>
+              <p itemProp="description">Persistent lower back pain treated without surgery at OPTM clinics in Delhi, Kolkata, and Panchkula.</p>
             </div>
 
             <div itemScope itemType="https://schema.org/MedicalCondition">
@@ -139,12 +139,12 @@ export default function NoScriptSEO() {
 
             <div itemScope itemType="https://schema.org/MedicalCondition">
               <h3 itemProp="name">PCOS (Polycystic Ovary Syndrome)</h3>
-              <p itemProp="description">Natural PCOS treatment without hormonal medications at OPTM Healthcare Delhi, Kolkata, and Mohali.</p>
+              <p itemProp="description">Natural PCOS treatment without hormonal medications at OPTM Healthcare Delhi, Kolkata, and Panchkula.</p>
             </div>
 
             <div itemScope itemType="https://schema.org/MedicalCondition">
               <h3 itemProp="name">Migraine</h3>
-              <p itemProp="description">Specialist migraine treatment at OPTM Healthcare in Delhi, Kolkata, and Mohali.</p>
+              <p itemProp="description">Specialist migraine treatment at OPTM Healthcare in Delhi, Kolkata, and Panchkula.</p>
             </div>
 
             <div itemScope itemType="https://schema.org/MedicalCondition">
