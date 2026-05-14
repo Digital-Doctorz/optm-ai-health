@@ -2,6 +2,12 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Performance: defer rendering of off-screen sections */
+.below-fold-section {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 600px;
+}
+
 
 /* :root {
   font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;

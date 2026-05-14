@@ -1,10 +1,9 @@
 import React, { useState, useEffect, useMemo } from "react";
-import { ArrowRight, Play, Award, Users, TrendingUp, Sparkles, Shield, Star } from "lucide-react";
+import { ArrowRight, Play, Award, Users, Sparkles, Shield, Star } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from './AppointmentModal';
 import { useNavigate } from "react-router-dom";
-import { createPageUrl } from "@/utils";
 
 const FloatingOrb = ({ className }) => (
   <div className={`absolute rounded-full blur-3xl opacity-20 pointer-events-none ${className}`} />
@@ -63,6 +62,9 @@ export default function HeroSection() {
     }, 6500);
     return () => clearInterval(timer);
   }, [slides.length]);
+
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => { setMounted(true); }, []);
 
   const trustBadges = [
     { icon: Award, label: "Rose of Paracelsus", sub: "Europe's top medical honour" },
@@ -153,7 +155,7 @@ export default function HeroSection() {
                   </button>
 
                   <button
-                    onClick={() => navigate(createPageUrl('treatments'))}
+                    onClick={() => navigate('/treatments')}
                     className="group border border-white/20 hover:border-emerald-400/50 text-white/80 hover:text-white px-7 py-3.5 rounded-full font-semibold text-sm sm:text-base transition-all duration-300 flex items-center justify-center gap-2 backdrop-blur-sm hover:bg-white/5"
                   >
                     <Play className="w-4 h-4 group-hover:scale-110 transition-transform flex-shrink-0" />
@@ -164,11 +166,8 @@ export default function HeroSection() {
                 {/* Trust badges row */}
                 <div className="grid grid-cols-3 gap-3 pt-2 max-w-md mx-auto lg:mx-0">
                   {trustBadges.map((badge, i) => (
-                    <motion.div
+                    <div
                       key={i}
-                      initial={{ opacity: 0, y: 10 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      transition={{ delay: 0.3 + i * 0.1, duration: 0.4 }}
                       className="flex flex-col items-center lg:items-start gap-1 p-3 rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm"
                     >
                       <div className="w-7 h-7 rounded-full bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center">
@@ -176,7 +175,7 @@ export default function HeroSection() {
                       </div>
                       <span className="text-white text-xs font-bold leading-tight text-center lg:text-left">{badge.label}</span>
                       <span className="text-gray-400 text-[10px] leading-tight text-center lg:text-left hidden sm:block">{badge.sub}</span>
-                    </motion.div>
+                    </div>
                   ))}
                 </div>
               </motion.div>
@@ -211,11 +210,12 @@ export default function HeroSection() {
               />
             </motion.div>
 
-            {/* Floating credential cards */}
+            {/* Floating credential cards — deferred to avoid TBT on initial paint */}
+            {mounted && (<>
             <motion.div
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ delay: 0.6, duration: 0.5 }}
+              transition={{ delay: 0.4, duration: 0.5 }}
               className="absolute top-16 -left-4 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl px-4 py-3 shadow-xl"
             >
               <div className="flex items-center gap-2.5">
@@ -232,7 +232,7 @@ export default function HeroSection() {
             <motion.div
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ delay: 0.8, duration: 0.5 }}
+              transition={{ delay: 0.6, duration: 0.5 }}
               className="absolute top-48 -right-4 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl px-4 py-3 shadow-xl"
             >
               <div className="flex items-center gap-2.5">
@@ -249,7 +249,7 @@ export default function HeroSection() {
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 1.0, duration: 0.5 }}
+              transition={{ delay: 0.8, duration: 0.5 }}
               className="absolute bottom-20 -left-6 bg-gradient-to-br from-emerald-500/20 to-green-600/20 backdrop-blur-md border border-emerald-400/30 rounded-2xl px-4 py-3 shadow-xl"
             >
               <div className="flex items-center gap-2.5">
@@ -262,6 +262,7 @@ export default function HeroSection() {
                 </div>
               </div>
             </motion.div>
+            </>)}
           </div>
         </div>
       </div>
