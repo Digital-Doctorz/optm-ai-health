@@ -44,7 +44,7 @@ export const getPageTitle = (pathname, pageData = {}) => {
   const path = normalizePath(pathname);
 
   const staticTitles = {
-    '/': 'OPTM Healthcare — Non-Surgical Pain Management | Kolkata, Delhi & Panchkula',
+    '/': 'OPTM Healthcare | Non-Surgical Pain Management India',
     '/services': 'Pain Management Services — OPTM Healthcare | Kolkata, Delhi & Panchkula',
     '/blog': 'Pain Management Blog — Expert Insights by OPTM Healthcare',
     '/aboutus': 'About OPTM Healthcare — Dr. Apurba Ganguly & Our Medical Team',
