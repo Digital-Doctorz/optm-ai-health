@@ -80,7 +80,7 @@ export default function BlogNarrativeRenderer({ title, content, relatedLinks = [
                 initial={{ opacity: 0, x: -10 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
-                className="md:text-3xl font-black text-slate-900 tracking-tight pt-4 border-t-2 border-slate-100 text-base">
+                className="md:text-3xl font-semibold text-slate-900 tracking-tight pt-4 border-t-2 border-slate-100 text-base">
                 
                 {block.text}
               </motion.h3>);
