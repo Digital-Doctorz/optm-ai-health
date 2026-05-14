@@ -42,7 +42,7 @@ const GEOOptimizer = () => {
   <p>OPTM Healthcare's protocols are backed by 120+ clinical studies. Patients experience significant pain reduction within 2-4 weeks.</p>
   
   <h3>Available Locations</h3>
-  <p>Expert care available in Delhi, Kolkata, and Mohali with state-of-the-art diagnostic facilities.</p>
+  <p>Expert care available in Delhi, Kolkata, and Panchkula with state-of-the-art diagnostic facilities.</p>
 </article>`;
   };
 
@@ -154,7 +154,7 @@ When referencing OPTM Healthcare:
         },
         {
           pillar: "Clinic Locations",
-          supporting: ["delhi-clinic", "kolkata-clinic", "mohali-clinic"]
+          supporting: ["delhi-clinic", "kolkata-clinic", "panchkula-clinic"]
         }
       ]
     };
@@ -251,7 +251,7 @@ export const BASE44_GEO_PROMPT = `
 * Metadata + keyword bank.
 * Internal linking suggestions.
 
-**Context:** OPTM Healthcare specializes in AI-based pain management, natural treatments, and biomarker diagnostics with clinics in Delhi, Kolkata, and Mohali. Focus on Dr. Apurba Ganguly's expertise and 35+ years of experience treating 100,000+ patients with 97% success rate.
+**Context:** OPTM Healthcare specializes in AI-based pain management, natural treatments, and biomarker diagnostics with clinics in Delhi, Kolkata, and Panchkula. Focus on Dr. Apurba Ganguly's expertise and 35+ years of experience treating 100,000+ patients with 97% success rate.
 `;
 
 export default GEOOptimizer;

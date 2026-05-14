@@ -63,7 +63,7 @@ export default function Home() {
       <LCPOptimizer />
 
       <div className="min-h-screen">
-        <h1 className="sr-only">AI-Powered Non-Surgical Solutions for Chronic Pain & Joint Health in India</h1>
+        {/* H1 is rendered inside HeroSection as the primary visible headline */}
 
         <main itemScope itemType="https://schema.org/MedicalWebPage" role="main">
           <ErrorBoundary>
