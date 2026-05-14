@@ -1,5 +1,4 @@
 import React, { useState, useRef, useEffect } from "react";
-import { motion } from "framer-motion";
 import { Target, Shield, Zap, Award, XCircle, ArrowRight, CheckCircle } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useLanguage } from '@/components/hooks/useLanguage';
@@ -90,48 +89,24 @@ export default function WhyChooseUsSection() {
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.4 }}
-          viewport={{ once: true, amount: 0.3 }}
-          className="text-center mb-12 sm:mb-16"
-        >
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            transition={{ delay: 0.05, duration: 0.3 }}
-            viewport={{ once: true }}
-            className="inline-flex items-center px-4 sm:px-6 py-2 sm:py-3 bg-gradient-to-r from-green-100 to-emerald-100 rounded-full text-green-800 text-xs sm:text-sm font-bold mb-4 sm:mb-6 shadow-lg will-change-transform"
-          >
+        <div className="text-center mb-12 sm:mb-16 scroll-fade-in">
+          <div className="inline-flex items-center px-4 sm:px-6 py-2 sm:py-3 bg-gradient-to-r from-green-100 to-emerald-100 rounded-full text-green-800 text-xs sm:text-sm font-bold mb-4 sm:mb-6 shadow-lg">
             Real Talk: What Makes Us Different
-          </motion.div>
+          </div>
 
-          <motion.h2
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.1, duration: 0.3 }}
-            viewport={{ once: true }}
-            className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight px-2"
-          >
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight px-2">
             We Don't Treat Pain.{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">
               We Eliminate Its Root Cause.
             </span>
-          </motion.h2>
-          <motion.p
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.15, duration: 0.3 }}
-            viewport={{ once: true }}
-            className="text-base sm:text-lg lg:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed px-2"
-          >
+          </h2>
+          <p className="text-base sm:text-lg lg:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed px-2">
             Think of your pain like a fire alarm going off. Most treatments throw water on the alarm — they silence the noise. We find where the fire actually started. That's why our results last. Available at our clinics in{' '}
-            <Link to="/pain-management-delhi" className="text-green-700 hover:underline font-semibold will-change-transform">Delhi - South Extension</Link>,{' '}
-            <Link to="/pain-management-kolkata" className="text-green-700 hover:underline font-semibold will-change-transform">Kolkata - Gariahat</Link>, and{' '}
-            <Link to="/pain-management-panchkula" className="text-green-700 hover:underline font-semibold will-change-transform">Panchkula - Sector 11</Link>.
-          </motion.p>
-        </motion.div>
+            <Link to="/pain-management-delhi" className="text-green-700 hover:underline font-semibold">Delhi - South Extension</Link>,{' '}
+            <Link to="/pain-management-kolkata" className="text-green-700 hover:underline font-semibold">Kolkata - Gariahat</Link>, and{' '}
+            <Link to="/pain-management-panchkula" className="text-green-700 hover:underline font-semibold">Panchkula - Sector 11</Link>.
+          </p>
+        </div>
 
         <div
           className="relative w-full"
@@ -151,13 +126,9 @@ export default function WhyChooseUsSection() {
             onMouseLeave={handleMouseUp}
           >
             {[...problemSolutions, ...problemSolutions].map((item, index) => (
-              <motion.div
+              <div
                 key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ delay: (index % 4) * 0.05, duration: 0.3 }}
-                viewport={{ once: true }}
-                className="flex-shrink-0 w-80 sm:w-96 bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 hover:border-green-200 will-change-transform gpu-accelerated"
+                className="flex-shrink-0 w-80 sm:w-96 bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 hover:border-green-200 gpu-accelerated scroll-card-fade"
               >
                 <div className="mb-4">
                   <div className="flex items-center space-x-3 mb-3">
@@ -176,7 +147,7 @@ export default function WhyChooseUsSection() {
                   </div>
                   <p className="text-green-800 text-sm font-semibold leading-relaxed">{item.solution}</p>
                 </div>
-              </motion.div>
+              </div>
             ))}
           </div>
 
@@ -188,13 +159,7 @@ export default function WhyChooseUsSection() {
         </div>
 
         {/* CTA Section */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.3, duration: 0.5 }}
-          viewport={{ once: true }}
-          className="mt-12 text-center"
-        >
+        <div className="mt-12 text-center scroll-fade-in-delayed">
           <button
             onClick={() => setIsBookingModalOpen(true)}
             className="inline-flex items-center bg-gradient-to-r from-green-600 to-emerald-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-700 hover:to-emerald-700 transition-all shadow-xl transform hover:scale-105"
@@ -207,7 +172,7 @@ export default function WhyChooseUsSection() {
             <CheckCircle className="w-4 h-4 inline text-green-600 mr-1" />
             Includes AI Biomarker Test + Expert Consultation + Personalised Report — All for ₹990
           </p>
-        </motion.div>
+        </div>
       </div>
 
       <React.Suspense fallback={null}>
@@ -229,6 +194,22 @@ export default function WhyChooseUsSection() {
           transform: translateZ(0);
           backface-visibility: hidden;
           perspective: 1000;
+        }
+        .scroll-fade-in {
+          opacity: 1;
+          animation: fadeIn 0.6s ease-out;
+        }
+        .scroll-fade-in-delayed {
+          opacity: 1;
+          animation: fadeIn 0.6s ease-out 0.3s both;
+        }
+        .scroll-card-fade {
+          opacity: 1;
+          animation: fadeIn 0.5s ease-out;
+        }
+        @keyframes fadeIn {
+          from { opacity: 0; transform: translateY(20px); }
+          to { opacity: 1; transform: translateY(0); }
         }
       `}</style>
     </section>
