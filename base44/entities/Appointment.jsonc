@@ -1,0 +1,111 @@
+{
+  "name": "Appointment",
+  "properties": {
+    "appointmentId": {
+      "description": "Unique appointment identifier",
+      "type": "string"
+    },
+    "name": {
+      "description": "Full name of the patient",
+      "type": "string"
+    },
+    "age": {
+      "default": "",
+      "description": "Age of the patient",
+      "type": "string"
+    },
+    "sex": {
+      "default": "Other",
+      "description": "Sex of the patient",
+      "enum": [
+        "Male",
+        "Female",
+        "Other"
+      ],
+      "type": "string"
+    },
+    "contactNumber": {
+      "description": "Patient's contact phone number",
+      "type": "string"
+    },
+    "problemDescription": {
+      "description": "Detailed description of the patient's health problem",
+      "format": "textarea",
+      "type": "string"
+    },
+    "appointmentDate": {
+      "description": "Requested date for the appointment",
+      "format": "date",
+      "type": "string"
+    },
+    "preferredTime": {
+      "default": "10:00 AM",
+      "description": "Preferred time slot for the appointment",
+      "type": "string"
+    },
+    "appointmentDateTime": {
+      "description": "Combined date and time for the appointment",
+      "type": "string"
+    },
+    "location": {
+      "description": "The clinic location for the appointment",
+      "enum": [
+        "Delhi",
+        "Kolkata",
+        "Panchkula"
+      ],
+      "type": "string"
+    },
+    "status": {
+      "default": "Pending",
+      "description": "The current status of the appointment",
+      "enum": [
+        "Pending",
+        "Confirmed",
+        "Completed",
+        "Cancelled"
+      ],
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "contactNumber",
+    "problemDescription",
+    "appointmentDate",
+    "location"
+  ],
+  "type": "object",
+  "rls": {
+    "create": {},
+    "read": {
+      "$or": [
+        {
+          "created_by": "{{user.email}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "update": {
+      "$or": [
+        {
+          "created_by": "{{user.email}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
