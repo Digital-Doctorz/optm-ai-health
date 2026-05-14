@@ -47,6 +47,7 @@ export default function SitemapPage() {
       links: [
         { url: "/pain-management-delhi", text: "Delhi Clinic - South Extension" },
         { url: "/pain-management-kolkata", text: "Kolkata Clinic - Gariahat" },
+        { url: "/pain-management-panchkula", text: "Panchkula Clinic - Sector 11" },
         { url: "/pain-management-mohali", text: "Mohali Clinic - Aerocity" }
       ]
     },
@@ -110,7 +111,7 @@ export default function SitemapPage() {
       links: [
         { url: "/blog", text: "Blog Home" },
         ...blogPosts.slice(0, 10).map(post => ({
-          url: `/blog-post?slug=${post.slug}`,
+          url: `/blog/${post.slug}`,
           text: post.title
         }))
       ]
