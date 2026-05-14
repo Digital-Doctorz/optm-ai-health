@@ -70,7 +70,6 @@ const LayoutContent = ({ children, currentPageName }) => {
     { name: t('nav.delhiClinic'), href: "/pain-management-delhi" },
     { name: t('nav.kolkataClinic'), href: "/pain-management-kolkata" },
     { name: t('nav.panchkulaClinic'), href: "/pain-management-panchkula" },
-    { name: t('nav.mohaliClinic'), href: "/pain-management-mohali" },
   ];
 
   const conditions = [
@@ -474,6 +473,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                 </div>
               </div>
             </div>
+
 
             {/* Copyright */}
             <div className="border-t border-gray-800 mt-8 pt-6 text-center text-gray-400 text-sm">
