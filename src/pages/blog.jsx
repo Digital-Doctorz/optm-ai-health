@@ -73,7 +73,7 @@ export default function BlogPage() {
               Clinical Knowledge Hub
             </Badge>
             <h1 className="text-4xl md:text-6xl font-black text-white mb-8 tracking-tighter leading-tight">
-              Medical <span className="text-[#00C853]">Intelligence</span> & Research
+              Medical Intelligence & Research for Non-Surgical Pain Management
             </h1>
             <p className="text-lg md:text-xl text-green-50/70 max-w-2xl mx-auto mb-12 font-medium leading-relaxed italic">
               "Access 35 years of peer-reviewed clinical research on non-surgical joint restoration and AI-driven biomarker diagnostics."
