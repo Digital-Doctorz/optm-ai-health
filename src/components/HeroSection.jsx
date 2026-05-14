@@ -1,6 +1,5 @@
 import React, { useState, useEffect, useMemo } from "react";
 import { ArrowRight, Play, Award, Users, Sparkles, Shield, Star } from "lucide-react";
-import { motion } from "framer-motion";
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from './AppointmentModal';
 import { useNavigate } from "react-router-dom";
@@ -77,11 +76,6 @@ export default function HeroSection() {
 
       {/* Atmospheric background layers */}
       <div className="absolute inset-0 pointer-events-none">
-        {/* Deep texture */}
-        <div className="absolute inset-0 opacity-[0.03]" style={{
-          backgroundImage: `radial-gradient(circle at 1px 1px, rgba(255,255,255,0.4) 1px, transparent 0)`,
-          backgroundSize: '40px 40px'
-        }} />
         {/* Light rays */}
         <div className="absolute top-0 left-1/4 w-px h-full bg-gradient-to-b from-emerald-400/20 via-transparent to-transparent" />
         <div className="absolute top-0 left-3/4 w-px h-full bg-gradient-to-b from-emerald-300/10 via-transparent to-transparent" />
@@ -194,14 +188,9 @@ export default function HeroSection() {
               />
             </div>
 
-            {/* Floating credential cards — deferred to avoid TBT on initial paint */}
+            {/* Floating credential cards — CSS-only fade-in */}
             {mounted && (<>
-            <motion.div
-              initial={{ opacity: 0, x: -20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ delay: 0.4, duration: 0.5 }}
-              className="absolute top-16 -left-4 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl px-4 py-3 shadow-xl"
-            >
+            <div className="absolute top-16 -left-4 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl px-4 py-3 shadow-xl animate-[fadeInLeft_0.7s_ease-out_0.4s_both]">
               <div className="flex items-center gap-2.5">
                 <div className="w-8 h-8 rounded-full bg-amber-400/20 border border-amber-400/40 flex items-center justify-center flex-shrink-0">
                   <Star className="w-4 h-4 text-amber-400 fill-amber-400" />
@@ -211,14 +200,9 @@ export default function HeroSection() {
                   <p className="text-gray-400 text-[10px]">of Clinical Research</p>
                 </div>
               </div>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, x: 20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ delay: 0.6, duration: 0.5 }}
-              className="absolute top-48 -right-4 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl px-4 py-3 shadow-xl"
-            >
+            <div className="absolute top-48 -right-4 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl px-4 py-3 shadow-xl animate-[fadeInRight_0.7s_ease-out_0.6s_both]">
               <div className="flex items-center gap-2.5">
                 <div className="w-8 h-8 rounded-full bg-emerald-400/20 border border-emerald-400/40 flex items-center justify-center flex-shrink-0">
                   <Shield className="w-4 h-4 text-emerald-400" />
@@ -228,14 +212,9 @@ export default function HeroSection() {
                   <p className="text-gray-400 text-[10px]">Peer-reviewed research</p>
                 </div>
               </div>
-            </motion.div>
+            </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.8, duration: 0.5 }}
-              className="absolute bottom-20 -left-6 bg-gradient-to-br from-emerald-500/20 to-green-600/20 backdrop-blur-md border border-emerald-400/30 rounded-2xl px-4 py-3 shadow-xl"
-            >
+            <div className="absolute bottom-20 -left-6 bg-gradient-to-br from-emerald-500/20 to-green-600/20 backdrop-blur-md border border-emerald-400/30 rounded-2xl px-4 py-3 shadow-xl animate-[fadeInUp_0.7s_ease-out_0.8s_both]">
               <div className="flex items-center gap-2.5">
                 <div className="w-8 h-8 rounded-full bg-green-400/20 border border-green-400/40 flex items-center justify-center flex-shrink-0">
                   <Award className="w-4 h-4 text-green-400" />
@@ -245,7 +224,7 @@ export default function HeroSection() {
                   <p className="text-gray-400 text-[10px]">Europe's highest honour</p>
                 </div>
               </div>
-            </motion.div>
+            </div>
             </>)}
           </div>
         </div>
