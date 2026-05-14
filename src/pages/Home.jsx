@@ -5,9 +5,9 @@ import LCPOptimizer from '../components/LCPOptimizer';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import LocalBusinessSchema from '../components/LocalBusinessSchema';
 import HighTrafficKeywords from '../components/HighTrafficKeywords';
+// HeroSection is eagerly imported — it's above the fold and drives LCP
+import HeroSection from '../components/HeroSection';
 
-const HeroSection = React.lazy(() => import("../components/HeroSection"));
-const ServicesSection = React.lazy(() => import("../components/ServicesSection"));
 const WhyChooseUsSection = React.lazy(() => import("../components/WhyChooseUsSection"));
 const AwardsCarousel = React.lazy(() => import("../components/AwardsCarousel"));
 const ProblemSection = React.lazy(() => import("../components/ProblemSection"));
@@ -16,9 +16,6 @@ const ScientificRevolutionSection = React.lazy(() => import("../components/Scien
 const VideoTestimonialsSection = React.lazy(() => import("../components/VideoTestimonialsSection"));
 const LeadershipTestimonialsSection = React.lazy(() => import("../components/LeadershipTestimonialsSection"));
 const TeamSection = React.lazy(() => import("../components/TeamSection"));
-const DataVisualization = React.lazy(() => import("../components/DataVisualization"));
-const DelhiSEOSection = React.lazy(() => import("../components/delhi/DelhiSEOSection"));
-const KolkataSEOSection = React.lazy(() => import("../components/kolkata/KolkataSEOSection"));
 const FAQSection = React.lazy(() => import("../components/FAQSection"));
 
 export default function Home() {
@@ -67,23 +64,17 @@ export default function Home() {
 
         <main itemScope itemType="https://schema.org/MedicalWebPage" role="main">
           <ErrorBoundary>
-            <React.Suspense fallback={
-              <div className="flex items-center justify-center min-h-screen">
-                <div className="w-16 h-16 border-4 border-green-600 border-t-transparent rounded-full animate-spin"></div>
-              </div>
-            }>
-              <HeroSection />
-            </React.Suspense>
+            <HeroSection />
           </ErrorBoundary>
-          <React.Suspense fallback={null}><ErrorBoundary><WhyChooseUsSection /></ErrorBoundary></React.Suspense>
-          <React.Suspense fallback={null}><ErrorBoundary><AwardsCarousel /></ErrorBoundary></React.Suspense>
-          <React.Suspense fallback={null}><ErrorBoundary><ProblemSection /></ErrorBoundary></React.Suspense>
-          <React.Suspense fallback={null}><ErrorBoundary><ProcessSection /></ErrorBoundary></React.Suspense>
-          <React.Suspense fallback={null}><ErrorBoundary><ScientificRevolutionSection /></ErrorBoundary></React.Suspense>
-          <React.Suspense fallback={null}><ErrorBoundary><VideoTestimonialsSection /></ErrorBoundary></React.Suspense>
-          <React.Suspense fallback={null}><ErrorBoundary><LeadershipTestimonialsSection /></ErrorBoundary></React.Suspense>
-          <React.Suspense fallback={null}><ErrorBoundary><TeamSection /></ErrorBoundary></React.Suspense>
-          <React.Suspense fallback={null}><ErrorBoundary><FAQSection /></ErrorBoundary></React.Suspense>
+          <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><WhyChooseUsSection /></ErrorBoundary></React.Suspense></div>
+          <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><AwardsCarousel /></ErrorBoundary></React.Suspense></div>
+          <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><ProblemSection /></ErrorBoundary></React.Suspense></div>
+          <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><ProcessSection /></ErrorBoundary></React.Suspense></div>
+          <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><ScientificRevolutionSection /></ErrorBoundary></React.Suspense></div>
+          <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><VideoTestimonialsSection /></ErrorBoundary></React.Suspense></div>
+          <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><LeadershipTestimonialsSection /></ErrorBoundary></React.Suspense></div>
+          <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><TeamSection /></ErrorBoundary></React.Suspense></div>
+          <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><FAQSection /></ErrorBoundary></React.Suspense></div>
         </main>
       </div>
     </>
