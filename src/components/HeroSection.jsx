@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo } from "react";
 import { ArrowRight, Play, Award, Users, Sparkles, Shield, Star } from "lucide-react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from './AppointmentModal';
 import { useNavigate } from "react-router-dom";
@@ -56,15 +56,15 @@ export default function HeroSection() {
     }
   ], [t]);
 
+  const [mounted, setMounted] = useState(false);
   useEffect(() => {
+    setMounted(true);
+    // Start slideshow only after mount — keeps initial load free of timers
     const timer = setInterval(() => {
       setActiveSlide((prev) => (prev + 1) % slides.length);
     }, 6500);
     return () => clearInterval(timer);
   }, [slides.length]);
-
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => { setMounted(true); }, []);
 
   const trustBadges = [
     { icon: Award, label: "Rose of Paracelsus", sub: "Europe's top medical honour" },
@@ -99,27 +99,17 @@ export default function HeroSection() {
 
           {/* ── LEFT: Content ── */}
           <div className="order-1">
-            <AnimatePresence mode="wait">
-              <motion.div
-                key={activeSlide}
-                initial={{ opacity: 0, y: 24 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -24 }}
-                transition={{ duration: 0.5, ease: "easeOut" }}
-                className="space-y-7 text-center lg:text-left"
-              >
+            <div
+              key={activeSlide}
+              className="space-y-7 text-center lg:text-left animate-hero-fade"
+            >
                 {/* Eyebrow badge */}
-                <motion.div
-                  initial={{ opacity: 0, scale: 0.9 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  transition={{ delay: 0.1, duration: 0.4 }}
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-amber-400/30 bg-amber-400/10 backdrop-blur-sm"
-                >
+                <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-amber-400/30 bg-amber-400/10 backdrop-blur-sm">
                   <Sparkles className="w-3.5 h-3.5 text-amber-400 flex-shrink-0" />
                   <span className="text-amber-300 text-xs sm:text-sm font-semibold tracking-wide leading-tight">
                     {slides[activeSlide].eyebrow}
                   </span>
-                </motion.div>
+                </div>
 
                 {/* Headline */}
                 <div className="space-y-2">
@@ -178,8 +168,7 @@ export default function HeroSection() {
                     </div>
                   ))}
                 </div>
-              </motion.div>
-            </AnimatePresence>
+            </div>
           </div>
 
           {/* ── RIGHT: Doctor Image ── */}
@@ -192,23 +181,18 @@ export default function HeroSection() {
             {/* Glow beneath feet */}
             <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-72 h-24 bg-emerald-500/20 blur-2xl rounded-full" />
 
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, ease: "easeOut" }}
-              className="relative z-10 h-full w-full"
-            >
+            <div className="relative z-10 h-full w-full">
               <img
                 src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png"
                 alt="Dr. Apurba Ganguly, Founder of OPTM Healthcare"
                 width={600}
                 height={580}
                 loading="eager"
-                decoding="async"
+                decoding="sync"
                 fetchPriority="high"
                 className="w-full h-full object-contain object-bottom drop-shadow-2xl"
               />
-            </motion.div>
+            </div>
 
             {/* Floating credential cards — deferred to avoid TBT on initial paint */}
             {mounted && (<>
