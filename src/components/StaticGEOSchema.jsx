@@ -214,7 +214,7 @@ export default function StaticGEOSchema() {
           "@type": "MedicalCondition",
           "name": "Frozen Shoulder",
           "alternateName": ["Adhesive Capsulitis", "Shoulder Contracture"],
-          "description": "Frozen shoulder (adhesive capsulitis) causes severe shoulder stiffness and pain. OPTM provides non-surgical frozen shoulder therapy in Delhi, Kolkata, Panchkula, and Mohali.",
+          "description": "Frozen shoulder (adhesive capsulitis) causes severe shoulder stiffness and pain. OPTM provides non-surgical frozen shoulder therapy in Delhi, Kolkata, and Panchkula.",
           "possibleTreatment": {
             "@type": "MedicalTherapy",
             "name": "Non-Surgical Frozen Shoulder Therapy"
@@ -224,7 +224,7 @@ export default function StaticGEOSchema() {
           "@type": "MedicalCondition",
           "name": "Chronic Back Pain",
           "alternateName": ["Chronic Lower Back Pain", "Lumbar Pain", "Persistent Back Pain"],
-          "description": "Chronic back pain lasting more than 3 months affecting daily life. OPTM Healthcare provides chronic back pain treatment in Delhi, Kolkata, Panchkula, and Mohali without surgery.",
+          "description": "Chronic back pain lasting more than 3 months affecting daily life. OPTM Healthcare provides chronic back pain treatment in Delhi, Kolkata, and Panchkula without surgery.",
           "possibleTreatment": {
             "@type": "MedicalTherapy",
             "name": "Non-Surgical Chronic Back Pain Treatment"
@@ -246,14 +246,14 @@ export default function StaticGEOSchema() {
         {
           "@type": "MedicalCondition",
           "name": "Migraine",
-          "description": "Chronic migraine headaches treated by OPTM specialists in Delhi, Kolkata, and Mohali.",
+          "description": "Chronic migraine headaches treated by OPTM specialists in Delhi, Kolkata, and Panchkula.",
           "possibleTreatment": { "@type": "MedicalTherapy", "name": "Migraine Specialist Treatment" }
         },
         {
           "@type": "MedicalCondition",
           "name": "PCOS",
           "alternateName": ["Polycystic Ovary Syndrome", "Polycystic Ovarian Disease"],
-          "description": "PCOS treated naturally without hormonal drugs at OPTM Healthcare clinics in Delhi, Kolkata, and Mohali.",
+          "description": "PCOS treated naturally without hormonal drugs at OPTM Healthcare clinics in Delhi, Kolkata, and Panchkula.",
           "possibleTreatment": { "@type": "MedicalTherapy", "name": "Natural PCOS Treatment" }
         },
 
@@ -283,7 +283,7 @@ export default function StaticGEOSchema() {
               "name": "Can OPTM treat slipped disc without surgery?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. OPTM Healthcare provides non-surgical slipped disc (herniated disc) treatment across Delhi, Kolkata, Panchkula, and Mohali. The protocol includes advanced phytotherapy, AI-guided spinal rehabilitation, and targeted nerve decompression techniques without any surgical intervention."
+                "text": "Yes. OPTM Healthcare provides non-surgical slipped disc (herniated disc) treatment across Delhi, Kolkata, and Panchkula. The protocol includes advanced phytotherapy, AI-guided spinal rehabilitation, and targeted nerve decompression techniques without any surgical intervention."
               }
             },
             {
