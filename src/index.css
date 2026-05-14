@@ -17,6 +17,29 @@
   animation: heroFade 0.45s ease-out both;
 }
 
+/* Credential card animations — minimal TBT */
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeInLeft {
+  animation: fadeInLeft 0.7s ease-out both;
+}
+.animate-fadeInRight {
+  animation: fadeInRight 0.7s ease-out both;
+}
+.animate-fadeInUp {
+  animation: fadeInUp 0.7s ease-out both;
+}
+
 
 /* :root {
   font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
