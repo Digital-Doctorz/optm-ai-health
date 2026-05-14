@@ -685,7 +685,7 @@ function normalizePost(post) {
     ...post,
     id: post.id || post.slug,
     // Map JSON field names to standard entity fields
-    publicationDate: post.publicationDate ? new Date(post.publicationDate).getTime() : post.date ? new Date(post.date).getTime() : post.createdAt ? new Date(post.createdAt).getTime() : new Date().getTime(),
+    publicationDate: post.publicationDate ? new Date(post.publicationDate).getTime() : post.date ? new Date(post.date).getTime() : post.created_date ? new Date(post.created_date).getTime() : new Date().getTime(),
     featuredImage: post.featuredImage || post.image || 'https://images.unsplash.com/photo-1574263867128-a272458e5cfd?auto=format&fit=crop&w=800&q=80',
     authorName: post.authorName || post.author || 'Dr. Apurba Ganguly, PhD Biochemistry',
     
@@ -756,10 +756,10 @@ const BlogPost = {
             merged.push(lp);
           }
         });
-        return merged;
+        return merged.sort((a, b) => b.publicationDate - a.publicationDate);
       }
       
-      return localPosts;
+      return localPosts.sort((a, b) => b.publicationDate - a.publicationDate);
     } catch (error) {
       console.error('[BlogPost] Error in list:', error);
       return [...blogData, ...getFallbackPosts()].map(post => normalizePost(post));
