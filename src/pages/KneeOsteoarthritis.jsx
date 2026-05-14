@@ -403,32 +403,31 @@ export default function KneeOsteoarthritis() {
               <MedicalCitationBlock
                 citations={[
                   {
-                    authors: "Sengupta K, Alluri KV, Satish AR, et al.",
-                    year: "2008",
-                    title: "A double blind, randomized, placebo controlled study of the efficacy and safety of 5-Loxin for treatment of osteoarthritis of the knee",
-                    journal: "Arthritis Res Ther",
-                    volume: "10(4)",
-                    pages: "R85",
-                    pubmedId: "18667054",
-                    doi: "10.1186/ar2461"
+                    authors: "Ganguly A, Ganguly A",
+                    year: "2019",
+                    title: "Management of muscular dystrophy during osteoarthritis disorder",
+                    journal: "Caspian J Intern Med",
+                    volume: "10(3)",
+                    pages: "183-194",
+                    pubmedId: "31363397"
                   },
                   {
-                    authors: "Kimmatkar N, Thawani V, Hingorani L, Khiyani R",
-                    year: "2003",
-                    title: "Efficacy and tolerability of Boswellia serrata extract in treatment of osteoarthritis of knee",
-                    journal: "Phytomedicine",
-                    volume: "10(1)",
-                    pages: "3-7",
-                    pubmedId: "12622457"
+                    authors: "Ganguly A",
+                    year: "2019",
+                    title: "Role of Jumpstart Nutrition®, a Dietary Supplement, to Ameliorate Calcium-to-Phosphorus Ratio and Parathyroid Hormone of Patients with Osteoarthritis",
+                    journal: "Med Sci (Basel)",
+                    volume: "7(12)",
+                    pages: "105",
+                    pubmedId: "31766751"
                   },
                   {
-                    authors: "Daily JW, Yang M, Park S",
-                    year: "2016",
-                    title: "Efficacy of Turmeric Extracts and Curcumin for Alleviating the Symptoms of Joint Arthritis",
-                    journal: "J Med Food",
-                    volume: "19(8)",
-                    pages: "717-729",
-                    pubmedId: "27533649"
+                    authors: "Ganguly A, et al.",
+                    year: "2024",
+                    title: "Investigation of outcome measures and anomalous lower extremity in osteoarthritis patients with Jumpstart Nutrition® supplementation",
+                    journal: "Caspian J Intern Med",
+                    volume: "15(1)",
+                    pages: "162-173",
+                    pubmedId: "38440199"
                   }
                 ]}
                 internalData={{
