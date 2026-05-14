@@ -44,7 +44,7 @@ export const getPageTitle = (pathname, pageData = {}) => {
   const path = normalizePath(pathname);
 
   const staticTitles = {
-    '/': 'OPTM Healthcare | Non-Surgical Pain Management India',
+    '/': 'OPTM Healthcare | Non-Surgical Pain Management',
     '/services': 'Pain Management Services — OPTM Healthcare | Kolkata, Delhi & Panchkula',
     '/blog': 'Pain Management Blog — Expert Insights by OPTM Healthcare',
     '/aboutus': 'About OPTM Healthcare — Dr. Apurba Ganguly & Our Medical Team',
@@ -250,7 +250,7 @@ export const getMedicalBusinessSchema = (pageData = {}) => ({
   description: pageData.description || "Non-surgical pain management using AI diagnostics and phytotherapy",
   url: SITE_BASE_URL,
   telephone: '+919555955595',
-  email: 'info@optmhealthcare.com',
+  email: 'info [at] optmhealthcare [dot] com',
   priceRange: '₹₹',
   currenciesAccepted: 'INR',
   paymentAccepted: 'Cash, Credit Card, UPI',
