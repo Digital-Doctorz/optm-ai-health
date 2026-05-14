@@ -55,7 +55,7 @@ export const translations = {
     logoAltText: { en: "OPTM Healthcare Logo", hi: "OPTM हेल्थकेयर लोगो", bn: "OPTM হেলথকেয়ার লোগো", pa: "OPTM ਹੈਲਥਕੇਅਰ ਲੋਗੋ" },
     closeMenu: { en: "Close menu", hi: "मेनू बंद करें", bn: "মেনু বন্ধ করুন", pa: "ਮੀਨੂ ਬੰਦ ਕਰੋ" },
     openMenu: { en: "Open menu", hi: "मेनू खोलें", bn: "মেনু খুলুন", pa: "ਮੀਨੂ ਖੋਲ੍ਹੋ" },
-    callPhoneNumber: { en: "Call: +91-95559-55595", hi: "कॉल: +91-95559-55595", bn: "কল: +91-95559-55595", pa: "ਕਾਲ: +91-95559-55595" }
+    callPhoneNumber: { en: "Call: +91-9555-9555-95", hi: "कॉल: +91-9555-9555-95", bn: "কল: +91-9555-9555-95", pa: "ਕਾਲ: +91-9555-9555-95" }
   },
 
   conditions: {

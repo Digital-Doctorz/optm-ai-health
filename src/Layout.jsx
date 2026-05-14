@@ -145,7 +145,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                 <a href="tel:+919555955595"
                   className="hidden lg:flex items-center gap-1.5 text-xs font-semibold text-green-700 hover:text-green-800 bg-green-50 hover:bg-green-100 px-3 py-2 rounded-lg transition-colors whitespace-nowrap border border-green-200">
                   <Phone className="w-3.5 h-3.5" />
-                  +91-95559-55595
+                  +91-9555-9555-95
                 </a>
 
                 {/* Book CTA — desktop */}
@@ -392,7 +392,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                 <div className="space-y-2 mb-6">
                   <div className="flex items-center text-sm text-gray-400">
                     <Phone className="w-4 h-4 mr-2" />
-                    <a href="tel:+919555955595" className="hover:text-white" aria-label={t('footer.callUsAriaLabel', { phoneNumber: '+91-95559-55595' })}>
+                    <a href="tel:+919555955595" className="hover:text-white" aria-label={t('footer.callUsAriaLabel', { phoneNumber: '+91-9555-9555-95' })}>
                       <span>{t('header.callPhoneNumber')}</span>
                     </a>
                   </div>
