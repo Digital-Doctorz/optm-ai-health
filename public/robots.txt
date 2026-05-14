@@ -1,25 +1,16 @@
 # https://www.robotstxt.org/robotstxt.html
 User-agent: *
 Allow: /
-Allow: /sitemap.xml
-Allow: /robots.txt
 
 # Sitemap
 Sitemap: https://www.optmhealthcare.com/sitemap.xml
 
-# Disallow admin/backend/internal paths
+# Disallow admin/backend
 Disallow: /admin/
 Disallow: /api/
 Disallow: /private/
+Disallow: /dashboard/
 Disallow: /dashboard
-Disallow: /_next/
-Disallow: /node_modules/
-Disallow: /.env
-Disallow: /.git/
 
-# Crawl delay (be polite to servers)
+# Crawl delay (optional, be polite)
 Crawl-delay: 1
-
-# Allow GoogleBot faster crawling (optional)
-User-agent: Googlebot
-Crawl-delay: 0
