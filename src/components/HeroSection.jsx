@@ -5,7 +5,6 @@ import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from './AppointmentModal';
 import { useNavigate } from "react-router-dom";
 import { createPageUrl } from "@/utils";
-import ImageOptimizer from './ImageOptimizer';
 
 const FloatingOrb = ({ className }) => (
   <div className={`absolute rounded-full blur-3xl opacity-20 pointer-events-none ${className}`} />
@@ -200,12 +199,14 @@ export default function HeroSection() {
               transition={{ duration: 0.8, ease: "easeOut" }}
               className="relative z-10 h-full w-full"
             >
-              <ImageOptimizer
+              <img
                 src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png"
                 alt="Dr. Apurba Ganguly, Founder of OPTM Healthcare"
                 width={600}
                 height={580}
-                priority={true}
+                loading="eager"
+                decoding="async"
+                fetchPriority="high"
                 className="w-full h-full object-contain object-bottom drop-shadow-2xl"
               />
             </motion.div>
