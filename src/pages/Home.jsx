@@ -24,66 +24,7 @@ const FAQSection = React.lazy(() => import("../components/FAQSection"));
 export default function Home() {
   const { t } = useLanguage();
 
-  React.useEffect(() => {
-    document.title = "AI-Based Pain Management & Non-Surgical Treatment | OPTM Healthcare";
 
-    const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) {
-      metaDescription.setAttribute("content", "Revolutionary AI diagnostics for chronic pain. Avoid surgery naturally. 100,000+ patients improved with biomarker-guided phytotherapy. Book ₹990 assessment.");
-    } else {
-      const meta = document.createElement('meta');
-      meta.name = "description";
-      meta.content = "Revolutionary AI diagnostics for chronic pain. Avoid surgery naturally. 100,000+ patients improved with biomarker-guided phytotherapy. Book ₹990 assessment.";
-      document.getElementsByTagName('head')[0].appendChild(meta);
-    }
-
-    const metaKeywords = document.querySelector('meta[name="keywords"]');
-    if (metaKeywords) {
-      metaKeywords.setAttribute("content", "ai pain management, chronic pain treatment india, natural pain relief, biomarker diagnostics, non surgical pain management, back pain treatment, knee pain specialist, fibromyalgia treatment, arthritis cure, pain management delhi kolkata panchkula");
-    } else {
-      const meta = document.createElement('meta');
-      meta.name = "keywords";
-      meta.content = "ai pain management, chronic pain treatment india, natural pain relief, biomarker diagnostics, non surgical pain management, back pain treatment, knee pain specialist, fibromyalgia treatment, arthritis cure, pain management delhi kolkata panchkula";
-      document.getElementsByTagName('head')[0].appendChild(meta);
-    }
-
-    const addOpenGraphTag = (property, content) => {
-      let ogTag = document.querySelector(`meta[property="${property}"]`);
-      if (ogTag) {
-        ogTag.content = content;
-      } else {
-        ogTag = document.createElement('meta');
-        ogTag.setAttribute('property', property);
-        ogTag.content = content;
-        document.head.appendChild(ogTag);
-      }
-    };
-
-    addOpenGraphTag('og:title', 'AI-Based Pain Management & Non-Surgical Treatment | OPTM Healthcare');
-    addOpenGraphTag('og:description', 'Revolutionary AI diagnostics for chronic pain. Avoid surgery naturally. 100,000+ patients improved with biomarker-guided phytotherapy.');
-    addOpenGraphTag('og:image', 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png');
-    addOpenGraphTag('og:url', 'https://www.optmhealthcare.com');
-    addOpenGraphTag('og:type', 'website');
-    addOpenGraphTag('og:site_name', 'OPTM Healthcare');
-
-    const addTwitterTag = (name, content) => {
-      let twitterTag = document.querySelector(`meta[name="${name}"]`);
-      if (twitterTag) {
-        twitterTag.content = content;
-      } else {
-        twitterTag = document.createElement('meta');
-        twitterTag.setAttribute('name', name);
-        twitterTag.content = content;
-        document.head.appendChild(twitterTag);
-      }
-    };
-
-    addTwitterTag('twitter:card', 'summary_large_image');
-    addTwitterTag('twitter:title', 'AI-Based Pain Management & Non-Surgical Treatment | OPTM Healthcare');
-    addTwitterTag('twitter:description', 'Revolutionary AI diagnostics for chronic pain. Avoid surgery naturally. 100,000+ patients improved with biomarker-guided phytotherapy.');
-    addTwitterTag('twitter:image', 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png');
-
-  }, []);
 
   const homepageSchema = {
     "@context": "https://schema.org",
@@ -134,19 +75,15 @@ export default function Home() {
               <HeroSection />
             </React.Suspense>
           </ErrorBoundary>
-          <ErrorBoundary>
-            <React.Suspense fallback={null}>
-              <WhyChooseUsSection />
-              <AwardsCarousel />
-              <ProblemSection />
-              <ProcessSection />
-              <ScientificRevolutionSection />
-              <VideoTestimonialsSection />
-              <LeadershipTestimonialsSection />
-              <TeamSection />
-              <FAQSection />
-            </React.Suspense>
-          </ErrorBoundary>
+          <React.Suspense fallback={null}><ErrorBoundary><WhyChooseUsSection /></ErrorBoundary></React.Suspense>
+          <React.Suspense fallback={null}><ErrorBoundary><AwardsCarousel /></ErrorBoundary></React.Suspense>
+          <React.Suspense fallback={null}><ErrorBoundary><ProblemSection /></ErrorBoundary></React.Suspense>
+          <React.Suspense fallback={null}><ErrorBoundary><ProcessSection /></ErrorBoundary></React.Suspense>
+          <React.Suspense fallback={null}><ErrorBoundary><ScientificRevolutionSection /></ErrorBoundary></React.Suspense>
+          <React.Suspense fallback={null}><ErrorBoundary><VideoTestimonialsSection /></ErrorBoundary></React.Suspense>
+          <React.Suspense fallback={null}><ErrorBoundary><LeadershipTestimonialsSection /></ErrorBoundary></React.Suspense>
+          <React.Suspense fallback={null}><ErrorBoundary><TeamSection /></ErrorBoundary></React.Suspense>
+          <React.Suspense fallback={null}><ErrorBoundary><FAQSection /></ErrorBoundary></React.Suspense>
         </main>
       </div>
     </>
