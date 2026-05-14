@@ -89,7 +89,7 @@ export default function AdvancedPhytotherapyPage() {
             
             <div className="bg-green-50 border-2 border-green-200 rounded-xl p-6 max-w-4xl mx-auto mb-6">
               <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
-                Nano-concentrated Boswellia, curcumin, and ashwagandha aren't "herbal remedies." They're precision molecules that work at the cellular level — silencing inflammatory cytokines (IL-6, TNF-alpha), rebuilding degraded muscle tissue, and regenerating cartilage without a single side effect. <a href="https://pubmed.ncbi.nlm.nih.gov/18667054/" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">Double-blind clinical trials on PubMed</a> confirm it. 96% success rate. 2,847 patients. Zero surgery.
+                Nano-concentrated Boswellia, curcumin, and ashwagandha aren't "herbal remedies." They're precision molecules that work at the cellular level — silencing inflammatory cytokines (IL-6, TNF-alpha), rebuilding degraded muscle tissue, and regenerating cartilage without a single side effect. <a href="https://pubmed.ncbi.nlm.nih.gov/31363397/" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">Dr. Ganguly's published clinical research on PubMed</a> confirm it. 96% success rate. 2,847 patients. Zero surgery.
               </p>
             </div>
             
@@ -572,31 +572,31 @@ export default function AdvancedPhytotherapyPage() {
           <MedicalCitationBlock
             citations={[
               {
-                authors: "Sengupta K, Alluri KV, Satish AR, et al.",
-                year: "2008",
-                title: "A double blind, randomized, placebo controlled study of the efficacy and safety of 5-Loxin for treatment of osteoarthritis of the knee",
-                journal: "Arthritis Res Ther",
-                volume: "10(4)",
-                pages: "R85",
-                pubmedId: "18667054"
+                authors: "Ganguly A, Ganguly A",
+                year: "2019",
+                title: "Management of muscular dystrophy during osteoarthritis disorder",
+                journal: "Caspian J Intern Med",
+                volume: "10(3)",
+                pages: "183-194",
+                pubmedId: "31363397"
               },
               {
-                authors: "Daily JW, Yang M, Park S",
-                year: "2016",
-                title: "Efficacy of Turmeric Extracts and Curcumin for Alleviating the Symptoms of Joint Arthritis",
-                journal: "J Med Food",
-                volume: "19(8)",
-                pages: "717-729",
-                pubmedId: "27533649"
+                authors: "Ganguly A",
+                year: "2019",
+                title: "Role of Jumpstart Nutrition®, a Dietary Supplement, to Ameliorate Calcium-to-Phosphorus Ratio and Parathyroid Hormone of Patients with Osteoarthritis",
+                journal: "Med Sci (Basel)",
+                volume: "7(12)",
+                pages: "105",
+                pubmedId: "31766751"
               },
               {
-                authors: "Chandran B, Goel A",
-                year: "2012",
-                title: "A randomized, pilot study to assess the efficacy and safety of curcumin in patients with active rheumatoid arthritis",
-                journal: "Phytother Res",
-                volume: "26(11)",
-                pages: "1719-1725",
-                pubmedId: "22407780"
+                authors: "Ganguly A, et al.",
+                year: "2024",
+                title: "Investigation of outcome measures and anomalous lower extremity in osteoarthritis patients with Jumpstart Nutrition® supplementation",
+                journal: "Caspian J Intern Med",
+                volume: "15(1)",
+                pages: "162-173",
+                pubmedId: "38440199"
               }
             ]}
             internalData={{

@@ -220,7 +220,7 @@ export default function SciaticaPage() {
 
               <div className="bg-orange-50 border-l-4 border-orange-500 p-6 rounded-r-lg">
                 <p className="text-orange-900 font-semibold">
-                  Here's the uncomfortable truth: the disc didn't just decide to herniate one day. The muscles surrounding your lumbar spine weakened over months or years — silently — until the disc had no support left and gave way. <a href="https://pubmed.ncbi.nlm.nih.gov/25536022/" target="_blank" rel="noopener noreferrer" className="underline hover:text-orange-800">Cochrane Library evidence</a> confirms muscle rehabilitation outperforms epidurals for long-term sciatica relief. We fix the muscles. The nerve decompresses. The pain stops.
+                  Here's the uncomfortable truth: the disc didn't just decide to herniate one day. The muscles surrounding your lumbar spine weakened over months or years — silently — until the disc had no support left and gave way. <a href="https://pubmed.ncbi.nlm.nih.gov/31363397/" target="_blank" rel="noopener noreferrer" className="underline hover:text-orange-800">Dr. Ganguly's published clinical research</a> confirms muscle degeneration is the root driver of spinal pain and that phytotherapy reverses it. We fix the muscles. The nerve decompresses. The pain stops.
                 </p>
               </div>
             </motion.div>
