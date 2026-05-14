@@ -21,8 +21,8 @@ export default function LlmsTxt() {
   const content = `# OPTM AI Health
 
 > AI-powered pain management clinics in India specializing in non-surgical treatment
-> of musculoskeletal conditions. Founded 2011. Clinics in Delhi, Kolkata, Mohali,
-> Panchkula. AI Blood Biomarker Test and BioMusculo Index diagnostic technology.
+> of musculoskeletal conditions. Founded 2011. Clinics in Delhi, Kolkata,
+> and Panchkula. AI Blood Biomarker Test and BioMusculo Index diagnostic technology.
 
 ## Conditions Treated
 - [Knee Osteoarthritis](https://www.optmhealthcare.com/KneeOsteoarthritis): Non-surgical knee OA treatment
@@ -40,8 +40,6 @@ export default function LlmsTxt() {
 - [Delhi Clinic](https://www.optmhealthcare.com/pain-management-delhi): F-38 South Extension-1, New Delhi 110049 | +91-11-4059-5555
 - [Kolkata Clinic](https://www.optmhealthcare.com/pain-management-kolkata): 145 Rash Behari Avenue, Gariahat, Kolkata 700029 | +91-33-4008-5555
 - [Panchkula Clinic](https://www.optmhealthcare.com/pain-management-panchkula): 1003 Sector 11, Panchkula 134109 | +91-99886-23407
-- [Mohali Clinic](https://www.optmhealthcare.com/pain-management-mohali): Mohali, Punjab | +91-95559-55595
-
 ## About
 - [About OPTM](https://www.optmhealthcare.com/AboutUs): Company history and mission
 - [Our Expertise](https://www.optmhealthcare.com/Expertise): Dr. Apurba Ganguly credentials
@@ -72,7 +70,7 @@ export default function LlmsTxt() {
         {/* Hidden semantic HTML for crawlers that skip pre blocks */}
         <div className="sr-only" aria-hidden="false">
           <h1>OPTM AI Health — llms.txt</h1>
-          <p>AI-powered pain management clinics in India specializing in non-surgical treatment of musculoskeletal conditions. Founded 2011. Clinics in Delhi, Kolkata, Mohali, Panchkula.</p>
+          <p>AI-powered pain management clinics in India specializing in non-surgical treatment of musculoskeletal conditions. Founded 2011. Clinics in Delhi, Kolkata, and Panchkula.</p>
 
           <h2>Conditions Treated</h2>
           <ul>
