@@ -136,6 +136,14 @@ import varicoseVeinReliefDelhi from './pages/varicose-vein-relief-delhi';
 import varicoseVeinReliefKolkata from './pages/varicose-vein-relief-kolkata';
 import varicoseVeinReliefMohali from './pages/varicose-vein-relief-mohali';
 import painManagementMohali from './pages/pain-management-mohali';
+import kneePain from './pages/knee-pain';
+import kneeOsteoarthritis from './pages/knee-osteoarthritis';
+import kneeBursitis from './pages/knee-bursitis';
+import kneeTendonitis from './pages/knee-tendonitis';
+import kneeCartilageDamage from './pages/knee-cartilage-damage';
+import nonSurgicalTreatments from './pages/non-surgical-treatments';
+import regenerativeMedicine from './pages/regenerative-medicine';
+import patientStoriesSilo from './pages/patient-stories';
 import __Layout from './Layout.jsx';
 
 
@@ -229,6 +237,14 @@ export const PAGES = {
     "varicose-vein-relief-kolkata": varicoseVeinReliefKolkata,
     "varicose-vein-relief-mohali": varicoseVeinReliefMohali,
     "pain-management-mohali": painManagementMohali,
+    "knee-pain": kneePain,
+    "knee-osteoarthritis": kneeOsteoarthritis,
+    "knee-bursitis": kneeBursitis,
+    "knee-tendonitis": kneeTendonitis,
+    "knee-cartilage-damage": kneeCartilageDamage,
+    "non-surgical-treatments": nonSurgicalTreatments,
+    "regenerative-medicine": regenerativeMedicine,
+    "patient-stories": patientStoriesSilo,
 }
 
 export const pagesConfig = {
