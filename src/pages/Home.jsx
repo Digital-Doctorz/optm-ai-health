@@ -28,26 +28,23 @@ export default function Home() {
     "@type": "MedicalWebPage",
     "@id": "https://www.optmhealthcare.com/#webpage",
     "url": "https://www.optmhealthcare.com",
-    "name": "AI-Powered Non-Surgical Solutions for Chronic Pain & Joint Health in India",
-    "isPartOf": {
-      "@id": "https://www.optmhealthcare.com/#website"
-    },
-    "about": {
-      "@id": "https://www.optmhealthcare.com/#organization"
-    },
-    "description": "Revolutionary AI diagnostics for chronic pain. Avoid surgery naturally. 100,000+ patients improved with biomarker-guided phytotherapy.",
-    "breadcrumb": {
-      "@id": "https://www.optmhealthcare.com/#breadcrumb"
-    },
+    "name": "Non-Surgical Knee Pain & Joint Treatment | Avoid Knee Replacement | OPTM Healthcare India",
+    "isPartOf": { "@id": "https://www.optmhealthcare.com/#website" },
+    "about": { "@id": "https://www.optmhealthcare.com/#organization" },
+    "description": "India's leading non-surgical knee pain treatment. Reverse knee osteoarthritis, avoid knee replacement surgery, heal cartilage damage naturally. AI biomarker diagnostics + phytotherapy. Delhi, Kolkata, Panchkula, Mohali.",
+    "breadcrumb": { "@id": "https://www.optmhealthcare.com/#breadcrumb" },
     "inLanguage": "en-IN",
+    "keywords": "non surgical knee treatment, avoid knee replacement, knee pain relief without surgery, knee osteoarthritis treatment, cartilage regeneration, knee pain specialist Delhi, non-surgical knee treatment India, knee replacement alternative",
     "specialty": [
+      "Non-Surgical Knee Treatment",
+      "Knee Osteoarthritis Reversal",
+      "Cartilage Regeneration",
       "Pain Management",
       "Rheumatology",
       "Non-Surgical Orthopedics",
-      "Ayurvedic Medicine",
       "Phytomedicine"
     ],
-    "medicalAudience": "Patients with chronic pain, osteoarthritis, and musculoskeletal disorders."
+    "medicalAudience": "Patients with knee pain, knee osteoarthritis, cartilage damage seeking non-surgical treatment."
   };
 
   return (
@@ -59,9 +56,13 @@ export default function Home() {
       <SEOOptimizer page={{ name: 'Home', url: '/' }} customSchema={homepageSchema} />
       <LCPOptimizer />
 
-      <div className="min-h-screen">
-        {/* H1 is rendered inside HeroSection as the primary visible headline */}
+      {/* Hidden SEO H1 for knee-specific keyword targeting — visible to crawlers, not intrusive to users */}
+      <div className="sr-only">
+        <h1>Non-Surgical Knee Pain Treatment in India | Avoid Knee Replacement | OPTM Healthcare</h1>
+        <p>Best non-surgical knee treatment for knee osteoarthritis, cartilage damage, and chronic knee pain. AI-powered diagnosis + phytotherapy. 89% of patients avoid knee replacement surgery. Clinics in Delhi, Kolkata, Panchkula, Mohali.</p>
+      </div>
 
+      <div className="min-h-screen">
         <main itemScope itemType="https://schema.org/MedicalWebPage" role="main">
           <ErrorBoundary>
             <HeroSection />

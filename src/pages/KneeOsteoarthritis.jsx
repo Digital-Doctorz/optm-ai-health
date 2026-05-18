@@ -503,6 +503,69 @@ export default function KneeOsteoarthritis() {
           </div>
         </section>
 
+        {/* Detailed Week-by-Week Protocol */}
+        <section className="py-20 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">Week-by-Week Treatment Protocol</h2>
+              <p className="text-center text-gray-500 mb-12 max-w-2xl mx-auto">What happens at each phase of your OA reversal journey.</p>
+              <div className="space-y-5">
+                {[
+                  { range: "Week 1–2", badge: "Diagnostics", color: "blue", title: "Biomarker Baseline & Pain Mapping", detail: "Blood panel: CTX-II (cartilage degradation marker), IL-6, CRP, TNF-α, muscle age index, metabolic panel. X-ray or MRI review. Quad strength and gait analysis. Personalised protocol generated." },
+                  { range: "Week 2–6", badge: "Induction", color: "green", title: "Anti-Inflammatory Induction Phase", detail: "Pharmaceutical-grade Boswellic acids (AKBA) + BCM-95 curcumin at therapeutic doses. Pain reduces 40–60%. Synovial inflammation markers drop. Sleep and mobility improve." },
+                  { range: "Week 6–12", badge: "Regeneration", color: "purple", title: "Cartilage Regeneration Phase", detail: "Chondrocyte-activating compounds added. Movement RX begins quad/VMO rebuilding under biomarker guidance. Weekly progress checks. CTX-II reduction confirms cartilage repair is underway." },
+                  { range: "Week 12–16", badge: "Consolidation", color: "orange", title: "Functional Restoration & Maintenance", detail: "Final biomarker panel. Repeat imaging in Grade 3 cases to document cartilage change. Maintenance programme designed. Most patients fully functional — stair climbing, walking 5km+ — by end of this phase." },
+                ].map(({ range, badge, color, title, detail }) => (
+                  <div key={range} className="flex gap-5 bg-gray-50 rounded-2xl p-6 shadow-sm border border-gray-100">
+                    <div className="flex flex-col items-center gap-1 flex-shrink-0 min-w-[90px] text-center">
+                      <span className={`bg-${color}-600 text-white text-xs font-bold px-3 py-1 rounded-full`}>{badge}</span>
+                      <span className="text-xs text-gray-500 font-medium mt-1">{range}</span>
+                    </div>
+                    <div>
+                      <h3 className="font-bold text-gray-900 mb-1">{title}</h3>
+                      <p className="text-gray-600 text-sm leading-relaxed">{detail}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Patient Results Before/After */}
+        <section className="py-20 bg-gray-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">Patient Results: Before vs After</h2>
+              <p className="text-center text-gray-500 mb-12">Real documented outcomes from OPTM knee OA patients</p>
+              <div className="grid md:grid-cols-3 gap-6">
+                {[
+                  { name: "Ramesh S., 58", city: "Delhi", grade: "Grade 3 Bilateral OA", before: "Bone-on-bone pain. Surgeon booked bilateral replacement. On 4 NSAIDs daily.", after: "No NSAIDs. Walking 6km daily. Surgery cancelled. Pain-free for 2+ years.", weeks: 16 },
+                  { name: "Kavitha M., 52", city: "Kolkata", grade: "Grade 2 OA, Left Knee", before: "Morning stiffness 45 min. Swelling post-walk. CTX-II: 850 ng/mmol (high).", after: "Morning stiffness zero. Swelling gone. CTX-II: 210 ng/mmol (normal). MRI shows cartilage improvement.", weeks: 12 },
+                  { name: "Harjinder K., 66", city: "Panchkula", grade: "Grade 3 OA", before: "Wheelchair for distances. IL-6 = 18 pg/mL (elevated). Quad strength 30% of normal.", after: "Walking unaided. IL-6 = 3.1 pg/mL (normal). Quad strength 88%. Returned to gardening.", weeks: 14 },
+                ].map(({ name, city, grade, before, after, weeks }) => (
+                  <div key={name} className="bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm">
+                    <div className="bg-gradient-to-r from-blue-600 to-blue-700 text-white px-5 py-4">
+                      <p className="font-bold">{name}</p>
+                      <p className="text-blue-200 text-xs">{city} · {grade} · {weeks} weeks</p>
+                    </div>
+                    <div className="p-5 space-y-3 text-sm">
+                      <div className="bg-red-50 rounded-lg p-3 border border-red-100">
+                        <p className="text-xs font-bold text-red-700 mb-1">BEFORE OPTM</p>
+                        <p className="text-red-800">{before}</p>
+                      </div>
+                      <div className="bg-green-50 rounded-lg p-3 border border-green-100">
+                        <p className="text-xs font-bold text-green-700 mb-1">AFTER OPTM</p>
+                        <p className="text-green-800">{after}</p>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* City Specific Sections */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">

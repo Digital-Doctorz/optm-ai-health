@@ -1,4 +1,3 @@
-
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { CheckCircle, XCircle, Target, Shield, Zap, Brain, Activity } from "lucide-react";
@@ -49,7 +48,8 @@ export default function TreatmentsPage() {
           description: "Degenerative joint disease causing cartilage breakdown, joint stiffness, and progressive pain in knees, hips, and other joints.",
           whyOthersFail: "NSAIDs damage stomach lining and kidneys. Cortisone injections accelerate cartilage breakdown. Joint replacement is irreversible.",
           howOptmHelps: "Phyto-molecular therapy stimulates cartilage regeneration. AI diagnostics identify optimal treatment timing before irreversible damage.",
-          successRate: "93%"
+          successRate: "93%",
+          href: "/knee-oa-reversal"
         },
         {
           name: "Rheumatoid Arthritis",
@@ -63,7 +63,8 @@ export default function TreatmentsPage() {
           description: "Chronic knee pain from various causes including meniscus tears, ligament strain, or patellofemoral syndrome.",
           whyOthersFail: "Arthroscopic surgery doesn't improve outcomes vs conservative treatment. Recovery is lengthy with no guarantee of success.",
           howOptmHelps: "Evidence-based protocols strengthen knee-supporting muscles. Targeted therapy heals damaged tissue without surgical risks.",
-          successRate: "95%"
+          successRate: "95%",
+          href: "/knee-pain"
         }
       ]
     },
@@ -420,12 +421,19 @@ export default function TreatmentsPage() {
                         </div>
 
                         {/* CTA Button */}
-                        <button
-                          onClick={() => setIsBookingModalOpen(true)}
-                          className={`w-full bg-gradient-to-r ${category.color} text-white px-3 sm:px-4 py-2 sm:py-3 rounded-lg font-semibold text-sm sm:text-base text-center hover:shadow-lg transition-all duration-300 transform hover:scale-105`}
-                        >
-                          Get Treatment for {condition.name.split(' ')[0]} Pain
-                        </button>
+                        <div className="flex gap-2">
+                          <button
+                            onClick={() => setIsBookingModalOpen(true)}
+                            className={`flex-1 bg-gradient-to-r ${category.color} text-white px-3 py-2 rounded-lg font-semibold text-sm text-center hover:shadow-lg transition-all duration-300`}
+                          >
+                            Book Assessment
+                          </button>
+                          {condition.href && (
+                            <Link to={condition.href} className="flex-shrink-0 bg-white border border-gray-200 text-gray-700 px-3 py-2 rounded-lg text-sm font-medium hover:bg-gray-50 transition-colors">
+                              Learn More →
+                            </Link>
+                          )}
+                        </div>
                       </div>
                     </motion.div>
                   ))}
