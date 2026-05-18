@@ -161,6 +161,20 @@ export default function SitemapPage() {
       ]
     },
     {
+      icon: Stethoscope,
+      title: "Knee Pain Silo",
+      links: [
+        { url: "/knee-pain", text: "Knee Pain Hub" },
+        { url: "/knee-osteoarthritis", text: "Knee Osteoarthritis" },
+        { url: "/knee-bursitis", text: "Knee Bursitis" },
+        { url: "/knee-tendonitis", text: "Knee Tendonitis" },
+        { url: "/knee-cartilage-damage", text: "Knee Cartilage Damage" },
+        { url: "/non-surgical-treatments", text: "Non-Surgical Treatments" },
+        { url: "/regenerative-medicine", text: "Regenerative Medicine" },
+        { url: "/patient-stories", text: "Patient Stories" },
+      ]
+    },
+    {
       icon: BookOpen,
       title: "Blog & Resources",
       links: [

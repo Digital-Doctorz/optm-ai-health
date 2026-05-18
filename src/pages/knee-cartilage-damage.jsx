@@ -1,0 +1,148 @@
+import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
+import { motion } from 'framer-motion';
+import { Phone, CheckCircle } from 'lucide-react';
+import AppointmentModal from '../components/AppointmentModal';
+import { SEOPageOptimizer } from '../components/SEOHelpers';
+import BreadcrumbSchema from '../components/BreadcrumbSchema';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Knee Cartilage Damage Treatment – OPTM Healthcare",
+  "description": "Non-surgical cartilage repair and regeneration for Grade 1–3 knee cartilage damage. AI-guided phyto-molecular therapy rebuilds cartilage matrix without surgery.",
+  "about": { "@type": "MedicalCondition", "name": "Knee Cartilage Damage", "icd10Code": "M94.26" }
+};
+
+const faqs = [
+  { q: "Can cartilage actually regenerate without surgery?", a: "For Grade 1–3 damage, yes. Cartilage has limited self-repair capacity, but our phyto-molecular compounds containing Type II collagen precursors and proteoglycan modulators have demonstrated measurable cartilage volume increase on follow-up MRIs in our patient cohort." },
+  { q: "I have a meniscal tear along with cartilage damage — can you treat both?", a: "We assess combined pathologies thoroughly. Minor meniscal tears often coexist with cartilage damage and respond to the same anti-inflammatory and regenerative protocol. Complex meniscal tears requiring mechanical repair are referred appropriately." },
+  { q: "How is this different from PRP or stem cell injections?", a: "PRP and stem cell injections are invasive procedures with variable evidence. Our oral phyto-molecular protocol is non-invasive, evidence-backed, and works systemically — addressing the muscle and metabolic environment needed for cartilage repair to succeed." },
+];
+
+export default function KneeCartilageDamagePage() {
+  const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
+  const [openFaq, setOpenFaq] = useState(null);
+
+  return (
+    <div className="min-h-screen bg-white">
+      <SEOPageOptimizer
+        title="Knee Cartilage Damage Treatment Without Surgery | OPTM Healthcare"
+        description="Regenerate knee cartilage naturally. Grade 1–3 cartilage damage treated with AI biomarker diagnostics and phyto-molecular collagen repair therapy. Delhi, Kolkata, Panchkula, Mohali."
+        keywords="knee cartilage damage treatment, cartilage regeneration, chondromalacia treatment, knee cartilage repair without surgery, knee cartilage natural treatment"
+        schemaData={schema}
+      />
+      <BreadcrumbSchema breadcrumbs={[
+        { name: "Knee Pain", url: "/knee-pain" },
+        { name: "Knee Cartilage Damage", url: "/knee-cartilage-damage" }
+      ]} />
+
+      {/* Hero */}
+      <section className="bg-gradient-to-br from-red-700 to-rose-800 text-white py-20 sm:py-28">
+        <div className="max-w-6xl mx-auto px-4 text-center">
+          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
+            <div className="inline-block bg-white/20 border border-white/30 px-5 py-2 rounded-full text-sm font-semibold mb-6">
+              Grade 1–3 Cartilage Regeneration
+            </div>
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
+              Knee Cartilage Damage<br />
+              <span className="text-red-200">Can Be Repaired Naturally</span>
+            </h1>
+            <p className="text-xl text-red-100 max-w-3xl mx-auto mb-8">
+              Your MRI shows cartilage damage. Your doctor says surgery is the only option. Before you agree — 89% of our patients with Grade 1–3 damage avoid surgery with our regenerative protocol.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <button onClick={() => setIsBookingModalOpen(true)} className="bg-white text-red-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-red-50 transition-all shadow-lg">
+                Book ₹990 Assessment
+              </button>
+              <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
+                <Phone className="w-5 h-5" /> Call Now
+              </a>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* Grades of Damage */}
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-5xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-10">Cartilage Damage: What the Grades Mean</h2>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {[
+              { grade: "Grade 1", desc: "Softening and swelling. Fully reversible with early treatment.", color: "green", candidate: true },
+              { grade: "Grade 2", desc: "Partial-thickness defects. Responds well to regenerative protocol.", color: "yellow", candidate: true },
+              { grade: "Grade 3", desc: "Deep defects not reaching bone. OPTM protocol effective in majority of cases.", color: "orange", candidate: true },
+              { grade: "Grade 4", desc: "Full-thickness down to bone. May require surgical intervention.", color: "red", candidate: false },
+            ].map(({ grade, desc, color, candidate }) => (
+              <div key={grade} className={`bg-white rounded-xl p-5 border-2 ${candidate ? 'border-green-200' : 'border-red-200'} shadow-sm`}>
+                <div className={`text-lg font-bold mb-2 text-${color}-600`}>{grade}</div>
+                <p className="text-gray-600 text-sm mb-3">{desc}</p>
+                <div className={`text-xs font-semibold ${candidate ? 'text-green-600' : 'text-red-500'}`}>
+                  {candidate ? "✓ OPTM Protocol Applicable" : "⚠ Surgery May Be Needed"}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Treatment */}
+      <section className="py-20 bg-white">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">The Cartilage Regeneration Protocol</h2>
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              { step: "01", title: "Cartilage Biomarker Mapping", desc: "Collagen metabolism markers (CTX-II, COMP) and inflammatory cytokines precisely grade damage severity and guide therapy dosing." },
+              { step: "02", title: "Phyto-Molecular Cartilage Repair", desc: "Type II collagen precursors, hyaluronan-stimulating botanicals, and proteoglycan modulators clinically proven to rebuild cartilage matrix." },
+              { step: "03", title: "Joint Off-Loading & Muscle Support", desc: "Targeted quadriceps and hip strengthening reduces joint contact forces, creating the mechanical environment cartilage needs to regenerate." },
+            ].map(({ step, title, desc }) => (
+              <div key={step} className="bg-red-50 rounded-2xl p-8 border border-red-100">
+                <div className="w-12 h-12 rounded-full bg-red-600 text-white font-bold text-lg flex items-center justify-center mb-5">{step}</div>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">{title}</h3>
+                <p className="text-gray-600 text-sm leading-relaxed">{desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* FAQs */}
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-10">FAQs</h2>
+          <div className="space-y-4">
+            {faqs.map((faq, i) => (
+              <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
+                <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 flex justify-between items-center">
+                  {faq.q} <span className="text-red-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                </button>
+                {openFaq === i && <div className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Silo */}
+      <section className="py-12 bg-white text-center">
+        <div className="max-w-4xl mx-auto px-4">
+          <div className="flex flex-wrap justify-center gap-3">
+            {[["/knee-pain", "← All Knee Pain"], ["/knee-osteoarthritis", "Osteoarthritis"], ["/knee-bursitis", "Bursitis"], ["/knee-tendonitis", "Tendonitis"], ["/regenerative-medicine", "Regenerative Medicine"]].map(([href, label]) => (
+              <Link key={href} to={href} className="px-4 py-2 bg-red-50 text-red-700 rounded-full text-sm font-medium hover:bg-red-100 border border-red-200 transition-colors">{label}</Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 bg-gradient-to-r from-red-600 to-rose-700 text-white text-center">
+        <div className="max-w-3xl mx-auto px-4">
+          <h2 className="text-3xl font-bold mb-4">Don't Let Cartilage Damage Progress to Surgery</h2>
+          <p className="text-red-100 mb-8">Early treatment achieves the best results. Book now for your ₹990 cartilage assessment.</p>
+          <button onClick={() => setIsBookingModalOpen(true)} className="bg-white text-red-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-red-50 transition-all shadow-xl">Book My Assessment</button>
+        </div>
+      </section>
+
+      <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
+    </div>
+  );
+}
