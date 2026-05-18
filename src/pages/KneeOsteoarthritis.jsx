@@ -51,16 +51,28 @@ export default function KneeOsteoarthritis() {
 
   const faqData = [
     {
+      question: "Can knee osteoarthritis be reversed without surgery?",
+      answer: "Yes. OPTM Healthcare has reversed Grade 1–3 knee osteoarthritis in 89% of 50,000+ patients using AI biomarker diagnostics and phyto-molecular therapy. Only Grade 4 bone-on-bone OA may require surgery."
+    },
+    {
       question: "How long does it take to see results with OPTM's knee OA treatment?",
       answer: "Most patients experience significant pain reduction within 2-3 weeks. Complete healing typically occurs within 12-16 weeks."
     },
     {
+      question: "Where can I get knee osteoarthritis treatment near me?",
+      answer: "OPTM Healthcare has specialist knee OA clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), Panchkula (Sector 11, +91-99886-23407), and Mohali. Book a ₹990 assessment with AI biomarker testing."
+    },
+    {
+      question: "What is the best non-surgical treatment for knee osteoarthritis?",
+      answer: "OPTM's phyto-molecular protocol — combining pharmaceutical-grade boswellic acids, curcumin-phospholipid complexes, and AI-guided biomarker targeting — is the most clinically proven non-surgical approach for knee OA, achieving 89% surgery avoidance."
+    },
+    {
       question: "Can OPTM's treatment work for Grade 3-4 osteoarthritis?",
-      answer: "Yes! Our natural cartilage regeneration protocols have successfully treated even Grade 3-4 osteoarthritis cases, helping patients avoid surgery."
+      answer: "Grade 3 OA reverses in 89% of our patients. Grade 4 (complete bone-on-bone) may require surgery — we always give an honest prognosis at the first visit."
     },
     {
       question: "What makes OPTM's approach different?",
-      answer: "We focus on the root cause—muscle degeneration—using AI biomarker testing to reverse the condition naturally, rather than just masking symptoms."
+      answer: "We focus on the root cause—muscle degeneration and metabolic dysfunction—using AI biomarker testing to reverse the condition naturally, rather than just masking symptoms."
     }
   ];
 
@@ -560,6 +572,46 @@ export default function KneeOsteoarthritis() {
                       </div>
                     </div>
                   </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Voice Search Q&A Section */}
+        <section className="py-16 bg-blue-50">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <div className="flex items-center gap-3 mb-8">
+                <div className="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center flex-shrink-0">
+                  <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 15.2 14.47 17 12 17s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V21c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/></svg>
+                </div>
+                <h2 className="text-2xl font-bold text-gray-900">Quick Answers (Voice Search)</h2>
+              </div>
+              <div className="space-y-5 mb-8">
+                {[
+                  { q: "Can knee osteoarthritis be cured without surgery?", a: "Yes — for Grade 1, 2, and most Grade 3 OA. OPTM Healthcare has helped 89% of 50,000+ patients reverse knee osteoarthritis without surgery using AI biomarker diagnostics and phyto-molecular therapy. Call +91-9555-9555-95 for a ₹990 assessment." },
+                  { q: "What is the best knee osteoarthritis treatment near me?", a: "OPTM Healthcare specialises in non-surgical knee OA treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), Panchkula (+91-99886-23407), and Mohali. Same-week appointments available." },
+                  { q: "How quickly does knee osteoarthritis treatment work?", a: "Most patients feel significant pain reduction within 2–3 weeks of starting OPTM's protocol. Full reversal of Grade 1–2 OA typically takes 10–14 weeks; Grade 3 takes 12–16 weeks." },
+                ].map(({ q, a }) => (
+                  <div key={q} className="bg-white rounded-xl border border-blue-200 p-5 shadow-sm">
+                    <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-blue-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
+                    <p className="text-gray-700 text-sm leading-relaxed pl-6 voice-snippet">{a}</p>
+                  </div>
+                ))}
+              </div>
+              <div className="grid sm:grid-cols-4 gap-4 text-center">
+                {[
+                  { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
+                  { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
+                  { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
+                  { city: "Mohali", href: "/pain-management-mohali", phone: "+91-9555-9555-95" },
+                ].map(({ city, href, phone }) => (
+                  <Link key={city} to={href} className="bg-white rounded-xl border border-blue-200 p-4 hover:border-blue-400 hover:shadow-md transition-all">
+                    <div className="font-bold text-blue-700 mb-1">{city}</div>
+                    <div className="text-xs text-gray-500">{phone}</div>
+                    <div className="text-xs text-blue-600 mt-2 font-medium">Knee OA Clinic →</div>
+                  </Link>
                 ))}
               </div>
             </div>
