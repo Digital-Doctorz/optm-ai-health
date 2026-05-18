@@ -11,6 +11,7 @@ export default function OptimizedImage({
   width, 
   height,
   priority = false,
+  fetchpriority,
   ...props 
 }) {
   const [isLoaded, setIsLoaded] = useState(false);
@@ -64,7 +65,8 @@ export default function OptimizedImage({
           width={width}
           height={height}
           loading={priority ? 'eager' : 'lazy'}
-          decoding="async"
+          decoding={priority ? 'sync' : 'async'}
+          fetchPriority={fetchpriority || (priority ? 'high' : 'auto')}
           onLoad={() => setIsLoaded(true)}
           className={`${className} ${isLoaded ? 'opacity-100' : 'opacity-0'} transition-opacity duration-300`}
           {...props}
