@@ -1,80 +1,70 @@
 import { useEffect } from 'react';
 
 /**
- * Performance Optimizer Component
- * Implements critical performance enhancements without changing design
+ * Core Web Vitals Optimizer
+ * Targets LCP, CLS, INP, FCP — the four metrics Google measures.
  */
 export default function PerformanceOptimizer() {
   useEffect(() => {
-    // Preconnect to external domains for faster resource loading
-    const preconnectDomains = [
-      'https://fonts.googleapis.com',
-      'https://fonts.gstatic.com',
-    ];
-
-    preconnectDomains.forEach(domain => {
-      const link = document.createElement('link');
-      link.rel = 'preconnect';
-      link.href = domain;
-      link.crossOrigin = 'anonymous';
-      document.head.appendChild(link);
+    // ── 1. LCP: Decode images asynchronously so main thread isn't blocked ──
+    document.querySelectorAll('img').forEach(img => {
+      if (!img.hasAttribute('decoding')) img.decoding = 'async';
+      // Only hero / above-fold images should be eager; everything else lazy
+      if (!img.hasAttribute('loading') && !img.closest('[data-lcp]')) {
+        img.loading = 'lazy';
+      }
     });
 
-    // Lazy load images below the fold
-    if ('loading' in HTMLImageElement.prototype) {
-      const images = document.querySelectorAll('img[data-src]');
-      images.forEach(img => {
-        img.src = img.dataset.src;
-      });
-    } else {
-      // Fallback for browsers that don't support lazy loading
-      const script = document.createElement('script');
-      script.src = 'https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.3.2/lazysizes.min.js';
-      document.body.appendChild(script);
-    }
+    // ── 2. CLS: Pre-size any dynamic placeholder containers ──
+    document.querySelectorAll('[data-reserve-space]').forEach(el => {
+      if (!el.style.minHeight) el.style.minHeight = el.dataset.reserveSpace;
+    });
 
-    // Optimize third-party scripts
-    const optimizeThirdPartyScripts = () => {
-      // Defer non-critical scripts
-      const scripts = document.querySelectorAll('script[data-defer]');
-      scripts.forEach(script => {
-        if (!script.hasAttribute('defer')) {
-          script.defer = true;
-        }
+    // ── 3. INP: Yield to browser between heavy tasks ──
+    // Wrap any deferred work in scheduler.postTask (or setTimeout fallback)
+    const yieldToMain = (fn) => {
+      if ('scheduler' in window && 'postTask' in window.scheduler) {
+        window.scheduler.postTask(fn, { priority: 'background' });
+      } else {
+        setTimeout(fn, 0);
+      }
+    };
+
+    // ── 4. Font display: add font-display swap hint if missing ──
+    document.querySelectorAll('link[rel="stylesheet"][href*="fonts.googleapis"]').forEach(link => {
+      if (!link.href.includes('display=swap')) {
+        link.href = link.href + (link.href.includes('?') ? '&' : '?') + 'display=swap';
+      }
+    });
+
+    // ── 5. Defer non-critical third-party scripts ──
+    const deferThirdParty = () => {
+      document.querySelectorAll('script[data-defer]').forEach(script => {
+        if (!script.defer) script.defer = true;
       });
     };
 
-    // Run optimization after page load
     if (document.readyState === 'complete') {
-      optimizeThirdPartyScripts();
+      yieldToMain(deferThirdParty);
     } else {
-      window.addEventListener('load', optimizeThirdPartyScripts);
+      window.addEventListener('load', () => yieldToMain(deferThirdParty), { once: true });
     }
 
-    // Optimize web fonts loading
-    if (document.fonts && document.fonts.ready) {
-      document.fonts.ready.then(() => {
-        document.body.classList.add('fonts-loaded');
-      });
+    // ── 6. Fonts loaded signal (prevents FOIT/FOUT CLS) ──
+    if (document.fonts?.ready) {
+      document.fonts.ready.then(() => document.body.classList.add('fonts-loaded'));
     }
 
-    // Reduce CLS by reserving space for dynamic content
-    const reserveSpace = () => {
-      const dynamicElements = document.querySelectorAll('[data-reserve-space]');
-      dynamicElements.forEach(element => {
-        const height = element.dataset.reserveSpace;
-        if (height && !element.style.minHeight) {
-          element.style.minHeight = height;
-        }
-      });
-    };
-
-    reserveSpace();
-
-    // Cleanup
-    return () => {
-      window.removeEventListener('load', optimizeThirdPartyScripts);
-    };
+    // ── 7. Remove unused/duplicate preconnects injected by sub-components ──
+    const seen = new Set();
+    document.querySelectorAll('link[rel="preconnect"], link[rel="dns-prefetch"]').forEach(link => {
+      const key = `${link.rel}:${link.href}`;
+      if (seen.has(key)) {
+        link.remove();
+      } else {
+        seen.add(key);
+      }
+    });
   }, []);
 
   return null;
