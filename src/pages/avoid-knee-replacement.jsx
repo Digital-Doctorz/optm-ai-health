@@ -6,6 +6,20 @@ import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 
+const PAAItem = ({ q, a, color = "green" }) => {
+  const [open, setOpen] = useState(false);
+  const accent = color === "orange" ? "text-orange-600" : color === "blue" ? "text-blue-600" : "text-green-600";
+  return (
+    <div className="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm">
+      <button onClick={() => setOpen(!open)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 transition-colors flex justify-between items-start gap-4">
+        <span className="leading-snug">{q}</span>
+        <span className={`${accent} text-xl flex-shrink-0 mt-0.5`}>{open ? "−" : "+"}</span>
+      </button>
+      {open && <div className="px-6 pb-5 text-gray-600 leading-relaxed text-sm">{a}</div>}
+    </div>
+  );
+};
+
 const schema = {
   "@context": "https://schema.org",
   "@type": ["MedicalWebPage", "FAQPage"],
@@ -273,6 +287,24 @@ export default function AvoidKneeReplacement() {
                 <div className="text-xs text-green-600 mt-2 font-medium">Non-Surgical Knee Clinic →</div>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* People Also Ask Cluster */}
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-gray-900 mb-3 text-center">People Also Ask</h2>
+          <p className="text-gray-500 text-center mb-10 text-sm">Clinically accurate answers to the most searched questions about avoiding knee replacement surgery</p>
+          <div className="space-y-4">
+            {[
+              { q: "At what stage of knee arthritis is surgery necessary?", a: "Surgery (knee replacement) is genuinely indicated for Grade 4 osteoarthritis — complete bone-on-bone contact with significant structural deformity (>15° varus/valgus), failed conservative treatment, and severe disability. Grade 1–3 OA — which represents the majority of patients recommended for surgery — is a primary indication for non-surgical treatment, not surgery." },
+              { q: "What happens if you don't get knee replacement surgery when recommended?", a: "If your OA is Grade 1–3 and you pursue evidence-based non-surgical treatment instead, 89% of OPTM patients experience significant improvement and avoid surgery entirely. Grade 4 OA that is not treated (surgically or otherwise) will continue to cause pain and disability. The key is getting an accurate grading assessment before deciding." },
+              { q: "How much does it cost to avoid knee replacement surgery with non-surgical treatment?", a: "OPTM's initial assessment is ₹990 (includes 60+ biomarker tests, AI diagnostics, expert consultation). Full non-surgical treatment typically costs ₹15,000–50,000 — compared to ₹3–8 lakh for knee replacement surgery, plus 6–12 months of recovery and lost income." },
+              { q: "Can exercise alone avoid knee replacement surgery?", a: "Exercise and muscle rehabilitation are important components but are not sufficient alone. The metabolic dysfunction, inflammatory cytokine cascade, and cartilage degeneration pathway also need to be addressed. OPTM combines muscle rehabilitation with biomarker-guided phyto-molecular therapy — exercise alone achieves 15–30% pain improvement vs 60–80% with the combined protocol." },
+              { q: "How long does non-surgical knee treatment last before needing surgery anyway?", a: "When OA is properly reversed at the root cause — inflammation controlled, cartilage repaired, muscle function restored, metabolic drivers corrected — the results are durable. OPTM patients treated 5+ years ago have sustained results without surgery. If only symptoms are managed without addressing root causes, outcomes are temporary regardless of whether treatment is surgical or not." },
+              { q: "What should I ask my orthopaedic surgeon before agreeing to knee replacement?", a: "Ask: What is my exact OA grade (1, 2, 3, or 4)? What non-surgical options have been tried and failed? What are the risks of waiting 3 months while trying a non-surgical protocol? What is the expected outcome if I do have surgery — and what are the complication rates? A good orthopaedic surgeon will welcome these questions." },
+            ].map((item, i) => <PAAItem key={i} q={item.q} a={item.a} color="orange" />)}
           </div>
         </div>
       </section>
