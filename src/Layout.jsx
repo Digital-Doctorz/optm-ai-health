@@ -368,17 +368,17 @@ const LayoutContent = ({ children, currentPageName }) => {
       {/* Footer */}
       <React.Suspense fallback={<div className="h-96 bg-gray-900 mt-20"></div>}>
         <footer className="bg-gray-900 text-white mt-20" role="contentinfo">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-              {/* Company Info */}
-              <div className="lg:col-span-1">
-                <div className="flex items-center space-x-3 mb-4">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+
+            {/* Top: Logo + tagline + phone */}
+            <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-6 mb-10 pb-10 border-b border-gray-800">
+              <div className="max-w-xs">
+                <div className="flex items-center space-x-3 mb-3">
                   <img
                     src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png"
                     alt={t('footer.logoAltText')}
                     className="h-12 w-auto"
-                    width="144"
-                    height="48"
+                    width="144" height="48"
                     loading="lazy"
                     onError={(e) => { e.target.style.display = 'none'; }}
                   />
@@ -387,102 +387,119 @@ const LayoutContent = ({ children, currentPageName }) => {
                     <div className="text-sm text-green-400">{t('footer.tagline')}</div>
                   </div>
                 </div>
-                <p className="text-gray-400 mb-6 max-w-md">
-                  {t('footer.description')}
-                </p>
-
-                <div className="space-y-2 mb-6">
-                  <div className="flex items-center text-sm text-gray-400">
-                    <Phone className="w-4 h-4 mr-2" />
-                    <a href="tel:+919555955595" className="hover:text-white" aria-label={t('footer.callUsAriaLabel', { phoneNumber: '+91-9555-9555-95' })}>
-                      <span>{t('header.callPhoneNumber')}</span>
-                    </a>
-                  </div>
-                </div>
-
-                <div className="mt-4 bg-green-800 rounded-lg p-3">
-                  <p className="text-green-100 text-sm font-semibold">{t('footer.assessmentOffer')}</p>
-                  <p className="text-green-200 text-xs">{t('footer.assessmentDetails')}</p>
-                </div>
+                <p className="text-gray-400 text-sm leading-relaxed mb-4">{t('footer.description')}</p>
+                <a href="tel:+919555955595" className="inline-flex items-center gap-2 text-sm font-semibold text-green-400 hover:text-green-300">
+                  <Phone className="w-4 h-4" /> +91-9555-9555-95
+                </a>
               </div>
-
-              {/* Conditions We Treat */}
-              <div>
-                <h3 className="font-semibold mb-4 text-green-400">{t('footer.conditionsTitle')}</h3>
-                <ul className="space-y-2 text-gray-400 text-sm">
-                  {conditions.map((condition) =>
-                    <li key={condition.href}><Link to={condition.href} className="hover:text-white transition-colors">{condition.name}</Link></li>
-                  )}
-                </ul>
+              <div className="bg-green-800/60 border border-green-700 rounded-xl p-4 max-w-xs">
+                <p className="text-green-100 text-sm font-semibold">{t('footer.assessmentOffer')}</p>
+                <p className="text-green-300 text-xs mt-1">{t('footer.assessmentDetails')}</p>
               </div>
+            </div>
 
-              {/* Our Science */}
-              <div>
-                <h3 className="font-semibold mb-4 text-green-400">{t('footer.ourScienceTitle')}</h3>
-                <ul className="space-y-2 text-gray-400 text-sm">
-                  {sciencePages.map((page) =>
-                    <li key={page.href}><Link to={page.href} className="hover:text-white transition-colors">{page.name}</Link></li>
-                  )}
-                </ul>
-              </div>
+            {/* Main link grid — 5 columns on desktop */}
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8 mb-10">
 
-              {/* Company Links */}
+              {/* Col 1 — Company */}
               <div>
-                <h3 className="font-semibold mb-4 text-green-400">{t('footer.companyTitle')}</h3>
+                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-4">Company</h3>
                 <ul className="space-y-2 text-gray-400 text-sm">
-                  <li><Link to="/AboutUs" className="hover:text-white transition-colors">{t('nav.aboutUs')}</Link></li>
-                  <li><Link to="/OurProcess" className="hover:text-white transition-colors">{t('nav.process')}</Link></li>
-                  <li><Link to="/PatientStories" className="hover:text-white transition-colors">{t('nav.successStories')}</Link></li>
-                  <li><Link to="/blog" className="hover:text-white transition-colors">{t('nav.blog')}</Link></li>
-                  <li><Link to="/Expertise" className="hover:text-white transition-colors">{t('nav.ourExpertise')}</Link></li>
+                  <li><Link to="/AboutUs" className="hover:text-white transition-colors">About Us</Link></li>
+                  <li><Link to="/OurProcess" className="hover:text-white transition-colors">Our Process</Link></li>
+                  <li><Link to="/Expertise" className="hover:text-white transition-colors">Our Expertise</Link></li>
+                  <li><Link to="/PatientStories" className="hover:text-white transition-colors">Success Stories</Link></li>
+                  <li><Link to="/Research" className="hover:text-white transition-colors">Research</Link></li>
+                  <li><Link to="/Services" className="hover:text-white transition-colors">Services</Link></li>
+                  <li><Link to="/treatments" className="hover:text-white transition-colors">All Treatments</Link></li>
+                  <li><Link to="/blog" className="hover:text-white transition-colors">Blog</Link></li>
                   <li><Link to="/sitemap" className="hover:text-white transition-colors">Site Map</Link></li>
-                  <li><Link to="/LlmsTxt" className="hover:text-white transition-colors text-gray-500 text-xs">AI Crawler Reference</Link></li>
                 </ul>
               </div>
-            </div>
 
-            {/* Clinic Locations */}
-            <div className="border-t border-gray-800 mt-8 pt-8">
-              <h3 className="font-semibold text-green-400 text-center mb-6">{t('footer.clinicLocationsTitle')}</h3>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-gray-400 text-sm">
-                <div className="text-center">
-                  <h4 className="font-semibold text-white mb-2">
-                    <Link to="/pain-management-delhi" className="hover:text-green-400 transition-colors">{t('nav.delhiClinic')}</Link>
-                  </h4>
-                  <p>{t('footer.delhiAddressLine1')}</p>
-                  <p>{t('footer.delhiAddressLine2')}</p>
-                  <a href="tel:+911140595555" className="text-green-400 hover:text-green-300 font-medium mt-1 inline-block" aria-label={t('footer.callUsAriaLabel', { phoneNumber: '+91-11-4059-5555' })}>
-                    +91-11-4059-5555
-                  </a>
-                </div>
-                <div className="text-center">
-                  <h4 className="font-semibold text-white mb-2">
-                    <Link to="/pain-management-kolkata" className="hover:text-green-400 transition-colors">{t('nav.kolkataClinic')}</Link>
-                  </h4>
-                  <p>{t('footer.kolkataAddressLine1')}</p>
-                  <p>{t('footer.kolkataAddressLine2')}</p>
-                  <a href="tel:+913340085555" className="text-green-400 hover:text-green-300 font-medium mt-1 inline-block" aria-label={t('footer.callUsAriaLabel', { phoneNumber: '+91-33-4008-5555' })}>
-                    +91-33-4008-5555
-                  </a>
-                </div>
-                <div className="text-center">
-                  <h4 className="font-semibold text-white mb-2">
-                    <Link to="/pain-management-panchkula" className="hover:text-green-400 transition-colors">{t('nav.panchkulaClinic')}</Link>
-                  </h4>
-                  <p>{t('footer.panchkulaAddressLine1')}</p>
-                  <p>{t('footer.panchkulaAddressLine2')}</p>
-                  <a href="tel:+919988623407" className="text-green-400 hover:text-green-300 font-medium mt-1 inline-block" aria-label={t('footer.callUsAriaLabel', { phoneNumber: '+91-99886-23407' })}>
-                    +91-99886-23407
-                  </a>
-                </div>
+              {/* Col 2 — Conditions */}
+              <div>
+                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-4">{t('footer.conditionsTitle')}</h3>
+                <ul className="space-y-2 text-gray-400 text-sm">
+                  {conditions.map((c) => (
+                    <li key={c.href}><Link to={c.href} className="hover:text-white transition-colors">{c.name}</Link></li>
+                  ))}
+                  <li><Link to="/chronic-pain-treatment" className="hover:text-white transition-colors">Chronic Pain</Link></li>
+                  <li><Link to="/natural-pain-relief" className="hover:text-white transition-colors">Natural Pain Relief</Link></li>
+                  <li><Link to="/SpinePainTreatment" className="hover:text-white transition-colors">Spine Pain</Link></li>
+                  <li><Link to="/FibrosisTherapy" className="hover:text-white transition-colors">Fibrosis Therapy</Link></li>
+                </ul>
               </div>
-            </div>
 
+              {/* Col 3 — Knee Hub */}
+              <div>
+                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-4">Knee Pain Hub</h3>
+                <ul className="space-y-2 text-gray-400 text-sm">
+                  <li><Link to="/knee-pain" className="hover:text-white transition-colors">Knee Pain Overview</Link></li>
+                  <li><Link to="/non-surgical-knee-guide" className="hover:text-white transition-colors">Non-Surgical Guide</Link></li>
+                  <li><Link to="/knee-osteoarthritis" className="hover:text-white transition-colors">Knee Osteoarthritis</Link></li>
+                  <li><Link to="/knee-oa-natural-treatment" className="hover:text-white transition-colors">OA Natural Treatment</Link></li>
+                  <li><Link to="/cartilage-regeneration-knee" className="hover:text-white transition-colors">Cartilage Regeneration</Link></li>
+                  <li><Link to="/avoid-knee-replacement" className="hover:text-white transition-colors">Avoid Knee Replacement</Link></li>
+                  <li><Link to="/knee-pain-treatment-delhi" className="hover:text-white transition-colors">Knee Pain Delhi</Link></li>
+                  <li><Link to="/phytotherapy-knee-pain" className="hover:text-white transition-colors">Phytotherapy for Knee</Link></li>
+                  <li><Link to="/knee-bursitis" className="hover:text-white transition-colors">Knee Bursitis</Link></li>
+                  <li><Link to="/knee-tendonitis" className="hover:text-white transition-colors">Knee Tendonitis</Link></li>
+                  <li><Link to="/knee-cartilage-damage" className="hover:text-white transition-colors">Cartilage Damage</Link></li>
+                  <li><Link to="/avoid-knee-surgery-protocol" className="hover:text-white transition-colors">Avoid Surgery Protocol</Link></li>
+                </ul>
+              </div>
+
+              {/* Col 4 — Our Science */}
+              <div>
+                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-4">{t('footer.ourScienceTitle')}</h3>
+                <ul className="space-y-2 text-gray-400 text-sm">
+                  {sciencePages.map((p) => (
+                    <li key={p.href}><Link to={p.href} className="hover:text-white transition-colors">{p.name}</Link></li>
+                  ))}
+                  <li><Link to="/ai-powered-pain-management" className="hover:text-white transition-colors">AI Pain Management</Link></li>
+                  <li><Link to="/biomarker-diagnostics" className="hover:text-white transition-colors">Biomarker Diagnostics</Link></li>
+                  <li><Link to="/plant-based-muscle-healing-study" className="hover:text-white transition-colors">Plant-Based Healing Study</Link></li>
+                  <li><Link to="/regenerative-medicine" className="hover:text-white transition-colors">Regenerative Medicine</Link></li>
+                  <li><Link to="/non-surgical-pain-management" className="hover:text-white transition-colors">Non-Surgical Pain Mgmt</Link></li>
+                  <li><Link to="/non-surgical-treatments" className="hover:text-white transition-colors">Non-Surgical Treatments</Link></li>
+                  <li><Link to="/SymptomChecker" className="hover:text-white transition-colors">Symptom Checker</Link></li>
+                </ul>
+              </div>
+
+              {/* Col 5 — Clinics */}
+              <div>
+                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-4">{t('footer.clinicLocationsTitle')}</h3>
+                <ul className="space-y-3 text-gray-400 text-sm">
+                  <li>
+                    <Link to="/pain-management-delhi" className="font-semibold text-white hover:text-green-400 transition-colors block">{t('nav.delhiClinic')}</Link>
+                    <span className="text-xs">{t('footer.delhiAddressLine1')}</span>
+                    <a href="tel:+911140595555" className="block text-green-400 hover:text-green-300 text-xs mt-0.5">+91-11-4059-5555</a>
+                  </li>
+                  <li>
+                    <Link to="/pain-management-kolkata" className="font-semibold text-white hover:text-green-400 transition-colors block">{t('nav.kolkataClinic')}</Link>
+                    <span className="text-xs">{t('footer.kolkataAddressLine1')}</span>
+                    <a href="tel:+913340085555" className="block text-green-400 hover:text-green-300 text-xs mt-0.5">+91-33-4008-5555</a>
+                  </li>
+                  <li>
+                    <Link to="/pain-management-panchkula" className="font-semibold text-white hover:text-green-400 transition-colors block">{t('nav.panchkulaClinic')}</Link>
+                    <span className="text-xs">{t('footer.panchkulaAddressLine1')}</span>
+                    <a href="tel:+919988623407" className="block text-green-400 hover:text-green-300 text-xs mt-0.5">+91-99886-23407</a>
+                  </li>
+                  <li>
+                    <Link to="/pain-management-mohali" className="font-semibold text-white hover:text-green-400 transition-colors block">Mohali Clinic</Link>
+                    <span className="text-xs">Aerocity, Mohali</span>
+                  </li>
+                </ul>
+              </div>
+
+            </div>
 
             {/* Copyright */}
-            <div className="border-t border-gray-800 mt-8 pt-6 text-center text-gray-400 text-sm">
-              <p>© {new Date().getFullYear()} OPTM Healthcare. {t('footer.copyright')}</p>
+            <div className="border-t border-gray-800 pt-6 text-center text-gray-500 text-xs">
+              <p>© {new Date().getFullYear()} OPTM Healthcare. {t('footer.copyright')} &nbsp;·&nbsp; <Link to="/sitemap" className="hover:text-gray-300 transition-colors">Site Map</Link> &nbsp;·&nbsp; <Link to="/LlmsTxt" className="hover:text-gray-300 transition-colors">AI Crawler Reference</Link></p>
             </div>
+
           </div>
         </footer>
       </React.Suspense>
