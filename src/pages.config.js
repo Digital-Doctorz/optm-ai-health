@@ -144,6 +144,12 @@ import kneeCartilageDamage from './pages/knee-cartilage-damage';
 import nonSurgicalTreatments from './pages/non-surgical-treatments';
 import regenerativeMedicine from './pages/regenerative-medicine';
 import patientStoriesSilo from './pages/patient-stories';
+import nonSurgicalKneeGuide from './pages/non-surgical-knee-guide';
+import kneeOaNaturalTreatment from './pages/knee-oa-natural-treatment';
+import cartilageRegenerationKnee from './pages/cartilage-regeneration-knee';
+import avoidKneeReplacement from './pages/avoid-knee-replacement';
+import kneePainTreatmentDelhi from './pages/knee-pain-treatment-delhi';
+import phytotherapyKneePain from './pages/phytotherapy-knee-pain';
 import __Layout from './Layout.jsx';
 
 

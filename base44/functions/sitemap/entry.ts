@@ -122,6 +122,14 @@ Deno.serve(async (req) => {
       { url: '/clinic-for-ankle-heel-spur-kolkata', priority: '0.7', changefreq: 'monthly' },
       { url: '/clinic-for-ankle-heel-spur-mohali', priority: '0.7', changefreq: 'monthly' },
 
+      // Knee content hub cluster
+      { url: '/non-surgical-knee-guide', priority: '0.9', changefreq: 'monthly' },
+      { url: '/knee-oa-natural-treatment', priority: '0.9', changefreq: 'monthly' },
+      { url: '/cartilage-regeneration-knee', priority: '0.9', changefreq: 'monthly' },
+      { url: '/avoid-knee-replacement', priority: '0.9', changefreq: 'monthly' },
+      { url: '/knee-pain-treatment-delhi', priority: '0.9', changefreq: 'monthly' },
+      { url: '/phytotherapy-knee-pain', priority: '0.8', changefreq: 'monthly' },
+
       // Knee pain silo
       { url: '/knee-pain', priority: '0.9', changefreq: 'monthly' },
       { url: '/knee-osteoarthritis', priority: '0.9', changefreq: 'monthly' },
