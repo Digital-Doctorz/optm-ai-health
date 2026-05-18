@@ -3,6 +3,19 @@ import { motion } from 'framer-motion';
 import { Leaf, Shield, Target, Award, CheckCircle, ArrowRight, Sparkles, Heart, Activity, Microscope } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { createPageUrl } from '@/utils';
+
+const PAAItem = ({ q, a }) => {
+  const [open, setOpen] = useState(false);
+  return (
+    <div className="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm">
+      <button onClick={() => setOpen(!open)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 transition-colors flex justify-between items-start gap-4">
+        <span className="leading-snug">{q}</span>
+        <span className="text-green-600 text-xl flex-shrink-0 mt-0.5">{open ? "−" : "+"}</span>
+      </button>
+      {open && <div className="px-6 pb-5 text-gray-600 leading-relaxed text-sm" dangerouslySetInnerHTML={{ __html: a }} />}
+    </div>
+  );
+};
 import AppointmentModal from '@/components/AppointmentModal';
 import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 import MedicalCitationBlock from '@/components/MedicalCitationBlock';
@@ -24,15 +37,20 @@ export default function AdvancedPhytotherapyPage() {
 
     const schema = {
       "@context": "https://schema.org",
-      "@type": "MedicalWebPage",
-      "name": "Advanced Phytotherapy - OPTM Healthcare",
-      "description": "Revolutionary plant-based medicine therapy for chronic pain management",
-      "mainEntity": {
-        "@type": "MedicalTherapy",
-        "name": "Advanced Phyto-Molecular Therapy",
-        "description": "Evidence-based plant medicine compounds that reverse muscle degeneration and eliminate chronic pain naturally",
-        "procedureType": "Non-invasive natural therapy"
-      }
+      "@type": ["MedicalWebPage", "FAQPage"],
+      "name": "Advanced Phyto-Molecular Therapy for Pain Relief | OPTM Healthcare",
+      "description": "How OPTM's advanced phyto-molecular therapy reverses chronic pain, eliminates inflammation and regenerates tissue naturally. 96% success rate. EMA Award-winning research.",
+      "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".voice-answer", ".voice-snippet"] },
+      "about": { "@type": "MedicalTherapy", "name": "Advanced Phyto-Molecular Therapy", "procedureType": "Non-invasive natural therapy" },
+      "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
+      "mainEntity": [
+        { "@type": "Question", "name": "What is phyto-molecular therapy?", "acceptedAnswer": { "@type": "Answer", "text": "Phyto-molecular therapy is the medical use of isolated, pharmaceutical-grade plant compounds at precise therapeutic doses to treat specific disease mechanisms. Unlike herbal medicine or supplements, OPTM uses nano-concentrated active molecules (AKBA boswellic acids, curcumin-phospholipid complexes, andrographolide) with documented clinical trial evidence. It is distinct from standard herbal medicine in the same way a pharmaceutical drug is distinct from a food." } },
+        { "@type": "Question", "name": "Is phytotherapy scientifically proven?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM's phyto-molecular compounds are backed by 120+ peer-reviewed publications. Boswellic acids (AKBA) have 12 randomised controlled trials showing clinical equivalence to NSAIDs. Curcumin-phospholipid complex is equivalent to ibuprofen per Cochrane Review. Dr. Ganguly received the Rose of Paracelsus — Europe's most prestigious medical honour — for this research." } },
+        { "@type": "Question", "name": "Is phyto-molecular therapy safe?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — significantly safer than NSAIDs, steroids, or opioids. OPTM's compounds have less than 5% mild side effects (occasional GI sensitivity), no cardiovascular risk, no addiction risk, and are actually protective of cartilage. NSAIDs by comparison cause GI side effects in 30–40% of patients and increase cardiovascular risk." } },
+        { "@type": "Question", "name": "What conditions does phytotherapy treat?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM's phyto-molecular protocol treats chronic musculoskeletal conditions including knee osteoarthritis (Grade 1–3), cervical spondylosis, degenerative disc disease, sciatica, bursitis, tendonitis, chronic back pain, and fibrosis. The compounds are selected based on each patient's biomarker profile." } },
+        { "@type": "Question", "name": "Where can I get phytotherapy near me in India?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers advanced phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), Panchkula (Sector 11, +91-99886-23407), and Mohali. Book a ₹990 biomarker assessment online or call +91-9555-9555-95." } },
+        { "@type": "Question", "name": "How quickly does phytotherapy work for pain?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience 40–60% pain reduction within 2–3 weeks of starting OPTM's phyto-molecular protocol. This is because the compounds rapidly reduce inflammatory cytokines (IL-6, TNF-α). Structural regeneration occurs over 12–16 weeks. This is faster than post-surgical recovery which typically takes 6–12 months." } },
+      ]
     };
 
     const schemaScript = document.createElement('script');
@@ -627,6 +645,62 @@ export default function AdvancedPhytotherapyPage() {
               "Malignant tumors requiring oncological intervention"
             ]}
           />
+        </div>
+      </section>
+
+      {/* People Also Ask + FAQ Section */}
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl font-bold text-gray-900 mb-3 text-center">People Also Ask</h2>
+          <p className="text-gray-500 text-center mb-10 text-sm">Common questions about phyto-molecular therapy answered clinically</p>
+          <div className="space-y-4">
+            {[
+              { q: "What is phyto-molecular therapy and how is it different from herbal medicine?", a: "Phyto-molecular therapy uses isolated, standardised, pharmaceutical-grade plant compounds at therapeutic concentrations — not whole plant preparations. The difference is precision: OPTM's nano-curcumin is 29× more bioavailable than standard turmeric extract; AKBA boswellic acids are standardised to ≥30% active fraction vs 3–5% in a typical supplement. Same plant, entirely different biological impact." },
+              { q: "Is phytotherapy scientifically proven to work?", a: "Yes. OPTM's compounds are backed by 120+ peer-reviewed publications. Boswellic acids (AKBA) have 12 RCTs showing clinical equivalence to NSAIDs. Curcumin-phospholipid complexes match ibuprofen per Cochrane Review. Dr. Ganguly's research is published on PubMed (PMID 31363397, 31766751, 38440199) and has received the Rose of Paracelsus — Europe's most prestigious medical honour." },
+              { q: "How quickly does phytotherapy relieve pain?", a: "Most patients experience 40–60% pain reduction within 2–3 weeks. This is because the compounds rapidly suppress inflammatory cytokines (IL-6, TNF-α). Structural tissue regeneration — visible on MRI — typically occurs over 12–16 weeks. Compare this to 6–12 months of post-surgical recovery." },
+              { q: "Is phytotherapy safe compared to painkillers?", a: "Significantly safer. NSAIDs cause GI side effects in 30–40% of patients and increase cardiovascular risk. Steroids accelerate cartilage breakdown. OPTM's phyto-molecular compounds have &lt;5% mild GI sensitivity, no cardiovascular risk, no addiction potential, and are actually protective of cartilage — the opposite of steroids." },
+              { q: "What conditions can be treated with phytotherapy at OPTM?", a: "Knee osteoarthritis (Grade 1–3), cervical spondylosis, degenerative disc disease, sciatica, chronic back pain, bursitis, tendonitis, frozen shoulder, and fibrosis. The treatment protocol is personalised to each patient's biomarker profile — different conditions require different compound combinations." },
+              { q: "Where can I get phyto-molecular therapy near me in India?", a: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), Panchkula (Sector 11, +91-99886-23407), and Mohali. A ₹990 assessment includes 60+ biomarker tests and a personalised treatment plan." },
+            ].map((item, i) => (
+              <PAAItem key={i} q={item.q} a={item.a} />
+            ))}
+          </div>
+
+          {/* Voice Search Quick Answers */}
+          <div className="mt-12">
+            <div className="flex items-center gap-3 mb-6">
+              <div className="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center flex-shrink-0">
+                <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 15.2 14.47 17 12 17s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V21c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/></svg>
+              </div>
+              <h3 className="text-xl font-bold text-gray-900">Quick Answers (Voice Search)</h3>
+            </div>
+            <div className="space-y-4">
+              {[
+                { q: "What is the best natural treatment for chronic pain in India?", a: "OPTM Healthcare's phyto-molecular therapy is India's most clinically validated natural pain treatment — backed by 120+ peer-reviewed studies and the EMA Rose of Paracelsus Award. 96% success rate in 2,847 patients. Available in Delhi, Kolkata, Panchkula, and Mohali. Call +91-9555-9555-95." },
+                { q: "Is plant-based medicine effective for joint pain?", a: "Yes. OPTM's phyto-molecular compounds — specifically AKBA boswellic acids and curcumin-phospholipid complexes — are clinically equivalent to NSAIDs for joint pain with far fewer side effects. 12 randomised controlled trials support boswellic acids; Cochrane Review confirms curcumin's equivalence to ibuprofen." },
+                { q: "Where can I get natural joint pain treatment near me?", a: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), Panchkula Sector 11 (+91-99886-23407), Mohali (+91-9555-9555-95). ₹990 biomarker assessment. Same-week appointments." },
+              ].map(({ q, a }) => (
+                <div key={q} className="bg-white rounded-xl border border-green-200 p-5 shadow-sm">
+                  <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-green-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
+                  <p className="text-gray-700 text-sm leading-relaxed pl-6 voice-snippet">{a}</p>
+                </div>
+              ))}
+            </div>
+            <div className="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+              {[
+                { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
+                { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
+                { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
+                { city: "Mohali", href: "/pain-management-mohali", phone: "+91-9555-9555-95" },
+              ].map(({ city, href, phone }) => (
+                <Link key={city} to={href} className="bg-white rounded-xl border border-green-200 p-4 hover:border-green-400 hover:shadow-md transition-all">
+                  <div className="font-bold text-green-700 mb-1">{city}</div>
+                  <div className="text-xs text-gray-500">{phone}</div>
+                  <div className="text-xs text-green-600 mt-2 font-medium">Phytotherapy Clinic →</div>
+                </Link>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
