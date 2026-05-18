@@ -1,7 +1,19 @@
 [build]
   publish = "dist"
 
-# Long-lived cache for hashed assets (JS, CSS bundles — Vite adds content hashes)
+# ── HTTPS / HSTS ─────────────────────────────────────────────────────────────
+# Force HTTPS and apply strict security headers on all pages
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    X-XSS-Protection = "1; mode=block"
+
+# ── PERFORMANCE: Long-lived cache for hashed assets ──────────────────────────
 [[headers]]
   for = "/assets/*"
   [headers.values]
@@ -12,10 +24,12 @@
   for = "/index.html"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
-    X-Frame-Options = "DENY"
-    X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+# HTML pages — short cache with revalidation
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
 
 # Images — 30-day cache
 [[headers]]
@@ -29,7 +43,17 @@
     Cache-Control = "public, max-age=2592000"
 
 [[headers]]
+  for = "/*.jpeg"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+[[headers]]
   for = "/*.png"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+  for = "/*.svg"
   [headers.values]
     Cache-Control = "public, max-age=2592000"
 
@@ -39,7 +63,50 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
-# www → apex redirect
+[[headers]]
+  for = "/*.woff"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# JS/CSS — 1-year cache (Vite adds content hashes)
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Sitemap & robots — short cache
+[[headers]]
+  for = "/sitemap.xml"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+    Content-Type = "application/xml; charset=utf-8"
+
+[[headers]]
+  for = "/robots.txt"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+    Content-Type = "text/plain"
+
+# ── REDIRECTS ────────────────────────────────────────────────────────────────
+# HTTP → HTTPS (force SSL)
+[[redirects]]
+  from = "http://optmhealthcare.com/*"
+  to = "https://optmhealthcare.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.optmhealthcare.com/*"
+  to = "https://optmhealthcare.com/:splat"
+  status = 301
+  force = true
+
+# www → apex redirect (HTTPS only)
 [[redirects]]
   from = "https://www.optmhealthcare.com/*"
   to = "https://optmhealthcare.com/:splat"
