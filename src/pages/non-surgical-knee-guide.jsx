@@ -8,11 +8,18 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 
 const schema = {
   "@context": "https://schema.org",
-  "@type": "MedicalWebPage",
+  "@type": ["MedicalWebPage", "FAQPage"],
   "name": "Ultimate Guide to Non-Surgical Knee Pain Relief – OPTM Healthcare",
   "description": "Comprehensive guide to avoiding knee replacement surgery. Covers all knee conditions, non-surgical treatment options, regenerative medicine, and OPTM's AI-guided approach.",
+  "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".voice-answer", ".voice-snippet"] },
   "about": { "@type": "MedicalCondition", "name": "Knee Pain" },
-  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" }
+  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
+  "mainEntity": [
+    { "@type": "Question", "name": "What is the best non-surgical treatment for knee pain?", "acceptedAnswer": { "@type": "Answer", "text": "The most effective non-surgical knee treatment combines AI biomarker diagnostics with phyto-molecular therapy and targeted muscle rehabilitation. OPTM Healthcare's protocol achieves 89% surgery avoidance in Grade 1–3 knee osteoarthritis patients." } },
+    { "@type": "Question", "name": "Can I really avoid knee replacement surgery?", "acceptedAnswer": { "@type": "Answer", "text": "In 89% of OPTM cases, yes. Grade 1–3 osteoarthritis is reliably reversed with phyto-molecular therapy. Only Grade 4 with complete bone-on-bone contact may require surgery." } },
+    { "@type": "Question", "name": "How long does non-surgical knee treatment take?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients feel 40–60% pain relief within 2–3 weeks. Full reversal of moderate OA typically takes 12–16 weeks of consistent therapy." } },
+    { "@type": "Question", "name": "Where can I get non-surgical knee treatment near me in India?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension), Kolkata (Gariahat), Panchkula (Sector 11), and Mohali. Call +91-9555-9555-95 for a same-week appointment." } },
+  ]
 };
 
 const clusterPages = [
@@ -32,9 +39,10 @@ const conditions = [
 
 const faqs = [
   { q: "Can I really avoid knee replacement surgery?", a: "In 89% of our cases, yes. Grade 1–3 osteoarthritis is reliably reversed with our phyto-molecular protocol. Grade 4 with complete bone-on-bone contact may still require surgery — we are honest about this upfront." },
+  { q: "What is the best non-surgical treatment for knee pain?", a: "The most effective approach combines AI biomarker diagnostics to find the root cause, phyto-molecular therapy to eliminate inflammation and repair cartilage, and movement rehabilitation to restore muscle function. OPTM's protocol achieves 89% surgery avoidance." },
   { q: "How long does non-surgical knee treatment take?", a: "Most patients feel 40–60% pain relief within 2–3 weeks. Full reversal of moderate OA typically takes 12–16 weeks of consistent therapy." },
+  { q: "Where can I find non-surgical knee treatment near me?", a: "OPTM Healthcare has clinics in Delhi (South Extension), Kolkata (Gariahat), Panchkula (Sector 11), and Mohali. Same-week appointments available at all locations. Call +91-9555-9555-95." },
   { q: "What conditions can be treated without surgery?", a: "Knee osteoarthritis (Grade 1–3), bursitis, tendonitis, mild-moderate cartilage damage, ligament inflammation, and chronic synovitis all respond well to non-surgical care." },
-  { q: "Is OPTM's treatment available outside Delhi?", a: "Yes — we have clinics in Kolkata (Gariahat), Panchkula (Sector 11), and Mohali (Aerocity), each offering the same AI diagnostic and phyto-molecular protocol." },
   { q: "What is phyto-molecular therapy?", a: "It uses highly concentrated, clinically tested plant compounds that target specific inflammatory pathways, stimulate fibroblast activity for tissue repair, and restore synovial fluid quality — without steroids or surgery." },
 ];
 
@@ -215,6 +223,44 @@ export default function NonSurgicalKneeGuide() {
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed text-sm">{faq.a}</div>}
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Voice Search Q&A Section */}
+      <section className="py-16 bg-green-50">
+        <div className="max-w-4xl mx-auto px-4">
+          <div className="flex items-center gap-3 mb-8">
+            <div className="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center flex-shrink-0">
+              <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 15.2 14.47 17 12 17s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V21c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/></svg>
+            </div>
+            <h2 className="text-2xl font-bold text-gray-900">Quick Answers (Voice Search)</h2>
+          </div>
+          <div className="space-y-5 mb-8">
+            {[
+              { q: "What is the best non-surgical treatment for knee pain?", a: "The best non-surgical knee treatment is a combination of AI biomarker diagnostics, phyto-molecular therapy, and targeted muscle rehabilitation — as practised at OPTM Healthcare. This protocol achieves 89% surgery avoidance in Grade 1–3 OA patients. Call +91-9555-9555-95 to start." },
+              { q: "Is there a non-surgical knee pain clinic near me?", a: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension), Kolkata (Gariahat), Panchkula (Sector 11), and Mohali. Same-week appointments available. Call +91-9555-9555-95 or book online." },
+              { q: "How quickly does non-surgical knee treatment work?", a: "Most patients experience 40–60% pain relief within 2–3 weeks of starting OPTM's phyto-molecular protocol. Full structural reversal of OA takes 12–16 weeks — much faster than 6–12 months of surgical recovery." },
+            ].map(({ q, a }) => (
+              <div key={q} className="bg-white rounded-xl border border-green-200 p-5 shadow-sm">
+                <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-green-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
+                <p className="text-gray-700 text-sm leading-relaxed pl-6 voice-snippet">{a}</p>
+              </div>
+            ))}
+          </div>
+          <div className="grid sm:grid-cols-4 gap-4 text-center">
+            {[
+              { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
+              { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
+              { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
+              { city: "Mohali", href: "/pain-management-mohali", phone: "+91-9555-9555-95" },
+            ].map(({ city, href, phone }) => (
+              <Link key={city} to={href} className="bg-white rounded-xl border border-green-200 p-4 hover:border-green-400 hover:shadow-md transition-all">
+                <div className="font-bold text-green-700 mb-1">{city}</div>
+                <div className="text-xs text-gray-500">{phone}</div>
+                <div className="text-xs text-green-600 mt-2 font-medium">Non-Surgical Clinic →</div>
+              </Link>
             ))}
           </div>
         </div>

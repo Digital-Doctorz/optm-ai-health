@@ -8,14 +8,22 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 
 const schema = {
   "@context": "https://schema.org",
-  "@type": "MedicalWebPage",
+  "@type": ["MedicalWebPage", "FAQPage"],
   "name": "How to Regenerate Knee Cartilage Naturally | OPTM Healthcare",
   "description": "The science behind natural knee cartilage regeneration using phyto-molecular therapy. AI biomarker diagnostics + targeted plant compounds restore cartilage without surgery.",
+  "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".voice-answer", ".voice-snippet"] },
   "about": { "@type": "MedicalCondition", "name": "Knee Cartilage Damage" },
-  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" }
+  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
+  "mainEntity": [
+    { "@type": "Question", "name": "Can knee cartilage grow back naturally?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Partial cartilage defects — Grade 1–3 — can regenerate when the right biological conditions are restored. OPTM's phyto-molecular protocol reduces inflammation, restores synovial fluid, and activates chondrocyte matrix synthesis. MRI-visible improvement is typically seen at 12–16 weeks." } },
+    { "@type": "Question", "name": "How can I repair knee cartilage without surgery?", "acceptedAnswer": { "@type": "Answer", "text": "The most clinically proven non-surgical approach uses pharmaceutical-grade plant compounds (AKBA boswellic acids, curcumin-phospholipid complexes) combined with biomarker-guided metabolic correction and muscle rehabilitation. OPTM Healthcare uses this protocol at clinics in Delhi, Kolkata, Panchkula, and Mohali." } },
+    { "@type": "Question", "name": "How long does it take to regenerate knee cartilage?", "acceptedAnswer": { "@type": "Answer", "text": "Pain relief begins in 2–4 weeks. Active cartilage regeneration occurs from Week 4–10. MRI-visible structural repair is typically seen by Week 12–16 at OPTM Healthcare." } },
+  ]
 };
 
 const faqs = [
+  { q: "Can knee cartilage grow back naturally?", a: "Yes. Grade 1–3 cartilage defects can regenerate when inflammatory cytokines are reduced and synovial fluid quality is restored. OPTM's phyto-molecular protocol activates chondrocyte matrix synthesis — the cell process that rebuilds cartilage. MRI-visible results at 12–16 weeks." },
+  { q: "How can I repair knee cartilage without surgery?", a: "Use pharmaceutical-grade plant compounds (AKBA boswellic acids + curcumin-phospholipid complexes) to eliminate the inflammatory environment blocking repair, then add muscle rehabilitation and synovial fluid restoration. OPTM Healthcare's protocol combines all of these with biomarker guidance." },
   { q: "How long does cartilage regeneration take?", a: "Measurable improvements in cartilage thickness and joint space are typically visible on MRI after 12–16 weeks of OPTM's phyto-molecular protocol. Symptomatic relief usually begins within 3 weeks." },
   { q: "Can cartilage grow back once it's gone?", a: "Partial cartilage defects (not full-thickness Grade 4 damage) can regenerate with the right biological conditions. Our protocol creates those conditions at the cellular level." },
   { q: "Is this different from PRP or stem cell treatment?", a: "Yes. PRP provides growth factors but doesn't address the metabolic environment. Stem cell therapy is expensive and unproven for OA reversal. Our phyto-molecular approach systematically restores the biology needed for the body's own cartilage cells to regenerate." },
@@ -178,6 +186,44 @@ export default function CartilageRegenerationKnee() {
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed text-sm">{faq.a}</div>}
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Voice Search Q&A Section */}
+      <section className="py-16 bg-emerald-50">
+        <div className="max-w-4xl mx-auto px-4">
+          <div className="flex items-center gap-3 mb-8">
+            <div className="w-10 h-10 bg-emerald-600 rounded-full flex items-center justify-center flex-shrink-0">
+              <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 15.2 14.47 17 12 17s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V21c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/></svg>
+            </div>
+            <h2 className="text-2xl font-bold text-gray-900">Quick Answers (Voice Search)</h2>
+          </div>
+          <div className="space-y-5 mb-8">
+            {[
+              { q: "Can knee cartilage be repaired without surgery?", a: "Yes, for Grade 1–3 cartilage damage. OPTM Healthcare's phyto-molecular protocol uses clinically tested plant compounds (AKBA boswellic acids, curcumin-phospholipid complexes) to reduce inflammation and activate cartilage cell repair. MRI-visible results at 12–16 weeks. Call +91-9555-9555-95." },
+              { q: "What is the fastest way to repair knee cartilage naturally?", a: "The fastest evidence-based approach is pharmaceutical-grade phyto-molecular therapy combined with biomarker-guided metabolic correction and targeted muscle rehabilitation. Pain relief begins in 2–3 weeks. Structural repair is MRI-visible by Week 12. OPTM offers this at clinics in Delhi, Kolkata, Panchkula, and Mohali." },
+              { q: "Where can I get knee cartilage treatment near me?", a: "OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), Panchkula (+91-99886-23407), and Mohali. Book a ₹990 assessment for full biomarker testing." },
+            ].map(({ q, a }) => (
+              <div key={q} className="bg-white rounded-xl border border-emerald-200 p-5 shadow-sm">
+                <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-emerald-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
+                <p className="text-gray-700 text-sm leading-relaxed pl-6 voice-snippet">{a}</p>
+              </div>
+            ))}
+          </div>
+          <div className="grid sm:grid-cols-4 gap-4 text-center">
+            {[
+              { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
+              { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
+              { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
+              { city: "Mohali", href: "/pain-management-mohali", phone: "+91-9555-9555-95" },
+            ].map(({ city, href, phone }) => (
+              <Link key={city} to={href} className="bg-white rounded-xl border border-emerald-200 p-4 hover:border-emerald-400 hover:shadow-md transition-all">
+                <div className="font-bold text-emerald-700 mb-1">{city}</div>
+                <div className="text-xs text-gray-500">{phone}</div>
+                <div className="text-xs text-emerald-600 mt-2 font-medium">Cartilage Repair Clinic →</div>
+              </Link>
             ))}
           </div>
         </div>
