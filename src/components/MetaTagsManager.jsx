@@ -92,6 +92,24 @@ const pageKeywords = {
   '/google-business-setup': { keywords: '' },
   '/SymptomChecker': { keywords: 'pain symptom checker, musculoskeletal symptom checker' },
   '/BioMusculoIndex': { keywords: 'biomusculo index, bmi optm, ai musculoskeletal diagnosis' },
+  // Knee cluster
+  '/knee-pain': { keywords: 'knee pain treatment india, knee pain without surgery, knee pain specialist, knee pain doctor india' },
+  '/non-surgical-knee-guide': { keywords: 'non surgical knee guide, avoid knee surgery india, knee replacement alternative, knee treatment guide' },
+  '/knee-osteoarthritis': { keywords: 'knee osteoarthritis treatment, knee oa natural treatment, reverse knee oa, cartilage regeneration knee' },
+  '/knee-oa-natural-treatment': { keywords: 'natural knee oa treatment, knee osteoarthritis natural, reverse knee arthritis naturally, phytotherapy knee oa' },
+  '/cartilage-regeneration-knee': { keywords: 'cartilage regeneration knee, knee cartilage repair natural, rebuild knee cartilage, non surgical cartilage repair' },
+  '/avoid-knee-replacement': { keywords: 'avoid knee replacement, knee replacement alternative, how to avoid knee surgery, non surgical knee replacement' },
+  '/knee-pain-treatment-delhi': { keywords: 'knee pain treatment delhi, knee specialist delhi, non surgical knee delhi, avoid knee surgery delhi' },
+  '/phytotherapy-knee-pain': { keywords: 'phytotherapy knee pain, boswellia knee pain, curcumin knee pain, plant based knee treatment' },
+  '/knee-bursitis': { keywords: 'knee bursitis treatment, bursitis without surgery, prepatellar bursitis treatment india' },
+  '/knee-tendonitis': { keywords: 'knee tendonitis treatment, patellar tendonitis non surgical, tendon pain knee india' },
+  '/knee-cartilage-damage': { keywords: 'knee cartilage damage treatment, chondromalacia patella non surgical, cartilage injury treatment india' },
+  '/knee-cartilage-repair': { keywords: 'knee cartilage repair india, non surgical cartilage repair, regenerate knee cartilage naturally' },
+  '/knee-oa-reversal': { keywords: 'knee oa reversal protocol, reverse knee osteoarthritis, clinical knee oa treatment, avoid knee surgery' },
+  '/regenerative-medicine': { keywords: 'regenerative medicine pain, natural tissue regeneration, non surgical regenerative treatment india' },
+  '/non-surgical-treatments': { keywords: 'non surgical pain treatments india, all pain treatment options, pain treatment without surgery india' },
+  '/Dr-Apurba-Ganguly': { keywords: 'dr apurba ganguly, optm founder, pain management specialist india, rose of paracelsus' },
+  '/dr-apurba-ganguly': { keywords: 'dr apurba ganguly, optm founder, pain management specialist india, rose of paracelsus' },
 };
 
 export default function MetaTagsManager() {
@@ -191,6 +209,24 @@ export default function MetaTagsManager() {
       '/ourprocess': 'https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?auto=format&fit=crop&w=1200&h=630&q=80',
       '/blog': 'https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&h=630&q=80',
       '/research': 'https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&h=630&q=80',
+      // Knee cluster
+      '/knee-pain': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/non-surgical-knee-guide': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/knee-osteoarthritis': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/knee-oa-natural-treatment': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/cartilage-regeneration-knee': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/avoid-knee-replacement': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/knee-pain-treatment-delhi': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/phytotherapy-knee-pain': 'https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/knee-bursitis': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/knee-tendonitis': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/knee-cartilage-damage': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/knee-cartilage-repair': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/knee-oa-reversal': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/regenerative-medicine': 'https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/non-surgical-treatments': 'https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/Dr-Apurba-Ganguly': 'https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/dr-apurba-ganguly': 'https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=1200&h=630&q=80',
     };
 
     // Per-page OG image alt text for accessibility & Twitter card

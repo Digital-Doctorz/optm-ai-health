@@ -23,6 +23,7 @@ import MedicalSafetyDisclaimer from '@/components/MedicalSafetyDisclaimer';
 import PhysicianSchema from '@/components/PhysicianSchema';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import EnhancedLocalBusinessSchema from '@/components/EnhancedLocalBusinessSchema';
+import PageSchema from '@/components/PageSchema';
 
 export default function AdvancedPhytotherapyPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -35,6 +36,7 @@ export default function AdvancedPhytotherapyPage() {
       metaDescription.setAttribute("content", "Discover OPTM's revolutionary phyto-molecular therapy for chronic pain. 100% natural, evidence-based plant medicine with zero side effects. Available in Delhi, Kolkata & Mohali.");
     }
 
+    // Schema now handled by <PageSchema> component below — keeping FAQs here for legacy speakable
     const schema = {
       "@context": "https://schema.org",
       "@type": ["MedicalWebPage", "FAQPage"],
@@ -65,6 +67,23 @@ export default function AdvancedPhytotherapyPage() {
 
   return (
     <div className="bg-gradient-to-br from-gray-50 to-white">
+      <PageSchema
+        type="MedicalWebPage"
+        datePublished="2022-06-01"
+        dateModified="2026-05-18"
+        breadcrumbs={[
+          { name: "Our Science", url: "/treatments" },
+          { name: "Advanced Phytotherapy", url: "/AdvancedPhytotherapy" }
+        ]}
+        faqs={[
+          { q: "What is phyto-molecular therapy?", a: "Phyto-molecular therapy uses isolated, pharmaceutical-grade plant compounds at therapeutic concentrations. OPTM's nano-curcumin is 29× more bioavailable than standard turmeric extract." },
+          { q: "Is phytotherapy scientifically proven to work?", a: "Yes. OPTM's compounds are backed by 120+ peer-reviewed publications. Boswellic acids (AKBA) have 12 RCTs showing clinical equivalence to NSAIDs. Dr. Ganguly received the Rose of Paracelsus." },
+          { q: "How quickly does phytotherapy relieve pain?", a: "Most patients experience 40–60% pain reduction within 2–3 weeks. Structural tissue regeneration occurs over 12–16 weeks." },
+          { q: "Is phytotherapy safe compared to painkillers?", a: "Significantly safer. OPTM's compounds have <5% mild GI sensitivity, no cardiovascular risk, no addiction potential, and are protective of cartilage." },
+          { q: "What conditions does phytotherapy treat?", a: "Knee osteoarthritis (Grade 1–3), cervical spondylosis, degenerative disc disease, sciatica, chronic back pain, bursitis, tendonitis, frozen shoulder, and fibrosis." },
+          { q: "Where can I get phyto-molecular therapy near me in India?", a: "OPTM clinics in Delhi (+91-11-4059-5555), Kolkata (+91-33-4008-5555), Panchkula (+91-99886-23407), and Mohali. ₹990 biomarker assessment." },
+        ]}
+      />
       <BreadcrumbSchema 
         breadcrumbs={[
           { name: "Our Science", url: "/treatments" },

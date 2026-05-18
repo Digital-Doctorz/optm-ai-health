@@ -5,6 +5,7 @@ import { Phone, CheckCircle, ArrowRight, Shield, AlertTriangle } from 'lucide-re
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import PageSchema from '../components/PageSchema';
 
 const PAAItem = ({ q, a, color = "green" }) => {
   const [open, setOpen] = useState(false);
@@ -108,6 +109,17 @@ export default function AvoidKneeReplacement() {
         description="5 proven alternatives to knee replacement surgery. OPTM's AI-guided protocol achieves 89% surgery avoidance for Grade 1–3 OA. Get assessed in Delhi, Kolkata, Panchkula, Mohali."
         keywords="avoid knee replacement surgery, alternatives to knee replacement, non-surgical knee treatment, knee replacement alternatives India, avoid knee surgery naturally"
         schemaData={schema}
+      />
+      <PageSchema
+        type="MedicalWebPage"
+        datePublished="2024-03-01"
+        dateModified="2026-05-18"
+        breadcrumbs={[
+          { name: "Knee Pain", url: "/knee-pain" },
+          { name: "Non-Surgical Guide", url: "/non-surgical-knee-guide" },
+          { name: "Avoid Knee Replacement", url: "/avoid-knee-replacement" }
+        ]}
+        faqs={faqs.map(f => ({ q: f.q, a: f.a }))}
       />
       <BreadcrumbSchema breadcrumbs={[
         { name: "Knee Pain", url: "/knee-pain" },

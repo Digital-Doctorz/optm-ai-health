@@ -5,6 +5,7 @@ import { CheckCircle, ArrowRight, Phone, Leaf, FlaskConical } from 'lucide-react
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import PageSchema from '../components/PageSchema';
 
 const PAAItem = ({ q, a, color = "green" }) => {
   const [open, setOpen] = useState(false);
@@ -59,6 +60,17 @@ export default function KneeOANaturalTreatment() {
         description="Clinical evidence shows Grade 1–3 knee OA can be reversed with phyto-molecular therapy. 89% of 50,000+ patients avoided surgery. AI biomarker diagnostics available in Delhi, Kolkata, Panchkula, Mohali."
         keywords="knee osteoarthritis natural treatment, reverse knee arthritis naturally, knee OA reversal, non-surgical osteoarthritis treatment, natural knee arthritis cure India"
         schemaData={schema}
+      />
+      <PageSchema
+        type="MedicalWebPage"
+        datePublished="2024-02-01"
+        dateModified="2026-05-18"
+        breadcrumbs={[
+          { name: "Knee Pain", url: "/knee-pain" },
+          { name: "Non-Surgical Guide", url: "/non-surgical-knee-guide" },
+          { name: "Knee OA Natural Treatment", url: "/knee-oa-natural-treatment" }
+        ]}
+        faqs={faqs.map(f => ({ q: f.q, a: f.a }))}
       />
       <BreadcrumbSchema breadcrumbs={[
         { name: "Knee Pain", url: "/knee-pain" },
