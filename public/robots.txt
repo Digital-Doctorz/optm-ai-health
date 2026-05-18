@@ -1,25 +1,46 @@
-# https://www.robotstxt.org/robotstxt.html
+# robots.txt for OPTM Healthcare — https://optmhealthcare.com
+
 User-agent: *
 Allow: /
-Allow: /sitemap.xml
-Allow: /robots.txt
 
-# Sitemap
-Sitemap: https://www.optmhealthcare.com/sitemap.xml
+# Internal tool / admin pages
+Disallow: /AppointmentDashboard
+Disallow: /LanguageTest
+Disallow: /LlmsTxt
+Disallow: /local-seo-dashboard
+Disallow: /directory-submission
+Disallow: /google-business-setup
+Disallow: /admin
+Disallow: /api
 
-# Disallow admin/backend/internal paths
-Disallow: /admin/
-Disallow: /api/
-Disallow: /private/
-Disallow: /dashboard
-Disallow: /_next/
-Disallow: /node_modules/
-Disallow: /.env
-Disallow: /.git/
-
-# Crawl delay (be polite to servers)
-Crawl-delay: 1
-
-# Allow GoogleBot faster crawling (optional)
+# Allow all major search engines
 User-agent: Googlebot
-Crawl-delay: 0
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# Allow AI crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Sitemap locations
+Sitemap: https://optmhealthcare.com/sitemap.xml
