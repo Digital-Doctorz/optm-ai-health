@@ -139,43 +139,19 @@ export default function KneePainHub() {
         </div>
       </section>
 
-      {/* Knee Content Hub — cluster pages */}
-      <section className="py-20 bg-blue-50">
-        <div className="max-w-6xl mx-auto px-4">
-          <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">Knee Health Knowledge Hub</h2>
-          <p className="text-center text-gray-500 mb-12 max-w-2xl mx-auto">Deep-dive guides covering the most common questions about non-surgical knee treatment.</p>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {[
-              { href: "/knee-oa-reversal", title: "Can Knee Osteoarthritis Be Reversed?", desc: "Evidence-based answer + full 16-week reversal protocol.", tag: "OA Reversal" },
-              { href: "/knee-cartilage-repair", title: "How to Regenerate Knee Cartilage", desc: "The science of cartilage regeneration using phyto-molecular therapy.", tag: "Cartilage" },
-              { href: "/avoid-knee-replacement", title: "Avoid Knee Replacement: 5 Alternatives", desc: "Ranked by clinical effectiveness. Get a second opinion before surgery.", tag: "Surgery Avoidance" },
-              { href: "/knee-pain-treatment-delhi", title: "Knee Pain Treatment in Delhi", desc: "South Extension clinic · AI diagnostics · same-week appointments.", tag: "Delhi" },
-              { href: "/phytotherapy-knee-pain", title: "Phytotherapy for Knee Pain", desc: "How plant compounds outperform NSAIDs — the science and safety data.", tag: "Phytotherapy" },
-              { href: "/KneeOsteoarthritis", title: "Knee OA — Full Clinical Guide", desc: "Symptoms, grades, root causes, OPTM's full treatment approach.", tag: "Clinical Guide" },
-            ].map(({ href, title, desc, tag }) => (
-              <Link key={href} to={href} className="group bg-white rounded-2xl p-6 border border-blue-100 hover:border-blue-400 hover:shadow-xl transition-all duration-300">
-                <span className="inline-block bg-blue-100 text-blue-700 text-xs font-bold px-3 py-1 rounded-full mb-3">{tag}</span>
-                <h3 className="font-bold text-gray-900 group-hover:text-blue-700 mb-2 leading-snug">{title}</h3>
-                <p className="text-gray-500 text-sm leading-relaxed mb-3">{desc}</p>
-                <span className="inline-flex items-center gap-1 text-blue-600 font-semibold text-sm group-hover:gap-2 transition-all">
-                  Read Guide <ArrowRight className="w-4 h-4" />
-                </span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Internal Silo Links */}
       <section className="py-16 bg-white">
         <div className="max-w-6xl mx-auto px-4">
           <h2 className="text-2xl font-bold text-gray-900 mb-6 text-center">Related Treatment Approaches</h2>
           <div className="flex flex-wrap justify-center gap-3">
             {[
+              ["/non-surgical-knee-guide", "Ultimate Non-Surgical Knee Guide"],
               ["/non-surgical-treatments", "Non-Surgical Treatments"],
               ["/regenerative-medicine", "Regenerative Medicine"],
               ["/patient-stories", "Patient Stories"],
               ["/avoid-knee-surgery-protocol", "Avoid Knee Surgery Protocol"],
+              ["/avoid-knee-replacement", "5 Alternatives to Knee Replacement"],
+              ["/phytotherapy-knee-pain", "Phytotherapy for Knee Pain"],
               ["/AIPoweredDiagnosis", "AI-Powered Diagnosis"],
             ].map(([href, label]) => (
               <Link key={href} to={href} className="px-5 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-100 transition-colors border border-blue-200">

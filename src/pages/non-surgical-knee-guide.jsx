@@ -108,13 +108,13 @@ export default function NonSurgicalKneeGuide() {
           </p>
           <div className="grid sm:grid-cols-3 gap-5 mt-10">
             {[
-              { icon: Brain, title: "AI Diagnostics", desc: "60+ blood biomarkers reveal the metabolic root cause standard imaging misses." },
-              { icon: Leaf, title: "Phyto-Molecular Therapy", desc: "Clinically tested plant compounds regenerate tissue and eliminate chronic inflammation." },
-              { icon: Activity, title: "Movement RX", desc: "Personalised protocols that rebuild strength and restore proper joint mechanics." },
-            ].map(({ icon: Icon, title, desc }) => (
-              <div key={title} className="bg-green-50 rounded-xl p-6 border border-green-100">
-                <Icon className="w-8 h-8 text-green-600 mb-3" />
-                <h3 className="font-bold text-gray-900 mb-2">{title}</h3>
+              { label: "AI Diagnostics", desc: "60+ blood biomarkers reveal the metabolic root cause standard imaging misses.", Icon: Brain },
+              { label: "Phyto-Molecular Therapy", desc: "Clinically tested plant compounds regenerate tissue and eliminate chronic inflammation.", Icon: Leaf },
+              { label: "Movement RX", desc: "Personalised protocols that rebuild strength and restore proper joint mechanics.", Icon: Activity },
+            ].map(({ label, desc, Icon: CardIcon }) => (
+              <div key={label} className="bg-green-50 rounded-xl p-6 border border-green-100">
+                <CardIcon className="w-8 h-8 text-green-600 mb-3" />
+                <h3 className="font-bold text-gray-900 mb-2">{label}</h3>
                 <p className="text-sm text-gray-600">{desc}</p>
               </div>
             ))}

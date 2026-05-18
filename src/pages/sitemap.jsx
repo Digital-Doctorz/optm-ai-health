@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { FileText, MapPin, Stethoscope, BookOpen, Building2, FlaskConical, HeartPulse, Brain, Activity } from 'lucide-react';
+import { FileText, MapPin, Stethoscope, BookOpen, Building2, FlaskConical, HeartPulse, Brain, Activity, Leaf } from 'lucide-react';
 
 export default function SitemapPage() {
   const [blogPosts, setBlogPosts] = useState([]);
@@ -162,23 +162,30 @@ export default function SitemapPage() {
       ]
     },
     {
-      icon: Stethoscope,
-      title: "Knee Pain Silo",
-      links: [
-        { url: "/knee-pain", text: "Knee Pain Hub" },
-        { url: "/knee-osteoarthritis", text: "Knee Osteoarthritis" },
-        { url: "/knee-bursitis", text: "Knee Bursitis" },
-        { url: "/knee-tendonitis", text: "Knee Tendonitis" },
-        { url: "/knee-cartilage-damage", text: "Knee Cartilage Damage" },
-        { url: "/knee-oa-reversal", text: "Can OA Be Reversed?" },
-        { url: "/knee-cartilage-repair", text: "Regenerate Knee Cartilage" },
-        { url: "/avoid-knee-replacement", text: "Avoid Knee Replacement" },
-        { url: "/knee-pain-treatment-delhi", text: "Knee Pain Treatment Delhi" },
-        { url: "/phytotherapy-knee-pain", text: "Phytotherapy for Knee Pain" },
-        { url: "/non-surgical-treatments", text: "Non-Surgical Treatments" },
-        { url: "/regenerative-medicine", text: "Regenerative Medicine" },
-        { url: "/patient-stories", text: "Patient Stories" },
-      ]
+    icon: Stethoscope,
+    title: "Knee Pain Silo",
+    links: [
+      { url: "/knee-pain", text: "Knee Pain Hub" },
+      { url: "/non-surgical-knee-guide", text: "Ultimate Non-Surgical Knee Guide (Pillar)" },
+      { url: "/knee-osteoarthritis", text: "Knee Osteoarthritis" },
+      { url: "/knee-bursitis", text: "Knee Bursitis" },
+      { url: "/knee-tendonitis", text: "Knee Tendonitis" },
+      { url: "/knee-cartilage-damage", text: "Knee Cartilage Damage" },
+      { url: "/non-surgical-treatments", text: "Non-Surgical Treatments" },
+      { url: "/regenerative-medicine", text: "Regenerative Medicine" },
+      { url: "/patient-stories", text: "Patient Stories" },
+    ]
+    },
+    {
+    icon: Leaf,
+    title: "Knee Content Hub Cluster",
+    links: [
+      { url: "/knee-oa-natural-treatment", text: "Can Knee OA Be Reversed Naturally?" },
+      { url: "/cartilage-regeneration-knee", text: "How to Regenerate Knee Cartilage" },
+      { url: "/avoid-knee-replacement", text: "5 Alternatives to Knee Replacement" },
+      { url: "/knee-pain-treatment-delhi", text: "Knee Pain Treatment Delhi" },
+      { url: "/phytotherapy-knee-pain", text: "Phytotherapy for Knee Pain" },
+    ]
     },
     {
       icon: BookOpen,

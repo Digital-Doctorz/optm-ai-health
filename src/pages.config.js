@@ -251,6 +251,12 @@ export const PAGES = {
     "non-surgical-treatments": nonSurgicalTreatments,
     "regenerative-medicine": regenerativeMedicine,
     "patient-stories": patientStoriesSilo,
+    "non-surgical-knee-guide": nonSurgicalKneeGuide,
+    "knee-oa-natural-treatment": kneeOaNaturalTreatment,
+    "cartilage-regeneration-knee": cartilageRegenerationKnee,
+    "avoid-knee-replacement": avoidKneeReplacement,
+    "knee-pain-treatment-delhi": kneePainTreatmentDelhi,
+    "phytotherapy-knee-pain": phytotherapyKneePain,
 }
 
 export const pagesConfig = {
