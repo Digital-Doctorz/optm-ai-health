@@ -20,12 +20,12 @@ import SEOOptimizer from '../components/SEOOptimizer';
 import DelhiSEOSection from '../components/delhi/DelhiSEOSection';
 import LeadershipTestimonialsSection from '../components/LeadershipTestimonialsSection';
 import RelatedLinksSection from '../components/RelatedLinksSection';
-import LocalBusinessSchema from '../components/LocalBusinessSchema';
 import HighTrafficKeywords from '../components/HighTrafficKeywords';
 import DelhiFAQSection from '../components/delhi/DelhiFAQSection';
 import LocalKeywordOptimizer from '../components/LocalKeywordOptimizer';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import EnhancedLocalBusinessSchema from '../components/EnhancedLocalBusinessSchema';
+import MedicalBusinessSchema from '../components/MedicalBusinessSchema';
+import ServiceSchema from '../components/ServiceSchema';
 
 export default function PainManagementDelhiPage() {
   const { t } = useLanguage();
@@ -192,45 +192,20 @@ export default function PainManagementDelhiPage() {
   return (
     <>
       <BreadcrumbSchema 
-        currentPage={{ name: "Delhi Pain Management Clinic", url: "/pain-management-delhi" }}
+        breadcrumbs={[{ name: "Delhi Pain Management Clinic", url: "/pain-management-delhi" }]}
       />
-      <EnhancedLocalBusinessSchema location="delhi" />
-      <LocalBusinessSchema />
+      <MedicalBusinessSchema location="delhi" />
+      <ServiceSchema
+        name="Pain Management – Delhi"
+        description="AI-powered non-surgical pain treatment at South Extension, New Delhi. Covers knee osteoarthritis, back pain, sciatica, frozen shoulder, and more."
+        url="/pain-management-delhi"
+        conditions={["Knee Osteoarthritis","Chronic Back Pain","Sciatica","Cervical Spondylosis","Frozen Shoulder"]}
+        locations={["delhi"]}
+        successRate={89}
+      />
       <HighTrafficKeywords city="Delhi" />
       <SEOOptimizer
         page={{ name: 'Pain Management Delhi', url: '/pain-management-delhi' }}
-        localBusiness={{
-          "@context": "https://schema.org",
-          "@type": "MedicalClinic",
-          "@id": "https://www.optmhealthcare.com/pain-management-delhi#clinic",
-          "name": "OPTM AI Health - Delhi",
-          "description": "Leading AI-powered pain management clinic in South Extension, Delhi. Specializing in non-surgical treatment for chronic back pain, knee arthritis, and joint disorders.",
-          "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
-          "telephone": "+918420253297",
-          "medicalSpecialty": ["Pain Management", "Orthopedics", "Physical Therapy"],
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "South Extension Part 1",
-            "addressLocality": "New Delhi",
-            "addressRegion": "Delhi",
-            "postalCode": "110049",
-            "addressCountry": "IN"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "28.5729",
-            "longitude": "77.2295"
-          },
-          "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "09:00",
-            "closes": "18:00"
-          },
-          "url": "https://www.optmhealthcare.com/pain-management-delhi",
-          "priceRange": "₹₹",
-          "paymentAccepted": ["Cash", "Credit Card", "Debit Card", "UPI"]
-        }}
         faqData={[
           {
             question: "What makes OPTM AI Health different from other pain clinics in Delhi?",
@@ -247,18 +222,6 @@ export default function PainManagementDelhiPage() {
           {
             question: "Do you offer consultations for back pain in Delhi?",
             answer: "Yes, we specialize in non-surgical back pain treatment using AI diagnostics and phytotherapy."
-          }
-        ]}
-        reviews={[
-          {
-            name: "Rajesh Kumar",
-            rating: 5,
-            review: "My chronic back pain is completely gone after 3 months of treatment. Dr. Ganguly's approach is revolutionary."
-          },
-          {
-            name: "Priya Sharma",
-            rating: 5,
-            review: "Avoided knee surgery completely! The AI diagnostics identified the exact problem."
           }
         ]}
       />

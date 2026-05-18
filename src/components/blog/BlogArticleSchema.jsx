@@ -1,9 +1,13 @@
 import { useEffect } from 'react';
 
 /**
- * Article Schema Component for Blog Posts
- * Includes Article, FAQ, Breadcrumb, and HowTo schemas
+ * Article + FAQ + Breadcrumb schema for blog posts.
+ * Uses correct canonical URL pattern: /blog/{slug}
  */
+
+const BASE_URL = 'https://www.optmhealthcare.com';
+const LOGO_URL = 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png';
+
 export default function BlogArticleSchema({
   title,
   description,
@@ -13,62 +17,86 @@ export default function BlogArticleSchema({
   authorName = "Dr. Apurba Ganguly",
   imageUrl,
   condition,
+  category,
   faqs = [],
-  howToSteps = []
+  howToSteps = [],
 }) {
   useEffect(() => {
-    // Clear existing schemas
-    const existingSchemas = document.querySelectorAll('script[data-blog-schema]');
-    existingSchemas.forEach(schema => schema.remove());
+    if (!title || !slug) return;
 
+    const existing = document.querySelectorAll('script[data-blog-schema]');
+    existing.forEach(s => s.remove());
+
+    const canonicalUrl = `${BASE_URL}/blog/${slug}`;
     const schemas = [];
 
-    // 1. Article Schema
+    // 1. Article schema (NewsArticle covers medical/health journalism better for Google)
     const articleSchema = {
       "@context": "https://schema.org",
-      "@type": "MedicalWebPage",
+      "@type": "Article",
+      "@id": `${canonicalUrl}#article`,
       "headline": title,
       "description": description,
+      "url": canonicalUrl,
+      "image": {
+        "@type": "ImageObject",
+        "url": imageUrl || LOGO_URL,
+        "width": 1200,
+        "height": 630,
+      },
       "author": {
         "@type": "Person",
         "name": authorName,
         "jobTitle": "Chief Scientist & Founder",
-        "alumniOf": "PhD Biochemistry",
-        "url": "https://www.optmhealthcare.com/AboutUs"
+        "url": `${BASE_URL}/AboutUs`,
+        "sameAs": [`${BASE_URL}/AboutUs`],
       },
       "publisher": {
-        "@type": "MedicalOrganization",
+        "@type": "Organization",
         "name": "OPTM Healthcare",
+        "url": BASE_URL,
         "logo": {
           "@type": "ImageObject",
-          "url": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png"
-        }
+          "url": LOGO_URL,
+          "width": 200,
+          "height": 60,
+        },
       },
       "datePublished": datePublished,
       "dateModified": dateModified || datePublished,
-      "medicalAudience": {
-        "@type": "MedicalAudience",
-        "audienceType": "Patient"
-      },
-      "image": imageUrl || "https://www.optmhealthcare.com/default-blog-image.jpg",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": `https://www.optmhealthcare.com/blog-post?slug=${slug}`
-      }
+        "@id": canonicalUrl,
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "name": "OPTM Healthcare Blog",
+        "url": `${BASE_URL}/blog`,
+      },
+      "inLanguage": "en-IN",
+      "keywords": [
+        condition || "pain management",
+        category || "healthcare",
+        "OPTM Healthcare",
+        "non-surgical treatment",
+        "Dr. Apurba Ganguly",
+      ].filter(Boolean).join(", "),
+      ...(condition ? {
+        "about": {
+          "@type": "MedicalCondition",
+          "name": condition,
+        },
+        "medicalAudience": {
+          "@type": "MedicalAudience",
+          "audienceType": "Patient",
+        },
+      } : {}),
     };
-
-    if (condition) {
-      articleSchema.about = {
-        "@type": "MedicalCondition",
-        "name": condition
-      };
-    }
-
     schemas.push(articleSchema);
 
-    // 2. FAQ Schema (if FAQs provided)
+    // 2. FAQ schema
     if (faqs && faqs.length > 0) {
-      const faqSchema = {
+      schemas.push({
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "mainEntity": faqs.map(faq => ({
@@ -76,70 +104,52 @@ export default function BlogArticleSchema({
           "name": faq.question,
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": faq.answer
-          }
-        }))
-      };
-      schemas.push(faqSchema);
+            "text": faq.answer,
+          },
+        })),
+      });
     }
 
-    // 3. Breadcrumb Schema
-    const breadcrumbSchema = {
+    // 3. Breadcrumb schema with correct /blog/:slug canonical
+    schemas.push({
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.optmhealthcare.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Blog",
-          "item": "https://www.optmhealthcare.com/blog"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": title,
-          "item": `https://www.optmhealthcare.com/blog-post?slug=${slug}`
-        }
-      ]
-    };
-    schemas.push(breadcrumbSchema);
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": `${BASE_URL}/` },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": `${BASE_URL}/blog` },
+        { "@type": "ListItem", "position": 3, "name": title, "item": canonicalUrl },
+      ],
+    });
 
-    // 4. HowTo Schema (if steps provided)
+    // 4. HowTo schema (optional)
     if (howToSteps && howToSteps.length > 0) {
-      const howToSchema = {
+      schemas.push({
         "@context": "https://schema.org",
         "@type": "HowTo",
-        "name": `How to ${title}`,
-        "step": howToSteps.map((step, index) => ({
+        "name": title,
+        "description": description,
+        "step": howToSteps.map((step, i) => ({
           "@type": "HowToStep",
+          "position": i + 1,
           "name": step.name,
           "text": step.text,
-          "url": `https://www.optmhealthcare.com/blog-post?slug=${slug}#step${index + 1}`
-        }))
-      };
-      schemas.push(howToSchema);
+          "url": `${canonicalUrl}#step${i + 1}`,
+        })),
+      });
     }
 
-    // Inject all schemas
-    schemas.forEach((schema, index) => {
+    schemas.forEach((schema, i) => {
       const script = document.createElement('script');
       script.type = 'application/ld+json';
-      script.setAttribute('data-blog-schema', `schema-${index}`);
+      script.setAttribute('data-blog-schema', `s-${i}`);
       script.textContent = JSON.stringify(schema);
       document.head.appendChild(script);
     });
 
     return () => {
-      const schemas = document.querySelectorAll('script[data-blog-schema]');
-      schemas.forEach(schema => schema.remove());
+      document.querySelectorAll('script[data-blog-schema]').forEach(s => s.remove());
     };
-  }, [title, description, slug, datePublished, dateModified, authorName, imageUrl, condition, faqs, howToSteps]);
+  }, [title, description, slug, datePublished, dateModified, authorName, imageUrl, condition, category, faqs, howToSteps]);
 
   return null;
 }
