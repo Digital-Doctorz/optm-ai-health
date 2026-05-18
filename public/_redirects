@@ -1,0 +1,6 @@
+# Redirect HTTP to HTTPS (Netlify handles this automatically when Force HTTPS is ON)
+# Redirect www to apex domain
+https://www.optmhealthcare.com/* https://optmhealthcare.com/:splat 301!
+
+# SPA fallback — all routes serve index.html
+/*    /index.html   200
