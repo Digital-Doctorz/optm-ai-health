@@ -338,6 +338,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <Link to="/PatientStories" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.successStories')}</Link>
                   <Link to="/AboutUs" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.aboutUs')}</Link>
                   <Link to="/blog" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.blog')}</Link>
+                  <Link to="/sitemap" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">Site Map</Link>
                 </div>
 
                 {/* Book CTA */}
@@ -434,6 +435,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <li><Link to="/PatientStories" className="hover:text-white transition-colors">{t('nav.successStories')}</Link></li>
                   <li><Link to="/blog" className="hover:text-white transition-colors">{t('nav.blog')}</Link></li>
                   <li><Link to="/Expertise" className="hover:text-white transition-colors">{t('nav.ourExpertise')}</Link></li>
+                  <li><Link to="/sitemap" className="hover:text-white transition-colors">Site Map</Link></li>
                   <li><Link to="/LlmsTxt" className="hover:text-white transition-colors text-gray-500 text-xs">AI Crawler Reference</Link></li>
                 </ul>
               </div>

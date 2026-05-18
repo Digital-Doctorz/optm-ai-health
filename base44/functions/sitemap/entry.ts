@@ -121,6 +121,20 @@ Deno.serve(async (req) => {
       { url: '/best-sports-injury-treatment-mohali', priority: '0.7', changefreq: 'monthly' },
       { url: '/clinic-for-ankle-heel-spur-kolkata', priority: '0.7', changefreq: 'monthly' },
       { url: '/clinic-for-ankle-heel-spur-mohali', priority: '0.7', changefreq: 'monthly' },
+
+      // Knee pain silo
+      { url: '/knee-pain', priority: '0.9', changefreq: 'monthly' },
+      { url: '/knee-osteoarthritis', priority: '0.9', changefreq: 'monthly' },
+      { url: '/knee-bursitis', priority: '0.8', changefreq: 'monthly' },
+      { url: '/knee-tendonitis', priority: '0.8', changefreq: 'monthly' },
+      { url: '/knee-cartilage-damage', priority: '0.8', changefreq: 'monthly' },
+      { url: '/non-surgical-treatments', priority: '0.8', changefreq: 'monthly' },
+      { url: '/regenerative-medicine', priority: '0.8', changefreq: 'monthly' },
+      { url: '/patient-stories', priority: '0.8', changefreq: 'weekly' },
+
+      // BioMusculoIndex & SymptomChecker
+      { url: '/BioMusculoIndex', priority: '0.8', changefreq: 'monthly' },
+      { url: '/SymptomChecker', priority: '0.7', changefreq: 'monthly' },
     ];
 
     // Fetch dynamic blog posts

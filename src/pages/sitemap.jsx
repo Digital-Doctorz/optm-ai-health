@@ -64,6 +64,7 @@ export default function SitemapPage() {
         { url: "/natural-pain-relief", text: "Natural Pain Relief" },
         { url: "/non-surgical-pain-management", text: "Non-Surgical Pain Management" },
         { url: "/avoid-knee-surgery-protocol", text: "Avoid Knee Surgery Protocol" },
+        { url: "/SymptomChecker", text: "Symptom Checker" },
       ]
     },
     {
