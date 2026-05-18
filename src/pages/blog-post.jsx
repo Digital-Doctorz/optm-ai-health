@@ -29,6 +29,7 @@ import {
   BottomCTA
 } from '@/components/blog/BlogLandingSections';
 import { generateBlogPostSchema, generateFAQSchema } from '@/components/blog/BlogPostSEO';
+import BlogArticleSchema from '@/components/blog/BlogArticleSchema';
 import { BlogPost } from '../entities/BlogPost';
 
 export default function BlogPostPage() {
@@ -119,9 +120,19 @@ export default function BlogPostPage() {
 
   return (
     <div className="min-h-screen bg-white font-sans selection:bg-[#00C853] selection:text-white">
-      {/* Structured Data for SEO */}
-      {blogSchemaStr && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: blogSchemaStr }} />}
-      {faqSchemaStr && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqSchemaStr }} />}
+      {/* Advanced Article + FAQ + Breadcrumb schema */}
+      <BlogArticleSchema
+        title={post.title}
+        description={post.excerpt}
+        slug={post.slug}
+        datePublished={post.publicationDate}
+        dateModified={post.updated_date || post.publicationDate}
+        authorName={post.author || "Dr. Apurba Ganguly"}
+        imageUrl={post.featuredImage}
+        condition={post.category}
+        category={post.category}
+        faqs={post.faqs || []}
+      />
       
       {/* Scroll Progress Bar */}
       <BlogPostProgressBar />

@@ -15,6 +15,7 @@ import PhysicianSchema from '../components/PhysicianSchema';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import EnhancedLocalBusinessSchema from '../components/EnhancedLocalBusinessSchema';
 import ConditionPageSEOContent from '../components/ConditionPageSEOContent';
+import ServiceSchema from '../components/ServiceSchema';
 
 export default function KneeOsteoarthritis() {
   const { t, language } = useLanguage();
@@ -110,6 +111,14 @@ export default function KneeOsteoarthritis() {
             description: "Evidence-based exercise protocols to restore joint mechanics and prevent cartilage degeneration progression."
           }
         ]}
+      />
+      <ServiceSchema
+        name="Knee Osteoarthritis Treatment"
+        description="Non-surgical reversal of Grade 1–3 knee osteoarthritis using AI biomarker diagnostics and phyto-molecular therapy. 89% of patients avoid surgery."
+        url="/KneeOsteoarthritis"
+        serviceType="MedicalTherapy"
+        conditions={["Knee Osteoarthritis","Knee Pain","Cartilage Damage","Joint Degeneration"]}
+        successRate={89}
       />
       <SEOOptimizer 
         page={{ name: t('kneeOA.metaTitle'), url: "/KneeOsteoarthritis" }}

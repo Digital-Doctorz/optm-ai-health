@@ -11,6 +11,7 @@ import MetaTagsManager from './components/MetaTagsManager';
 import ContentVisibilityChecker from './components/ContentVisibilityChecker';
 import StaticGEOSchema from './components/StaticGEOSchema';
 import NoScriptSEO from './components/NoScriptSEO';
+import MedicalBusinessSchema from './components/MedicalBusinessSchema';
 
 const PerformanceOptimizer = React.lazy(() => import('./components/PerformanceOptimizer'));
 const CriticalCSSInliner = React.lazy(() => import('./components/CriticalCSSInliner'));
@@ -95,6 +96,7 @@ const LayoutContent = ({ children, currentPageName }) => {
     <div className="min-h-screen bg-gray-50">
       <StaticGEOSchema />
       <NoScriptSEO />
+      <MedicalBusinessSchema location="all" />
       <MetaTagsManager />
       <ContentVisibilityChecker />
       <React.Suspense fallback={null}>
