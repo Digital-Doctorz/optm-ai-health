@@ -37,7 +37,10 @@ export default function SitemapPage() {
         { url: "/PatientStories", text: "Success Stories" },
         { url: "/Research", text: "Research & Innovation" },
         { url: "/treatments", text: "All Treatments" },
+        { url: "/blog", text: "Blog" },
+        { url: "/patient-stories", text: "Patient Stories (Silo)" },
         { url: "/sitemap", text: "Sitemap" },
+        { url: "/LlmsTxt", text: "AI Crawler Reference" },
       ]
     },
     {
@@ -54,7 +57,7 @@ export default function SitemapPage() {
       icon: Stethoscope,
       title: "Conditions We Treat",
       links: [
-        { url: "/KneeOsteoarthritis", text: "Knee Osteoarthritis" },
+        { url: "/KneeOsteoarthritis", text: "Knee Osteoarthritis (Full Guide)" },
         { url: "/DegenerativeDiscDisease", text: "Degenerative Disc Disease" },
         { url: "/CervicalSpondylosis", text: "Cervical Spondylosis" },
         { url: "/Sciatica", text: "Sciatica" },
@@ -64,7 +67,27 @@ export default function SitemapPage() {
         { url: "/natural-pain-relief", text: "Natural Pain Relief" },
         { url: "/non-surgical-pain-management", text: "Non-Surgical Pain Management" },
         { url: "/avoid-knee-surgery-protocol", text: "Avoid Knee Surgery Protocol" },
+        { url: "/fibrosis-massage-safety", text: "Fibrosis Massage Safety" },
         { url: "/SymptomChecker", text: "Symptom Checker" },
+      ]
+    },
+    {
+      icon: Leaf,
+      title: "Knee Pain Hub & Cluster",
+      links: [
+        { url: "/knee-pain", text: "Knee Pain Hub (Overview)" },
+        { url: "/non-surgical-knee-guide", text: "Ultimate Non-Surgical Knee Guide ★" },
+        { url: "/knee-osteoarthritis", text: "Knee Osteoarthritis" },
+        { url: "/knee-oa-natural-treatment", text: "OA Natural Treatment" },
+        { url: "/cartilage-regeneration-knee", text: "Cartilage Regeneration" },
+        { url: "/avoid-knee-replacement", text: "5 Alternatives to Knee Replacement" },
+        { url: "/knee-pain-treatment-delhi", text: "Knee Pain Treatment Delhi" },
+        { url: "/phytotherapy-knee-pain", text: "Phytotherapy for Knee Pain" },
+        { url: "/knee-bursitis", text: "Knee Bursitis" },
+        { url: "/knee-tendonitis", text: "Knee Tendonitis" },
+        { url: "/knee-cartilage-damage", text: "Knee Cartilage Damage" },
+        { url: "/non-surgical-treatments", text: "Non-Surgical Treatments" },
+        { url: "/regenerative-medicine", text: "Regenerative Medicine" },
       ]
     },
     {
@@ -77,8 +100,8 @@ export default function SitemapPage() {
         { url: "/ai-powered-pain-management", text: "AI Pain Management" },
         { url: "/biomarker-diagnostics", text: "Biomarker Diagnostics" },
         { url: "/ai-pain-diagnosis-test", text: "AI Pain Diagnosis Test" },
-        { url: "/SymptomChecker", text: "Symptom Checker" },
         { url: "/plant-based-muscle-healing-study", text: "Plant-Based Muscle Healing Study" },
+        { url: "/SymptomChecker", text: "Symptom Checker" },
       ]
     },
     {
@@ -143,49 +166,16 @@ export default function SitemapPage() {
         { url: "/varicose-vein-relief-mohali", text: "Varicose Vein Relief Mohali" },
         { url: "/rheumatoid-arthritis-relief-mohali", text: "Rheumatoid Arthritis Relief Mohali" },
         { url: "/clinic-for-ankle-heel-spur-mohali", text: "Ankle & Heel Spur Clinic Mohali" },
-        { url: "/adhesive-capsulitis-treatment-mohali", text: "Adhesive Capsulitis Treatment Mohali" },
+        { url: "/adhesive-capsulitis-treatment-mohali", text: "Adhesive Capsulitis Mohali" },
         { url: "/best-sports-injury-treatment-mohali", text: "Sports Injury Treatment Mohali" },
         { url: "/natural-gout-treatment-mohali", text: "Natural Gout Treatment Mohali" },
         { url: "/neck-spondylosis-doctor-mohali", text: "Neck Spondylosis Doctor Mohali" },
-        { url: "/holistic-spinal-degeneration-care-mohali", text: "Holistic Spinal Degeneration Care Mohali" },
+        { url: "/holistic-spinal-degeneration-care-mohali", text: "Holistic Spinal Degeneration Care" },
         { url: "/joints-health-clinic-mohali", text: "Joints Health Clinic Mohali" },
-        { url: "/failed-back-surgery-syndrome-expert-mohali", text: "Failed Back Surgery Syndrome Mohali" },
+        { url: "/failed-back-surgery-syndrome-expert-mohali", text: "Failed Back Surgery Syndrome" },
         { url: "/pelvic-floor-clinic-mohali", text: "Pelvic Floor Clinic Mohali" },
-        { url: "/psychosomatic-pain-therapist-mohali", text: "Psychosomatic Pain Therapist Mohali" },
+        { url: "/psychosomatic-pain-therapist-mohali", text: "Psychosomatic Pain Therapist" },
       ]
-    },
-    {
-      icon: Activity,
-      title: "Fibrosis & Speciality Clinics",
-      links: [
-        { url: "/fibrosis-massage-safety", text: "Fibrosis Massage Safety" },
-      ]
-    },
-    {
-    icon: Stethoscope,
-    title: "Knee Pain Silo",
-    links: [
-      { url: "/knee-pain", text: "Knee Pain Hub" },
-      { url: "/non-surgical-knee-guide", text: "Ultimate Non-Surgical Knee Guide (Pillar)" },
-      { url: "/knee-osteoarthritis", text: "Knee Osteoarthritis" },
-      { url: "/knee-bursitis", text: "Knee Bursitis" },
-      { url: "/knee-tendonitis", text: "Knee Tendonitis" },
-      { url: "/knee-cartilage-damage", text: "Knee Cartilage Damage" },
-      { url: "/non-surgical-treatments", text: "Non-Surgical Treatments" },
-      { url: "/regenerative-medicine", text: "Regenerative Medicine" },
-      { url: "/patient-stories", text: "Patient Stories" },
-    ]
-    },
-    {
-    icon: Leaf,
-    title: "Knee Content Hub Cluster",
-    links: [
-      { url: "/knee-oa-natural-treatment", text: "Can Knee OA Be Reversed Naturally?" },
-      { url: "/cartilage-regeneration-knee", text: "How to Regenerate Knee Cartilage" },
-      { url: "/avoid-knee-replacement", text: "5 Alternatives to Knee Replacement" },
-      { url: "/knee-pain-treatment-delhi", text: "Knee Pain Treatment Delhi" },
-      { url: "/phytotherapy-knee-pain", text: "Phytotherapy for Knee Pain" },
-    ]
     },
     {
       icon: BookOpen,
