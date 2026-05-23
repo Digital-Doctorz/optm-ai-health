@@ -296,9 +296,9 @@ export default function BlogPostPage() {
 
       <StickyCTA />
 
-      {/* Hidden SEO content */}
+      {/* Hidden SEO content — h1 lives in BlogHero above, using p to avoid duplicate h1 */}
       <div className="sr-only" aria-hidden="true">
-        <h1>{post.title}</h1>
+        <p>{post.title}</p>
         <p>{post.excerpt}</p>
         {Array.isArray(post.tldr) && <ul>{post.tldr.map((p, i) => <li key={i}>{p}</li>)}</ul>}
       </div>

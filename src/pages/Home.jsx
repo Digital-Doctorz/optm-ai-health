@@ -56,10 +56,9 @@ export default function Home() {
       <SEOOptimizer page={{ name: 'Home', url: '/' }} customSchema={homepageSchema} />
       <LCPOptimizer />
 
-      {/* Hidden SEO H1 for knee-specific keyword targeting — visible to crawlers, not intrusive to users */}
+      {/* Hidden SEO content for keyword targeting — h1 lives in HeroSection, using p here to avoid duplicate h1 */}
       <div className="sr-only">
-        <h1>Non-Surgical Knee Pain Treatment in India | Avoid Knee Replacement | OPTM Healthcare</h1>
-        <p>Best non-surgical knee treatment for knee osteoarthritis, cartilage damage, and chronic knee pain. AI-powered diagnosis + phytotherapy. 89% of patients avoid knee replacement surgery. Clinics in Delhi, Kolkata, Panchkula, Mohali.</p>
+        <p>Non-Surgical Knee Pain Treatment in India | Avoid Knee Replacement | OPTM Healthcare. Best non-surgical knee treatment for knee osteoarthritis, cartilage damage, and chronic knee pain. AI-powered diagnosis + phytotherapy. 89% of patients avoid knee replacement surgery. Clinics in Delhi, Kolkata, Panchkula, Mohali.</p>
       </div>
 
       <div className="min-h-screen">
