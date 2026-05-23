@@ -147,10 +147,10 @@ const LayoutContent = ({ children, currentPageName }) => {
                 </div>
 
                 {/* Phone — lg+ */}
-                <a href="tel:+919555955595"
+                <a href="tel:+918981538811"
                   className="hidden lg:flex items-center gap-1.5 text-xs font-semibold text-green-700 hover:text-green-800 bg-green-50 hover:bg-green-100 px-3 py-2 rounded-lg transition-colors whitespace-nowrap border border-green-200">
                   <Phone className="w-3.5 h-3.5" />
-                  +91-9555-9555-95
+                  +91-8981-5388-11
                 </a>
 
                 {/* Book CTA — desktop */}
@@ -295,7 +295,7 @@ const LayoutContent = ({ children, currentPageName }) => {
               <div className="px-4 pt-4 pb-8 space-y-2" role="menu">
 
                 {/* Phone */}
-                <a href="tel:+919555955595"
+                <a href="tel:+918981538811"
                   className="flex items-center justify-center gap-2 w-full text-sm font-semibold text-white bg-green-600 hover:bg-green-700 px-6 py-3 rounded-xl transition-colors shadow-md">
                   <Phone className="w-4 h-4" />
                   {t('header.callPhoneNumber')}
@@ -394,8 +394,8 @@ const LayoutContent = ({ children, currentPageName }) => {
                   </div>
                 </div>
                 <p className="text-gray-400 text-sm leading-relaxed mb-4">{t('footer.description')}</p>
-                <a href="tel:+919555955595" className="inline-flex items-center gap-2 text-sm font-semibold text-green-400 hover:text-green-300">
-                  <Phone className="w-4 h-4" /> +91-9555-9555-95
+                <a href="tel:+918981538811" className="inline-flex items-center gap-2 text-sm font-semibold text-green-400 hover:text-green-300">
+                  <Phone className="w-4 h-4" /> +91-8981-5388-11
                 </a>
               </div>
               <div className="bg-green-800/60 border border-green-700 rounded-xl p-4 max-w-xs">
@@ -480,12 +480,12 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <li>
                     <Link to="/pain-management-delhi" className="font-semibold text-white hover:text-green-400 transition-colors block">{t('nav.delhiClinic')}</Link>
                     <span className="text-xs">{t('footer.delhiAddressLine1')}</span>
-                    <a href="tel:+911140595555" className="block text-green-400 hover:text-green-300 text-xs mt-0.5">+91-11-4059-5555</a>
+                    <a href="tel:+918981538811" className="block text-green-400 hover:text-green-300 text-xs mt-0.5">+91-8981-5388-11</a>
                   </li>
                   <li>
                     <Link to="/pain-management-kolkata" className="font-semibold text-white hover:text-green-400 transition-colors block">{t('nav.kolkataClinic')}</Link>
                     <span className="text-xs">{t('footer.kolkataAddressLine1')}</span>
-                    <a href="tel:+913340085555" className="block text-green-400 hover:text-green-300 text-xs mt-0.5">+91-33-4008-5555</a>
+                    <a href="tel:+918276995388" className="block text-green-400 hover:text-green-300 text-xs mt-0.5">+91-8276-9953-88</a>
                   </li>
                   <li>
                     <Link to="/pain-management-panchkula" className="font-semibold text-white hover:text-green-400 transition-colors block">{t('nav.panchkulaClinic')}</Link>
