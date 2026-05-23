@@ -115,41 +115,23 @@ export default function SEOOptimizer({
       });
     }
 
-    // Dynamic FAQ Schema
-    const defaultFAQs = [
-      {
-        question: "What is AI-powered pain diagnosis?",
-        answer: "Our AI system analyzes biomarkers from simple blood tests to determine muscle age and identify pain sources with 97% accuracy, far exceeding traditional MRI scans."
-      },
-      {
-        question: "How effective is OPTM's natural pain treatment?",
-        answer: "OPTM Healthcare achieves 85-98% success rates across different pain conditions using natural, evidence-based therapies without surgery or harmful medications."
-      },
-      {
-        question: "Which locations does OPTM Healthcare serve?",
-        answer: "OPTM Healthcare has clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11) serving patients across North and East India."
-      },
-      {
-        question: "What does the ₹990 assessment include?",
-        answer: "The comprehensive assessment includes AI biomarker testing, muscle age analysis, full consultation with pain specialists, and a personalized treatment plan."
-      }
-    ];
-
-    const finalFAQs = faqData || defaultFAQs;
-    
-    const faqSchema = {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "@id": "https://www.optmhealthcare.com/#faq",
-      "mainEntity": finalFAQs.map(faq => ({
-        "@type": "Question",
-        "name": faq.question,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": faq.answer
-        }
-      }))
-    };
+    // FAQ Schema — only inject when faqData is explicitly provided (prevents generic duplicates)
+    let faqSchema = null;
+    if (faqData && faqData.length > 0) {
+      faqSchema = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": `https://www.optmhealthcare.com${page?.url || '/'}#faq`,
+        "mainEntity": faqData.map(faq => ({
+          "@type": "Question",
+          "name": faq.question,
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": faq.answer
+          }
+        }))
+      };
+    }
 
     // Aggregate Rating Schema (if reviews provided)
     let aggregateRatingSchema = null;
@@ -221,32 +203,7 @@ const totalRating = reviews.reduce((acc, curr) => acc + (curr.rating || 0), 0);
       }
     };
 
-    // Speakable Schema for Google AI Overviews (AIO)
-    const speakablePageSchema = {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "@id": `https://www.optmhealthcare.com${page?.url || '/'}#webpage`,
-      "url": `https://www.optmhealthcare.com${page?.url || '/'}`,
-      "name": page?.name ? `${page.name} | OPTM Healthcare` : 'OPTM Healthcare',
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", ".speakable", "[data-speakable]", ".hero-headline", "[itemProp='description']"],
-        "xpath": [
-          "/html/head/title",
-          "/html/head/meta[@name='description']/@content"
-        ]
-      },
-      "isPartOf": { "@id": "https://www.optmhealthcare.com/#website" },
-      "about": { "@id": "https://www.optmhealthcare.com/#organization" },
-      "inLanguage": "en-IN",
-      "author": {
-        "@type": "Person",
-        "name": "Dr. Apurba Ganguly",
-        "url": "https://www.optmhealthcare.com/AboutUs"
-      },
-      "publisher": { "@id": "https://www.optmhealthcare.com/#organization" },
-      "dateModified": new Date().toISOString().split('T')[0]
-    };
+    // Speakable/WebPage schema is handled globally by MetaTagsManager — skip here to avoid duplicates
 
     // Medical Condition / How-To Schema for featured snippets
     const practiceSchema = {
@@ -267,14 +224,13 @@ const totalRating = reviews.reduce((acc, curr) => acc + (curr.rating || 0), 0);
       }
     };
 
-    // Combine all schemas
+    // Combine all schemas — only include faqSchema when explicitly provided
     const schemas = [
       organizationSchema,
       websiteSchema,
       breadcrumbSchema,
-      faqSchema,
+      ...(faqSchema ? [faqSchema] : []),
       servicesSchema,
-      speakablePageSchema,
       practiceSchema
     ];
 
