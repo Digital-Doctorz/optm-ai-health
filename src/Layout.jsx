@@ -78,7 +78,11 @@ const LayoutContent = ({ children, currentPageName }) => {
     { name: t('conditions.degenerativeDisc'), href: "/DegenerativeDiscDisease" },
     { name: t('conditions.cervicalSpondylosis'), href: "/CervicalSpondylosis" },
     { name: t('conditions.sciatica'), href: "/Sciatica" },
-    { name: t('conditions.chronicBackPain'), href: "/chronic-back-pain-treatment-delhi" }
+    { name: t('conditions.chronicBackPain'), href: "/chronic-back-pain-treatment-delhi" },
+    { name: "Chronic Pain", href: "/chronic-pain-treatment" },
+    { name: "Natural Pain Relief", href: "/natural-pain-relief" },
+    { name: "Spine Pain", href: "/SpinePainTreatment" },
+    { name: "Fibrosis Therapy", href: "/FibrosisTherapy" }
   ];
 
   const sciencePages = [
