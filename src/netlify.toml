@@ -89,8 +89,16 @@
 [[headers]]
   for = "/robots.txt"
   [headers.values]
-    Cache-Control = "public, max-age=86400"
-    Content-Type = "text/plain"
+    Cache-Control = "public, max-age=3600"
+    Content-Type = "text/plain; charset=utf-8"
+
+# llms.txt — AI crawler reference file, served hourly
+[[headers]]
+  for = "/llms.txt"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+    Content-Type = "text/plain; charset=utf-8"
+    X-Robots-Tag = "noindex"
 
 # ── REDIRECTS ────────────────────────────────────────────────────────────────
 # HTTP → HTTPS (force SSL)
@@ -114,6 +122,7 @@
   force = true
 
 # SPA fallback — all routes serve index.html
+# Note: public/_redirects handles PascalCase → lowercase 301s (must be listed before this)
 [[redirects]]
   from = "/*"
   to = "/index.html"

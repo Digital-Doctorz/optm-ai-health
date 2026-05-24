@@ -1,6 +1,33 @@
-# Redirect HTTP to HTTPS (Netlify handles this automatically when Force HTTPS is ON)
-# Redirect www to apex domain
-https://www.optmhealthcare.com/* https://optmhealthcare.com/:splat 301!
+# ── OPTM Healthcare Netlify Redirects ────────────────────────────────────────
+# Linux/Netlify is case-sensitive. These 301s prevent AI crawler 404s on
+# PascalCase React routes, canonicalising them to lowercase equivalents.
 
-# SPA fallback — all routes serve index.html
+# Core pages
+/AboutUs                    /about-us                           301!
+/OurProcess                 /our-process                        301!
+/PatientStories             /patient-stories                    301!
+/Expertise                  /expertise                          301!
+/Research                   /research                           301!
+/Services                   /services                           301!
+
+# Condition pages
+/KneeOsteoarthritis         /knee-osteoarthritis                301!
+/DegenerativeDiscDisease    /degenerative-disc-disease          301!
+/CervicalSpondylosis        /cervical-spondylosis               301!
+/Sciatica                   /sciatica                           301!
+/SpinePainTreatment         /spine-pain-treatment               301!
+/FibrosisTherapy            /fibrosis-therapy                   301!
+
+# Science & technology pages
+/AIPoweredDiagnosis         /ai-powered-diagnosis               301!
+/AdvancedPhytotherapy       /advanced-phytotherapy              301!
+/BioMusculoIndex            /bio-musculo-index                  301!
+/SymptomChecker             /symptom-checker                    301!
+
+# Admin / utility
+/AppointmentDashboard       /appointment-dashboard              301!
+/LanguageTest               /language-test                      301!
+/LlmsTxt                    /llms.txt                           301!
+
+# ── SPA fallback — must be LAST ───────────────────────────────────────────────
 /*    /index.html   200
