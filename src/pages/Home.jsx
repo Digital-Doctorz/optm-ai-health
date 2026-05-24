@@ -1,7 +1,6 @@
 import React from "react";
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
-import LCPOptimizer from '../components/LCPOptimizer';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import LocalBusinessSchema from '../components/LocalBusinessSchema';
 import HighTrafficKeywords from '../components/HighTrafficKeywords';
@@ -54,7 +53,6 @@ export default function Home() {
       <HighTrafficKeywords city="Kolkata" />
       <HighTrafficKeywords city="Panchkula" />
       <SEOOptimizer page={{ name: 'Home', url: '/' }} customSchema={homepageSchema} />
-      <LCPOptimizer />
 
       {/* Hidden SEO content for keyword targeting — h1 lives in HeroSection, using p here to avoid duplicate h1 */}
       <div className="sr-only">
