@@ -73,6 +73,15 @@ export default function HeroSection() {
 
   return (
     <section className="relative bg-gradient-to-br from-[#0a1f0f] via-[#0d2a14] to-[#0f3319] min-h-screen flex flex-col justify-center" style={{overflow: 'clip'}}>
+      {/* Static HTML fallback for non-JS crawlers (GPTBot, PerplexityBot, ClaudeBot) */}
+      <noscript>
+        <div style={{padding:'2rem',color:'#fff',maxWidth:'900px',margin:'0 auto'}}>
+          <h1>Still In Pain After Years of Treatment? There's a Reason — And a Fix.</h1>
+          <p>OPTM Healthcare: India's leading non-surgical pain management clinics. Rose of Paracelsus — Europe's highest medical honour. 100,000+ patients healed. 35 years of research. Zero surgery. AI biomarker testing — 40+ markers standard MRIs miss. 89% of patients told surgery was their only option avoided it completely.</p>
+          <p>₹990 initial assessment. Clinics in Delhi, Kolkata, Panchkula, Mohali.</p>
+          <p>Call: <a href="tel:+919555955595" style={{color:'#6ee7b7'}}>+91-95559-55595</a></p>
+        </div>
+      </noscript>
 
       {/* Atmospheric background layers */}
       <div className="absolute inset-0 pointer-events-none">

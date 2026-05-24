@@ -8,15 +8,11 @@ const LanguageSelector = React.lazy(() => import('./components/LanguageSelector'
 const AppointmentModal = React.lazy(() => import('./components/AppointmentModal'));
 const ApolloTracker = React.lazy(() => import('./components/ApolloTracker'));
 import MetaTagsManager from './components/MetaTagsManager';
-import ContentVisibilityChecker from './components/ContentVisibilityChecker';
 import StaticGEOSchema from './components/StaticGEOSchema';
 import NoScriptSEO from './components/NoScriptSEO';
 import MedicalBusinessSchema from './components/MedicalBusinessSchema';
 
-const PerformanceOptimizer = React.lazy(() => import('./components/PerformanceOptimizer'));
-const CriticalCSSInliner = React.lazy(() => import('./components/CriticalCSSInliner'));
 const ResourceHints = React.lazy(() => import('./components/ResourceHints'));
-const ScriptOptimizer = React.lazy(() => import('./components/ScriptOptimizer'));
 
 const BookingButton = ({ className = "", variant = "default", onClick }) => {
   const { t } = useLanguage();
@@ -102,15 +98,11 @@ const LayoutContent = ({ children, currentPageName }) => {
       <NoScriptSEO />
       <MedicalBusinessSchema location="all" />
       <MetaTagsManager />
-      <ContentVisibilityChecker />
       <React.Suspense fallback={null}>
         <ApolloTracker />
       </React.Suspense>
       <React.Suspense fallback={null}>
-        <PerformanceOptimizer />
-        <CriticalCSSInliner />
         <ResourceHints />
-        <ScriptOptimizer />
       </React.Suspense>
 
       {/* Navigation — Two-tier desktop, hamburger mobile */}
