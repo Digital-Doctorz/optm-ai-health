@@ -1,46 +1,105 @@
-# robots.txt for OPTM Healthcare — https://optmhealthcare.com
+# robots.txt — OPTM Healthcare
+# https://www.optmhealthcare.com/robots.txt
 
-User-agent: *
-Allow: /
-
-# Internal tool / admin pages
-Disallow: /AppointmentDashboard
-Disallow: /LanguageTest
-Disallow: /LlmsTxt
-Disallow: /local-seo-dashboard
-Disallow: /directory-submission
-Disallow: /google-business-setup
-Disallow: /admin
-Disallow: /api
-
-# Allow all major search engines
+# ── SEARCH ENGINES ────────────────────────────────────────────────────────────
 User-agent: Googlebot
 Allow: /
-
-User-agent: Googlebot-Image
-Allow: /
+Crawl-delay: 1
 
 User-agent: Bingbot
 Allow: /
-
-User-agent: DuckDuckBot
-Allow: /
+Crawl-delay: 1
 
 User-agent: Slurp
 Allow: /
+Crawl-delay: 2
 
-# Allow AI crawlers
+# ── AI TRAINING CRAWLERS (Allow — we want citations) ──────────────────────────
 User-agent: GPTBot
 Allow: /
+Crawl-delay: 2
+
+User-agent: OAI-SearchBot
+Allow: /
+Crawl-delay: 1
 
 User-agent: ChatGPT-User
 Allow: /
+Crawl-delay: 1
 
 User-agent: Claude-Web
 Allow: /
+Crawl-delay: 2
+
+User-agent: ClaudeBot
+Allow: /
+Crawl-delay: 2
+
+User-agent: anthropic-ai
+Allow: /
+Crawl-delay: 2
 
 User-agent: PerplexityBot
 Allow: /
+Crawl-delay: 1
 
-# Sitemap locations
-Sitemap: https://optmhealthcare.com/sitemap.xml
+User-agent: YouBot
+Allow: /
+Crawl-delay: 2
+
+User-agent: Applebot
+Allow: /
+Crawl-delay: 2
+
+User-agent: Amazonbot
+Allow: /
+Crawl-delay: 2
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Crawl-delay: 2
+
+User-agent: Bytespider
+Allow: /
+Crawl-delay: 3
+
+User-agent: cohere-ai
+Allow: /
+Crawl-delay: 2
+
+User-agent: Google-Extended
+Allow: /
+Crawl-delay: 1
+
+# ── BLOCK SCRAPERS & SPAM BOTS ────────────────────────────────────────────────
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+User-agent: DataForSeoBot
+Disallow: /
+
+# ── GLOBAL RULES ──────────────────────────────────────────────────────────────
+User-agent: *
+Allow: /
+Disallow: /AppointmentDashboard
+Disallow: /local-seo-dashboard
+Disallow: /directory-submission
+Disallow: /google-business-setup
+Disallow: /LanguageTest
+Disallow: /ai-pain-diagnosis-test
+Crawl-delay: 2
+
+# ── SITEMAPS ──────────────────────────────────────────────────────────────────
+Sitemap: https://www.optmhealthcare.com/sitemap.xml
