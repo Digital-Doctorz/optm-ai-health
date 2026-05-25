@@ -43,7 +43,7 @@ export default function PatientStoriesPage() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Patient Stories — Real People, Real Results | OPTM Healthcare"
-        description="Watch real patient video testimonials from OPTM Healthcare. 50,000+ patients who avoided surgery, reversed osteoarthritis, and found lasting pain relief. Delhi, Kolkata, Panchkula, Mohali."
+        description="Watch real patient video testimonials from OPTM Healthcare. 50,000+ patients who avoided surgery, reversed osteoarthritis, and found lasting pain relief. Delhi, Kolkata, and Panchkula."
         keywords="OPTM patient stories, knee replacement avoided, back pain recovery, patient testimonials India, non-surgical recovery stories"
         schemaData={schema}
       />

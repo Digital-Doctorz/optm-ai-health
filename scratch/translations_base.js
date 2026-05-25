@@ -1,4 +1,4 @@
-export const translations = {
+﻿export const translations = {
   // ========== COMMON & GLOBAL UI ==========
   common: {
     loading: { en: "Loading...", hi: "लोड हो रहा है...", bn: "লোড হচ্ছে...", pa: "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ..." },
@@ -76,19 +76,6 @@ export const translations = {
     cancelled: { en: "Cancelled", hi: "रद्द", bn: "বাতিল", pa: "ਰੱਦ" },
     searchPlaceholder: { en: "Search by patient name or phone...", hi: "रोगी के नाम या फोन द्वारा खोजें...", bn: "রোগীর নাম বা ফোন দিয়ে খুঁজুন...", pa: "ਮਰੀਜ਼ ਦੇ ਨਾਮ ਜਾਂ ਫੋਨ ਦੁਆਰਾ ਖੋਜ ਕਰੋ..." }
   },
-
-  // ========== SYMPTOM CHECKER ==========
-  symptomChecker: {
-    title: { en: "AI Symptom Checker", hi: "AI लक्षण परीक्षक", bn: "AI লক্ষণ পরীক্ষক", pa: "AI ਲੱਛਣ ਚੈਕਰ" },
-    subtitle: { en: "Describe your symptoms, and our AI will suggest potential conditions.", hi: "अपने लक्षणों का वर्णन करें, और हमारा AI संभावित स्थितियों का सुझाव देगा।", bn: "আপনার লক্ষণের বর্ণনা দিন এবং আমাদের AI সম্ভাব্য পরিস্থিতি নির্দেশ করবে।", pa: "ਆਪਣੇ ਲੱਛਣਾਂ ਦਾ ਵਰਣਨ ਕਰੋ, ਅਤੇ ਸਾਡਾ AI ਸੰਭਾਵੀ ਸਥਿਤੀਆਂ ਦਾ ਸੁਝਾਅ ਦੇਵੇਗਾ।" },
-    disclaimerTitle: { en: "Medical Disclaimer - Not a Diagnosis Tool", hi: "चिकित्सा अस्वीकरण - निदान उपकरण नहीं", bn: "চিকিৎসা দাবিত্যাগ - রোগ নির্ণয়ের সরঞ্জাম নয়", pa: "ਮੈਡੀਕਲ ਡਿਸਕਲੇਮਰ - ਕੋਈ ਨਿਦਾਨ ਸਾਧਨ ਨਹੀਂ" },
-    disclaimerText: { en: "This AI symptom checker provides general health information only and is NOT a substitute for professional medical diagnosis.", hi: "यह AI लक्षण परीक्षक केवल सामान्य स्वास्थ्य जानकारी प्रदान करता है और पेशेवर चिकित्सा निदान का विकल्प नहीं है।", bn: "এই AI লক্ষণ পরীক্ষক শুধুমাত্র সাধারণ স্বাস্থ্য তথ্য প্রদান করে এবং পেশাদার চিকিৎসা নির্ণয়ের বিকল্প নয়।", pa: "ਇਹ AI ਲੱਛਣ ਚੈਕਰ ਸਿਰਫ ਆਮ ਸਿਹਤ ਜਾਣਕਾਰੀ ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ ਅਤੇ ਪੇਸ਼ੇਵਰ ਡਾਕਟਰੀ ਨਿਦਾਨ ਦਾ ਬਦਲ ਨਹੀਂ ਹੈ।" },
-    inputLabel: { en: "Describe Your Symptoms", hi: "अपने लक्षणों का वर्णन करें", bn: "আপনার লক্ষণের বর্ণনা দিন", pa: "ਆਪਣੇ ਲੱਛਣਾਂ ਦਾ ਵਰਣਨ ਕਰੋ" },
-    inputPlaceholder: { en: "Example: I have been experiencing pain in my right knee for 3 months...", hi: "उदाहरण: मुझे 3 महीनों से दाहिने घुटने में दर्द हो रहा है...", bn: "উদাহরণ: আমি ৩ মাস ধরে আমার ডান হাঁটুতে ব্যথা অনুভব করছি...", pa: "ਉਦਾਹਰਨ: ਮੈਨੂੰ 3 ਮਹੀਨਿਆਂ ਤੋਂ ਮੇਰੇ ਸੱਜੇ ਗੋਡੇ ਵਿੱਚ ਦਰਦ ਹੋ ਰਿਹਾ ਹੈ..." },
-    analyzeButton: { en: "Analyze My Symptoms", hi: "मेरे लक्षणों का विश्लेषण करें", bn: "আমার লক্ষণের বিশ্লেষণ করুন", pa: "ਮੇਰੇ ਲੱਛਣਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰੋ" },
-    analyzing: { en: "Analyzing Symptoms...", hi: "लक्षणों का विश्लेषण किया जा रहा है...", bn: "লক্ষণ বিশ্লেষণ করা হচ্ছে...", pa: "ਲੱਛਣਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ..." }
-  },
-
   // ========== CLINICAL CONTENT (From translations_fixed.jsx) ==========
   conditions: {
     kneeOsteoarthritis: { en: "Knee Osteoarthritis", hi: "घुटने का ऑस्टियोआर्थराइटिस", bn: "হাঁটুর অস্টিওআর্থ্রাইটিস", pa: "ਗੋਡੇ ਦੀ ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ" },

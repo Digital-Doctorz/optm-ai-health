@@ -11,9 +11,7 @@ export default function AIPainDiagnosisTest() {
   const [showSuccess, setShowSuccess] = useState(false);
 
   useEffect(() => {
-    document.title = "AI-Based Pain Diagnosis Test in India | Non-Surgical Chronic Pain Solution | OPTM Healthcare";
-    
-    const metaDescription = document.querySelector('meta[name="description"]');
+    document.title = "AI-Based Pain Diagnosis Test in India | Non-Surgical Chronic Pain Solution | OPTM Healthcare";const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
       metaDescription.setAttribute("content", "Revolutionary AI-based pain diagnosis test in India. Identify the root cause of chronic pain with 97% accuracy using advanced biomarker analysis. Book ₹990 assessment.");
     }
@@ -22,7 +20,7 @@ export default function AIPainDiagnosisTest() {
     const articleSchema = {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "STOP Suffering: Get the AI Pain Diagnosis Test That Reveals Your Pain's Hidden Code in Delhi, Kolkata, & Mohali!",
+      "headline": "STOP Suffering: Get the AI Pain Diagnosis Test That Reveals Your Pain's Hidden Code in Delhi, Kolkata, & Panchkula!",
       "author": {
         "@type": "Person",
         "name": "Dr. Apurba Ganguly"
@@ -64,7 +62,7 @@ export default function AIPainDiagnosisTest() {
           "name": "Where can I get an AI biomarker test for back pain?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can get the test at our advanced clinics in Delhi, Kolkata, and Mohali. The first step is to schedule an initial consultation to see if the test is right for you."
+            "text": "You can get the test at our advanced clinics in Delhi, Kolkata, and Panchkula. The first step is to schedule an initial consultation to see if the test is right for you."
           }
         },
         {
@@ -141,11 +139,11 @@ export default function AIPainDiagnosisTest() {
     },
     {
       question: "Where can I get an AI biomarker test for back pain?",
-      answer: "You can get the test at our advanced clinics in Delhi, Kolkata, and Mohali. The first step is to schedule an initial consultation to see if the test is right for you."
+      answer: "You can get the test at our advanced clinics in Delhi, Kolkata, and Panchkula. The first step is to schedule an initial consultation to see if the test is right for you."
     },
     {
       question: "How do I schedule an appointment at OPTM Healthcare?",
-      answer: "You can book directly through our website, call our patient care line at +91-95559-55595, or fill out the contact form below. Our team will get you scheduled at the location most convenient for you: Delhi, Kolkata, or Mohali."
+      answer: "You can book directly through our website, call our patient care line at +91-95559-55595, or fill out the contact form below. Our team will get you scheduled at the location most convenient for you: Delhi, Kolkata, or Panchkula."
     },
     {
       question: "What is AI biomarker testing for pain?",
@@ -188,7 +186,7 @@ export default function AIPainDiagnosisTest() {
             </h1>
             
             <p className="text-lg md:text-xl lg:text-2xl text-blue-100 max-w-4xl mx-auto mb-10 leading-relaxed">
-              Finally, an objective, data-driven test that pinpoints the true source of your chronic pain. Available in <span className="font-bold text-white">Delhi, Kolkata, & Mohali</span>.
+              Finally, an objective, data-driven test that pinpoints the true source of your chronic pain. Available in <span className="font-bold text-white">Delhi, Kolkata, & Panchkula</span>.
             </p>
 
             {/* Video Explainer */}
@@ -259,7 +257,7 @@ export default function AIPainDiagnosisTest() {
                 That's not science fiction. That's what we do.
               </p>
               <p className="text-lg text-slate-700">
-                We use a revolutionary <strong>AI pain diagnosis test</strong> at our precision pain clinics in Delhi, Kolkata, and Mohali to find the source of your pain at a molecular level. It's time to stop treating symptoms and start fixing the real problem.
+                We use a revolutionary <strong>AI pain diagnosis test</strong> at our precision pain clinics in Delhi, Kolkata, and Panchkula to find the source of your pain at a molecular level. It's time to stop treating symptoms and start fixing the real problem.
               </p>
             </div>
           </motion.div>
@@ -637,7 +635,7 @@ export default function AIPainDiagnosisTest() {
                 This is your moment to break the cycle.
               </p>
               <p className="text-xl">
-                Schedule your <strong>OPTM pain consultation</strong> today at our clinics in <strong>Delhi, Kolkata, or Mohali</strong>. This isn't just another talk. It's the first step toward getting a real, data-driven answer.
+                Schedule your <strong>OPTM pain consultation</strong> today at our clinics in <strong>Delhi, Kolkata, or Panchkula</strong>. This isn't just another talk. It's the first step toward getting a real, data-driven answer.
               </p>
             </div>
 
@@ -903,7 +901,7 @@ export default function AIPainDiagnosisTest() {
               Ready to Stop Guessing?
             </h2>
             <p className="text-xl text-green-100 mb-10 max-w-3xl mx-auto">
-              Book Your No-Obligation Consultation in Delhi, Kolkata, or Mohali Now and Get Your Personalized Pain Blueprint.
+              Book Your No-Obligation Consultation in Delhi, Kolkata, or Panchkula Now and Get Your Personalized Pain Blueprint.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-6 justify-center mb-10">
@@ -957,9 +955,9 @@ export default function AIPainDiagnosisTest() {
                   phone: "+91-33-4008-5555"
                 },
                 {
-                  city: "Mohali",
-                  address: "JQFC+WHC BLOCK-H, Gmada Aerocity",
-                  phone: "+91-172-505-5555"
+                  city: "Panchkula",
+                  address: "1003, Sector 11, Panchkula",
+                  phone: "+91-99886-23407"
                 }
               ].map((location, index) => (
                 <div key={index} className="bg-white/10 backdrop-blur-sm rounded-xl p-6">

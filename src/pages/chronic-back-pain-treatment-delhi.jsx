@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
-import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle, Bone
+import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle
 } from 'lucide-react';
 
 export default function ChronicBackPainTreatmentDelhi() {

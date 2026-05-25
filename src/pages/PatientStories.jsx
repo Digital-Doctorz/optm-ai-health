@@ -13,9 +13,7 @@ export default function PatientStories() {
   const [activeFilter, setActiveFilter] = useState('all');
 
   useEffect(() => {
-    document.title = t('patientStories.metaTitle') || "Patient Success Stories - OPTM Healthcare";
-    
-    const metaDescription = document.querySelector('meta[name="description"]');
+    document.title = t('patientStories.metaTitle') || "Patient Success Stories - OPTM Healthcare";const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
       metaDescription.setAttribute("content", t('patientStories.metaDescription') || "Real patient testimonials and success stories from OPTM Healthcare");
     }

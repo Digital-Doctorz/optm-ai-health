@@ -45,7 +45,7 @@ const TreatmentIndex = () => {
         { name: "PCOS Natural Treatment", href: "/pcos-natural-treatment-delhi" },
         { name: "Urinary Incontinence", href: "/urinary-incontinence-clinic-delhi" },
         { name: "Fibrosis Therapy", href: "/FibrosisTherapy" },
-        { name: "Pelvic Floor Clinic", href: "/pelvic-floor-clinic-mohali" }
+        { name: "Pelvic Floor Rehabilitation", href: "/urinary-incontinence-clinic-delhi" }
       ]
     }
   ];

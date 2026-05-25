@@ -90,6 +90,10 @@ export default function ChronicBackPainTreatmentKolkata() {
 
   useEffect(() => {
     document.title = "Chronic Back Pain Treatment Kolkata — Non-Surgical | OPTM Healthcare";
+    const metaDescription = document.querySelector('meta[name="description"]');
+    if (metaDescription) {
+      metaDescription.setAttribute("content", "Chronic Back Pain Treatment Kolkata — Non-Surgical | OPTM Healthcare");
+    }
     const meta = document.createElement('meta');
     meta.name = 'description';
     meta.content = 'OPTM Healthcare Kolkata offers non-surgical chronic back pain treatment using AI muscle age diagnostics and advanced phytotherapy. 97% success rate. Call +91-33-4008-5555.';

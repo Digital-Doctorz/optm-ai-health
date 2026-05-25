@@ -214,7 +214,7 @@ export default function ChronicBackPainPanchkula() {
     {
       name: "Jagtar Kaur",
       age: 51,
-      location: "Mohali",
+      location: "Panchkula",
       duration: "Post-pregnancy back pain",
       text: "10 years of back pain after pregnancy. Every doctor said it's normal. OPTM found severe core muscle weakness and inflammation. Their treatment rebuilt my core strength naturally. Back to my active lifestyle!",
       result: "Complete core rehabilitation",

@@ -167,7 +167,7 @@ export default function LocalBusinessSchema() {
         "areaServed": [
           { "@type": "City", "name": "Panchkula" },
           { "@type": "City", "name": "Chandigarh" },
-          { "@type": "City", "name": "Mohali" },
+          { "@type": "City", "name": "Panchkula" },
           { "@type": "City", "name": "Zirakpur" },
           { "@type": "City", "name": "Ambala" }
         ],

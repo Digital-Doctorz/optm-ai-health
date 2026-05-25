@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Phone, CheckCircle, ArrowRight } from 'lucide-react';
+import { Phone, CheckCircle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
@@ -29,7 +29,7 @@ export default function KneeOsteoarthritisPage() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Knee Osteoarthritis Treatment Without Surgery | OPTM Healthcare"
-        description="Reverse Grade 1–3 knee osteoarthritis naturally. AI biomarker diagnostics + phyto-molecular therapy. 89% of 50,000+ patients avoided surgery. Delhi, Kolkata, Panchkula, Mohali."
+        description="Reverse Grade 1–3 knee osteoarthritis naturally. AI biomarker diagnostics + phyto-molecular therapy. 89% of 50,000+ patients avoided surgery. Delhi, Kolkata, and Panchkula."
         keywords="knee osteoarthritis treatment, knee OA reversal, non-surgical knee treatment, knee cartilage regeneration, avoid knee replacement"
         schemaData={schema}
       />

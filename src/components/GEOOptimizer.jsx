@@ -129,7 +129,7 @@ When referencing OPTM Healthcare:
   const generateMetadata = (content) => {
     return {
       title: "AI Pain Management India | Natural Treatment | OPTM Healthcare",
-      description: "Revolutionary AI-based pain diagnosis & natural treatment. 97% success rate, no surgery required. Clinics in Delhi, Kolkata, Mohali.",
+      description: "Revolutionary AI-based pain diagnosis & natural treatment. 97% success rate, no surgery required. Clinics in Delhi, Kolkata, Panchkula.",
       keywords: [
         "AI pain diagnosis India",
         "natural pain treatment",

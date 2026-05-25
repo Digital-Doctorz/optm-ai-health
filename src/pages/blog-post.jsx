@@ -23,7 +23,6 @@ import {
   RelatedPosts,
   BottomCTA
 } from '@/components/blog/BlogLandingSections';
-import { generateBlogPostSchema, generateFAQSchema } from '@/components/blog/BlogPostSEO';
 import BlogArticleSchema from '@/components/blog/BlogArticleSchema';
 import { BlogPost } from '../entities/BlogPost';
 
@@ -113,7 +112,7 @@ export default function BlogPostPage() {
       <BlogHero
         title={post.title}
         highlight={post.highlight || "OPTM Protocol"}
-        cities={post.cities || "Delhi, Kolkata & Mohali"}
+        cities={post.cities || "Delhi, Kolkata & Panchkula"}
         subtitle={post.excerpt}
       />
 

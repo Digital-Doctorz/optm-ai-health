@@ -12,7 +12,7 @@ OPTM's AI system analyses over 14 specific protein biomarkers — including C-Re
 
 What makes this approach clinically significant is its predictive capability. The AI can estimate recovery timelines, flag patients at risk of rapid cartilage degeneration, and dynamically adjust the treatment protocol as new biomarker data comes in. This is not guesswork — it is evidence-based precision medicine applied to the most common source of human suffering: musculoskeletal pain.
 
-At our clinics in Delhi, Kolkata, and Mohali, this AI framework has helped over 1.2 lakh patients avoid surgery they were told was their only option. The future of orthopedics is not in the operating theatre — it is in the algorithm, the biomarker panel, and the personalised protocol.`,
+At our clinics in Delhi, Kolkata, and Panchkula, this AI framework has helped over 1.2 lakh patients avoid surgery they were told was their only option. The future of orthopedics is not in the operating theatre — it is in the algorithm, the biomarker panel, and the personalised protocol.`,
     tldr: [
       "AI analyses 14+ biomarkers to build a molecular diagnosis unique to each patient.",
       "Predictive algorithms estimate recovery timelines and adjust protocols in real time.",
@@ -22,7 +22,7 @@ At our clinics in Delhi, Kolkata, and Mohali, this AI framework has helped over 
     faqs: [
       { question: "What biomarkers does OPTM's AI system analyse?", answer: "Our AI panel includes CRP, IL-6, Aldolase-A, and over 11 additional joint-specific inflammatory enzymes. Together these markers reveal the metabolic state of the patient's musculoskeletal system with precision that imaging alone cannot provide." },
       { question: "How long does it take to get an AI-based diagnosis?", answer: "After the initial sample collection, results and a personalised protocol are ready within 72 hours. This rapid turnaround means treatment begins almost immediately, preventing further tissue damage." },
-      { question: "Is AI diagnosis available at all OPTM clinics?", answer: "Yes. AI-assisted diagnostics are available at all three OPTM clinic locations — Delhi, Kolkata (Head Office), and Mohali/Panchkula." },
+      { question: "Is AI diagnosis available at all OPTM clinics?", answer: "Yes. AI-assisted diagnostics are available at all three OPTM clinic locations — Delhi, Kolkata (Head Office), and Panchkula." },
       { question: "Can AI replace a doctor's clinical judgement?", answer: "No — our AI is a decision-support tool, not a replacement for clinical expertise. It enhances the doctor's ability to diagnose accurately and personalise treatment. Every protocol is reviewed and approved by our senior consultants." }
     ]
   },
@@ -597,9 +597,9 @@ The clinical implications for ${title} are significant. By identifying the preci
 
 In our clinical series, patients receiving AI-guided protocols for conditions within the scope of ${title} consistently achieve better outcomes faster than those on standard care pathways — not because of more aggressive treatment, but because of more precisely targeted treatment. The difference is molecular specificity.
 
-Clinics in Delhi, Kolkata, and Mohali are equipped with full AI diagnostic capability. An initial assessment takes 72 hours from sample collection to personalised protocol — after which treatment begins immediately.`,
+Clinics in Delhi, Kolkata, and Panchkula are equipped with full AI diagnostic capability. An initial assessment takes 72 hours from sample collection to personalised protocol — after which treatment begins immediately.`,
 
-    'Patient Stories': `Every patient who walks into an OPTM clinic carries a story that the numbers in their medical file cannot fully capture. The story of ${title} is one that resonates with thousands of patients across our clinics in Delhi, Kolkata, and Mohali — patients who were told that surgery was inevitable, that their condition was irreversible, or that they simply had to learn to live with the pain.
+    'Patient Stories': `Every patient who walks into an OPTM clinic carries a story that the numbers in their medical file cannot fully capture. The story of ${title} is one that resonates with thousands of patients across our clinics in Delhi, Kolkata, and Panchkula — patients who were told that surgery was inevitable, that their condition was irreversible, or that they simply had to learn to live with the pain.
 
 The clinical reality that our 35+ years of practice has repeatedly demonstrated is different. When the biochemical environment of a condition is properly assessed and systematically corrected — through standardised phytomedicine, biomarker-guided nutritional support, and targeted movement rehabilitation — the body's own healing capacity consistently exceeds what imaging-based diagnosis suggests is possible.
 
@@ -625,7 +625,7 @@ The treatment protocol that follows is built on three pillars. First, pharmaceut
 
 Each of these pillars is monitored and adjusted at 14-day intervals through repeat biomarker assessment. The protocol is not a fixed 42-day programme applied uniformly — it is a dynamically adjusted precision protocol that responds to each patient's individual trajectory. This adaptive approach is what consistently produces outcomes that surprise patients and referring doctors alike.
 
-For ${title}, specifically, the typical biomarker targets and expected treatment timeline are discussed in detail during your initial assessment. Contact any OPTM clinic — Delhi, Kolkata, or Mohali — to schedule your comprehensive evaluation.`,
+For ${title}, specifically, the typical biomarker targets and expected treatment timeline are discussed in detail during your initial assessment. Contact any OPTM clinic — Delhi, Kolkata, or Panchkula — to schedule your comprehensive evaluation.`,
 
     'Clinical Insights': `The clinical management of ${title} presents challenges that traditional medical education does not always prepare practitioners — or patients — to address. The gap between what standard care offers and what is biochemically achievable has driven OPTM Healthcare's development of a precision approach that consistently produces results where conventional management has plateaued.
 
@@ -666,7 +666,7 @@ function generateFAQs(post) {
     },
     {
       question: "Which cities have OPTM clinics?",
-      answer: "OPTM Healthcare has clinics in Delhi, Kolkata (Head Office), and Mohali/Panchkula. Each clinic is fully equipped with AI-assisted diagnostic tools and staffed by specialists trained in the OPTM protocol."
+      answer: "OPTM Healthcare has clinics in Delhi, Kolkata (Head Office), and Panchkula. Each clinic is fully equipped with AI-assisted diagnostic tools and staffed by specialists trained in the OPTM protocol."
     },
     {
       question: "Can I continue my current medications during OPTM treatment?",

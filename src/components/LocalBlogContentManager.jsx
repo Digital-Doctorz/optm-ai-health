@@ -42,13 +42,13 @@ export default function LocalBlogContentManager() {
       },
       {
         id: 3,
-        title: "Natural Pain Relief in Punjab: Phytotherapy Success Stories from Mohali",
-        location: "Mohali",
+        title: "Natural Pain Relief in Punjab: Phytotherapy Success Stories from Panchkula",
+        location: "Panchkula",
         category: "Treatment Stories", 
         publishDate: "2024-01-10",
         views: 1200,
-        keywords: ["natural pain relief punjab", "phytotherapy mohali", "drug-free treatment punjab"],
-        excerpt: "Real patient success stories from our Aerocity clinic showcasing the effectiveness of natural, drug-free pain management.",
+        keywords: ["natural pain relief punjab", "phytotherapy panchkula", "drug-free treatment punjab"],
+        excerpt: "Real patient success stories from our Panchkula clinic showcasing the effectiveness of natural, drug-free pain management.",
         status: "Published",
         localSEO: "Medium"
       }
@@ -83,7 +83,7 @@ export default function LocalBlogContentManager() {
       {
         id: 6,
         title: "AI vs Traditional Pain Diagnosis: A Comparison for Punjab Patients",
-        location: "Mohali",
+        location: "Panchkula",
         category: "Technology Comparison",
         plannedDate: "2024-01-25",
         keywords: ["AI pain diagnosis punjab", "modern vs traditional treatment", "medical technology punjab"],
@@ -123,10 +123,10 @@ export default function LocalBlogContentManager() {
       ]
     },
     {
-      location: "Mohali",
+      location: "Panchkula",
       ideas: [
         "Farm Workers and Back Pain: Punjab-Specific Solutions",
-        "Postural Problems in IT Professionals: Mohali Focus", 
+        "Postural Problems in IT Professionals: Panchkula Focus", 
         "Traditional Ayurveda vs Modern Pain Management",
         "Sports Medicine for Punjab Athletes",
         "Women's Health: Pain Management During Pregnancy"
@@ -169,7 +169,7 @@ export default function LocalBlogContentManager() {
           <option value="all">All Locations</option>
           <option value="Delhi">Delhi</option>
           <option value="Kolkata">Kolkata</option>
-          <option value="Mohali">Mohali</option>
+          <option value="Panchkula">Panchkula</option>
         </select>
         
         <select

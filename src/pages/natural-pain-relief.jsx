@@ -6,26 +6,24 @@ import { Link } from 'react-router-dom';
 export default function NaturalPainReliefPage() {
   React.useEffect(() => {
     // SEO: Set document title and meta description
-    document.title = "Natural Pain Relief Solutions in India | OPTM Healthcare | No Side Effects";
-    
-    const metaDescription = document.querySelector('meta[name="description"]');
+    document.title = "Natural Pain Relief Solutions in India | OPTM Healthcare | No Side Effects";const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Discover 100% natural pain relief solutions at OPTM Healthcare. Plant-based therapies, zero side effects, 92% success rate. Available in Delhi, Kolkata & Mohali.");
+      metaDescription.setAttribute("content", "Discover 100% natural pain relief solutions at OPTM Healthcare. Plant-based therapies, zero side effects, 92% success rate. Available in Delhi, Kolkata & Panchkula.");
     } else {
       const meta = document.createElement('meta');
       meta.name = "description";
-      meta.content = "Discover 100% natural pain relief solutions at OPTM Healthcare. Plant-based therapies, zero side effects, 92% success rate. Available in Delhi, Kolkata & Mohali.";
+      meta.content = "Discover 100% natural pain relief solutions at OPTM Healthcare. Plant-based therapies, zero side effects, 92% success rate. Available in Delhi, Kolkata & Panchkula.";
       document.getElementsByTagName('head')[0].appendChild(meta);
     }
 
     // Add keywords meta tag
     const metaKeywords = document.querySelector('meta[name="keywords"]');
     if (metaKeywords) {
-      metaKeywords.setAttribute("content", "natural pain relief, herbal pain treatment, plant based medicine, natural chronic pain relief, ayurvedic pain management, holistic pain treatment india, natural pain remedies, herbal medicine delhi kolkata mohali");
+      metaKeywords.setAttribute("content", "natural pain relief, herbal pain treatment, plant based medicine, natural chronic pain relief, ayurvedic pain management, holistic pain treatment india, natural pain remedies, herbal medicine delhi kolkata panchkula");
     } else {
       const meta = document.createElement('meta');
       meta.name = "keywords";
-      meta.content = "natural pain relief, herbal pain treatment, plant based medicine, natural chronic pain relief, ayurvedic pain management, holistic pain treatment india, natural pain remedies, herbal medicine delhi kolkata mohali";
+      meta.content = "natural pain relief, herbal pain treatment, plant based medicine, natural chronic pain relief, ayurvedic pain management, holistic pain treatment india, natural pain remedies, herbal medicine delhi kolkata panchkula";
       document.getElementsByTagName('head')[0].appendChild(meta);
     }
   }, []);
@@ -83,7 +81,7 @@ export default function NaturalPainReliefPage() {
     },
     {
       name: "Vikram Singh",
-      age: "38, Mohali", 
+      age: "38, Panchkula", 
       condition: "Migraine",
       result: "95% reduction in migraine frequency with herbal treatment",
       duration: "Migraine-free for 18 months"
@@ -365,7 +363,7 @@ export default function NaturalPainReliefPage() {
               </div>
               <div className="flex items-center">
                 <MapPin className="w-4 h-4 mr-1" />
-                <Link to="/pain-management-mohali" className="hover:text-white">Mohali Clinic</Link>
+                <Link to="/pain-management-panchkula" className="hover:text-white">Panchkula Clinic</Link>
               </div>
             </div>
           </motion.div>

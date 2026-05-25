@@ -10,7 +10,6 @@ Disallow: /AppointmentDashboard
 Disallow: /BioMusculoIndex
 Disallow: /LanguageTest
 Disallow: /LlmsTxt
-Disallow: /SymptomChecker
 Disallow: /local-seo-dashboard
 Disallow: /directory-submission
 Disallow: /google-business-setup

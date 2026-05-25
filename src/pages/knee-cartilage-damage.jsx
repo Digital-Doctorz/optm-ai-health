@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Phone, CheckCircle } from 'lucide-react';
+import { Phone } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
@@ -28,7 +28,7 @@ export default function KneeCartilageDamagePage() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Knee Cartilage Damage Treatment Without Surgery | OPTM Healthcare"
-        description="Regenerate knee cartilage naturally. Grade 1–3 cartilage damage treated with AI biomarker diagnostics and phyto-molecular collagen repair therapy. Delhi, Kolkata, Panchkula, Mohali."
+        description="Regenerate knee cartilage naturally. Grade 1–3 cartilage damage treated with AI biomarker diagnostics and phyto-molecular collagen repair therapy. Delhi, Kolkata, and Panchkula."
         keywords="knee cartilage damage treatment, cartilage regeneration, chondromalacia treatment, knee cartilage repair without surgery, knee cartilage natural treatment"
         schemaData={schema}
       />

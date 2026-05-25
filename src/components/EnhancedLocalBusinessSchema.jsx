@@ -205,7 +205,7 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
         "areaServed": [
           { "@type": "City", "name": "Panchkula" },
           { "@type": "City", "name": "Chandigarh" },
-          { "@type": "City", "name": "Mohali" },
+          { "@type": "City", "name": "Panchkula" },
           { "@type": "City", "name": "Zirakpur" }
         ],
         "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Panchkula+Sector+11",

@@ -165,7 +165,7 @@ export default function PainManagementPanchkula() {
     {
       name: "Harpreet Kaur",
       age: 52,
-      location: "Mohali",
+      location: "Panchkula",
       condition: "Frozen Shoulder",
       text: "My frozen shoulder was so severe I couldn't even comb my hair. Doctors said it would take 2-3 years to heal naturally or I could get surgery. OPTM's treatment restored my full range of motion in just 10 weeks! Truly revolutionary approach.",
       rating: 5,

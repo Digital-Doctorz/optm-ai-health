@@ -100,11 +100,11 @@ export default function GoogleBusinessProfileOptimizer() {
         needResponse: 6
       }
     },
-    mohali: {
-      name: "OPTM Healthcare Mohali",
-      address: "JQFC+WHC BLOCK-H, 7614, Gamada, Gmada Aerocity, Mohali - 140306",
-      phone: "+91-172-505-5555", 
-      website: "https://www.optmhealthcare.com/pain-management-mohali",
+    panchkula: {
+      name: "OPTM Healthcare Panchkula",
+      address: "1003, Sector 11, Panchkula - 134109",
+      phone: "+91-99886-23407", 
+      website: "https://www.optmhealthcare.com/pain-management-panchkula",
       category: "Pain Management Clinic",
       hours: {
         monday: "9:30 AM - 6:30 PM",
@@ -124,11 +124,11 @@ export default function GoogleBusinessProfileOptimizer() {
         "Movement RX Therapy"
       ],
       keywords: [
-        "pain management clinic mohali",
+        "pain management clinic panchkula",
         "chronic pain treatment punjab",
-        "AI pain diagnosis mohali",
-        "natural pain relief mohali", 
-        "biomarker testing mohali"
+        "AI pain diagnosis panchkula",
+        "natural pain relief panchkula", 
+        "biomarker testing panchkula"
       ],
       photos: {
         needed: 25,
@@ -207,7 +207,7 @@ export default function GoogleBusinessProfileOptimizer() {
                 : 'text-gray-600 hover:text-gray-900'
             }`}
           >
-            {location.name.split(' ')[2]} {/* Gets Delhi/Kolkata/Mohali */}
+            {location.name.split(' ')[2]} {/* Gets Delhi/Kolkata/Panchkula */}
           </button>
         ))}
       </div>

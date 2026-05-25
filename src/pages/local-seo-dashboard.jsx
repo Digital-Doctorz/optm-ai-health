@@ -67,7 +67,7 @@ export default function LocalSEODashboardPage() {
       title: "Update NAP consistency",
       priority: "Medium",
       status: "completed",
-      location: "Mohali",
+      location: "Panchkula",
       description: "Ensure consistent business information across all directories"
     }
   ];
@@ -75,7 +75,7 @@ export default function LocalSEODashboardPage() {
   const keywordRankings = [
     { keyword: "pain management clinic delhi", position: 3, change: "+2", volume: 1200 },
     { keyword: "chronic pain treatment kolkata", position: 5, change: "+1", volume: 800 },
-    { keyword: "ai pain diagnosis mohali", position: 2, change: "0", volume: 600 },
+    { keyword: "ai pain diagnosis panchkula", position: 2, change: "0", volume: 600 },
     { keyword: "natural pain relief delhi", position: 7, change: "-1", volume: 900 },
     { keyword: "biomarker testing kolkata", position: 4, change: "+3", volume: 450 }
   ];
@@ -99,7 +99,7 @@ export default function LocalSEODashboardPage() {
     },
     {
       name: "Punjab Pain Institute",
-      location: "Mohali",
+      location: "Panchkula",
       ranking: 3,
       reviews: 156,
       rating: 4.1,

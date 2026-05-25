@@ -62,7 +62,6 @@ Deno.serve(async (req) => {
             { url: '/ai-pain-diagnosis-test', priority: '0.9', changefreq: 'weekly' },
             { url: '/ai-powered-pain-management', priority: '0.8', changefreq: 'monthly' },
             { url: '/plant-based-muscle-healing-study', priority: '0.7', changefreq: 'monthly' },
-            { url: '/SymptomChecker', priority: '0.8', changefreq: 'monthly' },
 
             // ── SLIPPED DISC BY CITY ──────────────────────────────────────────
             { url: '/best-slipped-disc-treatment-delhi', priority: '0.9', changefreq: 'monthly' },

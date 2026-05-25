@@ -28,6 +28,10 @@ export default function OurProcessPage() {
 
   useEffect(() => {
     document.title = "Our Treatment Process — 4-Step Non-Surgical Pain Relief | OPTM Healthcare";
+    const metaDescription = document.querySelector('meta[name="description"]');
+    if (metaDescription) {
+      metaDescription.setAttribute("content", "Our Treatment Process — 4-Step Non-Surgical Pain Relief | OPTM Healthcare");
+    }
     const meta = document.createElement('meta');
     meta.name = 'description';
     meta.content = "OPTM Healthcare's 4-step non-surgical pain relief process: AI diagnosis → personalized protocol → phyto-molecular therapy → ongoing optimization. 97% success rate.";

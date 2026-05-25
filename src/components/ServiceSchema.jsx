@@ -11,7 +11,7 @@ import { useEffect } from 'react';
  *     url="/KneeOsteoarthritis"
  *     serviceType="MedicalTherapy"
  *     conditions={["Knee Osteoarthritis", "Knee Pain", "Cartilage Damage"]}
- *     locations={["delhi","kolkata","panchkula","mohali"]}
+ *     locations={["delhi","kolkata","panchkula"]}
  *   />
  */
 
@@ -22,7 +22,6 @@ const LOCATION_META = {
   delhi:     { name: "New Delhi",   city: "New Delhi",  region: "Delhi",       phone: "+91-11-4059-5555" },
   kolkata:   { name: "Kolkata",     city: "Kolkata",    region: "West Bengal", phone: "+91-33-4008-5555" },
   panchkula: { name: "Panchkula",   city: "Panchkula",  region: "Haryana",     phone: "+91-99886-23407"  },
-  mohali:    { name: "Mohali",      city: "Mohali",     region: "Punjab",      phone: "+91-9555-9555-95" },
 };
 
 export default function ServiceSchema({
@@ -31,7 +30,7 @@ export default function ServiceSchema({
   url,
   serviceType = "MedicalTherapy",
   conditions = [],
-  locations = ["delhi", "kolkata", "panchkula", "mohali"],
+  locations = ["delhi", "kolkata", "panchkula"],
   successRate = null,
   priceRange = "₹990 onwards",
 }) {

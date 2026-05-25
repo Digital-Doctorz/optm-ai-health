@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Phone, CheckCircle, ArrowRight, Leaf, FlaskConical, Activity } from 'lucide-react';
+import { Phone, CheckCircle, Leaf } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
@@ -16,7 +16,7 @@ const schema = {
   "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
   "mainEntity": [
     { "@type": "Question", "name": "Can knee cartilage grow back naturally?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Partial cartilage defects — Grade 1–3 — can regenerate when the right biological conditions are restored. OPTM's phyto-molecular protocol reduces inflammation, restores synovial fluid, and activates chondrocyte matrix synthesis. MRI-visible improvement is typically seen at 12–16 weeks." } },
-    { "@type": "Question", "name": "How can I repair knee cartilage without surgery?", "acceptedAnswer": { "@type": "Answer", "text": "The most clinically proven non-surgical approach uses pharmaceutical-grade plant compounds (AKBA boswellic acids, curcumin-phospholipid complexes) combined with biomarker-guided metabolic correction and muscle rehabilitation. OPTM Healthcare uses this protocol at clinics in Delhi, Kolkata, Panchkula, and Mohali." } },
+    { "@type": "Question", "name": "How can I repair knee cartilage without surgery?", "acceptedAnswer": { "@type": "Answer", "text": "The most clinically proven non-surgical approach uses pharmaceutical-grade plant compounds (AKBA boswellic acids, curcumin-phospholipid complexes) combined with biomarker-guided metabolic correction and muscle rehabilitation. OPTM Healthcare uses this protocol at clinics in Delhi, Kolkata, and Panchkula." } },
     { "@type": "Question", "name": "How long does it take to regenerate knee cartilage?", "acceptedAnswer": { "@type": "Answer", "text": "Pain relief begins in 2–4 weeks. Active cartilage regeneration occurs from Week 4–10. MRI-visible structural repair is typically seen by Week 12–16 at OPTM Healthcare." } },
   ]
 };
@@ -38,7 +38,7 @@ export default function CartilageRegenerationKnee() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="How to Regenerate Knee Cartilage Naturally | OPTM Healthcare"
-        description="Detailed guide to natural cartilage regeneration using phyto-molecular therapy. OPTM's AI-guided protocol repairs knee cartilage without PRP, stem cells, or surgery. Delhi, Kolkata, Panchkula, Mohali."
+        description="Detailed guide to natural cartilage regeneration using phyto-molecular therapy. OPTM's AI-guided protocol repairs knee cartilage without PRP, stem cells, or surgery. Delhi, Kolkata, and Panchkula."
         keywords="cartilage regeneration knee, knee cartilage repair naturally, regrow knee cartilage, knee repair without surgery, cartilage regeneration treatment India"
         schemaData={schema}
       />
@@ -203,8 +203,8 @@ export default function CartilageRegenerationKnee() {
           <div className="space-y-5 mb-8">
             {[
               { q: "Can knee cartilage be repaired without surgery?", a: "Yes, for Grade 1–3 cartilage damage. OPTM Healthcare's phyto-molecular protocol uses clinically tested plant compounds (AKBA boswellic acids, curcumin-phospholipid complexes) to reduce inflammation and activate cartilage cell repair. MRI-visible results at 12–16 weeks. Call +91-9555-9555-95." },
-              { q: "What is the fastest way to repair knee cartilage naturally?", a: "The fastest evidence-based approach is pharmaceutical-grade phyto-molecular therapy combined with biomarker-guided metabolic correction and targeted muscle rehabilitation. Pain relief begins in 2–3 weeks. Structural repair is MRI-visible by Week 12. OPTM offers this at clinics in Delhi, Kolkata, Panchkula, and Mohali." },
-              { q: "Where can I get knee cartilage treatment near me?", a: "OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), Panchkula (+91-99886-23407), and Mohali. Book a ₹990 assessment for full biomarker testing." },
+              { q: "What is the fastest way to repair knee cartilage naturally?", a: "The fastest evidence-based approach is pharmaceutical-grade phyto-molecular therapy combined with biomarker-guided metabolic correction and targeted muscle rehabilitation. Pain relief begins in 2–3 weeks. Structural repair is MRI-visible by Week 12. OPTM offers this at clinics in Delhi, Kolkata, and Panchkula." },
+              { q: "Where can I get knee cartilage treatment near me?", a: "OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹990 assessment for full biomarker testing." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-emerald-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-emerald-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -217,8 +217,7 @@ export default function CartilageRegenerationKnee() {
               { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
               { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
               { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
-              { city: "Mohali", href: "/pain-management-mohali", phone: "+91-9555-9555-95" },
-            ].map(({ city, href, phone }) => (
+                          ].map(({ city, href, phone }) => (
               <Link key={city} to={href} className="bg-white rounded-xl border border-emerald-200 p-4 hover:border-emerald-400 hover:shadow-md transition-all">
                 <div className="font-bold text-emerald-700 mb-1">{city}</div>
                 <div className="text-xs text-gray-500">{phone}</div>

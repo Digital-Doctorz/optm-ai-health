@@ -40,10 +40,10 @@ export default function ReviewManagementSystem() {
       {
         id: 3,
         patient: "Jaspreet Singh",
-        location: "Mohali",
+        location: "Panchkula",
         rating: 4,
         date: "2024-01-13", 
-        review: "Good experience at OPTM Mohali. The AI diagnosis was impressive and treatment is showing results. Would recommend to others with chronic pain issues.",
+        review: "Good experience at OPTM Panchkula. The AI diagnosis was impressive and treatment is showing results. Would recommend to others with chronic pain issues.",
         platform: "Google",
         needsResponse: true
       }
@@ -159,7 +159,7 @@ export default function ReviewManagementSystem() {
           <option value="all">All Locations</option>
           <option value="Delhi">Delhi</option>
           <option value="Kolkata">Kolkata</option>
-          <option value="Mohali">Mohali</option>
+          <option value="Panchkula">Panchkula</option>
         </select>
       </div>
 

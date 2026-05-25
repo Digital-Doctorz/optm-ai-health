@@ -20,6 +20,10 @@ export default function BlogPage() {
 
   useEffect(() => {
     document.title = "Medical Knowledge Hub | AI-Driven Non-Surgical Solutions | OPTM Healthcare";
+    const metaDescription = document.querySelector('meta[name="description"]');
+    if (metaDescription) {
+      metaDescription.setAttribute("content", "Medical Knowledge Hub | AI-Driven Non-Surgical Solutions | OPTM Healthcare");
+    }
     
     // Fetch posts
     const fetchPosts = async () => {
