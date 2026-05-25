@@ -128,7 +128,7 @@ export default function AIPoweredDiagnosisPage() {
     });
 
     return () => scripts.forEach(s => { if (s.parentNode) s.remove(); });
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  }, []);  
 
   return (
     <div className="bg-gradient-to-br from-gray-50 to-white">

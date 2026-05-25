@@ -21,7 +21,6 @@ export const keywordUrls = {
   // Location-based keywords
   "Pain Management Delhi": "/pain-management-delhi",
   "Pain Management Kolkata": "/pain-management-kolkata", 
-  "Pain Management Mohali": "/pain-management-mohali",
   
   // Condition-specific keywords - Delhi
   "Osteoarthritis Treatment Delhi": "/delhi-osteoarthritis-clinic",
@@ -38,13 +37,6 @@ export const keywordUrls = {
   "Back Pain Treatment Kolkata": "/chronic-back-pain-treatment-kolkata",
   
   // Condition-specific keywords - Mohali
-  "Osteoarthritis Treatment Mohali": "/mohali-osteoarthritis-clinic",
-  "Slipped Disc Treatment Mohali": "/best-slipped-disc-treatment-mohali",
-  "Sports Injury Treatment Mohali": "/best-sports-injury-treatment-mohali", 
-  "Knee Pain Treatment Mohali": "/knee-joint-degeneration-therapy-mohali",
-  "Migraine Treatment Mohali": "/migraine-specialist-mohali",
-  "Back Pain Treatment Mohali": "/chronic-back-pain-treatment-mohali",
-  "Psychosomatic Pain Therapy Mohali": "/psychosomatic-pain-therapist-mohali",
   
   // Blog and content keywords
   "Health Blog": "/blog",

@@ -12,9 +12,7 @@ export default function CervicalSpondylosisPage() {
   const { t, language } = useLanguage();
 
   useEffect(() => {
-    document.title = `${t('cervicalSpondylosis.name')} | OPTM Healthcare`;
-    
-    const metaDescription = document.querySelector('meta[name="description"]');
+    document.title = `${t('cervicalSpondylosis.name')} | OPTM Healthcare`;const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
       metaDescription.setAttribute("content", t('cervicalSpondylosis.metaTitle'));
     }

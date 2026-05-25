@@ -9,7 +9,7 @@ export default function PlantBasedMuscleHealingStudy() {
 
   useEffect(() => {
     document.title = "Clinical Study: Plant-Based Muscle Healing | OPTM Healthcare Research";
-    
+
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
       metaDescription.setAttribute("content", "Groundbreaking clinical study reveals how phyto-molecular therapy heals muscle degeneration naturally. 96% success rate, 40+ biomarkers normalized. OPTM Healthcare's evidence-based research.");
@@ -236,7 +236,7 @@ export default function PlantBasedMuscleHealingStudy() {
           
           <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-4">
             <p>
-              The clinical study was conducted across OPTM Healthcare's three centers in Delhi, Kolkata, and Mohali between 2020-2023, following rigorous scientific protocols:
+              The clinical study was conducted across OPTM Healthcare's three centers in Delhi, Kolkata, and Panchkula between 2020-2023, following rigorous scientific protocols:
             </p>
 
             <div className="bg-gray-50 rounded-lg p-6 my-6">

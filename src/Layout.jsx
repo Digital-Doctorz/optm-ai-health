@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect } from "react";
 import { Phone, Menu, ChevronDown, X } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { LanguageProvider, useLanguage } from './components/hooks/useLanguage';
@@ -58,6 +58,56 @@ const LayoutContent = ({ children, currentPageName }) => {
   };
 
   const { pathname } = useLocation();
+  const currentPath = pathname.toLowerCase();
+  
+  // Detect active city based on current URL path
+  let activeCity = "delhi"; // default to delhi
+  if (currentPath.includes("kolkata")) {
+    activeCity = "kolkata";
+  } else if (currentPath.includes("panchkula")) {
+    activeCity = "panchkula";
+  }
+
+  // Get active route dynamically to match active location context
+  const getActiveRoute = (basePath) => {
+    if (activeCity === "kolkata") {
+      if (basePath === "slipped-disc") return "/best-slipped-disc-treatment-kolkata";
+      if (basePath === "back-pain") return "/chronic-back-pain-treatment-kolkata";
+      if (basePath === "osteoarthritis") return "/kolkata-osteoarthritis-clinic";
+      if (basePath === "knee-joint") return "/knee-joint-degeneration-therapy-kolkata";
+      if (basePath === "frozen-shoulder") return "/frozen-shoulder-therapy-kolkata";
+      if (basePath === "rheumatoid") return "/rheumatoid-arthritis-relief-kolkata";
+      if (basePath === "fibrosis") return "/fibrosis-massage-kolkata";
+      if (basePath === "migraine") return "/migraine-specialist-kolkata";
+      if (basePath === "pcos") return "/pcos-natural-treatment-kolkata";
+      if (basePath === "incontinence") return "/urinary-incontinence-clinic-kolkata";
+      if (basePath === "varicose") return "/varicose-vein-relief-kolkata";
+    } else if (activeCity === "panchkula") {
+      if (basePath === "slipped-disc") return "/best-slipped-disc-treatment-panchkula";
+      if (basePath === "back-pain") return "/chronic-back-pain-treatment-panchkula";
+      if (basePath === "knee-joint") return "/knee-joint-degeneration-therapy-panchkula";
+      if (basePath === "frozen-shoulder") return "/frozen-shoulder-therapy-panchkula";
+      if (basePath === "rheumatoid") return "/rheumatoid-arthritis-relief-panchkula";
+      if (basePath === "sciatica") return "/sciatica-treatment-panchkula";
+    }
+    
+    // Default to Delhi
+    if (basePath === "slipped-disc") return "/best-slipped-disc-treatment-delhi";
+    if (basePath === "back-pain") return "/chronic-back-pain-treatment-delhi";
+    if (basePath === "osteoarthritis") return "/delhi-osteoarthritis-clinic";
+    if (basePath === "knee-joint") return "/knee-joint-degeneration-therapy-delhi";
+    if (basePath === "frozen-shoulder") return "/frozen-shoulder-therapy-delhi";
+    if (basePath === "rheumatoid") return "/rheumatoid-arthritis-relief-kolkata";
+    if (basePath === "fibrosis") return "/fibrosis-massage-delhi";
+    if (basePath === "migraine") return "/migraine-specialist-delhi";
+    if (basePath === "pcos") return "/pcos-natural-treatment-delhi";
+    if (basePath === "incontinence") return "/urinary-incontinence-clinic-delhi";
+    if (basePath === "varicose") return "/varicose-vein-relief-delhi";
+    if (basePath === "sciatica") return "/Sciatica";
+    
+    return "/";
+  };
+
   useEffect(() => {
     window.scrollTo(0, 0);
     setIsMenuOpen(false); // close mobile menu on navigation
@@ -396,13 +446,13 @@ const LayoutContent = ({ children, currentPageName }) => {
               </div>
             </div>
 
-            {/* Main link grid — 5 columns on desktop */}
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8 mb-10">
+            {/* Main link grid — 6 columns on desktop */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 mb-10 text-sm">
 
               {/* Col 1 — Company */}
               <div>
-                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-4">Company</h3>
-                <ul className="space-y-2 text-gray-400 text-sm">
+                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-6">Company</h3>
+                <ul className="space-y-2 text-gray-400 text-sm font-medium">
                   <li><Link to="/AboutUs" className="hover:text-white transition-colors">About Us</Link></li>
                   <li><Link to="/OurProcess" className="hover:text-white transition-colors">Our Process</Link></li>
                   <li><Link to="/Expertise" className="hover:text-white transition-colors">Our Expertise</Link></li>
@@ -415,82 +465,110 @@ const LayoutContent = ({ children, currentPageName }) => {
                 </ul>
               </div>
 
-              {/* Col 2 — Conditions */}
+              {/* Col 2 — Spine & Back Care */}
               <div>
-                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-4">{t('footer.conditionsTitle')}</h3>
-                <ul className="space-y-2 text-gray-400 text-sm">
-                  {conditions.map((c) => (
-                    <li key={c.href}><Link to={c.href} className="hover:text-white transition-colors">{c.name}</Link></li>
-                  ))}
-                  <li><Link to="/chronic-pain-treatment" className="hover:text-white transition-colors">Chronic Pain</Link></li>
-                  <li><Link to="/natural-pain-relief" className="hover:text-white transition-colors">Natural Pain Relief</Link></li>
-                  <li><Link to="/SpinePainTreatment" className="hover:text-white transition-colors">Spine Pain</Link></li>
-                  <li><Link to="/FibrosisTherapy" className="hover:text-white transition-colors">Fibrosis Therapy</Link></li>
+                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-6 flex items-center gap-1.5"><span className="w-1.5 h-1.5 rounded-full bg-green-500"></span>Spine & Back</h3>
+                <ul className="space-y-2 text-gray-400 text-sm font-medium">
+                  <li><Link to={getActiveRoute("slipped-disc")} className="hover:text-white transition-colors block">Slipped Disc Treatment</Link></li>
+                  <li><Link to={getActiveRoute("back-pain")} className="hover:text-white transition-colors block">Chronic Back Pain Care</Link></li>
+                  <li><Link to={getActiveRoute("sciatica")} className="hover:text-white transition-colors block">Sciatica Treatment</Link></li>
+                  <li><Link to="/DegenerativeDiscDisease" className="hover:text-white transition-colors block">Degenerative Disc</Link></li>
+                  <li><Link to="/CervicalSpondylosis" className="hover:text-white transition-colors block">Cervical Spondylosis</Link></li>
+                  <li><Link to="/SpinePainTreatment" className="hover:text-white transition-colors block">Spine Pain Treatment</Link></li>
                 </ul>
               </div>
 
-              {/* Col 3 — Knee Hub */}
+              {/* Col 3 — Joint & Muscle Care */}
               <div>
-                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-4">Knee Pain Hub</h3>
-                <ul className="space-y-2 text-gray-400 text-sm">
-                  <li><Link to="/knee-pain" className="hover:text-white transition-colors">Knee Pain Overview</Link></li>
-                  <li><Link to="/non-surgical-knee-guide" className="hover:text-white transition-colors">Non-Surgical Guide</Link></li>
-                  <li><Link to="/knee-osteoarthritis" className="hover:text-white transition-colors">Knee Osteoarthritis</Link></li>
-                  <li><Link to="/knee-oa-natural-treatment" className="hover:text-white transition-colors">OA Natural Treatment</Link></li>
-                  <li><Link to="/cartilage-regeneration-knee" className="hover:text-white transition-colors">Cartilage Regeneration</Link></li>
-                  <li><Link to="/avoid-knee-replacement" className="hover:text-white transition-colors">Avoid Knee Replacement</Link></li>
-                  <li><Link to="/knee-pain-treatment-delhi" className="hover:text-white transition-colors">Knee Pain Delhi</Link></li>
-                  <li><Link to="/phytotherapy-knee-pain" className="hover:text-white transition-colors">Phytotherapy for Knee</Link></li>
-                  <li><Link to="/knee-bursitis" className="hover:text-white transition-colors">Knee Bursitis</Link></li>
-                  <li><Link to="/knee-tendonitis" className="hover:text-white transition-colors">Knee Tendonitis</Link></li>
-                  <li><Link to="/knee-cartilage-damage" className="hover:text-white transition-colors">Cartilage Damage</Link></li>
-                  <li><Link to="/avoid-knee-surgery-protocol" className="hover:text-white transition-colors">Avoid Surgery Protocol</Link></li>
+                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-6 flex items-center gap-1.5"><span className="w-1.5 h-1.5 rounded-full bg-green-500"></span>Joint & Muscle</h3>
+                <ul className="space-y-2 text-gray-400 text-sm font-medium">
+                  <li><Link to={getActiveRoute("osteoarthritis")} className="hover:text-white transition-colors block">Osteoarthritis Clinic</Link></li>
+                  <li><Link to={getActiveRoute("knee-joint")} className="hover:text-white transition-colors block">Knee Joint Degeneration</Link></li>
+                  <li><Link to={getActiveRoute("frozen-shoulder")} className="hover:text-white transition-colors block">Frozen Shoulder Therapy</Link></li>
+                  <li><Link to={getActiveRoute("rheumatoid")} className="hover:text-white transition-colors block">Rheumatoid Arthritis</Link></li>
+                  <li><Link to="/clinic-for-ankle-heel-spur-kolkata" className="hover:text-white transition-colors block">Ankle & Heel Spur</Link></li>
                 </ul>
               </div>
 
-              {/* Col 4 — Our Science */}
+              {/* Col 4 — Specialized Care */}
               <div>
-                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-4">{t('footer.ourScienceTitle')}</h3>
-                <ul className="space-y-2 text-gray-400 text-sm">
-                  {sciencePages.map((p) => (
-                    <li key={p.href}><Link to={p.href} className="hover:text-white transition-colors">{p.name}</Link></li>
-                  ))}
-                  <li><Link to="/ai-powered-pain-management" className="hover:text-white transition-colors">AI Pain Management</Link></li>
-                  <li><Link to="/biomarker-diagnostics" className="hover:text-white transition-colors">Biomarker Diagnostics</Link></li>
-                  <li><Link to="/plant-based-muscle-healing-study" className="hover:text-white transition-colors">Plant-Based Healing Study</Link></li>
-                  <li><Link to="/regenerative-medicine" className="hover:text-white transition-colors">Regenerative Medicine</Link></li>
-                  <li><Link to="/non-surgical-pain-management" className="hover:text-white transition-colors">Non-Surgical Pain Mgmt</Link></li>
-                  <li><Link to="/non-surgical-treatments" className="hover:text-white transition-colors">Non-Surgical Treatments</Link></li>
-                  <li><Link to="/SymptomChecker" className="hover:text-white transition-colors">Symptom Checker</Link></li>
+                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-6 flex items-center gap-1.5"><span className="w-1.5 h-1.5 rounded-full bg-green-500"></span>Specialized Care</h3>
+                <ul className="space-y-2 text-gray-400 text-sm font-medium">
+                  <li><Link to={getActiveRoute("fibrosis")} className="hover:text-white transition-colors block">Fibrosis Massage</Link></li>
+                  <li><Link to={getActiveRoute("migraine")} className="hover:text-white transition-colors block">Migraine Specialist</Link></li>
+                  <li><Link to={getActiveRoute("pcos")} className="hover:text-white transition-colors block">PCOS Natural Treatment</Link></li>
+                  <li><Link to={getActiveRoute("incontinence")} className="hover:text-white transition-colors block">Urinary Incontinence</Link></li>
+                  <li><Link to={getActiveRoute("varicose")} className="hover:text-white transition-colors block">Varicose Vein Relief</Link></li>
+                  <li><Link to="/chronic-pain-treatment" className="hover:text-white transition-colors block">Chronic Pain Relief</Link></li>
+                  <li><Link to="/natural-pain-relief" className="hover:text-white transition-colors block">Natural Pain Relief</Link></li>
+                  <li><Link to="/FibrosisTherapy" className="hover:text-white transition-colors block">Fibrosis Therapy</Link></li>
                 </ul>
               </div>
 
-              {/* Col 5 — Clinics */}
+              {/* Col 5 — Knee Pain Hub */}
               <div>
-                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-4">{t('footer.clinicLocationsTitle')}</h3>
-                <ul className="space-y-3 text-gray-400 text-sm">
-                  <li>
-                    <Link to="/pain-management-delhi" className="font-semibold text-white hover:text-green-400 transition-colors block">{t('nav.delhiClinic')}</Link>
-                    <span className="text-xs">{t('footer.delhiAddressLine1')}</span>
-                    <a href="tel:+918981538811" className="block text-green-400 hover:text-green-300 text-xs mt-0.5">+91-8981-5388-11</a>
-                  </li>
-                  <li>
-                    <Link to="/pain-management-kolkata" className="font-semibold text-white hover:text-green-400 transition-colors block">{t('nav.kolkataClinic')}</Link>
-                    <span className="text-xs">{t('footer.kolkataAddressLine1')}</span>
-                    <a href="tel:+918276995388" className="block text-green-400 hover:text-green-300 text-xs mt-0.5">+91-8276-9953-88</a>
-                  </li>
-                  <li>
-                    <Link to="/pain-management-panchkula" className="font-semibold text-white hover:text-green-400 transition-colors block">{t('nav.panchkulaClinic')}</Link>
-                    <span className="text-xs">{t('footer.panchkulaAddressLine1')}</span>
-                    <a href="tel:+919988623407" className="block text-green-400 hover:text-green-300 text-xs mt-0.5">+91-99886-23407</a>
-                  </li>
-                  <li>
-                    <Link to="/pain-management-mohali" className="font-semibold text-white hover:text-green-400 transition-colors block">Mohali Clinic</Link>
-                    <span className="text-xs">Aerocity, Mohali</span>
-                  </li>
+                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-6">Knee Pain Hub</h3>
+                <ul className="space-y-2 text-gray-400 text-sm font-medium">
+                  <li><Link to="/knee-pain" className="hover:text-white transition-colors block">Knee Pain Overview</Link></li>
+                  <li><Link to="/non-surgical-knee-guide" className="hover:text-white transition-colors block">Non-Surgical Guide</Link></li>
+                  <li><Link to="/knee-osteoarthritis" className="hover:text-white transition-colors block">Knee Osteoarthritis</Link></li>
+                  <li><Link to="/knee-oa-natural-treatment" className="hover:text-white transition-colors block">OA Natural Treatment</Link></li>
+                  <li><Link to="/cartilage-regeneration-knee" className="hover:text-white transition-colors block">Cartilage Regeneration</Link></li>
+                  <li><Link to="/avoid-knee-replacement" className="hover:text-white transition-colors block">Avoid Knee Replacement</Link></li>
+                  <li><Link to="/knee-pain-treatment-delhi" className="hover:text-white transition-colors block">Knee Pain Delhi Clinic</Link></li>
+                  <li><Link to="/phytotherapy-knee-pain" className="hover:text-white transition-colors block">Phytotherapy for Knee</Link></li>
+                  <li><Link to="/knee-bursitis" className="hover:text-white transition-colors block">Knee Bursitis</Link></li>
+                  <li><Link to="/knee-tendonitis" className="hover:text-white transition-colors block">Knee Tendonitis</Link></li>
+                  <li><Link to="/knee-cartilage-damage" className="hover:text-white transition-colors block">Cartilage Damage</Link></li>
+                  <li><Link to="/knee-cartilage-repair" className="hover:text-white transition-colors block">Knee Cartilage Repair</Link></li>
+                  <li><Link to="/knee-oa-reversal" className="hover:text-white transition-colors block">Knee OA Reversal</Link></li>
                 </ul>
               </div>
 
+              {/* Col 6 — Our Science */}
+              <div>
+                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-6">Our Science</h3>
+                <ul className="space-y-2 text-gray-400 text-sm font-medium">
+                  <li><Link to="/BioMusculoIndex" className="hover:text-white transition-colors block">Bio-Musculo Index</Link></li>
+                  <li><Link to="/AIPoweredDiagnosis" className="hover:text-white transition-colors block">AI-Powered Diagnosis</Link></li>
+                  <li><Link to="/AdvancedPhytotherapy" className="hover:text-white transition-colors block">Advanced Phytotherapy</Link></li>
+                  <li><Link to="/ai-powered-pain-management" className="hover:text-white transition-colors block">AI Pain Management</Link></li>
+                  <li><Link to="/biomarker-diagnostics" className="hover:text-white transition-colors block">Biomarker Diagnostics</Link></li>
+                  <li><Link to="/ai-pain-diagnosis-test" className="hover:text-white transition-colors block">AI Pain Diagnosis Test</Link></li>
+                  <li><Link to="/plant-based-muscle-healing-study" className="hover:text-white transition-colors block">Plant-Based Study</Link></li>
+                  <li><Link to="/regenerative-medicine" className="hover:text-white transition-colors block">Regenerative Medicine</Link></li>
+                  <li><Link to="/non-surgical-pain-management" className="hover:text-white transition-colors block">Non-Surgical Pain Mgmt</Link></li>
+                  <li><Link to="/non-surgical-treatments" className="hover:text-white transition-colors block">Non-Surgical Treatments</Link></li>
+                </ul>
+              </div>
+
+            </div>
+
+            {/* Our Fully-Equipped Clinics Directory — Horizontally laid out for premium spacing */}
+            <div className="border-t border-gray-800/80 pt-10 pb-8 mt-10">
+              <div className="max-w-3xl mb-8">
+                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-2">Our Fully-Equipped Clinics</h3>
+                <p className="text-gray-400 text-xs leading-relaxed">
+                  Every single OPTM clinic is fully-equipped to deliver our complete medical protocol, including advanced AI diagnostics, biomarker testing, and natural phytotherapy pain-reversal protocols.
+                </p>
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div className="space-y-1">
+                  <Link to="/pain-management-delhi" className="font-bold text-white hover:text-green-400 transition-colors block text-sm">Delhi – South Extension</Link>
+                  <p className="text-gray-400 text-xs leading-relaxed">F-38, Block-F, South Extension-1, New Delhi</p>
+                  <a href="tel:+918981538811" className="inline-block text-green-400 hover:text-green-300 mt-1 text-xs font-semibold">+91-8981-5388-11</a>
+                </div>
+                <div className="space-y-1">
+                  <Link to="/pain-management-kolkata" className="font-bold text-white hover:text-green-400 transition-colors block text-sm">Kolkata – Gariahat</Link>
+                  <p className="text-gray-400 text-xs leading-relaxed">145, Rash Behari Avenue, Kolkata</p>
+                  <a href="tel:+918276995388" className="inline-block text-green-400 hover:text-green-300 mt-1 text-xs font-semibold">+91-8276-9953-88</a>
+                </div>
+                <div className="space-y-1">
+                  <Link to="/pain-management-panchkula" className="font-bold text-white hover:text-green-400 transition-colors block text-sm">Panchkula – Sector 11</Link>
+                  <p className="text-gray-400 text-xs leading-relaxed">1003, Sector 11, Near Golf Club, Panchkula</p>
+                  <a href="tel:+919988623407" className="inline-block text-green-400 hover:text-green-300 mt-1 text-xs font-semibold">+91-99886-23407</a>
+                </div>
+              </div>
             </div>
 
             {/* Copyright */}

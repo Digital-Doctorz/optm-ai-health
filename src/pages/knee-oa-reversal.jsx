@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { CheckCircle, ArrowRight, Phone, TrendingUp, Users, Clock } from 'lucide-react';
+import { CheckCircle, Phone, TrendingUp, Users, Clock } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
@@ -30,7 +30,7 @@ export default function KneeOAReversal() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Can Knee Osteoarthritis Be Reversed Without Surgery? | OPTM Healthcare"
-        description="Yes — Grade 1–3 knee osteoarthritis can be reversed naturally with phyto-molecular therapy. 89% success rate. AI biomarker-guided protocols. Delhi, Kolkata, Panchkula, Mohali."
+        description="Yes — Grade 1–3 knee osteoarthritis can be reversed naturally with phyto-molecular therapy. 89% success rate. AI biomarker-guided protocols. Delhi, Kolkata, and Panchkula."
         keywords="knee osteoarthritis natural treatment, reverse knee OA, knee osteoarthritis without surgery, knee cartilage regeneration, avoid knee replacement naturally"
         schemaData={schema}
       />

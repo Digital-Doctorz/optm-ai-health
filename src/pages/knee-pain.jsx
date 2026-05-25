@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, Phone, CheckCircle, AlertCircle } from 'lucide-react';
+import { ArrowRight, Phone, CheckCircle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
@@ -37,7 +37,7 @@ const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
   "name": "Knee Pain Treatment – OPTM Healthcare",
-  "description": "Comprehensive non-surgical knee pain treatment hub covering osteoarthritis, bursitis, tendonitis, and cartilage damage. Expert care across Delhi, Kolkata, Panchkula, and Mohali.",
+  "description": "Comprehensive non-surgical knee pain treatment hub covering osteoarthritis, bursitis, tendonitis, and cartilage damage. Expert care across Delhi, Kolkata, and Panchkula.",
   "about": { "@type": "MedicalCondition", "name": "Knee Pain" },
   "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" }
 };

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Phone, CheckCircle, ArrowRight, Shield, AlertTriangle } from 'lucide-react';
+import { Phone, Shield, AlertTriangle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
@@ -25,7 +25,7 @@ const schema = {
   "@context": "https://schema.org",
   "@type": ["MedicalWebPage", "FAQPage"],
   "name": "Avoid Knee Replacement: 5 Non-Surgical Alternatives | OPTM Healthcare",
-  "description": "5 evidence-based alternatives to knee replacement surgery. AI biomarkers + phyto-molecular therapy + movement RX = 89% surgery avoidance. Available in Delhi, Kolkata, Panchkula, Mohali.",
+  "description": "5 evidence-based alternatives to knee replacement surgery. AI biomarkers + phyto-molecular therapy + movement RX = 89% surgery avoidance. Available in Delhi, Kolkata, and Panchkula.",
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": ["h1", ".voice-answer", ".voice-snippet"]
@@ -34,9 +34,9 @@ const schema = {
   "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
   "mainEntity": [
     { "@type": "Question", "name": "How can I avoid knee replacement surgery?", "acceptedAnswer": { "@type": "Answer", "text": "You can avoid knee replacement surgery by first getting a proper biomarker-based diagnosis to check if your OA is Grade 1–3. OPTM's non-surgical protocol — combining phyto-molecular therapy, muscle rehabilitation, and metabolic correction — has helped 89% of patients avoid surgery." } },
-    { "@type": "Question", "name": "What is the best non-surgical treatment for knee pain near me?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers non-surgical knee pain treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), Panchkula (Sector 11), and Mohali. Book a ₹990 assessment that includes AI biomarker diagnostics and a personalised non-surgical treatment plan." } },
+    { "@type": "Question", "name": "What is the best non-surgical treatment for knee pain near me?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers non-surgical knee pain treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Book a ₹990 assessment that includes AI biomarker diagnostics and a personalised non-surgical treatment plan." } },
     { "@type": "Question", "name": "What are the alternatives to knee replacement surgery?", "acceptedAnswer": { "@type": "Answer", "text": "The 5 main alternatives are: 1) AI biomarker-guided phyto-molecular therapy, 2) targeted muscle rehabilitation, 3) synovial fluid restoration, 4) metabolic and nutritional correction, and 5) load management with orthotics. OPTM combines these for 89% surgery avoidance in Grade 1–3 OA." } },
-    { "@type": "Question", "name": "Is there a doctor near me who can help me avoid knee replacement?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM Healthcare specialises in non-surgical knee treatment at clinics in Delhi, Kolkata, Panchkula, and Mohali. Call +91-9555-9555-95 for a same-week appointment." } },
+    { "@type": "Question", "name": "Is there a doctor near me who can help me avoid knee replacement?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM Healthcare specialises in non-surgical knee treatment at clinics in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95 for a same-week appointment." } },
   ]
 };
 
@@ -90,12 +90,12 @@ const alternatives = [
 
 const faqs = [
   { q: "How can I avoid knee replacement surgery?", a: "You can avoid knee replacement surgery by first getting a proper biomarker-based diagnosis to check if your OA is Grade 1–3. If it is, evidence-based non-surgical options — including phyto-molecular therapy, targeted muscle rehabilitation, and metabolic correction — have helped 89% of OPTM patients avoid surgery entirely. The key is not to accept a surgical recommendation without a non-surgical second opinion." },
-  { q: "What is the best non-surgical treatment for knee pain near me?", a: "OPTM Healthcare offers non-surgical knee pain treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), Panchkula (Sector 11), and Mohali. Our ₹990 assessment includes AI biomarker diagnostics and a personalised non-surgical treatment plan." },
+  { q: "What is the best non-surgical treatment for knee pain near me?", a: "OPTM Healthcare offers non-surgical knee pain treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Our ₹990 assessment includes AI biomarker diagnostics and a personalised non-surgical treatment plan." },
   { q: "How do I know if I need knee replacement surgery?", a: "True Grade 4 complete bone-on-bone OA with significant deformity is the primary indication. However, many patients are told they need surgery when they have Grade 2–3 OA which is genuinely reversible. We recommend getting a biomarker assessment before agreeing to any surgery." },
   { q: "What are the risks of knee replacement surgery I should know?", a: "Risks include infection (1–2%), deep vein thrombosis, implant failure requiring revision, continued post-operative pain (30–40%), stiffness, and limited lifespan of the implant (15–20 years). These are not reasons to never have surgery — but they are important considerations before deciding." },
   { q: "Can I try non-surgical treatment even if my doctor says I need surgery?", a: "Yes. Getting a second opinion from a non-surgical specialist is your right. The majority of our patients were referred for surgery before coming to OPTM. 89% of those with Grade 1–3 OA avoided surgery through our protocol." },
   { q: "How quickly can non-surgical treatment work?", a: "Most patients notice 30–50% pain reduction within 3 weeks. Structural repair (measurable by MRI) typically occurs between Weeks 8–16. This is significantly faster than post-surgical recovery which can take 6–12 months." },
-  { q: "Is there a doctor near me who can help me avoid knee replacement?", a: "Yes. OPTM Healthcare specialises in non-surgical knee treatment. Clinics are in Delhi, Kolkata, Panchkula, and Mohali. Call +91-9555-9555-95 or book online for a same-week appointment." },
+  { q: "Is there a doctor near me who can help me avoid knee replacement?", a: "Yes. OPTM Healthcare specialises in non-surgical knee treatment. Clinics are in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95 or book online for a same-week appointment." },
 ];
 
 export default function AvoidKneeReplacement() {
@@ -106,7 +106,7 @@ export default function AvoidKneeReplacement() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Avoid Knee Replacement: 5 Non-Surgical Alternatives | OPTM Healthcare"
-        description="5 proven alternatives to knee replacement surgery. OPTM's AI-guided protocol achieves 89% surgery avoidance for Grade 1–3 OA. Get assessed in Delhi, Kolkata, Panchkula, Mohali."
+        description="5 proven alternatives to knee replacement surgery. OPTM's AI-guided protocol achieves 89% surgery avoidance for Grade 1–3 OA. Get assessed in Delhi, Kolkata, and Panchkula."
         keywords="avoid knee replacement surgery, alternatives to knee replacement, non-surgical knee treatment, knee replacement alternatives India, avoid knee surgery naturally"
         schemaData={schema}
       />
@@ -270,7 +270,7 @@ export default function AvoidKneeReplacement() {
               },
               {
                 q: "Where can I find non-surgical knee treatment near me?",
-                a: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), Panchkula (Sector 11, +91-99886-23407), and Mohali. Book online or call +91-9555-9555-95."
+                a: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Book online or call +91-9555-9555-95."
               },
               {
                 q: "Is knee replacement surgery always necessary?",
@@ -291,8 +291,7 @@ export default function AvoidKneeReplacement() {
               { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
               { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
               { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
-              { city: "Mohali", href: "/pain-management-mohali", phone: "+91-9555-9555-95" },
-            ].map(({ city, href, phone }) => (
+                          ].map(({ city, href, phone }) => (
               <Link key={city} to={href} className="bg-white rounded-xl border border-green-200 p-4 hover:border-green-400 hover:shadow-md transition-all">
                 <div className="font-bold text-green-700 mb-1">{city}</div>
                 <div className="text-xs text-gray-500">{phone}</div>

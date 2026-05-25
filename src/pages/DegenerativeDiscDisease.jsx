@@ -10,9 +10,7 @@ export default function DegenerativeDiscDiseasePage() {
   const { t, language } = useLanguage();
 
   useEffect(() => {
-    document.title = `${t('degenerativeDisc.name')} | OPTM Healthcare`;
-    
-    const metaDescription = document.querySelector('meta[name="description"]');
+    document.title = `${t('degenerativeDisc.name')} | OPTM Healthcare`;const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
       metaDescription.setAttribute("content", t('degenerativeDisc.metaTitle'));
     }

@@ -56,7 +56,7 @@ export default function VideoTestimonialsSection() {
       uploadDate: "2023-05-01",
       category: "Joint Pain & Arthritis",
       duration: "4:55",
-      patientName: "Verified Patient - Mohali Clinic"
+      patientName: "Verified Patient - Panchkula Clinic"
     },
     {
       id: "7lqhVo2wyB0",

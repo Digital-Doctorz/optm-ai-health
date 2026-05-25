@@ -29,7 +29,7 @@ export default function KneeCartilageRepair() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="How to Regenerate Knee Cartilage Naturally | OPTM Healthcare"
-        description="Clinically proven knee cartilage regeneration without surgery. Phyto-molecular therapy activates chondrocytes to rebuild cartilage matrix. Delhi, Kolkata, Panchkula, Mohali."
+        description="Clinically proven knee cartilage regeneration without surgery. Phyto-molecular therapy activates chondrocytes to rebuild cartilage matrix. Delhi, Kolkata, and Panchkula."
         keywords="cartilage regeneration knee, how to regenerate knee cartilage naturally, knee cartilage repair without surgery, knee repair non-surgical, cartilage healing treatment India"
         schemaData={schema}
       />

@@ -10,11 +10,9 @@ export default function SciaticaPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   useEffect(() => {
-    document.title = "Sciatica Treatment Without Surgery | OPTM Healthcare India";
-    
-    const metaDescription = document.querySelector('meta[name="description"]');
+    document.title = "Sciatica Treatment Without Surgery | OPTM Healthcare India";const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Non-surgical sciatica treatment in Delhi, Kolkata & Mohali. 95% success rate with AI diagnostics. Natural relief from sciatic nerve pain without surgery. Book ₹990 assessment.");
+      metaDescription.setAttribute("content", "Non-surgical sciatica treatment in Delhi, Kolkata & Panchkula. 95% success rate with AI diagnostics. Natural relief from sciatic nerve pain without surgery. Book ₹990 assessment.");
     }
 
     const schema = {

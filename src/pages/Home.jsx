@@ -30,7 +30,7 @@ export default function Home() {
     "name": "Non-Surgical Knee Pain & Joint Treatment | Avoid Knee Replacement | OPTM Healthcare India",
     "isPartOf": { "@id": "https://www.optmhealthcare.com/#website" },
     "about": { "@id": "https://www.optmhealthcare.com/#organization" },
-    "description": "India's leading non-surgical knee pain treatment. Reverse knee osteoarthritis, avoid knee replacement surgery, heal cartilage damage naturally. AI biomarker diagnostics + phytotherapy. Delhi, Kolkata, Panchkula, Mohali.",
+    "description": "India's leading non-surgical knee pain treatment. Reverse knee osteoarthritis, avoid knee replacement surgery, heal cartilage damage naturally. AI biomarker diagnostics + phytotherapy. Delhi, Kolkata, and Panchkula.",
     "breadcrumb": { "@id": "https://www.optmhealthcare.com/#breadcrumb" },
     "inLanguage": "en-IN",
     "keywords": "non surgical knee treatment, avoid knee replacement, knee pain relief without surgery, knee osteoarthritis treatment, cartilage regeneration, knee pain specialist Delhi, non-surgical knee treatment India, knee replacement alternative",
@@ -56,11 +56,11 @@ export default function Home() {
 
       {/* Hidden SEO content for keyword targeting — h1 lives in HeroSection, using p here to avoid duplicate h1 */}
       <div className="sr-only">
-        <p>Non-Surgical Knee Pain Treatment in India | Avoid Knee Replacement | OPTM Healthcare. Best non-surgical knee treatment for knee osteoarthritis, cartilage damage, and chronic knee pain. AI-powered diagnosis + phytotherapy. 89% of patients avoid knee replacement surgery. Clinics in Delhi, Kolkata, Panchkula, Mohali.</p>
+        <p>Non-Surgical Knee Pain Treatment in India | Avoid Knee Replacement | OPTM Healthcare. Best non-surgical knee treatment for knee osteoarthritis, cartilage damage, and chronic knee pain. AI-powered diagnosis + phytotherapy. 89% of patients avoid knee replacement surgery. Clinics in Delhi, Kolkata, and Panchkula.</p>
       </div>
 
       <div className="min-h-screen">
-        <main itemScope itemType="https://schema.org/MedicalWebPage" role="main">
+        <div itemScope itemType="https://schema.org/MedicalWebPage">
           <ErrorBoundary>
             <HeroSection />
           </ErrorBoundary>
@@ -73,7 +73,7 @@ export default function Home() {
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><LeadershipTestimonialsSection /></ErrorBoundary></React.Suspense></div>
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><TeamSection /></ErrorBoundary></React.Suspense></div>
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><FAQSection /></ErrorBoundary></React.Suspense></div>
-        </main>
+        </div>
       </div>
     </>
   );

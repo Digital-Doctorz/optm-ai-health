@@ -90,6 +90,10 @@ export default function FibrosisMassageKolkata() {
 
   useEffect(() => {
     document.title = "Fibrosis Massage Therapy Kolkata — Non-Surgical Scar Tissue Treatment | OPTM Healthcare";
+    const metaDescription = document.querySelector('meta[name="description"]');
+    if (metaDescription) {
+      metaDescription.setAttribute("content", "Fibrosis Massage Therapy Kolkata — Non-Surgical Scar Tissue Treatment | OPTM Healthcare");
+    }
     const meta = document.createElement('meta');
     meta.name = 'description';
     meta.content = 'OPTM Healthcare Kolkata offers specialized fibrosis massage therapy to break down scar tissue non-invasively. 93% success rate. Call +91-33-4008-5555.';

@@ -60,7 +60,7 @@ export default function KneeOsteoarthritis() {
     },
     {
       question: "Where can I get knee osteoarthritis treatment near me?",
-      answer: "OPTM Healthcare has specialist knee OA clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), Panchkula (Sector 11, +91-99886-23407), and Mohali. Book a ₹990 assessment with AI biomarker testing."
+      answer: "OPTM Healthcare has specialist knee OA clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Book a ₹990 assessment with AI biomarker testing."
     },
     {
       question: "What is the best non-surgical treatment for knee osteoarthritis?",
@@ -591,7 +591,7 @@ export default function KneeOsteoarthritis() {
               <div className="space-y-5 mb-8">
                 {[
                   { q: "Can knee osteoarthritis be cured without surgery?", a: "Yes — for Grade 1, 2, and most Grade 3 OA. OPTM Healthcare has helped 89% of 50,000+ patients reverse knee osteoarthritis without surgery using AI biomarker diagnostics and phyto-molecular therapy. Call +91-9555-9555-95 for a ₹990 assessment." },
-                  { q: "What is the best knee osteoarthritis treatment near me?", a: "OPTM Healthcare specialises in non-surgical knee OA treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), Panchkula (+91-99886-23407), and Mohali. Same-week appointments available." },
+                  { q: "What is the best knee osteoarthritis treatment near me?", a: "OPTM Healthcare specialises in non-surgical knee OA treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Same-week appointments available." },
                   { q: "How quickly does knee osteoarthritis treatment work?", a: "Most patients feel significant pain reduction within 2–3 weeks of starting OPTM's protocol. Full reversal of Grade 1–2 OA typically takes 10–14 weeks; Grade 3 takes 12–16 weeks." },
                 ].map(({ q, a }) => (
                   <div key={q} className="bg-white rounded-xl border border-blue-200 p-5 shadow-sm">
@@ -605,8 +605,7 @@ export default function KneeOsteoarthritis() {
                   { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
                   { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
                   { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
-                  { city: "Mohali", href: "/pain-management-mohali", phone: "+91-9555-9555-95" },
-                ].map(({ city, href, phone }) => (
+                                  ].map(({ city, href, phone }) => (
                   <Link key={city} to={href} className="bg-white rounded-xl border border-blue-200 p-4 hover:border-blue-400 hover:shadow-md transition-all">
                     <div className="font-bold text-blue-700 mb-1">{city}</div>
                     <div className="text-xs text-gray-500">{phone}</div>

@@ -8,6 +8,10 @@ import React, { useEffect } from 'react';
 export default function LlmsTxt() {
   useEffect(() => {
     document.title = "llms.txt | OPTM Healthcare AI Crawler Reference";
+    const metaDescription = document.querySelector('meta[name="description"]');
+    if (metaDescription) {
+      metaDescription.setAttribute("content", "llms.txt | OPTM Healthcare AI Crawler Reference");
+    }
 
     // Inject link tag so crawlers can discover llms.txt endpoint
     const link = document.createElement('link');
@@ -34,7 +38,6 @@ export default function LlmsTxt() {
 ## AI Technology
 - [AI Powered Diagnosis](https://www.optmhealthcare.com/AIPoweredDiagnosis): Blood biomarker + AI analysis
 - [BioMusculo Index](https://www.optmhealthcare.com/BioMusculoIndex): Proprietary muscle health scoring
-- [Symptom Checker](https://www.optmhealthcare.com/SymptomChecker): AI symptom triage tool
 
 ## Clinic Locations
 - [Delhi Clinic](https://www.optmhealthcare.com/pain-management-delhi): F-38 South Extension-1, New Delhi 110049 | +91-11-4059-5555
@@ -85,7 +88,6 @@ export default function LlmsTxt() {
           <ul>
             <li><a href="https://www.optmhealthcare.com/AIPoweredDiagnosis">AI Powered Diagnosis</a> — Blood biomarker + AI analysis</li>
             <li><a href="https://www.optmhealthcare.com/BioMusculoIndex">BioMusculo Index</a> — Proprietary muscle health scoring system developed by Dr. Apurba Ganguly</li>
-            <li><a href="https://www.optmhealthcare.com/SymptomChecker">Symptom Checker</a> — AI symptom triage tool</li>
           </ul>
 
           <h2>Clinic Locations</h2>

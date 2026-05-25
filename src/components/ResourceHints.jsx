@@ -13,7 +13,6 @@ const PAGE_HERO_IMAGES = {
   '/pain-management-delhi': 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80',
   '/pain-management-kolkata': 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80',
   '/pain-management-panchkula': 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80',
-  '/pain-management-mohali': 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80',
 };
 
 export default function ResourceHints() {

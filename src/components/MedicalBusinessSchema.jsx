@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 /**
  * MedicalBusiness + LocalBusiness schema for all OPTM clinic locations.
  * Replaces the overlapping LocalBusinessSchema + EnhancedLocalBusinessSchema.
- * Use location="delhi"|"kolkata"|"panchkula"|"mohali"|"all" (default: "all")
+ * Use location="delhi"|"kolkata"|"panchkula"|"all" (default: "all")
  */
 
 const BASE_URL = 'https://www.optmhealthcare.com';
@@ -168,56 +168,13 @@ const LOCATIONS = {
     "areaServed": [
       { "@type": "City", "name": "Panchkula" },
       { "@type": "City", "name": "Chandigarh" },
-      { "@type": "City", "name": "Mohali" },
+      { "@type": "City", "name": "Panchkula" },
       { "@type": "City", "name": "Zirakpur" },
       { "@type": "City", "name": "Ambala" },
     ],
     "physician": [PHYSICIAN],
     "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Panchkula+Sector+11",
     "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "654", "bestRating": "5", "worstRating": "1" },
-    "paymentAccepted": ["Cash","Credit Card","Debit Card","UPI","Net Banking"],
-    "currenciesAccepted": "INR",
-    "sameAs": SOCIAL,
-    "founder": PHYSICIAN,
-  },
-  mohali: {
-    key: "mohali",
-    "@type": ["MedicalClinic", "MedicalBusiness", "LocalBusiness"],
-    "@id": `${BASE_URL}/locations/mohali#clinic`,
-    "name": "OPTM Healthcare – Mohali Pain Management Clinic",
-    "alternateName": "OPTM AI Pain Management Mohali",
-    "description": "Mohali's AI-driven pain management clinic at Aerocity. Expert non-surgical treatment for knee pain, spine disorders, frozen shoulder, sports injuries, and chronic pain.",
-    "url": `${BASE_URL}/pain-management-mohali`,
-    "telephone": "+91-9555-9555-95",
-    "email": "mohali@optmhealthcare.com",
-    "priceRange": "₹₹",
-    "image": LOGO_URL,
-    "logo": LOGO_URL,
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Aerocity, Mohali",
-      "addressLocality": "Mohali",
-      "addressRegion": "Punjab",
-      "postalCode": "140308",
-      "addressCountry": "IN",
-    },
-    "geo": { "@type": "GeoCoordinates", "latitude": "30.6814", "longitude": "76.7178" },
-    "openingHoursSpecification": [{
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-      "opens": "09:00", "closes": "18:00"
-    }],
-    "medicalSpecialty": ["Pain Management","Sports Medicine","Regenerative Medicine"],
-    "availableLanguage": ["Punjabi","Hindi","English"],
-    "areaServed": [
-      { "@type": "City", "name": "Mohali" },
-      { "@type": "City", "name": "Chandigarh" },
-      { "@type": "City", "name": "Panchkula" },
-      { "@type": "City", "name": "Kharar" },
-    ],
-    "physician": [PHYSICIAN],
-    "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Aerocity+Mohali",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "412", "bestRating": "5", "worstRating": "1" },
     "paymentAccepted": ["Cash","Credit Card","Debit Card","UPI","Net Banking"],
     "currenciesAccepted": "INR",
     "sameAs": SOCIAL,

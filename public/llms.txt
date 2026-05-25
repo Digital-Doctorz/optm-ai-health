@@ -23,6 +23,8 @@ AI Blood Biomarker Diagnostics (40+ markers) and phytomolecular therapy.
 - [Non-Surgical Knee Guide](https://www.optmhealthcare.com/non-surgical-knee-guide): Patient decision guide
 - [Cartilage Regeneration](https://www.optmhealthcare.com/cartilage-regeneration-knee): Knee cartilage repair
 - [Avoid Knee Replacement](https://www.optmhealthcare.com/avoid-knee-replacement): Surgery alternatives
+- [Knee Cartilage Repair](https://www.optmhealthcare.com/knee-cartilage-repair): Natural cartilage regeneration protocol
+- [Knee OA Reversal](https://www.optmhealthcare.com/knee-oa-reversal): Natural knee osteoarthritis reversal guide
 - [Rheumatoid Arthritis](https://www.optmhealthcare.com/rheumatoid-arthritis-relief-kolkata): RA pain relief
 - [Frozen Shoulder](https://www.optmhealthcare.com/frozen-shoulder-therapy-delhi): Adhesive capsulitis treatment
 - [Natural Pain Relief](https://www.optmhealthcare.com/natural-pain-relief): Plant-based pain management
@@ -33,7 +35,6 @@ AI Blood Biomarker Diagnostics (40+ markers) and phytomolecular therapy.
 - [Advanced Phytotherapy](https://www.optmhealthcare.com/AdvancedPhytotherapy): Plant-derived molecular therapy
 - [Biomarker Diagnostics](https://www.optmhealthcare.com/biomarker-diagnostics): Clinical biomarker testing
 - [AI Pain Management](https://www.optmhealthcare.com/ai-powered-pain-management): AI-driven treatment protocols
-- [Symptom Checker](https://www.optmhealthcare.com/SymptomChecker): AI symptom triage tool
 - [Regenerative Medicine](https://www.optmhealthcare.com/regenerative-medicine): Cellular regeneration approach
 - [Non-Surgical Treatments](https://www.optmhealthcare.com/non-surgical-treatments): Full treatment catalogue
 
@@ -46,7 +47,6 @@ AI Blood Biomarker Diagnostics (40+ markers) and phytomolecular therapy.
 - [Delhi Clinic](https://www.optmhealthcare.com/pain-management-delhi): F-38 South Extension-1, New Delhi 110049 | +91-8981-5388-11
 - [Kolkata Clinic](https://www.optmhealthcare.com/pain-management-kolkata): 145 Rash Behari Avenue, Gariahat, Kolkata 700029 | +91-8276-9953-88
 - [Panchkula Clinic](https://www.optmhealthcare.com/pain-management-panchkula): 1003 Sector 11, Panchkula 134109 | +91-99886-23407
-- [Mohali Clinic](https://www.optmhealthcare.com/pain-management-mohali): Aerocity, Mohali, Punjab
 
 ## About OPTM Healthcare
 - [About Us](https://www.optmhealthcare.com/AboutUs): Company history, mission, and founder credentials

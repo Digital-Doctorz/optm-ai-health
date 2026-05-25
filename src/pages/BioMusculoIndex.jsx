@@ -9,11 +9,9 @@ export default function BioMusculoIndexPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   useEffect(() => {
-    document.title = "Bio-Musculo Index | AI-Powered Muscle Age Testing | OPTM Healthcare";
-    
-    const metaDescription = document.querySelector('meta[name="description"]');
+    document.title = "Bio-Musculo Index | AI-Powered Muscle Age Testing | OPTM Healthcare";const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Discover your muscle age with OPTM's revolutionary Bio-Musculo Index (BMI). AI-powered biomarker testing reveals the true cause of chronic pain. Available in Delhi, Kolkata & Mohali.");
+      metaDescription.setAttribute("content", "Discover your muscle age with OPTM's revolutionary Bio-Musculo Index (BMI). AI-powered biomarker testing reveals the true cause of chronic pain. Available in Delhi, Kolkata & Panchkula.");
     }
 
     const schema = {

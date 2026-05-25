@@ -351,16 +351,6 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "SoftwareApplication",
-          "@id": "https://www.optmhealthcare.com/SymptomChecker#app",
-          "name": "OPTM AI Symptom Checker",
-          "applicationCategory": "HealthApplication",
-          "operatingSystem": "Web",
-          "url": "https://www.optmhealthcare.com/SymptomChecker",
-          "description": "AI-powered musculoskeletal symptom triage tool that helps patients identify possible conditions and determine whether non-surgical treatment at OPTM Healthcare is appropriate for their case.",
-          "provider": { "@id": "https://www.optmhealthcare.com/#organization" }
-        },
-        {
-          "@type": "SoftwareApplication",
           "@id": "https://www.optmhealthcare.com/AIPoweredDiagnosis#app",
           "name": "OPTM AI-Powered Pain Diagnosis System",
           "applicationCategory": "HealthApplication",

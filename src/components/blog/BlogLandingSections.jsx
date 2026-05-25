@@ -98,7 +98,7 @@ export const BlogHero = ({ title, highlight, cities, subtitle }) => {
               <Input placeholder="Phone Number" className="bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] font-medium" />
             </div>
             <Input placeholder="Your Email Address" className="bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] font-medium" />
-            <Select placeholder="Select Your Clinic Location" options={["Delhi", "Kolkata", "Mohali", "Panchkula"]} className="bg-slate-50" />
+            <Select placeholder="Select Your Clinic Location" options={["Delhi", "Kolkata", "Panchkula"]} className="bg-slate-50" />
             <Button className="w-full bg-[#004D40] hover:bg-black text-white font-black py-10 text-xl uppercase tracking-[0.2em] rounded-2xl shadow-2xl transition-all hover:translate-y-[-4px] active:scale-95">
               GET EXPERT ANALYSIS
             </Button>

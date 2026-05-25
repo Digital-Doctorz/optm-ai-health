@@ -59,7 +59,7 @@ export default function ExpertisePage() {
     { 
       year: "2024", 
       achievement: "100,000+ Patients Treated Successfully", 
-      location: "Delhi, Kolkata, Mohali" 
+      location: "Delhi, Kolkata, Panchkula" 
     }
   ];
 

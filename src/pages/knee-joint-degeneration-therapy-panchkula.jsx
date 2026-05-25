@@ -208,7 +208,7 @@ export default function KneeJointDegenerationPanchkula() {
     {
       name: "Rajiv Sharma",
       age: 58,
-      location: "Mohali",
+      location: "Panchkula",
       grade: "Grade 4 OA",
       text: "Bone-on-bone arthritis with constant pain for 3 years. I couldn't walk without support. Dr. Ganguly's treatment worked miracles. Within 6 weeks, pain reduced by 70%. Now I'm 14 weeks in and living normally again!",
       result: "Avoided surgery despite Grade 4",

@@ -27,7 +27,6 @@ Disallow: /utils/
 # SEO: Allow important pages
 Allow: /pain-management-delhi
 Allow: /pain-management-kolkata  
-Allow: /pain-management-mohali
 Allow: /treatments
 Allow: /services
 Allow: /expertise
@@ -114,12 +113,6 @@ export const SitemapXmlContent = () => {
     <priority>0.9</priority>
   </url>
 
-  <url>
-    <loc>https://www.optmhealthcare.com/pain-management-mohali</loc>
-    <lastmod>2024-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
 
   <!-- SEO: Condition-Specific Pages -->
   <url>
@@ -180,20 +173,6 @@ export const SitemapXmlContent = () => {
     <priority>0.7</priority>
   </url>
 
-  <!-- Mohali Condition Pages -->
-  <url>
-    <loc>https://www.optmhealthcare.com/mohali-osteoarthritis-clinic</loc>
-    <lastmod>2024-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://www.optmhealthcare.com/best-sports-injury-treatment-mohali</loc>
-    <lastmod>2024-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
 
 </urlset>`;
 

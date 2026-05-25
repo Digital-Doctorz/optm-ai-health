@@ -7,7 +7,7 @@ export default function LocalSEODashboard() {
     localRankings: {
       delhi: { position: 3, change: '+2' },
       kolkata: { position: 5, change: '+1' },
-      mohali: { position: 2, change: '0' }
+      panchkula: { position: 2, change: '0' }
     },
     localTraffic: {
       total: 15420,
@@ -40,8 +40,8 @@ export default function LocalSEODashboard() {
       phone: '+91-33-4008-5555'
     },
     {
-      name: 'Mohali - Aerocity',
-      ranking: seoMetrics.localRankings.mohali,
+      name: 'Panchkula - Sector 11',
+      ranking: seoMetrics.localRankings.panchkula,
       traffic: 4420,
       reviews: 236,
       phone: '+91-172-505-5555'

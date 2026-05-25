@@ -140,9 +140,8 @@ Deno.serve(async (req) => {
       { url: '/regenerative-medicine', priority: '0.8', changefreq: 'monthly' },
       { url: '/patient-stories', priority: '0.8', changefreq: 'weekly' },
 
-      // BioMusculoIndex & SymptomChecker
+      // BioMusculoIndex
       { url: '/BioMusculoIndex', priority: '0.8', changefreq: 'monthly' },
-      { url: '/SymptomChecker', priority: '0.7', changefreq: 'monthly' },
     ];
 
     // Fetch dynamic blog posts

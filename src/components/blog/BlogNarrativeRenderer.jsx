@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ArrowRight, BookOpen, TrendingUp, AlertCircle, CheckCircle2, Lightbulb } from 'lucide-react';
+import { ArrowRight, BookOpen, TrendingUp, CheckCircle2, Lightbulb } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 
 // Parses narrative content into rich blocks

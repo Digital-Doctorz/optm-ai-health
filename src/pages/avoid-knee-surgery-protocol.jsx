@@ -9,9 +9,7 @@ export default function AvoidKneeSurgeryProtocol() {
   const [showSuccess, setShowSuccess] = useState(false);
 
   useEffect(() => {
-    document.title = "Avoid Knee Surgery: AI-Powered Non-Surgical Protocol Proves Doctors Wrong | OPTM Healthcare";
-    
-    const metaDescription = document.querySelector('meta[name="description"]');
+    document.title = "Avoid Knee Surgery: AI-Powered Non-Surgical Protocol Proves Doctors Wrong | OPTM Healthcare";const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
       metaDescription.setAttribute("content", "Discover the revolutionary non-surgical knee protocol that uses AI diagnostics and phytotherapy to heal osteoarthritis with 85% accuracy. Avoid costly surgery with proven biomarker results.");
     }
@@ -149,7 +147,7 @@ export default function AvoidKneeSurgeryProtocol() {
                   <option value="">Select Your City</option>
                   <option value="Delhi">Delhi</option>
                   <option value="Kolkata">Kolkata</option>
-                  <option value="Mohali">Mohali</option>
+                  <option value="Panchkula">Panchkula</option>
                   <option value="Other">Other</option>
                 </select>
                 <button

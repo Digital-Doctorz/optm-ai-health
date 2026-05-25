@@ -45,7 +45,6 @@ Disallow: /LlmsTxt
 Disallow: /local-seo-dashboard
 Disallow: /directory-submission
 Disallow: /google-business-setup
-Disallow: /SymptomChecker
 Disallow: /blog-post
 Disallow: /admin/
 Disallow: /booking/

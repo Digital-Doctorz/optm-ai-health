@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { CheckCircle, ArrowRight, Phone, Leaf, FlaskConical } from 'lucide-react';
+import { Phone } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
@@ -35,14 +35,14 @@ const schema = {
   "mainEntity": [
     { "@type": "Question", "name": "Can knee osteoarthritis be reversed naturally?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Grade 1 and Grade 2 knee osteoarthritis is highly reversible (96–99% at OPTM). Grade 3 OA reverses in 89% of cases using phyto-molecular therapy, AI biomarker diagnostics, and targeted rehabilitation. Only Grade 4 bone-on-bone OA may require surgical intervention." } },
     { "@type": "Question", "name": "What is the best natural treatment for knee arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "The most effective natural treatment for knee arthritis is phyto-molecular therapy — pharmaceutical-grade plant compounds that reduce inflammatory cytokines and stimulate cartilage regeneration. Combined with biomarker diagnostics and muscle rehabilitation at OPTM, this achieves 89% surgery avoidance." } },
-    { "@type": "Question", "name": "Where can I get natural knee arthritis treatment near me in India?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers natural knee arthritis treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), Panchkula (Sector 11), and Mohali. Book a ₹990 assessment at +91-9555-9555-95." } },
+    { "@type": "Question", "name": "Where can I get natural knee arthritis treatment near me in India?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers natural knee arthritis treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Book a ₹990 assessment at +91-9555-9555-95." } },
   ]
 };
 
 const faqs = [
   { q: "Can knee osteoarthritis be reversed naturally?", a: "Yes. Grade 1 and 2 OA are highly reversible (96–99% at OPTM). Grade 3 reverses in 89% of cases. OPTM uses phyto-molecular therapy, AI biomarker diagnostics, and targeted muscle rehabilitation to achieve this." },
   { q: "What is the best natural treatment for knee arthritis?", a: "Pharmaceutical-grade phyto-molecular therapy — specifically boswellic acid fractions and curcumin phospholipid complexes — combined with biomarker-guided metabolic correction. This is not herbal supplementation; these are clinically validated plant compounds at therapeutic doses." },
-  { q: "Where can I get natural knee arthritis treatment near me?", a: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension), Kolkata (Gariahat), Panchkula (Sector 11), and Mohali. Call +91-9555-9555-95 or book a ₹990 assessment online." },
+  { q: "Where can I get natural knee arthritis treatment near me?", a: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Call +91-9555-9555-95 or book a ₹990 assessment online." },
   { q: "Is it scientifically proven that knee osteoarthritis can reverse?", a: "Yes. Multiple peer-reviewed studies confirm cartilage has regenerative capacity when inflammation is controlled and the right biological environment is restored. OPTM's phyto-molecular protocol creates that environment." },
   { q: "What does 'natural treatment' mean at OPTM?", a: "We use highly concentrated, clinically tested plant-based compounds — not herbal teas or supplements. These are medicinal-grade phyto-molecular formulations targeting specific inflammatory and regenerative pathways." },
   { q: "How do I know if my OA grade qualifies for natural reversal?", a: "Grade 1 and 2 are highly reversible. Grade 3 reverses in 89% of our patients. Grade 4 (complete bone-on-bone contact on imaging) may require surgery — we assess this at the first visit." },
@@ -57,7 +57,7 @@ export default function KneeOANaturalTreatment() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Can Knee Osteoarthritis Be Reversed Naturally? | OPTM Healthcare"
-        description="Clinical evidence shows Grade 1–3 knee OA can be reversed with phyto-molecular therapy. 89% of 50,000+ patients avoided surgery. AI biomarker diagnostics available in Delhi, Kolkata, Panchkula, Mohali."
+        description="Clinical evidence shows Grade 1–3 knee OA can be reversed with phyto-molecular therapy. 89% of 50,000+ patients avoided surgery. AI biomarker diagnostics available in Delhi, Kolkata, and Panchkula."
         keywords="knee osteoarthritis natural treatment, reverse knee arthritis naturally, knee OA reversal, non-surgical osteoarthritis treatment, natural knee arthritis cure India"
         schemaData={schema}
       />
@@ -190,7 +190,7 @@ export default function KneeOANaturalTreatment() {
             {[
               { name: "Mr. Rajesh K., 58", location: "Delhi", grade: "Grade 3 OA", outcome: "90% pain reduction in 14 weeks. Avoided bilateral knee replacement." },
               { name: "Mrs. Sunita P., 64", location: "Kolkata", grade: "Grade 2 OA", outcome: "Complete resolution at 10 weeks. Now walks 5km daily." },
-              { name: "Mr. Harpreet S., 51", location: "Mohali", grade: "Grade 3 OA", outcome: "Surgery cancelled by orthopaedic surgeon after 12-week OPTM protocol." },
+              { name: "Mr. Harpreet S., 51", location: "Panchkula", grade: "Grade 3 OA", outcome: "Surgery cancelled by orthopaedic surgeon after 12-week OPTM protocol." },
             ].map(p => (
               <div key={p.name} className="bg-white rounded-xl p-5 shadow-sm border border-blue-100">
                 <div className="text-xs font-bold text-blue-600 bg-blue-50 px-2 py-1 rounded-full inline-block mb-3">{p.grade}</div>
@@ -237,7 +237,7 @@ export default function KneeOANaturalTreatment() {
               },
               {
                 q: "What natural treatment works for knee osteoarthritis near me?",
-                a: "OPTM Healthcare offers natural knee OA treatment at clinics in Delhi, Kolkata, Panchkula, and Mohali. Our approach uses clinically tested plant compounds and biomarker diagnostics — not generic supplements. Book online or call +91-9555-9555-95."
+                a: "OPTM Healthcare offers natural knee OA treatment at clinics in Delhi, Kolkata, and Panchkula. Our approach uses clinically tested plant compounds and biomarker diagnostics — not generic supplements. Book online or call +91-9555-9555-95."
               },
               {
                 q: "How long does natural knee arthritis treatment take?",
@@ -258,8 +258,7 @@ export default function KneeOANaturalTreatment() {
               { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
               { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
               { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
-              { city: "Mohali", href: "/pain-management-mohali", phone: "+91-9555-9555-95" },
-            ].map(({ city, href, phone }) => (
+                          ].map(({ city, href, phone }) => (
               <Link key={city} to={href} className="bg-white rounded-xl border border-blue-200 p-4 hover:border-blue-400 hover:shadow-md transition-all">
                 <div className="font-bold text-blue-700 mb-1">{city}</div>
                 <div className="text-xs text-gray-500">{phone}</div>

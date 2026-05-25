@@ -84,8 +84,8 @@
       /* Reserve nav height to prevent CLS (top bar 3.5rem + nav bar 2.75rem) */
       #root > div > nav{min-height:6.25rem}
       /* Reserve hero minimum height to prevent CLS */
-      main{padding-top:3.5rem}
-      @media(min-width:1024px){main{padding-top:6.25rem}}
+      body > noscript > main, #root > div > main{padding-top:3.5rem}
+      @media(min-width:1024px){body > noscript > main, #root > div > main{padding-top:6.25rem}}
       /* Prevent FOUC on button/badge elements */
       button{cursor:pointer}
     </style>
@@ -111,7 +111,7 @@
           "alternateName": "OPTM AI Health Care",
           "description": "India's leading non-surgical pain management clinic using AI diagnostics and advanced phytotherapy. Treating knee pain, slipped disc, frozen shoulder and more.",
           "url": "https://www.optmhealthcare.com",
-          "telephone": "+91-95559-55595",
+          "telephone": "+91-9555-9555-95",
           "email": "info [at] optmhealthcare [dot] com",
           "priceRange": "₹₹",
           "currenciesAccepted": "INR",
@@ -236,7 +236,7 @@
           "name": "How much does an OPTM assessment cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "OPTM Healthcare offers a comprehensive ₹990 initial assessment that includes an AI biomarker test, expert consultation, and a personalised treatment report. Clinics are located in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Call +91-95559-55595 to book."
+            "text": "OPTM Healthcare offers a comprehensive ₹990 initial assessment that includes an AI biomarker test, expert consultation, and a personalised treatment report. Clinics are located in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Call +91-9555-9555-95 to book."
           }
         },
         {
@@ -312,7 +312,7 @@
     <!-- Static contact info for SEO crawlers -->
     <noscript>
       <p>OPTM Healthcare — Non-Surgical Pain Management Clinics in India</p>
-      <p>Phone: <a href="tel:+919555955595">+91-95559-55595</a> | Contact us via optmhealthcare.com</p>
+      <p>Phone: <a href="tel:+919555955595">+91-9555-9555-95</a> | Contact us via optmhealthcare.com</p>
       <p>Locations: Delhi | Kolkata | Panchkula</p>
     </noscript>
     <!-- Static semantic content served to non-JS crawlers (GPTBot, ClaudeBot, PerplexityBot, Googlebot) -->
@@ -373,7 +373,7 @@
         </ul>
 
         <h2>Book an Appointment</h2>
-        <p>National Helpline: <a href="tel:+919555955595">+91-95559-55595</a></p>
+        <p>National Helpline: <a href="tel:+919555955595">+91-9555-9555-95</a></p>
         <p>₹990 assessment includes AI biomarker test + expert consultation + personalised treatment report.</p>
         <p>Last updated: May 2026</p>
       </main>
