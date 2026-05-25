@@ -544,35 +544,8 @@ const LayoutContent = ({ children, currentPageName }) => {
 
             </div>
 
-            {/* Our Fully-Equipped Clinics Directory — Horizontally laid out for premium spacing */}
-            <div className="border-t border-gray-800/80 pt-10 pb-8 mt-10">
-              <div className="max-w-3xl mb-8">
-                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-2">Our Fully-Equipped Clinics</h3>
-                <p className="text-gray-400 text-xs leading-relaxed">
-                  Every single OPTM clinic is fully-equipped to deliver our complete medical protocol, including advanced AI diagnostics, biomarker testing, and natural phytotherapy pain-reversal protocols.
-                </p>
-              </div>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div className="space-y-1">
-                  <Link to="/pain-management-delhi" className="font-bold text-white hover:text-green-400 transition-colors block text-sm">Delhi – South Extension</Link>
-                  <p className="text-gray-400 text-xs leading-relaxed">F-38, Block-F, South Extension-1, New Delhi</p>
-                  <a href="tel:+918981538811" className="inline-block text-green-400 hover:text-green-300 mt-1 text-xs font-semibold">+91-8981-5388-11</a>
-                </div>
-                <div className="space-y-1">
-                  <Link to="/pain-management-kolkata" className="font-bold text-white hover:text-green-400 transition-colors block text-sm">Kolkata – Gariahat</Link>
-                  <p className="text-gray-400 text-xs leading-relaxed">145, Rash Behari Avenue, Kolkata</p>
-                  <a href="tel:+918276995388" className="inline-block text-green-400 hover:text-green-300 mt-1 text-xs font-semibold">+91-8276-9953-88</a>
-                </div>
-                <div className="space-y-1">
-                  <Link to="/pain-management-panchkula" className="font-bold text-white hover:text-green-400 transition-colors block text-sm">Panchkula – Sector 11</Link>
-                  <p className="text-gray-400 text-xs leading-relaxed">1003, Sector 11, Near Golf Club, Panchkula</p>
-                  <a href="tel:+919988623407" className="inline-block text-green-400 hover:text-green-300 mt-1 text-xs font-semibold">+91-99886-23407</a>
-                </div>
-              </div>
-            </div>
-
             {/* Copyright */}
-            <div className="border-t border-gray-800 pt-6 text-center text-gray-500 text-xs">
+            <div className="border-t border-gray-800 pt-6 mt-10 text-center text-gray-500 text-xs">
               <p>© {new Date().getFullYear()} OPTM Healthcare. {t('footer.copyright')} &nbsp;·&nbsp; <Link to="/sitemap" className="hover:text-gray-300 transition-colors">Site Map</Link> &nbsp;·&nbsp; <Link to="/LlmsTxt" className="hover:text-gray-300 transition-colors">AI Crawler Reference</Link></p>
             </div>
 
