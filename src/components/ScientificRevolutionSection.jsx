@@ -142,7 +142,7 @@ export default function ScientificRevolutionSection() {
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <button 
-                  onClick={() => setIsBookingModalOpen(true)}
+                  onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all duration-300 transform hover:scale-105 shadow-xl"
                 >
                   {t('scientificRevolution.ctaButton1')}

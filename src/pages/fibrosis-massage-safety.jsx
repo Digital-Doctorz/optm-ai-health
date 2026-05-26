@@ -177,7 +177,7 @@ export default function FibrosisMassageSafety() {
             Don't guess with your recovery. Get a professional fibrosis assessment to determine the safest timeline for your therapy.
           </p>
           <button
-            onClick={() => setIsBookingModalOpen(true)}
+            onClick={() => window.location.href = 'tel:+919555955595'}
             className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg inline-flex items-center"
           >
             Check My Fibrosis Safety - ₹990

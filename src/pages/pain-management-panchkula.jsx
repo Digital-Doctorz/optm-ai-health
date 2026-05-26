@@ -305,7 +305,7 @@ export default function PainManagementPanchkula() {
               className="flex flex-col sm:flex-row gap-4 justify-center mb-10"
             >
               <button
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="group bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 shadow-2xl flex items-center justify-center"
               >
                 <Calendar className="mr-2 w-5 h-5" />
@@ -313,7 +313,7 @@ export default function PainManagementPanchkula() {
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </button>
               <a
-                href="tel:+919988623407"
+                href="tel:+919555955595"
                 className="bg-white/10 backdrop-blur-sm hover:bg-white/20 border-2 border-white/40 text-white px-8 py-4 rounded-full font-bold text-lg transition-all duration-300 flex items-center justify-center"
               >
                 <Phone className="mr-2 w-5 h-5" />
@@ -450,7 +450,7 @@ export default function PainManagementPanchkula() {
 
             <div className="text-center mt-12">
               <button
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 shadow-2xl"
               >
                 Start Your Journey Today
@@ -637,7 +637,7 @@ export default function PainManagementPanchkula() {
                     <Phone className="w-6 h-6 text-green-600 mr-4 mt-1 flex-shrink-0" />
                     <div>
                       <div className="font-semibold text-gray-900 text-lg mb-1">Phone:</div>
-                      <a href="tel:+919988623407" className="text-green-700 hover:text-green-800 font-bold text-xl">
+                      <a href="tel:+919555955595" className="text-green-700 hover:text-green-800 font-bold text-xl">
                         +91-99886-23407
                       </a>
                       <p className="text-sm text-gray-600 mt-1">Call now to book your assessment</p>
@@ -657,7 +657,7 @@ export default function PainManagementPanchkula() {
 
                 {/* CTA */}
                 <button
-                  onClick={() => setIsBookingModalOpen(true)}
+                  onClick={() => window.location.href = 'tel:+919555955595'}
                   className="w-full bg-gradient-to-r from-green-600 to-blue-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-700 hover:to-blue-700 transition-all shadow-lg flex items-center justify-center group"
                 >
                   Book Your Assessment Now
@@ -705,14 +705,14 @@ export default function PainManagementPanchkula() {
 
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center mb-10">
               <button
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 shadow-2xl flex items-center justify-center"
               >
                 <Calendar className="mr-2 w-5 h-5" />
                 Book ₹990 Comprehensive Assessment
               </button>
               <a
-                href="tel:+919988623407"
+                href="tel:+919555955595"
                 className="bg-white/10 backdrop-blur-sm border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/20 transition-all duration-300 flex items-center justify-center"
               >
                 <Phone className="mr-2 w-5 h-5" />

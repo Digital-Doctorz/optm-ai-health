@@ -56,7 +56,7 @@ export default function CervicalSpondylosisPage() {
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-gradient-to-r from-purple-700 to-pink-700 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-purple-800 hover:to-pink-800 transition-all duration-300 shadow-xl flex items-center justify-center group"
               >
                 {t('common.bookAssessment')}
@@ -169,7 +169,7 @@ export default function CervicalSpondylosisPage() {
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              onClick={() => setIsBookingModalOpen(true)}
+              onClick={() => window.location.href = 'tel:+919555955595'}
               className="bg-white text-purple-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-purple-50 transition-all duration-300 shadow-xl inline-flex items-center group"
             >
               {t('common.bookAssessment')}

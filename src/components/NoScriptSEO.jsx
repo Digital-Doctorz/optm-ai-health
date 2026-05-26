@@ -11,7 +11,7 @@ export default function NoScriptSEO() {
 
         {/* ── ORGANIZATION ── */}
         <article itemScope itemType="https://schema.org/MedicalOrganization">
-          <h1 itemProp="name">OPTM Healthcare — India's Leading Non-Surgical Pain Management Clinic</h1>
+          <h2 itemProp="name">OPTM Healthcare — India's Leading Non-Surgical Pain Management Clinic</h2>
           <span itemProp="telephone">+91-95559-55595</span>
           <link itemProp="url" href="https://www.optmhealthcare.com" />
           <p itemProp="description">

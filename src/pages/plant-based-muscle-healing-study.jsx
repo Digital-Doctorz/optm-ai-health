@@ -604,7 +604,7 @@ export default function PlantBasedMuscleHealingStudy() {
               </p>
               
               <motion.button
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 className="bg-white text-green-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-green-50 transition-all duration-300 shadow-2xl inline-flex items-center"

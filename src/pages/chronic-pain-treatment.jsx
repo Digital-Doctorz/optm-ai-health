@@ -38,7 +38,7 @@ export default function ChronicPainTreatmentPage() {
               Break free from the cycle of chronic pain with our scientifically-proven, natural, and non-surgical solutions.
             </p>
             <button 
-              onClick={() => setIsBookingModalOpen(true)}
+              onClick={() => window.location.href = 'tel:+919555955595'}
               className="mt-8 bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg transform hover:scale-105"
             >
               Get Your Pain-Free Life Back

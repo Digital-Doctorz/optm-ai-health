@@ -119,7 +119,7 @@ export default function PatientStoriesPage() {
           <h2 className="text-3xl font-bold mb-4">{t('patientStories.ctaTitle')}</h2>
           <p className="text-green-100 mb-8 text-lg">{t('patientStories.ctaSubtitle')}</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button onClick={() => setIsBookingModalOpen(true)} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
+            <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
               {t('bookingButton.text')}
             </button>
             <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">

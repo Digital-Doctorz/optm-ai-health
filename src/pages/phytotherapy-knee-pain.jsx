@@ -107,7 +107,7 @@ export default function PhytotherapyKneePain() {
               How OPTM's phyto-molecular protocol uses clinically tested plant compounds — not supplements — to reverse knee inflammation and regenerate cartilage at the molecular level.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button onClick={() => setIsBookingModalOpen(true)} className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg">
+              <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg">
                 Book ₹990 Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
@@ -303,7 +303,7 @@ export default function PhytotherapyKneePain() {
           <Leaf className="w-14 h-14 mx-auto mb-5 text-teal-200" />
           <h2 className="text-3xl font-bold mb-4">Get Your Personalised Phyto-Molecular Protocol</h2>
           <p className="text-teal-100 mb-8">₹990 biomarker assessment identifies which inflammatory pathways are active in your knee — so we can target them precisely.</p>
-          <button onClick={() => setIsBookingModalOpen(true)} className="bg-white text-teal-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-xl">
+          <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-teal-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-xl">
             Book My Assessment
           </button>
         </div>

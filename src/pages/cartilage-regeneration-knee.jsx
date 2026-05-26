@@ -63,7 +63,7 @@ export default function CartilageRegenerationKnee() {
               The molecular science behind cartilage repair — and how OPTM's phyto-molecular protocol triggers genuine regrowth without PRP, stem cells, or surgery.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button onClick={() => setIsBookingModalOpen(true)} className="bg-white text-emerald-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-emerald-50 transition-all shadow-lg">
+              <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-emerald-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-emerald-50 transition-all shadow-lg">
                 Book ₹990 Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
@@ -252,7 +252,7 @@ export default function CartilageRegenerationKnee() {
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Start Your Cartilage Repair Journey</h2>
           <p className="text-emerald-100 mb-8">₹990 includes 60+ biomarker tests, expert assessment, and a personalised phyto-molecular repair protocol.</p>
-          <button onClick={() => setIsBookingModalOpen(true)} className="bg-white text-emerald-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-emerald-50 transition-all shadow-xl">
+          <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-emerald-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-emerald-50 transition-all shadow-xl">
             Book My Assessment
           </button>
         </div>

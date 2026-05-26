@@ -44,10 +44,10 @@ export default function ConditionPageLayout({ pageData }) {
               {pageData.hero.subtitle}
             </motion.p>
             <motion.div variants={fadeInUp} className="mt-8 flex justify-center gap-4">
-              <a href="tel:+913340085555" className="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-full shadow-lg text-white bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 transform hover:scale-105 transition">
+              <a href="tel:+919555955595" className="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-full shadow-lg text-white bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 transform hover:scale-105 transition">
                 Call to Book in Kolkata
               </a>
-              <a href="tel:+91-33-4008-5555" className="inline-flex items-center justify-center px-6 py-3 border-2 border-purple-600 text-base font-medium rounded-full text-purple-600 bg-white hover:bg-purple-50 transition">
+              <a href="tel:+919555955595" className="inline-flex items-center justify-center px-6 py-3 border-2 border-purple-600 text-base font-medium rounded-full text-purple-600 bg-white hover:bg-purple-50 transition">
                 Call (033) 4008-5555
               </a>
             </motion.div>
@@ -147,7 +147,7 @@ export default function ConditionPageLayout({ pageData }) {
               <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.6, delay: 0.1 }} className="bg-gradient-to-br from-purple-600 to-blue-600 rounded-2xl p-8 text-white text-center">
                 <h3 className="text-2xl font-bold mb-4">Take the First Step to Relief</h3>
                 <p className="mb-6">Book your AI-powered assessment today and discover the true cause of your pain.</p>
-                <a href="tel:+913340085555" className="w-full bg-white text-purple-600 font-bold py-3 px-6 rounded-full hover:bg-gray-100 transition shadow-lg block text-center mt-4">
+                <a href="tel:+919555955595" className="w-full bg-white text-purple-600 font-bold py-3 px-6 rounded-full hover:bg-gray-100 transition shadow-lg block text-center mt-4">
                   Call to Book - ₹990
                 </a>
               </motion.div>

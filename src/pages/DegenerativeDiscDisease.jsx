@@ -54,7 +54,7 @@ export default function DegenerativeDiscDiseasePage() {
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-gradient-to-r from-blue-700 to-purple-700 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-blue-800 hover:to-purple-800 transition-all duration-300 shadow-xl flex items-center justify-center group"
               >
                 {t('common.bookAssessment')}
@@ -160,7 +160,7 @@ export default function DegenerativeDiscDiseasePage() {
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              onClick={() => setIsBookingModalOpen(true)}
+              onClick={() => window.location.href = 'tel:+919555955595'}
               className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all duration-300 shadow-xl inline-flex items-center group"
             >
               {t('common.bookAssessment')}

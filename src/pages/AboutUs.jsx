@@ -98,7 +98,7 @@ export default function AboutUs() {
               </p>
               <div className="flex flex-wrap gap-4">
                 <button
-                  onClick={() => setIsBookingModalOpen(true)}
+                  onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-green-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-green-700 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1"
                 >
                   {t('bookingButton.text')}
@@ -302,7 +302,7 @@ export default function AboutUs() {
                 For ₹990, you get a complete AI biomarker assessment, a one-on-one consultation with a pain specialist, and a personalised report that explains — in plain language — exactly what's going on in your body and what we can do about it. No pressure. No obligation. Just answers.
               </p>
               <button
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-green-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-green-50 transition-all shadow-xl transform hover:scale-105"
               >
                 Book My ₹990 Assessment

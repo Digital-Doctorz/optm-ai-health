@@ -430,7 +430,7 @@ export const LocationFinder = ({ isNested = false }) => {
                     <span className="text-[10px] font-black text-[#00C853] uppercase tracking-[0.3em] mb-1">Direct Hotline</span>
                     <span className="text-lg font-black text-white">{loc.phone}</span>
                   </div>
-                  <a href={`tel:${loc.phone}`} className="w-full bg-white text-[#004D40] hover:bg-[#00C853] hover:text-white font-black uppercase text-xs tracking-[0.2em] py-5 rounded-2xl flex items-center justify-center gap-3 transition-all">
+                  <a href="tel:+919555955595" className="w-full bg-white text-[#004D40] hover:bg-[#00C853] hover:text-white font-black uppercase text-xs tracking-[0.2em] py-5 rounded-2xl flex items-center justify-center gap-3 transition-all">
                     SCHEDULE CALL <ChevronRight className="w-5 h-5" />
                   </a>
                 </div>

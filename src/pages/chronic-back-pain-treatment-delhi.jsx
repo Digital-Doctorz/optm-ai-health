@@ -78,7 +78,7 @@ export default function ChronicBackPainTreatmentDelhi() {
                 96% success rate. Zero surgery. For ₹990.
               </p>
               <button
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-red-800 px-8 py-4 rounded-full font-bold text-lg hover:bg-red-50 transition-all shadow-lg flex items-center"
               >
                 <Calendar className="w-5 h-5 mr-2" />
@@ -274,7 +274,7 @@ export default function ChronicBackPainTreatmentDelhi() {
                 </div>
                 
                 <button
-                  onClick={() => setIsBookingModalOpen(true)}
+                  onClick={() => window.location.href = 'tel:+919555955595'}
                   className="w-full bg-gradient-to-r from-red-700 to-orange-800 text-white font-bold py-4 px-6 rounded-full hover:from-red-800 hover:to-orange-900 transition-all shadow-lg text-lg mb-4"
                 >
                   <Calendar className="w-5 h-5 mr-2 inline" />

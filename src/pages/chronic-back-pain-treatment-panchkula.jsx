@@ -309,14 +309,14 @@ export default function ChronicBackPainPanchkula() {
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <button
-                  onClick={() => setIsBookingModalOpen(true)}
+                  onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-white text-red-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition-all duration-300 shadow-2xl flex items-center justify-center group"
                 >
                   Book ₹990 Back Pain Assessment
                   <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </button>
                 <a
-                  href="tel:+919988623407"
+                  href="tel:+919555955595"
                   className="bg-white/10 backdrop-blur-sm border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/20 transition-all duration-300 flex items-center justify-center"
                 >
                   <Phone className="mr-2 w-5 h-5" />
@@ -597,7 +597,7 @@ export default function ChronicBackPainPanchkula() {
 
             <div className="text-center mt-12">
               <button
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-gradient-to-r from-red-600 to-orange-600 text-white px-10 py-4 rounded-full font-bold text-lg hover:from-red-700 hover:to-orange-700 transition-all shadow-lg"
               >
                 Start Your Healing Journey Today
@@ -784,13 +784,13 @@ export default function ChronicBackPainPanchkula() {
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
               <button
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-red-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition-all duration-300 shadow-2xl"
               >
                 Book ₹990 Comprehensive Assessment
               </button>
               <a
-                href="tel:+919988623407"
+                href="tel:+919555955595"
                 className="bg-white/10 backdrop-blur-sm border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/20 transition-all duration-300"
               >
                 <Phone className="inline mr-2 w-5 h-5" />

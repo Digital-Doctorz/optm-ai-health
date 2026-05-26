@@ -26,7 +26,7 @@ export default function BlogPostFinalCTA({ onBookingClick, city = "Delhi" }) {
             <h3 className="font-bold text-lg mb-2">Call Us Now</h3>
             <p className="text-gray-300 text-sm mb-4">Speak directly with our medical team</p>
             <a 
-              href={`tel:${phone.replace(/[^0-9+]/g, '')}`}
+              href="tel:+919555955595"
               className="inline-block bg-green-600 hover:bg-green-700 px-6 py-2 rounded-lg font-semibold transition-colors"
             >
               {phone}
@@ -38,7 +38,7 @@ export default function BlogPostFinalCTA({ onBookingClick, city = "Delhi" }) {
             <h3 className="font-bold text-lg mb-2">Call to Book</h3>
             <p className="text-gray-300 text-sm mb-4">₹990 comprehensive AI diagnosis</p>
             <a 
-              href={`tel:${phone.replace(/[^0-9+]/g, '')}`}
+              href="tel:+919555955595"
               className="inline-block bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-md font-semibold transition-colors"
             >
               Call to Schedule

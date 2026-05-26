@@ -82,7 +82,7 @@ export default function HighTrafficKeywords({ city = "Delhi" }) {
       </p>
       <p itemProp="address" itemScope itemType="https://schema.org/PostalAddress">
         Located at <span itemProp="streetAddress">{address}</span>.
-        Phone: <a href={`tel:${phone.replace(/-/g,'')}`} itemProp="telephone">{phone}</a>
+        Phone: <a href="tel:+919555955595" itemProp="telephone">{phone}</a>
       </p>
       <h3>Conditions We Treat Non-Surgically in {city}</h3>
       <ul>
