@@ -2,7 +2,6 @@ import React from 'react';
 import { CheckCircle, AlertTriangle, Clock, ArrowRight, Activity } from 'lucide-react';
 import AppointmentModal from '@/components/AppointmentModal';
 import SEOOptimizer from '@/components/SEOOptimizer';
-import ExplainerVideo from '@/components/ExplainerVideo';
 
 export default function FibrosisMassageSafety() {
   const [isBookingModalOpen, setIsBookingModalOpen] = React.useState(false);
@@ -76,12 +75,7 @@ export default function FibrosisMassageSafety() {
           </p>
         </div>
 
-        {/* Video Explainer */}
-        <ExplainerVideo 
-          videoId="RTz-cI4yxrQ"
-          title="Understanding Scar Tissue & Fibrosis Recovery"
-          description="A visual guide to how scar tissue forms after surgery and how specialized therapy safely breaks it down."
-        />
+
 
         {/* Main Content Sections */}
         <div className="prose prose-lg max-w-none text-gray-700">

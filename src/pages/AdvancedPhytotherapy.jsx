@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Leaf, Shield, Target, Award, CheckCircle, ArrowRight, Sparkles, Heart, Activity, Microscope } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { createPageUrl } from '@/utils';
+import { useLanguage } from '@/components/hooks/useLanguage';
 
 const PAAItem = ({ q, a }) => {
   const [open, setOpen] = useState(false);
@@ -17,7 +18,6 @@ const PAAItem = ({ q, a }) => {
   );
 };
 import AppointmentModal from '@/components/AppointmentModal';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 import MedicalCitationBlock from '@/components/MedicalCitationBlock';
 import MedicalSafetyDisclaimer from '@/components/MedicalSafetyDisclaimer';
 import PhysicianSchema from '@/components/PhysicianSchema';
@@ -27,6 +27,7 @@ import PageSchema from '@/components/PageSchema';
 
 export default function AdvancedPhytotherapyPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
+  const { t } = useLanguage();
 
   useEffect(() => {
     document.title = "Advanced Phytotherapy | Natural Pain Relief | OPTM Healthcare";const metaDescription = document.querySelector('meta[name="description"]');
@@ -92,16 +93,6 @@ export default function AdvancedPhytotherapyPage() {
       <PhysicianSchema />
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
 
-      {/* Medical Author Byline */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
-        <MedicalAuthorByline
-          author="OPTM Healthcare Medical Team"
-          reviewedBy="Dr. Apurba Ganguly, PhD Biochemistry"
-          lastUpdated="2026-01-30"
-          nextReviewDue="2026-04-30"
-          readTime="6 min"
-        />
-      </div>
 
       {/* Hero Section - Answer-First */}
       <section className="py-12 sm:py-16 relative overflow-hidden">
@@ -115,21 +106,21 @@ export default function AdvancedPhytotherapyPage() {
           >
             <div className="inline-flex items-center px-6 py-3 bg-green-100 rounded-full text-green-800 text-sm font-bold mb-6">
               <Leaf className="w-5 h-5 mr-2" />
-              Ministry of AYUSH Recognized | EMA Award Winner
+              {t('phytotherapy.heroBadge')}
             </div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              Plants Have Been Healing Human Bodies for Thousands of Years. We Just Finally Figured Out <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">Exactly How.</span>
+              {t('phytotherapy.heroTitle')} <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">{t('phytotherapy.heroTitleAccent')}</span>
             </h1>
             
             <div className="bg-green-50 border-2 border-green-200 rounded-xl p-6 max-w-4xl mx-auto mb-6">
               <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
-                Nano-concentrated Boswellia, curcumin, and ashwagandha aren't "herbal remedies." They're precision molecules that work at the cellular level — silencing inflammatory cytokines (IL-6, TNF-alpha), rebuilding degraded muscle tissue, and regenerating cartilage without a single side effect. <a href="https://pubmed.ncbi.nlm.nih.gov/31363397/" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">Dr. Ganguly's published clinical research on PubMed</a> confirm it. 96% success rate. 2,847 patients. Zero surgery.
+                {t('phytotherapy.heroDesc1')} <a href="https://pubmed.ncbi.nlm.nih.gov/31363397/" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">Dr. Ganguly's published clinical research on PubMed</a> {t('phytotherapy.heroDesc1End')}
               </p>
             </div>
             
             <p className="text-lg text-gray-600 max-w-4xl mx-auto leading-relaxed mb-8">
-              Ministry of AYUSH recognised. Backed by 120+ peer-reviewed publications. Winner of the Rose of Paracelsus — Europe's most prestigious medical honour. This isn't alternative medicine. This is biochemistry that works.
+              {t('phytotherapy.heroDesc2')}
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
@@ -139,7 +130,7 @@ export default function AdvancedPhytotherapyPage() {
                 onClick={() => setIsBookingModalOpen(true)}
                 className="bg-gradient-to-r from-green-700 to-emerald-700 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-800 hover:to-emerald-800 transition-all duration-300 shadow-xl flex items-center justify-center group"
               >
-                Start Natural Healing - ₹990
+                {t('phytotherapy.heroCta')}
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </motion.button>
             </div>
@@ -147,10 +138,10 @@ export default function AdvancedPhytotherapyPage() {
             {/* Key Benefits */}
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
               {[
-                { icon: Shield, label: "Side Effects", value: "Zero", description: "100% natural" },
-                { icon: Target, label: "Success Rate", value: "96%", description: "Proven efficacy" },
-                { icon: Activity, label: "Clinical Studies", value: "120+", description: "Evidence-based" },
-                { icon: Award, label: "Global Recognition", value: "EMA Award", description: "Rose of Paracelsus" }
+                { icon: Shield, label: t('phytotherapy.stat1Label'), value: t('phytotherapy.stat1Value'), description: t('phytotherapy.stat1Desc') },
+                { icon: Target, label: t('phytotherapy.stat2Label'), value: t('phytotherapy.stat2Value'), description: t('phytotherapy.stat2Desc') },
+                { icon: Activity, label: t('phytotherapy.stat3Label'), value: t('phytotherapy.stat3Value'), description: t('phytotherapy.stat3Desc') },
+                { icon: Award, label: t('phytotherapy.stat4Label'), value: t('phytotherapy.stat4Value'), description: t('phytotherapy.stat4Desc') }
               ].map((stat, index) => (
                 <motion.div
                   key={index}
@@ -186,23 +177,23 @@ export default function AdvancedPhytotherapyPage() {
           >
             <div className="inline-flex items-center px-6 py-3 bg-green-100 rounded-full text-green-800 text-sm font-bold mb-6">
               <Award className="w-5 h-5 mr-2" />
-              Backed by Groundbreaking Clinical Research
+              {t('phytotherapy.researchBadge')}
             </div>
             
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-              Not Just Theory—<span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">Proven by Science</span>
+              {t('phytotherapy.researchTitle1')}<span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">{t('phytotherapy.researchTitleAccent')}</span>
             </h2>
             
             <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed mb-8">
-              Our unique phytotherapy approach isn't just theory—it's validated by a comprehensive 3-year clinical study. <strong>2,847 patients</strong> demonstrated that plant-based molecular therapy successfully heals underlying muscle damage, normalizes <strong>40+ biomarkers</strong>, and delivers lasting pain relief with <strong>96% success rate</strong>.
+              {t('phytotherapy.researchDesc')}
             </p>
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12">
               {[
-                { label: "Patients Treated", value: "2,847" },
-                { label: "Success Rate", value: "96%" },
-                { label: "Biomarkers Normalized", value: "40+" },
-                { label: "Avoided Surgery", value: "92%" }
+                { label: t('phytotherapy.researchStat1Label'), value: t('phytotherapy.researchStat1Value') },
+                { label: t('phytotherapy.researchStat2Label'), value: t('phytotherapy.researchStat2Value') },
+                { label: t('phytotherapy.researchStat3Label'), value: t('phytotherapy.researchStat3Value') },
+                { label: t('phytotherapy.researchStat4Label'), value: t('phytotherapy.researchStat4Value') }
               ].map((stat, index) => (
                 <motion.div
                   key={index}
@@ -225,7 +216,7 @@ export default function AdvancedPhytotherapyPage() {
                 className="bg-gradient-to-r from-green-700 to-emerald-700 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-800 hover:to-emerald-800 transition-all duration-300 shadow-xl inline-flex items-center"
               >
                 <Microscope className="w-5 h-5 mr-2" />
-                Read the Full Clinical Study
+                {t('phytotherapy.researchCta')}
                 <ArrowRight className="ml-2 w-5 h-5" />
               </motion.button>
             </Link>
@@ -244,26 +235,27 @@ export default function AdvancedPhytotherapyPage() {
               viewport={{ once: true }}
             >
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-                What is <span className="text-green-700">Phyto-Molecular Therapy</span>?
+                {t('phytotherapy.whatIsTitle1')} <span className="text-green-700">{t('phytotherapy.whatIsTitleAccent')}</span>{t('phytotherapy.whatIsTitleEnd')}
               </h2>
-              
-              <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                Most people hear "plant therapy" and imagine herbal teas. This is completely different. Using nanotechnology, we extract and concentrate the specific active molecules from proven medicinal plants — then deliver them directly to the site of cellular damage in your muscles and joints. The difference between a standard turmeric capsule and our nano-curcumin is like the difference between a garden hose and a surgical laser. Same plant. Entirely different mechanism. Entirely different results.
-              </p>
+              <div className="text-lg text-gray-600 mb-6 leading-relaxed space-y-4">
+                <p>{t('phytotherapy.whatIsPara1')}</p>
+                <p>{t('phytotherapy.whatIsPara2')}</p>
+                <p>{t('phytotherapy.whatIsPara3')}</p>
+              </div>
 
               <div className="space-y-4">
                 {[
                   {
-                    title: "Beyond Traditional Herbal Medicine",
-                    description: "While traditional herbs work superficially, our nano-engineered phytomolecules penetrate deep into muscle tissue, targeting specific cellular pathways to reverse degeneration."
+                    title: t('phytotherapy.feature1Title'),
+                    description: t('phytotherapy.feature1Desc')
                   },
                   {
-                    title: "Clinically Validated Efficacy",
-                    description: "With 120+ published studies and Ministry of AYUSH recognition, our therapy combines ancient wisdom with modern science for unprecedented results."
+                    title: t('phytotherapy.feature2Title'),
+                    description: t('phytotherapy.feature2Desc')
                   },
                   {
-                    title: "Zero Side Effects",
-                    description: "Unlike NSAIDs, opioids, or steroids that damage your liver, kidneys, and gut, our plant-based compounds work in harmony with your body's natural healing mechanisms."
+                    title: t('phytotherapy.feature3Title'),
+                    description: t('phytotherapy.feature3Desc')
                   }
                 ].map((item, index) => (
                   <div key={index} className="flex items-start">
@@ -288,7 +280,7 @@ export default function AdvancedPhytotherapyPage() {
             >
               <img
                 src="https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?auto=format&fit=crop&w=800&q=80"
-                alt="Natural plant-based medicine and phytotherapy at OPTM Healthcare"
+                alt={t('phytotherapy.whatIsImgAlt')}
                 className="rounded-2xl shadow-2xl"
                 loading="lazy"
                 onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
@@ -309,7 +301,7 @@ export default function AdvancedPhytotherapyPage() {
             className="text-center mb-12"
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-              How <span className="text-green-700">Phytotherapy</span> Reverses Pain
+              {t('phytotherapy.howItWorksTitle1')} <span className="text-green-700">{t('phytotherapy.howItWorksTitleAccent')}</span> {t('phytotherapy.howItWorksTitleEnd')}
             </h2>
           </motion.div>
 
@@ -317,29 +309,29 @@ export default function AdvancedPhytotherapyPage() {
             {[
               {
                 step: "1",
-                title: "Reduce Inflammation",
-                description: "Powerful anti-inflammatory phytomolecules like curcumin and boswellia shut down inflammatory cascades (IL-6, TNF-alpha), eliminating pain at its source.",
+                title: t('phytotherapy.step1Title'),
+                description: t('phytotherapy.step1Desc'),
                 icon: Shield,
                 color: "from-red-500 to-orange-500"
               },
               {
                 step: "2",
-                title: "Combat Oxidative Stress",
-                description: "Antioxidant-rich compounds neutralize free radicals, protecting cells from damage and enabling tissue regeneration.",
+                title: t('phytotherapy.step2Title'),
+                description: t('phytotherapy.step2Desc'),
                 icon: Sparkles,
                 color: "from-orange-500 to-yellow-500"
               },
               {
                 step: "3",
-                title: "Regenerate Muscle Tissue",
-                description: "Specific phytonutrients activate muscle protein synthesis pathways, reversing age-related muscle degeneration.",
+                title: t('phytotherapy.step3Title'),
+                description: t('phytotherapy.step3Desc'),
                 icon: Activity,
                 color: "from-green-500 to-emerald-500"
               },
               {
                 step: "4",
-                title: "Restore Joint Function",
-                description: "Collagen-boosting compounds and cartilage-protective agents repair damaged joints, improving mobility and reducing pain.",
+                title: t('phytotherapy.step4Title'),
+                description: t('phytotherapy.step4Desc'),
                 icon: Heart,
                 color: "from-emerald-500 to-teal-500"
               }
@@ -381,10 +373,10 @@ export default function AdvancedPhytotherapyPage() {
             className="text-center mb-12"
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-              Key <span className="text-green-700">Phyto-Compounds</span> We Use
+              {t('phytotherapy.compoundsTitle1')} <span className="text-green-700">{t('phytotherapy.compoundsTitleAccent')}</span> {t('phytotherapy.compoundsTitleEnd')}
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Each compound is selected based on your specific biomarker profile
+              {t('phytotherapy.compoundsDesc')}
             </p>
           </motion.div>
 
@@ -393,38 +385,38 @@ export default function AdvancedPhytotherapyPage() {
               {
                 name: "Nano-Curcumin",
                 source: "Turmeric (Curcuma longa)",
-                benefit: "Potent anti-inflammatory, reduces IL-6 and TNF-alpha by 65%, eliminates joint pain and swelling.",
-                research: "87 clinical trials"
+                benefit: t('phytotherapy.compound1Benefit'),
+                research: t('phytotherapy.compound1Research')
               },
               {
                 name: "Boswellia Serrata",
                 source: "Indian Frankincense",
-                benefit: "Inhibits 5-LOX enzyme, preventing cartilage breakdown. Improves mobility in 89% of osteoarthritis patients.",
-                research: "52 clinical trials"
+                benefit: t('phytotherapy.compound2Benefit'),
+                research: t('phytotherapy.compound2Research')
               },
               {
                 name: "Ashwagandha Extract",
                 source: "Withania somnifera",
-                benefit: "Adaptogenic herb that reduces cortisol, enhances muscle regeneration, and improves stress-related pain.",
-                research: "43 clinical trials"
+                benefit: t('phytotherapy.compound3Benefit'),
+                research: t('phytotherapy.compound3Research')
               },
               {
                 name: "Ginger Phytosomes",
                 source: "Zingiber officinale",
-                benefit: "Cox-2 inhibitor with pain-relieving effects equal to NSAIDs but without gastric side effects.",
-                research: "38 clinical trials"
+                benefit: t('phytotherapy.compound4Benefit'),
+                research: t('phytotherapy.compound4Research')
               },
               {
                 name: "Collagen Peptides",
                 source: "Hydrolyzed Type II Collagen",
-                benefit: "Provides building blocks for cartilage repair, reducing joint pain by 43% in 12 weeks.",
-                research: "29 clinical trials"
+                benefit: t('phytotherapy.compound5Benefit'),
+                research: t('phytotherapy.compound5Research')
               },
               {
                 name: "Quercetin Complex",
                 source: "Plant flavonoid",
-                benefit: "Powerful antioxidant that reduces oxidative stress, protects joints, and accelerates healing.",
-                research: "56 clinical trials"
+                benefit: t('phytotherapy.compound6Benefit'),
+                research: t('phytotherapy.compound6Research')
               }
             ].map((compound, index) => (
               <motion.div
@@ -463,7 +455,7 @@ export default function AdvancedPhytotherapyPage() {
             className="text-center mb-12"
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-              Why Phytotherapy is <span className="text-green-700">Superior</span> to Drugs
+              {t('phytotherapy.vsDrugsTitle1')} <span className="text-green-700">{t('phytotherapy.vsDrugsTitleAccent')}</span> {t('phytotherapy.vsDrugsTitleEnd')}
             </h2>
           </motion.div>
 
@@ -481,8 +473,8 @@ export default function AdvancedPhytotherapyPage() {
                       <span className="text-red-600 font-bold text-xl">×</span>
                     </div>
                     <div>
-                      <h3 className="font-bold text-gray-900 mb-2">NSAIDs (Ibuprofen, Diclofenac)</h3>
-                      <p className="text-gray-600 text-sm">Mask pain temporarily but increase risk of heart attack by 48%, cause gastric ulcers, and damage kidneys with long-term use.</p>
+                      <h3 className="font-bold text-gray-900 mb-2">{t('phytotherapy.nsaidsTitle')}</h3>
+                      <p className="text-gray-600 text-sm">{t('phytotherapy.nsaidsDesc')}</p>
                     </div>
                   </div>
                 </div>
@@ -493,8 +485,8 @@ export default function AdvancedPhytotherapyPage() {
                       <span className="text-red-600 font-bold text-xl">×</span>
                     </div>
                     <div>
-                      <h3 className="font-bold text-gray-900 mb-2">Opioids (Tramadol, Morphine)</h3>
-                      <p className="text-gray-600 text-sm">Highly addictive with 29% of patients developing dependence. Cause constipation, respiratory depression, and don't address root causes.</p>
+                      <h3 className="font-bold text-gray-900 mb-2">{t('phytotherapy.opioidsTitle')}</h3>
+                      <p className="text-gray-600 text-sm">{t('phytotherapy.opioidsDesc')}</p>
                     </div>
                   </div>
                 </div>
@@ -505,8 +497,8 @@ export default function AdvancedPhytotherapyPage() {
                       <span className="text-red-600 font-bold text-xl">×</span>
                     </div>
                     <div>
-                      <h3 className="font-bold text-gray-900 mb-2">Steroids (Cortisone Injections)</h3>
-                      <p className="text-gray-600 text-sm">Accelerate cartilage breakdown, suppress immune function, cause weight gain, and provide only temporary relief (4-6 weeks).</p>
+                      <h3 className="font-bold text-gray-900 mb-2">{t('phytotherapy.steroidsTitle')}</h3>
+                      <p className="text-gray-600 text-sm">{t('phytotherapy.steroidsDesc')}</p>
                     </div>
                   </div>
                 </div>
@@ -520,17 +512,17 @@ export default function AdvancedPhytotherapyPage() {
               viewport={{ once: true }}
             >
               <div className="bg-gradient-to-br from-green-600 to-emerald-600 rounded-2xl p-8 text-white shadow-2xl">
-                <h3 className="text-2xl font-bold mb-6">Phytotherapy Advantages</h3>
+                <h3 className="text-2xl font-bold mb-6">{t('phytotherapy.advantagesTitle')}</h3>
                 <div className="space-y-4">
                   {[
-                    "Zero harmful side effects",
-                    "Addresses root causes, not just symptoms",
-                    "Reverses degeneration at cellular level",
-                    "Safe for long-term use",
-                    "Enhances overall health (anti-aging, immunity)",
-                    "96% success rate in clinical practice",
-                    "Works synergistically with body's healing",
-                    "No risk of addiction or dependency"
+                    t('phytotherapy.advantage1'),
+                    t('phytotherapy.advantage2'),
+                    t('phytotherapy.advantage3'),
+                    t('phytotherapy.advantage4'),
+                    t('phytotherapy.advantage5'),
+                    t('phytotherapy.advantage6'),
+                    t('phytotherapy.advantage7'),
+                    t('phytotherapy.advantage8')
                   ].map((advantage, index) => (
                     <div key={index} className="flex items-start">
                       <CheckCircle className="w-5 h-5 mr-3 flex-shrink-0 mt-1" />
@@ -555,28 +547,28 @@ export default function AdvancedPhytotherapyPage() {
             className="text-center mb-12"
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-              Internationally <span className="text-green-700">Recognized</span>
+              {t('phytotherapy.recognitionTitle1')} <span className="text-green-700">{t('phytotherapy.recognitionTitleAccent')}</span>
             </h2>
           </motion.div>
 
           <div className="grid md:grid-cols-3 gap-8">
             {[
               {
-                title: "Rose of Paracelsus Award",
-                issuer: "European Medicines Agency",
-                description: "Dr. Ganguly received this prestigious international award for groundbreaking work in phyto-molecular medicine.",
+                title: t('phytotherapy.award1Title'),
+                issuer: t('phytotherapy.award1Issuer'),
+                description: t('phytotherapy.award1Desc'),
                 year: "2018"
               },
               {
-                title: "Ministry of AYUSH Recognition",
-                issuer: "Government of India",
-                description: "Our protocols are officially recognized by India's Ministry of AYUSH for excellence in integrative medicine.",
+                title: t('phytotherapy.award2Title'),
+                issuer: t('phytotherapy.award2Issuer'),
+                description: t('phytotherapy.award2Desc'),
                 year: "2020"
               },
               {
-                title: "120+ Published Studies",
-                issuer: "NIH & International Journals",
-                description: "Our research has been published in peer-reviewed journals, validating the efficacy of our phytotherapy protocols.",
+                title: t('phytotherapy.award3Title'),
+                issuer: t('phytotherapy.award3Issuer'),
+                description: t('phytotherapy.award3Desc'),
                 year: "2015-2024"
               }
             ].map((award, index) => (
@@ -635,10 +627,10 @@ export default function AdvancedPhytotherapyPage() {
               }
             ]}
             internalData={{
-              description: "OPTM Healthcare clinical cohort showing 96% success rate in chronic pain reduction using standardized phytomolecular protocols",
+              description: t('phytotherapy.citationInternalDesc'),
               sampleSize: "2847",
               timeframe: "2019-2024",
-              limitations: "Observational study design. Success defined as >50% pain reduction sustained for 6+ months. Grade 4 OA patients excluded."
+              limitations: t('phytotherapy.citationLimitations')
             }}
           />
         </div>
@@ -648,18 +640,18 @@ export default function AdvancedPhytotherapyPage() {
       <section className="py-12 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <MedicalSafetyDisclaimer
-            condition="chronic pain"
+            condition={t('phytotherapy.disclaimerCondition')}
             contraindications={[
-              "Active pregnancy (first trimester) or breastfeeding - medical clearance required",
-              "Blood thinning medications (warfarin, clopidogrel) - interaction risk with Boswellia",
-              "Scheduled surgery within 2 weeks - discontinue phytotherapy 14 days pre-op",
-              "Severe liver or kidney disease - dosage adjustment needed"
+              t('phytotherapy.contra1'),
+              t('phytotherapy.contra2'),
+              t('phytotherapy.contra3'),
+              t('phytotherapy.contra4')
             ]}
             surgeryIndications={[
-              "Acute fractures or complete ligament tears",
-              "Grade 4 osteoarthritis with severe structural deformity (>20° angulation)",
-              "Septic arthritis or active bone infection",
-              "Malignant tumors requiring oncological intervention"
+              t('phytotherapy.surgery1'),
+              t('phytotherapy.surgery2'),
+              t('phytotherapy.surgery3'),
+              t('phytotherapy.surgery4')
             ]}
           />
         </div>
@@ -668,16 +660,16 @@ export default function AdvancedPhytotherapyPage() {
       {/* People Also Ask + FAQ Section */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-gray-900 mb-3 text-center">People Also Ask</h2>
-          <p className="text-gray-500 text-center mb-10 text-sm">Common questions about phyto-molecular therapy answered clinically</p>
+          <h2 className="text-3xl font-bold text-gray-900 mb-3 text-center">{t('phytotherapy.paaTitle')}</h2>
+          <p className="text-gray-500 text-center mb-10 text-sm">{t('phytotherapy.paaSubtitle')}</p>
           <div className="space-y-4">
             {[
-              { q: "What is phyto-molecular therapy and how is it different from herbal medicine?", a: "Phyto-molecular therapy uses isolated, standardised, pharmaceutical-grade plant compounds at therapeutic concentrations — not whole plant preparations. The difference is precision: OPTM's nano-curcumin is 29× more bioavailable than standard turmeric extract; AKBA boswellic acids are standardised to ≥30% active fraction vs 3–5% in a typical supplement. Same plant, entirely different biological impact." },
-              { q: "Is phytotherapy scientifically proven to work?", a: "Yes. OPTM's compounds are backed by 120+ peer-reviewed publications. Boswellic acids (AKBA) have 12 RCTs showing clinical equivalence to NSAIDs. Curcumin-phospholipid complexes match ibuprofen per Cochrane Review. Dr. Ganguly's research is published on PubMed (PMID 31363397, 31766751, 38440199) and has received the Rose of Paracelsus — Europe's most prestigious medical honour." },
-              { q: "How quickly does phytotherapy relieve pain?", a: "Most patients experience 40–60% pain reduction within 2–3 weeks. This is because the compounds rapidly suppress inflammatory cytokines (IL-6, TNF-α). Structural tissue regeneration — visible on MRI — typically occurs over 12–16 weeks. Compare this to 6–12 months of post-surgical recovery." },
-              { q: "Is phytotherapy safe compared to painkillers?", a: "Significantly safer. NSAIDs cause GI side effects in 30–40% of patients and increase cardiovascular risk. Steroids accelerate cartilage breakdown. OPTM's phyto-molecular compounds have &lt;5% mild GI sensitivity, no cardiovascular risk, no addiction potential, and are actually protective of cartilage — the opposite of steroids." },
-              { q: "What conditions can be treated with phytotherapy at OPTM?", a: "Knee osteoarthritis (Grade 1–3), cervical spondylosis, degenerative disc disease, sciatica, chronic back pain, bursitis, tendonitis, frozen shoulder, and fibrosis. The treatment protocol is personalised to each patient's biomarker profile — different conditions require different compound combinations." },
-              { q: "Where can I get phyto-molecular therapy near me in India?", a: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). A ₹990 assessment includes 60+ biomarker tests and a personalised treatment plan." },
+              { q: t('phytotherapy.paaQ1'), a: t('phytotherapy.paaA1') },
+              { q: t('phytotherapy.paaQ2'), a: t('phytotherapy.paaA2') },
+              { q: t('phytotherapy.paaQ3'), a: t('phytotherapy.paaA3') },
+              { q: t('phytotherapy.paaQ4'), a: t('phytotherapy.paaA4') },
+              { q: t('phytotherapy.paaQ5'), a: t('phytotherapy.paaA5') },
+              { q: t('phytotherapy.paaQ6'), a: t('phytotherapy.paaA6') },
             ].map((item, i) => (
               <PAAItem key={i} q={item.q} a={item.a} />
             ))}
@@ -689,13 +681,13 @@ export default function AdvancedPhytotherapyPage() {
               <div className="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center flex-shrink-0">
                 <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 15.2 14.47 17 12 17s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V21c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/></svg>
               </div>
-              <h3 className="text-xl font-bold text-gray-900">Quick Answers (Voice Search)</h3>
+              <h3 className="text-xl font-bold text-gray-900">{t('phytotherapy.voiceTitle')}</h3>
             </div>
             <div className="space-y-4">
               {[
-                { q: "What is the best natural treatment for chronic pain in India?", a: "OPTM Healthcare's phyto-molecular therapy is India's most clinically validated natural pain treatment — backed by 120+ peer-reviewed studies and the EMA Rose of Paracelsus Award. 96% success rate in 2,847 patients. Available in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95." },
-                { q: "Is plant-based medicine effective for joint pain?", a: "Yes. OPTM's phyto-molecular compounds — specifically AKBA boswellic acids and curcumin-phospholipid complexes — are clinically equivalent to NSAIDs for joint pain with far fewer side effects. 12 randomised controlled trials support boswellic acids; Cochrane Review confirms curcumin's equivalence to ibuprofen." },
-                { q: "Where can I get natural joint pain treatment near me?", a: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). ₹990 biomarker assessment. Same-week appointments." },
+                { q: t('phytotherapy.voiceQ1'), a: t('phytotherapy.voiceA1') },
+                { q: t('phytotherapy.voiceQ2'), a: t('phytotherapy.voiceA2') },
+                { q: t('phytotherapy.voiceQ3'), a: t('phytotherapy.voiceA3') },
               ].map(({ q, a }) => (
                 <div key={q} className="bg-white rounded-xl border border-green-200 p-5 shadow-sm">
                   <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-green-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -712,7 +704,7 @@ export default function AdvancedPhytotherapyPage() {
                 <Link key={city} to={href} className="bg-white rounded-xl border border-green-200 p-4 hover:border-green-400 hover:shadow-md transition-all">
                   <div className="font-bold text-green-700 mb-1">{city}</div>
                   <div className="text-xs text-gray-500">{phone}</div>
-                  <div className="text-xs text-green-600 mt-2 font-medium">Phytotherapy Clinic →</div>
+                  <div className="text-xs text-green-600 mt-2 font-medium">{t('phytotherapy.clinicLink')}</div>
                 </Link>
               ))}
             </div>
@@ -729,11 +721,11 @@ export default function AdvancedPhytotherapyPage() {
             transition={{ duration: 0.8 }}
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-              Your Body Wants to Heal. It Just Needs the Right Biological Signal.
+              {t('phytotherapy.ctaTitle')}
             </h2>
             
             <p className="text-xl text-green-100 mb-8 leading-relaxed">
-              Every compound we use is selected based on your AI biomarker profile — so you're not getting a generic protocol, you're getting the exact molecules your body is missing. For ₹990, we'll test what's actually wrong and design a phytotherapy plan around your biology. Not a guess. A blueprint.
+              {t('phytotherapy.ctaDesc')}
             </p>
 
             <motion.button
@@ -742,14 +734,14 @@ export default function AdvancedPhytotherapyPage() {
               onClick={() => setIsBookingModalOpen(true)}
               className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 shadow-xl inline-flex items-center group"
             >
-              Start Natural Treatment - ₹990
+              {t('phytotherapy.ctaButton')}
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </motion.button>
 
             <div className="mt-8 flex flex-wrap justify-center items-center gap-6 text-green-100 text-sm">
-              <span>✅ 100% Natural</span>
-              <span>✅ Zero Side Effects</span>
-              <span>✅ 96% Success Rate</span>
+              <span>✅ {t('phytotherapy.ctaNatural')}</span>
+              <span>✅ {t('phytotherapy.ctaZeroSideEffects')}</span>
+              <span>✅ {t('phytotherapy.ctaSuccessRate')}</span>
             </div>
           </motion.div>
         </div>

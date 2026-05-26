@@ -53,9 +53,9 @@ export default function KneeCartilageRepair() {
               The conventional view that damaged cartilage "cannot heal" is wrong. Here's the biology, the method, and the clinical evidence.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button onClick={() => setIsBookingModalOpen(true)} className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg">
-                Start Cartilage Assessment – ₹990
-              </button>
+              <a href="tel:+919555955595" className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg inline-flex items-center justify-center">
+                Call to Book Assessment – ₹990
+              </a>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
               </a>
@@ -153,9 +153,9 @@ export default function KneeCartilageRepair() {
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Start Your Cartilage Regeneration Programme</h2>
           <p className="text-teal-100 mb-8 text-lg">₹990 comprehensive assessment — biomarkers, diagnosis, personalised regeneration plan.</p>
-          <button onClick={() => setIsBookingModalOpen(true)} className="bg-white text-teal-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-xl">
-            Book Assessment
-          </button>
+          <a href="tel:+919555955595" className="bg-white text-teal-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-xl inline-block mt-4">
+            Call to Book
+          </a>
         </div>
       </section>
 

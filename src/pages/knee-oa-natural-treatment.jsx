@@ -237,7 +237,7 @@ export default function KneeOANaturalTreatment() {
               },
               {
                 q: "What natural treatment works for knee osteoarthritis near me?",
-                a: "OPTM Healthcare offers natural knee OA treatment at clinics in Delhi, Kolkata, and Panchkula. Our approach uses clinically tested plant compounds and biomarker diagnostics — not generic supplements. Book online or call +91-9555-9555-95."
+                a: "OPTM Healthcare offers natural knee OA treatment at clinics in Delhi, Kolkata, and Panchkula. Our approach uses clinically tested plant compounds and biomarker diagnostics — not generic supplements. Call +91-9555-9555-95."
               },
               {
                 q: "How long does natural knee arthritis treatment take?",

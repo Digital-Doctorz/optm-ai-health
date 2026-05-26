@@ -9,6 +9,7 @@ import PublishedJournalsSection from '../components/PublishedJournalsSection';
 
 export default function AboutUs() {
   const { t } = useLanguage();
+
   const [isBookingModalOpen, setIsBookingModalOpen] = React.useState(false);
 
   const founderSchema = {
@@ -237,18 +238,18 @@ export default function AboutUs() {
           <div className="grid md:grid-cols-2 gap-12">
              <div className="bg-blue-50 rounded-2xl p-8 lg:p-10 border border-blue-100">
                <Target className="w-12 h-12 text-blue-600 mb-6" />
-               <h3 className="text-2xl font-bold text-gray-900 mb-4">Our Mission</h3>
+<h3 className="text-2xl font-bold text-gray-900 mb-4">{t('aboutUs.mission')}</h3>
                <p className="text-lg text-gray-700 leading-relaxed">
-                 To make precision, AI-driven pain treatment accessible to every patient across India — not just the privileged few. We believe nobody should have to choose between living in pain and risking their life on an operating table. So we built a third option: <strong>science-backed, root-cause treatment that works.</strong> For real people. With real results.
+                  {t('aboutUs.missionContent')}
                </p>
              </div>
              
              <div className="bg-green-50 rounded-2xl p-8 lg:p-10 border border-green-100">
                <Heart className="w-12 h-12 text-green-600 mb-6" />
-               <h3 className="text-2xl font-bold text-gray-900 mb-4">Our Vision</h3>
-               <p className="text-lg text-gray-700 leading-relaxed">
-                 A world where <em>"you'll just have to live with it"</em> is no longer an acceptable medical answer. We envision a future where every person with chronic pain gets a precise biological diagnosis — not a guess — and a personalised treatment plan that gives them back their mobility, their sleep, and their joy. That future exists today at OPTM.
-               </p>
+<h3 className="text-2xl font-bold text-gray-900 mb-4">{t('aboutUs.vision')}</h3>
+                <p className="text-lg text-gray-700 leading-relaxed">
+                  {t('aboutUs.visionContent')}
+                </p>
              </div>
           </div>
         </div>

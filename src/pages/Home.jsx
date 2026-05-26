@@ -12,7 +12,7 @@ const AwardsCarousel = React.lazy(() => import("../components/AwardsCarousel"));
 const ProblemSection = React.lazy(() => import("../components/ProblemSection"));
 const ProcessSection = React.lazy(() => import("../components/ProcessSection"));
 const ScientificRevolutionSection = React.lazy(() => import("../components/ScientificRevolutionSection"));
-const VideoTestimonialsSection = React.lazy(() => import("../components/VideoTestimonialsSection"));
+
 const LeadershipTestimonialsSection = React.lazy(() => import("../components/LeadershipTestimonialsSection"));
 const TeamSection = React.lazy(() => import("../components/TeamSection"));
 const FAQSection = React.lazy(() => import("../components/FAQSection"));
@@ -69,7 +69,7 @@ export default function Home() {
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><ProblemSection /></ErrorBoundary></React.Suspense></div>
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><ProcessSection /></ErrorBoundary></React.Suspense></div>
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><ScientificRevolutionSection /></ErrorBoundary></React.Suspense></div>
-          <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><VideoTestimonialsSection /></ErrorBoundary></React.Suspense></div>
+
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><LeadershipTestimonialsSection /></ErrorBoundary></React.Suspense></div>
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><TeamSection /></ErrorBoundary></React.Suspense></div>
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><FAQSection /></ErrorBoundary></React.Suspense></div>

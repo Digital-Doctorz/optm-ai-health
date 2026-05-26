@@ -51,13 +51,13 @@ export default function FibrosisTherapy() {
             <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
               <div>
                 <div className="inline-block bg-green-100 text-green-800 px-4 py-1 rounded-full text-sm font-semibold mb-6">
-                  Advanced Soft Tissue Healing
+                  {t('muscleFibrosis.heroBadge')}
                 </div>
                 <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
-                  What Is the Best Treatment for <span className="text-green-600">Muscle Fibrosis</span>?
+                  {t('muscleFibrosis.heroTitle')}<span className="text-green-600">{t('muscleFibrosis.heroTitleHighlight')}</span>{t('muscleFibrosis.heroTitlePost')}
                 </h1>
                 <p className="text-xl text-gray-600 mb-8 font-medium">
-                  The most effective treatment for muscle fibrosis combines phyto-molecular therapy to chemically soften scar tissue with targeted myofascial release. At OPTM Healthcare, our protocol restores elasticity and eliminates chronic stiffness without the need for painful injections or surgery.
+                  {t('muscleFibrosis.heroSubtitle')}
                 </p>
                 
                 <MedicallyReviewedBy />
@@ -65,14 +65,14 @@ export default function FibrosisTherapy() {
                 <div className="flex flex-wrap gap-4 mt-6">
                   <a href="tel:+919555955595" className="bg-green-600 text-white px-8 py-3 rounded-full font-bold hover:bg-green-700 transition-colors flex items-center">
                     <Phone className="w-5 h-5 mr-2" />
-                    Book Assessment
+                    {t('muscleFibrosis.heroCta')}
                   </a>
                 </div>
               </div>
               <div className="relative">
                 <ImageOptimizer
                   src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=80"
-                  alt="Fibrosis Therapy Treatment"
+                  alt={t('muscleFibrosis.heroImageAlt')}
                   width={600}
                   height={400}
                   className="rounded-2xl shadow-xl"
@@ -86,32 +86,32 @@ export default function FibrosisTherapy() {
         <section className="py-16">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <h2 className="text-3xl font-bold mb-6">Understanding Muscle Fibrosis</h2>
+              <h2 className="text-3xl font-bold mb-6">{t('muscleFibrosis.understandingTitle')}</h2>
               <p className="text-lg text-gray-600 leading-relaxed mb-12">
-                Fibrosis occurs when healthy muscle tissue is replaced by fibrous connective tissue (scar tissue) due to chronic inflammation, injury, or overuse. This hardens the muscles, restricts movement, and causes persistent pain that standard massage cannot fix.
+                {t('muscleFibrosis.understandingDesc')}
               </p>
             </div>
             
             <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto mb-12">
-               <div className="bg-white p-6 rounded-xl shadow-md">
-                 <h3 className="text-xl font-bold mb-4">Fibrosis Recovery Rate</h3>
-                 <p className="text-gray-600 mb-4 text-sm">Comparison of mobility restoration after 12 weeks.</p>
-                 <DataVisualization 
-                   title="" 
-                   subtitle=""
-                   data={[
-                     { name: 'Standard PT', value: 45, color: '#94a3b8' },
-                     { name: 'OPTM Protocol', value: 88, color: '#22c55e' }
-                   ]}
-                 />
-               </div>
+                <div className="bg-white p-6 rounded-xl shadow-md">
+                  <h3 className="text-xl font-bold mb-4">{t('muscleFibrosis.recoveryTitle')}</h3>
+                  <p className="text-gray-600 mb-4 text-sm">{t('muscleFibrosis.recoveryDesc')}</p>
+                  <DataVisualization 
+                    title="" 
+                    subtitle=""
+                    data={[
+                      { name: t('muscleFibrosis.chartStandardPT'), value: 45, color: '#94a3b8' },
+                      { name: t('muscleFibrosis.chartOptmProtocol'), value: 88, color: '#22c55e' }
+                    ]}
+                  />
+                </div>
                
                <div className="space-y-6">
-                 {[
-                  { title: "Restricted Mobility", desc: "Stiffness that doesn't go away with stretching." },
-                  { title: "Chronic Inflammation", desc: "Persistent swelling and deep tissue pain." },
-                  { title: "Muscle Weakness", desc: "Reduced power due to loss of healthy tissue." }
-                ].map((item, i) => (
+                  {[
+                   { title: t('muscleFibrosis.item1Title'), desc: t('muscleFibrosis.item1Desc') },
+                   { title: t('muscleFibrosis.item2Title'), desc: t('muscleFibrosis.item2Desc') },
+                   { title: t('muscleFibrosis.item3Title'), desc: t('muscleFibrosis.item3Desc') }
+                 ].map((item, i) => (
                   <div key={i} className="bg-gray-50 p-6 rounded-xl border border-gray-100 flex items-start">
                     <Activity className="w-8 h-8 text-green-600 mr-4 mt-1 flex-shrink-0" />
                     <div>
@@ -129,18 +129,18 @@ export default function FibrosisTherapy() {
         <section className="py-16 bg-green-50">
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
-              <h2 className="text-3xl font-bold text-center mb-12">Our Specialized Approach</h2>
+              <h2 className="text-3xl font-bold text-center mb-12">{t('muscleFibrosis.approachTitle')}</h2>
               <div className="grid md:grid-cols-2 gap-8">
                 <div className="bg-white p-8 rounded-xl shadow-sm">
                   <h3 className="text-2xl font-bold mb-4 flex items-center">
                     <ShieldCheck className="w-6 h-6 text-green-600 mr-2" />
-                    Phytotherapy Applications
+                    {t('muscleFibrosis.phytotherapyTitle')}
                   </h3>
                   <p className="text-gray-600 mb-4">
-                    We use specialized herbal pastes and oils that penetrate deep into the muscle layers to soften hardened tissue and reduce inflammation naturally.
+                    {t('muscleFibrosis.phytotherapyDesc')}
                   </p>
                   <ul className="space-y-2">
-                    {["Deep tissue penetration", "Anti-inflammatory action", "Restores tissue elasticity"].map((pt, i) => (
+                    {[t('muscleFibrosis.phytotherapy1'), t('muscleFibrosis.phytotherapy2'), t('muscleFibrosis.phytotherapy3')].map((pt, i) => (
                       <li key={i} className="flex items-center text-gray-700">
                         <CheckCircle className="w-4 h-4 text-green-500 mr-2" /> {pt}
                       </li>
@@ -151,13 +151,13 @@ export default function FibrosisTherapy() {
                 <div className="bg-white p-8 rounded-xl shadow-sm">
                   <h3 className="text-2xl font-bold mb-4 flex items-center">
                     <ShieldCheck className="w-6 h-6 text-green-600 mr-2" />
-                    Myofascial Release
+                    {t('muscleFibrosis.myofascialTitle')}
                   </h3>
                   <p className="text-gray-600 mb-4">
-                    Targeted manual therapy techniques designed to break down scar tissue adhesions and realign muscle fibers for improved function.
+                    {t('muscleFibrosis.myofascialDesc')}
                   </p>
                   <ul className="space-y-2 mb-6">
-                    {["Breaks down adhesions", "Improves blood flow", "Enhances range of motion"].map((pt, i) => (
+                    {[t('muscleFibrosis.myofascial1'), t('muscleFibrosis.myofascial2'), t('muscleFibrosis.myofascial3')].map((pt, i) => (
                       <li key={i} className="flex items-center text-gray-700">
                         <CheckCircle className="w-4 h-4 text-green-500 mr-2" /> {pt}
                       </li>
@@ -168,7 +168,7 @@ export default function FibrosisTherapy() {
                     to="/fibrosis-massage-safety" 
                     className="inline-flex items-center text-green-700 font-semibold hover:text-green-800 border border-green-200 px-4 py-2 rounded-lg bg-green-50 hover:bg-green-100 transition-colors text-sm"
                   >
-                    Is Massage Safe After Surgery? Read the Guide
+                    {t('muscleFibrosis.guideLink')}
                     <Activity className="ml-2 w-4 h-4" />
                   </Link>
                 </div>

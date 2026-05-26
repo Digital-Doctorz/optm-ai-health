@@ -240,7 +240,7 @@ export default function NonSurgicalKneeGuide() {
           <div className="space-y-5 mb-8">
             {[
               { q: "What is the best non-surgical treatment for knee pain?", a: "The best non-surgical knee treatment is a combination of AI biomarker diagnostics, phyto-molecular therapy, and targeted muscle rehabilitation — as practised at OPTM Healthcare. This protocol achieves 89% surgery avoidance in Grade 1–3 OA patients. Call +91-9555-9555-95 to start." },
-              { q: "Is there a non-surgical knee pain clinic near me?", a: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Same-week appointments available. Call +91-9555-9555-95 or book online." },
+              { q: "Is there a non-surgical knee pain clinic near me?", a: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Same-week appointments available. Call +91-9555-9555-95." },
               { q: "How quickly does non-surgical knee treatment work?", a: "Most patients experience 40–60% pain relief within 2–3 weeks of starting OPTM's phyto-molecular protocol. Full structural reversal of OA takes 12–16 weeks — much faster than 6–12 months of surgical recovery." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-green-200 p-5 shadow-sm">

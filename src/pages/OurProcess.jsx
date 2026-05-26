@@ -2,7 +2,6 @@ import React, { useEffect } from "react";
 import { motion } from "framer-motion";
 import { Search, FileText, Zap, Target, ArrowRight, Clock, CheckCircle, Award, MapPin } from "lucide-react";
 import { useLanguage } from '@/components/hooks/useLanguage';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 import EvidenceBlock from '@/components/EvidenceBlock';
 
 const PROCESS_EVIDENCE = [
@@ -139,10 +138,6 @@ export default function OurProcessPage() {
 
   return (
     <section id="process" className="py-16 sm:py-20 bg-gradient-to-br from-gray-50 to-green-50 relative overflow-hidden">
-      {/* Author Byline */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-4">
-        <MedicalAuthorByline />
-      </div>
 
       {/* HowTo Schema Markup */}
       <script
