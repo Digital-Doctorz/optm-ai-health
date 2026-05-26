@@ -46,7 +46,8 @@ export function LanguageProvider({ children }) {
         if (typeof val === 'object' && !Array.isArray(val)) {
           // Check if this object is a translation leaf
           if (val[language] !== undefined || val['en'] !== undefined) {
-             return val[language] !== undefined ? val[language] : val['en'];
+             const str = val[language] !== undefined ? val[language] : val['en'];
+             return getTranslation(str);
           }
           
           // If it's a nested structure (like an object of translations)

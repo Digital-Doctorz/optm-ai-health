@@ -52,7 +52,7 @@ export default function KneeTendonitisPage() {
               Chronic tendon pain doesn't respond to rest alone. Our tissue-repair protocol targets inflamed tendons at a cellular level — getting you back to activity faster and permanently.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button onClick={() => setIsBookingModalOpen(true)} className="bg-white text-orange-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition-all shadow-lg">
+              <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-orange-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition-all shadow-lg">
                 Book ₹990 Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
@@ -143,7 +143,7 @@ export default function KneeTendonitisPage() {
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Tired of Tendon Pain Ruining Your Training?</h2>
           <p className="text-orange-100 mb-8">Book your ₹990 assessment and get a personalised tendon recovery plan.</p>
-          <button onClick={() => setIsBookingModalOpen(true)} className="bg-white text-orange-600 px-10 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition-all shadow-xl">Book My Assessment</button>
+          <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-orange-600 px-10 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition-all shadow-xl">Book My Assessment</button>
         </div>
       </section>
 

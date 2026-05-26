@@ -332,7 +332,7 @@ export default function ExpertisePage() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
-              <a href="tel:+919123323126" className="bg-white text-green-700 px-6 py-3 text-base sm:px-8 sm:py-4 sm:text-lg rounded-full font-bold hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-lg">
+              <a href="tel:+919555955595" className="bg-white text-green-700 px-6 py-3 text-base sm:px-8 sm:py-4 sm:text-lg rounded-full font-bold hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-lg">
                 {t('bookingButton.text')}
               </a>
               <button className="border-2 border-white/40 text-white px-6 py-3 text-base sm:px-8 sm:py-4 sm:text-lg rounded-full font-bold hover:bg-white/10 transition-all duration-300 backdrop-blur-sm">

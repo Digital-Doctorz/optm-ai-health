@@ -338,7 +338,7 @@ export default function PainManagementKolkataPage() {
                   {/* Enhanced CTA Buttons */}
                   <motion.div variants={fadeInUp} className="flex flex-col sm:flex-row gap-3 mb-6 justify-center lg:justify-start">
                     <a
-                      href="tel:+913340085555"
+                      href="tel:+919555955595"
                       className="group inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white font-bold rounded-full text-sm sm:text-base hover:from-purple-700 hover:to-pink-700 transform hover:scale-105 transition-all shadow-lg hover:shadow-xl"
                     >
                       <Calendar className="w-4 h-4 mr-2 group-hover:animate-bounce" />
@@ -346,7 +346,7 @@ export default function PainManagementKolkataPage() {
                       <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
                     </a>
                     <a
-                      href={`tel:${locationDetails.phone}`}
+                      href="tel:+919555955595"
                       className="inline-flex items-center justify-center px-6 py-3 border-2 border-purple-600 text-purple-600 font-bold rounded-full text-sm sm:text-base hover:bg-purple-50 transition-all shadow-lg hover:shadow-xl"
                     >
                       <Phone className="w-4 h-4 mr-2" />
@@ -719,7 +719,7 @@ export default function PainManagementKolkataPage() {
                     <p className="text-purple-600 text-sm">AI Diagnosis + Full Consultation</p>
                   </div>
                   <a
-                    href="tel:+913340085555"
+                    href="tel:+919555955595"
                     className="w-full bg-gradient-to-r from-purple-600 to-purple-700 text-white font-bold py-3 px-6 rounded-full hover:from-purple-700 hover:to-purple-800 transition-all shadow-lg block text-center"
                   >
                     Call to Book - ₹990

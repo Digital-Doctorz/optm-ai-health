@@ -243,7 +243,7 @@ export default function FrozenShoulderPage() {
               <p className="text-gray-600 text-center mb-6">{t('frozenShoulder.ctaSubtitle')}</p>
               
               <button
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="w-full bg-gradient-to-r from-purple-600 to-blue-600 text-white font-bold py-3 px-6 rounded-full hover:from-purple-700 hover:to-blue-700 transition-all shadow-lg flex items-center justify-center text-lg"
               >
                 <Calendar className="w-5 h-5 mr-2" />
@@ -252,7 +252,7 @@ export default function FrozenShoulderPage() {
               <p className="text-center text-gray-600 font-bold text-2xl my-4">₹990/-</p>
 
               <div className="border-t pt-4 mt-4 space-y-3">
-                <a href="tel:+913340085555" className="flex items-center text-gray-700 hover:text-purple-600">
+                <a href="tel:+919555955595" className="flex items-center text-gray-700 hover:text-purple-600">
                   <Phone className="w-5 h-5 mr-3 text-purple-500"/>
                   <span className="font-semibold">+91-33-4008-5555</span>
                 </a>

@@ -50,7 +50,7 @@ export default function BiomarkerDiagnosticsPage() {
             transition={{ delay: 0.4, duration: 0.8 }}
           >
             <button
-              onClick={() => setIsBookingModalOpen(true)}
+              onClick={() => window.location.href = 'tel:+919555955595'}
               className="bg-white text-indigo-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-indigo-50 transition-all duration-300 transform hover:scale-105 shadow-xl"
             >
               Book Your Biomarker Test - ₹990
@@ -144,7 +144,7 @@ export default function BiomarkerDiagnosticsPage() {
             Move beyond symptom management. Get the precise data you need to heal for good.
           </p>
           <button
-            onClick={() => setIsBookingModalOpen(true)}
+            onClick={() => window.location.href = 'tel:+919555955595'}
             className="bg-white text-indigo-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-indigo-50 transition-all duration-300 transform hover:scale-105 shadow-xl"
           >
             Schedule Your Biomarker Test Today

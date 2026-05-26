@@ -73,7 +73,7 @@ export default function KneeJointDegenerationTherapyDelhi() {
                 Strengthen and Restore Knee Function Naturally
               </p>
               <button
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg flex items-center"
               >
                 <Calendar className="w-5 h-5 mr-2" />
@@ -263,7 +263,7 @@ export default function KneeJointDegenerationTherapyDelhi() {
                 </div>
                 
                 <button
-                  onClick={() => setIsBookingModalOpen(true)}
+                  onClick={() => window.location.href = 'tel:+919555955595'}
                   className="w-full bg-gradient-to-r from-teal-600 to-cyan-700 text-white font-bold py-4 px-6 rounded-full hover:from-teal-700 hover:to-cyan-800 transition-all shadow-lg text-lg mb-4"
                 >
                   <Calendar className="w-5 h-5 mr-2 inline" />

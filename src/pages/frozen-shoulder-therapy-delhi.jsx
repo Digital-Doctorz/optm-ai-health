@@ -70,7 +70,7 @@ export default function FrozenShoulderTherapyDelhi() {
                 Targeted Pain Relief & Mobility Restoration
               </p>
               <button
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-indigo-800 px-8 py-4 rounded-full font-bold text-lg hover:bg-indigo-50 transition-all shadow-lg flex items-center"
               >
                 <Calendar className="w-5 h-5 mr-2" />
@@ -256,7 +256,7 @@ export default function FrozenShoulderTherapyDelhi() {
                 </div>
                 
                 <button
-                  onClick={() => setIsBookingModalOpen(true)}
+                  onClick={() => window.location.href = 'tel:+919555955595'}
                   className="w-full bg-gradient-to-r from-indigo-600 to-blue-800 text-white font-bold py-4 px-6 rounded-full hover:from-indigo-700 hover:to-blue-900 transition-all shadow-lg text-lg mb-4"
                 >
                   <Calendar className="w-5 h-5 mr-2 inline" />

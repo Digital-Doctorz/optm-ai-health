@@ -57,7 +57,7 @@ export default function KneeOAReversal() {
               89% of 50,000+ patients at OPTM Healthcare reversed Grade 1–3 knee OA entirely without surgery, using our AI-guided phyto-molecular protocol.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button onClick={() => setIsBookingModalOpen(true)} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
+              <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
                 Check If My Knee Qualifies — ₹990
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
@@ -201,7 +201,7 @@ export default function KneeOAReversal() {
           <TrendingUp className="w-12 h-12 text-green-200 mx-auto mb-4" />
           <h2 className="text-3xl font-bold mb-4">Find Out If Your OA Can Be Reversed</h2>
           <p className="text-green-100 mb-8 text-lg">Our ₹990 assessment includes 40+ biomarker tests and a personalised reversal report.</p>
-          <button onClick={() => setIsBookingModalOpen(true)} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
+          <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
             Book My Reversal Assessment
           </button>
         </div>

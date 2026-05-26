@@ -64,14 +64,14 @@ export default function SlippedDiscTreatmentPanchkula() {
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
               <button
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-full font-bold text-lg transition-all shadow-xl flex items-center justify-center group"
               >
                 Book ₹990 Assessment
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </button>
               <a
-                href="tel:+919988623407"
+                href="tel:+919555955595"
                 className="bg-white/10 backdrop-blur-sm border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/20 transition-all flex items-center justify-center"
               >
                 <Phone className="mr-2 w-5 h-5" />
@@ -207,7 +207,7 @@ export default function SlippedDiscTreatmentPanchkula() {
               </div>
               <div className="flex items-center justify-center mb-6">
                 <Phone className="w-6 h-6 text-blue-600 mr-3" />
-                <a href="tel:+919988623407" className="text-blue-700 font-semibold text-lg hover:text-blue-800">
+                <a href="tel:+919555955595" className="text-blue-700 font-semibold text-lg hover:text-blue-800">
                   +91-99886-23407
                 </a>
               </div>
@@ -217,7 +217,7 @@ export default function SlippedDiscTreatmentPanchkula() {
             </div>
 
             <button
-              onClick={() => setIsBookingModalOpen(true)}
+              onClick={() => window.location.href = 'tel:+919555955595'}
               className="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-blue-700 hover:to-indigo-700 transition-all shadow-xl"
             >
               Book Your Assessment Now

@@ -52,7 +52,7 @@ export default function KneeCartilageDamagePage() {
               Your MRI shows cartilage damage. Your doctor says surgery is the only option. Before you agree — 89% of our patients with Grade 1–3 damage avoid surgery with our regenerative protocol.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button onClick={() => setIsBookingModalOpen(true)} className="bg-white text-red-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-red-50 transition-all shadow-lg">
+              <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-red-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-red-50 transition-all shadow-lg">
                 Book ₹990 Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
@@ -138,7 +138,7 @@ export default function KneeCartilageDamagePage() {
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Don't Let Cartilage Damage Progress to Surgery</h2>
           <p className="text-red-100 mb-8">Early treatment achieves the best results. Book now for your ₹990 cartilage assessment.</p>
-          <button onClick={() => setIsBookingModalOpen(true)} className="bg-white text-red-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-red-50 transition-all shadow-xl">Book My Assessment</button>
+          <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-red-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-red-50 transition-all shadow-xl">Book My Assessment</button>
         </div>
       </section>
 

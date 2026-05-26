@@ -42,7 +42,7 @@ export default function AIPoweredPainManagementPage() {
               Our AI-Powered Pain Management system goes beyond symptoms to reveal the true biological source of your pain.
             </p>
             <button 
-              onClick={() => setIsBookingModalOpen(true)}
+              onClick={() => window.location.href = 'tel:+919555955595'}
               className="mt-8 bg-gradient-to-r from-green-500 to-emerald-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-600 hover:to-emerald-700 transition-all shadow-lg transform hover:scale-105"
             >
               Get Your AI-Powered Assessment

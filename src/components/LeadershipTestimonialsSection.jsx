@@ -4,85 +4,7 @@ import { Star, Quote, X } from "lucide-react";
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from './AppointmentModal';
 
-// Floating Reviews Component - Less Frequent & More Compact
-const FloatingReviews = () => {
-  const [activeReview, setActiveReview] = useState(0);
-  const [isVisible, setIsVisible] = useState(false);
 
-  const reviews = [
-    { name: "Rajesh Kumar", location: "Delhi", text: "OPTM Healthcare changed my life! Dr. Ganguly's treatment eliminated my chronic back pain completely.", rating: 5 },
-    { name: "Priya Sharma", location: "Mumbai", text: "Amazing results with natural treatment. No surgery needed thanks to Dr. Ganguly's expertise!", rating: 5 },
-    { name: "Anil Gupta", location: "Kolkata", text: "Best pain management clinic in India. The AI diagnosis was spot-on and treatment worked perfectly.", rating: 5 },
-    { name: "Sunita Devi", location: "Bangalore", text: "Dr. Ganguly is a miracle worker. 10 years of knee pain gone in just 2 months of natural treatment!", rating: 5 },
-    { name: "Vikram Singh", location: "Chandigarh", text: "OPTM's biomarker testing revealed what 5 doctors missed. Forever grateful to Dr. Ganguly!", rating: 5 },
-    { name: "Meera Patel", location: "Ahmedabad", text: "Outstanding treatment at OPTM. Dr. Ganguly's approach is truly revolutionary and effective.", rating: 5 },
-    { name: "Rahul Joshi", location: "Pune", text: "Avoided spinal surgery thanks to OPTM Healthcare. Dr. Ganguly's natural methods are incredible!", rating: 5 },
-    { name: "Kavita Reddy", location: "Hyderabad", text: "Best decision was choosing OPTM for my joint pain. Dr. Ganguly exceeded all expectations!", rating: 5 },
-    { name: "Amit Saxena", location: "Lucknow", text: "OPTM Healthcare is world-class. Dr. Ganguly's treatment gave me my life back pain-free!", rating: 5 },
-    { name: "Deepa Malhotra", location: "Gurgaon", text: "Exceptional care at OPTM. Dr. Ganguly's expertise in natural pain management is unmatched!", rating: 5 }
-  ];
-
-  useEffect(() => {
-    // Show first popup after 8 seconds instead of 3
-    const showTimer = setTimeout(() => setIsVisible(true), 8000);
-    return () => clearTimeout(showTimer);
-  }, []);
-
-  useEffect(() => {
-    if (isVisible) {
-      // Change reviews every 8 seconds instead of 4
-      const interval = setInterval(() => {
-        setActiveReview((prev) => (prev + 1) % reviews.length);
-      }, 8000);
-      return () => clearInterval(interval);
-    }
-  }, [isVisible, reviews.length]);
-
-  if (!isVisible) return null;
-
-  return (
-    <div className="fixed bottom-4 left-4 z-50">
-      <AnimatePresence mode="wait">
-        <motion.div
-          key={activeReview}
-          initial={{ opacity: 0, x: -100, scale: 0.8 }}
-          animate={{ opacity: 1, x: 0, scale: 1 }}
-          exit={{ opacity: 0, x: -100, scale: 0.8 }}
-          transition={{ duration: 0.5 }}
-          className="bg-white/95 backdrop-blur-sm rounded-lg shadow-xl p-3 max-w-xs border border-gray-200 relative"
-        >
-          <button
-            onClick={() => setIsVisible(false)}
-            className="absolute top-1 right-1 text-gray-400 hover:text-gray-600 w-5 h-5 flex items-center justify-center"
-            aria-label="Close testimonials notification"
-          >
-            <X className="w-3 h-3" />
-          </button>
-          
-          <div className="flex items-center mb-2">
-            <div className="w-8 h-8 bg-gradient-to-r from-green-500 to-blue-500 rounded-full flex items-center justify-center text-white text-xs font-bold mr-2">
-              {reviews[activeReview].name.split(' ').map(n => n[0]).join('')}
-            </div>
-            <div className="flex-1">
-              <div className="font-semibold text-xs text-gray-900">{reviews[activeReview].name}</div>
-              <div className="text-xs text-gray-500">{reviews[activeReview].location}</div>
-            </div>
-          </div>
-          
-          <div className="flex mb-2" aria-label={`Rating: ${reviews[activeReview].rating} out of 5 stars`}>
-            {[...Array(5)].map((_, i) => (
-              <Star key={i} className="w-3 h-3 fill-current text-yellow-400" aria-hidden="true" />
-            ))}
-          </div>
-          
-          <p className="text-xs text-gray-700 leading-relaxed line-clamp-3">"{reviews[activeReview].text}"</p>
-          
-          <div className="text-xs text-green-600 font-medium mt-2">✅ Verified Patient</div>
-        </motion.div>
-      </AnimatePresence>
-    </div>
-  );
-};
 
 export default function LeadershipTestimonialsSection() {
   const { t } = useLanguage();
@@ -135,7 +57,6 @@ export default function LeadershipTestimonialsSection() {
 
   return (
     <>
-      <FloatingReviews />
       <section className="py-12 sm:py-16 relative overflow-hidden">
         {/* Schema for Testimonials/Reviews */}
         <script type="application/ld+json">
@@ -328,7 +249,7 @@ export default function LeadershipTestimonialsSection() {
                 
                 <div className="flex flex-col sm:flex-row gap-3 justify-center">
                   <button 
-                    onClick={() => setIsBookingModalOpen(true)}
+                    onClick={() => window.location.href = 'tel:+919555955595'}
                     className="bg-white text-purple-700 px-6 py-3 rounded-full font-bold text-sm sm:text-base hover:bg-purple-50 transition-all duration-300 transform hover:scale-105 shadow-lg"
                   >
                     {t('bookingButton.text')}

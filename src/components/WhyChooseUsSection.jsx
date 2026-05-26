@@ -161,7 +161,7 @@ export default function WhyChooseUsSection() {
         {/* CTA Section */}
         <div className="mt-12 text-center scroll-fade-in-delayed">
           <button
-            onClick={() => setIsBookingModalOpen(true)}
+            onClick={() => window.location.href = 'tel:+919555955595'}
             className="inline-flex items-center bg-gradient-to-r from-green-600 to-emerald-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-700 hover:to-emerald-700 transition-all shadow-xl transform hover:scale-105"
           >
             Book Your ₹990 Assessment — Stop Guessing, Start Healing

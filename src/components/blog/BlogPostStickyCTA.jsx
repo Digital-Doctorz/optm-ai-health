@@ -25,7 +25,7 @@ export default function BlogPostStickyCTA({ onBookingClick }) {
           </span>
         <div className="flex items-center gap-2 md:gap-3 w-full sm:w-auto">
           <a 
-            href="tel:+911140595555" 
+            href="tel:+919555955595" 
             className="flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white px-3 md:px-4 py-2 rounded-lg font-semibold text-sm md:text-base transition-colors flex-1 sm:flex-none justify-center"
           >
             <Phone className="w-4 h-4" />

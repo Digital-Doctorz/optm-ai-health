@@ -1,12 +1,11 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { Leaf, Brain, Activity, Snowflake, CheckCircle, ArrowRight, Star } from "lucide-react";
-import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { useLanguage } from '@/components/hooks/useLanguage';
 
 export default function ServicesSection() {
   const { t } = useLanguage();
-  const navigate = useNavigate();
 
   const services = [
     {
@@ -228,13 +227,13 @@ export default function ServicesSection() {
                   </div>
 
                   {/* CTA Button - Mobile Optimized */}
-                  <button 
-                    onClick={() => navigate(service.link)}
+                  <Link 
+                    to={service.link}
                     className={`w-full bg-gradient-to-r ${service.color} text-white px-4 sm:px-6 py-3 sm:py-4 rounded-lg sm:rounded-xl font-bold text-sm sm:text-base hover:shadow-lg transition-all duration-300 transform hover:scale-105 flex items-center justify-center group-hover:shadow-xl`}
                   >
                     <span className="truncate">{t('services.learnMoreButton')}</span>
                     <ArrowRight className="ml-2 w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0" />
-                  </button>
+                  </Link>
                 </div>
               </div>
             </motion.div>

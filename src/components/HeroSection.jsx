@@ -2,7 +2,7 @@ import React, { useState, useEffect, useMemo } from "react";
 import { ArrowRight, Play, Award, Users, Sparkles, Shield, Star } from "lucide-react";
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from './AppointmentModal';
-import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 const FloatingOrb = ({ className }) => (
   <div className={`absolute rounded-full blur-3xl opacity-20 pointer-events-none ${className}`} />
@@ -24,7 +24,6 @@ const GoldAccent = () => (
 
 export default function HeroSection() {
   const { t } = useLanguage();
-  const navigate = useNavigate();
   const [activeSlide, setActiveSlide] = useState(0);
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
@@ -76,7 +75,7 @@ export default function HeroSection() {
       {/* Static HTML fallback for non-JS crawlers (GPTBot, PerplexityBot, ClaudeBot) */}
       <noscript>
         <div style={{padding:'2rem',color:'#fff',maxWidth:'900px',margin:'0 auto'}}>
-          <h1>Still In Pain After Years of Treatment? There's a Reason — And a Fix.</h1>
+          <h2>Still In Pain After Years of Treatment? There's a Reason — And a Fix.</h2>
           <p>OPTM Healthcare: India's leading non-surgical pain management clinics. Rose of Paracelsus — Europe's highest medical honour. 100,000+ patients healed. 35 years of research. Zero surgery. AI biomarker testing — 40+ markers standard MRIs miss. 89% of patients told surgery was their only option avoided it completely.</p>
           <p>₹990 initial assessment. Clinics in Delhi, Kolkata, and Panchkula.</p>
           <p>Call: <a href="tel:+919555955595" style={{color:'#6ee7b7'}}>+91-95559-55595</a></p>
@@ -139,7 +138,7 @@ export default function HeroSection() {
                 {/* CTAs */}
                 <div className="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-center lg:justify-start pt-1">
                   <button
-                    onClick={() => setIsBookingModalOpen(true)}
+                    onClick={() => window.location.href = 'tel:+919555955595'}
                     className="group relative overflow-hidden bg-gradient-to-r from-emerald-500 to-green-600 text-white px-7 py-3.5 rounded-full font-bold text-sm sm:text-base shadow-[0_0_30px_rgba(16,185,129,0.35)] hover:shadow-[0_0_50px_rgba(16,185,129,0.55)] transition-all duration-300 flex items-center justify-center gap-2"
                   >
                     <span className="absolute inset-0 bg-gradient-to-r from-white/0 via-white/10 to-white/0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700" />
@@ -147,13 +146,13 @@ export default function HeroSection() {
                     <ArrowRight className="relative w-4 h-4 group-hover:translate-x-1 transition-transform flex-shrink-0" />
                   </button>
 
-                  <button
-                    onClick={() => navigate('/treatments')}
+                  <Link
+                    to="/treatments"
                     className="group border border-white/20 hover:border-emerald-400/50 text-white/80 hover:text-white px-7 py-3.5 rounded-full font-semibold text-sm sm:text-base transition-all duration-300 flex items-center justify-center gap-2 backdrop-blur-sm hover:bg-white/5"
                   >
                     <Play className="w-4 h-4 group-hover:scale-110 transition-transform flex-shrink-0" />
                     <span>{slides[activeSlide].cta2}</span>
-                  </button>
+                  </Link>
                 </div>
 
                 {/* Trust badges row */}

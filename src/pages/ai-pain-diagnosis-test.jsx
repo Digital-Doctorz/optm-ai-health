@@ -318,7 +318,7 @@ export default function AIPainDiagnosisTest() {
             {/* CTA Button */}
             <div className="text-center">
               <button
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-gradient-to-r from-green-600 to-green-700 text-white px-10 py-5 rounded-full font-bold text-xl hover:from-green-700 hover:to-green-800 transition-all duration-300 transform hover:scale-105 shadow-2xl inline-flex items-center"
               >
                 Book Your Biomarker Test Now - ₹990
@@ -499,7 +499,7 @@ export default function AIPainDiagnosisTest() {
             {/* CTA */}
             <div className="text-center mt-10">
               <button
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-gradient-to-r from-green-600 to-green-700 text-white px-10 py-5 rounded-full font-bold text-xl hover:from-green-700 hover:to-green-800 transition-all duration-300 transform hover:scale-105 shadow-2xl inline-flex items-center"
               >
                 Invest in Your Diagnosis Today - ₹990
@@ -633,7 +633,7 @@ export default function AIPainDiagnosisTest() {
 
             <div className="flex flex-col sm:flex-row gap-6 justify-center">
               <button
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-red-600 px-10 py-5 rounded-full font-bold text-xl hover:bg-red-50 transition-all duration-300 transform hover:scale-105 shadow-2xl inline-flex items-center justify-center"
               >
                 <Calendar className="mr-3 w-6 h-6" />
@@ -898,7 +898,7 @@ export default function AIPainDiagnosisTest() {
 
             <div className="flex flex-col sm:flex-row gap-6 justify-center mb-10">
               <button
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-green-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-2xl inline-flex items-center justify-center"
               >
                 <Calendar className="mr-3 w-6 h-6" />
@@ -961,7 +961,7 @@ export default function AIPainDiagnosisTest() {
                     </div>
                     <div className="flex items-center">
                       <Phone className="w-4 h-4 mr-2 flex-shrink-0" />
-                      <a href={`tel:${location.phone}`} className="hover:text-white">
+                      <a href="tel:+919555955595" className="hover:text-white">
                         {location.phone}
                       </a>
                     </div>

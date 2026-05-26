@@ -38,7 +38,7 @@ export default function NonSurgicalPainManagementPage() {
               Discover the power of healing your body naturally. Our non-surgical solutions have helped over 98% of our patients avoid invasive procedures.
             </p>
             <button 
-              onClick={() => setIsBookingModalOpen(true)}
+              onClick={() => window.location.href = 'tel:+919555955595'}
               className="mt-8 bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg transform hover:scale-105"
             >
               Explore Surgery Alternatives

@@ -205,7 +205,7 @@ export default function PatientStories() {
                 </p>
 
                 <button
-                  onClick={() => setIsBookingModalOpen(true)}
+                  onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-xl"
                 >
                   Book My ₹990 Assessment — Start My Story

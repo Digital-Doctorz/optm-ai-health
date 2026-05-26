@@ -271,7 +271,7 @@ export default function PainManagementDelhiPage() {
 
                   <motion.div variants={fadeInUp} className="flex flex-col sm:flex-row gap-3 mb-6 justify-center lg:justify-start">
                     <button
-                      onClick={() => setIsBookingModalOpen(true)}
+                      onClick={() => window.location.href = 'tel:+919555955595'}
                       className="group inline-flex items-center justify-center px-4 sm:px-6 py-3 sm:py-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold rounded-full text-sm sm:text-base hover:from-blue-700 hover:to-indigo-700 transform hover:scale-105 transition-all shadow-lg hover:shadow-xl w-full sm:w-auto"
                     >
                       <Calendar className="w-4 h-4 mr-2 group-hover:animate-bounce" />
@@ -279,7 +279,7 @@ export default function PainManagementDelhiPage() {
                       <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
                     </button>
                     <a
-                      href={`tel:${locationDetails.phone}`}
+                      href="tel:+919555955595"
                       className="inline-flex items-center justify-center px-4 sm:px-6 py-3 sm:py-4 border-2 border-blue-600 text-blue-600 font-bold rounded-full text-sm sm:text-base hover:bg-blue-50 transition-all shadow-lg hover:shadow-xl w-full sm:w-auto"
                     >
                       <Phone className="w-4 h-4 mr-2" />

@@ -73,7 +73,7 @@ export default function PCOSNaturalTreatmentKolkata() {
                 Hormonal Balance & Symptom Relief Naturally
               </p>
               <button
-                onClick={() => setIsBookingModalOpen(true)}
+                onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-pink-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-pink-50 transition-all shadow-lg flex items-center"
               >
                 <Calendar className="w-5 h-5 mr-2" />
@@ -275,7 +275,7 @@ export default function PCOSNaturalTreatmentKolkata() {
                 </div>
                 
                 <button
-                  onClick={() => setIsBookingModalOpen(true)}
+                  onClick={() => window.location.href = 'tel:+919555955595'}
                   className="w-full bg-gradient-to-r from-pink-600 to-purple-600 text-white font-bold py-4 px-6 rounded-full hover:from-pink-700 hover:to-purple-700 transition-all shadow-lg text-lg mb-4"
                 >
                   <Calendar className="w-5 h-5 mr-2 inline" />

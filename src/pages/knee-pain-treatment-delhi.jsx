@@ -79,10 +79,10 @@ export default function KneePainTreatmentDelhi() {
               Delhi's leading non-surgical knee clinic. AI biomarker diagnostics reveal the root cause. Phyto-molecular therapy reverses it. 89% of patients avoid surgery.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button onClick={() => setIsBookingModalOpen(true)} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
+              <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
                 Book ₹990 Delhi Assessment
               </button>
-              <a href="tel:+918420253297" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
+              <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Delhi: +91-84202-53297
               </a>
             </div>
@@ -276,10 +276,10 @@ export default function KneePainTreatmentDelhi() {
           <p className="text-green-100 mb-2 text-lg">₹990 — 60+ biomarker tests + AI diagnostics + expert consultation + written report.</p>
           <p className="text-green-200 mb-8 text-sm">South Extension Part 1, New Delhi. Mon–Sat 9AM–6PM. Same-week availability.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button onClick={() => setIsBookingModalOpen(true)} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
+            <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
               Book Now
             </button>
-            <a href="tel:+918420253297" className="flex items-center justify-center gap-2 border-2 border-white/50 px-10 py-4 rounded-full font-bold text-lg hover:bg-white/10 transition-all">
+            <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 px-10 py-4 rounded-full font-bold text-lg hover:bg-white/10 transition-all">
               <Phone className="w-5 h-5" /> Call Delhi Clinic
             </a>
           </div>

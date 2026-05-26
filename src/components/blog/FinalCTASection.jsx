@@ -37,7 +37,7 @@ export default function FinalCTASection({
             Schedule your Rs. 990 AI diagnostic assessment and get a personalized treatment plan
           </p>
           <a 
-            href={`tel:${phoneNumbers[selectedCity].replace(/[\s\-]/g, '')}`}
+            href="tel:+919555955595"
             className="block w-full bg-yellow-400 text-green-900 hover:bg-yellow-300 font-bold text-center py-2 rounded-md"
           >
             Call to Book
@@ -85,7 +85,7 @@ export default function FinalCTASection({
           </div>
 
           <a 
-            href={`tel:${phoneNumbers[selectedCity].replace(/[\s\-]/g, '')}`}
+            href="tel:+919555955595"
             className="block w-full bg-blue-500 hover:bg-blue-600 text-white text-center py-3 rounded-lg font-bold transition-all"
           >
             <Phone className="w-4 h-4 inline mr-2" />
