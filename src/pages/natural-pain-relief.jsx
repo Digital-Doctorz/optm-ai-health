@@ -347,7 +347,7 @@ export default function NaturalPainReliefPage() {
                 Call +91-95559-55595
               </a>
               <button className="border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-green-700 transition-all duration-300">
-                Book Online Assessment
+                Call Now +91-9555-9555-95
               </button>
             </div>
 

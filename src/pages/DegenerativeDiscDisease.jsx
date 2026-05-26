@@ -16,33 +16,12 @@ export default function DegenerativeDiscDiseasePage() {
     }
   }, [language, t]);
 
-  const metricsData = {
-    en: [
-      { icon: TrendingUp, value: "96%", label: "Success Rate", description: "Avoiding spinal surgery" },
-      { icon: Users, value: "12,000+", label: "Patients Treated", description: "For disc disease" },
-      { icon: Activity, value: "In 2–3 Weeks", label: "Pain Relief", description: "Initial improvement" },
-      { icon: Shield, value: "Zero", label: "Side Effects", description: "100% natural therapy" },
-    ],
-    hi: [
-      { icon: TrendingUp, value: "96%", label: "सफलता दर", description: "स्पाइनल सर्जरी से बचना" },
-      { icon: Users, value: "12,000+", label: "रोगियों का इलाज", description: "डिस्क रोग के लिए" },
-      { icon: Activity, value: "2–3 सप्ताह में", label: "दर्द से राहत", description: "प्रारंभिक सुधार" },
-      { icon: Shield, value: "शून्य", label: "दुष्प्रभाव", description: "100% प्राकृतिक चिकित्सा" },
-    ],
-    bn: [
-      { icon: TrendingUp, value: "৯৬%", label: "সাফল্যের হার", description: "স্পাইনাল সার্জারি এড়ানো" },
-      { icon: Users, value: "১২,০০০+", label: "চিকিৎসিত রোগী", description: "ডিস্ক রোগের জন্য" },
-      { icon: Activity, value: "২–৩ সপ্তাহে", label: "ব্যথা উপশম", description: "প্রাথমিক উন্নতি" },
-      { icon: Shield, value: "শূন্য", label: "পার্শ্বপ্রতিক্রিয়া", description: "১০০% প্রাকৃতিক থেরাপি" },
-    ],
-    pa: [
-      { icon: TrendingUp, value: "96%", label: "ਸਫਲਤਾ ਦਰ", description: "ਸਪਾਈਨਲ ਸਰਜਰੀ ਤੋਂ ਬਚਣਾ" },
-      { icon: Users, value: "12,000+", label: "ਮਰੀਜ਼ਾਂ ਦਾ ਇਲਾਜ", description: "ਡਿਸਕ ਰੋਗ ਲਈ" },
-      { icon: Activity, value: "2–3 ਹਫ਼ਤਿਆਂ ਵਿੱਚ", label: "ਦਰਦ ਤੋਂ ਰਾਹਤ", description: "ਸ਼ੁਰੂਆਤੀ ਸੁਧਾਰ" },
-      { icon: Shield, value: "ਜ਼ੀਰੋ", label: "ਮਾੜੇ ਪ੍ਰਭਾਵ", description: "100% ਕੁਦਰਤੀ ਥੈਰੇਪੀ" },
-    ],
-  };
-  const successMetrics = metricsData[language] || metricsData.en;
+  const metrics = [
+    { icon: TrendingUp, value: t('degenerativeDisc.metric1Value'), label: t('degenerativeDisc.metric1Label'), description: t('degenerativeDisc.metric1Desc') },
+    { icon: Users, value: t('degenerativeDisc.metric2Value'), label: t('degenerativeDisc.metric2Label'), description: t('degenerativeDisc.metric2Desc') },
+    { icon: Activity, value: t('degenerativeDisc.metric3Value'), label: t('degenerativeDisc.metric3Label'), description: t('degenerativeDisc.metric3Desc') },
+    { icon: Shield, value: t('degenerativeDisc.metric4Value'), label: t('degenerativeDisc.metric4Label'), description: t('degenerativeDisc.metric4Desc') },
+  ];
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-50 to-white">
@@ -64,11 +43,11 @@ export default function DegenerativeDiscDiseasePage() {
             </div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              Your Disc Didn't Just "Slip." Your Spine Lost Its Support System — Here's What That Means for You.
+              {t('degenerativeDisc.heroTitle')}
             </h1>
             
             <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed mb-8">
-              Degenerative disc disease sounds terrifying. It isn't a disease, and it isn't a life sentence. It's what happens when the muscles holding your spine together weaken silently over years — until one day the disc gives way and takes the blame. Fix the muscles, and the disc heals. Our AI finds exactly which ones are failing. 96% of patients avoid surgery.
+              {t('degenerativeDisc.heroSubtitle')}
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
@@ -85,7 +64,7 @@ export default function DegenerativeDiscDiseasePage() {
 
             {/* Success Metrics */}
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
-              {successMetrics.map((metric, index) => (
+              {metrics.map((metric, index) => (
                 <motion.div
                   key={index}
                   initial={{ opacity: 0, y: 20 }}
@@ -119,11 +98,11 @@ export default function DegenerativeDiscDiseasePage() {
               viewport={{ once: true }}
             >
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-                If Your Back Pain Has Been Going On for More Than 3 Months — This Is Exactly Why.
+                {t('degenerativeDisc.sectionTitle')}
               </h2>
               
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                Look, you didn't get degenerative disc disease overnight. It built up quietly — years of weakening spinal muscles, poor posture, metabolic changes your GP never tested for. By the time the pain becomes unbearable, the structural damage is real. But here's what nobody tells you: the structural damage isn't what's causing 80% of your pain. The inflammation and muscle dysfunction around it is. And that, we can reverse.
+                {t('degenerativeDisc.sectionDesc')}
               </p>
 
               <div className="space-y-4 mb-8">
@@ -174,9 +153,9 @@ export default function DegenerativeDiscDiseasePage() {
             transition={{ duration: 0.8 }}
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-              You've Tried Everything Else. Try the One Thing That Actually Looks for the Root Cause.
+              {t('degenerativeDisc.ctaTitle')}
             </h2>
-            <p className="text-blue-100 text-lg mb-6 max-w-2xl mx-auto">For ₹990 — a complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for.</p>
+            <p className="text-blue-100 text-lg mb-6 max-w-2xl mx-auto">{t('degenerativeDisc.ctaDesc')}</p>
             
             <motion.button
               whileHover={{ scale: 1.05 }}

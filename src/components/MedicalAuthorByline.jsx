@@ -36,19 +36,12 @@ export default function MedicalAuthorByline({
 
   return (
     <div className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-xl p-6 border border-blue-100 mb-8">
-      {/* Medical Authority Header */}
-      <div className="flex items-start justify-between mb-4 flex-wrap gap-4">
-        <div className="flex-1 min-w-[250px]">
-          <div className="flex items-center mb-2">
-            <span className="text-sm text-gray-600 font-medium">✍️ Written by:</span>
-          </div>
-          <p className="text-gray-900 font-semibold ml-7">{author}</p>
-        </div>
-
-        <div className={`px-4 py-2 rounded-full text-xs font-bold ${freshnessColors[freshnessStatus]}`}>
-          {readTime} read
-        </div>
-      </div>
+       {/* Medical Authority Header */}
+       <div className="flex items-start justify-between mb-4 flex-wrap gap-4">
+         <div className={`px-4 py-2 rounded-full text-xs font-bold ${freshnessColors[freshnessStatus]}`}>
+           {readTime} read
+         </div>
+       </div>
 
       {/* Medical Reviewer Credentials */}
       <div className="bg-white rounded-lg p-4 border border-blue-100 mb-4">

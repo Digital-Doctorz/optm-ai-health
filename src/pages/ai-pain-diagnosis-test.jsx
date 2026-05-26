@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, XCircle, Calendar, ArrowRight, Phone, MapPin, TrendingUp, DollarSign, Target, Zap, Shield } from 'lucide-react';
 import AppointmentModal from '@/components/AppointmentModal';
-import ExplainerVideo from '@/components/ExplainerVideo';
 import DataVisualization from '@/components/DataVisualization';
 
 export default function AIPainDiagnosisTest() {
@@ -189,14 +188,7 @@ export default function AIPainDiagnosisTest() {
               Finally, an objective, data-driven test that pinpoints the true source of your chronic pain. Available in <span className="font-bold text-white">Delhi, Kolkata, & Panchkula</span>.
             </p>
 
-            {/* Video Explainer */}
-            <div className="mb-12 max-w-3xl mx-auto">
-              <ExplainerVideo 
-                videoId="7H_M5x7qvKA" 
-                title="How AI Finds the Hidden Source of Your Pain"
-                description="Watch how our 40+ biomarker analysis works in under 2 minutes."
-              />
-            </div>
+
 
             {/* Email Capture Form */}
             <div className="bg-white/95 backdrop-blur-sm p-6 sm:p-8 rounded-2xl shadow-2xl max-w-2xl mx-auto text-slate-800">

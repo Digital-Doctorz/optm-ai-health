@@ -5,7 +5,6 @@ import { Link } from 'react-router-dom';
 import ImageOptimizer from '../components/ImageOptimizer';
 import SEOOptimizer from '../components/SEOOptimizer';
 import MedicallyReviewedBy from '../components/MedicallyReviewedBy';
-import ExplainerVideo from '../components/ExplainerVideo';
 import DataVisualization from '../components/DataVisualization';
 import MedicalAuthorByline from '../components/MedicalAuthorByline';
 import MedicalConditionSchema from '../components/MedicalConditionSchema';
@@ -280,11 +279,6 @@ export default function KneeOsteoarthritis() {
                     height={600}
                     className="rounded-2xl shadow-2xl mb-6"
                     priority={false}
-                  />
-                  <ExplainerVideo 
-                    videoId="7H_M5x7qvKA" 
-                    title="How We Reverse Knee Osteoarthritis"
-                    description="Dr. Ganguly explains the science of cartilage regeneration."
                   />
                 </div>
               </div>

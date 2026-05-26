@@ -45,11 +45,11 @@ export default function CervicalSpondylosisPage() {
             </div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              That Neck Pain, Headache, and Tingling in Your Arms? It's Not "Just Stress." And It Won't Go Away on Its Own.
+              {t('cervicalSpondylosis.heroTitle')}
             </h1>
             
             <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed mb-8">
-              Cervical spondylosis affects 85% of people over 60 — but increasingly hits people in their 30s and 40s who sit at desks for hours. The standard advice? "Rest, take ibuprofen, do some stretching." That's why you're still in pain months later. We go deeper — 40+ biomarkers, muscle-age analysis, and phytomolecular therapy that actually repairs the tissue. 93% of our patients avoid surgery entirely.
+              {t('cervicalSpondylosis.heroSubtitle')}
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
@@ -107,13 +107,11 @@ export default function CervicalSpondylosisPage() {
               viewport={{ once: true }}
             >
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-                "It's Just Wear and Tear." The Most Expensive Lie Your Doctor Tells You.
+                {t('cervicalSpondylosis.sectionTitle')}
               </h2>
               
-              <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                Here's the thing — yes, some degeneration happens with age. But "wear and tear" isn't a treatment plan, it's a dismissal. What nobody investigates is <em>why</em> your cervical spine is degenerating faster than it should, why the muscles supporting it are weakening, and why the inflammation is so persistent. Until you answer those questions, you're just managing symptoms forever.
-              </p>
-
+              <p className="text-lg text-gray-600 mb-6 leading-relaxed" dangerouslySetInnerHTML={{ __html: t('cervicalSpondylosis.sectionDesc') }} />
+              
               <div className="space-y-4 mb-8">
                 {Array.isArray(t('cervicalSpondylosis.strugglePoints.items')) && t('cervicalSpondylosis.strugglePoints.items').map((pain, index) => (
                   <div key={index} className="flex items-start">
@@ -162,10 +160,10 @@ export default function CervicalSpondylosisPage() {
             transition={{ duration: 0.8 }}
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-              Your Neck Was Built to Last 100 Years. Let's Help It Do That.
+              {t('cervicalSpondylosis.ctaTitle')}
             </h2>
             <p className="text-purple-100 text-lg mb-6 max-w-2xl mx-auto">
-              One AI biomarker session reveals the exact cellular drivers of your cervical pain — inflammation markers, muscle enzyme levels, cartilage degradation signals. Then we build a treatment plan around your biology. Not a generic protocol. Your plan. For ₹990.
+              {t('cervicalSpondylosis.ctaDesc')}
             </p>
             
             <motion.button

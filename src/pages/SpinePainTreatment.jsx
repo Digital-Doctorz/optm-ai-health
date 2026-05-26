@@ -4,7 +4,6 @@ import { Phone, CheckCircle } from 'lucide-react';
 import ImageOptimizer from '../components/ImageOptimizer';
 import SEOOptimizer from '../components/SEOOptimizer';
 import MedicallyReviewedBy from '../components/MedicallyReviewedBy';
-import ExplainerVideo from '../components/ExplainerVideo';
 import DataVisualization from '../components/DataVisualization';
 
 export default function SpinePainTreatment() {
@@ -107,7 +106,7 @@ export default function SpinePainTreatment() {
           </div>
         </section>
 
-        {/* Why Choose Us - Enhanced with Data Viz & Video */}
+        {/* Why Choose Us - Enhanced with Data Viz */}
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
@@ -124,13 +123,7 @@ export default function SpinePainTreatment() {
                  />
               </div>
 
-              <div className="mb-12">
-                <ExplainerVideo 
-                  videoId="7H_M5x7qvKA" 
-                  title="How We Treat Spine Pain Without Surgery"
-                  description="Watch Dr. Ganguly explain the science behind muscle regeneration and spinal health."
-                />
-              </div>
+
 
               <div className="grid md:grid-cols-2 gap-8 text-left">
                 <div className="bg-white p-6 rounded-lg shadow-sm">

@@ -95,7 +95,7 @@ const faqs = [
   { q: "What are the risks of knee replacement surgery I should know?", a: "Risks include infection (1–2%), deep vein thrombosis, implant failure requiring revision, continued post-operative pain (30–40%), stiffness, and limited lifespan of the implant (15–20 years). These are not reasons to never have surgery — but they are important considerations before deciding." },
   { q: "Can I try non-surgical treatment even if my doctor says I need surgery?", a: "Yes. Getting a second opinion from a non-surgical specialist is your right. The majority of our patients were referred for surgery before coming to OPTM. 89% of those with Grade 1–3 OA avoided surgery through our protocol." },
   { q: "How quickly can non-surgical treatment work?", a: "Most patients notice 30–50% pain reduction within 3 weeks. Structural repair (measurable by MRI) typically occurs between Weeks 8–16. This is significantly faster than post-surgical recovery which can take 6–12 months." },
-  { q: "Is there a doctor near me who can help me avoid knee replacement?", a: "Yes. OPTM Healthcare specialises in non-surgical knee treatment. Clinics are in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95 or book online for a same-week appointment." },
+  { q: "Is there a doctor near me who can help me avoid knee replacement?", a: "Yes. OPTM Healthcare specialises in non-surgical knee treatment. Clinics are in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95 for a same-week appointment." },
 ];
 
 export default function AvoidKneeReplacement() {
@@ -270,7 +270,7 @@ export default function AvoidKneeReplacement() {
               },
               {
                 q: "Where can I find non-surgical knee treatment near me?",
-                a: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Book online or call +91-9555-9555-95."
+                a: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Call +91-9555-9555-95."
               },
               {
                 q: "Is knee replacement surgery always necessary?",

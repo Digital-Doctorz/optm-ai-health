@@ -422,12 +422,12 @@ export default function TreatmentsPage() {
 
                         {/* CTA Button */}
                         <div className="flex gap-2">
-                          <button
-                            onClick={() => setIsBookingModalOpen(true)}
+                          <a
+                            href="tel:+919555955595"
                             className={`flex-1 bg-gradient-to-r ${category.color} text-white px-3 py-2 rounded-lg font-semibold text-sm text-center hover:shadow-lg transition-all duration-300`}
                           >
-                            Book Assessment
-                          </button>
+                            Call to Book
+                          </a>
                           {condition.href && (
                             <Link to={condition.href} className="flex-shrink-0 bg-white border border-gray-200 text-gray-700 px-3 py-2 rounded-lg text-sm font-medium hover:bg-gray-50 transition-colors">
                               Learn More →
@@ -462,12 +462,12 @@ export default function TreatmentsPage() {
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center mb-8">
-              <button
-                onClick={() => setIsBookingModalOpen(true)}
-                className="bg-white text-green-700 px-4 sm:px-6 lg:px-8 py-2 sm:py-3 lg:py-4 rounded-full font-bold text-sm sm:text-base lg:text-lg hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-xl"
+              <a
+                href="tel:+919555955595"
+                className="bg-white text-green-700 px-4 sm:px-6 lg:px-8 py-2 sm:py-3 lg:py-4 rounded-full font-bold text-sm sm:text-base lg:text-lg hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-xl inline-block"
               >
-                Book Complete Assessment - ₹990/-
-              </button>
+                Call to Book Assessment - ₹990/-
+              </a>
               <button className="border-2 border-white text-white px-4 sm:px-6 lg:px-8 py-2 sm:py-3 lg:py-4 rounded-full font-bold text-sm sm:text-base lg:text-lg hover:bg-white hover:text-green-700 transition-all duration-300">
                 Download Free Treatment Guide
               </button>

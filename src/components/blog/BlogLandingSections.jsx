@@ -73,9 +73,9 @@ export const BlogHero = ({ title, highlight, cities, subtitle }) => {
             {subtitle}
           </p>
           <div className="flex flex-wrap gap-6">
-            <Button className="bg-[#00C853] hover:bg-[#00E676] text-[#004D40] text-xl font-black px-14 py-11 rounded-2xl uppercase tracking-[0.1em] shadow-[0_20px_50px_rgba(0,200,83,0.4)] transform hover:scale-105 transition-all">
-              BOOK ASSESSMENT
-            </Button>
+            <a href="tel:+919555955595" className="inline-flex items-center justify-center bg-[#00C853] hover:bg-[#00E676] text-[#004D40] text-xl font-black px-14 py-11 rounded-2xl uppercase tracking-[0.1em] shadow-[0_20px_50px_rgba(0,200,83,0.4)] transform hover:scale-105 transition-all">
+              CALL TO BOOK
+            </a>
             <div className="flex items-center gap-4 px-10 py-5 bg-white/5 backdrop-blur-md rounded-2xl border border-white/10">
                <Activity className="w-8 h-8 text-[#00C853]" />
                <span className="text-xs font-black uppercase tracking-[0.2em]">ISO Certified</span>
@@ -567,9 +567,9 @@ export const BottomCTA = () => {
         <p className="text-xl md:text-2xl text-green-100/70 mb-12 font-bold italic max-w-2xl mx-auto">
           "Choose the science-backed path to recovery. No surgery. No pain. Only results."
         </p>
-        <Button className="bg-[#00C853] hover:bg-[#00E676] text-[#004D40] text-2xl font-black px-12 py-10 rounded-2xl shadow-[0_20px_60px_rgba(0,200,83,0.3)] transform hover:scale-105 transition-all uppercase tracking-widest">
-          BOOK YOUR ASSESSMENT TODAY
-        </Button>
+        <a href="tel:+919555955595" className="inline-flex items-center justify-center bg-[#00C853] hover:bg-[#00E676] text-[#004D40] text-2xl font-black px-12 py-10 rounded-2xl shadow-[0_20px_60px_rgba(0,200,83,0.3)] transform hover:scale-105 transition-all uppercase tracking-widest">
+          CALL TO BOOK TODAY
+        </a>
       </div>
     </section>
   );

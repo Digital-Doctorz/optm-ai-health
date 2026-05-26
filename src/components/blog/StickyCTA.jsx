@@ -60,18 +60,18 @@ export default function StickyCTA({
                   </a>
                   
                   {/* Booking Button - Primary Action */}
-                  <button
-                    onClick={onBookingClick}
-                    className="flex-1 sm:flex-none relative group overflow-hidden bg-green-600 hover:bg-green-700 text-white px-6 py-2.5 rounded-xl font-black text-xs shadow-lg shadow-green-200 transition-all active:scale-95"
+                  <a
+                    href={`tel:${phoneNumber.replace(/\s/g, '')}`}
+                    className="flex-1 sm:flex-none relative group overflow-hidden bg-green-600 hover:bg-green-700 text-white px-6 py-2.5 rounded-xl font-black text-xs shadow-lg shadow-green-200 transition-all active:scale-95 text-center"
                   >
                     <div className="relative z-10 flex items-center justify-center">
-                      <Calendar className="w-3.5 h-3.5 mr-2" />
-                      Book Assessment (Rs. 990)
+                      <Phone className="w-3.5 h-3.5 mr-2" />
+                      Call to Book (Rs. 990)
                       <ArrowRight className="w-3.5 h-3.5 ml-2 group-hover:translate-x-1 transition-transform" />
                     </div>
                     {/* Shine effect */}
                     <div className="absolute top-0 -inset-full h-full w-1/2 z-50 block transform -skew-x-12 bg-gradient-to-r from-transparent to-white/20 opacity-40 group-hover:animate-shine" />
-                  </button>
+                  </a>
                 </div>
 
               </div>

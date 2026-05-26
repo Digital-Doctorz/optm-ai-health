@@ -223,7 +223,7 @@ export default function NoScriptSEO() {
             <h2>Contact OPTM Healthcare</h2>
             <p>National Helpline: <a href="tel:+919555955595">+91-95559-55595</a></p>
             <p>Website: <a href="https://www.optmhealthcare.com">https://www.optmhealthcare.com</a></p>
-            <p>Free Assessment available at all clinic locations. Book online or call.</p>
+            <p>Free Assessment available at all clinic locations. Call +91-9555-9555-95 to book.</p>
           </section>
         </article>
 

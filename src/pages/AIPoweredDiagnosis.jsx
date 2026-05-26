@@ -6,13 +6,12 @@ import AppointmentModal from '@/components/AppointmentModal';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import LocalBusinessSchema from '@/components/LocalBusinessSchema';
 import HighTrafficKeywords from '@/components/HighTrafficKeywords';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 import MedicalSafetyDisclaimer from '@/components/MedicalSafetyDisclaimer';
 import MedicalCitationBlock from '@/components/MedicalCitationBlock';
 import PhysicianSchema from '@/components/PhysicianSchema';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import EnhancedLocalBusinessSchema from '@/components/EnhancedLocalBusinessSchema';
-import VideoObjectSchema from '@/components/VideoObjectSchema';
+import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 
 export default function AIPoweredDiagnosisPage() {
   const { t } = useLanguage();
@@ -144,28 +143,9 @@ export default function AIPoweredDiagnosisPage() {
       <HighTrafficKeywords city="Kolkata" />
       <HighTrafficKeywords city="Panchkula" />
       <PhysicianSchema />
-      <VideoObjectSchema
-        name="AI-Powered Biomarker Testing for Chronic Pain Diagnosis"
-        description="Dr. Apurba Ganguly explains how AI analyzes 40+ biomarkers to detect pain sources missed by MRI"
-        thumbnailUrl="https://img.youtube.com/vi/7H_M5x7qvKA/maxresdefault.jpg"
-        uploadDate="2024-11-15"
-        duration="PT5M30S"
-        contentUrl="https://www.youtube.com/watch?v=7H_M5x7qvKA"
-        embedUrl="https://www.youtube.com/embed/7H_M5x7qvKA"
-        viewCount={2840}
-      />
+
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
 
-      {/* Medical Author Byline */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
-        <MedicalAuthorByline
-          author={t('aiDiagnosis.authorByline.author')}
-          reviewedBy={t('aiDiagnosis.authorByline.reviewedBy')}
-          lastUpdated="2026-01-30"
-          nextReviewDue="2026-04-30"
-          readTime={`8 min ${t('aiDiagnosis.authorByline.readTime')}`}
-        />
-      </div>
 
       {/* Hero Section - Answer-First Architecture */}
       <section className="py-12 sm:py-16 relative overflow-hidden">

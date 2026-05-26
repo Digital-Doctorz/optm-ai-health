@@ -1,15 +1,12 @@
 import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { Star, Quote, Play } from 'lucide-react';
+import { Star, Quote } from 'lucide-react';
 import { useLanguage } from '../components/hooks/useLanguage';
 import AppointmentModal from '../components/AppointmentModal';
-import VideoPlayerModal from '../components/VideoPlayerModal';
 
 export default function PatientStories() {
   const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
-  const [isVideoModalOpen, setIsVideoModalOpen] = useState(false);
-  const [selectedVideoId, setSelectedVideoId] = useState(null);
   const [activeFilter, setActiveFilter] = useState('all');
 
   useEffect(() => {
@@ -19,10 +16,6 @@ export default function PatientStories() {
     }
   }, [t]);
 
-  const handleOpenVideo = (videoId) => {
-    setSelectedVideoId(videoId);
-    setIsVideoModalOpen(true);
-  };
 
   const successStories = [
     {
@@ -123,7 +116,7 @@ export default function PatientStories() {
             </h1>
             
             <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
-              Watch real patients — in their own words — describe what years of pain, failed treatments, and nearly giving up felt like. And then what happened when they found us. Warning: these are not polished ads. They're real stories.
+              Read real patients — in their own words — describe what years of pain, failed treatments, and nearly giving up felt like. And then what happened when they found us. Warning: these are not polished ads. They're real stories.
             </p>
 
             {/* Filter Buttons */}
@@ -157,25 +150,8 @@ export default function PatientStories() {
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: index * 0.1, duration: 0.5 }}
-                className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-green-200 group cursor-pointer"
-                onClick={() => handleOpenVideo(story.id)}
+                className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-green-200 group"
               >
-                {/* Video Thumbnail */}
-                <div className="relative aspect-video overflow-hidden">
-                  <img
-                    src={`https://img.youtube.com/vi/${story.id}/hqdefault.jpg`}
-                    alt={`${story.name} - Patient success story`}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                    loading="lazy"
-                    onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=480&q=80'; }}
-                  />
-                  <div className="absolute inset-0 bg-black bg-opacity-20 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
-                    <div className="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300">
-                      <Play className="w-6 h-6 text-white ml-1" />
-                    </div>
-                  </div>
-                </div>
-
                 {/* Story Details */}
                 <div className="p-6">
                   <div className="flex items-center mb-4">
@@ -201,10 +177,7 @@ export default function PatientStories() {
                     </div>
                   </div>
 
-                  <button className="mt-4 w-full bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 transition-colors flex items-center justify-center">
-                    <Play className="w-5 h-5 mr-2" />
-                    {t('patientStories.watchVideo')}
-                  </button>
+
                 </div>
               </motion.div>
             ))}
@@ -228,7 +201,7 @@ export default function PatientStories() {
                   Their Story Could Be Yours Next.
                 </h2>
                 <p className="text-green-100 mb-8 text-lg max-w-2xl mx-auto">
-                  Every person in these videos came to us frustrated, exhausted, and out of options. Most had tried physio, injections, and multiple consultations. For ₹990, they finally got their answer. You can too.
+                  Every person in these stories came to us frustrated, exhausted, and out of options. Most had tried physio, injections, and multiple consultations. For ₹990, they finally got their answer. You can too.
                 </p>
 
                 <button
@@ -244,17 +217,10 @@ export default function PatientStories() {
         </div>
       </section>
 
-      <React.Suspense fallback={null}>
         <AppointmentModal
           isOpen={isBookingModalOpen}
           onClose={() => setIsBookingModalOpen(false)}
         />
-        <VideoPlayerModal
-          isOpen={isVideoModalOpen}
-          onClose={() => setIsVideoModalOpen(false)}
-          videoId={selectedVideoId}
-        />
-      </React.Suspense>
     </div>
   );
 }

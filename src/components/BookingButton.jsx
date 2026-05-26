@@ -15,7 +15,7 @@ export default function BookingButton({
   const variants = {
     primary: "bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white px-6 py-3 text-base",
     secondary: "border-2 border-green-700 text-green-700 hover:bg-green-50 px-6 py-3 text-base",
-    floating: "bg-gradient-to-r from-green-600 to-green-700 text-white p-4 rounded-full shadow-2xl hover:shadow-3xl animate-pulse",
+    floating: "bg-gradient-to-r from-green-600 to-green-700 text-white p-2.5 sm:p-3 rounded-full shadow-2xl hover:shadow-3xl animate-pulse",
   };
 
   const buttonClasses = `${baseClasses} ${variants[variant]} ${className}`;
@@ -27,7 +27,7 @@ export default function BookingButton({
         className={buttonClasses}
       >
         {variant === 'floating' ? (
-          <Calendar className="w-6 h-6" />
+          <Calendar className="w-5 h-5" />
         ) : (
           <>
             {text}

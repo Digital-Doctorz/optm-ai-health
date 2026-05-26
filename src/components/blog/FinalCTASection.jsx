@@ -27,21 +27,21 @@ export default function FinalCTASection({
       </div>
 
       <div className="grid md:grid-cols-3 gap-6 mb-8">
-        {/* Option 1: Book Assessment */}
+        {/* Option 1: Call to Book */}
         <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6 border-2 border-white/20 hover:bg-white/20 transition-all">
           <div className="w-12 h-12 bg-yellow-400 rounded-full flex items-center justify-center mb-4">
             <Calendar className="w-6 h-6 text-green-900" />
           </div>
-          <h3 className="text-xl font-bold mb-3">Book Assessment</h3>
+          <h3 className="text-xl font-bold mb-3">Call to Book</h3>
           <p className="text-green-100 mb-6 text-sm">
             Schedule your Rs. 990 AI diagnostic assessment and get a personalized treatment plan
           </p>
-          <Button 
-            onClick={onBookingClick}
-            className="w-full bg-yellow-400 text-green-900 hover:bg-yellow-300 font-bold"
+          <a 
+            href={`tel:${phoneNumbers[selectedCity].replace(/[\s\-]/g, '')}`}
+            className="block w-full bg-yellow-400 text-green-900 hover:bg-yellow-300 font-bold text-center py-2 rounded-md"
           >
-            Book Now
-          </Button>
+            Call to Book
+          </a>
         </div>
 
         {/* Option 2: Call Now */}

@@ -84,8 +84,8 @@ export default function BlogPage() {
             </p>
             
             <div className="flex flex-wrap justify-center gap-6">
-              <Button className="bg-[#00C853] hover:bg-[#00E676] text-[#004D40] font-black px-12 py-8 text-sm rounded-2xl uppercase tracking-widest shadow-xl transition-all hover:scale-105 active:scale-95">
-                Book Assessment
+              <Button asChild className="bg-[#00C853] hover:bg-[#00E676] text-[#004D40] font-black px-12 py-8 text-sm rounded-2xl uppercase tracking-widest shadow-xl transition-all hover:scale-105 active:scale-95">
+                <a href="tel:+919555955595">Call to Book</a>
               </Button>
               <Button variant="outline" className="bg-white/5 text-white border-white/20 hover:bg-white/10 px-12 py-8 text-sm rounded-2xl uppercase tracking-widest backdrop-blur-md">
                 Research Papers
