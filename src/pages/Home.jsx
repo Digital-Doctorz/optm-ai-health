@@ -13,7 +13,7 @@ const ProblemSection = React.lazy(() => import("../components/ProblemSection"));
 const ProcessSection = React.lazy(() => import("../components/ProcessSection"));
 const ScientificRevolutionSection = React.lazy(() => import("../components/ScientificRevolutionSection"));
 
-const LeadershipTestimonialsSection = React.lazy(() => import("../components/LeadershipTestimonialsSection"));
+import LeadershipTestimonialsSection from '../components/LeadershipTestimonialsSection';
 const TeamSection = React.lazy(() => import("../components/TeamSection"));
 const FAQSection = React.lazy(() => import("../components/FAQSection"));
 
