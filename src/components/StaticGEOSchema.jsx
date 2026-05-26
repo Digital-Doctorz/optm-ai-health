@@ -257,77 +257,7 @@ export default function StaticGEOSchema() {
           "possibleTreatment": { "@type": "MedicalTherapy", "name": "Natural PCOS Treatment" }
         },
 
-        // ── FAQ PAGE ──────────────────────────────────────────────────
-        {
-          "@type": "FAQPage",
-          "@id": "https://www.optmhealthcare.com/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Does OPTM Healthcare treat knee pain without surgery?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. OPTM Healthcare specializes in non-surgical knee pain treatment. Using the BioMusculo Index, advanced phytotherapy, and AI-guided rehabilitation, OPTM has successfully treated over 10,000 patients with knee osteoarthritis (Grade 1-4) without knee replacement surgery, achieving a 94%+ success rate."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is the BioMusculo Index?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The BioMusculo Index (BMI) is a proprietary diagnostic system developed by OPTM Healthcare that quantifies musculoskeletal health using biomarkers, imaging analysis, and functional assessments. It creates a personalized, data-driven treatment protocol for each patient, enabling precise non-surgical interventions."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can OPTM treat slipped disc without surgery?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. OPTM Healthcare provides non-surgical slipped disc (herniated disc) treatment across Delhi, Kolkata, and Panchkula. The protocol includes advanced phytotherapy, AI-guided spinal rehabilitation, and targeted nerve decompression techniques without any surgical intervention."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Where are OPTM Healthcare clinics located?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "OPTM Healthcare has clinics in New Delhi (Safdarjung Enclave, +91-11-4059-5555), Kolkata (Gariahat Road, +91-33-4008-5555), and Panchkula, Haryana (+91-99886-23407). All locations offer non-surgical pain management and AI-powered diagnosis."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is OPTM's success rate for non-surgical treatments?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "OPTM Healthcare reports a 94%+ success rate across its non-surgical treatment protocols for musculoskeletal conditions including knee osteoarthritis, slipped disc, sciatica, frozen shoulder, and cervical spondylosis, based on over 10,000 treated patients."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What is Advanced Phytotherapy at OPTM?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Advanced Phytotherapy at OPTM Healthcare uses clinically validated plant-based formulations alongside physical therapies to reduce inflammation, restore tissue health, and eliminate chronic pain. It is used as a core component of OPTM's non-surgical treatment protocols for musculoskeletal conditions."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Does OPTM Healthcare use AI for diagnosis?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. OPTM Healthcare uses AI-powered diagnosis tools that analyze patient data, imaging, and biomarkers to identify root causes of musculoskeletal pain and predict treatment outcomes. This enables precise, personalized non-surgical treatment plans."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How do I book an appointment at OPTM Healthcare?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "You can book an appointment at OPTM Healthcare by calling +91-95559-55595, or visiting www.optmhealthcare.com to schedule a free assessment at any of the three clinic locations in Delhi, Kolkata, or Panchkula."
-              }
-            }
-          ]
-        },
+
 
         // ── SOFTWARE APPLICATIONS (AI Tools) ─────────────────────────
         {

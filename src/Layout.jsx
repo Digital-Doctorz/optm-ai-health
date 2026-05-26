@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const LanguageSelector = React.lazy(() => import('./components/LanguageSelector'));
 const ApolloTracker = React.lazy(() => import('./components/ApolloTracker'));
-const AppointmentModal = React.lazy(() => import('./components/AppointmentModal'));
+import AppointmentModal from './components/AppointmentModal';
 import FloatingReviews from './components/FloatingReviews';
 import MetaTagsManager from './components/MetaTagsManager';
 import StaticGEOSchema from './components/StaticGEOSchema';
