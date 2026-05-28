@@ -18,18 +18,8 @@ import BlogCard from './BlogCard';
 import { BlogPost } from '../../entities/BlogPost';
 
 // 1. Hero Section
-export const BlogHero = ({ title, highlight, cities, subtitle }) => {
-  let parts = [title || "", "", ""];
-  
-  if (title && highlight && title.toLowerCase().includes(highlight.toLowerCase())) {
-    const index = title.toLowerCase().indexOf(highlight.toLowerCase());
-    parts = [
-      title.slice(0, index),
-      title.slice(index, index + highlight.length),
-      title.slice(index + highlight.length)
-    ];
-  }
-  
+export const BlogHero = ({ title, cities, subtitle }) => {
+
   return (
     <section className="bg-[#004D40] text-white pt-32 md:pt-48 pb-24 sm:px-6 lg:px-8 relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(0,200,83,0.15),transparent)]"></div>
@@ -45,10 +35,8 @@ export const BlogHero = ({ title, highlight, cities, subtitle }) => {
           <Badge variant="default" className="bg-[#00C853] text-[#004D40] border-none mb-6 px-6 py-2.5 text-[10px] font-black uppercase tracking-[0.3em] shadow-[0_0_30px_rgba(0,200,83,0.3)]">
             Clinical Breakthrough
           </Badge>
-          <h1 className="text-3xl md:text-5xl lg:text-6xl font-black leading-[1.1] mb-8 tracking-tighter">
-            <span className="text-white">{parts[0]}</span>
-            <span className="text-[#00C853]">{parts[1]}</span>
-            <span className="text-white">{parts[2]}</span>
+          <h1 className="text-3xl md:text-5xl lg:text-6xl font-black leading-[1.1] mb-8 tracking-tighter text-white">
+            {title}
           </h1>
           <div className="flex items-center gap-4 md:gap-6 mb-8">
             <div className="flex -space-x-3 md:-space-x-4">
