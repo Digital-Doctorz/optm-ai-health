@@ -5,11 +5,16 @@ import { ArrowRight, BookOpen, TrendingUp, CheckCircle2, Lightbulb } from 'lucid
 import { Badge } from '@/components/ui/badge';
 
 // Parses narrative content into rich blocks
-// Supports: ##Heading ##, **bold**, >callout>, ---stat|value|label---
+// Supports: ##Heading ##, **bold**, >callout>, HTML blocks
 function parseContent(raw = '') {
   const paragraphs = raw.split('\n\n').filter(Boolean);
   return paragraphs.map((p, i) => {
     const trimmed = p.trim();
+
+    // HTML Block
+    if (trimmed.startsWith('<')) {
+      return { type: 'html', text: trimmed, key: i };
+    }
 
     // ## Section heading
     if (trimmed.startsWith('**') && trimmed.endsWith('**') && trimmed.split('\n').length === 1) {
@@ -107,6 +112,19 @@ export default function BlogNarrativeRenderer({ title, content, relatedLinks = [
                 </p>
               </motion.div>);
 
+          }
+
+          if (block.type === 'html') {
+            return (
+              <motion.div
+                key={block.key}
+                initial={{ opacity: 0, y: 10 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                className="w-full text-slate-700 font-medium"
+                dangerouslySetInnerHTML={{ __html: block.text }}
+              />
+            );
           }
 
           // Normal paragraph
