@@ -1,4 +1,47 @@
+# robots.txt — OPTM Healthcare
+# Public-facing crawl directives. Updated to allow all major search and AI
+# crawlers, and to disallow internal / admin paths.
+
 User-agent: *
 Allow: /
+Disallow: /dashboard
+Disallow: /AppointmentDashboard
+Disallow: /LanguageTest
+Disallow: /local-seo-dashboard
+Disallow: /directory-submission
+Disallow: /google-business-setup
+Disallow: /blog-post
+Disallow: /Home
+Disallow: /HomePage
+Disallow: /Dashboard
+Disallow: /Settings
 
+# GPTBot — OpenAI
+User-agent: GPTBot
+Allow: /
+
+# ChatGPT-User
+User-agent: ChatGPT-User
+Allow: /
+
+# Claude / Anthropic crawlers
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-Web
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Common crawl (powers many AI/ML datasets)
+User-agent: CCBot
+Allow: /
+
+# Google-Extended (Bard / Gemini training)
+User-agent: Google-Extended
+Allow: /
+
+# Sitemaps
 Sitemap: https://www.optmhealthcare.com/sitemap.xml
+Sitemap: https://www.optmhealthcare.com/sitemap-index.xml

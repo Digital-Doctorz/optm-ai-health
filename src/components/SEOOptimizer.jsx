@@ -230,6 +230,8 @@ const totalRating = reviews.reduce((acc, curr) => acc + (curr.rating || 0), 0);
       websiteSchema,
       breadcrumbSchema,
       ...(faqSchema ? [faqSchema] : []),
+      ...(customSchema ? [customSchema] : []),
+      ...(localBusiness ? [localBusiness] : []),
       servicesSchema,
       practiceSchema
     ];

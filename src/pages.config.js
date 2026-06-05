@@ -1,3 +1,4 @@
+import React from 'react';
 /**
  * pages.config.js - Page routing configuration
  * 
@@ -9,9 +10,9 @@
  * 
  * Example file structure:
  * 
- *   import HomePage from './pages/HomePage';
- *   import Dashboard from './pages/Dashboard';
- *   import Settings from './pages/Settings';
+ *   const HomePage = React.lazy(() => import('./pages/HomePage'));
+ *   const Dashboard = React.lazy(() => import('./pages/Dashboard'));
+ *   const Settings = React.lazy(() => import('./pages/Settings'));
  *   
  *   export const PAGES = {
  *       "HomePage": HomePage,
@@ -26,8 +27,8 @@
  * 
  * Example with Layout (wraps all pages):
  *
- *   import Home from './pages/Home';
- *   import Settings from './pages/Settings';
+ *   const Home = React.lazy(() => import('./pages/Home'));
+ *   const Settings = React.lazy(() => import('./pages/Settings'));
  *   import __Layout from './Layout.jsx';
  *
  *   export const PAGES = {
@@ -47,90 +48,92 @@
  *
  * The mainPage value must match a key in the PAGES object exactly.
  */
-import AIPoweredDiagnosis from './pages/AIPoweredDiagnosis';
-import AboutUs from './pages/AboutUs';
-import AdvancedPhytotherapy from './pages/AdvancedPhytotherapy';
-import AppointmentDashboard from './pages/AppointmentDashboard';
-import BioMusculoIndex from './pages/BioMusculoIndex';
-import CervicalSpondylosis from './pages/CervicalSpondylosis';
-import DegenerativeDiscDisease from './pages/DegenerativeDiscDisease';
-import Expertise from './pages/Expertise';
-import FibrosisTherapy from './pages/FibrosisTherapy';
-import Home from './pages/Home';
-import KneeOsteoarthritis from './pages/KneeOsteoarthritis';
-import KneeOAReversal from './pages/knee-oa-reversal';
-import KneeCartilageRepair from './pages/knee-cartilage-repair';
-import LanguageTest from './pages/LanguageTest';
-import LlmsTxt from './pages/LlmsTxt';
-import OurProcess from './pages/OurProcess';
-import PatientStories from './pages/PatientStories';
-import Research from './pages/Research';
-import Sciatica from './pages/Sciatica';
-import Services from './pages/Services';
-import SpinePainTreatment from './pages/SpinePainTreatment';
-import aiPainDiagnosisTest from './pages/ai-pain-diagnosis-test';
-import aiPoweredPainManagement from './pages/ai-powered-pain-management';
-import avoidKneeSurgeryProtocol from './pages/avoid-knee-surgery-protocol';
-import bestSlippedDiscTreatmentDelhi from './pages/best-slipped-disc-treatment-delhi';
-import bestSlippedDiscTreatmentKolkata from './pages/best-slipped-disc-treatment-kolkata';
-import bestSlippedDiscTreatmentPanchkula from './pages/best-slipped-disc-treatment-panchkula';
-import biomarkerDiagnostics from './pages/biomarker-diagnostics';
-import blogPost from './pages/blog-post';
-import blog from './pages/blog';
-import chronicBackPainTreatmentDelhi from './pages/chronic-back-pain-treatment-delhi';
-import chronicBackPainTreatmentKolkata from './pages/chronic-back-pain-treatment-kolkata';
-import chronicBackPainTreatmentPanchkula from './pages/chronic-back-pain-treatment-panchkula';
-import chronicPainTreatment from './pages/chronic-pain-treatment';
-import clinicForAnkleHeelSpurKolkata from './pages/clinic-for-ankle-heel-spur-kolkata';
-import delhiOsteoarthritisClinic from './pages/delhi-osteoarthritis-clinic';
-import directorySubmission from './pages/directory-submission';
-import fibrosisMassageDelhi from './pages/fibrosis-massage-delhi';
-import fibrosisMassageKolkata from './pages/fibrosis-massage-kolkata';
-import fibrosisMassageSafety from './pages/fibrosis-massage-safety';
-import frozenShoulderTherapyDelhi from './pages/frozen-shoulder-therapy-delhi';
-import frozenShoulderTherapyKolkata from './pages/frozen-shoulder-therapy-kolkata';
-import frozenShoulderTherapyPanchkula from './pages/frozen-shoulder-therapy-panchkula';
-import googleBusinessSetup from './pages/google-business-setup';
-import kneeJointDegenerationTherapyDelhi from './pages/knee-joint-degeneration-therapy-delhi';
-import kneeJointDegenerationTherapyKolkata from './pages/knee-joint-degeneration-therapy-kolkata';
-import kneeJointDegenerationTherapyPanchkula from './pages/knee-joint-degeneration-therapy-panchkula';
-import kolkataOsteoarthritisClinic from './pages/kolkata-osteoarthritis-clinic';
-import localSeoDashboard from './pages/local-seo-dashboard';
-import migraineSpecialistDelhi from './pages/migraine-specialist-delhi';
-import migraineSpecialistKolkata from './pages/migraine-specialist-kolkata';
-import naturalPainRelief from './pages/natural-pain-relief';
-import nonSurgicalPainManagement from './pages/non-surgical-pain-management';
-import painManagementDelhi from './pages/pain-management-delhi';
-import painManagementKolkata from './pages/pain-management-kolkata';
-import painManagementPanchkula from './pages/pain-management-panchkula';
-import pcosNaturalTreatmentDelhi from './pages/pcos-natural-treatment-delhi';
-import pcosNaturalTreatmentKolkata from './pages/pcos-natural-treatment-kolkata';
-import plantBasedMuscleHealingStudy from './pages/plant-based-muscle-healing-study';
-import rheumatoidArthritisReliefKolkata from './pages/rheumatoid-arthritis-relief-kolkata';
-import rheumatoidArthritisReliefPanchkula from './pages/rheumatoid-arthritis-relief-panchkula';
-import sciaticaTreatmentPanchkula from './pages/sciatica-treatment-panchkula';
-import sitemap from './pages/sitemap';
-import treatments from './pages/treatments';
-import urinaryIncontinenceClinicDelhi from './pages/urinary-incontinence-clinic-delhi';
-import urinaryIncontinenceClinicKolkata from './pages/urinary-incontinence-clinic-kolkata';
-import varicoseVeinReliefDelhi from './pages/varicose-vein-relief-delhi';
-import varicoseVeinReliefKolkata from './pages/varicose-vein-relief-kolkata';
-import kneePain from './pages/knee-pain';
-import kneeOsteoarthritis from './pages/knee-osteoarthritis';
-import kneeBursitis from './pages/knee-bursitis';
-import kneeTendonitis from './pages/knee-tendonitis';
-import kneeCartilageDamage from './pages/knee-cartilage-damage';
-import nonSurgicalTreatments from './pages/non-surgical-treatments';
-import regenerativeMedicine from './pages/regenerative-medicine';
-import patientStoriesSilo from './pages/patient-stories';
-import nonSurgicalKneeGuide from './pages/non-surgical-knee-guide';
-import kneeOaNaturalTreatment from './pages/knee-oa-natural-treatment';
-import cartilageRegenerationKnee from './pages/cartilage-regeneration-knee';
-import avoidKneeReplacement from './pages/avoid-knee-replacement';
-import kneePainTreatmentDelhi from './pages/knee-pain-treatment-delhi';
-import phytotherapyKneePain from './pages/phytotherapy-knee-pain';
-import kneeCartilageRepair from './pages/knee-cartilage-repair';
-import kneeOaReversal from './pages/knee-oa-reversal';
+const AIPoweredDiagnosis = React.lazy(() => import('./pages/AIPoweredDiagnosis'));
+const AboutUs = React.lazy(() => import('./pages/AboutUs'));
+const AdvancedPhytotherapy = React.lazy(() => import('./pages/AdvancedPhytotherapy'));
+const AppointmentDashboard = React.lazy(() => import('./pages/AppointmentDashboard'));
+const BioMusculoIndex = React.lazy(() => import('./pages/BioMusculoIndex'));
+const CervicalSpondylosis = React.lazy(() => import('./pages/CervicalSpondylosis'));
+const DegenerativeDiscDisease = React.lazy(() => import('./pages/DegenerativeDiscDisease'));
+const Delhi = React.lazy(() => import('./pages/Delhi'));
+const Expertise = React.lazy(() => import('./pages/Expertise'));
+const FibrosisTherapy = React.lazy(() => import('./pages/FibrosisTherapy'));
+const Home = React.lazy(() => import('./pages/Home'));
+const KneeOsteoarthritis = React.lazy(() => import('./pages/KneeOsteoarthritis'));
+const Mohali = React.lazy(() => import('./pages/Mohali'));
+const KneeOAReversal = React.lazy(() => import('./pages/knee-oa-reversal'));
+const KneeCartilageRepair = React.lazy(() => import('./pages/knee-cartilage-repair'));
+const LanguageTest = React.lazy(() => import('./pages/LanguageTest'));
+const LlmsTxt = React.lazy(() => import('./pages/LlmsTxt'));
+const OurProcess = React.lazy(() => import('./pages/OurProcess'));
+const PatientStories = React.lazy(() => import('./pages/PatientStories'));
+const Research = React.lazy(() => import('./pages/Research'));
+const Sciatica = React.lazy(() => import('./pages/Sciatica'));
+const Services = React.lazy(() => import('./pages/Services'));
+const SpinePainTreatment = React.lazy(() => import('./pages/SpinePainTreatment'));
+const aiPainDiagnosisTest = React.lazy(() => import('./pages/ai-pain-diagnosis-test'));
+const aiPoweredPainManagement = React.lazy(() => import('./pages/ai-powered-pain-management'));
+const avoidKneeSurgeryProtocol = React.lazy(() => import('./pages/avoid-knee-surgery-protocol'));
+const bestSlippedDiscTreatmentDelhi = React.lazy(() => import('./pages/best-slipped-disc-treatment-delhi'));
+const bestSlippedDiscTreatmentKolkata = React.lazy(() => import('./pages/best-slipped-disc-treatment-kolkata'));
+const bestSlippedDiscTreatmentPanchkula = React.lazy(() => import('./pages/best-slipped-disc-treatment-panchkula'));
+const biomarkerDiagnostics = React.lazy(() => import('./pages/biomarker-diagnostics'));
+const blogPost = React.lazy(() => import('./pages/blog-post'));
+const blog = React.lazy(() => import('./pages/blog'));
+const chronicBackPainTreatmentDelhi = React.lazy(() => import('./pages/chronic-back-pain-treatment-delhi'));
+const chronicBackPainTreatmentKolkata = React.lazy(() => import('./pages/chronic-back-pain-treatment-kolkata'));
+const chronicBackPainTreatmentPanchkula = React.lazy(() => import('./pages/chronic-back-pain-treatment-panchkula'));
+const chronicPainTreatment = React.lazy(() => import('./pages/chronic-pain-treatment'));
+const clinicForAnkleHeelSpurKolkata = React.lazy(() => import('./pages/clinic-for-ankle-heel-spur-kolkata'));
+const delhiOsteoarthritisClinic = React.lazy(() => import('./pages/delhi-osteoarthritis-clinic'));
+const directorySubmission = React.lazy(() => import('./pages/directory-submission'));
+const fibrosisMassageDelhi = React.lazy(() => import('./pages/fibrosis-massage-delhi'));
+const fibrosisMassageKolkata = React.lazy(() => import('./pages/fibrosis-massage-kolkata'));
+const fibrosisMassageSafety = React.lazy(() => import('./pages/fibrosis-massage-safety'));
+const frozenShoulderTherapyDelhi = React.lazy(() => import('./pages/frozen-shoulder-therapy-delhi'));
+const frozenShoulderTherapyKolkata = React.lazy(() => import('./pages/frozen-shoulder-therapy-kolkata'));
+const frozenShoulderTherapyPanchkula = React.lazy(() => import('./pages/frozen-shoulder-therapy-panchkula'));
+const googleBusinessSetup = React.lazy(() => import('./pages/google-business-setup'));
+const kneeJointDegenerationTherapyDelhi = React.lazy(() => import('./pages/knee-joint-degeneration-therapy-delhi'));
+const kneeJointDegenerationTherapyKolkata = React.lazy(() => import('./pages/knee-joint-degeneration-therapy-kolkata'));
+const kneeJointDegenerationTherapyPanchkula = React.lazy(() => import('./pages/knee-joint-degeneration-therapy-panchkula'));
+const kolkataOsteoarthritisClinic = React.lazy(() => import('./pages/kolkata-osteoarthritis-clinic'));
+const localSeoDashboard = React.lazy(() => import('./pages/local-seo-dashboard'));
+const migraineSpecialistDelhi = React.lazy(() => import('./pages/migraine-specialist-delhi'));
+const migraineSpecialistKolkata = React.lazy(() => import('./pages/migraine-specialist-kolkata'));
+const naturalPainRelief = React.lazy(() => import('./pages/natural-pain-relief'));
+const nonSurgicalPainManagement = React.lazy(() => import('./pages/non-surgical-pain-management'));
+const painManagementDelhi = React.lazy(() => import('./pages/pain-management-delhi'));
+const painManagementKolkata = React.lazy(() => import('./pages/pain-management-kolkata'));
+const painManagementPanchkula = React.lazy(() => import('./pages/pain-management-panchkula'));
+const pcosNaturalTreatmentDelhi = React.lazy(() => import('./pages/pcos-natural-treatment-delhi'));
+const pcosNaturalTreatmentKolkata = React.lazy(() => import('./pages/pcos-natural-treatment-kolkata'));
+const plantBasedMuscleHealingStudy = React.lazy(() => import('./pages/plant-based-muscle-healing-study'));
+const rheumatoidArthritisReliefKolkata = React.lazy(() => import('./pages/rheumatoid-arthritis-relief-kolkata'));
+const rheumatoidArthritisReliefPanchkula = React.lazy(() => import('./pages/rheumatoid-arthritis-relief-panchkula'));
+const sciaticaTreatmentPanchkula = React.lazy(() => import('./pages/sciatica-treatment-panchkula'));
+const sitemap = React.lazy(() => import('./pages/sitemap'));
+const treatments = React.lazy(() => import('./pages/treatments'));
+const urinaryIncontinenceClinicDelhi = React.lazy(() => import('./pages/urinary-incontinence-clinic-delhi'));
+const urinaryIncontinenceClinicKolkata = React.lazy(() => import('./pages/urinary-incontinence-clinic-kolkata'));
+const varicoseVeinReliefDelhi = React.lazy(() => import('./pages/varicose-vein-relief-delhi'));
+const varicoseVeinReliefKolkata = React.lazy(() => import('./pages/varicose-vein-relief-kolkata'));
+const kneePain = React.lazy(() => import('./pages/knee-pain'));
+const kneeOsteoarthritis = React.lazy(() => import('./pages/knee-osteoarthritis'));
+const kneeBursitis = React.lazy(() => import('./pages/knee-bursitis'));
+const kneeTendonitis = React.lazy(() => import('./pages/knee-tendonitis'));
+const kneeCartilageDamage = React.lazy(() => import('./pages/knee-cartilage-damage'));
+const nonSurgicalTreatments = React.lazy(() => import('./pages/non-surgical-treatments'));
+const regenerativeMedicine = React.lazy(() => import('./pages/regenerative-medicine'));
+const patientStoriesSilo = React.lazy(() => import('./pages/patient-stories'));
+const nonSurgicalKneeGuide = React.lazy(() => import('./pages/non-surgical-knee-guide'));
+const kneeOaNaturalTreatment = React.lazy(() => import('./pages/knee-oa-natural-treatment'));
+const cartilageRegenerationKnee = React.lazy(() => import('./pages/cartilage-regeneration-knee'));
+const avoidKneeReplacement = React.lazy(() => import('./pages/avoid-knee-replacement'));
+const kneePainTreatmentDelhi = React.lazy(() => import('./pages/knee-pain-treatment-delhi'));
+const phytotherapyKneePain = React.lazy(() => import('./pages/phytotherapy-knee-pain'));
+const kneeCartilageRepair = React.lazy(() => import('./pages/knee-cartilage-repair'));
+const kneeOaReversal = React.lazy(() => import('./pages/knee-oa-reversal'));
 import __Layout from './Layout.jsx';
 
 
@@ -143,10 +146,12 @@ export const PAGES = {
     "BioMusculoIndex": BioMusculoIndex,
     "CervicalSpondylosis": CervicalSpondylosis,
     "DegenerativeDiscDisease": DegenerativeDiscDisease,
+    "delhi": Delhi,
     "Expertise": Expertise,
     "FibrosisTherapy": FibrosisTherapy,
     "Home": Home,
     "KneeOsteoarthritis": KneeOsteoarthritis,
+    "mohali": Mohali,
     "LanguageTest": LanguageTest,
     "LlmsTxt": LlmsTxt,
     "OurProcess": OurProcess,

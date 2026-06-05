@@ -1,0 +1,263 @@
+/**
+ * prerender.js — Puppeteer-based static HTML generation per route.
+ *
+ * Pipeline:
+ *   1. Vite has already built to dist/
+ *   2. Express serves dist/ (with file precedence: pre-rendered files win)
+ *   3. For each indexable route, we:
+ *        a. Navigate to the URL on the local server
+ *        b. Wait for React to render + MetaTagsManager useEffect to fire
+ *        c. Pull document.documentElement.outerHTML
+ *        d. Replace replaceable <head> tags (title, meta, link) with route-specific
+ *           values and inject the per-route JSON-LD schema
+ *        e. Save to dist/{route}/index.html (or dist/index.html for '/')
+ *   4. After all routes are saved, dist/ is ready to ship.
+ *
+ * Why replace in the head and not just before Puppeteer?
+ *   - React + MetaTagsManager inject their own meta tags at runtime, but
+ *     for crawlers we want the metadata to be visible in the static HTML.
+ *   - Replacing post-render gives us BOTH the rendered React content AND
+ *     correct per-route metadata in a single deterministic output.
+ *
+ * Imports are dynamic ESM. We use src/seo/* modules built into the project.
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import express from 'express';
+import puppeteer from 'puppeteer';
+
+import { getAllIndexableRoutes, summarize } from './src/seo/routes.js';
+import {
+  injectRouteMetadataIntoHtml,
+  sanitizeStaticHtml,
+  getRouteToPageDataMap,
+} from './src/seo/prerender-helpers.js';
+import { normalizePath } from './src/seo/constants.js';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+const PORT = 5274;
+const BASE_URL = `http://localhost:${PORT}`;
+const RENDER_TIMEOUT_MS = 30000;
+const RENDER_SETTLE_MS = 1500; // Allow MetaTagsManager useEffect to complete
+const NETWORKIDLE_TIMEOUT_MS = 15000;
+
+/* ----------------------- Static asset handling ----------------------- */
+
+/**
+ * Netlify serves pre-rendered HTML before the SPA fallback. We mimic that
+ * in our local Express server: static files take precedence, then we
+ * return dist/index.html for any other GET (SPA fallback for client-side
+ * routes that aren't pre-rendered).
+ */
+function createServer(distDir) {
+  const app = express();
+  // Static files first — pre-rendered dist/{route}/index.html is served here
+  app.use(express.static(distDir, { index: 'index.html', extensions: ['html'] }));
+  // SPA fallback for any GET that didn't match a static file.
+  // Express 5 requires {*splat} or regex, not bare '*'.
+  app.get('/{*splat}', (req, res) => {
+    res.sendFile(path.resolve(distDir, 'index.html'));
+  });
+  return app;
+}
+
+/* ----------------------------- Main flow ----------------------------- */
+
+async function prerender() {
+  console.log('═'.repeat(70));
+  console.log('OPTM Healthcare — Pre-render Pipeline');
+  console.log('═'.repeat(70));
+
+  const distDir = path.resolve(__dirname, 'dist');
+  if (!fs.existsSync(distDir)) {
+    console.error('✗ dist/ not found. Run `vite build` first.');
+    process.exit(1);
+  }
+
+  const summary = summarize();
+  console.log(`Routes discovered:`);
+  console.log(`  • ${summary.static} from src/pages.config.js`);
+  console.log(`  • ${summary.blog} from src/data/blog-posts.json`);
+  console.log(`  • ${summary.indexable} indexable (pre-render targets)`);
+  console.log(`  • ${summary.nonIndexable} non-indexable (noindex)`);
+
+  const routes = getAllIndexableRoutes();
+  if (routes.length === 0) {
+    console.warn('⚠ No indexable routes to prerender. Aborting.');
+    return;
+  }
+
+  // Page-data map for routes that need it (blogs etc.)
+  const pageDataMap = getRouteToPageDataMap();
+
+  // Start server
+  const app = createServer(distDir);
+  const server = await new Promise((resolve, reject) => {
+    const s = app.listen(PORT, () => {
+      console.log(`✓ Local server: ${BASE_URL}`);
+      resolve(s);
+    });
+    s.on('error', (err) => {
+      console.error(`✗ Express server error: ${err.message}`);
+      reject(err);
+    });
+  });
+
+  const launchOptions = {
+    headless: true,
+    timeout: 90000,
+    protocolTimeout: 90000,
+    args: [
+      '--no-sandbox',
+      '--disable-setuid-sandbox',
+      '--disable-dev-shm-usage',
+      '--disable-gpu',
+      '--disable-software-rasterizer',
+      '--disable-extensions',
+      '--no-first-run',
+      '--no-default-browser-check',
+      '--disable-background-networking',
+      '--disable-default-apps',
+      '--disable-sync',
+      '--disable-translate',
+      '--hide-scrollbars',
+      '--mute-audio',
+    ],
+  };
+
+  let browser;
+  let successCount = 0;
+  let errorCount = 0;
+  const errors = [];
+
+  try {
+    browser = await puppeteer.launch(launchOptions);
+
+    for (const route of routes) {
+      const routePath = normalizePath(route.path);
+      const pageData = pageDataMap.get(routePath) || {};
+      const url = `${BASE_URL}${routePath === '/' ? '/' : routePath}`;
+
+      // Auto-recovery: Re-launch browser if it crashed or disconnected
+      if (!browser || !browser.connected) {
+        console.warn('⚠ Puppeteer browser disconnected or crashed. Relaunching browser...');
+        try {
+          if (browser) await browser.close().catch(() => {});
+        } catch (e) {}
+        browser = await puppeteer.launch(launchOptions);
+      }
+
+      let page;
+      try {
+        page = await browser.newPage();
+        await page.setViewport({ width: 1280, height: 800 });
+        await page.setUserAgent(
+          'Mozilla/5.0 (compatible; OPTCrawler/1.0; +https://www.optmhealthcare.com)'
+        );
+
+        // Abort analytics + ads so they don't delay rendering
+        await page.setRequestInterception(true);
+        page.on('request', (request) => {
+          const url = request.url();
+          const type = request.resourceType();
+          if (type === 'image' || type === 'media' || type === 'font') {
+            if (
+              url.includes('googletagmanager') ||
+              url.includes('google-analytics') ||
+              url.includes('facebook') ||
+              url.includes('doubleclick')
+            ) {
+              return request.abort();
+            }
+            return request.continue();
+          }
+          if (
+            url.includes('google-analytics') ||
+            url.includes('googletagmanager') ||
+            url.includes('facebook') ||
+            url.includes('doubleclick')
+          ) {
+            return request.abort();
+          }
+          request.continue();
+        });
+
+        // Navigate — use 'domcontentloaded' to avoid hanging on long-polling
+        // analytics scripts (GTM, GA, etc). We rely on RENDER_SETTLE_MS to
+        // give React + useEffects time to finish.
+        await page.goto(url, {
+          waitUntil: 'domcontentloaded',
+          timeout: 30000,
+        });
+
+        // Wait for React to mount
+        await page.waitForSelector('#root > *', { timeout: 15000 }).catch(() => {});
+
+        // Give MetaTagsManager / schema useEffects a moment to fire
+        await new Promise((r) => setTimeout(r, 2000));
+
+        // Pull rendered HTML
+        const renderedHtml = await page.evaluate(() => {
+          return '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+        });
+
+        // Apply per-route metadata injection (replaces title, meta, link;
+        // adds JSON-LD schema script just before </head>)
+        const finalHtml = injectRouteMetadataIntoHtml(renderedHtml, routePath, pageData);
+        const sanitized = sanitizeStaticHtml(finalHtml);
+
+        // Save to dist
+        let filePath;
+        if (routePath === '/' || routePath === '') {
+          filePath = path.resolve(distDir, 'index.html');
+        } else {
+          filePath = path.resolve(distDir, routePath.replace(/^\//, ''), 'index.html');
+        }
+
+        const dir = path.dirname(filePath);
+        if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+
+        fs.writeFileSync(filePath, sanitized, 'utf8');
+        successCount += 1;
+
+        if (process.env.PRERENDER_VERBOSE || true) { // Always verbose to trace files correctly
+          console.log(`  ✓ ${routePath} → ${path.relative(distDir, filePath)}`);
+        } else if (successCount % 10 === 0) {
+          console.log(`  … progress: ${successCount}/${routes.length}`);
+        }
+      } catch (err) {
+        errorCount += 1;
+        errors.push({ path: routePath, error: err.message });
+        console.error(`  ✗ ${routePath}: ${err.message}`);
+      } finally {
+        if (page) {
+          await page.close().catch(() => {});
+        }
+      }
+    }
+  } catch (err) {
+    console.error('✗ Fatal:', err);
+    process.exitCode = 1;
+  } finally {
+    if (browser) await browser.close();
+    server.close();
+  }
+
+  console.log('═'.repeat(70));
+  console.log(`Pre-render complete: ${successCount} succeeded, ${errorCount} failed`);
+  if (errors.length) {
+    console.error('Errors:');
+    for (const e of errors) console.error(`  • ${e.path}: ${e.error}`);
+  }
+  console.log('═'.repeat(70));
+
+  if (errorCount > 0 && successCount === 0) {
+    process.exitCode = 1;
+  }
+}
+
+prerender();

@@ -1,0 +1,152 @@
+/**
+ * Route registry — derives the canonical list of indexable routes for
+ * pre-rendering, sitemap generation, and link-graph construction.
+ *
+ * The master list comes from src/pages.config.js (auto-generated from
+ * src/pages/) PLUS dynamic /blog/<slug> entries from src/data/blog-posts.json.
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+import { shouldIndexPage, normalizePath } from './constants.js';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+// Walk up to the project root (src/seo/ -> src/ -> root)
+const PROJECT_ROOT = path.resolve(__dirname, '..', '..');
+
+/**
+ * Parse pages.config.js to extract route keys. Avoids importing the file
+ * (which depends on React components and would break in pure Node).
+ */
+function extractRoutesFromPagesConfig() {
+  const configPath = path.resolve(PROJECT_ROOT, 'src', 'pages.config.js');
+  const content = fs.readFileSync(configPath, 'utf8');
+  // Find the PAGES object: "Key": ComponentRef
+  const match = content.match(/export\s+const\s+PAGES\s*=\s*\{([\s\S]*?)\n\}/);
+  if (!match) return [];
+  const body = match[1];
+  const routes = [];
+  const lines = body.split('\n');
+  for (const line of lines) {
+    const m = line.match(/^\s*"([^"]+)"\s*:/);
+    if (m && m[1]) {
+      routes.push(m[1]);
+    }
+  }
+  return routes;
+}
+
+/**
+ * Read blog-posts.json and return an array of {id, slug} objects.
+ */
+function extractBlogPosts() {
+  const blogPath = path.resolve(PROJECT_ROOT, 'src', 'data', 'blog-posts.json');
+  if (!fs.existsSync(blogPath)) return [];
+  try {
+    const posts = JSON.parse(fs.readFileSync(blogPath, 'utf8'));
+    return posts
+      .map((p) => ({ id: p.id || p.slug, slug: p.slug || p.id, ...p }))
+      .filter((p) => p.id);
+  } catch (e) {
+    console.warn('[seo/routes] Failed to read blog-posts.json:', e.message);
+    return [];
+  }
+}
+
+/**
+ * Convert a PAGES key to a URL pathname.
+ * PascalCase keys like "KneeOsteoarthritis" become "/KneeOsteoarthritis"
+ * to match how the React Router is configured. Lowercase kebab keys pass
+ * through unchanged.
+ */
+function keyToPath(key) {
+  if (key === 'Home') return '/';
+  return `/${key}`;
+}
+
+/**
+ * Return all routes defined in pages.config.js.
+ * PascalCase keys preserved so React Router matches the route.
+ */
+export function getAllStaticRoutes() {
+  const keys = extractRoutesFromPagesConfig();
+  return keys.map((k) => ({
+    key: k,
+    path: keyToPath(k),
+    source: 'pages',
+  }));
+}
+
+/**
+ * Return blog post routes.
+ */
+export function getBlogRoutes() {
+  return extractBlogPosts().map((p) => ({
+    key: p.id,
+    path: `/blog/${p.id}`,
+    source: 'blog',
+    pageData: {
+      title: p.title,
+      description: p.description || p.excerpt,
+      author: p.author,
+      datePublished: p.date || p.publishedAt,
+      image: p.image || p.featuredImage,
+      slug: p.id,
+    },
+  }));
+}
+
+/**
+ * Return all indexable routes (static + blog) for pre-rendering.
+ * Excludes /dashboard, /settings, etc. (INTERNAL_PATHS).
+ */
+export function getAllIndexableRoutes() {
+  const all = [...getAllStaticRoutes(), ...getBlogRoutes()];
+  return all.filter((r) => shouldIndexPage(r.path));
+}
+
+/**
+ * Return routes to include in sitemap.xml.
+ * Same as indexable but with priority/changefreq hints.
+ */
+export function getSitemapRoutes() {
+  const routes = getAllIndexableRoutes();
+  return routes.map((r) => {
+    let priority = 0.7;
+    let changefreq = 'monthly';
+    if (r.path === '/') {
+      priority = 1.0;
+      changefreq = 'weekly';
+    } else if (/pain-management-/.test(r.path) || /^\/(delhi|kolkata|mohali|panchkula)$/.test(r.path)) {
+      priority = 0.9;
+      changefreq = 'weekly';
+    } else if (r.path.startsWith('/blog/')) {
+      priority = 0.6;
+      changefreq = 'monthly';
+    } else if (r.path.startsWith('/Knee') || /knee/.test(r.path) || /sciatica|slipped|disc|osteoarthritis/i.test(r.path)) {
+      priority = 0.8;
+      changefreq = 'monthly';
+    }
+    return { ...r, priority, changefreq };
+  });
+}
+
+/**
+ * Get total count of routes — for build logging.
+ */
+export function summarize() {
+  const staticRoutes = getAllStaticRoutes();
+  const blogRoutes = getBlogRoutes();
+  const indexable = getAllIndexableRoutes();
+  const nonIndexable = staticRoutes.filter((r) => !shouldIndexPage(r.path)).length;
+  return {
+    static: staticRoutes.length,
+    blog: blogRoutes.length,
+    indexable: indexable.length,
+    nonIndexable,
+  };
+}

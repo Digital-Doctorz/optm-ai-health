@@ -1,4 +1,8 @@
 # Netlify Configuration for OPTM Healthcare
+# File precedence: static files (incl. pre-rendered route folders) win over
+# the SPA fallback below. dist/{route}/index.html is served directly when
+# requested, so crawlers hit the pre-rendered static HTML for every route
+# that prerender.js generated.
 
 [build]
   command = "npm run build"
@@ -8,19 +12,15 @@
   command = "npm run dev"
   port = 5173
 
-# Redirects for SPA (Single Page Application)
+# SPA fallback — MUST be last. Only kicks in for routes that don't have a
+# pre-rendered dist/{route}/index.html. Crawlers and users hitting an
+# unknown path get the same React shell, which then routes client-side.
 [[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
 
-# Headers for static assets
-[[headers]]
-  for = "/assets/*"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-
-# Security headers
+# Security headers — apply to all responses
 [[headers]]
   for = "/*"
   [headers.values]
@@ -28,6 +28,38 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    X-XSS-Protection = "1; mode=block"
+
+# Pre-rendered HTML — short cache so updates ship quickly, but long enough
+# to absorb traffic spikes. Crawlers should always revalidate.
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+    X-Robots-Tag = "all"
+
+# Static assets — long cache, content-addressed by Vite hash
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Sitemap and robots.txt — short cache so updates ship quickly
+[[headers]]
+  for = "/sitemap*.xml"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, must-revalidate"
+
+[[headers]]
+  for = "/robots.txt"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, must-revalidate"
+
+# llms.txt — short cache for AI crawler reference
+[[headers]]
+  for = "/llms.txt"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, must-revalidate"
 
 # Environment variables for Base44
 [build.environment]
