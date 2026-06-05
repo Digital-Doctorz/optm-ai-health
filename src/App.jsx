@@ -14,9 +14,20 @@ const { Pages, Layout, mainPage } = pagesConfig;
 const mainPageKey = mainPage ?? Object.keys(Pages)[0];
 const MainPage = mainPageKey ? Pages[mainPageKey] : <></>;
 
-const LayoutWrapper = ({ children, currentPageName }) => Layout ?
-  <Layout currentPageName={currentPageName}>{children}</Layout>
-  : <>{children}</>;
+const LayoutWrapper = ({ children, currentPageName }) => {
+  const content = (
+    <React.Suspense fallback={
+      <div className="min-h-screen flex items-center justify-center bg-gray-50/50">
+        <div className="w-10 h-10 border-4 border-green-200 border-t-green-700 rounded-full animate-spin"></div>
+      </div>
+    }>
+      {children}
+    </React.Suspense>
+  );
+  return Layout ?
+    <Layout currentPageName={currentPageName}>{content}</Layout>
+    : <>{content}</>;
+};
 
 const ProtectedRoute = ({ children, requiredRole }) => {
   const { user, isAuthenticated, isLoadingAuth } = useAuth();
