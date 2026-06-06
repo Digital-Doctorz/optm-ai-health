@@ -46,8 +46,8 @@ export default function KneeCartilageRepair() {
               Phyto-Molecular Cartilage Science
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
-              How to Regenerate<br />
-              <span className="text-teal-200">Knee Cartilage Naturally</span>
+              Knee Cartilage Repair:<br />
+              <span className="text-teal-200">The Non-Surgical Regeneration Method</span>
             </h1>
             <p className="text-xl text-teal-100 max-w-3xl mx-auto mb-10">
               The conventional view that damaged cartilage "cannot heal" is wrong. Here's the biology, the method, and the clinical evidence.

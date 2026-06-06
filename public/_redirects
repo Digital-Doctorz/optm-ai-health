@@ -28,5 +28,8 @@
 /LanguageTest               /language-test                      301!
 /LlmsTxt                    /llms.txt                           301!
 
+# Main page
+/Home                               /                                    301!
+
 # ── SPA fallback — must be LAST ───────────────────────────────────────────────
 /*    /index.html   200

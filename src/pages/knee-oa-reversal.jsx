@@ -47,8 +47,8 @@ export default function KneeOAReversal() {
               Backed by 35 Years of Clinical Research
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
-              Can Knee Osteoarthritis Be<br />
-              <span className="text-green-200">Reversed Without Surgery?</span>
+              Knee OA Reversal:<br />
+              <span className="text-green-200">Clinical Protocol That Restores Cartilage</span>
             </h1>
             <p className="text-xl text-green-100 max-w-3xl mx-auto mb-4">
               <strong className="text-white">The short answer: Yes — for most patients.</strong> Here's the evidence, the protocol, and the results.
