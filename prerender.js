@@ -130,83 +130,90 @@ async function prerender() {
   };
 
   let browser;
+  let browserPromise = null;
   let successCount = 0;
   let errorCount = 0;
   const errors = [];
 
-  try {
-    browser = await puppeteer.launch(launchOptions);
+  async function getBrowser() {
+    if (browserPromise && browser && browser.connected) {
+      return browser;
+    }
+    if (!browserPromise || !browser || !browser.connected) {
+      browserPromise = (async () => {
+        try {
+          if (browser) await browser.close().catch(() => {});
+        } catch (e) {}
+        return await puppeteer.launch(launchOptions);
+      })();
+    }
+    return browserPromise;
+  }
 
-    for (const route of routes) {
+  const CONCURRENCY = 5;
+  const queue = [...routes];
+
+  async function renderWorker(workerId) {
+    while (queue.length > 0) {
+      const route = queue.shift();
+      if (!route) break;
+
       const routePath = normalizePath(route.path);
       const pageData = pageDataMap.get(routePath) || {};
       const url = `${BASE_URL}${routePath === '/' ? '/' : routePath}`;
 
-      // Auto-recovery: Re-launch browser if it crashed or disconnected
-      if (!browser || !browser.connected) {
-        console.warn('⚠ Puppeteer browser disconnected or crashed. Relaunching browser...');
-        try {
-          if (browser) await browser.close().catch(() => {});
-        } catch (e) {}
-        browser = await puppeteer.launch(launchOptions);
-      }
-
       let page;
       try {
-        page = await browser.newPage();
+        const activeBrowser = await getBrowser();
+        page = await activeBrowser.newPage();
         await page.setViewport({ width: 1280, height: 800 });
         await page.setUserAgent(
           'Mozilla/5.0 (compatible; OPTCrawler/1.0; +https://www.optmhealthcare.com)'
         );
 
-        // Abort analytics + ads so they don't delay rendering
+        // Abort unneeded resources to optimize rendering speed
         await page.setRequestInterception(true);
         page.on('request', (request) => {
-          const url = request.url();
           const type = request.resourceType();
+          const reqUrl = request.url();
+
+          // Abort all heavy resources
           if (type === 'image' || type === 'media' || type === 'font') {
-            if (
-              url.includes('googletagmanager') ||
-              url.includes('google-analytics') ||
-              url.includes('facebook') ||
-              url.includes('doubleclick')
-            ) {
-              return request.abort();
-            }
-            return request.continue();
+            return request.abort();
           }
+
+          // Abort analytics / tracking scripts
           if (
-            url.includes('google-analytics') ||
-            url.includes('googletagmanager') ||
-            url.includes('facebook') ||
-            url.includes('doubleclick')
+            reqUrl.includes('googletagmanager.com') ||
+            reqUrl.includes('google-analytics.com') ||
+            reqUrl.includes('facebook.net') ||
+            reqUrl.includes('connect.facebook.net') ||
+            reqUrl.includes('doubleclick.net')
           ) {
             return request.abort();
           }
+
           request.continue();
         });
 
-        // Navigate — use 'domcontentloaded' to avoid hanging on long-polling
-        // analytics scripts (GTM, GA, etc). We rely on RENDER_SETTLE_MS to
-        // give React + useEffects time to finish.
+        // Navigate — wait for domcontentloaded
         await page.goto(url, {
           waitUntil: 'domcontentloaded',
           timeout: 30000,
         });
 
         // Wait for React to mount
-        await page.waitForSelector('#root > *', { timeout: 15000 }).catch(() => {});
+        await page.waitForSelector('#root > *', { timeout: 10000 }).catch(() => {});
 
-        // Give MetaTagsManager / schema useEffects a moment to fire
-        await new Promise((r) => setTimeout(r, 2000));
+        // Settle React + MetaTagsManager effects
+        await new Promise((r) => setTimeout(r, 500));
 
         // Pull rendered HTML
         const renderedHtml = await page.evaluate(() => {
           return '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
         });
 
-        // Apply per-route metadata injection (replaces title, meta, link;
-        // adds JSON-LD schema script just before </head>)
+        // Apply metadata injection
         const finalHtml = injectRouteMetadataIntoHtml(renderedHtml, routePath, pageData);
         const sanitized = sanitizeStaticHtml(finalHtml);
 
@@ -224,26 +231,30 @@ async function prerender() {
         fs.writeFileSync(filePath, sanitized, 'utf8');
         successCount += 1;
 
-        if (process.env.PRERENDER_VERBOSE || true) { // Always verbose to trace files correctly
-          console.log(`  ✓ ${routePath} → ${path.relative(distDir, filePath)}`);
-        } else if (successCount % 10 === 0) {
-          console.log(`  … progress: ${successCount}/${routes.length}`);
-        }
+        console.log(`  ✓ [W${workerId}] ${routePath} → ${path.relative(distDir, filePath)}`);
       } catch (err) {
         errorCount += 1;
         errors.push({ path: routePath, error: err.message });
-        console.error(`  ✗ ${routePath}: ${err.message}`);
+        console.error(`  ✗ [W${workerId}] ${routePath}: ${err.message}`);
       } finally {
         if (page) {
           await page.close().catch(() => {});
         }
       }
     }
+  }
+
+  try {
+    // Start workers
+    const workers = Array.from({ length: CONCURRENCY }, (_, i) => renderWorker(i + 1));
+    await Promise.all(workers);
   } catch (err) {
     console.error('✗ Fatal:', err);
     process.exitCode = 1;
   } finally {
-    if (browser) await browser.close();
+    if (browser) {
+      await browser.close().catch(() => {});
+    }
     server.close();
   }
 
@@ -256,8 +267,11 @@ async function prerender() {
   console.log('═'.repeat(70));
 
   if (errorCount > 0 && successCount === 0) {
-    process.exitCode = 1;
+    process.exit(1);
+  } else {
+    process.exit(0);
   }
 }
 
 prerender();
+
