@@ -34,11 +34,10 @@ export default function SitemapPage() {
         { url: "/OurProcess", text: "Our Process" },
         { url: "/Services", text: "Services" },
         { url: "/Expertise", text: "Our Expertise" },
-        { url: "/PatientStories", text: "Success Stories" },
+        { url: "/patient-stories", text: "Patient Success Stories" },
         { url: "/Research", text: "Research & Innovation" },
         { url: "/treatments", text: "All Treatments" },
         { url: "/blog", text: "Blog" },
-        { url: "/patient-stories", text: "Patient Stories (Silo)" },
         { url: "/sitemap", text: "Sitemap" },
         { url: "/LlmsTxt", text: "AI Crawler Reference" },
       ]
@@ -59,7 +58,7 @@ export default function SitemapPage() {
       render: () => (
         <ul className="space-y-3 text-sm text-gray-700 font-medium">
           <li>
-            <Link to="/KneeOsteoarthritis" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
+            <Link to="/knee-osteoarthritis" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
               Knee Osteoarthritis (Full Guide)
             </Link>

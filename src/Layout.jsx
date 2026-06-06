@@ -335,7 +335,7 @@ const LayoutContent = ({ children, currentPageName }) => {
 
               <Link to="/treatments" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.allTreatments')}</Link>
               <Link to="/OurProcess" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.process')}</Link>
-              <Link to="/PatientStories" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.successStories')}</Link>
+              <Link to="/patient-stories" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.successStories')}</Link>
               <Link to="/AboutUs" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.aboutUs')}</Link>
               <Link to="/blog" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.blog')}</Link>
 
@@ -455,7 +455,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                 <div className="border-t pt-2 grid grid-cols-2 gap-1">
                   <Link to="/treatments" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.allTreatments')}</Link>
                   <Link to="/OurProcess" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.process')}</Link>
-                  <Link to="/PatientStories" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.successStories')}</Link>
+                  <Link to="/patient-stories" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.successStories')}</Link>
                   <Link to="/AboutUs" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.aboutUs')}</Link>
                   <Link to="/blog" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.blog')}</Link>
                   <Link to="/sitemap" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.siteMap')}</Link>
@@ -533,7 +533,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <li><Link to="/AboutUs" className="hover:text-white transition-colors">{t('footer.aboutUs')}</Link></li>
                   <li><Link to="/OurProcess" className="hover:text-white transition-colors">{t('footer.ourProcess')}</Link></li>
                   <li><Link to="/Expertise" className="hover:text-white transition-colors">{t('footer.ourExpertise')}</Link></li>
-                  <li><Link to="/PatientStories" className="hover:text-white transition-colors">{t('footer.successStories')}</Link></li>
+                  <li><Link to="/patient-stories" className="hover:text-white transition-colors">{t('footer.successStories')}</Link></li>
                   <li><Link to="/Research" className="hover:text-white transition-colors">{t('footer.research')}</Link></li>
                   <li><Link to="/Services" className="hover:text-white transition-colors">{t('footer.services')}</Link></li>
                   <li><Link to="/treatments" className="hover:text-white transition-colors">{t('footer.allTreatments')}</Link></li>
