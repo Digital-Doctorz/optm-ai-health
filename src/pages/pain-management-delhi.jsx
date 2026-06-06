@@ -26,6 +26,7 @@ import LocalKeywordOptimizer from '../components/LocalKeywordOptimizer';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import MedicalBusinessSchema from '../components/MedicalBusinessSchema';
 import ServiceSchema from '../components/ServiceSchema';
+import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 
 export default function PainManagementDelhiPage() {
   const { t } = useLanguage();
@@ -388,6 +389,15 @@ export default function PainManagementDelhiPage() {
         <LocalKeywordOptimizer city="Delhi" />
         <DelhiSEOSection />
         <RelatedLinksSection currentPage="delhi" location="Delhi" />
+      </div>
+
+      {/* Medical Disclaimer */}
+      <div className="max-w-6xl mx-auto px-4 py-8">
+        <MedicalAuthorByline
+          lastUpdated="2026-05-01"
+          nextReviewDue="2026-08-01"
+          readTime="4 min"
+        />
       </div>
 
       <AppointmentModal

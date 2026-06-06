@@ -5,6 +5,7 @@ import { ArrowRight, Phone, CheckCircle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import MedicalAuthorByline from '../components/MedicalAuthorByline';
 
 const conditions = [
   {
@@ -172,6 +173,15 @@ export default function KneePainHub() {
           </button>
         </div>
       </section>
+
+      {/* Medical Disclaimer */}
+      <div className="max-w-6xl mx-auto px-4 py-8">
+        <MedicalAuthorByline
+          lastUpdated="2026-05-01"
+          nextReviewDue="2026-08-01"
+          readTime="5 min"
+        />
+      </div>
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>

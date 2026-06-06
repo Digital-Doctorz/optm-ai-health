@@ -23,10 +23,26 @@
 /AdvancedPhytotherapy       /advanced-phytotherapy              301!
 /BioMusculoIndex            /bio-musculo-index                  301!
 
+# Blog post PascalCase → kebab-case (handle blog title casing variants)
+/Blog/*                 /blog/*                               301!
+
+# City pages
+/Kolkata                        /kolkata                            301!
+/Panchkula                      /panchkula                          301!
+/Mohali                         /mohali                             301!
+/Delhi                          /delhi                              301!
+
 # Admin / utility
 /AppointmentDashboard       /appointment-dashboard              301!
 /LanguageTest               /language-test                      301!
 /LlmsTxt                    /llms.txt                           301!
+
+# Other known case variants
+/Homepage                   /                                   301!
+/HomePage                   /                                   301!
+/OurScience                 /our-process                        301!
+/SuccessStories             /patient-stories                    301!
+/BioMuscleIndex             /bio-musculo-index                  301!
 
 # Main page
 /Home                               /                                    301!
