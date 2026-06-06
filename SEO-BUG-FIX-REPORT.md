@@ -18,7 +18,7 @@
   
 - **`public/sitemap.xml`** - 35+ pages indexed
   - Main pages (Home, About, Treatments, etc.)
-  - Location pages (Kolkata, Mohali, Delhi)
+  - Location pages (Kolkata, Delhi, Panchkula)
   - Treatment-specific pages
   - Blog and research pages
   - Priority and change frequency set

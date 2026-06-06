@@ -42,19 +42,17 @@ export default function LocalKeywordOptimizer({ city }) {
       ]
     },
     Panchkula: {
-      neighborhoods: ["Sector 11", "Sector 14", "Sector 20", "Chandigarh Sectors", "Mohali Phase 7", "Mohali Phase 11", "Zirakpur", "Kharar"],
+      neighborhoods: ["Sector 11", "Sector 14", "Sector 20", "Chandigarh Sectors", "Zirakpur", "Kharar"],
       landmarks: ["Panchkula Golf Club", "Mini Secretariat", "Sukhna Lake", "Rock Garden", "Sector 17 Plaza"],
-      hospitals: ["PGI Chandigarh", "Fortis Mohali", "Max Hospital Mohali", "Alchemist Hospital"],
+      hospitals: ["PGI Chandigarh", "Alchemist Hospital"],
       conditions: [
         "best pain clinic sector 11 panchkula",
         "knee treatment panchkula haryana",
         "chronic pain doctor chandigarh tricity",
-        "avoid knee surgery mohali",
         "frozen shoulder treatment panchkula",
         "back pain specialist sector 11",
         "natural arthritis cure chandigarh",
         "ai pain diagnosis panchkula",
-        "sports injury clinic mohali",
         "non surgical spine treatment zirakpur"
       ]
     }

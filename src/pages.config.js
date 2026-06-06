@@ -60,7 +60,6 @@ const Expertise = React.lazy(() => import('./pages/Expertise'));
 const FibrosisTherapy = React.lazy(() => import('./pages/FibrosisTherapy'));
 const Home = React.lazy(() => import('./pages/Home'));
 const KneeOsteoarthritis = React.lazy(() => import('./pages/KneeOsteoarthritis'));
-const Mohali = React.lazy(() => import('./pages/Mohali'));
 const Kolkata = React.lazy(() => import('./pages/Kolkata'));
 const Panchkula = React.lazy(() => import('./pages/Panchkula'));
 const KneeOAReversal = React.lazy(() => import('./pages/knee-oa-reversal'));
@@ -153,12 +152,12 @@ export const PAGES = {
     "Expertise": Expertise,
     "FibrosisTherapy": FibrosisTherapy,
     "Home": Home,
-    "mohali": Mohali,
     "kolkata": Kolkata,
     "panchkula": Panchkula,
     "LanguageTest": LanguageTest,
     "LlmsTxt": LlmsTxt,
     "OurProcess": OurProcess,
+    "PatientStories": patientStoriesSilo,
     "Research": Research,
     "Sciatica": Sciatica,
     "Services": Services,

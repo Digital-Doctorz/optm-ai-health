@@ -252,7 +252,7 @@ export default function SciaticaTreatmentPanchkula() {
               </h1>
 
               <p className="text-xl md:text-2xl text-purple-100 mb-8 leading-relaxed">
-                95% success rate with natural nerve healing therapy • Relief in 8-12 weeks • Serving Panchkula, Chandigarh, Mohali & Tricity
+                95% success rate with natural nerve healing therapy • Relief in 8-12 weeks • Serving Panchkula, Chandigarh & Tricity
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
@@ -712,7 +712,7 @@ export default function SciaticaTreatmentPanchkula() {
               
               <div className="mt-6 pt-6 border-t">
                 <p className="text-sm text-gray-600">
-                  Serving patients from Panchkula, Chandigarh, Mohali, Zirakpur, Ambala, and Yamunanagar
+                  Serving patients from Panchkula, Chandigarh, Zirakpur, Ambala, and Yamunanagar
                 </p>
               </div>
             </div>

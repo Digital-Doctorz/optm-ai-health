@@ -640,7 +640,7 @@ export default function KneeOsteoarthritis() {
                     <MapPin className="w-6 h-6 text-purple-500 mr-2" />
                     <h3 className="text-xl font-bold group-hover:text-blue-600">Panchkula Clinic</h3>
                   </div>
-                  <p className="text-gray-600 mb-4">Serving Chandigarh & Mohali with advanced AI-driven knee pain solutions.</p>
+                  <p className="text-gray-600 mb-4">Serving Chandigarh with advanced AI-driven knee pain solutions.</p>
                   <span className="text-blue-600 font-semibold flex items-center">View Panchkula Services <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" /></span>
                 </Link>
               </div>

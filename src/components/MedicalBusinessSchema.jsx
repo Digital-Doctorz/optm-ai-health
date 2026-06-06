@@ -142,7 +142,7 @@ const LOCATIONS = {
     "@id": `${BASE_URL}/locations/panchkula#clinic`,
     "name": "OPTM Healthcare – Panchkula Pain Management Clinic",
     "alternateName": "OPTM AI Pain Management Panchkula",
-    "description": "Panchkula's advanced AI pain clinic in Sector 11. Non-surgical treatment for chronic pain, knee arthritis, back pain, and sports injuries serving Chandigarh and Mohali.",
+    "description": "Panchkula's advanced AI pain clinic in Sector 11. Non-surgical treatment for chronic pain, knee arthritis, back pain, and sports injuries serving Chandigarh and the Tricity region.",
     "url": `${BASE_URL}/pain-management-panchkula`,
     "telephone": "+91-99886-23407",
     "email": "panchkula@optmhealthcare.com",

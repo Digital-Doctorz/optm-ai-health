@@ -171,6 +171,20 @@ async function prerender() {
           'Mozilla/5.0 (compatible; OPTCrawler/1.0; +https://www.optmhealthcare.com)'
         );
 
+        // Listen for console and page errors
+        page.on('pageerror', (err) => {
+          console.error(`  [Browser Error] [W${workerId}] ${routePath}:`, err.message);
+        });
+        page.on('console', (msg) => {
+          if (msg.type() === 'error') {
+            console.error(`  [Browser Console Error] [W${workerId}] ${routePath}:`, msg.text());
+          }
+        });
+        page.on('requestfailed', (req) => {
+          const failure = req.failure();
+          console.error(`  [Request Failed] [W${workerId}] ${routePath}: ${req.url()} - ${failure ? failure.errorText : 'unknown'}`);
+        });
+
         // Abort unneeded resources to optimize rendering speed
         await page.setRequestInterception(true);
         page.on('request', (request) => {

@@ -46,7 +46,7 @@ export default function PainManagementPanchkula() {
         "closes": "18:30"
       }
     ],
-    "areaServed": ["Panchkula", "Chandigarh", "Mohali", "Zirakpur", "Ambala", "Yamunanagar"],
+    "areaServed": ["Panchkula", "Chandigarh", "Zirakpur", "Ambala", "Yamunanagar"],
     "medicalSpecialty": ["Pain Medicine", "Rheumatology", "Physical Medicine", "Orthopedics"]
   };
 
@@ -272,7 +272,7 @@ export default function PainManagementPanchkula() {
               transition={{ delay: 0.1 }}
               className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight text-center"
             >
-              Chandigarh, Mohali, Panchkula — You Finally Have a Clinic That{" "}
+              Panchkula & Chandigarh — You Finally Have a Clinic That{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-400 via-blue-400 to-purple-400">
                 Finds the Actual Problem.
               </span>
@@ -294,7 +294,7 @@ export default function PainManagementPanchkula() {
               className="text-lg text-green-200 mb-8 text-center"
             >
               <CheckCircle className="inline w-5 h-5 mr-2" />
-              Located at 1003 Sector 11, Panchkula | Serving Chandigarh, Mohali, Zirakpur & Beyond
+              Located at 1003 Sector 11, Panchkula | Serving Chandigarh & Zirakpur & Beyond
             </motion.p>
 
             {/* CTA Buttons */}
@@ -611,7 +611,7 @@ export default function PainManagementPanchkula() {
                   Visit Our Panchkula Clinic
                 </h2>
                 <p className="text-lg text-gray-700 mb-8 leading-relaxed">
-                  Conveniently located in Sector 11, Panchkula - easily accessible from Chandigarh, Mohali, Zirakpur, Ambala, and surrounding areas. Our state-of-the-art facility features modern diagnostic equipment and a comfortable healing environment.
+                  Conveniently located in Sector 11, Panchkula - easily accessible from Chandigarh, Zirakpur, Ambala, and surrounding areas. Our state-of-the-art facility features modern diagnostic equipment and a comfortable healing environment.
                 </p>
 
                 {/* Contact Details */}
@@ -700,7 +700,7 @@ export default function PainManagementPanchkula() {
               The Tricity Region Deserves Better Than "Just Manage It."
             </h2>
             <p className="text-xl lg:text-2xl mb-8 text-gray-100">
-              500+ Panchkula, Chandigarh, and Mohali patients chose to find out the truth about their pain — and reversed it naturally. For ₹990, you get the most comprehensive pain diagnosis available anywhere in North India. Come find out what's actually wrong.
+              500+ Panchkula and Chandigarh patients chose to find out the truth about their pain — and reversed it naturally. For ₹990, you get the most comprehensive pain diagnosis available anywhere in North India. Come find out what's actually wrong.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center mb-10">
@@ -742,7 +742,7 @@ export default function PainManagementPanchkula() {
 
             {/* Serving Areas */}
             <div className="mt-8 text-sm text-gray-300">
-              Proudly serving: Panchkula, Chandigarh, Mohali, Zirakpur, Ambala, Yamunanagar, and surrounding areas
+              Proudly serving: Panchkula, Chandigarh, Zirakpur, Ambala, Yamunanagar, and surrounding areas
             </div>
           </div>
         </div>
