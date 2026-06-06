@@ -5,7 +5,7 @@
 # that prerender.js generated.
 
 [build]
-  command = "npm run build"
+  command = "npx puppeteer browsers install chrome && npm run build"
   publish = "dist"
 
 [dev]
@@ -66,5 +66,6 @@
   NODE_VERSION = "18"
   VITE_BASE44_APP_ID = "optm-healthcare"
   VITE_BASE44_APP_BASE_URL = "https://base44.app"
+  PUPPETEER_CACHE_DIR = "node_modules/.cache/puppeteer"
 
 # Handle form submissions if using Netlify Forms
