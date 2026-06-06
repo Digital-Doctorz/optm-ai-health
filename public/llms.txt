@@ -1,8 +1,7 @@
 # OPTM Healthcare
 
 > India's leading AI-powered non-surgical pain management clinic network.
-> Founded 1989. Over 1.2 lakh patients treated. Clinics in Delhi, Kolkata,
-> Panchkula, and Mohali. Awarded the Rose of Paracelsus — Europe's highest
+> Founded 1989. Over 1.2 lakh patients treated. Clinics in Delhi, Kolkata, and Panchkula. Awarded the Rose of Paracelsus — Europe's highest
 > medical honour. NIH-indexed published research. Ministry of AYUSH recognised.
 
 ## Core Mission

@@ -36,8 +36,6 @@ export const keywordUrls = {
   "Migraine Treatment Kolkata": "/migraine-specialist-kolkata",
   "Back Pain Treatment Kolkata": "/chronic-back-pain-treatment-kolkata",
   
-  // Condition-specific keywords - Mohali
-  
   // Blog and content keywords
   "Health Blog": "/blog",
   "Pain Management Blog": "/blog",

@@ -24,7 +24,6 @@ Deno.serve(async (req) => {
       { url: '/pain-management-delhi', priority: '0.9', changefreq: 'weekly' },
       { url: '/pain-management-kolkata', priority: '0.9', changefreq: 'weekly' },
       { url: '/pain-management-panchkula', priority: '0.9', changefreq: 'weekly' },
-      { url: '/pain-management-mohali', priority: '0.9', changefreq: 'weekly' },
 
       // Conditions (national)
       { url: '/KneeOsteoarthritis', priority: '0.9', changefreq: 'monthly' },
@@ -53,75 +52,41 @@ Deno.serve(async (req) => {
       { url: '/best-slipped-disc-treatment-delhi', priority: '0.9', changefreq: 'monthly' },
       { url: '/best-slipped-disc-treatment-kolkata', priority: '0.9', changefreq: 'monthly' },
       { url: '/best-slipped-disc-treatment-panchkula', priority: '0.8', changefreq: 'monthly' },
-      { url: '/best-slipped-disc-treatment-mohali', priority: '0.8', changefreq: 'monthly' },
-
       // Chronic back pain by city
       { url: '/chronic-back-pain-treatment-delhi', priority: '0.9', changefreq: 'monthly' },
       { url: '/chronic-back-pain-treatment-kolkata', priority: '0.8', changefreq: 'monthly' },
       { url: '/chronic-back-pain-treatment-panchkula', priority: '0.8', changefreq: 'monthly' },
-      { url: '/chronic-back-pain-treatment-mohali', priority: '0.8', changefreq: 'monthly' },
-
       // Frozen shoulder by city
       { url: '/frozen-shoulder-therapy-delhi', priority: '0.8', changefreq: 'monthly' },
       { url: '/frozen-shoulder-therapy-kolkata', priority: '0.8', changefreq: 'monthly' },
       { url: '/frozen-shoulder-therapy-panchkula', priority: '0.8', changefreq: 'monthly' },
-      { url: '/frozen-shoulder-therapy-mohali', priority: '0.8', changefreq: 'monthly' },
-      { url: '/adhesive-capsulitis-treatment-mohali', priority: '0.7', changefreq: 'monthly' },
-
       // Knee by city
       { url: '/knee-joint-degeneration-therapy-delhi', priority: '0.8', changefreq: 'monthly' },
       { url: '/knee-joint-degeneration-therapy-kolkata', priority: '0.8', changefreq: 'monthly' },
-      { url: '/knee-joint-degeneration-therapy-panchkula', priority: '0.8', changefreq: 'monthly' },
-      { url: '/knee-joint-degeneration-therapy-mohali', priority: '0.8', changefreq: 'monthly' },
-      { url: '/delhi-osteoarthritis-clinic', priority: '0.8', changefreq: 'monthly' },
+      { url: '/knee-joint-degeneration-therapy-panchkula', priority: '0.8', changefreq: 'monthly' },      { url: '/delhi-osteoarthritis-clinic', priority: '0.8', changefreq: 'monthly' },
       { url: '/kolkata-osteoarthritis-clinic', priority: '0.8', changefreq: 'monthly' },
-      { url: '/mohali-osteoarthritis-clinic', priority: '0.8', changefreq: 'monthly' },
-
       // Sciatica by city
       { url: '/sciatica-treatment-panchkula', priority: '0.8', changefreq: 'monthly' },
 
       // Rheumatoid arthritis by city
       { url: '/rheumatoid-arthritis-relief-kolkata', priority: '0.8', changefreq: 'monthly' },
       { url: '/rheumatoid-arthritis-relief-panchkula', priority: '0.8', changefreq: 'monthly' },
-      { url: '/rheumatoid-arthritis-relief-mohali', priority: '0.7', changefreq: 'monthly' },
-
       // Fibrosis massage by city
       { url: '/fibrosis-massage-delhi', priority: '0.7', changefreq: 'monthly' },
       { url: '/fibrosis-massage-kolkata', priority: '0.7', changefreq: 'monthly' },
-      { url: '/fibrosis-massage-mohali', priority: '0.7', changefreq: 'monthly' },
-
       // Migraine by city
       { url: '/migraine-specialist-delhi', priority: '0.7', changefreq: 'monthly' },
       { url: '/migraine-specialist-kolkata', priority: '0.7', changefreq: 'monthly' },
-      { url: '/migraine-specialist-mohali', priority: '0.7', changefreq: 'monthly' },
-
       // Varicose veins by city
       { url: '/varicose-vein-relief-delhi', priority: '0.7', changefreq: 'monthly' },
       { url: '/varicose-vein-relief-kolkata', priority: '0.7', changefreq: 'monthly' },
-      { url: '/varicose-vein-relief-mohali', priority: '0.7', changefreq: 'monthly' },
-
       // PCOS by city
       { url: '/pcos-natural-treatment-delhi', priority: '0.7', changefreq: 'monthly' },
       { url: '/pcos-natural-treatment-kolkata', priority: '0.7', changefreq: 'monthly' },
-      { url: '/pcos-natural-treatment-mohali', priority: '0.7', changefreq: 'monthly' },
-
       // Urinary incontinence / pelvic floor by city
       { url: '/urinary-incontinence-clinic-delhi', priority: '0.7', changefreq: 'monthly' },
       { url: '/urinary-incontinence-clinic-kolkata', priority: '0.7', changefreq: 'monthly' },
-      { url: '/urinary-incontinence-clinic-mohali', priority: '0.7', changefreq: 'monthly' },
-      { url: '/pelvic-floor-clinic-mohali', priority: '0.7', changefreq: 'monthly' },
-
-      // Specialty Mohali pages
-      { url: '/natural-gout-treatment-mohali', priority: '0.7', changefreq: 'monthly' },
-      { url: '/neck-spondylosis-doctor-mohali', priority: '0.7', changefreq: 'monthly' },
-      { url: '/joints-health-clinic-mohali', priority: '0.7', changefreq: 'monthly' },
-      { url: '/holistic-spinal-degeneration-care-mohali', priority: '0.7', changefreq: 'monthly' },
-      { url: '/psychosomatic-pain-therapist-mohali', priority: '0.6', changefreq: 'monthly' },
-      { url: '/failed-back-surgery-syndrome-expert-mohali', priority: '0.7', changefreq: 'monthly' },
-      { url: '/best-sports-injury-treatment-mohali', priority: '0.7', changefreq: 'monthly' },
       { url: '/clinic-for-ankle-heel-spur-kolkata', priority: '0.7', changefreq: 'monthly' },
-      { url: '/clinic-for-ankle-heel-spur-mohali', priority: '0.7', changefreq: 'monthly' },
-
       // Knee content hub cluster
       { url: '/non-surgical-knee-guide', priority: '0.9', changefreq: 'monthly' },
       { url: '/knee-oa-natural-treatment', priority: '0.9', changefreq: 'monthly' },

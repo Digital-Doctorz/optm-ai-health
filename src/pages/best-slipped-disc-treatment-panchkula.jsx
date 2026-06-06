@@ -212,7 +212,7 @@ export default function SlippedDiscTreatmentPanchkula() {
                 </a>
               </div>
               <div className="text-sm text-gray-600 mb-6">
-                Serving patients from Panchkula, Chandigarh, Mohali, Zirakpur, Ambala & surrounding areas
+                Serving patients from Panchkula, Chandigarh, Zirakpur, Ambala & surrounding areas
               </div>
             </div>
 

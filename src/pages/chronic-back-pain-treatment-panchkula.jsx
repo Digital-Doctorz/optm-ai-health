@@ -296,7 +296,7 @@ export default function ChronicBackPainPanchkula() {
               <div className="flex flex-wrap justify-center gap-4 text-sm mb-8">
                 <div className="flex items-center bg-white/10 backdrop-blur-sm rounded-full px-4 py-2">
                   <CheckCircle className="w-5 h-5 mr-2 text-green-400" />
-                  Serving Panchkula, Chandigarh & Mohali
+                  Serving Panchkula & Chandigarh
                 </div>
                 <div className="flex items-center bg-white/10 backdrop-blur-sm rounded-full px-4 py-2">
                   <CheckCircle className="w-5 h-5 mr-2 text-green-400" />
@@ -819,7 +819,7 @@ export default function ChronicBackPainPanchkula() {
             </div>
 
             <p className="mt-8 text-sm text-gray-300">
-              📍 Located at 1003 Sector 11, Panchkula | Serving Chandigarh, Mohali, Zirakpur & Beyond
+              📍 Located at 1003 Sector 11, Panchkula | Serving Chandigarh & Zirakpur & Beyond
             </p>
           </div>
         </div>

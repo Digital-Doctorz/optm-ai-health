@@ -24,6 +24,12 @@ export const AuthProvider = ({ children }) => {
   };
 
   const checkUserAuth = async () => {
+    if (typeof navigator !== 'undefined' && navigator.userAgent && navigator.userAgent.includes('OPTCrawler')) {
+      setUser(null);
+      setIsAuthenticated(false);
+      setIsLoadingAuth(false);
+      return;
+    }
     try {
       setIsLoadingAuth(true);
       const currentUser = await base44.auth.me();

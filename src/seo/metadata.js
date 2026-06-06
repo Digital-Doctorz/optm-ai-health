@@ -28,7 +28,7 @@ import {
 
 const DEFAULT_TITLE = `${SITE_NAME} | Non-Surgical Pain Management Clinics in India`;
 const DEFAULT_DESCRIPTION =
-  "India's leading AI-powered pain clinic. Non-surgical treatment for knee pain, slipped disc & frozen shoulder. Clinics in Delhi, Kolkata, Mohali & Panchkula. Book ₹990 assessment.";
+  "India's leading AI-powered pain clinic. Non-surgical treatment for knee pain, slipped disc & frozen shoulder. Clinics in Delhi, Kolkata & Panchkula. Book ₹990 assessment.";
 const DEFAULT_KEYWORDS =
   'pain management india, non surgical pain treatment, knee pain specialist, chronic pain clinic, ai pain diagnosis, phytotherapy';
 

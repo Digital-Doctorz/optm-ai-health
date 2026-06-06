@@ -92,7 +92,7 @@ npm run preview  # Preview production build locally
 - PWA Manifest
 - Geo-coordinates for local SEO
 - Dynamic meta tags per page
-- City-specific landing pages (Kolkata, Mohali, Delhi)
+- City-specific landing pages (Kolkata, Delhi, Panchkula)
 
 🔧 **To Complete Before Deploy:**
 1. Replace `REPLACE-WITH-REAL-CODE` in `index.html` with your Google Search Console verification code
@@ -159,13 +159,6 @@ The site includes city-specific pages for better local search rankings:
 - `/urinary-incontinence-clinic-kolkata`
 - `/varicose-vein-relief-kolkata`
 
-**Mohali/Chandigarh:**
-- `/pain-management-mohali`
-- `/mohali-osteoarthritis-clinic`
-- `/best-sports-injury-treatment-mohali`
-- `/best-slipped-disc-treatment-panchkula`
-- And more...
-
 **Delhi:**
 - `/pain-management-delhi`
 - `/delhi-osteoarthritis-clinic`
@@ -197,7 +190,7 @@ The site includes city-specific pages for better local search rankings:
 
 **Founder:** Dr. Apurba Ganguly  
 **Specialty:** Non-surgical pain management, AI diagnostics, phytotherapy  
-**Locations:** Kolkata | Delhi | Panchkula (Mohali/Chandigarh)  
+**Locations:** Kolkata | Delhi | Panchkula  
 **Contact:** info@optmhealthcare.com  
 
 ---

@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Star, Quote, Phone } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { useLanguage } from '../components/hooks/useLanguage';
+import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 
@@ -32,7 +32,6 @@ const filters = [
 ];
 
 export default function PatientStoriesPage() {
-  const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [activeFilter, setActiveFilter] = useState("all");
 
@@ -53,14 +52,14 @@ export default function PatientStoriesPage() {
         <div className="max-w-6xl mx-auto px-4 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <div className="inline-flex items-center gap-2 bg-white/10 border border-white/20 px-5 py-2 rounded-full text-sm font-semibold mb-6">
-              <Star className="w-4 h-4 text-yellow-400 fill-current" /> {t('patientStories.title')}
+              <Star className="w-4 h-4 text-yellow-400 fill-current" /> Real Patients, Real Results
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
-              {t('patientStories.mainHeadline')}
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-400 mt-2">{t('patientStories.mainHeadlineHighlight')}</span>
+              Real Patients, Real Results
+              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-400 mt-2">Non-Surgical Recovery Journeys from Our Clinics</span>
             </h1>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto mb-8">
-              {t('patientStories.description')}
+              Watch real patient video testimonials from OPTM Healthcare. 50,000+ patients who avoided surgery, reversed osteoarthritis, and found lasting pain relief across Delhi, Kolkata, and Panchkula.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               {filters.map(f => (
@@ -116,11 +115,11 @@ export default function PatientStoriesPage() {
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-green-700 to-emerald-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-4">{t('patientStories.ctaTitle')}</h2>
-          <p className="text-green-100 mb-8 text-lg">{t('patientStories.ctaSubtitle')}</p>
+          <h2 className="text-3xl font-bold mb-4">Your Story Could Be Next</h2>
+          <p className="text-green-100 mb-8 text-lg">Start your non-surgical recovery journey today — ₹990 assessment includes full AI biomarker diagnostics.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
-              {t('bookingButton.text')}
+              Book ₹990 Assessment
             </button>
             <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
               <Phone className="w-5 h-5" /> Call Now
@@ -128,6 +127,15 @@ export default function PatientStoriesPage() {
           </div>
         </div>
       </section>
+
+      {/* Medical Disclaimer */}
+      <div className="max-w-6xl mx-auto px-4 py-8">
+        <MedicalAuthorByline
+          lastUpdated="2026-05-01"
+          nextReviewDue="2026-08-01"
+          readTime="4 min"
+        />
+      </div>
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>

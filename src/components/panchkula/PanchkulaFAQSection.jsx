@@ -12,8 +12,8 @@ export default function PanchkulaFAQSection() {
   const panchkulaFAQs = [
     {
       question: "Where is the best pain management clinic in Panchkula without surgery?",
-      answer: "OPTM Healthcare at 1003 Sector 11, Panchkula, is Tricity's only AI-powered non-surgical pain clinic. Serving Chandigarh, Mohali, Zirakpur, and surrounding areas, we've helped 500+ Tricity patients avoid surgery using biomarker-driven phytotherapy. Located 10 minutes from Sector 17 Chandigarh, with easy access from Mohali Phase 7, Phase 11, and Zirakpur.",
-      keywords: ["Sector 11 Panchkula", "Chandigarh", "Mohali"]
+      answer: "OPTM Healthcare at 1003 Sector 11, Panchkula, is Tricity's only AI-powered non-surgical pain clinic. Serving Chandigarh, Zirakpur, and surrounding areas, we've helped 500+ Tricity patients avoid surgery using biomarker-driven phytotherapy. Located 10 minutes from Sector 17 Chandigarh, with easy access from Zirakpur.",
+      keywords: ["Sector 11 Panchkula", "Chandigarh"]
     },
     {
       question: "How does OPTM Panchkula compare to PGI Chandigarh for knee arthritis treatment?",
@@ -21,13 +21,13 @@ export default function PanchkulaFAQSection() {
       keywords: ["PGI Chandigarh", "knee arthritis", "non-surgical"]
     },
     {
-      question: "Can OPTM treat sports injuries for athletes in Chandigarh and Mohali?",
+      question: "Can OPTM treat sports injuries for athletes in Chandigarh?",
       answer: "Absolutely. Our Panchkula clinic treats athletes from Punjab Cricket Association, Hockey Academy Chandigarh, and Sector 42 Sports Complex. We specialize in overuse injuries (runner's knee, tennis elbow, rotator cuff), ACL rehabilitation alternatives, and biomechanical optimization. AI diagnostics reveal muscle imbalances causing repetitive strain that typical Tricity sports medicine clinics miss.",
       keywords: ["sports injury", "athletes", "Chandigarh sports"]
     },
     {
       question: "Is parking available at OPTM Sector 11 Panchkula clinic? How to reach from Chandigarh?",
-      answer: "Yes, ample free parking available at our Sector 11 clinic. From Chandigarh Sector 17, take Panchkula road (15-minute drive). From Mohali, use Airport Road via Zirakpur (25 minutes). Clinic is near Panchkula Mini Secretariat and Panchkula Golf Club. Easily accessible for patients from Ambala, Yamunanagar, Kharar, and Derabassi.",
+      answer: "Yes, ample free parking available at our Sector 11 clinic. From Chandigarh Sector 17, take Panchkula road (15-minute drive). Clinic is near Panchkula Mini Secretariat and Panchkula Golf Club. Easily accessible for patients from Ambala, Yamunanagar, Kharar, and Derabassi.",
       keywords: ["parking", "directions", "Sector 11"]
     },
     {
@@ -36,13 +36,13 @@ export default function PanchkulaFAQSection() {
       keywords: ["farmers", "laborers", "occupational injury"]
     },
     {
-      question: "Which is better - OPTM Panchkula or Fortis Mohali physiotherapy for back pain?",
-      answer: "Fortis Mohali offers excellent physiotherapy services. OPTM adds AI biomarker diagnostics that identify WHY physiotherapy alone often fails—underlying muscle degeneration, metabolic dysfunction, chronic inflammation. We combine targeted phytomolecular therapy with Movement RX exercises for 94% success in chronic back pain vs. 55-65% with physiotherapy alone. Many Fortis patients visit us when standard treatments plateau.",
+      question: "Which is better - OPTM Panchkula physiotherapy or other options for back pain?",
+      answer: "While other clinics offer physiotherapy services, OPTM adds AI biomarker diagnostics that identify WHY physiotherapy alone often fails—underlying muscle degeneration, metabolic dysfunction, chronic inflammation. We combine targeted phytomolecular therapy with Movement RX exercises for 94% success in chronic back pain vs. 55-65% with physiotherapy alone.",
       keywords: ["Fortis Mohali", "physiotherapy", "back pain"]
     },
     {
-      question: "Can OPTM help with knee pain from working at IT companies in Chandigarh Rajiv Gandhi Technology Park?",
-      answer: "Absolutely. We treat many IT professionals from Chandigarh and Mohali tech parks with sedentary lifestyle-related knee pain, cervical spondylosis from desk work, and repetitive strain injuries. Our protocols address the root cause: muscle atrophy from prolonged sitting, poor ergonomics, and metabolic syndrome. We've successfully treated 150+ IT professionals from Infosys Chandigarh, TCS Mohali, and local startups.",
+      question: "Can OPTM help with knee pain from working at IT companies in Chandigarh?",
+      answer: "Absolutely. We treat many IT professionals with sedentary lifestyle-related knee pain, cervical spondylosis from desk work, and repetitive strain injuries. Our protocols address the root cause: muscle atrophy from prolonged sitting, poor ergonomics, and metabolic syndrome. We've successfully treated 150+ IT professionals from Infosys Chandigarh and local startups.",
       keywords: ["IT professionals", "desk job pain", "Technology Park"]
     },
     {
@@ -64,7 +64,7 @@ export default function PanchkulaFAQSection() {
             Common Questions from <span className="text-green-600">Tricity Patients</span>
           </h2>
           <p className="text-lg text-gray-600">
-            Answers for patients in Panchkula, Chandigarh, Mohali, and Haryana region
+            Answers for patients in Panchkula, Chandigarh, and Haryana region
           </p>
         </div>
 
@@ -117,7 +117,7 @@ export default function PanchkulaFAQSection() {
         {/* Local SEO Context */}
         <div className="mt-8 text-sm text-gray-600 leading-relaxed">
           <p className="mb-2">
-            <strong>Serving Tricity & Haryana:</strong> Our Sector 11 Panchkula clinic is centrally located for patients from Chandigarh (Sectors 17, 22, 35, 43), Mohali (Phase 7, 11, Aerocity), Zirakpur, Kharar, Derabassi, Ambala, Yamunanagar, Kalka, Pinjore, and Baddi industrial area.
+            <strong>Serving Tricity & Haryana:</strong> Our Sector 11 Panchkula clinic is centrally located for patients from Chandigarh (Sectors 17, 22, 35, 43), Zirakpur, Kharar, Derabassi, Ambala, Yamunanagar, Kalka, Pinjore, and Baddi industrial area.
           </p>
           <p>
             <strong>Tricity-Specific Expertise:</strong> We understand the active lifestyle of Chandigarh residents (Rock Garden walks, Sukhna Lake jogging) and occupational patterns (government employees, IT professionals, agricultural workers). Our phytotherapy protocols are tailored to Punjabi and Haryanvi dietary habits and activity levels. Call +91-99886-23407 for Panchkula clinic appointments.

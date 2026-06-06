@@ -121,7 +121,7 @@ export function getSitemapRoutes() {
     if (r.path === '/') {
       priority = 1.0;
       changefreq = 'weekly';
-    } else if (/pain-management-/.test(r.path) || /^\/(delhi|kolkata|mohali|panchkula)$/.test(r.path)) {
+    } else if (/pain-management-/.test(r.path) || /^\/(delhi|kolkata|panchkula)$/.test(r.path)) {
       priority = 0.9;
       changefreq = 'weekly';
     } else if (r.path.startsWith('/blog/')) {

@@ -143,7 +143,7 @@ export function buildBreadcrumbForPath(path, pageData = {}) {
   const parts = p.split('/').filter(Boolean);
 
   // Add location crumbs for location-specific pages
-  const locationMatch = p.match(/-(delhi|kolkata|mohali|panchkula)$/);
+  const locationMatch = p.match(/-(delhi|kolkata|panchkula)$/);
   if (locationMatch) {
     const city = locationMatch[1];
     const cityName = city.charAt(0).toUpperCase() + city.slice(1);
@@ -246,7 +246,7 @@ export function getMedicalBusinessSchema(locationKey = null) {
     name: SITE_NAME,
     alternateName: 'OPTM AI Health Care',
     description:
-      "India's leading non-surgical pain management clinic using AI diagnostics and advanced phytotherapy. Clinics in Delhi, Kolkata, Mohali & Panchkula.",
+      "India's leading non-surgical pain management clinic using AI diagnostics and advanced phytotherapy. Clinics in Delhi, Kolkata & Panchkula.",
     url: SITE_BASE_URL,
     telephone: SITE_PHONE,
     email: SITE_EMAIL,
@@ -466,12 +466,12 @@ export function buildSchemaGraph(path, pageData = {}) {
   ];
 
   // Per-clinic schema for location pages
-  const locationMatch = p.match(/^\/pain-management-(delhi|kolkata|mohali|panchkula)$/);
+  const locationMatch = p.match(/^\/pain-management-(delhi|kolkata|panchkula)$/);
   if (locationMatch) {
     graph.push(getClinicSchema(locationMatch[1]));
   }
   // Also for short location pages /delhi, /kolkata etc
-  const shortLocMatch = p.match(/^\/(delhi|kolkata|mohali|panchkula)$/);
+  const shortLocMatch = p.match(/^\/(delhi|kolkata|panchkula)$/);
   if (shortLocMatch && CLINICS[shortLocMatch[1]]) {
     graph.push(getClinicSchema(shortLocMatch[1]));
   }

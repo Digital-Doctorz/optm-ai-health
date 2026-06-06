@@ -294,7 +294,7 @@ export default function RheumatoidArthritisReliefPanchkula() {
               </h1>
 
               <p className="text-xl md:text-2xl text-purple-100 mb-8 leading-relaxed">
-                89% success rate with natural immune modulation • 73% achieve remission • Serving Panchkula, Chandigarh, Mohali & Tricity
+                89% success rate with natural immune modulation • 73% achieve remission • Serving Panchkula, Chandigarh & Tricity
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
@@ -962,7 +962,7 @@ export default function RheumatoidArthritisReliefPanchkula() {
               
               <div className="mt-6 pt-6 border-t">
                 <p className="text-sm text-gray-600">
-                  Serving patients from Panchkula, Chandigarh, Mohali, Zirakpur, Ambala, and Yamunanagar
+                  Serving patients from Panchkula, Chandigarh, Zirakpur, Ambala, and Yamunanagar
                 </p>
               </div>
             </div>
