@@ -1,7 +1,9 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { CheckCircle } from 'lucide-react';
+import { CheckCircle, ArrowRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import AppointmentModal from '../AppointmentModal';
+import MedicalAuthorByline from '../MedicalAuthorByline';
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
@@ -24,6 +26,7 @@ export default function ConditionPageLayout({ pageData }) {
     <div className="min-h-screen bg-gray-50">
       <script
         type="application/ld+json"
+        data-schema="page"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(pageData.schema) }}
       />
       
@@ -113,6 +116,32 @@ export default function ConditionPageLayout({ pageData }) {
                     </motion.div>
                   ))}
                 </div>
+              </motion.section>
+
+              {/* Medical Disclaimer */}
+              <MedicalAuthorByline lastUpdated="2026-05-01" nextReviewDue="2026-08-01" readTime="5 min" />
+
+              {/* Related Conditions */}
+              <motion.section variants={staggerContainer} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }}>
+                <motion.h2 variants={fadeInUp} className="text-3xl font-bold text-gray-900 mb-6">Explore More Treatments at Our Kolkata Clinic</motion.h2>
+                <motion.div variants={fadeInUp} className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <Link to="/pain-management-kolkata" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
+                    <span className="text-gray-700 group-hover:text-purple-700 font-medium">Kolkata Pain Management Clinic</span>
+                    <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-purple-600 transition" />
+                  </Link>
+                  <Link to="/best-slipped-disc-treatment-kolkata" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
+                    <span className="text-gray-700 group-hover:text-purple-700 font-medium">Slipped Disc Treatment Kolkata</span>
+                    <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-purple-600 transition" />
+                  </Link>
+                  <Link to="/chronic-back-pain-treatment-kolkata" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
+                    <span className="text-gray-700 group-hover:text-purple-700 font-medium">Back Pain Treatment Kolkata</span>
+                    <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-purple-600 transition" />
+                  </Link>
+                  <Link to="/frozen-shoulder-therapy-kolkata" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
+                    <span className="text-gray-700 group-hover:text-purple-700 font-medium">Frozen Shoulder Therapy Kolkata</span>
+                    <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-purple-600 transition" />
+                  </Link>
+                </motion.div>
               </motion.section>
             </div>
 

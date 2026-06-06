@@ -10,6 +10,7 @@ import HighTrafficKeywords from '../components/HighTrafficKeywords';
 import PanchkulaFAQSection from '../components/panchkula/PanchkulaFAQSection';
 import LocalKeywordOptimizer from '../components/LocalKeywordOptimizer';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import { SEOPageOptimizer } from '../components/SEOHelpers';
 import EnhancedLocalBusinessSchema from '../components/EnhancedLocalBusinessSchema';
 
 export default function PainManagementPanchkula() {
@@ -225,9 +226,10 @@ export default function PainManagementPanchkula() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <BreadcrumbSchema 
-        currentPage={{ name: "Panchkula Pain Management Clinic", url: "/pain-management-panchkula" }}
-      />
+      <BreadcrumbSchema breadcrumbs={[
+        { name: "Panchkula", url: "/panchkula" },
+        { name: "Pain Management Panchkula", url: "/pain-management-panchkula" }
+      ]} />
       <EnhancedLocalBusinessSchema location="panchkula" />
       <LocalBusinessSchema />
       <HighTrafficKeywords city="Panchkula" />
@@ -748,10 +750,48 @@ export default function PainManagementPanchkula() {
         </div>
       </section>
 
+      {/* Related Treatment Pages */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8">
+        <h2 className="text-2xl font-bold text-gray-900 mb-6">Explore More Treatments in Panchkula</h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <Link to="/panchkula" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
+            <span className="text-gray-700 group-hover:text-blue-700 font-medium">OPTM Panchkula Overview</span>
+            <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-blue-600 transition" />
+          </Link>
+          <Link to="/delhi-osteoarthritis-clinic" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
+            <span className="text-gray-700 group-hover:text-blue-700 font-medium">Osteoarthritis Clinic Delhi</span>
+            <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-blue-600 transition" />
+          </Link>
+          <Link to="/kolkata-osteoarthritis-clinic" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
+            <span className="text-gray-700 group-hover:text-blue-700 font-medium">Osteoarthritis Clinic Kolkata</span>
+            <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-blue-600 transition" />
+          </Link>
+        </div>
+      </section>
+
       <AppointmentModal
         isOpen={isBookingModalOpen}
         onClose={() => setIsBookingModalOpen(false)}
         defaultLocation="Panchkula"
+      />
+
+      <SEOPageOptimizer
+        title="Pain Management Panchkula – Non-Surgical, Drug-Free Clinic | Dr. Apurba Ganguly"
+        description="OPTM Panchkula offers non-surgical pain management in Tricity. AI biomarker diagnostics + phyto-molecular therapy. Avoid surgery. 20,000+ patients. Book ₹990 assessment."
+        keywords="pain management Panchkula, pain specialist Panchkula, non-surgical pain clinic Panchkula, chronic pain treatment Panchkula, back pain treatment Panchkula, knee pain treatment Panchkula, Tricity pain management"
+        schemaData={{
+          "@context": "https://schema.org",
+          "@type": ["MedicalWebPage", "FAQPage"],
+          "name": "Pain Management Panchkula – OPTM Healthcare",
+          "description": "Non-surgical pain management clinic in Panchkula. AI biomarker diagnostics + phyto-molecular therapy for back pain, knee pain, arthritis, and 30+ conditions. Serving Tricity area.",
+          "about": { "@type": "MedicalCondition", "name": "Chronic Pain", "icd10Code": "G89.4" },
+          "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
+          "mainEntity": [
+            { "@type": "Question", "name": "Where is OPTM's Panchkula pain clinic located?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Panchkula is located in Sector 8, Panchkula, easily accessible from Chandigarh, Mohali, Zirakpur, and all Tricity areas. Same-week appointments available." } },
+            { "@type": "Question", "name": "What pain conditions does OPTM Panchkula treat?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Panchkula treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, neck pain, arthritis, and more. Each patient receives personalized treatment based on their unique biomarker profile." } },
+            { "@type": "Question", "name": "Is the Panchkula treatment different from Delhi or Kolkata?", "acceptedAnswer": { "@type": "Answer", "text": "No — all OPTM clinics follow the same evidence-based, standardized protocol: AI biomarker diagnostics + pharmaceutical-grade phyto-molecular therapy. You receive identical quality care at any OPTM location." } }
+          ]
+        }}
       />
     </div>
   );

@@ -3,10 +3,15 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Shield, Heart, Activity, XCircle, Brain } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
+import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import MedicalAuthorByline from '../components/MedicalAuthorByline';
+import SEOOptimizer from '../components/SEOOptimizer';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
+import { Link } from 'react-router-dom';
 
 export default function NonSurgicalPainManagementPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
+  const [openFaq, setOpenFaq] = useState(null);
 
   const pageTitle = "Non-Surgical Pain Management | Avoid Surgery in India";
   const metaDescription = "Explore safe and effective non-surgical pain management at OPTM Healthcare. Our natural therapies for back, knee, and joint pain offer a powerful alternative to surgery.";
@@ -14,19 +19,39 @@ export default function NonSurgicalPainManagementPage() {
   
   const schema = {
     "@context": "https://schema.org",
-    "@type": "MedicalTherapy",
+    "@type": "MedicalWebPage",
     "name": "Non-Surgical Pain Management",
     "description": "A collection of natural, non-invasive therapies designed to treat chronic pain and avoid the need for surgery.",
     "medicalSpecialty": "PainMedicine",
     "provider": {
       "@type": "MedicalBusiness",
       "name": "OPTM Healthcare"
+    },
+    "medicalAudience": {
+      "@type": "MedicalAudience",
+      "audienceType": "Patient"
     }
   };
 
+  const faqData = [
+    { question: "Can chronic pain really be managed without surgery?", answer: "Yes. Over 98% of our patients successfully manage their chronic pain without surgery using a combination of AI-guided diagnostics, phyto-molecular therapy, and personalized movement protocols." },
+    { question: "How long does non-surgical pain management take to work?", answer: "Most patients experience significant pain reduction within 2-4 weeks of starting treatment. Full recovery typically takes 8-12 weeks depending on the condition and severity." },
+    { question: "What conditions can be treated without surgery?", answer: "We treat a wide range of conditions including knee osteoarthritis, back pain, slipped disc, sciatica, cervical spondylosis, muscle fibrosis, and other chronic pain conditions." },
+    { question: "Is non-surgical pain treatment safe for everyone?", answer: "Our treatments are natural and non-invasive with minimal risk. We conduct a comprehensive AI biomarker assessment first to ensure the protocol is safe for your specific health profile." },
+  ];
+
   return (
     <div className="bg-gray-50 min-h-screen">
-      <SEOPageOptimizer title={pageTitle} description={metaDescription} keywords={keywords} schemaData={schema} />
+      <SEOPageOptimizer title={pageTitle} description={metaDescription} keywords={keywords} />
+      <SEOOptimizer 
+        page={{ name: "Non-Surgical Pain Management", url: "/non-surgical-pain-management" }}
+        customSchema={schema}
+        faqData={faqData}
+      />
+      <BreadcrumbSchema breadcrumbs={[
+        { name: "Pain Management", url: "/treatments" },
+        { name: "Non-Surgical Pain Management", url: "/non-surgical-pain-management" }
+      ]} />
 
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-green-600 to-emerald-700 text-white py-20 sm:py-32">
@@ -94,6 +119,47 @@ export default function NonSurgicalPainManagementPage() {
           </div>
         </div>
       </section>
+
+      {/* FAQ Section */}
+      <section className="py-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-10">Frequently Asked Questions</h2>
+          <div className="space-y-4">
+            {faqData.map((faq, i) => (
+              <div key={i} className="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
+                <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-100 transition-colors flex justify-between items-center">
+                  {faq.question}
+                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                </button>
+                {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed">{faq.answer}</div>}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Internal Links */}
+      <section className="py-12 bg-green-50">
+        <div className="max-w-4xl mx-auto px-4 text-center">
+          <p className="text-gray-500 text-sm mb-4">Related conditions we treat</p>
+          <div className="flex flex-wrap justify-center gap-3">
+            {[["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/SpinePainTreatment", "Spine Pain"], ["/CervicalSpondylosis", "Cervical Spondylosis"], ["/FibrosisTherapy", "Fibrosis Therapy"]].map(([href, label]) => (
+              <Link key={href} to={href} className="px-4 py-2 bg-green-50 text-green-700 rounded-full text-sm font-medium hover:bg-green-100 border border-green-200 transition-colors">
+                {label}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Medical Author Byline */}
+      <div className="max-w-6xl mx-auto px-4 py-8">
+        <MedicalAuthorByline
+          lastUpdated="2026-05-01"
+          nextReviewDue="2026-08-01"
+          readTime="5 min"
+        />
+      </div>
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>

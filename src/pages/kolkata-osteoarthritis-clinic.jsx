@@ -1,6 +1,8 @@
 
 import React from 'react';
 import ConditionPageLayout from '../components/kolkata/ConditionPageLayout';
+import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import { SEOPageOptimizer } from '../components/SEOHelpers';
 
 export default function KolkataOsteoarthritisClinic() {
   const pageData = {
@@ -95,5 +97,31 @@ export default function KolkataOsteoarthritisClinic() {
     }
   };
   
-  return <ConditionPageLayout pageData={pageData} />;
+  return (
+    <>
+      <BreadcrumbSchema breadcrumbs={[
+        { name: "Osteoarthritis", url: "/knee-osteoarthritis" },
+        { name: "Osteoarthritis Clinic Kolkata", url: "/kolkata-osteoarthritis-clinic" }
+      ]} />
+      <ConditionPageLayout pageData={pageData} />
+      <SEOPageOptimizer
+        title="Knee Osteoarthritis Clinic Kolkata – Non-Surgical | Dr. Apurba Ganguly | OPTM"
+        description="OPTM Kolkata's osteoarthritis clinic in New Town & Salt Lake. AI biomarker diagnostics + natural phyto-molecular therapy. 89% avoid knee surgery. 20,000+ patients. Book ₹990 assessment."
+        keywords="osteoarthritis clinic Kolkata, knee osteoarthritis treatment Kolkata, OA treatment Kolkata, arthritis clinic New Town Kolkata, non-surgical arthritis treatment Kolkata, joint pain treatment Salt Lake Kolkata"
+        schemaData={{
+          "@context": "https://schema.org",
+          "@type": ["MedicalWebPage", "FAQPage"],
+          "name": "Osteoarthritis Clinic Kolkata – OPTM Healthcare",
+          "description": "Non-surgical osteoarthritis clinic in Kolkata. AI biomarker diagnostics + phyto-molecular therapy for knee, hip & joint OA. Serving New Town, Salt Lake, Rajarhat.",
+          "about": { "@type": "MedicalCondition", "name": "Osteoarthritis", "icd10Code": "M19.90" },
+          "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
+          "mainEntity": [
+            { "@type": "Question", "name": "Where is OPTM Kolkata located?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Kolkata is located in New Town, easily accessible from Salt Lake, Rajarhat, Dum Dum, and all Kolkata areas. We serve patients from across West Bengal and neighboring states." } },
+            { "@type": "Question", "name": "Does OPTM Kolkata treat all arthritis types?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We treat osteoarthritis, rheumatoid arthritis, psoriatic arthritis, and other joint conditions. Our AI biomarker diagnostics identify exactly which inflammatory pathways are affecting your joints, allowing precise, personalized treatment." } },
+            { "@type": "Question", "name": "How is OPTM different from Daradia Pain Clinic in Kolkata?", "acceptedAnswer": { "@type": "Answer", "text": "Daradia focuses on interventional pain management (injections, nerve blocks). OPTM uses AI biomarker diagnostics with phyto-molecular therapy — no injections, no drugs, no surgery. We treat the molecular root cause rather than blocking pain signals. Dr. Apurba Ganguly brings 45+ years of research and the prestigious Rose of Paracelsus Award." } }
+          ]
+        }}
+      />
+    </>
+  );
 }

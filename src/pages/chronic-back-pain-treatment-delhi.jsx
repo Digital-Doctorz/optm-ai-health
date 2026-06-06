@@ -2,9 +2,12 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
-import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle
+import { Link } from 'react-router-dom';
+import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle, ArrowRight
 } from 'lucide-react';
 import MedicalAuthorByline from '@/components/MedicalAuthorByline';
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
+import { SEOPageOptimizer } from '@/components/SEOHelpers';
 
 export default function ChronicBackPainTreatmentDelhi() {
   const { t } = useLanguage();
@@ -319,6 +322,38 @@ export default function ChronicBackPainTreatmentDelhi() {
         </div>
       </div>
 
+      {/* Related Treatment Pages */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8">
+        <h2 className="text-2xl font-bold text-gray-900 mb-6">Explore More Back Pain Treatments at OPTM Delhi</h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <Link to="/pain-management-delhi" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
+            <span className="text-gray-700 group-hover:text-blue-700 font-medium">Delhi Pain Management Clinic</span>
+            <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-blue-600 transition" />
+          </Link>
+          <Link to="/best-slipped-disc-treatment-delhi" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
+            <span className="text-gray-700 group-hover:text-blue-700 font-medium">Slipped Disc Treatment Delhi</span>
+            <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-blue-600 transition" />
+          </Link>
+          <Link to="/delhi-osteoarthritis-clinic" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
+            <span className="text-gray-700 group-hover:text-blue-700 font-medium">Osteoarthritis Clinic Delhi</span>
+            <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-blue-600 transition" />
+          </Link>
+          <Link to="/knee-joint-degeneration-therapy-delhi" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
+            <span className="text-gray-700 group-hover:text-blue-700 font-medium">Knee Degeneration Therapy</span>
+            <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-blue-600 transition" />
+          </Link>
+          <Link to="/sciatica-treatment-delhi" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
+            <span className="text-gray-700 group-hover:text-blue-700 font-medium">Sciatica Treatment Delhi</span>
+            <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-blue-600 transition" />
+          </Link>
+        </div>
+      </section>
+
+      {/* Breadcrumb */}<BreadcrumbSchema breadcrumbs={[
+  { name: "Chronic Pain", url: "/chronic-pain-treatment" },
+  { name: "Back Pain Treatment Delhi", url: "/chronic-back-pain-treatment-delhi" }
+]} />
+
       {/* Medical Disclaimer */}
       <div className="max-w-6xl mx-auto px-4 py-8">
         <MedicalAuthorByline
@@ -327,6 +362,25 @@ export default function ChronicBackPainTreatmentDelhi() {
           readTime="4 min"
         />
       </div>
+
+      <SEOPageOptimizer
+  title="Chronic Back Pain Treatment in Delhi – Non-Surgical | Dr. Apurba Ganguly | OPTM"
+  description="End chronic back pain in Delhi without surgery. OPTM's AI biomarker diagnostics identify the root cause. 20,000+ patients treated. South Extension clinic. Book ₹990 assessment."
+  keywords="chronic back pain treatment Delhi, back pain specialist Delhi, lower back pain treatment, non-surgical back treatment Delhi, sciatica pain relief Delhi, slipped disc treatment Delhi, back pain clinic South Extension"
+  schemaData={{
+    "@context": "https://schema.org",
+    "@type": ["MedicalWebPage", "FAQPage"],
+    "name": "Chronic Back Pain Treatment Delhi – OPTM Healthcare",
+    "description": "Evidence-based, non-surgical chronic back pain treatment in Delhi. AI biomarker diagnostics + phyto-molecular therapy. Serving South Extension, Safdarjung, Lajpat Nagar.",
+    "about": { "@type": "MedicalCondition", "name": "Chronic Back Pain", "icd10Code": "M54.5" },
+    "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
+    "mainEntity": [
+      { "@type": "Question", "name": "Can chronic back pain be cured without surgery in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM's AI biomarker diagnostics identify the root cause of your back pain — whether it's disc degeneration, muscle fibrosis, or nerve compression. Our phyto-molecular therapy addresses the cause directly, not just the symptoms. 96% of our Delhi patients experience significant relief without surgery." } },
+      { "@type": "Question", "name": "Where is OPTM's back pain clinic located in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Delhi is located in South Extension Part 1, New Delhi 110049. We're easily accessible from Safdarjung, Lajpat Nagar, Greater Kailash, and all parts of Delhi. Same-week appointments available. Call +91-11-4059-5555." } },
+      { "@type": "Question", "name": "How is OPTM different from a physiotherapy clinic for back pain?", "acceptedAnswer": { "@type": "Answer", "text": "Physiotherapy manages symptoms through exercise and massage. OPTM runs 40+ biomarker diagnostics to identify the molecular root cause of your back pain, then uses pharmaceutical-grade phyto-molecular compounds to reverse tissue damage at the cellular level. We treat the cause, not just the symptoms." } }
+    ]
+  }}
+/>
 
       <AppointmentModal 
         isOpen={isBookingModalOpen} 

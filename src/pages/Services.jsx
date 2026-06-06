@@ -1,12 +1,27 @@
-import React from "react";
+import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Leaf, Brain, Activity, Snowflake, CheckCircle, ArrowRight } from "lucide-react";
 import { useLanguage } from '@/components/hooks/useLanguage';
 import { Link } from "react-router-dom";
+import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import MedicalAuthorByline from '../components/MedicalAuthorByline';
+import { SEOPageOptimizer } from '../components/SEOHelpers';
 
 
 export default function ServicesPage() {
   const { t } = useLanguage();
+  const [openFaq, setOpenFaq] = useState(null);
+
+  const pageTitle = "Comprehensive Pain Management Services | OPTM Healthcare";
+  const metaDescription = "Explore OPTM Healthcare's comprehensive services: AI-powered pain diagnosis, natural phytotherapy, personalized movement therapy, and targeted cryotherapy for lasting pain relief.";
+  const keywords = "pain management services, AI pain diagnosis, phytotherapy treatment, movement therapy, cryotherapy pain relief";
+
+  const faqData = [
+    { question: "What is AI-powered pain diagnosis?", answer: "Our AI-powered pain diagnosis analyzes 40+ biomarkers from a simple blood test to identify the root cause of your pain, providing data-driven treatment recommendations with 97% accuracy." },
+    { question: "How does phytotherapy help with pain?", answer: "Phytotherapy uses concentrated plant-based compounds to reduce inflammation, promote tissue regeneration, and support the body's natural healing process — with zero side effects." },
+    { question: "What is Movement RX and who is it for?", answer: "Movement RX is a personalized physical therapy protocol designed to strengthen supporting muscles, restore proper biomechanics, and prevent future injuries. It's suitable for all ages." },
+    { question: "How does cryotherapy work for pain relief?", answer: "Cryotherapy applies targeted cold therapy to reduce inflammation and numb pain instantly. Each session takes less than 5 minutes and accelerates your recovery process." },
+  ];
 
   const servicePageMap = {
     'ai-assessment': '/ai-pain-diagnosis-test',
@@ -87,7 +102,12 @@ export default function ServicesPage() {
   ];
 
   return (
-    <section className="bg-gray-50/70 py-16 sm:py-24">
+    <>
+      <SEOPageOptimizer title={pageTitle} description={metaDescription} keywords={keywords} />
+      <BreadcrumbSchema breadcrumbs={[
+        { name: "Services", url: "/Services" }
+      ]} />
+      <section className="bg-gray-50/70 py-16 sm:py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <motion.div
           initial={{ opacity: 0, y: -20 }}
@@ -161,5 +181,47 @@ export default function ServicesPage() {
         </div>
       </div>
     </section>
+
+      {/* FAQ Section */}
+      <section className="py-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-10">Frequently Asked Questions</h2>
+          <div className="space-y-4">
+            {faqData.map((faq, i) => (
+              <div key={i} className="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
+                <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-100 transition-colors flex justify-between items-center">
+                  {faq.question}
+                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                </button>
+                {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed">{faq.answer}</div>}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Internal Links */}
+      <section className="py-12 bg-gray-50">
+        <div className="max-w-4xl mx-auto px-4 text-center">
+          <p className="text-gray-500 text-sm mb-4">Explore our treatments</p>
+          <div className="flex flex-wrap justify-center gap-3">
+            {[["/non-surgical-pain-management", "Non-Surgical Pain Management"], ["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/SpinePainTreatment", "Spine Pain Treatment"], ["/CervicalSpondylosis", "Cervical Spondylosis"]].map(([href, label]) => (
+              <Link key={href} to={href} className="px-4 py-2 bg-green-50 text-green-700 rounded-full text-sm font-medium hover:bg-green-100 border border-green-200 transition-colors">
+                {label}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Medical Author Byline */}
+      <div className="max-w-6xl mx-auto px-4 py-8">
+        <MedicalAuthorByline
+          lastUpdated="2026-05-01"
+          nextReviewDue="2026-08-01"
+          readTime="4 min"
+        />
+      </div>
+    </>
   );
 }

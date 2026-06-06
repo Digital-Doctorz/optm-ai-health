@@ -1,17 +1,24 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Phone, Leaf, Dna, Activity, Brain } from 'lucide-react';
+import { Phone, Leaf, Dna, Activity, Brain, ArrowRight } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import MedicalAuthorByline from '../components/MedicalAuthorByline';
 
 const schema = {
   "@context": "https://schema.org",
-  "@type": "MedicalWebPage",
+  "@type": ["MedicalWebPage", "FAQPage"],
   "name": "Regenerative Medicine – OPTM Healthcare",
-  "description": "OPTM's science-led regenerative medicine: phyto-molecular therapy, biomarker diagnostics, and muscle regeneration protocols that repair tissue — not just mask pain.",
-  "about": { "@type": "MedicalTherapy", "name": "Regenerative Medicine" }
+  "description": "Advanced regenerative medicine using AI-guided phyto-molecular therapy for natural tissue repair and regeneration. Dr. Apurba Ganguly's 45+ years of research.",
+  "about": { "@type": "MedicalCondition", "name": "Tissue Degeneration" },
+  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
+  "mainEntity": [
+    { "@type": "Question", "name": "How is OPTM's regenerative medicine different from stem cell therapy?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM's phyto-molecular therapy doesn't require injections, stem cells, or any invasive procedures. Our pharmaceutical-grade plant compounds stimulate your body's own natural repair mechanisms at the cellular level, promoting tissue regeneration without the risks or costs of stem cell therapy." } },
+    { "@type": "Question", "name": "What conditions can regenerative medicine treat?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM's regenerative approach treats knee osteoarthritis, cartilage degeneration, disc degeneration, tendon injuries, ligament tears, frozen shoulder, and more. Our AI biomarker diagnostics identify exactly which tissues need repair and how to target treatment." } },
+    { "@type": "Question", "name": "How long does regenerative treatment take?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience initial improvement within 3-4 weeks. True tissue regeneration is a gradual process — optimal results typically develop over 3-6 months of treatment. OPTM provides a personalized timeline based on your condition severity and biomarker profile." } }
+  ]
 };
 
 const pillars = [
@@ -34,12 +41,12 @@ export default function RegenerativeMedicinePage() {
   return (
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
-        title="Regenerative Medicine for Joint Pain | OPTM Healthcare"
-        description="OPTM's regenerative medicine approach uses AI biomarker diagnostics and phyto-molecular therapy to repair cartilage, tendons, and muscle — without injections or surgery."
-        keywords="regenerative medicine India, cartilage regeneration, tendon regeneration, phytotherapy, phyto-molecular therapy, non-invasive regenerative treatment"
+        title="Regenerative Medicine India – Phyto-Molecular Therapy | OPTM Healthcare"
+        description="India's advanced regenerative medicine with AI diagnostics + phyto-molecular therapy. Natural tissue repair without injections or stem cells. Treats arthritis, disc issues, cartilage damage. Book ₹990 assessment."
+        keywords="regenerative medicine India, phyto-molecular therapy, natural tissue regeneration, joint regeneration treatment, cartilage repair naturally, non-surgical regenerative medicine"
         schemaData={schema}
       />
-      <BreadcrumbSchema breadcrumbs={[{ name: "Regenerative Medicine", url: "/regenerative-medicine" }]} />
+      <BreadcrumbSchema breadcrumbs={[{ name: "Home", url: "/" }, { name: "Regenerative Medicine", url: "/regenerative-medicine" }]} />
 
       {/* Hero */}
       <section className="bg-gradient-to-br from-teal-700 to-cyan-800 text-white py-20 sm:py-28">
@@ -159,6 +166,35 @@ export default function RegenerativeMedicinePage() {
           </button>
         </div>
       </section>
+
+      {/* Internal Links */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8">
+        <h2 className="text-2xl font-bold text-gray-900 mb-6">Explore Related Treatments</h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <Link to="/natural-pain-relief" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-green-300 hover:shadow-md transition group">
+            <span className="text-gray-700 group-hover:text-green-700 font-medium">Natural Pain Relief</span>
+            <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-green-600 transition" />
+          </Link>
+          <Link to="/knee-osteoarthritis" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-green-300 hover:shadow-md transition group">
+            <span className="text-gray-700 group-hover:text-green-700 font-medium">Knee Osteoarthritis Treatment</span>
+            <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-green-600 transition" />
+          </Link>
+          <Link to="/chronic-pain-treatment" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-green-300 hover:shadow-md transition group">
+            <span className="text-gray-700 group-hover:text-green-700 font-medium">Chronic Pain Treatment</span>
+            <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-green-600 transition" />
+          </Link>
+          <Link to="/avoid-knee-surgery" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-green-300 hover:shadow-md transition group">
+            <span className="text-gray-700 group-hover:text-green-700 font-medium">Avoid Knee Surgery</span>
+            <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-green-600 transition" />
+          </Link>
+          <Link to="/cartilage-generation" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-green-300 hover:shadow-md transition group">
+            <span className="text-gray-700 group-hover:text-green-700 font-medium">Cartilage Regeneration</span>
+            <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-green-600 transition" />
+          </Link>
+        </div>
+      </section>
+
+      <MedicalAuthorByline lastUpdated="2026-05-01" nextReviewDue="2026-08-01" readTime="5 min" />
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>
