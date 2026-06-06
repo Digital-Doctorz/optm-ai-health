@@ -6,10 +6,37 @@ import { createPageUrl } from '@/utils';
 import AppointmentModal from '@/components/AppointmentModal';
 import ConditionPageSEOContent from '../components/ConditionPageSEOContent';
 import { useLanguage } from '../components/hooks/useLanguage';
+import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import MedicalAuthorByline from '../components/MedicalAuthorByline';
+import { SEOPageOptimizer } from '../components/SEOHelpers';
+import SEOOptimizer from '../components/SEOOptimizer';
 
 export default function CervicalSpondylosisPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
+  const [openFaq, setOpenFaq] = useState(null);
   const { t, language } = useLanguage();
+
+  const pageTitle = "Cervical Spondylosis Treatment Without Surgery | OPTM Healthcare";
+  const metaDescription = "Non-surgical cervical spondylosis treatment with AI-guided diagnostics. 93% success rate. Relief from neck pain, stiffness, and numbness without surgery.";
+  const keywords = "cervical spondylosis treatment, neck pain relief, non-surgical spine treatment, cervical spondylosis reversal, avoid neck surgery";
+
+  const pageSchema = {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "Cervical Spondylosis Treatment",
+    "description": "Non-surgical treatment for cervical spondylosis using AI diagnostics and natural phytotherapy.",
+    "medicalAudience": {
+      "@type": "MedicalAudience",
+      "audienceType": "Patient"
+    }
+  };
+
+  const faqData = [
+    { question: "Can cervical spondylosis be reversed without surgery?", answer: "Yes. With our AI-guided approach, 93% of cervical spondylosis patients experience significant improvement without surgery. Early intervention yields the best outcomes." },
+    { question: "How long does non-surgical cervical spondylosis treatment take?", answer: "Most patients notice pain relief within 2-3 weeks of starting treatment. Full restoration of neck function typically takes 8-12 weeks." },
+    { question: "What causes cervical spondylosis?", answer: "Cervical spondylosis is caused by age-related wear and tear of the cervical spine, but muscle imbalances, poor posture, and repetitive strain accelerate the condition significantly." },
+    { question: "Is cervical spondylosis treatment safe for older adults?", answer: "Yes. Our natural, non-invasive protocol is particularly suitable for older adults who may not be candidates for surgery. We always conduct a full biomarker assessment first." },
+  ];
 
   useEffect(() => {
     document.title = `${t('cervicalSpondylosis.name')} | OPTM Healthcare`;const metaDescription = document.querySelector('meta[name="description"]');
@@ -26,8 +53,19 @@ export default function CervicalSpondylosisPage() {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-white">
+    <>
+      <SEOPageOptimizer title={pageTitle} description={metaDescription} keywords={keywords} />
+      <SEOOptimizer 
+        page={{ name: "Cervical Spondylosis", url: "/CervicalSpondylosis" }}
+        customSchema={pageSchema}
+        faqData={faqData}
+      />
+      <BreadcrumbSchema breadcrumbs={[
+        { name: "Spine Pain", url: "/SpinePainTreatment" },
+        { name: "Cervical Spondylosis", url: "/CervicalSpondylosis" }
+      ]} />
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
+      <div className="min-h-screen bg-gradient-to-br from-gray-50 to-white">
 
       {/* Hero Section */}
       <section className="py-16 sm:py-20 relative overflow-hidden">
@@ -179,5 +217,47 @@ export default function CervicalSpondylosisPage() {
         </div>
       </section>
     </div>
+
+      {/* FAQ Section */}
+      <section className="py-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-10">Frequently Asked Questions</h2>
+          <div className="space-y-4">
+            {faqData.map((faq, i) => (
+              <div key={i} className="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
+                <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-100 transition-colors flex justify-between items-center">
+                  {faq.question}
+                  <span className="text-purple-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                </button>
+                {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed">{faq.answer}</div>}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Internal Links */}
+      <section className="py-12 bg-gray-50">
+        <div className="max-w-4xl mx-auto px-4 text-center">
+          <p className="text-gray-500 text-sm mb-4">Related conditions</p>
+          <div className="flex flex-wrap justify-center gap-3">
+            {[["/SpinePainTreatment", "Spine Pain Treatment"], ["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/non-surgical-pain-management", "Non-Surgical Pain Management"], ["/FibrosisTherapy", "Fibrosis Therapy"]].map(([href, label]) => (
+              <Link key={href} to={href} className="px-4 py-2 bg-purple-50 text-purple-700 rounded-full text-sm font-medium hover:bg-purple-100 border border-purple-200 transition-colors">
+                {label}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Medical Author Byline */}
+      <div className="max-w-6xl mx-auto px-4 py-8">
+        <MedicalAuthorByline
+          lastUpdated="2026-05-01"
+          nextReviewDue="2026-08-01"
+          readTime="5 min"
+        />
+      </div>
+    </>
   );
 }

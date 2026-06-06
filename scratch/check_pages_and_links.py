@@ -20,8 +20,13 @@ def get_registered_routes():
     
     # Parse imports from clean content
     imports_map = {}
+    # Match standard imports
     import_matches = re.findall(r"import\s+(\w+)\s+from\s+['\"]\.?/pages/([^'\"]+)['\"];", clean_content)
     for comp, path in import_matches:
+        imports_map[comp] = path
+    # Match lazy imports
+    lazy_matches = re.findall(r"const\s+(\w+)\s*=\s*(?:React\.)?lazy\(\s*\(\)\s*=>\s*import\(['\"']\./pages/([^'\"]+)['\"']\)\);", clean_content)
+    for comp, path in lazy_matches:
         imports_map[comp] = path
     
     # Parse PAGES object block from clean content
@@ -97,7 +102,7 @@ def audit_links(links, routes):
             continue
             
         # Ignore blog parameters or dynamic parameters like blog-post
-        if route_name.startswith("blog/") or route_name == "blog-post":
+        if route_name.startswith("blog/") or route_name == "blog-post" or route_name.endswith(".xml"):
             continue
             
         if route_name not in routes:
@@ -116,8 +121,13 @@ def audit_empty_contents(routes):
             # If the file size is less than 300 characters, it is likely a placeholder
             if len(content) < 300:
                 empty_pages.append((route, info["abs_path"], "File too small (<300 chars)"))
-            elif "TODO" in content or "placeholder" in content.lower():
-                empty_pages.append((route, info["abs_path"], "Contains TODO/placeholder"))
+            else:
+                # Remove matches of placeholder attributes like placeholder="..." or placeholder='...' or placeholder={...}
+                clean_text = re.sub(r'placeholder\s*=\s*(?:["\'][^"\']*["\']|\{[^}]*\})', '', content, flags=re.IGNORECASE)
+                # Remove Tailwind placeholder pseudo-classes (e.g. placeholder:text-gray-400)
+                clean_text = re.sub(r'placeholder:[a-zA-Z0-9/\-]+', '', clean_text, flags=re.IGNORECASE)
+                if "TODO" in clean_text or "placeholder" in clean_text.lower():
+                    empty_pages.append((route, info["abs_path"], "Contains TODO/placeholder"))
     return empty_pages
 
 def main():

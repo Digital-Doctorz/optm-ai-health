@@ -1,33 +1,14 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Leaf, Shield, Heart, Award, CheckCircle, ArrowRight, Star, Phone, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import MedicalAuthorByline from '@/components/MedicalAuthorByline';
+import { SEOPageOptimizer } from '../components/SEOHelpers';
+import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import AppointmentModal from '../components/AppointmentModal';
 
 export default function NaturalPainReliefPage() {
-  React.useEffect(() => {
-    // SEO: Set document title and meta description
-    document.title = "Natural Pain Relief Solutions in India | OPTM Healthcare | No Side Effects";const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) {
-      metaDescription.setAttribute("content", "Discover 100% natural pain relief solutions at OPTM Healthcare. Plant-based therapies, zero side effects, 92% success rate. Available in Delhi, Kolkata & Panchkula.");
-    } else {
-      const meta = document.createElement('meta');
-      meta.name = "description";
-      meta.content = "Discover 100% natural pain relief solutions at OPTM Healthcare. Plant-based therapies, zero side effects, 92% success rate. Available in Delhi, Kolkata & Panchkula.";
-      document.getElementsByTagName('head')[0].appendChild(meta);
-    }
-
-    // Add keywords meta tag
-    const metaKeywords = document.querySelector('meta[name="keywords"]');
-    if (metaKeywords) {
-      metaKeywords.setAttribute("content", "natural pain relief, herbal pain treatment, plant based medicine, natural chronic pain relief, ayurvedic pain management, holistic pain treatment india, natural pain remedies, herbal medicine delhi kolkata panchkula");
-    } else {
-      const meta = document.createElement('meta');
-      meta.name = "keywords";
-      meta.content = "natural pain relief, herbal pain treatment, plant based medicine, natural chronic pain relief, ayurvedic pain management, holistic pain treatment india, natural pain remedies, herbal medicine delhi kolkata panchkula";
-      document.getElementsByTagName('head')[0].appendChild(meta);
-    }
-  }, []);
+  const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   const naturalBenefits = [
     {
@@ -91,32 +72,6 @@ export default function NaturalPainReliefPage() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-green-50 to-emerald-50">
-      {/* Schema Markup for Natural Pain Relief */}
-      <script type="application/ld+json">
-        {JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "MedicalWebPage",
-          "name": "Natural Pain Relief Solutions",
-          "description": "Comprehensive natural pain relief treatments using plant-based medicines and holistic therapies",
-          "publisher": {
-            "@type": "MedicalBusiness",
-            "name": "OPTM Healthcare",
-            "address": {
-              "@type": "PostalAddress",
-              "addressCountry": "IN"
-            }
-          },
-          "mainEntity": {
-            "@type": "MedicalCondition",
-            "name": "Chronic Pain",
-            "possibleTreatment": {
-              "@type": "MedicalTherapy",
-              "name": "Natural Pain Relief Therapy",
-              "description": "Plant-based, non-pharmaceutical pain management solutions"
-            }
-          }
-        })}
-      </script>
 
       {/* Hero Section */}
       <section className="pt-24 pb-16 px-4 sm:px-6 lg:px-8">
@@ -150,7 +105,7 @@ export default function NaturalPainReliefPage() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
-              <button className="bg-gradient-to-r from-green-700 to-emerald-700 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-800 hover:to-emerald-800 transition-all duration-300 transform hover:scale-105 shadow-xl flex items-center">
+              <button onClick={() => setIsBookingModalOpen(true)} className="bg-gradient-to-r from-green-700 to-emerald-700 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-800 hover:to-emerald-800 transition-all duration-300 transform hover:scale-105 shadow-xl flex items-center">
                 Start Natural Treatment - ₹990
                 <ArrowRight className="ml-2 w-5 h-5" />
               </button>
@@ -347,9 +302,9 @@ export default function NaturalPainReliefPage() {
                 <Phone className="w-5 h-5 mr-2" />
                 Call +91-95559-55595
               </a>
-              <button className="border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-green-700 transition-all duration-300">
+              <a href="tel:+919555955595" className="border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-green-700 transition-all duration-300">
                 Call Now +91-9555-9555-95
-              </button>
+              </a>
             </div>
 
             {/* Clinic Locations */}
@@ -371,6 +326,12 @@ export default function NaturalPainReliefPage() {
         </div>
       </section>
 
+      {/* Breadcrumb Schema */}
+      <BreadcrumbSchema breadcrumbs={[
+        { name: "Home", url: "/" },
+        { name: "Natural Pain Relief", url: "/natural-pain-relief" }
+      ]} />
+
       {/* Medical Disclaimer */}
       <div className="max-w-6xl mx-auto px-4 py-8">
         <MedicalAuthorByline
@@ -379,6 +340,30 @@ export default function NaturalPainReliefPage() {
           readTime="4 min"
         />
       </div>
+
+      <SEOPageOptimizer
+        title="Natural Pain Relief India – Plant-Based, Drug-Free | OPTM Healthcare"
+        description="Discover OPTM's evidence-based natural pain relief. AI-guided plant-based phyto-molecular therapy for back pain, arthritis, migraines & more. No drugs, no side effects. Book ₹990 assessment."
+        keywords="natural pain relief India, plant-based pain treatment, natural pain management, drug-free pain relief, phytotherapy India, alternative pain treatment, herbal pain relief"
+        schemaData={{
+          "@context": "https://schema.org",
+          "@type": ["MedicalWebPage", "FAQPage"],
+          "name": "Natural Pain Relief – OPTM Healthcare",
+          "description": "Evidence-based natural pain relief using AI-guided phyto-molecular therapy. Treats back pain, arthritis, migraines, and 30+ conditions without drugs or surgery.",
+          "about": { "@type": "MedicalCondition", "name": "Chronic Pain" },
+          "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
+          "mainEntity": [
+            { "@type": "Question", "name": "Is natural pain relief as effective as medication?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, when based on clinical evidence. OPTM's pharmaceutical-grade phyto-molecular compounds target specific inflammatory pathways with precision. Our patients report 94%+ success rates across 30+ conditions, without the side effects of NSAIDs or opioids." } },
+            { "@type": "Question", "name": "How quickly does natural pain relief work at OPTM?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience 40-60% pain reduction within 2-3 weeks of starting phyto-molecular therapy. Full results typically develop over 12-16 weeks as tissue repair and regeneration occur at the cellular level." } },
+            { "@type": "Question", "name": "What conditions can OPTM treat naturally?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, rheumatoid arthritis, migraines, fibromyalgia, tendonitis, bursitis, and more. Book a ₹990 assessment to find out if your condition is treatable." } }
+          ]
+        }}
+      />
+
+      <AppointmentModal
+        isOpen={isBookingModalOpen}
+        onClose={() => setIsBookingModalOpen(false)}
+      />
     </div>
   );
 }

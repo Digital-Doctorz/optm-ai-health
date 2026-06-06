@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useLanguage } from '../components/hooks/useLanguage';
 import { Phone, CheckCircle, Activity, ShieldCheck } from 'lucide-react';
 import ImageOptimizer from '../components/ImageOptimizer';
@@ -6,9 +6,12 @@ import SEOOptimizer from '../components/SEOOptimizer';
 import MedicallyReviewedBy from '../components/MedicallyReviewedBy';
 import DataVisualization from '../components/DataVisualization';
 import { Link } from 'react-router-dom';
+import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import MedicalAuthorByline from '../components/MedicalAuthorByline';
 
 export default function FibrosisTherapy() {
   const { t } = useLanguage();
+  const [openFaq, setOpenFaq] = useState(null);
 
   const pageSchema = {
     "@context": "https://schema.org",
@@ -43,6 +46,10 @@ export default function FibrosisTherapy() {
         customSchema={pageSchema}
         faqData={faqData}
       />
+      <BreadcrumbSchema breadcrumbs={[
+        { name: "Treatments", url: "/treatments" },
+        { name: "Fibrosis Therapy", url: "/FibrosisTherapy" }
+      ]} />
       
       <div className="min-h-screen bg-white">
         {/* Hero Section */}
@@ -176,6 +183,47 @@ export default function FibrosisTherapy() {
             </div>
           </div>
         </section>
+      </div>
+
+      {/* FAQ Section */}
+      <section className="py-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-10">Frequently Asked Questions</h2>
+          <div className="space-y-4">
+            {faqData.map((faq, i) => (
+              <div key={i} className="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
+                <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-100 transition-colors flex justify-between items-center">
+                  {faq.question}
+                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                </button>
+                {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed">{faq.answer}</div>}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Internal Links */}
+      <section className="py-12 bg-green-50">
+        <div className="max-w-4xl mx-auto px-4 text-center">
+          <p className="text-gray-500 text-sm mb-4">Related treatments</p>
+          <div className="flex flex-wrap justify-center gap-3">
+            {[["/non-surgical-pain-management", "Non-Surgical Pain Management"], ["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/SpinePainTreatment", "Spine Pain Treatment"], ["/CervicalSpondylosis", "Cervical Spondylosis"]].map(([href, label]) => (
+              <Link key={href} to={href} className="px-4 py-2 bg-green-50 text-green-700 rounded-full text-sm font-medium hover:bg-green-100 border border-green-200 transition-colors">
+                {label}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Medical Author Byline */}
+      <div className="max-w-6xl mx-auto px-4 py-8">
+        <MedicalAuthorByline
+          lastUpdated="2026-05-01"
+          nextReviewDue="2026-08-01"
+          readTime="5 min"
+        />
       </div>
     </>
   );
