@@ -107,11 +107,12 @@ export function getOgType(path) {
 }
 
 /**
- * Return hreflang alternates. Currently en-IN only; stub for future locales.
+ * Return hreflang alternates. Always include en (unversioned fallback)
+ * alongside en-IN so non-regional language preferences also resolve correctly.
  */
 export function getHreflangs(path) {
   const url = getCanonical(path);
-  return [{ hreflang: 'en-in', href: url }];
+  return [{ hreflang: 'en-in', href: url }, { hreflang: 'en', href: url }];
 }
 
 /**

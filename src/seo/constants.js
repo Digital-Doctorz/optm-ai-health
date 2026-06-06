@@ -122,7 +122,7 @@ export const PHYSICIAN = {
   name: 'Dr. Apurba Ganguly',
   jobTitle: 'Chief Scientist & Founder',
   hasCredential: 'PhD Biochemistry',
-  url: `${SITE_BASE_URL}/AboutUs`,
+  url: `${SITE_BASE_URL}/about-us`,
   knowsAbout: [
     'Non-surgical orthopaedics',
     'Musculoskeletal medicine',
@@ -218,6 +218,7 @@ export const KEYWORDS_BY_PATH = {
 
   '/OurProcess': 'optm treatment process, non surgical treatment steps, ai guided pain treatment, how optm works',
   '/PatientStories': 'optm patient stories, pain treatment success stories, avoid surgery testimonials india',
+  '/patient-stories': 'optm patient stories, non surgical pain relief testimonials, avoid surgery success india, real patient results',
   '/AboutUs': 'dr apurba ganguly, about optm healthcare, pain management expert india, optm founder',
   '/Expertise': 'optm expertise, pain management specialists india, non surgical orthopaedics',
   '/blog': 'pain management blog, non surgical pain articles, chronic pain tips india, optm healthcare blog',
@@ -268,6 +269,7 @@ export const STATIC_TITLES = {
   '/aboutus': 'About OPTM Healthcare — Dr. Apurba Ganguly & Our Medical Team',
   '/ourprocess': 'Our Treatment Process — AI Diagnosis to Pain-Free Living | OPTM Healthcare',
   '/patientstories': 'Patient Success Stories — Real Results from OPTM Healthcare',
+  '/patient-stories': 'Patient Success Stories — Real Results from OPTM Healthcare',
   '/expertise': 'Our Medical Expertise — OPTM AI Diagnostics & Phytotherapy | OPTM Healthcare',
   '/treatments': 'All Pain Treatments — Non-Surgical Options | OPTM Healthcare',
   '/research': 'Clinical Research & Evidence — OPTM Healthcare\'s Scientific Foundation',
@@ -394,6 +396,7 @@ export const STATIC_DESCRIPTIONS = {
   '/aboutus': "Meet Dr. Apurba Ganguly, founder of OPTM Healthcare. 45+ years of expertise in non-surgical pain management, AI diagnostics & regenerative phytotherapy.",
   '/ourprocess': "See how OPTM's 4-step process works: biomarker assessment → AI diagnosis → personalised phytotherapy → monitored recovery. No surgery, no injections.",
   '/patientstories': "Read verified patient testimonials from OPTM Healthcare. Patients share their journey from chronic pain to recovery — without surgery or steroids.",
+  '/patient-stories': "Read verified patient testimonials from OPTM Healthcare. Patients share their journey from chronic pain to recovery — without surgery or steroids.",
   '/expertise': "OPTM combines AI-powered biomarker analysis with advanced phytotherapy. Learn how our evidence-based approach achieves 94%+ success in pain reversal without surgery.",
   '/treatments': "Browse all conditions treated at OPTM: knee pain, back pain, frozen shoulder, sciatica, rheumatoid arthritis & more. Personalised, drug-free protocols.",
   '/research': "OPTM's treatments are backed by peer-reviewed research. Explore our published studies on phytotherapy, biomarker diagnostics & non-surgical pain reversal.",

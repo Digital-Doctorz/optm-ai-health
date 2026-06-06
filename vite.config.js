@@ -25,4 +25,24 @@ export default defineConfig({
       usePolling: true, // Recommended for some Windows environments where HMR might fail
     },
   },
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes('node_modules/react-dom') || id.includes('node_modules/react/')) {
+            return 'vendor-react';
+          }
+          if (id.includes('node_modules/@stitches') || id.includes('node_modules/@radix-ui')) {
+            return 'vendor-ui';
+          }
+          if (id.includes('node_modules/lucide-react') || id.includes('node_modules/recharts')) {
+            return 'vendor-icons-charts';
+          }
+          if (id.includes('node_modules')) {
+            return 'vendor-other';
+          }
+        },
+      },
+    },
+  },
 });
