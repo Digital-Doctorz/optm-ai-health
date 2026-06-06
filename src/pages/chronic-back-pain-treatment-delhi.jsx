@@ -4,6 +4,7 @@ import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
 import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle
 } from 'lucide-react';
+import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 
 export default function ChronicBackPainTreatmentDelhi() {
   const { t } = useLanguage();
@@ -316,6 +317,15 @@ export default function ChronicBackPainTreatmentDelhi() {
             </div>
           </div>
         </div>
+      </div>
+
+      {/* Medical Disclaimer */}
+      <div className="max-w-6xl mx-auto px-4 py-8">
+        <MedicalAuthorByline
+          lastUpdated="2026-05-01"
+          nextReviewDue="2026-08-01"
+          readTime="4 min"
+        />
       </div>
 
       <AppointmentModal 

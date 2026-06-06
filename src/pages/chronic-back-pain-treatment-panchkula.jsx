@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { CheckCircle, ArrowRight, Phone, AlertTriangle, Target, Award, Activity, Heart, Brain, Clock, Star, ChevronDown, ChevronUp, TrendingUp } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import SEOOptimizer from '../components/SEOOptimizer';
+import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 import { Link } from 'react-router-dom';
 
 export default function ChronicBackPainPanchkula() {
@@ -823,6 +824,15 @@ export default function ChronicBackPainPanchkula() {
           </div>
         </div>
       </section>
+
+      {/* Medical Disclaimer */}
+      <div className="max-w-6xl mx-auto px-4 py-8">
+        <MedicalAuthorByline
+          lastUpdated="2026-05-01"
+          nextReviewDue="2026-08-01"
+          readTime="4 min"
+        />
+      </div>
 
       <AppointmentModal
         isOpen={isBookingModalOpen}

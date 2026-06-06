@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Leaf, Shield, Heart, Award, CheckCircle, ArrowRight, Star, Phone, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 
 export default function NaturalPainReliefPage() {
   React.useEffect(() => {
@@ -369,6 +370,15 @@ export default function NaturalPainReliefPage() {
           </motion.div>
         </div>
       </section>
+
+      {/* Medical Disclaimer */}
+      <div className="max-w-6xl mx-auto px-4 py-8">
+        <MedicalAuthorByline
+          lastUpdated="2026-05-01"
+          nextReviewDue="2026-08-01"
+          readTime="4 min"
+        />
+      </div>
     </div>
   );
 }

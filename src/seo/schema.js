@@ -422,6 +422,27 @@ export function getAssessmentOfferSchema() {
   };
 }
 
+/* ----------------------------- Video ----------------------------------- */
+
+export function getVideoSchema({ name, description, thumbnailUrl, contentUrl, embedUrl, uploadDate, duration }) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: name || 'OPTM Healthcare - Non-Surgical Pain Management',
+    description: description || 'Learn about OPTM Healthcare\'s AI-powered non-surgical pain management approach.',
+    thumbnailUrl: thumbnailUrl || LOGO_URL,
+    contentUrl: contentUrl || 'https://www.youtube.com/@OPTMHealthcare',
+    embedUrl: embedUrl,
+    uploadDate: uploadDate || '2020-01-01',
+    duration: duration || 'PT5M',
+    publisher: {
+      '@type': 'Organization',
+      name: SITE_NAME,
+      '@id': `${SITE_BASE_URL}/#organization`,
+    },
+  };
+}
+
 /* ----------------------------- @graph assembly ------------------------- */
 
 /**
@@ -485,6 +506,11 @@ export function buildSchemaGraph(path, pageData = {}) {
         areaServed: pageData.service.areaServed,
       })
     );
+  }
+
+  // Video (YouTube channel / content)
+  if (pageData.video && pageData.video.name) {
+    graph.push(getVideoSchema(pageData.video));
   }
 
   // Medical condition

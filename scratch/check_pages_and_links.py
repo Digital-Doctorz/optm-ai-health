@@ -2,7 +2,7 @@ import os
 import re
 
 # Paths
-base_dir = r"e:\work 2026\OPTM -Website\optm-ai-health"
+base_dir = r"g:\Personal Folder\OPTM -Website\optm-ai-health"
 pages_dir = os.path.join(base_dir, "src", "pages")
 pages_config_path = os.path.join(base_dir, "src", "pages.config.js")
 layout_path = os.path.join(base_dir, "src", "Layout.jsx")

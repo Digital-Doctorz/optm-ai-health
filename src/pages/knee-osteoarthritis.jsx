@@ -5,14 +5,20 @@ import { Phone, CheckCircle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import MedicalAuthorByline from '../components/MedicalAuthorByline';
 
 const schema = {
   "@context": "https://schema.org",
-  "@type": "MedicalWebPage",
+  "@type": ["MedicalWebPage", "FAQPage"],
   "name": "Knee Osteoarthritis Treatment – OPTM Healthcare",
   "description": "Evidence-based, non-surgical knee osteoarthritis reversal. AI biomarker diagnostics identify the root cause. 89% of patients avoid surgery.",
   "about": { "@type": "MedicalCondition", "name": "Knee Osteoarthritis", "icd10Code": "M17.9" },
-  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" }
+  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
+  "mainEntity": [
+    { "@type": "Question", "name": "Can Grade 3 knee osteoarthritis really be reversed without surgery?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our phyto-molecular protocol has reversed Grade 1–3 OA in 89% of cases. Grade 4 with severe bone-on-bone contact may still require surgery — we'll tell you honestly at your first visit." } },
+    { "@type": "Question", "name": "How soon will I see pain relief?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience 40–60% pain reduction within 2–3 weeks of starting therapy. Full reversal typically takes 12–16 weeks." } },
+    { "@type": "Question", "name": "Is this treatment safe alongside my current medications?", "acceptedAnswer": { "@type": "Answer", "text": "In most cases, yes. Our biomarker assessment flags any contraindications (blood thinners, uncontrolled diabetes). Full disclosure at booking is essential." } }
+  ]
 };
 
 const faqs = [
@@ -141,6 +147,15 @@ export default function KneeOsteoarthritisPage() {
           </button>
         </div>
       </section>
+
+      {/* Medical Disclaimer */}
+      <div className="max-w-6xl mx-auto px-4 py-8">
+        <MedicalAuthorByline
+          lastUpdated="2026-05-01"
+          nextReviewDue="2026-08-01"
+          readTime="4 min"
+        />
+      </div>
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>

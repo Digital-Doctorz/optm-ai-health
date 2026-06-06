@@ -61,6 +61,8 @@ const FibrosisTherapy = React.lazy(() => import('./pages/FibrosisTherapy'));
 const Home = React.lazy(() => import('./pages/Home'));
 const KneeOsteoarthritis = React.lazy(() => import('./pages/KneeOsteoarthritis'));
 const Mohali = React.lazy(() => import('./pages/Mohali'));
+const Kolkata = React.lazy(() => import('./pages/Kolkata'));
+const Panchkula = React.lazy(() => import('./pages/Panchkula'));
 const KneeOAReversal = React.lazy(() => import('./pages/knee-oa-reversal'));
 const KneeCartilageRepair = React.lazy(() => import('./pages/knee-cartilage-repair'));
 const LanguageTest = React.lazy(() => import('./pages/LanguageTest'));
@@ -141,6 +143,7 @@ import __Layout from './Layout.jsx';
 export const PAGES = {
     "AIPoweredDiagnosis": AIPoweredDiagnosis,
     "AboutUs": AboutUs,
+    "about-us": AboutUs,
     "AdvancedPhytotherapy": AdvancedPhytotherapy,
     "dashboard": AppointmentDashboard,
     "BioMusculoIndex": BioMusculoIndex,
@@ -150,12 +153,12 @@ export const PAGES = {
     "Expertise": Expertise,
     "FibrosisTherapy": FibrosisTherapy,
     "Home": Home,
-    "KneeOsteoarthritis": KneeOsteoarthritis,
     "mohali": Mohali,
+    "kolkata": Kolkata,
+    "panchkula": Panchkula,
     "LanguageTest": LanguageTest,
     "LlmsTxt": LlmsTxt,
     "OurProcess": OurProcess,
-    "PatientStories": PatientStories,
     "Research": Research,
     "Sciatica": Sciatica,
     "Services": Services,

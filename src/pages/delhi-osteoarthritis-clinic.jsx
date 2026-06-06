@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
+import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Users, Heart, AlertTriangle
 } from 'lucide-react';
 
@@ -305,6 +306,15 @@ export default function DelhiOsteoarthritisClinic() {
             </div>
           </div>
         </div>
+      </div>
+
+      {/* Medical Disclaimer */}
+      <div className="max-w-6xl mx-auto px-4 py-8">
+        <MedicalAuthorByline
+          lastUpdated="2026-05-01"
+          nextReviewDue="2026-08-01"
+          readTime="5 min"
+        />
       </div>
 
       <AppointmentModal 
