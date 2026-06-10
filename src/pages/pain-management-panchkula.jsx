@@ -777,7 +777,7 @@ export default function PainManagementPanchkula() {
 
       <SEOPageOptimizer
         title="Pain Management Panchkula – Non-Surgical, Drug-Free Clinic | Dr. Apurba Ganguly"
-        description="OPTM Panchkula offers non-surgical pain management in Tricity. AI biomarker diagnostics + phyto-molecular therapy. Avoid surgery. 20,000+ patients. Book ₹990 assessment."
+        description="OPTM Panchkula offers non-surgical pain management in Tricity. AI biomarker diagnostics + phyto-molecular therapy. Avoid surgery. 100,000+ patients. Book ₹990 assessment."
         keywords="pain management Panchkula, pain specialist Panchkula, non-surgical pain clinic Panchkula, chronic pain treatment Panchkula, back pain treatment Panchkula, knee pain treatment Panchkula, Tricity pain management"
         schemaData={{
           "@context": "https://schema.org",

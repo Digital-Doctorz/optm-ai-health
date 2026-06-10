@@ -29,7 +29,7 @@ const awards = [
 
 export default function AwardsCarousel() {
   return (
-    <section className="py-12 bg-white" aria-labelledby="awards-heading">
+    <section className="py-12 bg-background" aria-labelledby="awards-heading">
       <h2 id="awards-heading" className="sr-only">Awards and Recognitions</h2>
       {/* Desktop View - Static Aligned Grid */}
       <div className="hidden lg:block">
@@ -45,10 +45,10 @@ export default function AwardsCarousel() {
                   onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
                 />
                 <div>
-                  <p className="font-semibold text-gray-800 text-base leading-tight group-hover:text-green-700 transition-colors mb-1">
+                  <p className="font-semibold text-foreground text-base leading-tight group-hover:text-primary transition-colors mb-1">
                     {award.quote}
                   </p>
-                  <p className="text-sm text-gray-500 leading-tight">
+                  <p className="text-sm text-muted-foreground leading-tight">
                     - {award.source}
                   </p>
                 </div>
@@ -78,10 +78,10 @@ export default function AwardsCarousel() {
                   onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
                 />
                 <div className="min-w-[240px]">
-                  <p className="font-semibold text-gray-800 text-sm leading-tight group-hover:text-green-700 transition-colors">
+                  <p className="font-semibold text-foreground text-sm leading-tight group-hover:text-primary transition-colors">
                     {award.quote}
                   </p>
-                  <p className="text-xs text-gray-500 leading-tight">
+                  <p className="text-xs text-muted-foreground leading-tight">
                     - {award.source}
                   </p>
                 </div>

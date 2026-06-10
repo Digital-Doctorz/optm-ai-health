@@ -365,7 +365,7 @@ export default function ChronicBackPainTreatmentDelhi() {
 
       <SEOPageOptimizer
   title="Chronic Back Pain Treatment in Delhi – Non-Surgical | Dr. Apurba Ganguly | OPTM"
-  description="End chronic back pain in Delhi without surgery. OPTM's AI biomarker diagnostics identify the root cause. 20,000+ patients treated. South Extension clinic. Book ₹990 assessment."
+  description="End chronic back pain in Delhi without surgery. OPTM's AI biomarker diagnostics identify the root cause. 100,000+ patients treated. South Extension clinic. Book ₹990 assessment."
   keywords="chronic back pain treatment Delhi, back pain specialist Delhi, lower back pain treatment, non-surgical back treatment Delhi, sciatica pain relief Delhi, slipped disc treatment Delhi, back pain clinic South Extension"
   schemaData={{
     "@context": "https://schema.org",

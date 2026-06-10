@@ -22,7 +22,7 @@ export default function ProblemSection() {
   ];
 
   return (
-    <section className="py-16 sm:py-20 bg-gradient-to-br from-red-50 via-white to-orange-50 relative overflow-hidden">
+    <section className="pt-20 pb-24 bg-background relative overflow-hidden border-t border-border/50">
       {/* Schema Markup */}
       <script type="application/ld+json">
         {JSON.stringify({
@@ -45,43 +45,43 @@ export default function ProblemSection() {
         })}
       </script>
 
-      <div className="absolute inset-0">
-        <div className="absolute top-0 left-0 w-96 h-96 bg-red-200/20 rounded-full mix-blend-multiply filter blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-0 right-0 w-96 h-96 bg-orange-200/20 rounded-full mix-blend-multiply filter blur-3xl animate-pulse" style={{ animationDelay: '2s' }}></div>
+      <div className="absolute inset-0 pointer-events-none">
+        <div className="absolute top-0 left-0 w-96 h-96 bg-destructive/5 rounded-full mix-blend-multiply filter blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-0 right-0 w-96 h-96 bg-primary/5 rounded-full mix-blend-multiply filter blur-3xl animate-pulse" style={{ animationDelay: '2s' }}></div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
-          className="text-center mb-12"
+          className="text-center mb-16"
         >
-          <div className="inline-flex items-center px-6 py-3 bg-red-100 rounded-full text-red-800 text-sm font-bold mb-6">
+          <div className="inline-flex items-center px-6 py-2 bg-destructive/10 rounded-full text-destructive text-sm font-bold tracking-widest uppercase mb-6 shadow-sm border border-destructive/20">
             <AlertTriangle className="w-5 h-5 mr-2" />
             Here's What Nobody Is Telling You
           </div>
 
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-gray-900 mb-4 sm:mb-6 px-4">
+          <h2 className="text-4xl md:text-5xl font-extrabold text-foreground mb-6 leading-tight px-4">
             The System Is Designed to Keep You{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-orange-600">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-destructive to-destructive/70">
               Coming Back — Not Getting Better.
             </span>
           </h2>
 
           <div className="max-w-4xl mx-auto px-4">
-            <p className="text-base sm:text-lg lg:text-xl text-gray-700 leading-relaxed mb-6">
+            <p className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-10">
               Look, we're not here to bash doctors. Most are brilliant, hardworking people doing their best within a broken system. But here's the brutal truth: conventional medicine treats chronic pain like a plumbing problem — when the pipe leaks, they tape it. They don't ask <em>why</em> it's leaking. Painkillers. Injections. Surgery. Repeat. That's not a treatment plan. That's a subscription model for misery.
             </p>
 
-            <div className="bg-red-50 border-l-4 border-red-500 p-4 sm:p-6 rounded-lg mb-6 sm:mb-8">
+            <div className="bg-destructive/5 border-l-4 border-destructive p-6 sm:p-8 rounded-[16px] mb-12">
               <div className="flex items-start">
-                <XCircle className="w-6 h-6 sm:w-8 sm:h-8 text-red-500 mr-3 sm:mr-4 flex-shrink-0 mt-1" />
+                <XCircle className="w-8 h-8 text-destructive mr-4 flex-shrink-0 mt-1" />
                 <div className="text-left">
-                  <h3 className="text-lg sm:text-xl font-bold text-red-900 mb-2">The Number That Should Shock You</h3>
-                  <p className="text-red-800 text-sm sm:text-base lg:text-lg leading-relaxed">
-                    <a href="https://pubmed.ncbi.nlm.nih.gov/29762023/" target="_blank" rel="noopener noreferrer" className="font-bold underline hover:text-red-900">Published research in <em>Pain</em> journal</a> shows that <strong>60-70% of chronic pain patients</strong> receive fragmented, ineffective treatment — not because medicine doesn't have better answers, but because the better answers aren't profitable enough to mainstream. Meanwhile, you're being told the knife is your only option. It isn't.
+                  <h3 className="text-xl sm:text-2xl font-bold text-foreground mb-3">The Number That Should Shock You</h3>
+                  <p className="text-muted-foreground text-base sm:text-lg leading-relaxed">
+                    <a href="https://pubmed.ncbi.nlm.nih.gov/29762023/" target="_blank" rel="noopener noreferrer" className="font-bold underline hover:text-foreground">Published research in <em>Pain</em> journal</a> shows that <strong>60-70% of chronic pain patients</strong> receive fragmented, ineffective treatment — not because medicine doesn't have better answers, but because the better answers aren't profitable enough to mainstream. Meanwhile, you're being told the knife is your only option. It isn't.
                   </p>
                 </div>
               </div>
@@ -90,7 +90,7 @@ export default function ProblemSection() {
         </motion.div>
 
         {/* Problem Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 mb-8 sm:mb-12 px-4">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
           {problems.map((problem, index) => (
             <motion.div
               key={index}
@@ -98,13 +98,13 @@ export default function ProblemSection() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ delay: index * 0.1, duration: 0.5 }}
               viewport={{ once: true }}
-              className="bg-white rounded-xl p-4 sm:p-6 shadow-lg border-2 border-red-100 hover:border-red-300 transition-all"
+              className="bg-card rounded-[24px] p-8 shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-border hover:border-destructive/30 transition-all group"
             >
-              <div className="w-12 h-12 sm:w-16 sm:h-16 bg-red-100 rounded-full flex items-center justify-center mb-3 sm:mb-4">
-                <problem.icon className="w-6 h-6 sm:w-8 sm:h-8 text-red-600" />
+              <div className="w-16 h-16 bg-destructive/10 rounded-[16px] flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                <problem.icon className="w-8 h-8 text-destructive" />
               </div>
-              <h3 className="text-lg sm:text-xl font-bold text-gray-900 mb-2 sm:mb-3">{problem.title}</h3>
-              <p className="text-sm sm:text-base text-gray-600">{problem.description}</p>
+              <h3 className="text-xl font-bold text-foreground mb-3">{problem.title}</h3>
+              <p className="text-muted-foreground leading-relaxed">{problem.description}</p>
             </motion.div>
           ))}
         </div>
@@ -115,15 +115,18 @@ export default function ProblemSection() {
           whileInView={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
-          className="bg-gradient-to-r from-red-600 to-orange-600 rounded-xl sm:rounded-2xl p-6 sm:p-8 lg:p-10 text-white text-center mx-4"
+          className="bg-gradient-to-br from-slate-900 to-slate-800 rounded-[24px] p-8 sm:p-12 text-white text-center shadow-2xl relative overflow-hidden"
         >
-          <TrendingDown className="w-12 h-12 sm:w-16 sm:h-16 mx-auto mb-4" />
-          <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold mb-3 sm:mb-4">
-            The Real Villain? It's Not Your Joints.
-          </h3>
-          <p className="text-base sm:text-lg lg:text-xl text-red-100 max-w-3xl mx-auto leading-relaxed">
-            After 35+ years of research and 100,000+ patients, Dr. Apurba Ganguly's team discovered something conventional medicine keeps missing: your joints don't fail on their own. It's the muscles surrounding them that degenerate first — a condition called <strong className="text-white">MD-OADs (Muscular Dystrophy during Osteoarthritic Disorders)</strong>. When the muscles lose strength, they stop protecting your joints. The joint takes on abnormal load. Cartilage breaks down. Pain follows. Fix the muscle — and you fix the joint. It really is that logical.
-          </p>
+          <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5 mix-blend-overlay"></div>
+          <div className="relative z-10">
+            <TrendingDown className="w-16 h-16 mx-auto mb-6 text-primary-fixed" />
+            <h3 className="text-3xl md:text-4xl font-extrabold mb-6">
+              The Real Villain? It's Not Your Joints.
+            </h3>
+            <p className="text-lg md:text-xl text-slate-300 max-w-4xl mx-auto leading-relaxed">
+              After 35+ years of research and 100,000+ patients, Dr. Apurba Ganguly's team discovered something conventional medicine keeps missing: your joints don't fail on their own. It's the muscles surrounding them that degenerate first — a condition called <strong className="text-white">MD-OADs (Muscular Dystrophy during Osteoarthritic Disorders)</strong>. When the muscles lose strength, they stop protecting your joints. The joint takes on abnormal load. Cartilage breaks down. Pain follows. Fix the muscle — and you fix the joint. It really is that logical.
+            </p>
+          </div>
         </motion.div>
       </div>
     </section>

@@ -140,7 +140,7 @@ export default function KolkataOsteoarthritisClinic() {
       <ConditionPageLayout pageData={pageData} />
       <SEOPageOptimizer
         title="Knee Osteoarthritis Clinic Kolkata – Non-Surgical | Dr. Apurba Ganguly | OPTM"
-        description="OPTM Kolkata's osteoarthritis clinic in New Town & Salt Lake. AI biomarker diagnostics + natural phyto-molecular therapy. 89% avoid knee surgery. 20,000+ patients. Book ₹990 assessment."
+        description="OPTM Kolkata's osteoarthritis clinic in New Town & Salt Lake. AI biomarker diagnostics + natural phyto-molecular therapy. 89% avoid knee surgery. 100,000+ patients. Book ₹990 assessment."
         keywords="osteoarthritis clinic Kolkata, knee osteoarthritis treatment Kolkata, OA treatment Kolkata, arthritis clinic New Town Kolkata, non-surgical arthritis treatment Kolkata, joint pain treatment Salt Lake Kolkata"
         schemaData={{
           "@context": "https://schema.org",

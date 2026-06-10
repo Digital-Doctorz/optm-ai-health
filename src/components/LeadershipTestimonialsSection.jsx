@@ -102,14 +102,14 @@ export default function LeadershipTestimonialsSection() {
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ delay: 0.1, duration: 0.5 }}
               viewport={{ once: true }}
-              className="inline-flex items-center px-4 py-2 bg-gradient-to-r from-purple-100/80 to-green-100/80 backdrop-blur-sm rounded-full text-purple-800 text-sm font-bold mb-4"
+              className="inline-flex items-center px-4 py-2 bg-gradient-to-r from-emerald-100/80 to-green-100/80 backdrop-blur-sm rounded-full text-emerald-800 text-sm font-bold mb-4"
             >
               {t('leadership.trustedByLeadersBadge')}
             </motion.div>
             
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl 2xl:text-5xl font-bold text-gray-900 mb-3">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl 2xl:text-5xl font-bold text-foreground mb-3">
               {t('leadership.chosenByLeadersTitle').split('Most')[0]}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-700 via-green-700 to-emerald-600">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-green-600 to-teal-500">
                 Most {t('leadership.chosenByLeadersTitle').split('Most')[1]}
               </span>
             </h2>
@@ -176,14 +176,14 @@ export default function LeadershipTestimonialsSection() {
                   viewport={{ once: true }}
                   className="flex-shrink-0 w-64 sm:w-72 group optimized-animation"
                 >
-                  <div className="bg-white/90 backdrop-blur-sm rounded-xl p-4 sm:p-6 shadow-lg hover:shadow-xl transition-all duration-300 border border-purple-100/50 hover:border-purple-200/50 transform hover:-translate-y-1 h-full relative overflow-hidden">
+                  <div className="bg-card/90 backdrop-blur-sm rounded-xl p-4 sm:p-6 shadow-lg hover:shadow-xl transition-all duration-300 border border-emerald-100/50 hover:border-emerald-200/50 transform hover:-translate-y-1 h-full relative overflow-hidden">
                     {/* Quote Icon */}
-                    <div className="absolute top-2 right-2 text-purple-200/50">
+                    <div className="absolute top-2 right-2 text-emerald-200/50">
                       <Quote className="w-6 h-6" aria-hidden="true" />
                     </div>
                     
                     {/* Background Gradient */}
-                    <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-br from-purple-100/30 to-green-100/30 rounded-full transform translate-x-10 -translate-y-10"></div>
+                    <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-br from-emerald-100/30 to-green-100/30 rounded-full transform translate-x-10 -translate-y-10"></div>
                     
                     <div className="relative z-10">
                       {/* Star Rating */}
@@ -200,21 +200,21 @@ export default function LeadershipTestimonialsSection() {
 
                       {/* Author Info without Image */}
                       <div className="flex items-center">
-                        <div className="w-10 h-10 bg-gradient-to-r from-purple-500 to-green-500 rounded-full flex items-center justify-center text-white text-sm font-bold mr-3 group-hover:scale-110 transition-transform">
+                        <div className="w-10 h-10 bg-gradient-to-r from-emerald-500 to-green-500 rounded-full flex items-center justify-center text-white text-sm font-bold mr-3 group-hover:scale-110 transition-transform">
                           {testimonial.name.split(' ').map(n => n[0]).join('').slice(0, 2)}
                         </div>
                         <div>
-                          <div className="font-bold text-gray-900 text-sm group-hover:text-purple-700 transition-colors">
+                          <div className="font-bold text-foreground text-sm group-hover:text-emerald-700 transition-colors">
                             {testimonial.name}
                           </div>
-                          <div className="text-gray-600 text-xs">
+                          <div className="text-muted-foreground text-xs">
                             {testimonial.title}
                           </div>
                         </div>
                       </div>
 
                       {/* Trust Badge */}
-                      <div className="mt-3 px-2 py-1 bg-gradient-to-r from-purple-100/80 to-green-100/80 backdrop-blur-sm rounded-full text-purple-800 text-xs font-semibold text-center">
+                      <div className="mt-3 px-2 py-1 bg-gradient-to-r from-emerald-100/80 to-green-100/80 backdrop-blur-sm rounded-full text-emerald-800 text-xs font-semibold text-center">
                         ✅ Verified Industry Leader
                       </div>
                     </div>
@@ -232,7 +232,7 @@ export default function LeadershipTestimonialsSection() {
             viewport={{ once: true }}
             className="text-center"
           >
-            <div className="bg-gradient-to-r from-purple-700/90 via-green-700/90 to-emerald-700/90 backdrop-blur-sm rounded-2xl p-6 sm:p-8 text-white shadow-xl relative overflow-hidden">
+            <div className="bg-gradient-to-r from-emerald-700/90 via-green-700/90 to-teal-700/90 backdrop-blur-sm rounded-2xl p-6 sm:p-8 text-white shadow-xl relative overflow-hidden mx-4 sm:mx-0">
               {/* Background Elements */}
               <div className="absolute inset-0 opacity-10">
                 <div className="absolute top-0 left-0 w-32 h-32 bg-white rounded-full transform -translate-x-16 -translate-y-16"></div>
@@ -243,21 +243,21 @@ export default function LeadershipTestimonialsSection() {
                 <h3 className="text-xl sm:text-2xl font-bold mb-3">
                   {t('expertise.joinIndiaLeaders')}
                 </h3>
-                <p className="text-purple-100 mb-6 text-sm sm:text-base max-w-2xl mx-auto">
+                <p className="text-emerald-50 mb-6 text-sm sm:text-base max-w-2xl mx-auto">
                   Experience the same revolutionary pain management trusted by industry titans, political leaders, and global dignitaries.
                 </p>
                 
                 <div className="flex flex-col sm:flex-row gap-3 justify-center">
                   <button 
                     onClick={() => window.location.href = 'tel:+919555955595'}
-                    className="bg-white text-purple-700 px-6 py-3 rounded-full font-bold text-sm sm:text-base hover:bg-purple-50 transition-all duration-300 transform hover:scale-105 shadow-lg"
+                    className="bg-white text-emerald-700 px-6 py-3 rounded-full font-bold text-sm sm:text-base hover:bg-emerald-50 transition-all duration-300 transform hover:scale-105 shadow-lg"
                   >
                     {t('bookingButton.text')}
                   </button>
                 </div>
 
                 {/* Trust Indicators */}
-                <div className="flex flex-wrap justify-center items-center gap-6 mt-6 text-purple-100 text-xs">
+                <div className="flex flex-wrap justify-center items-center gap-6 mt-6 text-emerald-50 text-xs">
                   <span>✅ Trusted by 50+ Industry Leaders</span>
                   <span>✅ 35+ Years of Elite Healthcare</span>
                   <span>✅ 100% Confidential Treatment</span>
