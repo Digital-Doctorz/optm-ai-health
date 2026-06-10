@@ -82,7 +82,7 @@
 
 # Environment variables for Base44
 [build.environment]
-  NODE_VERSION = "18"
+  NODE_VERSION = "22"
   VITE_BASE44_APP_ID = "optm-healthcare"
   VITE_BASE44_APP_BASE_URL = "https://base44.app"
   PUPPETEER_CACHE_DIR = "node_modules/.cache/puppeteer"
