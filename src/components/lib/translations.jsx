@@ -60,6 +60,28 @@ export const translations = {
     painManagement: { en: "Pain Management", hi: "दर्द प्रबंधन", bn: "ব্যথা ব্যবস্থাপনা", pa: "ਦਰਦ ਪ੍ਰਬੰਧਨ" }
   },
 
+  expertise: {
+    achievement1Label: { en: "Research Papers", hi: "शोध पत्र", bn: "গবেষণাপত্র", pa: "ਖੋਜ ਪੱਤਰ" },
+    achievement1Description: { en: "Published in leading journals globally.", hi: "विश्व स्तर पर प्रमुख पत्रिकाओं में प्रकाशित।", bn: "বিশ্বব্যাপী শীর্ষস্থানীয় জার্নালে প্রকাশিত।", pa: "ਵਿਸ਼ਵ ਪੱਧਰ 'ਤੇ ਪ੍ਰਮੁੱਖ ਰਸਾਲਿਆਂ ਵਿੱਚ ਪ੍ਰਕਾਸ਼ਤ।" },
+    achievement2Label: { en: "Awards", hi: "पुरस्कार", bn: "পুরস্কার", pa: "ਪੁਰਸਕਾਰ" },
+    achievement2Description: { en: "Including the Rose of Paracelsus.", hi: "रोज़ ऑफ़ पेरासेलसस सहित।", bn: "রোজ অফ প্যারাসেলসাস সহ।", pa: "ਰੋਜ਼ ਆਫ਼ ਪੈਰਾਸੇਲਸਸ ਸਮੇਤ।" },
+    achievement3Label: { en: "Years Experience", hi: "वर्षों का अनुभव", bn: "বছরের অভিজ্ঞতা", pa: "ਸਾਲਾਂ ਦਾ ਤਜਰਬਾ" },
+    achievement3Description: { en: "Dedicated to pain management.", hi: "दर्द प्रबंधन के लिए समर्पित।", bn: "ব্যথা ব্যবস্থাপনার জন্য নিবেদিত।", pa: "ਦਰਦ ਪ੍ਰਬੰਧਨ ਨੂੰ ਸਮਰਪਿਤ।" },
+    achievement4Label: { en: "Patients Treated", hi: "इलाज किए गए मरीज", bn: "চিকিৎসা করা রোগী", pa: "ਇਲਾਜ ਕੀਤੇ ਗਏ ਮਰੀਜ਼" },
+    achievement4Description: { en: "Successfully managed without surgery.", hi: "बिना सर्जरी के सफलतापूर्वक प्रबंधित।", bn: "অস্ত্রোপচার ছাড়াই সফলভাবে পরিচালিত।", pa: "ਸਰਜਰੀ ਤੋਂ ਬਿਨਾਂ ਸਫਲਤਾਪੂਰਵਕ ਪ੍ਰਬੰਧਿਤ।" },
+    credential1: { en: "Founder & Chief Medical Officer, OPTM Healthcare", hi: "संस्थापक और मुख्य चिकित्सा अधिकारी, OPTM हेल्थकेयर", bn: "প্রতিষ্ঠাতা এবং চিফ মেডিকেল অফিসার, OPTM হেলথকেয়ার", pa: "ਸੰਸਥਾਪਕ ਅਤੇ ਮੁੱਖ ਮੈਡੀਕਲ ਅਫਸਰ, OPTM ਹੈਲਥਕੇਅਰ" },
+    credential2: { en: "Pioneer in Phytotherapy & AI Diagnostics", hi: "फाइटोथेरेपी और AI डायग्नोस्टिक्स में अग्रणी", bn: "ফাইটোথেরাপি এবং AI ডায়াগনস্টিকসের পথিকৃৎ", pa: "ਫਾਈਟੋਥੈਰੇਪੀ ਅਤੇ AI ਡਾਇਗਨੌਸਟਿਕਸ ਵਿੱਚ ਪਾਇਨੀਅਰ" },
+    credential3: { en: "Recipient of the 'Rose of Paracelsus' Award (Europe)", hi: "'रोज़ ऑफ़ पेरासेलसस' पुरस्कार (यूरोप) के प्राप्तकर्ता", bn: "'রোজ অফ প্যারাসেলসাস' পুরস্কার (ইউরোপ) প্রাপক", pa: "'ਰੋਜ਼ ਆਫ਼ ਪੈਰਾਸੇਲਸਸ' ਅਵਾਰਡ (ਯੂਰਪ) ਦੇ ਪ੍ਰਾਪਤਕਰਤਾ" },
+    credential4: { en: "Author of 120+ Peer-Reviewed Publications", hi: "120+ पीयर-रिव्यू प्रकाशनों के लेखक", bn: "120+ পিয়ার-রিভিউ প্রকাশনার লেখক", pa: "120+ ਪੀਅਰ-ਰਿਵਿਊ ਪ੍ਰਕਾਸ਼ਨਾਂ ਦੇ ਲੇਖਕ" },
+    pioneerBadge: { en: "🏆 Pioneer in AI-Driven Pain Management", hi: "🏆 AI-संचालित दर्द प्रबंधन में अग्रणी", bn: "🏆 AI-চালিত ব্যথা ব্যবস্থাপনায় অগ্রগামী", pa: "🏆 AI-ਸੰਚਾਲਿਤ ਦਰਦ ਪ੍ਰਬੰਧਨ ਵਿੱਚ ਮੋਢੀ" },
+    meetDrGanguly: { en: "Meet Dr. Apurba Ganguly", hi: "डॉ अपूर्ब गांगुली से मिलें", bn: "ডঃ অপূর্ব গাঙ্গুলীর সাথে দেখা করুন", pa: "ਡਾ. ਅਪੂਰਬਾ ਗਾਂਗੁਲੀ ਨੂੰ ਮਿਲੋ" },
+    visionaryTitle: { en: "The visionary behind India's first AI-powered, drug-free pain management system", hi: "भारत की पहली AI-संचालित, दवा-मुक्त दर्द प्रबंधन प्रणाली के पीछे के दूरदर्शी", bn: "ভারতের প্রথম AI-চালিত, ওষুধমুক্ত ব্যথা ব্যবস্থাপনা সিস্টেমের পেছনের রূপকার", pa: "ਭਾਰਤ ਦੇ ਪਹਿਲੇ AI-ਸੰਚਾਲਿਤ, ਡਰੱਗ-ਮੁਕਤ ਦਰਦ ਪ੍ਰਬੰਧਨ ਸਿਸਟਮ ਦੇ ਪਿੱਛੇ ਦੂਰਦਰਸ਼ੀ" },
+    yearsExcellence: { en: "35+ Years of Medical Excellence", hi: "35+ वर्षों की चिकित्सा उत्कृष्टता", bn: "35+ বছরের চিকিৎসা শ্রেষ্ঠত্ব", pa: "35+ ਸਾਲਾਂ ਦੀ ਮੈਡੀਕਲ ਉੱਤਮਤਾ" },
+    pioneeringTreatment: { en: "Pioneering the future of non-surgical pain treatment through phytotherapy and artificial intelligence.", hi: "फाइटोथेरेपी और कृत्रिम बुद्धिमत्ता के माध्यम से गैर-सर्जिकल दर्द उपचार के भविष्य का नेतृत्व करना।", bn: "ফাইটোথেরাপি এবং কৃত্রিম বুদ্ধিমত্তার মাধ্যমে অ-সার্জিক্যাল ব্যথা চিকিত্সার ভবিষ্যতের পথপ্রদর্শক।", pa: "ਫਾਈਟੋਥੈਰੇਪੀ ਅਤੇ ਨਕਲੀ ਬੁੱਧੀ ਦੁਆਰਾ ਗੈਰ-ਸਰਜੀਕਲ ਦਰਦ ਦੇ ਇਲਾਜ ਦੇ ਭਵਿੱਖ ਦੀ ਅਗਵਾਈ ਕਰਨਾ।" },
+    leadingExpertTitle: { en: "India's Leading Pain Management Expert", hi: "भारत के प्रमुख दर्द प्रबंधन विशेषज्ञ", bn: "ভারতের শীর্ষস্থানীয় ব্যথা ব্যবস্থাপনা বিশেষজ্ঞ", pa: "ਭਾਰਤ ਦੇ ਪ੍ਰਮੁੱਖ ਦਰਦ ਪ੍ਰਬੰਧਨ ਮਾਹਰ" },
+    journeyInnovationTitle: { en: "A Journey of Innovation", hi: "नवाचार की एक यात्रा", bn: "উদ্ভাবনের এক যাত্রা", pa: "ਨਵੀਨਤਾ ਦੀ ਇੱਕ ਯਾਤਰਾ" }
+  },
+
   // ========== NAVIGATION ==========
   nav: {
     home: { en: "Home", hi: "होम", bn: "হোম", pa: "ਹੋਮ" },
