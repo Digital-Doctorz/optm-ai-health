@@ -144,7 +144,8 @@ async function prerender() {
         try {
           if (browser) await browser.close().catch(() => {});
         } catch (e) {}
-        return await puppeteer.launch(launchOptions);
+        browser = await puppeteer.launch(launchOptions);
+        return browser;
       })();
     }
     return browserPromise;
