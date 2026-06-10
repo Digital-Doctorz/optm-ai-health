@@ -28,6 +28,38 @@ export const translations = {
     languageOptions: { en: "Language options", hi: "भाषा विकल्प", bn: "ভাষা বিকল্প", pa: "ਭਾਸ਼ਾ ਵਿਕਲਪ" }
   },
 
+  expertise: {
+    achievement1Label: { en: "Published Research", hi: "प्रकाशित शोध", bn: "প্রকাশিত গবেষণা", pa: "ਪ੍ਰਕਾਸ਼ਿਤ ਖੋਜ" },
+    achievement1Description: { en: "Medical papers in international journals.", hi: "अंतरराष्ट्रीय पत्रिकाओं में चिकित्सा पत्र।", bn: "আন্তর্জাতিক জার্নালে চিকিৎসা গবেষণাপত্র।", pa: "ਅੰਤਰਰਾਸ਼ਟਰੀ ਰਸਾਲਿਆਂ ਵਿੱਚ ਮੈਡੀਕਲ ਪੇਪਰ।" },
+    achievement2Label: { en: "Global Patents", hi: "वैश्विक पेटेंट", bn: "গ্লোবাল পেটেন্ট", pa: "ਗਲੋਬਲ ਪੇਟੈਂਟ" },
+    achievement2Description: { en: "Innovative treatments protected globally.", hi: "अभिनव उपचार विश्व स्तर पर सुरक्षित।", bn: "উদ্ভাবনী চিকিৎসা বিশ্বব্যাপী সুরক্ষিত।", pa: "ਨਵੀਨਤਾਕਾਰੀ ਇਲਾਜ ਵਿਸ਼ਵ ਪੱਧਰ 'ਤੇ ਸੁਰੱਖਿਅਤ।" },
+    achievement3Label: { en: "Years Experience", hi: "वर्षों का अनुभव", bn: "বছরের অভিজ্ঞতা", pa: "ਸਾਲਾਂ ਦਾ ਤਜਰਬਾ" },
+    achievement3Description: { en: "Pioneering pain management and research.", hi: "दर्द प्रबंधन और अनुसंधान में अग्रणी।", bn: "ব্যথা ব্যবস্থাপনা এবং গবেষণায় অগ্রণী।", pa: "ਦਰਦ ਪ੍ਰਬੰਧਨ ਅਤੇ ਖੋਜ ਵਿੱਚ ਮੋਹਰੀ।" },
+    achievement4Label: { en: "Patients Treated", hi: "रोगियों का इलाज", bn: "চিকিৎসিত রোগী", pa: "ਮਰੀਜ਼ਾਂ ਦਾ ਇਲਾਜ" },
+    achievement4Description: { en: "Successful recoveries without surgery.", hi: "सर्जरी के बिना सफल रिकवरी।", bn: "অস্ত্রোপচার ছাড়া সফল সুস্থতা।", pa: "ਸਰਜਰੀ ਤੋਂ ਬਿਨਾਂ ਸਫਲ ਰਿਕਵਰੀ।" },
+    credential1: { en: "Inventor of Phytotherapy Protocols", hi: "फाइटोथेरेपी प्रोटोकॉल के आविष्कारक", bn: "ফাইটোথেরাপি প্রোটোকল আবিষ্কারক", pa: "ਫਾਈਟੋਥੈਰੇਪੀ ਪ੍ਰੋਟੋਕੋਲ ਦੇ ਖੋਜੀ" },
+    credential2: { en: "Pioneer in AI Diagnostics for Pain", hi: "दर्द के लिए एआई डायग्नोस्टिक्स में अग्रणी", bn: "ব্যথার জন্য এআই ডায়াগনস্টিকসের অগ্রগামী", pa: "ਦਰਦ ਲਈ ਏਆਈ ਡਾਇਗਨੌਸਟਿਕਸ ਵਿੱਚ ਮੋਹਰੀ" },
+    credential3: { en: "Former Head of Orthopedic Research", hi: "पूर्व आर्थोपेडिक अनुसंधान प्रमुख", bn: "সাবেক অর্থোপেডিক গবেষণা প্রধান", pa: "ਸਾਬਕਾ ਆਰਥੋਪੈਡਿਕ ਖੋਜ ਮੁਖੀ" },
+    credential4: { en: "Awarded 'Healthcare Excellence'", hi: "'हेल्थकेयर एक्सीलेंस' से सम्मानित", bn: "'হেলথকেয়ার এক্সিলেন্স' পুরস্কারপ্রাপ্ত", pa: "'ਹੈਲਥਕੇਅਰ ਐਕਸੀਲੈਂਸ' ਨਾਲ ਸਨਮਾਨਿਤ" },
+    pioneerBadge: { en: "Medical Pioneer", hi: "चिकित्सा अग्रणी", bn: "চিকিৎসা অগ্রগামী", pa: "ਮੈਡੀਕਲ ਮੋਹਰੀ" },
+    meetDrGanguly: { en: "Meet Dr. Apurba Ganguly", hi: "डॉ. अपूर्वा गांगुली से मिलें", bn: "ডাঃ অপূর্ব গাঙ্গুলীর সাথে দেখা করুন", pa: "ਡਾ. ਅਪੂਰਬਾ ਗਾਂਗੁਲੀ ਨੂੰ ਮਿਲੋ" },
+    visionaryTitle: { en: "The Visionary Behind OPTM Healthcare", hi: "ओपीटीएम हेल्थकेयर के पीछे के दूरदर्शी", bn: "ওপিটিএম হেলথকেয়ারের পেছনের দূরদর্শী", pa: "ਓਪੀਟੀਐਮ ਹੈਲਥਕੇਅਰ ਦੇ ਪਿੱਛੇ ਦੀ ਦੂਰਦਰਸ਼ੀ" },
+    yearsExcellence: { en: "35+ Years of Excellence", hi: "35+ वर्षों की उत्कृष्टता", bn: "৩৫+ বছরের শ্রেষ্ঠত্ব", pa: "35+ ਸਾਲਾਂ ਦੀ ਉੱਤਮਤਾ" },
+    pioneeringTreatment: { en: "Pioneering Non-Surgical Treatment", hi: "गैर-सर्जिकल उपचार में अग्रणी", bn: "অ-সার্জিক্যাল চিকিৎসায় অগ্রণী", pa: "ਗੈਰ-সার্জੀਕਲ ਇਲਾਜ ਵਿੱਚ ਮੋਹਰੀ" },
+    leadingExpertTitle: { en: "India's Leading Pain Expert", hi: "भारत के प्रमुख दर्द विशेषज्ञ", bn: "ভারতের প্রধান ব্যথা বিশেষজ্ঞ", pa: "ਭਾਰਤ ਦੇ ਪ੍ਰਮੁੱਖ ਦਰਦ ਮਾਹਰ" },
+    journeyInnovationTitle: { en: "Journey of Innovation", hi: "नवाचार की यात्रा", bn: "উদ্ভাবনের যাত্রা", pa: "ਨਵੀਨਤਾ ਦੀ ਯਾਤਰਾ" },
+    experienceRevolutionary: { en: "Experience Revolutionary Healing", hi: "क्रांतिकारी उपचार का अनुभव करें", bn: "বিপ্লবী নিরাময়ের অভিজ্ঞতা নিন", pa: "ਕ੍ਰਾਂਤੀਕਾਰੀ ਇਲਾਜ ਦਾ ਅਨੁਭਵ ਕਰੋ" },
+    revolutionaryDesc: { en: "Join thousands who have chosen natural recovery.", hi: "उन हजारों लोगों में शामिल हों जिन्होंने प्राकृतिक उपचार चुना है।", bn: "হাজার হাজার মানুষের সাথে যোগ দিন যারা প্রাকৃতিক সুস্থতা বেছে নিয়েছেন।", pa: "ਉਨ੍ਹਾਂ ਹਜ਼ਾਰਾਂ ਲੋਕਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਵੋ ਜਿਨ੍ਹਾਂ ਨੇ ਕੁਦਰਤੀ ਰਿਕਵਰੀ ਦੀ ਚੋਣ ਕੀਤੀ ਹੈ।" }
+  },
+
+  blog: {
+    stickyCtaReady: { en: "Ready to Start Healing?", hi: "क्या आप उपचार शुरू करने के लिए तैयार हैं?", bn: "আপনি কি নিরাময় শুরু করতে প্রস্তুত?", pa: "ਕੀ ਤੁਸੀਂ ਇਲਾਜ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਤਿਆਰ ਹੋ?" }
+  },
+
+  pageContent: {
+    painManagement: { en: "Pain Management", hi: "दर्द प्रबंधन", bn: "ব্যথা ব্যবস্থাপনা", pa: "ਦਰਦ ਪ੍ਰਬੰਧਨ" }
+  },
+
   // ========== NAVIGATION ==========
   nav: {
     home: { en: "Home", hi: "होम", bn: "হোম", pa: "ਹੋਮ" },
@@ -91,8 +123,49 @@ export const translations = {
     earlyIntervention: { en: "Early intervention is critical for avoiding permanent structural damage.", hi: "स्थायी संरचनात्मक क्षति से बचने के लिए प्रारंभिक हस्तक्षेप महत्वपूर्ण है।", bn: "স্থায়ী কাঠামোগত ক্ষতি এড়ানোর জন্য প্রাথমিক হস্তক্ষেপ অত্যন্ত গুরুত্বপূর্ণ।", pa: "ਸਥਾਈ ਸੰਰਚਨਾਤਮਕ ਨੁਕਸਾਨ ਤੋਂ ਬਚਣ ਲਈ ਜਲਦੀ ਦਖਲ ਦੇਣਾ ਬਹੁਤ ਜ਼ਰੂਰੀ ਹੈ।" },
   },
 
+  patientStories: {
+    quoteSharma: { en: "I can walk pain-free now.", hi: "अब मैं दर्द-मुक्त चल सकता हूँ।", bn: "আমি এখন ব্যথামুক্ত হাঁটতে পারি।", pa: "ਮੈਂ ਹੁਣ ਦਰਦ-ਮੁਕਤ ਤੁਰ ਸਕਦਾ ਹਾਂ।" },
+    quoteBanerjee: { en: "Saved me from surgery.", hi: "मुझे सर्जरी से बचाया।", bn: "আমাকে অস্ত্রোপচার থেকে বাঁচিয়েছে।", pa: "ਮੈਨੂੰ ਸਰਜਰੀ ਤੋਂ ਬਚਾਇਆ।" },
+    quoteKumar: { en: "Amazing recovery journey.", hi: "अद्भुत रिकवरी यात्रा।", bn: "আশ্চর্যজনক পুনরুদ্ধারের যাত্রা।", pa: "ਅਦਭੁਤ ਰਿਕਵਰੀ ਯਾਤਰਾ।" },
+    quotePatel: { en: "Back to my normal life.", hi: "मेरे सामान्य जीवन में वापस।", bn: "আমার স্বাভাবিক জীবনে ফিরে এসেছি।", pa: "ਆਪਣੀ ਆਮ ਜ਼ਿੰਦਗੀ ਵਿੱਚ ਵਾਪਸ।" },
+    quoteChabbra: { en: "Highly recommended treatment.", hi: "अत्यधिक अनुशंसित उपचार।", bn: "অত্যন্ত প্রস্তাবিত চিকিৎসা।", pa: "ਬਹੁਤ ਹੀ ਸਿਫਾਰਸ਼ ਕੀਤਾ ਇਲਾਜ।" },
+    quoteSingh: { en: "The results are unbelievable.", hi: "परिणाम अविश्वसनीय हैं।", bn: "ফলাফল অবিশ্বাস্য।", pa: "ਨਤੀਜੇ ਅਵਿਸ਼ਵਾਸ਼ਯੋਗ ਹਨ।" }
+  },
+
+  frozenShoulder: {
+    overviewTitle: { en: "Understanding Frozen Shoulder", hi: "फ्रोजन शोल्डर को समझना", bn: "ফ্রোজেন শোল্ডার বোঝা", pa: "ਫਰੋਜ਼ਨ ਸ਼ੋਲਡਰ ਨੂੰ ਸਮਝਣਾ" },
+    overviewDesc: { en: "A condition characterized by stiffness and pain in your shoulder joint.", hi: "आपके कंधे के जोड़ में कठोरता और दर्द की विशेषता वाली स्थिति।", bn: "আপনার কাঁধের জয়েন্টে শক্ত হওয়া এবং ব্যথার দ্বারা চিহ্নিত একটি অবস্থা।", pa: "ਤੁਹਾਡੇ ਮੋਢੇ ਦੇ ਜੋੜ ਵਿੱਚ ਕਠੋਰਤਾ ਅਤੇ ਦਰਦ ਦੁਆਰਾ ਦਰਸਾਈ ਗਈ ਸਥਿਤੀ।" },
+    diagnosisTitle: { en: "How We Diagnose", hi: "हम कैसे निदान करते हैं", bn: "আমরা কীভাবে নির্ণয় করি", pa: "ਅਸੀਂ ਕਿਵੇਂ ਨਿਦਾਨ ਕਰਦੇ ਹਾਂ" },
+    physicalExamTitle: { en: "Physical Examination", hi: "शारीरिक परीक्षण", bn: "শারীরিক পরীক্ষা", pa: "ਸਰੀਰਕ ਮੁਆਇਨਾ" },
+    physicalExamDesc: { en: "Assessing range of motion and pain levels.", hi: "गति और दर्द के स्तर की सीमा का आकलन करना।", bn: "গতির পরিসীমা এবং ব্যথার মাত্রা মূল্যায়ন করা।", pa: "ਗਤੀ ਦੀ ਰੇਂਜ ਅਤੇ ਦਰਦ ਦੇ ਪੱਧਰਾਂ ਦਾ ਮੁਲਾਂਕਣ ਕਰਨਾ।" },
+    imagingTestsTitle: { en: "Imaging Tests", hi: "इमेजिंग टेस्ट", bn: "ইমেজিং পরীক্ষা", pa: "ਇਮੇਜਿੰਗ ਟੈਸਟ" },
+    imagingTestsDesc: { en: "X-rays or MRI to rule out other problems.", hi: "अन्य समस्याओं को दूर करने के लिए एक्स-रे या एमआरआई।", bn: "অন্যান্য সমস্যাগুলি বাতিল করতে এক্স-রে বা এমআরআই।", pa: "ਹੋਰ ਸਮੱਸਿਆਵਾਂ ਨੂੰ ਰੱਦ ਕਰਨ ਲਈ ਐਕਸ-रे ਜਾਂ ਐਮਆਰਆਈ।" },
+    imagingLimitations: { en: "Standard imaging may not show the full extent of fibrosis.", hi: "मानक इमेजिंग फाइब्रोसिस की पूरी सीमा नहीं दिखा सकता है।", bn: "স্ট্যান্ডার্ড ইমেজিং ফাইব্রোসিসের সম্পূর্ণ মাত্রা নাও দেখাতে পারে।", pa: "ਮਿਆਰੀ ਇਮੇਜਿੰਗ ਫਾਈਬਰੋਸਿਸ ਦੀ ਪੂਰੀ ਹੱਦ ਨਹੀਂ ਦਿਖਾ ਸਕਦੀ।" },
+    optmDiagnosisTitle: { en: "OPTM Advanced Diagnosis", hi: "OPTM उन्नत निदान", bn: "OPTM উন্নত রোগ নির্ণয়", pa: "OPTM ਉੱਨਤ ਨਿਦਾਨ" },
+    optmDiagnosisDesc: { en: "AI-driven analysis to pinpoint the exact cause of pain.", hi: "दर्द के सटीक कारण का पता लगाने के लिए एआई-संचालित विश्लेषण।", bn: "ব্যথার সঠিক কারণ চিহ্নিত করতে এআই-চালিত বিশ্লেষণ।", pa: "ਦਰਦ ਦੇ ਸਹੀ ਕਾਰਨ ਦਾ ਪਤਾ ਲਗਾਉਣ ਲਈ ਏਆਈ-ਸੰਚਾਲਿਤ ਵਿਸ਼ਲੇਸ਼ਣ।" },
+    conventionalTreatmentTitle: { en: "Conventional Treatments", hi: "पारंपरिक उपचार", bn: "প্রচলিত চিকিৎসা", pa: "ਰਵਾਇਤੀ ਇਲਾਜ" },
+    medicationsTitle: { en: "Medications", hi: "दवाएं", bn: "ওষুধ", pa: "ਦਵਾਈਆਂ" },
+    medicationsDesc: { en: "Pain relievers and anti-inflammatory drugs.", hi: "दर्द निवारक और विरोधी भड़काऊ दवाएं।", bn: "ব্যথানাশক এবং প্রদাহবিরোধী ওষুধ।", pa: "ਦਰਦ ਨਿਵਾਰਕ ਅਤੇ ਸਾੜ ਵਿਰੋਧੀ ਦਵਾਈਆਂ।" },
+    physicalTherapyTitle: { en: "Physical Therapy", hi: "भौतिक चिकित्सा", bn: "শারীরিক থেরাপি", pa: "ਫਿਜ਼ੀਕਲ ਥੈਰੇਪੀ" },
+    physicalTherapyDesc: { en: "Exercises to improve range of motion.", hi: "गति की सीमा में सुधार करने के लिए व्यायाम।", bn: "গতির পরিসীমা উন্নত করার জন্য ব্যায়াম।", pa: "ਗਤੀ ਦੀ ਰੇਂਜ ਨੂੰ ਬਿਹਤਰ ਬਣਾਉਣ ਲਈ ਕਸਰਤਾਂ।" },
+    surgicalProceduresTitle: { en: "Surgical Procedures", hi: "सर्जिकल प्रक्रियाएं", bn: "অস্ত্রোপচার পদ্ধতি", pa: "ਸਰਜੀਕਲ ਪ੍ਰਕਿਰਿਆਵਾਂ" },
+    surgicalProceduresDesc: { en: "Used as a last resort for severe cases.", hi: "गंभीर मामलों के लिए अंतिम उपाय के रूप में उपयोग किया जाता है।", bn: "গুরুতর ক্ষেত্রে শেষ অবলম্বন হিসেবে ব্যবহৃত হয়।", pa: "ਗੰਭੀਰ ਮਾਮਲਿਆਂ ਲਈ ਆਖਰੀ ਉਪਾਅ ਵਜੋਂ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।" },
+    steroidInjections: { en: "Steroid Injections", hi: "स्टेरॉयड इंजेक्शन", bn: "স্টেরয়েড ইনজেকশন", pa: "ਸਟੀਰੌਇਡ ਟੀਕੇ" },
+    hydrodilatation: { en: "Joint Distension", hi: "संयुक्त डिस्टेंशन", bn: "জয়েন্ট ডিস্টেনশন", pa: "ਜੋਇੰਟ ਡਿਸਟੈਂਸ਼ਨ" },
+    shoulderManipulation: { en: "Shoulder Manipulation", hi: "कंधे का हेरफेर", bn: "কাঁধের ম্যানিপুলেশন", pa: "ਮੋਢੇ ਦੀ ਹੇਰਾਫੇਰੀ" },
+    arthroscopy: { en: "Arthroscopy", hi: "आर्थोस्कोपी", bn: "আর্থ্রোস্কোপি", pa: "ਆਰਥਰੋਸਕੋਪੀ" },
+    conventionalLimitations: { en: "May provide only temporary relief or involve invasive risks.", hi: "केवल अस्थायी राहत प्रदान कर सकता है या आक्रामक जोखिम शामिल हो सकते हैं।", bn: "শুধুমাত্র অস্থায়ী ত্রাণ প্রদান করতে পারে বা আক্রমণাত্মক ঝুঁকি জড়িত থাকতে পারে।", pa: "ਸਿਰਫ਼ ਅਸਥਾਈ ਰਾਹਤ ਪ੍ਰਦਾਨ ਕਰ ਸਕਦਾ ਹੈ বা ਹਮਲਾਵਰ ਜੋਖਮ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹਨ।" },
+    comparisonTitle: { en: "Comparing Treatments", hi: "उपचारों की तुलना", bn: "চিকিৎসার তুলনা", pa: "ਇਲਾਜਾਂ ਦੀ ਤੁਲਨਾ" },
+    conventionalTitle: { en: "Conventional Approach", hi: "पारंपरिक दृष्टिकोण", bn: "প্রচলিত পদ্ধতি", pa: "ਰਵਾਇਤੀ ਪਹੁੰਚ" },
+    optmTitle: { en: "The OPTM Approach", hi: "OPTM दृष्टिकोण", bn: "OPTM পদ্ধতি", pa: "OPTM ਪਹੁੰਚ" },
+    exercisesTitle: { en: "Beneficial Exercises", hi: "लाभदायक व्यायाम", bn: "উপকারী ব্যায়াম", pa: "ਲਾਭਦਾਇਕ ਕਸਰਤਾਂ" },
+    exercisesIntro: { en: "Simple movements to help regain shoulder mobility.", hi: "कंधे की गतिशीलता वापस पाने में मदद करने के लिए सरल आंदोलन।", bn: "কাঁধের গতিশীলতা ফিরে পেতে সাহায্য করার জন্য সহজ নড়াচড়া।", pa: "ਮੋਢੇ ਦੀ ਗਤੀਸ਼ੀਲਤਾ ਵਾਪਸ ਪਾਉਣ ਵਿੱਚ ਮਦਦ ਲਈ ਸਧਾਰਨ ਹਰਕਤਾਂ।" },
+    satisfaction: { en: "Patient Satisfaction", hi: "रोगी संतुष्टि", bn: "রোগীর সন্তুষ্টি", pa: "ਮਰੀਜ਼ ਦੀ ਸੰਤੁਸ਼ਟੀ" }
+  },
+
   // ========== SERVICES SECTION ==========
   services: {
+    subheading: { en: "Our core medical services.", hi: "हमारी मुख्य चिकित्सा सेवाएं।", bn: "আমাদের মূল চিকিৎসা পরিষেবা।", pa: "ਸਾਡੀਆਂ ਮੁੱਖ ਡਾਕਟਰੀ ਸੇਵਾਵਾਂ।" },
     badge: { en: "Our Services", hi: "हमारी सेवाएं", bn: "আমাদের সেবাসমূহ", pa: "ਸਾਡੀਆਂ ਸੇਵਾਵਾਂ" },
     title: { en: "Comprehensive Pain Solutions", hi: "व्यापक दर्द समाधान", bn: "ব্যাপক ব্যথা সমাধান", pa: "ਵਿਆਪਕ ਦਰਦ ਹੱਲ" },
     subtitle: { en: "Cutting-edge treatments blending ancient wisdom with modern AI to target the root cause of pain.", hi: "प्राचीन ज्ञान को आधुनिक AI के साथ मिलाकर दर्द के मूल कारण को लक्षित करने वाले अत्याधुनिक उपचार।", bn: "ব্যথার মূল কারণ লক্ষ্য করতে প্রাচীন জ্ঞানকে আধুনিক AI-এর সাথে মিলিয়ে অত্যাধুনিক চিকিৎসা।", pa: "ਦਰਦ ਦੇ ਮੂਲ ਕਾਰਨ ਨੂੰ ਨਿਸ਼ਾਨਾ ਬਣਾਉਣ ਲਈ ਪੁਰਾਤਨ ਬੁੱਧੀ ਨੂੰ ਆਧੁਨਿਕ AI ਨਾਲ ਮਿਲਾਉਣ ਵਾਲੇ ਅਤਿ-ਆਧੁਨਿਕ ਇਲਾਜ।" },
