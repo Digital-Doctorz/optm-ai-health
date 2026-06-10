@@ -13,11 +13,11 @@ const seoKeywords = [
   { keyword: "varicose vein relief South Extension", page: "varicose-vein-relief-delhi", icon: Heart },
   { keyword: "urinary incontinence clinic Delhi", page: "urinary-incontinence-clinic-delhi", icon: Shield },
   { keyword: "frozen shoulder therapy South Delhi", page: "frozen-shoulder-therapy-delhi", icon: Stethoscope },
-  { keyword: "fibrosis treatment Delhi", page: "fibrosis-treatment-delhi", icon: Target },
+  { keyword: "fibrosis treatment Delhi", page: "fibrosis-massage-delhi", icon: Target },
   { keyword: "migraine specialist Delhi", page: "migraine-specialist-delhi", icon: Heart },
   { keyword: "chronic back pain treatment Delhi", page: "chronic-back-pain-treatment-delhi", icon: Shield },
-  { keyword: "clinic for ankle heel spur Delhi", page: "clinic-for-ankle-heel-spur-delhi", icon: Stethoscope },
-  { keyword: "rheumatoid arthritis relief Delhi", page: "rheumatoid-arthritis-relief-delhi", icon: Target }
+  { keyword: "clinic for ankle heel spur", page: "clinic-for-ankle-heel-spur-kolkata", icon: Stethoscope },
+  { keyword: "rheumatoid arthritis relief", page: "rheumatoid-arthritis-relief-kolkata", icon: Target }
 ];
 
 const half = Math.ceil(seoKeywords.length / 2);

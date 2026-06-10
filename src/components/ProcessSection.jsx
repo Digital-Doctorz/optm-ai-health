@@ -15,38 +15,38 @@ const StepCard = ({ step, index }) => {
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, delay: index * 0.1 }}
       viewport={{ once: true, amount: 0.3 }}
-      className="bg-white/80 backdrop-blur-sm rounded-xl sm:rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 hover:border-green-200 flex flex-col p-4 sm:p-6 h-full"
+      className="bg-card rounded-xl sm:rounded-[24px] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_10px_30px_rgba(76,29,149,0.08)] transition-all duration-300 border border-border hover:border-primary/30 flex flex-col p-4 sm:p-8 h-full group"
     >
       <div className="flex-grow">
-        <div className="flex items-center space-x-3 sm:space-x-4 mb-3 sm:mb-4">
-          <div className={`w-10 h-10 sm:w-12 sm:h-12 rounded-lg bg-gradient-to-br ${color} flex items-center justify-center shadow-md`}>
-            <Icon className="w-5 h-5 sm:w-6 sm:h-6 text-white" />
+        <div className="flex items-center space-x-3 sm:space-x-4 mb-4 sm:mb-6">
+          <div className={`w-12 h-12 sm:w-14 sm:h-14 rounded-[16px] bg-gradient-to-br ${color} flex items-center justify-center shadow-md group-hover:scale-110 transition-transform duration-300`}>
+            <Icon className="w-6 h-6 text-white" />
           </div>
           <div>
-            <div className="text-2xl sm:text-3xl font-bold text-gray-300">{number}</div>
+            <div className="text-3xl sm:text-4xl font-extrabold text-border/80 group-hover:text-primary/20 transition-colors">{number}</div>
           </div>
         </div>
         
-        <h3 className="text-base sm:text-lg font-bold text-gray-900 mb-1">{title}</h3>
-        <p className="text-xs sm:text-sm font-semibold text-green-600 mb-2 sm:mb-3">{subtitle}</p>
+        <h3 className="text-lg sm:text-xl font-bold text-foreground mb-1">{title}</h3>
+        <p className="text-xs sm:text-sm font-semibold text-primary mb-3 sm:mb-4 uppercase tracking-wider">{subtitle}</p>
 
-        <h4 className="text-base sm:text-lg lg:text-xl font-bold text-gray-800 mb-2 sm:mb-3">{headline}</h4>
-        <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-3 sm:mb-4">{description}</p>
+        <h4 className="text-base sm:text-lg lg:text-xl font-bold text-foreground/90 mb-2 sm:mb-3 leading-snug">{headline}</h4>
+        <p className="text-sm text-muted-foreground leading-relaxed mb-4 sm:mb-5">{description}</p>
         
-        <ul className="space-y-1.5 sm:space-y-2 text-xs sm:text-sm text-gray-700">
+        <ul className="space-y-2 text-sm text-muted-foreground">
           {keyPoints.map((point, i) => (
             <li key={i} className="flex items-start">
-              <CheckCircle className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-              <span className="leading-snug">{point}</span>
+              <CheckCircle className="w-4 h-4 text-primary mr-3 mt-0.5 flex-shrink-0" />
+              <span className="leading-relaxed">{point}</span>
             </li>
           ))}
         </ul>
       </div>
 
-      <div className="mt-4 sm:mt-6 pt-3 sm:pt-4 border-t border-gray-200/80 space-y-1.5 sm:space-y-2">
+      <div className="mt-6 pt-4 border-t border-border/50 space-y-2">
         {metrics.map((metric, i) => (
-          <div key={i} className={`flex items-center text-xs font-medium px-2 sm:px-3 py-1 sm:py-1.5 rounded-full ${metric.bgColor}`}>
-            <metric.icon className={`w-3.5 h-3.5 sm:w-4 sm:h-4 mr-1.5 sm:mr-2 ${metric.textColor} flex-shrink-0`} />
+          <div key={i} className={`flex items-center text-xs font-medium px-3 py-1.5 rounded-full ${metric.bgColor}`}>
+            <metric.icon className={`w-4 h-4 mr-2 ${metric.textColor} flex-shrink-0`} />
             <span className={`${metric.textColor}`}>{metric.label}:</span>
             <span className={`ml-1 font-bold ${metric.textColor} truncate`}>{metric.value}</span>
           </div>
@@ -64,7 +64,7 @@ export default function ProcessSection() {
     {
       number: "01",
       icon: Search,
-      color: "from-green-500 to-emerald-500",
+      color: "from-primary to-indigo-500",
       title: "Assess (AI Diagnosis)",
       subtitle: "Deep Muscle & Joint Analysis",
       headline: "Gain Deep Insights into Your Health",
@@ -76,13 +76,13 @@ export default function ProcessSection() {
         "Metabolic dysfunction identification"
       ],
       metrics: [
-        { icon: Clock, label: "Duration", value: "45 minutes", bgColor: "bg-gray-100", textColor: "text-gray-700" }
+        { icon: Clock, label: "Duration", value: "45 minutes", bgColor: "bg-muted", textColor: "text-muted-foreground" }
       ]
     },
     {
       number: "02",
       icon: FileText,
-      color: "from-blue-500 to-sky-500",
+      color: "from-secondary to-blue-500",
       title: "Plan (Precision Action)",
       subtitle: "Personalized Treatment Blueprint",
       headline: "Your Dedicated Program Doctor Creates Your Strategy",
@@ -94,35 +94,35 @@ export default function ProcessSection() {
         "Prevention strategies"
       ],
       metrics: [
-        { icon: Clock, label: "Duration", value: "60 Minutes", bgColor: "bg-gray-100", textColor: "text-gray-700" },
-        { icon: Users, label: "Customization", value: "100% Personalized", bgColor: "bg-blue-100", textColor: "text-blue-700" }
+        { icon: Clock, label: "Duration", value: "60 Minutes", bgColor: "bg-muted", textColor: "text-muted-foreground" },
+        { icon: Users, label: "Customization", value: "100% Personalized", bgColor: "bg-primary/10", textColor: "text-primary" }
       ]
     },
     {
       number: "03",
       icon: Zap,
-      color: "from-purple-500 to-violet-500",
-      title: "Treat (Phyto Medicine Application)",
+      color: "from-purple-600 to-primary-fixed",
+      title: "Treat (Phyto Medicine)",
       subtitle: "Targeted Natural Therapy",
       headline: "Topical Treatment for Deep Cellular Repair",
-      description: "Targeted Phyto Medicine is applied topically using specialized techniques (manual, wooden roller, pulse-therapy) in specific postural positions to nourish damaged nerves and muscles in the legs and lumbar regions.",
+      description: "Targeted Phyto Medicine is applied topically using specialized techniques (manual, wooden roller, pulse-therapy) in specific postural positions to nourish damaged nerves and muscles.",
       keyPoints: [
-        "Natural plant-based compounds applied topically",
+        "Natural plant-based compounds",
         "Specialized application techniques",
-        "Specific postural positioning (supine, prone, contralateral)",
+        "Specific postural positioning",
         "Zero side effects - no oral medication"
       ],
       metrics: [
-        { icon: Clock, label: "Duration", value: "45-90 Days", bgColor: "bg-gray-100", textColor: "text-gray-700" },
-        { icon: Percent, label: "Efficacy", value: "96% Effective", bgColor: "bg-purple-100", textColor: "text-purple-700" }
+        { icon: Clock, label: "Duration", value: "45-90 Days", bgColor: "bg-muted", textColor: "text-muted-foreground" },
+        { icon: Percent, label: "Efficacy", value: "96% Effective", bgColor: "bg-secondary/10", textColor: "text-secondary" }
       ]
     },
     {
       number: "04",
       icon: Target,
-      color: "from-red-500 to-orange-500",
+      color: "from-pink-500 to-rose-500",
       title: "Optimize (Movement RX)",
-      subtitle: "Long-term Wellness & Prevention",
+      subtitle: "Long-term Wellness",
       headline: "Personalized Mobility & Strength Solutions",
       description: "Follow personalized mobility and strength solutions to prevent injuries and ensure long-term physical wellness. Regular monitoring ensures sustained pain relief.",
       keyPoints: [
@@ -132,17 +132,17 @@ export default function ProcessSection() {
         "Lifestyle optimization guidance"
       ],
       metrics: [
-        { icon: Clock, label: "Duration", value: "Ongoing", bgColor: "bg-gray-100", textColor: "text-gray-700" },
-        { icon: Award, label: "Result", value: "Long-term Relief", bgColor: "bg-red-100", textColor: "text-red-700" }
+        { icon: Clock, label: "Duration", value: "Ongoing", bgColor: "bg-muted", textColor: "text-muted-foreground" },
+        { icon: Award, label: "Result", value: "Long-term Relief", bgColor: "bg-pink-100", textColor: "text-pink-700" }
       ]
     }
   ];
 
   return (
-    <section id="process" className="py-16 sm:py-20 bg-gradient-to-br from-gray-50 to-green-50/50 relative overflow-hidden">
-      <div className="absolute inset-0 z-0">
-        <div className="absolute -top-20 -left-20 w-72 h-72 bg-green-200/20 rounded-full mix-blend-multiply filter blur-3xl animate-pulse"></div>
-        <div className="absolute -bottom-20 -right-20 w-72 h-72 bg-emerald-200/20 rounded-full mix-blend-multiply filter blur-3xl animate-pulse animation-delay-2000"></div>
+    <section id="process" className="pt-20 pb-24 bg-background relative overflow-hidden border-t border-border/50">
+      <div className="absolute inset-0 z-0 pointer-events-none">
+        <div className="absolute -top-20 -left-20 w-96 h-96 bg-primary/5 rounded-full mix-blend-multiply filter blur-3xl animate-pulse"></div>
+        <div className="absolute -bottom-20 -right-20 w-96 h-96 bg-secondary/5 rounded-full mix-blend-multiply filter blur-3xl animate-pulse animation-delay-2000"></div>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -151,25 +151,25 @@ export default function ProcessSection() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
-          className="text-center mb-8 sm:mb-12 lg:mb-16"
+          className="text-center mb-16"
         >
-          <div className="inline-flex items-center px-3 sm:px-4 py-2 bg-green-100 rounded-full text-green-800 text-xs sm:text-sm font-bold mb-3 sm:mb-4 shadow-sm">
-            <Award className="w-4 h-4 sm:w-5 sm:h-5 mr-2" />
+          <div className="inline-flex items-center px-6 py-2 bg-primary/10 rounded-full text-primary text-sm font-bold tracking-widest uppercase mb-6 shadow-sm border border-primary/20">
+            <Award className="w-4 h-4 mr-2" />
             The OPTM Method
           </div>
 
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-gray-900 mb-3 sm:mb-4 leading-tight px-4">
+          <h2 className="text-4xl md:text-5xl font-extrabold text-foreground mb-6 leading-tight px-4">
             How It Works:{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
               Our 4-Step Data-Driven Process
             </span>
           </h2>
-          <p className="text-sm sm:text-base lg:text-lg xl:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed px-4">
+          <p className="text-lg md:text-xl text-muted-foreground max-w-4xl mx-auto leading-relaxed px-4">
             Customized to restore movement and vitality, our scientifically-validated protocol addresses the root cause of chronic pain for lasting relief.
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4 sm:gap-6 lg:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8">
           {steps.map((step, index) => (
             <StepCard key={index} step={step} index={index} />
           ))}
@@ -180,14 +180,14 @@ export default function ProcessSection() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4, duration: 0.6 }}
             viewport={{ once: true }}
-            className="flex justify-center mt-8 sm:mt-12 px-4"
+            className="flex justify-center mt-16 px-4"
           >
             <Link
               to={createPageUrl("OurProcess")}
-              className="w-full sm:w-auto bg-gradient-to-r from-green-700 to-emerald-700 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-bold text-sm sm:text-base lg:text-lg hover:from-green-800 hover:to-emerald-800 transition-all duration-300 transform hover:scale-105 shadow-xl flex items-center justify-center group"
+              className="inline-flex items-center bg-primary text-primary-foreground px-10 py-4 rounded-[16px] font-bold text-lg hover:bg-primary/90 transition-all shadow-[0_10px_30px_rgba(76,29,149,0.2)] transform hover:-translate-y-1 group"
             >
-              <span className="truncate">Learn More About Our Process</span>
-              <ArrowRight className="ml-2 w-4 h-4 sm:w-5 sm:h-5 group-hover:translate-x-1 transition-transform duration-200 flex-shrink-0" />
+              <span>Learn More About Our Process</span>
+              <ArrowRight className="ml-3 w-5 h-5 group-hover:translate-x-1 transition-transform duration-200 flex-shrink-0" />
             </Link>
         </motion.div>
 

@@ -21,7 +21,7 @@ export default function StickyMobileCTA() {
         Call Now
       </a>
       <a 
-        href="/appointment-booking" 
+        href="tel:+919555955595" 
         className="flex-1 py-3 text-center bg-blue-600 text-white font-semibold flex items-center justify-center gap-2"
         onClick={() => {
           if (window.gtag) {

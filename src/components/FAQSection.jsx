@@ -35,16 +35,16 @@ export default function FAQSection() {
   ];
 
   return (
-    <section className="py-16 bg-gray-50">
-      <div className="container mx-auto px-4 max-w-4xl">
+    <section className="py-16 sm:py-20 bg-background relative">
+      <div className="container mx-auto px-4 max-w-4xl relative z-10">
         <div className="text-center mb-12">
-          <div className="inline-flex items-center justify-center p-3 bg-green-100 rounded-full mb-4">
-            <HelpCircle className="w-6 h-6 text-green-600" />
+          <div className="inline-flex items-center justify-center p-3 bg-primary/10 rounded-full mb-4">
+            <HelpCircle className="w-6 h-6 text-primary" />
           </div>
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4 tracking-tight">
             Questions You Actually Want Answered
           </h2>
-          <p className="text-lg text-gray-600">
+          <p className="text-lg text-muted-foreground">
             We get it — you've been through a lot. You deserve straight answers, not corporate-speak. So here they are.
           </p>
         </div>
@@ -53,20 +53,20 @@ export default function FAQSection() {
           {faqs.map((faq, index) => (
             <div 
               key={index}
-              className="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden"
+              className="bg-card rounded-2xl shadow-sm border border-border/50 hover:border-primary/20 transition-colors overflow-hidden"
             >
               <button
                 onClick={() => setActiveIndex(activeIndex === index ? null : index)}
-                className="w-full px-6 py-4 flex items-center justify-between text-left hover:bg-gray-50 transition-colors"
+                className="w-full px-6 py-5 flex items-center justify-between text-left hover:bg-muted/50 transition-colors"
                 aria-expanded={activeIndex === index}
               >
-                <span className="text-lg font-semibold text-gray-900 pr-8">
+                <span className="text-base sm:text-lg font-semibold text-card-foreground pr-8">
                   {faq.question}
                 </span>
                 {activeIndex === index ? (
-                  <Minus className="w-5 h-5 text-green-600 flex-shrink-0" />
+                  <Minus className="w-5 h-5 text-primary flex-shrink-0" />
                 ) : (
-                  <Plus className="w-5 h-5 text-gray-400 flex-shrink-0" />
+                  <Plus className="w-5 h-5 text-muted-foreground flex-shrink-0" />
                 )}
               </button>
               
@@ -78,8 +78,8 @@ export default function FAQSection() {
                     exit={{ height: 0, opacity: 0 }}
                     transition={{ duration: 0.3 }}
                   >
-                    <div className="px-6 pb-6 pt-0 text-gray-600 leading-relaxed border-t border-gray-100 mt-2">
-                      <div className="pt-4" dangerouslySetInnerHTML={{ __html: faq.answer }} />
+                    <div className="px-6 pb-6 pt-0 text-muted-foreground leading-relaxed border-t border-border/50 mt-2">
+                      <div className="pt-4 text-sm sm:text-base prose prose-sm sm:prose-base dark:prose-invert" dangerouslySetInnerHTML={{ __html: faq.answer }} />
                     </div>
                   </motion.div>
                 )}

@@ -82,29 +82,29 @@ export default function WhyChooseUsSection() {
   };
 
   return (
-    <section className="py-16 sm:py-20 bg-gradient-to-br from-gray-50 via-white to-green-50 relative overflow-hidden">
+    <section className="py-24 bg-background relative overflow-hidden">
       <div className="absolute inset-0">
-        <div className="absolute top-0 left-0 w-64 sm:w-96 h-64 sm:h-96 bg-green-200/20 rounded-full mix-blend-multiply filter blur-3xl animate-pulse gpu-accelerated"></div>
-        <div className="absolute bottom-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-emerald-200/20 rounded-full mix-blend-multiply filter blur-3xl animate-pulse gpu-accelerated" style={{ animationDelay: '2s' }}></div>
+        <div className="absolute top-0 left-0 w-64 sm:w-96 h-64 sm:h-96 bg-primary/5 rounded-full mix-blend-multiply filter blur-3xl animate-pulse gpu-accelerated"></div>
+        <div className="absolute bottom-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-secondary/5 rounded-full mix-blend-multiply filter blur-3xl animate-pulse gpu-accelerated" style={{ animationDelay: '2s' }}></div>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-        <div className="text-center mb-12 sm:mb-16 scroll-fade-in">
-          <div className="inline-flex items-center px-4 sm:px-6 py-2 sm:py-3 bg-gradient-to-r from-green-100 to-emerald-100 rounded-full text-green-800 text-xs sm:text-sm font-bold mb-4 sm:mb-6 shadow-lg">
+        <div className="text-center mb-16 scroll-fade-in">
+          <div className="inline-flex items-center px-6 py-2 bg-primary/10 rounded-full text-primary text-sm font-bold tracking-widest uppercase mb-6 shadow-sm border border-primary/20">
             Real Talk: What Makes Us Different
           </div>
 
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight px-2">
+          <h2 className="text-4xl md:text-5xl font-extrabold text-foreground mb-6 leading-tight px-2">
             We Don't Treat Pain.{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
               We Eliminate Its Root Cause.
             </span>
           </h2>
-          <p className="text-base sm:text-lg lg:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed px-2">
+          <p className="text-lg md:text-xl text-muted-foreground max-w-4xl mx-auto leading-relaxed px-2">
             Think of your pain like a fire alarm going off. Most treatments throw water on the alarm — they silence the noise. We find where the fire actually started. That's why our results last. Available at our clinics in{' '}
-            <Link to="/pain-management-delhi" className="text-green-700 hover:underline font-semibold">Delhi - South Extension</Link>,{' '}
-            <Link to="/pain-management-kolkata" className="text-green-700 hover:underline font-semibold">Kolkata - Gariahat</Link>, and{' '}
-            <Link to="/pain-management-panchkula" className="text-green-700 hover:underline font-semibold">Panchkula - Sector 11</Link>.
+            <Link to="/pain-management-delhi" className="text-primary hover:underline font-semibold transition-colors">Delhi</Link>,{' '}
+            <Link to="/pain-management-kolkata" className="text-primary hover:underline font-semibold transition-colors">Kolkata</Link>, and{' '}
+            <Link to="/pain-management-panchkula" className="text-primary hover:underline font-semibold transition-colors">Panchkula</Link>.
           </p>
         </div>
 
@@ -128,48 +128,50 @@ export default function WhyChooseUsSection() {
             {[...problemSolutions, ...problemSolutions].map((item, index) => (
               <div
                 key={index}
-                className="flex-shrink-0 w-80 sm:w-96 bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 hover:border-green-200 gpu-accelerated scroll-card-fade"
+                className="flex-shrink-0 w-80 sm:w-[400px] bg-card rounded-[24px] p-8 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_10px_30px_rgba(76,29,149,0.08)] transition-all duration-300 border border-border hover:border-primary/30 gpu-accelerated scroll-card-fade"
               >
-                <div className="mb-4">
-                  <div className="flex items-center space-x-3 mb-3">
-                    <XCircle className="w-5 h-5 text-red-500 flex-shrink-0" />
-                    <h4 className="font-bold text-gray-600 text-sm">The Problem</h4>
+                <div className="mb-6">
+                  <div className="flex items-center space-x-3 mb-4">
+                    <XCircle className="w-5 h-5 text-destructive flex-shrink-0" />
+                    <h4 className="font-bold text-muted-foreground text-sm uppercase tracking-widest">The Problem</h4>
                   </div>
-                  <p className="text-gray-600 text-sm leading-relaxed">{item.problem}</p>
+                  <p className="text-foreground leading-relaxed">{item.problem}</p>
                 </div>
 
-                <div className="border-t-2 border-dashed border-gray-200 my-4"></div>
+                <div className="border-t border-border/60 my-6"></div>
 
                 <div>
-                  <div className="flex items-center space-x-3 mb-3">
-                    <item.icon className="w-5 h-5 text-green-600 flex-shrink-0" />
-                    <h4 className="font-bold text-green-700 text-sm">The OPTM Solution</h4>
+                  <div className="flex items-center space-x-3 mb-4">
+                    <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+                      <item.icon className="w-5 h-5 text-primary flex-shrink-0" />
+                    </div>
+                    <h4 className="font-bold text-primary text-sm uppercase tracking-widest">The OPTM Solution</h4>
                   </div>
-                  <p className="text-green-800 text-sm font-semibold leading-relaxed">{item.solution}</p>
+                  <p className="text-foreground font-medium leading-relaxed">{item.solution}</p>
                 </div>
               </div>
             ))}
           </div>
 
-          <div className="flex justify-center mt-6">
-            <div className="text-sm text-gray-500 bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full shadow-sm">
+          <div className="flex justify-center mt-8">
+            <div className="text-sm font-medium tracking-wide text-muted-foreground bg-card/80 backdrop-blur-md px-6 py-3 rounded-full shadow-sm border border-border">
               ← Scroll to explore solutions →
             </div>
           </div>
         </div>
 
         {/* CTA Section */}
-        <div className="mt-12 text-center scroll-fade-in-delayed">
+        <div className="mt-16 text-center scroll-fade-in-delayed">
           <button
             onClick={() => window.location.href = 'tel:+919555955595'}
-            className="inline-flex items-center bg-gradient-to-r from-green-600 to-emerald-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-700 hover:to-emerald-700 transition-all shadow-xl transform hover:scale-105"
+            className="inline-flex items-center bg-primary text-primary-foreground px-10 py-5 rounded-[16px] font-bold text-lg hover:bg-primary/90 transition-all shadow-[0_10px_30px_rgba(76,29,149,0.2)] transform hover:-translate-y-1"
           >
             Book Your ₹990 Assessment — Stop Guessing, Start Healing
-            <ArrowRight className="ml-2 w-5 h-5" />
+            <ArrowRight className="ml-3 w-5 h-5" />
           </button>
           
-          <p className="mt-4 text-sm text-gray-600">
-            <CheckCircle className="w-4 h-4 inline text-green-600 mr-1" />
+          <p className="mt-6 text-sm text-muted-foreground font-medium">
+            <CheckCircle className="w-4 h-4 inline text-primary mr-2" />
             Includes AI Biomarker Test + Expert Consultation + Personalised Report — All for ₹990
           </p>
         </div>

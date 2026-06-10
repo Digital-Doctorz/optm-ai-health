@@ -50,13 +50,13 @@ export default function ChronicPainTreatmentPage() {
     <div className="bg-gray-50 min-h-screen">
       <SEOPageOptimizer
         title="Chronic Pain Treatment India – Non-Surgical, Drug-Free | OPTM Healthcare"
-        description="India's most trusted chronic pain treatment. AI biomarker diagnostics + phyto-molecular therapy for lasting relief. 89% reduce surgery need. 20,000+ patients. 3 clinics. Book ₹990 assessment."
+        description="India's most trusted chronic pain treatment. AI biomarker diagnostics + phyto-molecular therapy for lasting relief. 89% reduce surgery need. 100,000+ patients. 3 clinics. Book ₹990 assessment."
         keywords="chronic pain treatment India, chronic pain specialist, pain management clinic India, chronic pain relief without surgery, fibromyalgia treatment, neuropathy treatment, chronic pain clinic Delhi Kolkata Panchkula"
         schemaData={{
           "@context": "https://schema.org",
           "@type": "MedicalWebPage",
           "name": "Chronic Pain Treatment India – OPTM Healthcare",
-          "description": "India's leading chronic pain treatment with AI biomarker diagnostics and phyto-molecular therapy. 20,000+ patients treated across Delhi, Kolkata, and Panchkula.",
+          "description": "India's leading chronic pain treatment with AI biomarker diagnostics and phyto-molecular therapy. 100,000+ patients treated across Delhi, Kolkata, and Panchkula.",
           "about": { "@type": "MedicalCondition", "name": "Chronic Pain", "icd10Code": "G89.4" },
           "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" }
         }}
@@ -90,7 +90,7 @@ export default function ChronicPainTreatmentPage() {
               Chronic pain is defined as pain that persists for 12 weeks or longer, often continuing long after the initial injury or condition has healed. Unlike acute pain which serves as a warning signal, chronic pain becomes a disease in itself — rewiring the nervous system and affecting every aspect of life. It affects approximately 20% of Indians, making it one of the most prevalent yet undertreated health conditions in the country.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              At OPTM Healthcare, we've treated over 20,000 chronic pain patients across our three clinics. Our approach is built on a fundamental insight: chronic pain cannot be effectively treated by masking symptoms. Painkillers, steroid injections, and nerve blocks provide temporary relief at best while often causing significant side effects including GI bleeding, liver damage, hormone disruption, and addiction.
+              At OPTM Healthcare, we've treated over 100,000 chronic pain patients across our three clinics. Our approach is built on a fundamental insight: chronic pain cannot be effectively treated by masking symptoms. Painkillers, steroid injections, and nerve blocks provide temporary relief at best while often causing significant side effects including GI bleeding, liver damage, hormone disruption, and addiction.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed">
               Instead, we use advanced AI biomarker diagnostics to identify the molecular root cause of your pain — whether it's chronic inflammation, nerve dysfunction, tissue degeneration, or metabolic imbalance. Once identified, we target these root causes with pharmaceutical-grade natural compounds and personalised rehabilitation, achieving lasting relief without drugs or surgery.
@@ -326,7 +326,7 @@ export default function ChronicPainTreatmentPage() {
 
       <ServiceSchema
         name="Chronic Pain Treatment"
-        description="India's leading chronic pain treatment using AI biomarker diagnostics and phyto-molecular therapy for lasting relief. 89% reduce surgery need. 20,000+ patients treated."
+        description="India's leading chronic pain treatment using AI biomarker diagnostics and phyto-molecular therapy for lasting relief. 89% reduce surgery need. 100,000+ patients treated."
         url="/chronic-pain-treatment"
         serviceType="MedicalTherapy"
         conditions={["Chronic Pain", "Fibromyalgia", "Neuropathy", "Complex Regional Pain Syndrome"]}

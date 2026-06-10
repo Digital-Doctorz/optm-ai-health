@@ -296,11 +296,11 @@ export default function RegenerativeMedicinePage() {
             <span className="text-gray-700 group-hover:text-green-700 font-medium">Chronic Pain Treatment</span>
             <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-green-600 transition" />
           </Link>
-          <Link to="/avoid-knee-surgery" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-green-300 hover:shadow-md transition group">
-            <span className="text-gray-700 group-hover:text-green-700 font-medium">Avoid Knee Surgery</span>
+          <Link to="/avoid-knee-surgery-protocol" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-green-300 hover:shadow-md transition group">
+            <span className="text-gray-700 group-hover:text-green-700 font-medium">Avoid Knee Surgery Protocol</span>
             <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-green-600 transition" />
           </Link>
-          <Link to="/cartilage-generation" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-green-300 hover:shadow-md transition group">
+          <Link to="/cartilage-regeneration-knee" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-green-300 hover:shadow-md transition group">
             <span className="text-gray-700 group-hover:text-green-700 font-medium">Cartilage Regeneration</span>
             <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-green-600 transition" />
           </Link>
