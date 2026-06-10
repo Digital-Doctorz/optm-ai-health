@@ -1,11 +1,13 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { CheckCircle, XCircle, Target, Shield, Zap, Brain, Activity } from "lucide-react";
+import { CheckCircle, XCircle, Target, Shield, Zap, Brain, Activity, ChevronDown } from "lucide-react";
 import { Link } from "react-router-dom";
 import AppointmentModal from '../components/AppointmentModal';
+import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 
 export default function TreatmentsPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
+  const [openFaq, setOpenFaq] = useState(null);
 
   const conditions = [
     {
@@ -184,6 +186,14 @@ export default function TreatmentsPage() {
     }
   ];
 
+  const faqData = [
+    { q: "How do I know which treatment is right for my condition?", a: "Start with our AI biomarker assessment (₹990). This comprehensive blood analysis identifies the exact root cause of your pain with 97% accuracy. Based on the results, our clinicians will recommend the most effective treatment protocol for your specific condition." },
+    { q: "How long does it take to see results?", a: "Most patients experience significant improvement within 2-4 weeks of starting treatment. Complete recovery typically takes 8-16 weeks depending on the condition's severity and duration. We monitor progress with regular biomarker assessments." },
+    { q: "Are all treatments available at all clinics?", a: "Yes. Our full range of treatments is available at all three OPTM Healthcare clinics: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). All clinics follow the same evidence-based protocols." },
+    { q: "What if I've already tried physiotherapy or other treatments?", a: "Many of our patients have tried multiple treatments before coming to us. Our approach is fundamentally different because we start with AI biomarker diagnostics to identify the root cause — something no other treatment approach does. This allows us to treat conditions that haven't responded to conventional care." },
+    { q: "Is there a money-back guarantee?", a: "We are confident in our approach because it's based on 35 years of clinical research and 50,000+ successfully treated patients. While we don't offer a money-back guarantee (as medical outcomes vary by individual), we provide an honest prognosis at your first visit — if we don't believe we can help, we'll tell you upfront." },
+  ];
+
   return (
     <div className="min-h-screen bg-gray-50">
       {/* SEO Schema Markup */}
@@ -232,10 +242,7 @@ export default function TreatmentsPage() {
             </motion.div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl 2xl:text-7xl font-bold leading-tight mb-6">
-              Advanced Treatment for{" "}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-green-400 to-emerald-400">
-                30+ Pain Conditions
-              </span>
+              Non-Surgical Pain Treatments We Offer
             </h1>
             
             <p className="text-xl sm:text-2xl text-blue-200 max-w-4xl mx-auto leading-relaxed mb-8">
@@ -495,6 +502,83 @@ export default function TreatmentsPage() {
           </motion.div>
         </div>
       </section>
+      {/* FAQ Section */}
+      <section className="py-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-10">Frequently Asked Questions</h2>
+          <div className="space-y-4">
+            {faqData.map((faq, i) => (
+              <div key={i} className="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
+                <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-100 transition-colors flex justify-between items-center">
+                  {faq.q}
+                  <ChevronDown className={`w-5 h-5 text-green-600 flex-shrink-0 transition-transform ${openFaq === i ? 'rotate-180' : ''}`} />
+                </button>
+                <div className={`overflow-hidden transition-all duration-300 ease-in-out ${openFaq === i ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'}`}>
+                  <div className="px-6 pb-5">
+                    <p className="text-gray-600 leading-relaxed">{faq.a}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Cost Overview */}
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-6">Treatment Costs & Packages</h2>
+            <p className="text-lg text-gray-600 text-center mb-8">Affordable, transparent pricing with no hidden costs</p>
+            <div className="grid md:grid-cols-2 gap-6">
+              <div className="bg-white rounded-xl p-6 shadow-md border border-gray-200">
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹990</h3>
+                <ul className="space-y-2 text-gray-700">
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> AI biomarker blood analysis</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Comprehensive physical exam</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Personalised treatment protocol</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> No obligation — honest prognosis</li>
+                </ul>
+              </div>
+              <div className="bg-green-50 rounded-xl p-6 shadow-md border border-green-200">
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Treatment Program</h3>
+                <ul className="space-y-2 text-gray-700">
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Custom-priced by condition</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> All therapies & compounds included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Biomarker monitoring throughout</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> EMI options available</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Medical Disclaimer */}
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <MedicalSafetyDisclaimer
+          condition="musculoskeletal disorders"
+          emergencySymptoms={[
+            "Sudden, severe pain with trauma or injury",
+            "Loss of bowel or bladder control",
+            "Progressive weakness or numbness in limbs",
+            "Signs of infection (fever, redness, swelling)"
+          ]}
+          surgeryIndications={[
+            "Structural damage requiring surgical intervention",
+            "Progressive neurological deficit despite care",
+            "Spinal cord compression with motor deficits",
+            "Failed conservative treatment with progression"
+          ]}
+          contraindications={[
+            "Active pregnancy — requires medical clearance",
+            "Blood thinning medications — full disclosure required",
+            "Active infection or recent surgery (within 6 weeks)",
+            "Severe uncontrolled systemic disease"
+          ]}
+        />
+      </div>
+
       <AppointmentModal 
         isOpen={isBookingModalOpen} 
         onClose={() => setIsBookingModalOpen(false)} 

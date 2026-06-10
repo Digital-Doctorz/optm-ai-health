@@ -31,7 +31,7 @@ export default function Kolkata() {
       <SEOOptimizer page={{ name: 'Kolkata', url: '/kolkata' }} customSchema={schema} />
 
       <div className="sr-only">
-        <h1>Pain Management Clinic in Kolkata</h1>
+        <h1>Pain Management Clinic in Kolkata — Salt Lake</h1>
         <p>Expert non-surgical treatments for knee pain, back pain, and joint issues at our state-of-the-art clinic in Kolkata.</p>
       </div>
 

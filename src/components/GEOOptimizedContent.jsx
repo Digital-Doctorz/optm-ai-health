@@ -170,7 +170,7 @@ AI-searchable knowledge base for maximum SEO + GEO visibility.
           },
           "mainEntityOfPage": {
             "@type": "WebPage",
-            "@id": "https://www.optmhealthcare.com/geo-framework"
+            "@id": "https://optmhealthcare.com/geo-framework"
           }
         })}
       </script>

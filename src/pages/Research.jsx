@@ -177,8 +177,7 @@ export default function ResearchPage() {
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-              Revolutionary Research{' '}
-              <span className="text-green-300">Transforming Pain Care</span>
+              Research and Scientific Evidence
             </h1>
             <p className="text-xl text-green-100 max-w-4xl mx-auto leading-relaxed">
               Pioneering AI-driven diagnostics and natural pain management backed by rigorous clinical research, international recognition, and over 100,000 patient success stories.

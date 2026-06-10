@@ -320,8 +320,8 @@ export default function MetaTagsManager() {
           "@type": "SpeakableSpecification",
           "cssSelector": ["h1", "h2", ".speakable", "[data-speakable]", ".hero-headline"]
         },
-        "isPartOf": { "@id": "https://www.optmhealthcare.com/#website" },
-        "about": { "@id": "https://www.optmhealthcare.com/#organization" },
+        "isPartOf": { "@id": "https://optmhealthcare.com/#website" },
+        "about": { "@id": "https://optmhealthcare.com/#organization" },
         "inLanguage": "en-IN"
       };
       const speakableScript = document.createElement('script');

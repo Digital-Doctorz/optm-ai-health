@@ -61,7 +61,7 @@ export default function BlogPostLeadCapture({ articleTitle, slug }) {
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <input type="hidden" name="_subject" value={`New Lead: ${articleTitle}`} />
-          <input type="hidden" name="_next" value={`https://www.optmhealthcare.com/thank-you-download`} />
+          <input type="hidden" name="_next" value={`https://optmhealthcare.com/thank-you-download`} />
           <input type="hidden" name="_template" value="table" />
           <input type="hidden" name="article" value={articleTitle} />
           <input type="hidden" name="slug" value={slug} />

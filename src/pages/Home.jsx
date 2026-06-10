@@ -31,13 +31,13 @@ export default function Home() {
   const homepageSchema = {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
-    "@id": "https://www.optmhealthcare.com/#webpage",
-    "url": "https://www.optmhealthcare.com",
+    "@id": "https://optmhealthcare.com/#webpage",
+    "url": "https://optmhealthcare.com",
     "name": "Non-Surgical Knee Pain & Joint Treatment | Avoid Knee Replacement | OPTM Healthcare India",
-    "isPartOf": { "@id": "https://www.optmhealthcare.com/#website" },
-    "about": { "@id": "https://www.optmhealthcare.com/#organization" },
+    "isPartOf": { "@id": "https://optmhealthcare.com/#website" },
+    "about": { "@id": "https://optmhealthcare.com/#organization" },
     "description": "India's leading non-surgical knee pain treatment. Reverse knee osteoarthritis, avoid knee replacement surgery, heal cartilage damage naturally. AI biomarker diagnostics + phytotherapy. Delhi, Kolkata, and Panchkula.",
-    "breadcrumb": { "@id": "https://www.optmhealthcare.com/#breadcrumb" },
+    "breadcrumb": { "@id": "https://optmhealthcare.com/#breadcrumb" },
     "inLanguage": "en-IN",
     "keywords": "non surgical knee treatment, avoid knee replacement, knee pain relief without surgery, knee osteoarthritis treatment, cartilage regeneration, knee pain specialist Delhi, non-surgical knee treatment India, knee replacement alternative",
     "specialty": [

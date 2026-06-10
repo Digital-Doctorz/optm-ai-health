@@ -24,7 +24,7 @@ export default function BreadcrumbSchema({
       {
         position: 1,
         name: "Home",
-        item: "https://www.optmhealthcare.com/"
+        item: "https://optmhealthcare.com/"
       }
     ];
 
@@ -33,21 +33,21 @@ export default function BreadcrumbSchema({
         autoBreadcrumbs.push({
           position: index + 2,
           name: crumb.name,
-          item: `https://www.optmhealthcare.com${crumb.url}`
+          item: `https://optmhealthcare.com${crumb.url}`
         });
       });
     } else if (currentPage) {
       autoBreadcrumbs.push({
         position: 2,
         name: currentPage.name,
-        item: `https://www.optmhealthcare.com${currentPage.url}`
+        item: `https://optmhealthcare.com${currentPage.url}`
       });
     }
 
     const breadcrumbSchema = {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
-      "@id": `https://www.optmhealthcare.com${location.pathname}#breadcrumb`,
+      "@id": `https://optmhealthcare.com${location.pathname}#breadcrumb`,
       "itemListElement": autoBreadcrumbs.map(crumb => ({
         "@type": "ListItem",
         "position": crumb.position,

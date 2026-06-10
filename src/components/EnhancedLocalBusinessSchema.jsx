@@ -13,13 +13,14 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
     const locations = [
       {
         "@context": "https://schema.org",
-        "@type": "MedicalClinic",
+        "@type": "MedicalBusiness",
         "name": "OPTM Healthcare - Delhi Pain Management Clinic",
-        "@id": "https://www.optmhealthcare.com/locations/delhi#clinic",
-        "url": "https://www.optmhealthcare.com/pain-management-delhi",
+        "@id": "https://optmhealthcare.com/locations/delhi#clinic",
+        "url": "https://optmhealthcare.com/pain-management-delhi",
+        "description": "Delhi's leading AI-powered pain management clinic at South Extension. Non-surgical treatment for knee pain, slipped disc, sciatica & chronic pain.",
         "image": [
           "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
-          "https://www.optmhealthcare.com/images/delhi-clinic-exterior.jpg"
+          "https://optmhealthcare.com/images/delhi-clinic-exterior.jpg"
         ],
         "telephone": "+91-11-4059-5555",
         "email": "delhi@optmhealthcare.com",
@@ -35,8 +36,8 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": "28.5682",
-          "longitude": "77.2273"
+          "latitude": "28.5711",
+          "longitude": "77.2195"
         },
         "openingHoursSpecification": [
           {
@@ -52,7 +53,7 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
             "name": "Dr. Apurba Ganguly",
             "medicalSpecialty": "Pain Management",
             "hasCredential": "PhD Biochemistry",
-            "availableAt": "https://www.optmhealthcare.com/pain-management-delhi"
+            "availableAt": "https://optmhealthcare.com/pain-management-delhi"
           },
           {
             "@type": "Physician",
@@ -104,18 +105,23 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
         "aggregateRating": {
           "@type": "AggregateRating",
           "ratingValue": "4.9",
-          "reviewCount": "1247",
+          "reviewCount": "2000",
           "bestRating": "5"
+        },
+        "parentOrganization": {
+          "@type": "MedicalOrganization",
+          "@id": "https://optmhealthcare.com/#organization"
         },
         "paymentAccepted": ["Cash", "Credit Card", "Debit Card", "UPI", "Net Banking"],
         "currenciesAccepted": "INR"
       },
       {
         "@context": "https://schema.org",
-        "@type": "MedicalClinic",
+        "@type": "MedicalBusiness",
         "name": "OPTM Healthcare - Kolkata Pain Management Clinic",
-        "@id": "https://www.optmhealthcare.com/locations/kolkata#clinic",
-        "url": "https://www.optmhealthcare.com/pain-management-kolkata",
+        "description": "Kolkata's premier AI-driven pain clinic at Gariahat. Expert non-surgical treatment for knee pain, back pain, frozen shoulder, and arthritis.",
+        "@id": "https://optmhealthcare.com/locations/kolkata#clinic",
+        "url": "https://optmhealthcare.com/pain-management-kolkata",
         "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
         "telephone": "+91-33-4008-5555",
         "email": "kolkata@optmhealthcare.com",
@@ -131,8 +137,8 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": "22.5204",
-          "longitude": "88.3648"
+          "latitude": "22.5726",
+          "longitude": "88.3639"
         },
         "openingHoursSpecification": [
           {
@@ -147,7 +153,7 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
             "@type": "Physician",
             "name": "Dr. Apurba Ganguly",
             "medicalSpecialty": "Pain Management",
-            "availableAt": "https://www.optmhealthcare.com/pain-management-kolkata"
+            "availableAt": "https://optmhealthcare.com/pain-management-kolkata"
           }
         ],
         "areaServed": [
@@ -158,17 +164,23 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
         "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Gariahat+Kolkata",
         "aggregateRating": {
           "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "892"
+          "ratingValue": "4.9",
+          "reviewCount": "2000",
+          "bestRating": "5"
+        },
+        "parentOrganization": {
+          "@type": "MedicalOrganization",
+          "@id": "https://optmhealthcare.com/#organization"
         },
         "availableLanguage": ["Bengali", "Hindi", "English"]
       },
       {
         "@context": "https://schema.org",
-        "@type": "MedicalClinic",
+        "@type": "MedicalBusiness",
         "name": "OPTM Healthcare - Panchkula Pain Management Clinic",
-        "@id": "https://www.optmhealthcare.com/locations/panchkula#clinic",
-        "url": "https://www.optmhealthcare.com/pain-management-panchkula",
+        "description": "Panchkula's advanced AI pain clinic in Sector 11. Non-surgical treatment for chronic pain, knee arthritis, back pain, and sports injuries.",
+        "@id": "https://optmhealthcare.com/locations/panchkula#clinic",
+        "url": "https://optmhealthcare.com/pain-management-panchkula",
         "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
         "telephone": "+91-99886-23407",
         "email": "panchkula@optmhealthcare.com",
@@ -185,7 +197,7 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
         "geo": {
           "@type": "GeoCoordinates",
           "latitude": "30.6942",
-          "longitude": "76.8534"
+          "longitude": "76.8606"
         },
         "openingHoursSpecification": [
           {
@@ -199,20 +211,83 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
           {
             "@type": "Physician",
             "name": "Dr. Apurba Ganguly",
-            "availableAt": "https://www.optmhealthcare.com/pain-management-panchkula"
+            "availableAt": "https://optmhealthcare.com/pain-management-panchkula"
           }
         ],
         "areaServed": [
           { "@type": "City", "name": "Panchkula" },
           { "@type": "City", "name": "Chandigarh" },
-          { "@type": "City", "name": "Panchkula" },
           { "@type": "City", "name": "Zirakpur" }
         ],
         "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Panchkula+Sector+11",
         "aggregateRating": {
           "@type": "AggregateRating",
           "ratingValue": "4.9",
-          "reviewCount": "654"
+          "reviewCount": "2000",
+          "bestRating": "5"
+        },
+        "parentOrganization": {
+          "@type": "MedicalOrganization",
+          "@id": "https://optmhealthcare.com/#organization"
+        },
+        "availableLanguage": ["Punjabi", "Hindi", "English"]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalBusiness",
+        "name": "OPTM Healthcare - Mohali Pain Management Clinic",
+        "@id": "https://optmhealthcare.com/locations/mohali#clinic",
+        "url": "https://optmhealthcare.com/pain-management-mohali",
+        "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
+        "telephone": "+91-9555-9555-95",
+        "email": "mohali@optmhealthcare.com",
+        "priceRange": "₹₹",
+        "medicalSpecialty": ["Pain Management Clinic", "Sports Medicine", "Orthopedic Rehabilitation"],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "SCF 43, Phase 11, Sector 71, Near Mohali Market",
+          "addressLocality": "Mohali",
+          "addressRegion": "Punjab",
+          "postalCode": "160071",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "30.7046",
+          "longitude": "76.7179"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "09:30",
+            "closes": "18:30"
+          }
+        ],
+        "physician": [
+          {
+            "@type": "Physician",
+            "name": "Dr. Apurba Ganguly",
+            "medicalSpecialty": "Pain Management",
+            "availableAt": "https://optmhealthcare.com/pain-management-mohali"
+          }
+        ],
+        "areaServed": [
+          { "@type": "City", "name": "Mohali" },
+          { "@type": "City", "name": "Chandigarh" },
+          { "@type": "City", "name": "Kharar" },
+          { "@type": "City", "name": "Panchkula" }
+        ],
+        "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Mohali+Sector+71",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "2000",
+          "bestRating": "5"
+        },
+        "parentOrganization": {
+          "@type": "MedicalOrganization",
+          "@id": "https://optmhealthcare.com/#organization"
         },
         "availableLanguage": ["Punjabi", "Hindi", "English"]
       }

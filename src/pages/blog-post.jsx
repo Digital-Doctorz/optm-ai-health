@@ -273,8 +273,10 @@ export default function BlogPostPage() {
 
         <div className="max-w-7xl mx-auto px-4 space-y-12">
           <AuthorBlock
-            authorName={post.authorName || post.author}
+            authorName={post.authorName || post.author || "Dr. Apurba Ganguly"}
             authorImage={post.authorImage}
+            authorTitle={post.authorTitle || "Chief Scientist & Founder, OPTM Healthcare"}
+            credentials="PhD Biochemistry"
             bio={post.authorBio}
           />
           <RelatedPosts currentSlug={post.slug} />

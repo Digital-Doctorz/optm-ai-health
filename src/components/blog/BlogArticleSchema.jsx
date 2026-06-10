@@ -3,9 +3,10 @@ import { useEffect } from 'react';
 /**
  * Article + FAQ + Breadcrumb schema for blog posts.
  * Uses correct canonical URL pattern: /blog/{slug}
+ * Schema type: BlogPosting with full author, publisher, and medical context.
  */
 
-const BASE_URL = 'https://www.optmhealthcare.com';
+const BASE_URL = 'https://optmhealthcare.com';
 const LOGO_URL = 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png';
 
 export default function BlogArticleSchema({
@@ -30,11 +31,11 @@ export default function BlogArticleSchema({
     const canonicalUrl = `${BASE_URL}/blog/${slug}`;
     const schemas = [];
 
-    // 1. Article schema (NewsArticle covers medical/health journalism better for Google)
+    // 1. BlogPosting schema with full medical author context
     const articleSchema = {
       "@context": "https://schema.org",
-      "@type": "Article",
-      "@id": `${canonicalUrl}#article`,
+      "@type": "BlogPosting",
+      "@id": `${canonicalUrl}#blogposting`,
       "headline": title,
       "description": description,
       "url": canonicalUrl,
@@ -48,11 +49,16 @@ export default function BlogArticleSchema({
         "@type": "Person",
         "name": authorName,
         "jobTitle": "Chief Scientist & Founder",
+        "description": "PhD Biochemistry — 35+ years in pain research, 120+ published studies",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Calcutta"
+        },
         "url": `${BASE_URL}/AboutUs`,
         "sameAs": [`${BASE_URL}/AboutUs`],
       },
       "publisher": {
-        "@type": "Organization",
+        "@type": "MedicalOrganization",
         "name": "OPTM Healthcare",
         "url": BASE_URL,
         "logo": {
@@ -81,16 +87,14 @@ export default function BlogArticleSchema({
         "non-surgical treatment",
         "Dr. Apurba Ganguly",
       ].filter(Boolean).join(", "),
-      ...(condition ? {
-        "about": {
-          "@type": "MedicalCondition",
-          "name": condition,
-        },
-        "medicalAudience": {
-          "@type": "MedicalAudience",
-          "audienceType": "Patient",
-        },
-      } : {}),
+      "about": {
+        "@type": "MedicalCondition",
+        "name": condition || "Chronic Pain Management",
+      },
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient",
+      },
     };
     schemas.push(articleSchema);
 

@@ -12,10 +12,10 @@ const PAGE_SCHEMA = {
   "@graph": [
     {
       "@type": "MedicalCondition",
-      "@id": "https://www.optmhealthcare.com/chronic-back-pain-treatment-kolkata#condition",
+      "@id": "https://optmhealthcare.com/chronic-back-pain-treatment-kolkata#condition",
       "name": "Chronic Back Pain",
       "alternateName": ["Chronic Lower Back Pain", "Lumbar Pain", "Persistent Back Pain"],
-      "url": "https://www.optmhealthcare.com/chronic-back-pain-treatment-kolkata",
+      "url": "https://optmhealthcare.com/chronic-back-pain-treatment-kolkata",
       "description": "Chronic back pain lasting more than 12 weeks affecting daily life and mobility. OPTM Healthcare Kolkata provides non-surgical chronic back pain treatment using AI-powered muscle age diagnostics and advanced phytotherapy.",
       "possibleTreatment": {
         "@type": "MedicalTherapy",
@@ -27,7 +27,7 @@ const PAGE_SCHEMA = {
     },
     {
       "@type": "MedicalClinic",
-      "@id": "https://www.optmhealthcare.com/pain-management-kolkata#clinic",
+      "@id": "https://optmhealthcare.com/pain-management-kolkata#clinic",
       "name": "OPTM Healthcare — Kolkata Chronic Back Pain Clinic",
       "telephone": "+91-33-4008-5555",
       "address": {

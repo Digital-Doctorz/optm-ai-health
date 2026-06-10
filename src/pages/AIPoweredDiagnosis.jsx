@@ -23,10 +23,10 @@ export default function AIPoweredDiagnosisPage() {
       {
         "@context": "https://schema.org",
         "@type": "MedicalWebPage",
-        "@id": "https://www.optmhealthcare.com/AIPoweredDiagnosis#webpage",
+        "@id": "https://optmhealthcare.com/AIPoweredDiagnosis#webpage",
         "name": "AI-Powered Pain Diagnosis | 97% Accuracy | OPTM Healthcare",
         "description": "OPTM's AI diagnostic system analyses 50+ biomarkers to identify the root cause of chronic pain. Personalised treatment starts with precise diagnosis.",
-        "url": "https://www.optmhealthcare.com/AIPoweredDiagnosis",
+        "url": "https://optmhealthcare.com/AIPoweredDiagnosis",
         "author": { "@type": "Person", "name": "Dr. Apurba Ganguly" },
         "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
         "mainEntity": {

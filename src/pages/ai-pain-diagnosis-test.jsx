@@ -181,7 +181,7 @@ export default function AIPainDiagnosisTest() {
           >
             {/* Main Headline */}
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black leading-tight mb-6 max-w-5xl mx-auto">
-              AI-Based Pain Diagnosis Test in India – Non-Surgical Chronic Pain Solution
+              AI Pain Diagnosis Test Online
             </h1>
             
             <p className="text-lg md:text-xl lg:text-2xl text-blue-100 max-w-4xl mx-auto mb-10 leading-relaxed">

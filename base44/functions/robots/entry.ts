@@ -47,7 +47,7 @@ User-agent: PerplexityBot
 Allow: /
 
 # Sitemaps
-Sitemap: https://www.optmhealthcare.com/sitemap.xml
+Sitemap: https://optmhealthcare.com/sitemap.xml
 `;
 
   return new Response(robotsTxt, {

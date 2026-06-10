@@ -33,7 +33,7 @@ Allow: /expertise
 Allow: /our-process
 
 # SEO: Sitemap location
-Sitemap: https://www.optmhealthcare.com/sitemap.xml
+Sitemap: https://optmhealthcare.com/sitemap.xml
 
 # SEO: Crawl delay for better server performance
 Crawl-delay: 1`;
@@ -59,7 +59,7 @@ export const SitemapXmlContent = () => {
   
   <!-- SEO: Homepage - Highest priority -->
   <url>
-    <loc>https://www.optmhealthcare.com/</loc>
+    <loc>https://optmhealthcare.com/</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -71,28 +71,28 @@ export const SitemapXmlContent = () => {
 
   <!-- SEO: Main Service Pages - High priority -->
   <url>
-    <loc>https://www.optmhealthcare.com/treatments</loc>
+    <loc>https://optmhealthcare.com/treatments</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   
   <url>
-    <loc>https://www.optmhealthcare.com/Services</loc>
+    <loc>https://optmhealthcare.com/Services</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://www.optmhealthcare.com/OurProcess</loc>
+    <loc>https://optmhealthcare.com/OurProcess</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://www.optmhealthcare.com/Expertise</loc>
+    <loc>https://optmhealthcare.com/Expertise</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -100,14 +100,14 @@ export const SitemapXmlContent = () => {
 
   <!-- SEO: Location Pages - High priority for local SEO -->
   <url>
-    <loc>https://www.optmhealthcare.com/pain-management-delhi</loc>
+    <loc>https://optmhealthcare.com/pain-management-delhi</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://www.optmhealthcare.com/pain-management-kolkata</loc>
+    <loc>https://optmhealthcare.com/pain-management-kolkata</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -116,28 +116,28 @@ export const SitemapXmlContent = () => {
 
   <!-- SEO: Condition-Specific Pages -->
   <url>
-    <loc>https://www.optmhealthcare.com/chronic-pain-treatment</loc>
+    <loc>https://optmhealthcare.com/chronic-pain-treatment</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://www.optmhealthcare.com/ai-powered-pain-management</loc>
+    <loc>https://optmhealthcare.com/ai-powered-pain-management</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://www.optmhealthcare.com/natural-pain-relief</loc>
+    <loc>https://optmhealthcare.com/natural-pain-relief</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://www.optmhealthcare.com/Dr-Apurba-Ganguly</loc>
+    <loc>https://optmhealthcare.com/Dr-Apurba-Ganguly</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -145,14 +145,14 @@ export const SitemapXmlContent = () => {
 
   <!-- Delhi Condition Pages -->
   <url>
-    <loc>https://www.optmhealthcare.com/delhi-osteoarthritis-clinic</loc>
+    <loc>https://optmhealthcare.com/delhi-osteoarthritis-clinic</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://www.optmhealthcare.com/best-slipped-disc-treatment-delhi</loc>
+    <loc>https://optmhealthcare.com/best-slipped-disc-treatment-delhi</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -160,14 +160,14 @@ export const SitemapXmlContent = () => {
 
   <!-- Kolkata Condition Pages -->
   <url>
-    <loc>https://www.optmhealthcare.com/kolkata-osteoarthritis-clinic</loc>
+    <loc>https://optmhealthcare.com/kolkata-osteoarthritis-clinic</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://www.optmhealthcare.com/best-slipped-disc-treatment-kolkata</loc>
+    <loc>https://optmhealthcare.com/best-slipped-disc-treatment-kolkata</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

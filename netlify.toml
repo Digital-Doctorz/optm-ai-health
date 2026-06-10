@@ -12,6 +12,25 @@
   command = "npm run dev"
   port = 5173
 
+# www → apex (non-www) redirect — canonical domain
+[[redirects]]
+  from = "https://www.optmhealthcare.com/*"
+  to = "https://optmhealthcare.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.optmhealthcare.com/*"
+  to = "https://optmhealthcare.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://optmhealthcare.com/*"
+  to = "https://optmhealthcare.com/:splat"
+  status = 301
+  force = true
+
 # SPA fallback — MUST be last. Only kicks in for routes that don't have a
 # pre-rendered dist/{route}/index.html. Crawlers and users hitting an
 # unknown path get the same React shell, which then routes client-side.

@@ -3,9 +3,9 @@ export const generateMedicalBusinessSchema = (location = null) => {
     "@context": "https://schema.org",
     "@type": "MedicalBusiness",
     "name": "OPTM Healthcare",
-    "image": "https://www.optmhealthcare.com/logo.png",
-    "@id": "https://www.optmhealthcare.com",
-    "url": "https://www.optmhealthcare.com",
+    "image": "https://optmhealthcare.com/logo.png",
+    "@id": "https://optmhealthcare.com",
+    "url": "https://optmhealthcare.com",
     "telephone": "+91-9876543210", // Placeholder
     "medicalSpecialty": [
       "Rheumatologic",
@@ -60,7 +60,7 @@ export const generateArticleSchema = ({ title, description, image, datePublished
     "@type": "Article",
     "headline": title,
     "description": description,
-    "image": image || "https://www.optmhealthcare.com/logo.png",
+    "image": image || "https://optmhealthcare.com/logo.png",
     "author": {
       "@type": "Person",
       "name": author || "OPTM Healthcare"
@@ -70,7 +70,7 @@ export const generateArticleSchema = ({ title, description, image, datePublished
       "name": "OPTM Healthcare",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://www.optmhealthcare.com/logo.png"
+        "url": "https://optmhealthcare.com/logo.png"
       }
     },
     "datePublished": datePublished || new Date().toISOString().split('T')[0]

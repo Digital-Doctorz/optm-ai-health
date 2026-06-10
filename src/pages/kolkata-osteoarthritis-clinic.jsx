@@ -6,6 +6,12 @@ import { SEOPageOptimizer } from '../components/SEOHelpers';
 
 export default function KolkataOsteoarthritisClinic() {
   const pageData = {
+    schema: {
+      "@context": "https://schema.org",
+      "@type": "MedicalWebPage",
+      "name": "Osteoarthritis Clinic Kolkata – OPTM Healthcare",
+      "description": "Non-surgical osteoarthritis clinic in Kolkata. AI biomarker diagnostics + phyto-molecular therapy for knee, hip & joint OA."
+    },
     hero: {
       breadcrumb: "Specialized Osteoarthritis Care in Kolkata",
       title: "Kolkata's #1 Osteoarthritis Clinic",
@@ -94,6 +100,34 @@ export default function KolkataOsteoarthritisClinic() {
         "Proven results with over 15,000 patients treated",
         "Comprehensive care addressing root causes"
       ]
+    },
+    treatment: {
+      title: "Our Non-Surgical Treatment Protocol",
+      intro: "OPTM's AI-guided treatment for osteoarthritis combines advanced diagnostics with natural phytotherapy to address root causes of joint degeneration.",
+      steps: [
+        { title: "AI Biomarker Analysis", description: "Comprehensive blood biomarker analysis identifies specific inflammatory pathways driving your osteoarthritis." },
+        { title: "Personalized Phyto-Molecular Therapy", description: "Targeted natural compounds reduce inflammation and support cartilage regeneration without steroids or surgery." },
+        { title: "Movement & Lifestyle Optimization", description: "Customized exercise protocol and nutritional guidance to strengthen supporting muscles and improve joint function." },
+        { title: "Monitoring & Protocol Adjustment", description: "Regular progress tracking with biomarker re-testing ensures optimal treatment response and timely adjustments." }
+      ]
+    },
+    faq: {
+      title: "Frequently Asked Questions",
+      questions: [
+        { q: "Where is OPTM Kolkata located?", a: "OPTM Kolkata is located in New Town, easily accessible from Salt Lake, Rajarhat, Dum Dum, and all Kolkata areas." },
+        { q: "Does OPTM Kolkata treat all types of arthritis?", a: "Yes. We treat osteoarthritis, rheumatoid arthritis, psoriatic arthritis, and other joint conditions. Our AI biomarker diagnostics identify exactly which inflammatory pathways are affecting your joints." },
+        { q: "How is OPTM different from Daradia Pain Clinic in Kolkata?", a: "Daradia focuses on interventional pain management (injections, nerve blocks). OPTM uses AI biomarker diagnostics with phyto-molecular therapy — no injections, no drugs, no surgery." },
+        { q: "What is the success rate for knee OA treatment?", a: "Our clinic has achieved a 97% success rate in reducing osteoarthritis symptoms, with 89% of patients avoiding knee replacement surgery." },
+        { q: "How long does each treatment session take?", a: "Initial AI assessment takes about 90 minutes. Follow-up sessions are typically 30–45 minutes. Most patients visit once or twice per week initially." }
+      ]
+    },
+    caseStudy: {
+      title: "Patient Success Story",
+      patient: "Mrs. Banerjee",
+      location: "Salt Lake, Kolkata",
+      quote: "I could hardly walk up one flight of stairs before. After 3 months at OPTM, I'm climbing 6 floors without pain. No injections, no surgery — just real results.",
+      before: "Couldn't climb stairs",
+      after: "Pain-free mobility"
     }
   };
   

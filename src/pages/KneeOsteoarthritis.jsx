@@ -1,6 +1,6 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useLanguage } from '../components/hooks/useLanguage';
-import { Phone, TrendingUp, MapPin, ArrowRight } from 'lucide-react';
+import { Phone, TrendingUp, MapPin, ArrowRight, ChevronDown } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import ImageOptimizer from '../components/ImageOptimizer';
 import SEOOptimizer from '../components/SEOOptimizer';
@@ -18,6 +18,7 @@ import ServiceSchema from '../components/ServiceSchema';
 
 export default function KneeOsteoarthritis() {
   const { t, language } = useLanguage();
+  const [openFaq, setOpenFaq] = useState(null);
 
   const pageSchema = {
     "@context": "https://schema.org",
@@ -72,6 +73,10 @@ export default function KneeOsteoarthritis() {
     {
       question: "What makes OPTM's approach different?",
       answer: "We focus on the root cause—muscle degeneration and metabolic dysfunction—using AI biomarker testing to reverse the condition naturally, rather than just masking symptoms."
+    },
+    {
+      question: "Does OPTM treat knee osteoarthritis at all its clinics?",
+      answer: "Yes, OPTM offers the same advanced knee OA treatment at all our clinics: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). All locations use the same AI biomarker diagnostics and phyto-molecular protocol for consistent, high-quality care."
     }
   ];
 
@@ -130,6 +135,11 @@ export default function KneeOsteoarthritis() {
         serviceType="MedicalTherapy"
         conditions={["Knee Osteoarthritis","Knee Pain","Cartilage Damage","Joint Degeneration"]}
         successRate={89}
+        bodyLocation="Knee joint"
+        howPerformed="AI biomarker diagnostics + phyto-molecular therapy for cartilage regeneration + Movement RX for knee joint stabilisation"
+        followup="Ongoing monitoring and personalised plan adjustments over 12-16 weeks"
+        status="ActiveActionStatus"
+        medicalSpecialty="Pain Management"
       />
       <SEOOptimizer 
         page={{ name: t('kneeOA.metaTitle'), url: "/KneeOsteoarthritis" }}
@@ -160,7 +170,7 @@ export default function KneeOsteoarthritis() {
                 
                 {/* Answer-First H1 (Patient Anxiety Relief Protocol) */}
                 <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6">
-                  Your Surgeon Said You Need a Knee Replacement. Get a Second Opinion First.
+                  Knee Osteoarthritis — Natural Reversal
                 </h1>
                 
                 <div className="bg-green-50 border-2 border-green-200 rounded-xl p-6 max-w-4xl mx-auto mb-6">
@@ -464,15 +474,23 @@ export default function KneeOsteoarthritis() {
                 {language === 'en' ? "Frequently Asked Questions" : language === 'hi' ? "अक्सर पूछे जाने वाले प्रश्न" : language === 'bn' ? "প্রায়শই জিজ্ঞাসিত প্রশ্ন" : "ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਸਵਾਲ"}
               </h2>
               
-              <div className="space-y-6">
-                {[1, 2, 3].map(num => (
-                  <div key={num} className="bg-gray-50 rounded-xl p-6">
-                    <h3 className="text-xl font-bold text-gray-900 mb-3">
-                      {t(`kneeOA.faqQ${num}`)}
-                    </h3>
-                    <p className="text-gray-700 leading-relaxed">
-                      {t(`kneeOA.faqA${num}`)}
-                    </p>
+              <div className="space-y-4">
+                {faqData.map((faq, i) => (
+                  <div key={i} className="bg-gray-50 rounded-xl overflow-hidden border border-gray-100">
+                    <button
+                      onClick={() => setOpenFaq(openFaq === i ? null : i)}
+                      className="w-full flex items-center justify-between p-6 text-left font-semibold text-gray-900 hover:bg-gray-100 transition-colors"
+                    >
+                      <span className="pr-4">{faq.question}</span>
+                      <ChevronDown className={`w-5 h-5 text-green-600 flex-shrink-0 transition-transform ${openFaq === i ? 'rotate-180' : ''}`} />
+                    </button>
+                    <div
+                      className={`overflow-hidden transition-all duration-300 ease-in-out ${openFaq === i ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'}`}
+                    >
+                      <div className="px-6 pb-6">
+                        <p className="text-gray-700 leading-relaxed">{faq.answer}</p>
+                      </div>
+                    </div>
                   </div>
                 ))}
               </div>
@@ -643,6 +661,38 @@ export default function KneeOsteoarthritis() {
                   <p className="text-gray-600 mb-4">Serving Chandigarh with advanced AI-driven knee pain solutions.</p>
                   <span className="text-blue-600 font-semibold flex items-center">View Panchkula Services <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" /></span>
                 </Link>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Cost Overview */}
+        <section className="py-16 bg-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <h2 className="text-3xl lg:text-4xl font-bold text-center text-gray-900 mb-6">Cost of Knee OA Treatment at OPTM</h2>
+              <p className="text-lg text-gray-600 text-center mb-8 max-w-2xl mx-auto">Transparent, affordable pricing designed to make non-surgical knee OA reversal accessible to all.</p>
+              <div className="grid md:grid-cols-2 gap-6">
+                <div className="bg-blue-50 rounded-xl p-6 border border-blue-200">
+                  <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹990</h3>
+                  <ul className="space-y-2 text-gray-700">
+                    <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Comprehensive AI biomarker panel</li>
+                    <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Muscle age assessment</li>
+                    <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Gait and quad strength analysis</li>
+                    <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> MRI/X-ray review (if available)</li>
+                    <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Personalised treatment plan</li>
+                  </ul>
+                </div>
+                <div className="bg-green-50 rounded-xl p-6 border border-green-200">
+                  <h3 className="text-xl font-bold text-gray-900 mb-3">Treatment Investment</h3>
+                  <ul className="space-y-2 text-gray-700">
+                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Custom protocol based on OA grade</li>
+                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Pharmaceutical-grade compounds included</li>
+                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> All Movement RX sessions included</li>
+                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Regular biomarker monitoring</li>
+                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> EMI options available</li>
+                  </ul>
+                </div>
               </div>
             </div>
           </div>

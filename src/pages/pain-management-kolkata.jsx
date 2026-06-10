@@ -212,7 +212,7 @@ export default function PainManagementKolkataPage() {
         localBusiness={{
           "@context": "https://schema.org",
           "@type": "MedicalClinic",
-          "@id": "https://www.optmhealthcare.com/pain-management-kolkata#clinic",
+          "@id": "https://optmhealthcare.com/pain-management-kolkata#clinic",
           "name": "OPTM Healthcare - Kolkata",
           "description": "Leading pain management clinic in Kolkata, offering AI-powered diagnosis, phytotherapy, and non-surgical treatments.",
           "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
@@ -236,7 +236,7 @@ export default function PainManagementKolkataPage() {
             "opens": "10:00",
             "closes": "20:00"
           },
-          "url": "https://www.optmhealthcare.com/pain-management-kolkata",
+          "url": "https://optmhealthcare.com/pain-management-kolkata",
           "priceRange": "₹₹",
           "paymentAccepted": ["Cash", "Credit Card", "Debit Card", "UPI"]
         }}

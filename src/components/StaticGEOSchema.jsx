@@ -18,10 +18,10 @@ export default function StaticGEOSchema() {
         // ── ORGANIZATION ──────────────────────────────────────────────
         {
           "@type": "Organization",
-          "@id": "https://www.optmhealthcare.com/#organization",
+          "@id": "https://optmhealthcare.com/#organization",
           "name": "OPTM Healthcare",
           "alternateName": ["OPTM Health Care", "OPTM AI Health", "OPTM Pain Management"],
-          "url": "https://www.optmhealthcare.com",
+          "url": "https://optmhealthcare.com",
           "logo": {
             "@type": "ImageObject",
             "url": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png"
@@ -50,14 +50,14 @@ export default function StaticGEOSchema() {
         // ── WEBSITE ───────────────────────────────────────────────────
         {
           "@type": "WebSite",
-          "@id": "https://www.optmhealthcare.com/#website",
-          "url": "https://www.optmhealthcare.com",
+          "@id": "https://optmhealthcare.com/#website",
+          "url": "https://optmhealthcare.com",
           "name": "OPTM Healthcare",
           "description": "India's leading non-surgical pain management clinic with AI-powered diagnosis",
-          "publisher": { "@id": "https://www.optmhealthcare.com/#organization" },
+          "publisher": { "@id": "https://optmhealthcare.com/#organization" },
           "potentialAction": {
             "@type": "SearchAction",
-            "target": "https://www.optmhealthcare.com/blog?q={search_term_string}",
+            "target": "https://optmhealthcare.com/blog?q={search_term_string}",
             "query-input": "required name=search_term_string"
           }
         },
@@ -65,10 +65,10 @@ export default function StaticGEOSchema() {
         // ── PERSON — Dr. Apurba Ganguly ───────────────────────────────
         {
           "@type": "Person",
-          "@id": "https://www.optmhealthcare.com/#dr-apurba-ganguly",
+          "@id": "https://optmhealthcare.com/#dr-apurba-ganguly",
           "name": "Dr. Apurba Ganguly",
           "jobTitle": "Founder & Chief Medical Officer",
-          "worksFor": { "@id": "https://www.optmhealthcare.com/#organization" },
+          "worksFor": { "@id": "https://optmhealthcare.com/#organization" },
           "description": "Dr. Apurba Ganguly is a pioneering musculoskeletal medicine specialist and the founder of OPTM Healthcare. He developed the BioMusculo Index and OPTM's proprietary non-surgical treatment protocols, successfully treating over 10,000 patients who were recommended surgery.",
           "knowsAbout": [
             "Non-surgical orthopaedics",
@@ -78,15 +78,15 @@ export default function StaticGEOSchema() {
             "Advanced Phytotherapy",
             "AI-powered medical diagnosis"
           ],
-          "affiliation": { "@id": "https://www.optmhealthcare.com/#organization" }
+          "affiliation": { "@id": "https://optmhealthcare.com/#organization" }
         },
 
         // ── MEDICAL CLINICS ───────────────────────────────────────────
         {
           "@type": "MedicalClinic",
-          "@id": "https://www.optmhealthcare.com/pain-management-delhi#clinic",
+          "@id": "https://optmhealthcare.com/pain-management-delhi#clinic",
           "name": "OPTM Healthcare - Delhi",
-          "url": "https://www.optmhealthcare.com/pain-management-delhi",
+          "url": "https://optmhealthcare.com/pain-management-delhi",
           "telephone": "+91-11-4059-5555",
           "address": {
             "@type": "PostalAddress",
@@ -111,13 +111,13 @@ export default function StaticGEOSchema() {
             { "@type": "MedicalProcedure", "name": "AI-Powered Pain Diagnosis" },
             { "@type": "MedicalProcedure", "name": "BioMusculo Index Assessment" }
           ],
-          "parentOrganization": { "@id": "https://www.optmhealthcare.com/#organization" }
+          "parentOrganization": { "@id": "https://optmhealthcare.com/#organization" }
         },
         {
           "@type": "MedicalClinic",
-          "@id": "https://www.optmhealthcare.com/pain-management-kolkata#clinic",
+          "@id": "https://optmhealthcare.com/pain-management-kolkata#clinic",
           "name": "OPTM Healthcare - Kolkata",
-          "url": "https://www.optmhealthcare.com/pain-management-kolkata",
+          "url": "https://optmhealthcare.com/pain-management-kolkata",
           "telephone": "+91-33-4008-5555",
           "address": {
             "@type": "PostalAddress",
@@ -135,13 +135,13 @@ export default function StaticGEOSchema() {
             { "@type": "MedicalProcedure", "name": "Frozen Shoulder Therapy Kolkata" },
             { "@type": "MedicalProcedure", "name": "Cervical Spondylosis Treatment Kolkata" }
           ],
-          "parentOrganization": { "@id": "https://www.optmhealthcare.com/#organization" }
+          "parentOrganization": { "@id": "https://optmhealthcare.com/#organization" }
         },
         {
           "@type": "MedicalClinic",
-          "@id": "https://www.optmhealthcare.com/pain-management-panchkula#clinic",
+          "@id": "https://optmhealthcare.com/pain-management-panchkula#clinic",
           "name": "OPTM Healthcare - Panchkula",
-          "url": "https://www.optmhealthcare.com/pain-management-panchkula",
+          "url": "https://optmhealthcare.com/pain-management-panchkula",
           "telephone": "+91-99886-23407",
           "address": {
             "@type": "PostalAddress",
@@ -153,16 +153,16 @@ export default function StaticGEOSchema() {
           },
           "medicalSpecialty": "Pain Management",
           "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "335", "bestRating": "5" },
-          "parentOrganization": { "@id": "https://www.optmhealthcare.com/#organization" }
+          "parentOrganization": { "@id": "https://optmhealthcare.com/#organization" }
         },
 
         // ── MEDICAL CONDITIONS ────────────────────────────────────────
         {
           "@type": "MedicalCondition",
-          "@id": "https://www.optmhealthcare.com/KneeOsteoarthritis#condition",
+          "@id": "https://optmhealthcare.com/KneeOsteoarthritis#condition",
           "name": "Knee Osteoarthritis",
           "alternateName": ["Knee OA", "Degenerative Knee Disease", "Knee Arthritis"],
-          "url": "https://www.optmhealthcare.com/KneeOsteoarthritis",
+          "url": "https://optmhealthcare.com/KneeOsteoarthritis",
           "description": "Knee osteoarthritis is progressive degeneration of knee cartilage causing pain, stiffness, and reduced mobility. OPTM Healthcare treats all grades (1-4) without surgery using the BioMusculo Index, phytotherapy, and AI-guided rehabilitation.",
           "possibleTreatment": {
             "@type": "MedicalTherapy",
@@ -173,10 +173,10 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "MedicalCondition",
-          "@id": "https://www.optmhealthcare.com/DegenerativeDiscDisease#condition",
+          "@id": "https://optmhealthcare.com/DegenerativeDiscDisease#condition",
           "name": "Degenerative Disc Disease",
           "alternateName": ["Slipped Disc", "Herniated Disc", "Bulging Disc", "Disc Prolapse"],
-          "url": "https://www.optmhealthcare.com/DegenerativeDiscDisease",
+          "url": "https://optmhealthcare.com/DegenerativeDiscDisease",
           "description": "Degenerative disc disease involves breakdown of spinal discs causing back pain, nerve compression, and radiating pain. OPTM treats slipped disc and herniated disc without surgery across Delhi, Kolkata, and Panchkula.",
           "possibleTreatment": {
             "@type": "MedicalTherapy",
@@ -187,10 +187,10 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "MedicalCondition",
-          "@id": "https://www.optmhealthcare.com/Sciatica#condition",
+          "@id": "https://optmhealthcare.com/Sciatica#condition",
           "name": "Sciatica",
           "alternateName": ["Sciatic Nerve Pain", "Lumbar Radiculopathy"],
-          "url": "https://www.optmhealthcare.com/Sciatica",
+          "url": "https://optmhealthcare.com/Sciatica",
           "description": "Sciatica is pain radiating along the sciatic nerve from the lower back through the hips and down each leg. OPTM Healthcare provides non-surgical sciatica treatment with 94%+ success rate.",
           "possibleTreatment": {
             "@type": "MedicalTherapy",
@@ -200,10 +200,10 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "MedicalCondition",
-          "@id": "https://www.optmhealthcare.com/CervicalSpondylosis#condition",
+          "@id": "https://optmhealthcare.com/CervicalSpondylosis#condition",
           "name": "Cervical Spondylosis",
           "alternateName": ["Neck Spondylosis", "Cervical OA", "Cervical Disc Disease"],
-          "url": "https://www.optmhealthcare.com/CervicalSpondylosis",
+          "url": "https://optmhealthcare.com/CervicalSpondylosis",
           "description": "Cervical spondylosis is age-related wear of the cervical spine causing neck pain, stiffness, and radiating arm pain. OPTM provides non-surgical cervical spondylosis treatment.",
           "possibleTreatment": {
             "@type": "MedicalTherapy",
@@ -262,14 +262,14 @@ export default function StaticGEOSchema() {
         // ── SOFTWARE APPLICATIONS (AI Tools) ─────────────────────────
         {
           "@type": "SoftwareApplication",
-          "@id": "https://www.optmhealthcare.com/BioMusculoIndex#app",
+          "@id": "https://optmhealthcare.com/BioMusculoIndex#app",
           "name": "Bio-Musculo Index (BMI) — AI Blood Biomarker Diagnostic",
           "applicationCategory": "HealthApplication",
           "operatingSystem": "Web",
-          "url": "https://www.optmhealthcare.com/BioMusculoIndex",
+          "url": "https://optmhealthcare.com/BioMusculoIndex",
           "description": "Proprietary AI-powered blood biomarker diagnostic panel developed by Dr. Apurba Ganguly. Analyzes 40+ biomarkers including inflammatory markers (IL-6, TNF-α, CRP), oxidative stress indicators (MDA, SOD), and cartilage degradation markers (CTX-II, COMP) to calculate a composite Bio-Musculo Index score and generate personalized non-surgical treatment protocols.",
-          "creator": { "@id": "https://www.optmhealthcare.com/#dr-apurba-ganguly" },
-          "provider": { "@id": "https://www.optmhealthcare.com/#organization" },
+          "creator": { "@id": "https://optmhealthcare.com/#dr-apurba-ganguly" },
+          "provider": { "@id": "https://optmhealthcare.com/#organization" },
           "featureList": [
             "40+ blood biomarker analysis",
             "Muscle age calculation",
@@ -281,19 +281,19 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "SoftwareApplication",
-          "@id": "https://www.optmhealthcare.com/AIPoweredDiagnosis#app",
+          "@id": "https://optmhealthcare.com/AIPoweredDiagnosis#app",
           "name": "OPTM AI-Powered Pain Diagnosis System",
           "applicationCategory": "HealthApplication",
           "operatingSystem": "Web",
-          "url": "https://www.optmhealthcare.com/AIPoweredDiagnosis",
+          "url": "https://optmhealthcare.com/AIPoweredDiagnosis",
           "description": "Machine learning diagnostic system that analyses patient biomarkers, imaging data, and clinical history to identify the root cellular and metabolic causes of musculoskeletal pain, enabling precision non-surgical treatment planning.",
-          "provider": { "@id": "https://www.optmhealthcare.com/#organization" }
+          "provider": { "@id": "https://optmhealthcare.com/#organization" }
         },
 
         // ── PATIENT REVIEWS ───────────────────────────────────────────
         {
           "@type": "Review",
-          "itemReviewed": { "@id": "https://www.optmhealthcare.com/#organization" },
+          "itemReviewed": { "@id": "https://optmhealthcare.com/#organization" },
           "author": { "@type": "Person", "name": "Rajesh Kumar" },
           "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
           "reviewBody": "I was told I needed knee replacement surgery. After 3 months of treatment at OPTM Delhi, my pain is 90% gone and I can walk normally. Truly life-changing.",
@@ -301,7 +301,7 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "Review",
-          "itemReviewed": { "@id": "https://www.optmhealthcare.com/#organization" },
+          "itemReviewed": { "@id": "https://optmhealthcare.com/#organization" },
           "author": { "@type": "Person", "name": "Sunita Sharma" },
           "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
           "reviewBody": "Suffered from chronic back pain and slipped disc for 5 years. OPTM's non-surgical treatment gave me my life back. No surgery, no side effects.",
@@ -309,7 +309,7 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "Review",
-          "itemReviewed": { "@id": "https://www.optmhealthcare.com/#organization" },
+          "itemReviewed": { "@id": "https://optmhealthcare.com/#organization" },
           "author": { "@type": "Person", "name": "Priya Banerjee" },
           "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
           "reviewBody": "Frozen shoulder for 2 years, couldn't lift my arm. After OPTM Kolkata treatment, I have full mobility back. Highly recommend.",

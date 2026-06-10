@@ -178,10 +178,10 @@ export function getClinicSchema(locationKey) {
   if (!c) return null;
   return {
     '@context': 'https://schema.org',
-    '@type': ['MedicalClinic', 'MedicalBusiness', 'LocalBusiness'],
-    '@id': `${SITE_BASE_URL}${c.pageSlug}#clinic`,
+    '@type': 'MedicalBusiness',
+    '@id': `${SITE_BASE_URL}/${c.pageSlug}#clinic`,
     name: c.name,
-    description: `${c.shortName} — AI diagnostics and non-surgical pain treatment. 94%+ success rate.`,
+    description: `${c.shortName} — AI-powered diagnostics and evidence-based non-surgical pain treatment. 89%+ surgery avoidance rate.`,
     url: `${SITE_BASE_URL}/${c.pageSlug}`,
     telephone: c.phone,
     email: c.email,
@@ -246,7 +246,7 @@ export function getMedicalBusinessSchema(locationKey = null) {
     name: SITE_NAME,
     alternateName: 'OPTM AI Health Care',
     description:
-      "India's leading non-surgical pain management clinic using AI diagnostics and advanced phytotherapy. Clinics in Delhi, Kolkata & Panchkula.",
+      "India's leading non-surgical pain management clinic using AI diagnostics and advanced phytotherapy. Clinics in Delhi, Kolkata, Panchkula & Mohali.",
     url: SITE_BASE_URL,
     telephone: SITE_PHONE,
     email: SITE_EMAIL,
@@ -280,7 +280,7 @@ export function getMedicalBusinessSchema(locationKey = null) {
     aggregateRating: {
       '@type': 'AggregateRating',
       ratingValue: '4.9',
-      reviewCount: '3049',
+      reviewCount: '2000',
       bestRating: '5',
       worstRating: '1',
     },

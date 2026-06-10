@@ -3,7 +3,7 @@
  * No React, no DOM. Pure data. Importable from Node, Vite, Puppeteer.
  */
 
-export const SITE_BASE_URL = 'https://www.optmhealthcare.com';
+export const SITE_BASE_URL = 'https://optmhealthcare.com';
 export const SITE_NAME = 'OPTM Healthcare';
 export const SITE_TWITTER = '@OPTMHealthcare';
 export const SITE_LOCALE = 'en_IN';
@@ -40,10 +40,10 @@ export const CLINICS = {
     phoneRaw: '+911140595555',
     whatsapp: '919555955595',
     email: 'delhi@optmhealthcare.com',
-    geo: { latitude: '28.5682', longitude: '77.2273' },
+    geo: { latitude: '28.5711', longitude: '77.2195' },
     hours: { opens: '09:00', closes: '18:00' },
     mapUrl: 'https://maps.google.com/?q=OPTM+Healthcare+South+Extension+Delhi',
-    rating: { ratingValue: '4.9', reviewCount: '1247' },
+    rating: { ratingValue: '4.9', reviewCount: '2000' },
     areaServed: ['New Delhi', 'Gurgaon', 'Noida', 'Faridabad'],
     languages: ['Hindi', 'English', 'Bengali'],
     pageSlug: 'pain-management-delhi',
@@ -61,10 +61,10 @@ export const CLINICS = {
     phoneRaw: '+913340085555',
     whatsapp: '919555955595',
     email: 'kolkata@optmhealthcare.com',
-    geo: { latitude: '22.5204', longitude: '88.3648' },
+    geo: { latitude: '22.5726', longitude: '88.3639' },
     hours: { opens: '10:00', closes: '20:00' },
     mapUrl: 'https://maps.google.com/?q=OPTM+Healthcare+Gariahat+Kolkata',
-    rating: { ratingValue: '4.8', reviewCount: '892' },
+    rating: { ratingValue: '4.9', reviewCount: '2000' },
     areaServed: ['Kolkata', 'Howrah', 'Salt Lake', 'Rajarhat'],
     languages: ['Bengali', 'Hindi', 'English'],
     pageSlug: 'pain-management-kolkata',
@@ -82,13 +82,34 @@ export const CLINICS = {
     phoneRaw: '+919988623407',
     whatsapp: '919555955595',
     email: 'panchkula@optmhealthcare.com',
-    geo: { latitude: '30.6942', longitude: '76.8534' },
+    geo: { latitude: '30.6942', longitude: '76.8606' },
     hours: { opens: '09:30', closes: '18:30' },
     mapUrl: 'https://maps.google.com/?q=OPTM+Healthcare+Panchkula+Sector+11',
-    rating: { ratingValue: '4.9', reviewCount: '654' },
+    rating: { ratingValue: '4.9', reviewCount: '2000' },
     areaServed: ['Panchkula', 'Chandigarh', 'Zirakpur', 'Ambala'],
     languages: ['Punjabi', 'Hindi', 'English'],
     pageSlug: 'pain-management-panchkula',
+  },
+  mohali: {
+    key: 'mohali',
+    name: 'OPTM Healthcare – Mohali Pain Management Clinic',
+    shortName: 'Mohali – Sector 71',
+    addressLocality: 'Mohali',
+    addressRegion: 'Punjab',
+    postalCode: '160071',
+    streetAddress: 'SCF 43, Phase 11, Sector 71, Near Mohali Market',
+    country: 'IN',
+    phone: '+91-9555-9555-95',
+    phoneRaw: '+919555955595',
+    whatsapp: '919555955595',
+    email: 'mohali@optmhealthcare.com',
+    geo: { latitude: '30.7046', longitude: '76.7179' },
+    hours: { opens: '09:30', closes: '18:30' },
+    mapUrl: 'https://maps.google.com/?q=OPTM+Healthcare+Mohali+Sector+71',
+    rating: { ratingValue: '4.9', reviewCount: '2000' },
+    areaServed: ['Mohali', 'Chandigarh', 'Kharar', 'Panchkula'],
+    languages: ['Punjabi', 'Hindi', 'English'],
+    pageSlug: 'pain-management-mohali',
   },
 };
 
@@ -225,8 +246,10 @@ export const STATIC_TITLES = {
   '/': 'OPTM Healthcare | AI-Powered Pain Relief – Non-Surgical | India',
   '/services': 'Pain Management Services | AI + Phytotherapy | OPTM Healthcare India',
   '/blog': 'Pain Management Blog | Expert Insights | OPTM Healthcare',
+  '/about-us': 'About OPTM | Dr. Apurba Ganguly, PhD – 45+ Years | India',
   '/aboutus': 'About OPTM | Dr. Apurba Ganguly, PhD – 45+ Years | India',
   '/ourprocess': 'How OPTM Works | AI Diagnosis to Pain-Free Living in 4 Steps',
+  '/patient-stories': 'Patient Success Stories | Real Pain Relief Results | OPTM India',
   '/patientstories': 'Patient Success Stories | Real Pain Relief Results | OPTM India',
   '/patient-stories': 'Patient Success Stories | Real Pain Relief Results | OPTM India',
   '/expertise': 'Medical Expertise | AI Diagnostics & Phytotherapy | OPTM Healthcare',
@@ -238,9 +261,9 @@ export const STATIC_TITLES = {
   '/pain-management-kolkata': 'Pain Management Clinic Kolkata | Non-Surgical Relief | OPTM',
   '/pain-management-panchkula': 'Pain Management Panchkula | AI Biomarker Diagnostics | OPTM',
 
-  '/delhi': 'Pain Clinic in Delhi – South Extension | Dr. Apurba Ganguly | OPTM',
-  '/kolkata': 'Pain Clinic in Kolkata – Gariahat | Dr. Apurba Ganguly | OPTM',
-  '/panchkula': 'Pain Clinic in Panchkula – Sector 11 | Dr. Apurba Ganguly | OPTM',
+  '/delhi': 'Pain Management Clinic in Delhi — South Extension | OPTM Healthcare',
+  '/kolkata': 'Pain Management Clinic in Kolkata — Salt Lake & Gariahat | OPTM Healthcare',
+  '/panchkula': 'Pain Management Clinic in Panchkula — Sector 11 | OPTM Healthcare',
 
   '/kneeosteoarthritis': 'Knee Osteoarthritis – Avoid Surgery | 89% Success Rate | OPTM India',
   '/degenerativediscdisease': 'Degenerative Disc Disease Treatment – Non-Surgical | OPTM India',
@@ -348,9 +371,9 @@ export const STATIC_DESCRIPTIONS = {
   '/pain-management-kolkata': "Kolkata's leading non-surgical pain clinic – Gariahat. AI diagnostics for knee OA, sciatica, frozen shoulder. 94%+ success. Dr. Ganguly's team. Call +91-33-4008-5555.",
   '/pain-management-panchkula': "Panchkula's #1 non-surgical pain clinic – Sector 11. AI biomarker diagnostics for chronic pain. 94%+ success rate. Book ₹990 assessment. Call +91-99886-23407.",
 
-  '/delhi': "OPTM Delhi – South Extension pain clinic. AI + phytotherapy for knee, back & joint pain. 89% avoid surgery. Led by Dr. Apurba Ganguly (PhD, 45+ yrs). ₹990 assessment.",
-  '/kolkata': "OPTM Kolkata – Gariahat pain clinic. AI biomarker diagnostics for knee OA, back pain & frozen shoulder. 89% avoid surgery. Natural, drug-free. ₹990 assessment.",
-  '/panchkula': "OPTM Panchkula – Sector 11 pain clinic. AI diagnostics + phytotherapy for chronic pain. 89% avoid surgery. Led by Dr. Ganguly. ₹990 assessment. Call +91-99886-23407.",
+  '/delhi': "OPTM Healthcare's Delhi clinic in South Extension offers non-surgical treatment for knee pain, slipped disc, frozen shoulder & chronic pain. AI-powered biomarker diagnosis. Book online.",
+  '/kolkata': "OPTM Healthcare's Kolkata clinic offers non-surgical treatment for knee pain, slipped disc, frozen shoulder, sciatica & chronic pain. AI-powered diagnosis. Book online.",
+  '/panchkula': "OPTM Healthcare's Panchkula clinic in Sector 11 offers non-surgical treatment for knee pain, slipped disc, frozen shoulder & chronic pain. AI-powered diagnosis. Book online.",
 
   '/kneeosteoarthritis': "Reverse knee osteoarthritis without surgery or steroids. OPTM's 40-biomarker AI diagnosis + phytotherapy regenerates cartilage. 94%+ success. ₹990 assessment. Book now.",
   '/degenerativediscdisease': "Manage degenerative disc disease naturally without surgery. Biomarker-guided phytotherapy at OPTM slows degeneration and restores mobility. Book free consultation.",
