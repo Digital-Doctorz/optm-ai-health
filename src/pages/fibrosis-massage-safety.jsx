@@ -26,7 +26,7 @@ export default function FibrosisMassageSafety() {
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://www.optmhealthcare.com/fibrosis-massage-safety"
+      "@id": "https://optmhealthcare.com/fibrosis-massage-safety"
     }
   };
 

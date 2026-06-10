@@ -17,7 +17,7 @@ export function generateBlogPostSchema(post) {
     },
     "publisher": {
       "@type": "Organization",
-      "@id": "https://www.optmhealthcare.com/#organization",
+      "@id": "https://optmhealthcare.com/#organization",
       "name": "OPTM Healthcare",
       "logo": {
         "@type": "ImageObject",
@@ -26,7 +26,7 @@ export function generateBlogPostSchema(post) {
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `https://www.optmhealthcare.com/blog/${post.slug}`
+      "@id": `https://optmhealthcare.com/blog/${post.slug}`
     },
     "articleSection": post.category,
     "keywords": "OPTM Healthcare, avoid knee surgery, non-surgical pain relief, AI diagnosis, biomarkers, phytotherapy, Delhi, Kolkata"
@@ -69,7 +69,7 @@ export function generateBreadcrumbSchema(postTitle) {
         "@type": "ListItem",
         "position": 3,
         "name": postTitle,
-        "item": `https://www.optmhealthcare.com/blog/${postTitle ? encodeURIComponent(postTitle.toLowerCase().replace(/\s+/g,'-')) : ''}`
+        "item": `https://optmhealthcare.com/blog/${postTitle ? encodeURIComponent(postTitle.toLowerCase().replace(/\s+/g,'-')) : ''}`
       }
     ]
   };
@@ -82,11 +82,11 @@ export function generateBaseSchemas() {
     "@graph": [
       {
         "@type": ["MedicalBusiness", "LocalBusiness"],
-        "@id": "https://www.optmhealthcare.com/#medicalbusiness",
+        "@id": "https://optmhealthcare.com/#medicalbusiness",
         "name": "OPTM Healthcare",
         "alternateName": "OPTM AI Health Care",
         "description": "India's leading non-surgical pain management clinic using AI diagnostics and advanced phytotherapy. Treating knee pain, slipped disc, frozen shoulder and more.",
-        "url": "https://www.optmhealthcare.com",
+        "url": "https://optmhealthcare.com",
         "telephone": "+919555955595",
         "email": "info@optmhealthcare.com",
         "priceRange": "₹₹",
@@ -116,7 +116,7 @@ export function generateBaseSchemas() {
         },
         "founder": {
           "@type": "Physician",
-          "@id": "https://www.optmhealthcare.com/#physician",
+          "@id": "https://optmhealthcare.com/#physician",
           "name": "Dr. Apurba Ganguly",
           "jobTitle": "Scientist & Founder",
           "medicalSpecialty": "Pain Management"
@@ -137,9 +137,9 @@ export function generateBaseSchemas() {
       },
       {
         "@type": "Organization",
-        "@id": "https://www.optmhealthcare.com/#organization",
+        "@id": "https://optmhealthcare.com/#organization",
         "name": "OPTM Healthcare",
-        "url": "https://www.optmhealthcare.com",
+        "url": "https://optmhealthcare.com",
         "logo": {
           "@type": "ImageObject",
           "url": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png"

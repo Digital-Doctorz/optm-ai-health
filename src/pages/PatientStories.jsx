@@ -111,8 +111,7 @@ export default function PatientStories() {
             </motion.div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
-              These People Were Told to "Learn to Live With It."
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600 mt-2">They Didn't.</span>
+              Patient Success Stories — Pain Relief
             </h1>
             
             <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto mb-8">

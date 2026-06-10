@@ -474,7 +474,7 @@ export const BlogFAQ = ({ faqs = [], isNested = false }) => (
 );
 
 // 9. Author Block
-export const AuthorBlock = ({ authorName, authorImage, authorTitle = "Senior Clinical Scientist", bio }) => (
+export const AuthorBlock = ({ authorName, authorImage, authorTitle = "Senior Clinical Scientist", credentials = "PhD Biochemistry", bio }) => (
   <section className="py-20 bg-slate-50 rounded-[48px] border border-slate-100 relative overflow-hidden my-16 text-left">
     <div className="absolute top-0 right-0 w-64 h-64 bg-[#00C853]/5 rounded-bl-full pointer-events-none"></div>
     <div className="max-w-4xl mx-auto px-8 relative z-10 flex flex-col md:flex-row items-center gap-12">
@@ -497,7 +497,8 @@ export const AuthorBlock = ({ authorName, authorImage, authorTitle = "Senior Cli
            </div>
         </div>
         <h3 className="text-3xl md:text-4xl font-black text-slate-900 mb-2 tracking-tighter leading-tight">{authorName}</h3>
-        <p className="text-[#00C853] font-black uppercase tracking-[0.2em] text-xs mb-8">{authorTitle}</p>
+        <p className="text-[#00C853] font-black uppercase tracking-[0.2em] text-xs mb-1">{authorTitle}</p>
+        <p className="text-slate-400 text-sm font-semibold mb-8">{credentials}</p>
         <p className="text-slate-500 text-lg md:text-xl font-medium leading-relaxed italic border-l-4 border-[#00C853] pl-8 text-left">
           "{bio || `Leading authority in cellular joint restoration and metabolic healthcare. With over two decades of clinical experience, dedicated to non-surgical breakthrough protocols.`}"
         </p>

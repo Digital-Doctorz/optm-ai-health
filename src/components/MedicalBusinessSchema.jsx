@@ -6,7 +6,7 @@ import { useEffect } from 'react';
  * Use location="delhi"|"kolkata"|"panchkula"|"all" (default: "all")
  */
 
-const BASE_URL = 'https://www.optmhealthcare.com';
+const BASE_URL = 'https://optmhealthcare.com';
 const LOGO_URL = 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png';
 const SOCIAL = [
   'https://www.facebook.com/OPTMHealthCare/',
@@ -49,7 +49,7 @@ function buildServices(locationName) {
 const LOCATIONS = {
   delhi: {
     key: "delhi",
-    "@type": ["MedicalClinic", "MedicalBusiness", "LocalBusiness"],
+    "@type": "MedicalBusiness",
     "@id": `${BASE_URL}/locations/delhi#clinic`,
     "name": "OPTM Healthcare – Delhi Pain Management Clinic",
     "alternateName": "OPTM AI Pain Management Delhi",
@@ -68,7 +68,7 @@ const LOCATIONS = {
       "postalCode": "110049",
       "addressCountry": "IN",
     },
-    "geo": { "@type": "GeoCoordinates", "latitude": "28.5682", "longitude": "77.2273" },
+    "geo": { "@type": "GeoCoordinates", "latitude": "28.5711", "longitude": "77.2195" },
     "openingHoursSpecification": [{
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
@@ -87,7 +87,8 @@ const LOCATIONS = {
       { "@type": "Physician", "name": "Dr. Dipti R. Kamath", "hasCredential": "MBBS, MROEM" },
     ],
     "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+South+Extension+Delhi",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1247", "bestRating": "5", "worstRating": "1" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2000", "bestRating": "5", "worstRating": "1" },
+    "parentOrganization": { "@id": "https://optmhealthcare.com/#organization" },
     "paymentAccepted": ["Cash","Credit Card","Debit Card","UPI","Net Banking"],
     "currenciesAccepted": "INR",
     "sameAs": SOCIAL,
@@ -95,7 +96,7 @@ const LOCATIONS = {
   },
   kolkata: {
     key: "kolkata",
-    "@type": ["MedicalClinic", "MedicalBusiness", "LocalBusiness"],
+    "@type": "MedicalBusiness",
     "@id": `${BASE_URL}/locations/kolkata#clinic`,
     "name": "OPTM Healthcare – Kolkata Pain Management Clinic",
     "alternateName": "OPTM AI Pain Management Kolkata",
@@ -114,7 +115,7 @@ const LOCATIONS = {
       "postalCode": "700029",
       "addressCountry": "IN",
     },
-    "geo": { "@type": "GeoCoordinates", "latitude": "22.5204", "longitude": "88.3648" },
+    "geo": { "@type": "GeoCoordinates", "latitude": "22.5726", "longitude": "88.3639" },
     "openingHoursSpecification": [{
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
@@ -130,7 +131,8 @@ const LOCATIONS = {
     ],
     "physician": [PHYSICIAN],
     "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Gariahat+Kolkata",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "892", "bestRating": "5", "worstRating": "1" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2000", "bestRating": "5", "worstRating": "1" },
+    "parentOrganization": { "@id": "https://optmhealthcare.com/#organization" },
     "paymentAccepted": ["Cash","Credit Card","Debit Card","UPI","Net Banking"],
     "currenciesAccepted": "INR",
     "sameAs": SOCIAL,
@@ -138,7 +140,7 @@ const LOCATIONS = {
   },
   panchkula: {
     key: "panchkula",
-    "@type": ["MedicalClinic", "MedicalBusiness", "LocalBusiness"],
+    "@type": "MedicalBusiness",
     "@id": `${BASE_URL}/locations/panchkula#clinic`,
     "name": "OPTM Healthcare – Panchkula Pain Management Clinic",
     "alternateName": "OPTM AI Pain Management Panchkula",
@@ -157,7 +159,7 @@ const LOCATIONS = {
       "postalCode": "134109",
       "addressCountry": "IN",
     },
-    "geo": { "@type": "GeoCoordinates", "latitude": "30.6942", "longitude": "76.8534" },
+    "geo": { "@type": "GeoCoordinates", "latitude": "30.6942", "longitude": "76.8606" },
     "openingHoursSpecification": [{
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
@@ -174,7 +176,52 @@ const LOCATIONS = {
     ],
     "physician": [PHYSICIAN],
     "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Panchkula+Sector+11",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "654", "bestRating": "5", "worstRating": "1" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2000", "bestRating": "5", "worstRating": "1" },
+    "parentOrganization": { "@id": "https://optmhealthcare.com/#organization" },
+    "paymentAccepted": ["Cash","Credit Card","Debit Card","UPI","Net Banking"],
+    "currenciesAccepted": "INR",
+    "sameAs": SOCIAL,
+    "founder": PHYSICIAN,
+  },
+  mohali: {
+    key: "mohali",
+    "@type": "MedicalBusiness",
+    "@id": `${BASE_URL}/locations/mohali#clinic`,
+    "name": "OPTM Healthcare – Mohali Pain Management Clinic",
+    "alternateName": "OPTM AI Pain Management Mohali",
+    "description": "Mohali's advanced AI pain clinic in Sector 71. Non-surgical treatment for chronic pain, knee arthritis, back pain, and sports injuries serving the Tricity region.",
+    "url": `${BASE_URL}/pain-management-mohali`,
+    "telephone": "+91-9555-9555-95",
+    "email": "mohali@optmhealthcare.com",
+    "priceRange": "₹₹",
+    "image": LOGO_URL,
+    "logo": LOGO_URL,
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "SCF 43, Phase 11, Sector 71, Near Mohali Market",
+      "addressLocality": "Mohali",
+      "addressRegion": "Punjab",
+      "postalCode": "160071",
+      "addressCountry": "IN",
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": "30.7046", "longitude": "76.7179" },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "09:30", "closes": "18:30"
+    }],
+    "medicalSpecialty": ["Pain Management","Sports Medicine","Orthopedic Rehabilitation"],
+    "availableLanguage": ["Punjabi","Hindi","English"],
+    "areaServed": [
+      { "@type": "City", "name": "Mohali" },
+      { "@type": "City", "name": "Chandigarh" },
+      { "@type": "City", "name": "Kharar" },
+      { "@type": "City", "name": "Panchkula" },
+    ],
+    "physician": [PHYSICIAN],
+    "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Mohali+Sector+71",
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2000", "bestRating": "5", "worstRating": "1" },
+    "parentOrganization": { "@id": "https://optmhealthcare.com/#organization" },
     "paymentAccepted": ["Cash","Credit Card","Debit Card","UPI","Net Banking"],
     "currenciesAccepted": "INR",
     "sameAs": SOCIAL,

@@ -52,8 +52,7 @@ export default function KneeOsteoarthritisPage() {
               Grade 1–3 OA Can Be Reversed
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
-              Knee Osteoarthritis<br />
-              <span className="text-blue-200">Treated Without Replacement</span>
+              Knee Osteoarthritis — Natural Reversal
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto mb-8">
               89% of patients told they needed knee replacement surgery avoided it through OPTM's AI-guided phyto-molecular protocol. Find out if your knee qualifies.

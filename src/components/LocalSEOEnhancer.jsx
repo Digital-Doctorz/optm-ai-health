@@ -14,7 +14,7 @@ export default function LocalSEOEnhancer({ location, services, address, phone, h
       "@type": ["MedicalClinic", "LocalBusiness", "MedicalOrganization"],
       "name": `OPTM Healthcare - AI Pain Management ${location}`,
       "description": `India's leading AI-based pain management clinic in ${location}. Specializing in natural, drug-free chronic pain treatment with 97% success rate. Expert biomarker testing and personalized treatment plans.`,
-      "url": `https://www.optmhealthcare.com/pain-management-${location.toLowerCase()}`,
+      "url": `https://optmhealthcare.com/pain-management-${location.toLowerCase()}`,
       "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
       "logo": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png",
       "telephone": phone,
@@ -124,19 +124,19 @@ export default function LocalSEOEnhancer({ location, services, address, phone, h
                 "@type": "ListItem",
                 "position": 1,
                 "name": t('nav.home'),
-                "item": "https://www.optmhealthcare.com"
+                "item": "https://optmhealthcare.com"
               },
               {
                 "@type": "ListItem",
                 "position": 2,
                 "name": t('nav.locations'),
-                "item": "https://www.optmhealthcare.com/#locations"
+                "item": "https://optmhealthcare.com/#locations"
               },
               {
                 "@type": "ListItem",
                 "position": 3,
                 "name": `${t('pageContent.painManagement')} ${location}`,
-                "item": `https://www.optmhealthcare.com/pain-management-${location ? location.toLowerCase() : ''}`
+                "item": `https://optmhealthcare.com/pain-management-${location ? location.toLowerCase() : ''}`
               }
             ]
           })

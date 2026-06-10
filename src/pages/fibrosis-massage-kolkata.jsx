@@ -12,10 +12,10 @@ const PAGE_SCHEMA = {
   "@graph": [
     {
       "@type": "MedicalCondition",
-      "@id": "https://www.optmhealthcare.com/fibrosis-massage-kolkata#condition",
+      "@id": "https://optmhealthcare.com/fibrosis-massage-kolkata#condition",
       "name": "Soft Tissue Fibrosis",
       "alternateName": ["Scar Tissue", "Adhesive Fibrosis", "Post-Surgical Adhesions", "Myofascial Fibrosis"],
-      "url": "https://www.optmhealthcare.com/fibrosis-massage-kolkata",
+      "url": "https://optmhealthcare.com/fibrosis-massage-kolkata",
       "description": "Soft tissue fibrosis involves excess fibrous connective tissue (scar tissue) formation that restricts movement and causes chronic pain. OPTM Healthcare Kolkata provides specialized fibrosis massage therapy to break down scar tissue non-invasively.",
       "possibleTreatment": {
         "@type": "MedicalTherapy",
@@ -27,7 +27,7 @@ const PAGE_SCHEMA = {
     },
     {
       "@type": "MedicalClinic",
-      "@id": "https://www.optmhealthcare.com/pain-management-kolkata#clinic",
+      "@id": "https://optmhealthcare.com/pain-management-kolkata#clinic",
       "name": "OPTM Healthcare — Kolkata Fibrosis Therapy Clinic",
       "telephone": "+91-33-4008-5555",
       "address": {

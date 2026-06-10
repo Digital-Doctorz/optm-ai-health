@@ -11,17 +11,23 @@ import { useEffect } from 'react';
  *     url="/KneeOsteoarthritis"
  *     serviceType="MedicalTherapy"
  *     conditions={["Knee Osteoarthritis", "Knee Pain", "Cartilage Damage"]}
- *     locations={["delhi","kolkata","panchkula"]}
+ *     locations={["delhi","kolkata","panchkula","mohali"]}
+ *     bodyLocation="Knee"
+ *     howPerformed="AI biomarker diagnostics + phyto-molecular therapy + Movement RX rehabilitation"
+ *     followup="8-week monitored recovery with periodic biomarker reassessment"
+ *     status="ActiveActionStatus"
+ *     medicalSpecialty="Pain Management"
  *   />
  */
 
-const BASE_URL = 'https://www.optmhealthcare.com';
+const BASE_URL = 'https://optmhealthcare.com';
 const LOGO_URL = 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png';
 
 const LOCATION_META = {
   delhi:     { name: "New Delhi",   city: "New Delhi",  region: "Delhi",       phone: "+91-11-4059-5555" },
   kolkata:   { name: "Kolkata",     city: "Kolkata",    region: "West Bengal", phone: "+91-33-4008-5555" },
   panchkula: { name: "Panchkula",   city: "Panchkula",  region: "Haryana",     phone: "+91-99886-23407"  },
+  mohali:    { name: "Mohali",      city: "Mohali",     region: "Punjab",     phone: "+91-9555-9555-95" },
 };
 
 export default function ServiceSchema({
@@ -30,9 +36,14 @@ export default function ServiceSchema({
   url,
   serviceType = "MedicalTherapy",
   conditions = [],
-  locations = ["delhi", "kolkata", "panchkula"],
+  locations = ["delhi", "kolkata", "panchkula", "mohali"],
   successRate = null,
   priceRange = "₹990 onwards",
+  bodyLocation = null,
+  howPerformed = null,
+  followup = null,
+  status = null,
+  medicalSpecialty = null,
 }) {
   useEffect(() => {
     if (!name || !url) return;
@@ -77,6 +88,16 @@ export default function ServiceSchema({
         "availability": "https://schema.org/InStock",
         "validFrom": "2024-01-01",
       },
+      ...(bodyLocation ? { "bodyLocation": bodyLocation } : {}),
+      ...(howPerformed ? { "howPerformed": howPerformed } : {}),
+      ...(followup ? { "followup": followup } : {}),
+      ...(status ? { "status": `https://schema.org/${status}` } : {}),
+      ...(medicalSpecialty ? {
+        "medicalSpecialty": {
+          "@type": "MedicalSpecialty",
+          "name": medicalSpecialty
+        }
+      } : {}),
     };
 
     // 2. Per-location MedicalProcedure availability nodes
@@ -89,9 +110,9 @@ export default function ServiceSchema({
         "name": `${name} – ${meta.name}`,
         "description": `${description} Available at OPTM Healthcare ${meta.name} clinic.`,
         "procedureType": "https://schema.org/TherapeuticProcedure",
-        "followup": "Ongoing monitoring and personalised plan adjustments",
-        "howPerformed": "Non-surgical, using AI biomarker diagnostics and phyto-molecular therapy protocols",
-        "status": "https://schema.org/ActiveActionStatus",
+        "followup": followup || "Ongoing monitoring and personalised plan adjustments",
+        "howPerformed": howPerformed || "Non-surgical, using AI biomarker diagnostics and phyto-molecular therapy protocols",
+        "status": status ? `https://schema.org/${status}` : "https://schema.org/ActiveActionStatus",
         "location": {
           "@type": "MedicalClinic",
           "name": `OPTM Healthcare – ${meta.name}`,
@@ -119,7 +140,7 @@ export default function ServiceSchema({
     return () => {
       document.querySelectorAll('script[data-service-schema]').forEach(s => s.remove());
     };
-  }, [name, description, url, serviceType, conditions, locations, successRate, priceRange]);
+  }, [name, description, url, serviceType, conditions, locations, successRate, priceRange, bodyLocation, howPerformed, followup, status, medicalSpecialty]);
 
   return null;
 }

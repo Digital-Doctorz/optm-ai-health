@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Phone, Leaf, Dna, Activity, Brain, ArrowRight } from 'lucide-react';
+import { Phone, Leaf, Dna, Activity, Brain, ArrowRight, ChevronDown } from 'lucide-react';
+import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
@@ -28,6 +29,15 @@ const pillars = [
   { icon: Brain, title: "Nutritional Regeneration", desc: "Condition-specific micronutrient protocols that change the biochemical environment — enabling cartilage, tendon, and muscle regeneration." },
 ];
 
+const faqs2 = [
+  { q: "Is phyto-molecular therapy the same as herbal medicine?", a: "No. Our compounds are pharmaceutical-grade, clinically dosed plant extracts — standardised to active compound levels and supported by published peer-reviewed research, not traditional herbal medicine." },
+  { q: "How is this different from PRP (platelet-rich plasma)?", a: "PRP is an injection-based procedure relying on growth factors in your own blood. Our approach is fully oral and systemic — treating the whole biochemical environment, not just the injection site. No needles required." },
+  { q: "Is there published research behind OPTM's approach?", a: "Yes. Dr. Apurba Ganguly's research has been published in PubMed-indexed journals including the Caspian Journal of Internal Medicine. Studies document significant improvements in OA biomarkers, pain scores, and functional outcomes." },
+  { q: "How quickly does regenerative medicine work?", a: "Most patients experience initial improvement within 3-4 weeks. True tissue regeneration takes 3-6 months. Unlike surgery which has a fixed recovery timeline, regenerative healing continues to improve for 12+ months." },
+  { q: "Who is a good candidate for regenerative medicine?", a: "Good candidates include patients with Grade 1-3 osteoarthritis, tendon degeneration, disc degeneration, and those wanting to avoid surgery. We evaluate each patient's regenerative potential through our AI biomarker panel." },
+  { q: "Are there any side effects of phyto-molecular therapy?", a: "Side effects are extremely rare and mild when they occur — typically minor digestive sensitivity that resolves quickly. Unlike NSAIDs, steroids, or surgery, there are no significant risks." },
+];
+
 const faqs = [
   { q: "Is phyto-molecular therapy the same as herbal medicine?", a: "No. Our compounds are pharmaceutical-grade, clinically dosed plant extracts — standardised to active compound levels and supported by published peer-reviewed research, not traditional herbal medicine." },
   { q: "How is this different from PRP (platelet-rich plasma)?", a: "PRP is an injection-based procedure relying on growth factors in your own blood. Our approach is fully oral and systemic — treating the whole biochemical environment, not just the injection site. No needles required." },
@@ -37,6 +47,7 @@ const faqs = [
 export default function RegenerativeMedicinePage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
+  const [openFaq2, setOpenFaq2] = useState(null);
 
   return (
     <div className="min-h-screen bg-white">
@@ -56,8 +67,7 @@ export default function RegenerativeMedicinePage() {
               35 Years of Clinical Regenerative Research
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
-              Your Body Can Repair Itself.<br />
-              <span className="text-teal-200">We Show It How.</span>
+              Regenerative Medicine Therapy
             </h1>
             <p className="text-xl text-teal-100 max-w-3xl mx-auto mb-8">
               OPTM's regenerative approach doesn't block pain signals or cut out damaged tissue. We change the biological environment — so your body does the healing it was always capable of.
@@ -105,6 +115,82 @@ export default function RegenerativeMedicinePage() {
         </div>
       </section>
 
+      {/* Conditions Treated Regeneratively */}
+      <section className="py-16 bg-white">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">Conditions Treated with Regenerative Medicine</h2>
+          <p className="text-center text-gray-600 max-w-2xl mx-auto mb-10">Our phyto-molecular approach can regenerate a wide range of degenerated tissues</p>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+            {[
+              "Knee Osteoarthritis", "Cartilage Degeneration", "Disc Degeneration", "Tendon Injuries",
+              "Ligament Tears", "Frozen Shoulder", "Rotator Cuff Injury", "Meniscus Tears",
+              "Plantar Fasciitis", "Achilles Tendinopathy", "Muscle Degeneration", "Joint Stiffness"
+            ].map(condition => (
+              <div key={condition} className="bg-teal-50 rounded-lg p-3 border border-teal-100 text-center">
+                <span className="text-gray-800 font-medium text-sm">{condition}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* How Regenerative Medicine Works */}
+      <section className="py-20 bg-gray-50">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">The Regenerative Protocol: Timeline & Process</h2>
+          <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">Your body's natural repair mechanisms, activated and accelerated by precise molecular targeting</p>
+          <div className="max-w-4xl mx-auto space-y-5">
+            {[
+              { phase: "Week 1–2", title: "Deep Biomarker Mapping", detail: "Comprehensive blood analysis measuring 60+ biomarkers including inflammatory cytokines, growth factors, oxidative stress markers, and tissue repair capacity. Your unique regenerative potential is quantified." },
+              { phase: "Week 2–6", title: "Cellular Activation Phase", detail: "Pharmaceutical-grade phyto-molecular compounds target specific regeneration pathways. Anti-inflammatory compounds reduce catabolic environment while growth-promoting compounds activate tissue repair. Most patients feel initial improvements." },
+              { phase: "Week 6–12", title: "Active Tissue Regeneration", detail: "During this critical phase, collagen synthesis increases, cartilage matrix rebuilding occurs, and tendon/ligament structure strengthens. Movement RX begins to guide proper tissue alignment during regeneration." },
+              { phase: "Week 12–24", title: "Functional Remodeling", detail: "Newly regenerated tissue undergoes functional remodeling. Strengthening exercises integrate the repaired tissue into normal movement patterns. Follow-up biomarker panel confirms regenerative progress." },
+            ].map(({ phase, title, detail }) => (
+              <div key={phase} className="bg-white rounded-xl p-6 shadow-md border-l-4 border-teal-500">
+                <div className="flex items-start gap-4">
+                  <div className="bg-teal-600 text-white px-3 py-1 rounded-full text-sm font-bold whitespace-nowrap">{phase}</div>
+                  <div>
+                    <h3 className="font-bold text-gray-900 mb-2">{title}</h3>
+                    <p className="text-gray-600 leading-relaxed">{detail}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Cost Overview */}
+      <section className="py-20 bg-white">
+        <div className="max-w-6xl mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-3xl font-bold text-center text-gray-900 mb-6">Cost of Regenerative Medicine at OPTM</h2>
+            <p className="text-center text-gray-600 mb-8">Invest in regeneration — not temporary relief</p>
+            <div className="grid md:grid-cols-2 gap-6">
+              <div className="bg-teal-50 rounded-xl p-6 border border-teal-200">
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹990</h3>
+                <ul className="space-y-2 text-gray-700">
+                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> 60+ biomarker panel</li>
+                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Tissue regeneration potential assessment</li>
+                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Personalised regenerative protocol</li>
+                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Honest prognosis — no false promises</li>
+                </ul>
+              </div>
+              <div className="bg-green-50 rounded-xl p-6 border border-green-200">
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Regenerative Program</h3>
+                <ul className="space-y-2 text-gray-700">
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Custom-priced by condition and extent</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> All pharmaceutical-grade compounds included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Movement RX sessions included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Biomarker monitoring throughout</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> EMI options available</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Research backing */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
@@ -130,14 +216,16 @@ export default function RegenerativeMedicinePage() {
       {/* FAQs */}
       <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-3xl font-bold text-center text-gray-900 mb-10">FAQs</h2>
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-10">Frequently Asked Questions</h2>
           <div className="space-y-4">
-            {faqs.map((faq, i) => (
+            {faqs2.map((faq, i) => (
               <div key={i} className="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
-                <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-100 flex justify-between items-center">
-                  {faq.q} <span className="text-teal-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                <button onClick={() => setOpenFaq2(openFaq2 === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-100 flex justify-between items-center">
+                  {faq.q} <ChevronDown className={`w-5 h-5 text-teal-600 flex-shrink-0 transition-transform ${openFaq2 === i ? 'rotate-180' : ''}`} />
                 </button>
-                {openFaq === i && <div className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>}
+                <div className={`overflow-hidden transition-all duration-300 ease-in-out ${openFaq2 === i ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'}`}>
+                  <div className="px-6 pb-5 text-gray-600 leading-relaxed">{faq.a}</div>
+                </div>
               </div>
             ))}
           </div>
@@ -155,6 +243,31 @@ export default function RegenerativeMedicinePage() {
           </div>
         </div>
       </section>
+
+      {/* Medical Disclaimer */}
+      <div className="max-w-6xl mx-auto px-4 py-8">
+        <MedicalSafetyDisclaimer
+          condition="tissue degeneration"
+          emergencySymptoms={[
+            "Sudden, severe pain with trauma",
+            "Signs of infection (fever, swelling, redness)",
+            "Sudden inability to bear weight or use a limb",
+            "Progressive weakness or numbness"
+          ]}
+          surgeryIndications={[
+            "Grade 4 osteoarthritis with bone-on-bone",
+            "Complete tendon/ligament rupture",
+            "Structural instability requiring surgical correction",
+            "Failed regenerative protocol after 6 months"
+          ]}
+          contraindications={[
+            "Active pregnancy — requires medical clearance",
+            "Blood thinning medications — full disclosure required",
+            "Active cancer or chemotherapy",
+            "Active infection or recent surgery (within 6 weeks)"
+          ]}
+        />
+      </div>
 
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-teal-600 to-cyan-700 text-white text-center">

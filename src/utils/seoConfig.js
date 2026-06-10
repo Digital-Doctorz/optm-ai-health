@@ -3,7 +3,7 @@
  * Single source of truth for titles, descriptions, noindex rules, and schema
  */
 
-export const SITE_BASE_URL = 'https://www.optmhealthcare.com';
+export const SITE_BASE_URL = 'https://optmhealthcare.com';
 export const SITE_NAME = 'OPTM Healthcare';
 
 // Pages that must NEVER be indexed or appear in sitemap
@@ -46,13 +46,18 @@ export const getPageTitle = (pathname, pageData = {}) => {
     '/': 'OPTM Healthcare | Non-Surgical Pain Management',
     '/services': 'Pain Management Services — OPTM Healthcare | Kolkata, Delhi & Panchkula',
     '/blog': 'Pain Management Blog — Expert Insights by OPTM Healthcare',
+    '/about-us': 'About OPTM Healthcare — Dr. Apurba Ganguly & Our Medical Team',
     '/aboutus': 'About OPTM Healthcare — Dr. Apurba Ganguly & Our Medical Team',
     '/ourprocess': 'Our Treatment Process — AI Diagnosis to Pain-Free Living | OPTM Healthcare',
+    '/patient-stories': 'Patient Success Stories — Real Results from OPTM Healthcare',
     '/patientstories': 'Patient Success Stories — Real Results from OPTM Healthcare',
     '/expertise': 'Our Medical Expertise — OPTM AI Diagnostics & Phytotherapy | OPTM Healthcare',
     '/treatments': 'All Pain Treatments — Non-Surgical Options | OPTM Healthcare',
     '/research': 'Clinical Research & Evidence — OPTM Healthcare\'s Scientific Foundation',
     '/sitemap': 'Sitemap | All Pages | OPTM Healthcare India',
+    '/delhi': 'Pain Management Clinic in Delhi — South Extension | OPTM Healthcare',
+    '/kolkata': 'Pain Management Clinic in Kolkata — Salt Lake & Gariahat | OPTM Healthcare',
+    '/panchkula': 'Pain Management Clinic in Panchkula — Sector 11 | OPTM Healthcare',
     '/pain-management-delhi': 'Pain Management Clinic Delhi | Non-Surgical AI Diagnosis | OPTM',
     '/pain-management-kolkata': 'Pain Management Clinic Kolkata | Non-Surgical Treatment | OPTM',
     '/pain-management-panchkula': 'Pain Management Clinic Panchkula | AI Diagnostics | OPTM',
@@ -145,12 +150,17 @@ export const getPageDescription = (pathname, pageData = {}) => {
     '/': "India's leading AI-powered pain clinic. Non-surgical treatment for knee pain, slipped disc & frozen shoulder. Clinics in Kolkata, Delhi & Panchkula. Book free consultation.",
     '/services': "Explore OPTM's non-surgical treatments: knee osteoarthritis, slipped disc, frozen shoulder, sciatica & more. AI diagnostics + biomarker testing. Book today.",
     '/blog': "Expert articles on non-surgical pain treatment, AI diagnostics, phytotherapy & musculoskeletal health. Written by OPTM's medical team. Read & share.",
+    '/about-us': "Meet Dr. Apurba Ganguly, founder of OPTM Healthcare. 20+ years of expertise in non-surgical pain management, AI diagnostics & regenerative phytotherapy.",
     '/aboutus': "Meet Dr. Apurba Ganguly, founder of OPTM Healthcare. 20+ years of expertise in non-surgical pain management, AI diagnostics & regenerative phytotherapy.",
     '/ourprocess': "See how OPTM's 4-step process works: biomarker assessment → AI diagnosis → personalised phytotherapy → monitored recovery. No surgery, no injections.",
+    '/patient-stories': "Read verified patient testimonials from OPTM Healthcare. Patients share their journey from chronic pain to recovery — without surgery or steroids.",
     '/patientstories': "Read verified patient testimonials from OPTM Healthcare. Patients share their journey from chronic pain to recovery — without surgery or steroids.",
     '/expertise': "OPTM combines AI-powered biomarker analysis with advanced phytotherapy. Learn how our evidence-based approach achieves 94%+ success in pain reversal without surgery.",
     '/treatments': "Browse all conditions treated at OPTM: knee pain, back pain, frozen shoulder, sciatica, rheumatoid arthritis & more. Personalised, drug-free protocols.",
     '/research': "OPTM's treatments are backed by peer-reviewed research. Explore our published studies on phytotherapy, biomarker diagnostics & non-surgical pain reversal.",
+    '/delhi': "OPTM Healthcare's Delhi clinic in South Extension offers non-surgical treatment for knee pain, slipped disc, frozen shoulder & chronic pain. AI-powered biomarker diagnosis. Book online.",
+    '/kolkata': "OPTM Healthcare's Kolkata clinic offers non-surgical treatment for knee pain, slipped disc, frozen shoulder, sciatica & chronic pain. AI-powered diagnosis. Book online.",
+    '/panchkula': "OPTM Healthcare's Panchkula clinic in Sector 11 offers non-surgical treatment for knee pain, slipped disc, frozen shoulder & chronic pain. AI-powered diagnosis. Book online.",
     '/pain-management-delhi': 'Best non-surgical pain management clinic in Delhi. AI-powered diagnosis for knee pain, slipped disc & 30+ conditions. 94%+ success. Call +91-11-4059-5555.',
     '/pain-management-kolkata': 'Leading non-surgical pain management clinic in Kolkata (Gariahat). AI diagnostics for knee OA, sciatica & frozen shoulder. 94%+ success. Call +91-33-4008-5555.',
     '/pain-management-panchkula': 'Leading non-surgical pain management clinic in Panchkula. AI diagnostics for knee pain, slipped disc & sciatica. 94%+ success. Call +91-99886-23407.',

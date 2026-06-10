@@ -19,19 +19,19 @@ Single-page site.
 
 ## Conditions Treated
 
-- [Knee Osteoarthritis](https://optmhealthcare.com/KneeOsteoarthritis)
-- [Degenerative Disc Disease](https://optmhealthcare.com/DegenerativeDiscDisease)
-- [Cervical Spondylosis](https://optmhealthcare.com/CervicalSpondylosis)
-- [Sciatica](https://optmhealthcare.com/Sciatica)
+- [Knee Osteoarthritis](https://optmhealthcare.com/knee-osteoarthritis)
+- [Degenerative Disc Disease](https://optmhealthcare.com/degenerative-disc-disease)
+- [Cervical Spondylosis](https://optmhealthcare.com/cervical-spondylosis)
+- [Sciatica](https://optmhealthcare.com/sciatica)
 - [Chronic Back Pain – Delhi](https://optmhealthcare.com/chronic-back-pain-treatment-delhi)
 - [Chronic Back Pain – Kolkata](https://optmhealthcare.com/chronic-back-pain-treatment-kolkata)
 - [Chronic Back Pain – Panchkula](https://optmhealthcare.com/chronic-back-pain-treatment-panchkula)
 
 ## Our Science
 
-- [AI-Powered Diagnosis](https://optmhealthcare.com/AIPoweredDiagnosis)
-- [Advanced Phytotherapy](https://optmhealthcare.com/AdvancedPhytotherapy)
-- [Bio-Musculo Index](https://optmhealthcare.com/BioMusculoIndex)
+- [AI-Powered Diagnosis](https://optmhealthcare.com/ai-powered-diagnosis)
+- [Advanced Phytotherapy](https://optmhealthcare.com/advanced-phytotherapy)
+- [Bio-Musculo Index](https://optmhealthcare.com/bio-musculo-index)
 
 ## Clinic Locations
 
@@ -41,10 +41,10 @@ Single-page site.
 
 ## About & Trust
 
-- [Our Process](https://optmhealthcare.com/OurProcess)
-- [Patient Stories](https://optmhealthcare.com/PatientStories)
-- [Our Expertise](https://optmhealthcare.com/Expertise)
-- [About Us](https://optmhealthcare.com/AboutUs)
+- [Our Process](https://optmhealthcare.com/our-process)
+- [Patient Stories](https://optmhealthcare.com/patient-stories)
+- [Our Expertise](https://optmhealthcare.com/expertise)
+- [About Us](https://optmhealthcare.com/about-us)
 - [Blog](https://optmhealthcare.com/blog)
 
 ## Topics Covered

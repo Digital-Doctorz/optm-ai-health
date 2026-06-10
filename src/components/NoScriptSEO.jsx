@@ -13,7 +13,7 @@ export default function NoScriptSEO() {
         <article itemScope itemType="https://schema.org/MedicalOrganization">
           <h2 itemProp="name">OPTM Healthcare — India's Leading Non-Surgical Pain Management Clinic</h2>
           <span itemProp="telephone">+91-95559-55595</span>
-          <link itemProp="url" href="https://www.optmhealthcare.com" />
+          <link itemProp="url" href="https://optmhealthcare.com" />
           <p itemProp="description">
             OPTM Healthcare is India's most advanced non-surgical pain management and musculoskeletal treatment center.
             Using proprietary AI-powered diagnosis, the BioMusculo Index, and advanced phytotherapy, OPTM successfully
@@ -222,7 +222,7 @@ export default function NoScriptSEO() {
           <section>
             <h2>Contact OPTM Healthcare</h2>
             <p>National Helpline: <a href="tel:+919555955595">+91-95559-55595</a></p>
-            <p>Website: <a href="https://www.optmhealthcare.com">https://www.optmhealthcare.com</a></p>
+            <p>Website: <a href="https://optmhealthcare.com">https://optmhealthcare.com</a></p>
             <p>Free Assessment available at all clinic locations. Call +91-9555-9555-95 to book.</p>
           </section>
         </article>

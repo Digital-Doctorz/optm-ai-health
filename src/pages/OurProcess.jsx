@@ -42,10 +42,10 @@ export default function OurProcessPage() {
     schemaScript.textContent = JSON.stringify({
       "@context": "https://schema.org",
       "@type": "MedicalTherapy",
-      "@id": "https://www.optmhealthcare.com/OurProcess#therapy",
+      "@id": "https://optmhealthcare.com/OurProcess#therapy",
       "name": "OPTM 4-Step Non-Surgical Pain Relief Protocol",
       "description": "OPTM Healthcare's scientifically proven 4-step treatment protocol: AI-powered muscle age diagnostic → expert consultation and personalized plan → natural phyto-molecular therapy → ongoing biomarker monitoring and optimization.",
-      "recognizingAuthority": { "@id": "https://www.optmhealthcare.com/#organization" },
+      "recognizingAuthority": { "@id": "https://optmhealthcare.com/#organization" },
       "relevantSpecialty": "Pain Management",
       "study": {
         "@type": "MedicalTrial",
@@ -153,25 +153,25 @@ export default function OurProcessPage() {
                 "@type": "HowToStep",
                 "name": "AI Assessment & Pain Diagnosis",
                 "text": "Our process begins with a revolutionary AI-powered muscle age diagnostic and biomarker test. This reveals the true source of chronic pain, achieving 97% diagnostic accuracy by analyzing factors invisible to traditional MRIs.",
-                "url": "https://www.optmhealthcare.com/#process"
+                "url": "https://optmhealthcare.com/#process"
               },
               {
                 "@type": "HowToStep",
                 "name": "Expert Consultation & Personalized Plan",
                 "text": "Based on the diagnostic results, our chronic pain specialists create a custom healing blueprint. This includes a personalized treatment protocol, a clear healing timeline, and preventative strategies.",
-                "url": "https://www.optmhealthcare.com/#process"
+                "url": "https://optmhealthcare.com/#process"
               },
               {
                 "@type": "HowToStep",
                 "name": "Natural Phyto-Molecular Therapy",
                 "text": "We administer evidence-based, natural plant-therapies (phytotherapy) combined with personalized Movement RX protocols. This combination works to reverse muscle degeneration naturally, with zero side effects.",
-                "url": "https://www.optmhealthcare.com/#process"
+                "url": "https://optmhealthcare.com/#process"
               },
               {
                 "@type": "HowToStep",
                 "name": "Ongoing Care & Optimization",
                 "text": "To ensure lasting results, we conduct regular biomarker monitoring and make adjustments to your treatment plan as needed. This continuous optimization provides sustained pain relief and prevents future issues.",
-                "url": "https://www.optmhealthcare.com/#process"
+                "url": "https://optmhealthcare.com/#process"
               }
             ]
           })

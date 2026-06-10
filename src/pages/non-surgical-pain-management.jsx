@@ -58,7 +58,7 @@ export default function NonSurgicalPainManagementPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <Shield className="w-16 h-16 mx-auto mb-4 text-green-200" />
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4">Pain Relief Without Surgery</h1>
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4">Non-Surgical Pain Management Clinic</h1>
             <p className="text-xl sm:text-2xl text-green-100 max-w-4xl mx-auto">
               Discover the power of healing your body naturally. Our non-surgical solutions have helped over 98% of our patients avoid invasive procedures.
             </p>

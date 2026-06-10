@@ -24,10 +24,10 @@ export default function SEOOptimizer({
     const organizationSchema = {
       "@context": "https://schema.org",
       "@type": ["MedicalBusiness", "MedicalClinic"],
-      "@id": "https://www.optmhealthcare.com/#organization",
+      "@id": "https://optmhealthcare.com/#organization",
       "name": "OPTM Healthcare",
       "alternateName": "OPTM AI Health Care",
-      "url": "https://www.optmhealthcare.com",
+      "url": "https://optmhealthcare.com",
       "logo": {
         "@type": "ImageObject",
         "url": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png",
@@ -74,17 +74,17 @@ export default function SEOOptimizer({
     const websiteSchema = {
       "@context": "https://schema.org",
       "@type": "WebSite",
-      "@id": "https://www.optmhealthcare.com/#website",
-      "url": "https://www.optmhealthcare.com",
+      "@id": "https://optmhealthcare.com/#website",
+      "url": "https://optmhealthcare.com",
       "name": "OPTM Healthcare",
       "publisher": {
-        "@id": "https://www.optmhealthcare.com/#organization"
+        "@id": "https://optmhealthcare.com/#organization"
       },
       "potentialAction": {
         "@type": "SearchAction",
         "target": {
           "@type": "EntryPoint",
-          "urlTemplate": "https://www.optmhealthcare.com/blog?search={search_term_string}"
+          "urlTemplate": "https://optmhealthcare.com/blog?search={search_term_string}"
         },
         "query-input": "required name=search_term_string"
       }
@@ -94,13 +94,13 @@ export default function SEOOptimizer({
     const breadcrumbSchema = {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
-      "@id": "https://www.optmhealthcare.com/#breadcrumb",
+      "@id": "https://optmhealthcare.com/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://www.optmhealthcare.com"
+          "item": "https://optmhealthcare.com"
         }
       ]
     };
@@ -111,7 +111,7 @@ export default function SEOOptimizer({
         "@type": "ListItem",
         "position": 2,
         "name": page.name,
-        "item": `https://www.optmhealthcare.com${page.url}`
+        "item": `https://optmhealthcare.com${page.url}`
       });
     }
 
@@ -121,7 +121,7 @@ export default function SEOOptimizer({
       faqSchema = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        "@id": `https://www.optmhealthcare.com${page?.url || '/'}#faq`,
+        "@id": `https://optmhealthcare.com${page?.url || '/'}#faq`,
         "mainEntity": faqData.map(faq => ({
           "@type": "Question",
           "name": faq.question,
@@ -141,7 +141,7 @@ const totalRating = reviews.reduce((acc, curr) => acc + (curr.rating || 0), 0);
       aggregateRatingSchema = {
         "@context": "https://schema.org",
         "@type": "AggregateRating",
-        "@id": "https://www.optmhealthcare.com/#reviews",
+        "@id": "https://optmhealthcare.com/#reviews",
         "name": "OPTM Healthcare Patient Reviews",
         "aggregateRating": {
           "@type": "AggregateRating",
@@ -209,9 +209,9 @@ const totalRating = reviews.reduce((acc, curr) => acc + (curr.rating || 0), 0);
     const practiceSchema = {
       "@context": "https://schema.org",
       "@type": "MedicalOrganization",
-      "@id": "https://www.optmhealthcare.com/#medorg",
+      "@id": "https://optmhealthcare.com/#medorg",
       "name": "OPTM Healthcare",
-      "url": "https://www.optmhealthcare.com",
+      "url": "https://optmhealthcare.com",
       "medicalSpecialty": [
         "https://schema.org/PainMedicine",
         "https://schema.org/Physiatry",
@@ -254,7 +254,7 @@ const totalRating = reviews.reduce((acc, curr) => acc + (curr.rating || 0), 0);
     }
     
     // Construct canonical URL
-    const baseUrl = "https://www.optmhealthcare.com";
+    const baseUrl = "https://optmhealthcare.com";
     const cleanPath = page?.url ? page.url.split('?')[0] : window.location.pathname;
     // Ensure no trailing slash unless it's root, or consistently handle them. 
     // Here we'll just join base + path

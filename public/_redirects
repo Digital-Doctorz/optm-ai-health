@@ -46,5 +46,29 @@
 # Main page
 /Home                               /                                    301!
 
+# ── Deleted Mohali pages → Panchkula equivalent ───────────────────────────────
+/adhesive-capsulitis-treatment-mohali      /frozen-shoulder-therapy-panchkula        301!
+/best-slipped-disc-treatment-mohali        /best-slipped-disc-treatment-panchkula     301!
+/best-sports-injury-treatment-mohali       /panchkula                                 301!
+/chronic-back-pain-treatment-mohali        /chronic-back-pain-treatment-panchkula     301!
+/clinic-for-ankle-heel-spur-mohali         /panchkula                                 301!
+/failed-back-surgery-syndrome-expert-mohali /panchkula                                301!
+/fibrosis-massage-mohali                   /panchkula                                 301!
+/frozen-shoulder-therapy-mohali            /frozen-shoulder-therapy-panchkula         301!
+/holistic-spinal-degeneration-care-mohali  /panchkula                                 301!
+/joints-health-clinic-mohali               /panchkula                                 301!
+/knee-joint-degeneration-therapy-mohali    /knee-joint-degeneration-therapy-panchkula 301!
+/migraine-specialist-mohali                /panchkula                                 301!
+/mohali-osteoarthritis-clinic              /panchkula                                 301!
+/natural-gout-treatment-mohali             /panchkula                                 301!
+/neck-spondylosis-doctor-mohali            /panchkula                                 301!
+/pain-management-mohali                    /pain-management-panchkula                 301!
+/pcos-natural-treatment-mohali             /pcos-natural-treatment-delhi              301!
+/pelvic-floor-clinic-mohali                /panchkula                                 301!
+/psychosomatic-pain-therapist-mohali       /panchkula                                 301!
+/rheumatoid-arthritis-relief-mohali        /rheumatoid-arthritis-relief-panchkula     301!
+/urinary-incontinence-clinic-mohali        /panchkula                                 301!
+/varicose-vein-relief-mohali               /panchkula                                 301!
+
 # ── SPA fallback — must be LAST ───────────────────────────────────────────────
 /*    /index.html   200

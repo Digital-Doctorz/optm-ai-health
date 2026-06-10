@@ -25,7 +25,7 @@ export default function MedicalConditionSchema({
     const conditionSchema = {
       "@context": "https://schema.org",
       "@type": "MedicalCondition",
-      "@id": `https://www.optmhealthcare.com/#${icd10Code}`,
+      "@id": `https://optmhealthcare.com/#${icd10Code}`,
       "name": conditionName,
       "code": {
         "@type": "MedicalCode",

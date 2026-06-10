@@ -20,7 +20,7 @@ export default function PainManagementPanchkula() {
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": "MedicalClinic",
-    "@id": "https://www.optmhealthcare.com/pain-management-panchkula#clinic",
+    "@id": "https://optmhealthcare.com/pain-management-panchkula#clinic",
     "name": "OPTM Healthcare - Panchkula Clinic",
     "description": "Advanced AI-powered pain management clinic in Panchkula, Haryana. Specializing in natural, non-surgical treatment for chronic pain, knee osteoarthritis, back pain, and joint disorders.",
     "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",

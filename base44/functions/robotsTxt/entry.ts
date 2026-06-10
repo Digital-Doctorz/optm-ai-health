@@ -51,10 +51,10 @@ Disallow: /booking/
 Disallow: /payment/
 
 # Sitemap location
-Sitemap: https://www.optmhealthcare.com/sitemap.xml
+Sitemap: https://optmhealthcare.com/sitemap.xml
 
 # AI Ingestion Roadmap
-# For structured medical content guidance, see: https://www.optmhealthcare.com/llms.txt
+# For structured medical content guidance, see: https://optmhealthcare.com/llms.txt
 `;
 
   return new Response(robotsTxt, {

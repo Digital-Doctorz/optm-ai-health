@@ -30,7 +30,7 @@ export default function PhysicianSchema({
     const physicianSchema = {
       "@context": "https://schema.org",
       "@type": "Physician",
-      "@id": "https://www.optmhealthcare.com/#dr-apurba-ganguly",
+      "@id": "https://optmhealthcare.com/#dr-apurba-ganguly",
       "name": name,
       "honorificPrefix": "Dr.",
       "givenName": name.split(' ')[1],
@@ -38,7 +38,7 @@ export default function PhysicianSchema({
       "jobTitle": `Founder & Principal Investigator`,
       "worksFor": {
         "@type": "MedicalBusiness",
-        "@id": "https://www.optmhealthcare.com/#organization",
+        "@id": "https://optmhealthcare.com/#organization",
         "name": affiliation
       },
       "hasCredential": [
