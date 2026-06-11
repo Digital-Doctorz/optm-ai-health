@@ -5,7 +5,6 @@ import { Phone, CheckCircle, Leaf } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 
 const schema = {
   "@context": "https://schema.org",
@@ -57,7 +56,7 @@ export default function CartilageRegenerationKnee() {
               Science Deep-Dive
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
-              How to Regenerate<br />
+              How to Regenerate{' '}<br />
               <span className="text-emerald-200">Knee Cartilage Naturally</span>
             </h1>
             <p className="text-xl text-emerald-100 max-w-3xl mx-auto mb-8">
@@ -240,7 +239,7 @@ export default function CartilageRegenerationKnee() {
               ["/avoid-knee-replacement", "Avoid Knee Replacement"],
               ["/phytotherapy-knee-pain", "Phytotherapy for Knee Pain"],
               ["/knee-cartilage-damage", "Cartilage Damage (Clinical)"],
-              ["/AdvancedPhytotherapy", "Phytotherapy Science"],
+              ["/advanced-phytotherapy", "Phytotherapy Science"],
             ].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-emerald-50 text-emerald-700 rounded-full text-sm font-medium hover:bg-emerald-100 border border-emerald-200 transition-colors">{label}</Link>
             ))}
@@ -259,14 +258,7 @@ export default function CartilageRegenerationKnee() {
         </div>
       </section>
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="4 min"
-        />
-      </div>
+      
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>

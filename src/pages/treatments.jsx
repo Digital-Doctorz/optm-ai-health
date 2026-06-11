@@ -534,10 +534,10 @@ export default function TreatmentsPage() {
               <div className="bg-white rounded-xl p-6 shadow-md border border-gray-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹990</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> AI biomarker blood analysis</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Comprehensive physical exam</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Personalised treatment protocol</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> No obligation — honest prognosis</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-green-50 rounded-xl p-6 shadow-md border border-green-200">

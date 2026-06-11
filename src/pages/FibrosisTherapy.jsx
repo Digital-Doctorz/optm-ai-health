@@ -1,13 +1,11 @@
 import React, { useState } from 'react';
 import { useLanguage } from '../components/hooks/useLanguage';
-import { Phone, CheckCircle, Activity, ShieldCheck } from 'lucide-react';
+import { Phone, CheckCircle, Activity, ShieldCheck} from 'lucide-react';
 import ImageOptimizer from '../components/ImageOptimizer';
 import SEOOptimizer from '../components/SEOOptimizer';
-import MedicallyReviewedBy from '../components/MedicallyReviewedBy';
 import DataVisualization from '../components/DataVisualization';
 import { Link } from 'react-router-dom';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalAuthorByline from '../components/MedicalAuthorByline';
 
 export default function FibrosisTherapy() {
   const { t } = useLanguage();
@@ -42,13 +40,13 @@ export default function FibrosisTherapy() {
   return (
     <>
       <SEOOptimizer 
-        page={{ name: "Fibrosis Therapy", url: "/FibrosisTherapy" }}
+        page={{ name: "Fibrosis Therapy", url: "/fibrosis-therapy" }}
         customSchema={pageSchema}
         faqData={faqData}
       />
       <BreadcrumbSchema breadcrumbs={[
         { name: "Treatments", url: "/treatments" },
-        { name: "Fibrosis Therapy", url: "/FibrosisTherapy" }
+        { name: "Fibrosis Therapy", url: "/fibrosis-therapy" }
       ]} />
       
       <div className="min-h-screen bg-white">
@@ -66,8 +64,6 @@ export default function FibrosisTherapy() {
                 <p className="text-xl text-gray-600 mb-8 font-medium">
                   {t('muscleFibrosis.heroSubtitle')}
                 </p>
-                
-                <MedicallyReviewedBy />
                 
                 <div className="flex flex-wrap gap-4 mt-6">
                   <a href="tel:+919555955595" className="bg-green-600 text-white px-8 py-3 rounded-full font-bold hover:bg-green-700 transition-colors flex items-center">
@@ -208,7 +204,7 @@ export default function FibrosisTherapy() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <p className="text-gray-500 text-sm mb-4">Related treatments</p>
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/non-surgical-pain-management", "Non-Surgical Pain Management"], ["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/SpinePainTreatment", "Spine Pain Treatment"], ["/CervicalSpondylosis", "Cervical Spondylosis"]].map(([href, label]) => (
+            {[["/non-surgical-pain-management", "Non-Surgical Pain Management"], ["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/spine-pain-treatment", "Spine Pain Treatment"], ["/cervical-spondylosis", "Cervical Spondylosis"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-green-50 text-green-700 rounded-full text-sm font-medium hover:bg-green-100 border border-green-200 transition-colors">
                 {label}
               </Link>
@@ -219,11 +215,7 @@ export default function FibrosisTherapy() {
 
       {/* Medical Author Byline */}
       <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="5 min"
-        />
+        
       </div>
     </>
   );

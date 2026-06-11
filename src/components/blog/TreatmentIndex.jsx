@@ -8,9 +8,9 @@ const TreatmentIndex = () => {
       title: "Core Specialties",
       icon: <Microscope className="w-5 h-5 text-green-600" />,
       links: [
-        { name: "AI Powered Diagnosis", href: "/AIPoweredDiagnosis" },
-        { name: "Advanced Phytotherapy", href: "/AdvancedPhytotherapy" },
-        { name: "Bio Musculo Index", href: "/BioMusculoIndex" },
+        { name: "AI Powered Diagnosis", href: "/ai-powered-diagnosis" },
+        { name: "Advanced Phytotherapy", href: "/advanced-phytotherapy" },
+        { name: "Bio Musculo Index", href: "/bio-musculo-index" },
         { name: "Biomarker Diagnostics", href: "/biomarker-diagnostics" },
         { name: "AI Pain Diagnosis Test", href: "/ai-pain-diagnosis-test" }
       ]
@@ -19,10 +19,10 @@ const TreatmentIndex = () => {
       title: "Spine & Back",
       icon: <Activity className="w-5 h-5 text-blue-600" />,
       links: [
-        { name: "Cervical Spondylosis", href: "/CervicalSpondylosis" },
-        { name: "Degenerative Disc Disease", href: "/DegenerativeDiscDisease" },
-        { name: "Sciatica Treatment", href: "/Sciatica" },
-        { name: "Spine Pain Treatment", href: "/SpinePainTreatment" },
+        { name: "Cervical Spondylosis", href: "/cervical-spondylosis" },
+        { name: "Degenerative Disc Disease", href: "/degenerative-disc-disease" },
+        { name: "Sciatica Treatment", href: "/sciatica" },
+        { name: "Spine Pain Treatment", href: "/spine-pain-treatment" },
         { name: "Best Slipped Disc Delhi", href: "/best-slipped-disc-treatment-delhi" }
       ]
     },
@@ -30,7 +30,7 @@ const TreatmentIndex = () => {
       title: "Joints & Limbs",
       icon: <HeartPulse className="w-5 h-5 text-red-600" />,
       links: [
-        { name: "Knee Osteoarthritis", href: "/KneeOsteoarthritis" },
+        { name: "Knee Osteoarthritis", href: "/knee-osteoarthritis" },
         { name: "Avoid Knee Surgery", href: "/avoid-knee-surgery-protocol" },
         { name: "Frozen Shoulder Therapy", href: "/frozen-shoulder-therapy-delhi" },
         { name: "Ankle Heel Spur Clinic", href: "/clinic-for-ankle-heel-spur-kolkata" },
@@ -44,7 +44,7 @@ const TreatmentIndex = () => {
         { name: "Migraine Specialist", href: "/migraine-specialist-delhi" },
         { name: "PCOS Natural Treatment", href: "/pcos-natural-treatment-delhi" },
         { name: "Urinary Incontinence", href: "/urinary-incontinence-clinic-delhi" },
-        { name: "Fibrosis Therapy", href: "/FibrosisTherapy" },
+        { name: "Fibrosis Therapy", href: "/fibrosis-therapy" },
         { name: "Pelvic Floor Rehabilitation", href: "/urinary-incontinence-clinic-delhi" }
       ]
     }

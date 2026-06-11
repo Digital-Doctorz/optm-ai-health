@@ -6,7 +6,6 @@ import SEOOptimizer from '../components/SEOOptimizer';
 import LocalBusinessSchema from '../components/LocalBusinessSchema';
 import HeroSection from '../components/HeroSection';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalAuthorByline from '../components/MedicalAuthorByline';
 import AppointmentModal from '../components/AppointmentModal';
 import { motion } from 'framer-motion';
 
@@ -31,7 +30,7 @@ export default function Kolkata() {
       <SEOOptimizer page={{ name: 'Kolkata', url: '/kolkata' }} customSchema={schema} />
 
       <div className="sr-only">
-        <h1>Pain Management Clinic in Kolkata — Salt Lake</h1>
+        <h1>Pain Management Clinic in Kolkata — Gariahat</h1>
         <p>Expert non-surgical treatments for knee pain, back pain, and joint issues at our state-of-the-art clinic in Kolkata.</p>
       </div>
 
@@ -150,11 +149,11 @@ export default function Kolkata() {
             <div>
               <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">Visit OPTM Kolkata Clinic</h2>
               <div className="space-y-2 text-gray-600">
-                <p className="flex items-center gap-2"><MapPin className="w-5 h-5 text-purple-600 flex-shrink-0" /> New Town, Kolkata – Easily accessible from Salt Lake, Rajarhat & Dum Dum</p>
-                <p className="flex items-center gap-2"><Phone className="w-5 h-5 text-purple-600 flex-shrink-0" /> +91-33-6826-8888</p>
-                <p>Monday – Saturday, 10:00 AM – 7:00 PM</p>
+                <p className="flex items-center gap-2"><MapPin className="w-5 h-5 text-purple-600 flex-shrink-0" /> 145, Rash Behari Avenue, Gariahat – Easily accessible from Ballygunge, Tollygunge, Jadavpur & Lake Gardens</p>
+                <p className="flex items-center gap-2"><Phone className="w-5 h-5 text-purple-600 flex-shrink-0" /> +91-33-4008-5555</p>
+                <p>Monday – Saturday, 10:00 AM – 8:00 PM</p>
               </div>
-              <p className="mt-4 text-gray-600">Conveniently located in New Town, serving patients from Salt Lake, Rajarhat, Dum Dum, and all areas of Kolkata and West Bengal.</p>
+              <p className="mt-4 text-gray-600">Conveniently located at Rash Behari Avenue in Gariahat, serving patients from Ballygunge, Tollygunge, Jadavpur, Lake Gardens, and all areas of Kolkata and West Bengal.</p>
             </div>
             <button onClick={() => setIsBookingModalOpen(true)} className="bg-purple-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-purple-700 transition text-center whitespace-nowrap">
               Book ₹990 Assessment
@@ -167,7 +166,7 @@ export default function Kolkata() {
         <h2 className="text-3xl md:text-4xl font-bold text-center mb-8">Frequently Asked Questions About OPTM Kolkata</h2>
         <div className="max-w-3xl mx-auto space-y-4">
           {[
-            { q: "Where is OPTM Kolkata located?", a: "OPTM Kolkata is located in New Town, conveniently accessible from Salt Lake, Rajarhat, Dum Dum, and all parts of Kolkata. We serve patients from across West Bengal and neighboring states." },
+            { q: "Where is OPTM Kolkata located?", a: "OPTM Kolkata is located at 145, Rash Behari Avenue, Gariahat, conveniently accessible from Ballygunge, Tollygunge, Jadavpur, Lake Gardens, and all parts of Kolkata. We serve patients from across West Bengal and neighboring states." },
             { q: "What makes OPTM Kolkata different from other pain clinics in the city?", a: "Unlike Daradia Pain Clinic (interventional injections) or Samobathi (physiotherapy), OPTM uses AI biomarker diagnostics with phyto-molecular therapy — no injections, no drugs, no surgery. We treat the molecular root cause, not just symptoms." },
             { q: "Does OPTM Kolkata offer the same treatment as the Delhi clinic?", a: "Yes — all OPTM clinics follow the same standardized, evidence-based protocol. You receive identical quality care whether you visit Delhi, Kolkata, or Panchkula, with the same AI diagnostics and phyto-molecular therapy." },
             { q: "How do I book an appointment at OPTM Kolkata?", a: "Book online by clicking the 'Book Assessment' button, or call +91-33-6826-8888. We offer same-week appointments and flexible scheduling." }
@@ -183,7 +182,7 @@ export default function Kolkata() {
         </div>
       </section>
 
-      <MedicalAuthorByline lastUpdated="2026-05-01" nextReviewDue="2026-08-01" readTime="3 min" />
+      
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </>
   );

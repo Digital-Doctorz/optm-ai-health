@@ -78,7 +78,7 @@ const LayoutContent = ({ children, currentPageName }) => {
       if (basePath === "osteoarthritis") return "/kolkata-osteoarthritis-clinic";
       if (basePath === "knee-joint") return "/knee-joint-degeneration-therapy-kolkata";
       if (basePath === "frozen-shoulder") return "/frozen-shoulder-therapy-kolkata";
-      if (basePath === "rheumatoid") return "/rheumatoid-arthritis-relief-kolkata";
+    if (basePath === "rheumatoid") return "/rheumatoid-arthritis-relief-delhi";
       if (basePath === "fibrosis") return "/fibrosis-massage-kolkata";
       if (basePath === "migraine") return "/migraine-specialist-kolkata";
       if (basePath === "pcos") return "/pcos-natural-treatment-kolkata";
@@ -105,7 +105,7 @@ const LayoutContent = ({ children, currentPageName }) => {
     if (basePath === "pcos") return "/pcos-natural-treatment-delhi";
     if (basePath === "incontinence") return "/urinary-incontinence-clinic-delhi";
     if (basePath === "varicose") return "/varicose-vein-relief-delhi";
-    if (basePath === "sciatica") return "/Sciatica";
+    if (basePath === "sciatica") return "/sciatica";
     
     return "/";
   };
@@ -120,6 +120,11 @@ const LayoutContent = ({ children, currentPageName }) => {
     { name: t('nav.kolkataClinic'), href: "/pain-management-kolkata" },
     { name: t('nav.panchkulaClinic'), href: "/pain-management-panchkula" },
   ];
+  const cityHubs = [
+    { name: t('nav.delhiClinic'), href: "/delhi" },
+    { name: t('nav.kolkataClinic'), href: "/kolkata" },
+    { name: t('nav.panchkulaClinic'), href: "/panchkula" },
+  ];
 
   const navCategories = [
     {
@@ -128,9 +133,9 @@ const LayoutContent = ({ children, currentPageName }) => {
         { name: t('footer.slippedDisc'), href: getActiveRoute("slipped-disc") },
         { name: t('footer.chronicBackPain'), href: getActiveRoute("back-pain") },
         { name: t('footer.sciatica'), href: getActiveRoute("sciatica") },
-        { name: t('footer.degenerativeDisc'), href: "/DegenerativeDiscDisease" },
-        { name: t('footer.cervicalSpondylosis'), href: "/CervicalSpondylosis" },
-        { name: t('footer.spinePain'), href: "/SpinePainTreatment" }
+        { name: t('footer.degenerativeDisc'), href: "/degenerative-disc-disease" },
+        { name: t('footer.cervicalSpondylosis'), href: "/cervical-spondylosis" },
+        { name: t('footer.spinePain'), href: "/spine-pain-treatment" }
       ]
     },
     {
@@ -153,7 +158,7 @@ const LayoutContent = ({ children, currentPageName }) => {
         { name: t('footer.varicoseVeinRelief'), href: getActiveRoute("varicose") },
         { name: t('footer.chronicPainRelief'), href: "/chronic-pain-treatment" },
         { name: t('footer.naturalPainRelief'), href: "/natural-pain-relief" },
-        { name: t('footer.fibrosisTherapy'), href: "/FibrosisTherapy" }
+        { name: t('footer.fibrosisTherapy'), href: "/fibrosis-therapy" }
       ]
     },
     {
@@ -177,9 +182,9 @@ const LayoutContent = ({ children, currentPageName }) => {
   ];
 
   const sciencePages = [
-    { name: t('conditions.bioMusculoIndex'), href: "/BioMusculoIndex" },
-    { name: t('conditions.aiDiagnosis'), href: "/AIPoweredDiagnosis" },
-    { name: t('conditions.phytotherapy'), href: "/AdvancedPhytotherapy" }
+    { name: t('conditions.bioMusculoIndex'), href: "/bio-musculo-index" },
+    { name: t('conditions.aiDiagnosis'), href: "/ai-powered-diagnosis" },
+    { name: t('conditions.phytotherapy'), href: "/advanced-phytotherapy" }
   ];
 
   return (
@@ -334,9 +339,9 @@ const LayoutContent = ({ children, currentPageName }) => {
               </div>
 
               <Link to="/treatments" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.allTreatments')}</Link>
-              <Link to="/OurProcess" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.process')}</Link>
+              <Link to="/our-process" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.process')}</Link>
               <Link to="/patient-stories" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.successStories')}</Link>
-              <Link to="/AboutUs" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.aboutUs')}</Link>
+              <Link to="/about-us" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.aboutUs')}</Link>
               <Link to="/blog" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.blog')}</Link>
 
               {/* Spacer */}
@@ -362,6 +367,20 @@ const LayoutContent = ({ children, currentPageName }) => {
                           <Link to={loc.href} onClick={() => setActiveMenu(null)}
                             className="block px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-700 rounded-lg transition-colors font-medium">
                             {loc.name}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                    <h4 className="text-xs font-bold uppercase tracking-widest text-gray-400 mt-4 mb-2 flex items-center gap-1.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-gray-300"></span>
+                      City Hubs
+                    </h4>
+                    <ul className="space-y-1">
+                      {cityHubs.map((hub) => (
+                        <li key={hub.href}>
+                          <Link to={hub.href} onClick={() => setActiveMenu(null)}
+                            className="block px-3 py-2 text-sm text-gray-500 hover:bg-gray-50 hover:text-gray-700 rounded-lg transition-colors">
+                            {hub.name}
                           </Link>
                         </li>
                       ))}
@@ -418,6 +437,16 @@ const LayoutContent = ({ children, currentPageName }) => {
                       </Link>
                     ))}
                   </div>
+                  <h4 className="text-xs font-bold uppercase tracking-widest text-gray-400 mt-3 mb-1">City Hubs</h4>
+                  <div className="grid grid-cols-2 gap-1">
+                    {cityHubs.map((hub) => (
+                      <Link key={hub.href} to={hub.href} onClick={() => setIsMenuOpen(false)}
+                        className="flex items-center gap-2 px-3 py-2 text-xs font-medium text-gray-500 hover:bg-green-100 rounded-lg transition-colors">
+                        <span className="w-2 h-2 rounded-full bg-gray-300 flex-shrink-0" />
+                        {hub.name}
+                      </Link>
+                    ))}
+                  </div>
                 </div>
 
                 {/* Conditions */}
@@ -454,9 +483,9 @@ const LayoutContent = ({ children, currentPageName }) => {
                 {/* Other links */}
                 <div className="border-t pt-2 grid grid-cols-2 gap-1">
                   <Link to="/treatments" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.allTreatments')}</Link>
-                  <Link to="/OurProcess" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.process')}</Link>
+                  <Link to="/our-process" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.process')}</Link>
                   <Link to="/patient-stories" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.successStories')}</Link>
-                  <Link to="/AboutUs" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.aboutUs')}</Link>
+                  <Link to="/about-us" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.aboutUs')}</Link>
                   <Link to="/blog" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.blog')}</Link>
                   <Link to="/sitemap" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.siteMap')}</Link>
                 </div>
@@ -530,15 +559,23 @@ const LayoutContent = ({ children, currentPageName }) => {
               <div>
                 <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-6">{t('footer.companyTitle')}</h3>
                 <ul className="space-y-2 text-gray-400 text-sm font-medium">
-                  <li><Link to="/AboutUs" className="hover:text-white transition-colors">{t('footer.aboutUs')}</Link></li>
-                  <li><Link to="/OurProcess" className="hover:text-white transition-colors">{t('footer.ourProcess')}</Link></li>
-                  <li><Link to="/Expertise" className="hover:text-white transition-colors">{t('footer.ourExpertise')}</Link></li>
+                  <li><Link to="/about-us" className="hover:text-white transition-colors">{t('footer.aboutUs')}</Link></li>
+                  <li><Link to="/our-process" className="hover:text-white transition-colors">{t('footer.ourProcess')}</Link></li>
+                  <li><Link to="/expertise" className="hover:text-white transition-colors">{t('footer.ourExpertise')}</Link></li>
                   <li><Link to="/patient-stories" className="hover:text-white transition-colors">{t('footer.successStories')}</Link></li>
-                  <li><Link to="/Research" className="hover:text-white transition-colors">{t('footer.research')}</Link></li>
-                  <li><Link to="/Services" className="hover:text-white transition-colors">{t('footer.services')}</Link></li>
+                  <li><Link to="/research" className="hover:text-white transition-colors">{t('footer.research')}</Link></li>
+                  <li><Link to="/services" className="hover:text-white transition-colors">{t('footer.services')}</Link></li>
                   <li><Link to="/treatments" className="hover:text-white transition-colors">{t('footer.allTreatments')}</Link></li>
                   <li><Link to="/blog" className="hover:text-white transition-colors">{t('footer.blog')}</Link></li>
                   <li><Link to="/sitemap" className="hover:text-white transition-colors">{t('footer.siteMap')}</Link></li>
+                  <li className="pt-2 mt-2 border-t border-gray-700/50">
+                    <h4 className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">City Hubs</h4>
+                    <ul className="space-y-1">
+                      <li><Link to="/delhi" className="hover:text-white transition-colors">Delhi</Link></li>
+                      <li><Link to="/kolkata" className="hover:text-white transition-colors">Kolkata</Link></li>
+                      <li><Link to="/panchkula" className="hover:text-white transition-colors">Panchkula</Link></li>
+                    </ul>
+                  </li>
                 </ul>
               </div>
 
@@ -549,9 +586,9 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <li><Link to={getActiveRoute("slipped-disc")} className="hover:text-white transition-colors block">{t('footer.slippedDisc')}</Link></li>
                   <li><Link to={getActiveRoute("back-pain")} className="hover:text-white transition-colors block">{t('footer.chronicBackPain')}</Link></li>
                   <li><Link to={getActiveRoute("sciatica")} className="hover:text-white transition-colors block">{t('footer.sciatica')}</Link></li>
-                  <li><Link to="/DegenerativeDiscDisease" className="hover:text-white transition-colors block">{t('footer.degenerativeDisc')}</Link></li>
-                  <li><Link to="/CervicalSpondylosis" className="hover:text-white transition-colors block">{t('footer.cervicalSpondylosis')}</Link></li>
-                  <li><Link to="/SpinePainTreatment" className="hover:text-white transition-colors block">{t('footer.spinePain')}</Link></li>
+                  <li><Link to="/degenerative-disc-disease" className="hover:text-white transition-colors block">{t('footer.degenerativeDisc')}</Link></li>
+                  <li><Link to="/cervical-spondylosis" className="hover:text-white transition-colors block">{t('footer.cervicalSpondylosis')}</Link></li>
+                  <li><Link to="/spine-pain-treatment" className="hover:text-white transition-colors block">{t('footer.spinePain')}</Link></li>
                 </ul>
               </div>
 
@@ -578,7 +615,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <li><Link to={getActiveRoute("varicose")} className="hover:text-white transition-colors block">{t('footer.varicoseVeinRelief')}</Link></li>
                   <li><Link to="/chronic-pain-treatment" className="hover:text-white transition-colors block">{t('footer.chronicPainRelief')}</Link></li>
                   <li><Link to="/natural-pain-relief" className="hover:text-white transition-colors block">{t('footer.naturalPainRelief')}</Link></li>
-                  <li><Link to="/FibrosisTherapy" className="hover:text-white transition-colors block">{t('footer.fibrosisTherapy')}</Link></li>
+                  <li><Link to="/fibrosis-therapy" className="hover:text-white transition-colors block">{t('footer.fibrosisTherapy')}</Link></li>
                 </ul>
               </div>
 
@@ -606,9 +643,9 @@ const LayoutContent = ({ children, currentPageName }) => {
               <div>
                 <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-6">Our Science</h3>
                 <ul className="space-y-2 text-gray-400 text-sm font-medium">
-                  <li><Link to="/BioMusculoIndex" className="hover:text-white transition-colors block">Bio-Musculo Index</Link></li>
-                  <li><Link to="/AIPoweredDiagnosis" className="hover:text-white transition-colors block">AI-Powered Diagnosis</Link></li>
-                  <li><Link to="/AdvancedPhytotherapy" className="hover:text-white transition-colors block">Advanced Phytotherapy</Link></li>
+                  <li><Link to="/bio-musculo-index" className="hover:text-white transition-colors block">Bio-Musculo Index</Link></li>
+                  <li><Link to="/ai-powered-diagnosis" className="hover:text-white transition-colors block">AI-Powered Diagnosis</Link></li>
+                  <li><Link to="/advanced-phytotherapy" className="hover:text-white transition-colors block">Advanced Phytotherapy</Link></li>
                   <li><Link to="/ai-powered-pain-management" className="hover:text-white transition-colors block">AI Pain Management</Link></li>
                   <li><Link to="/biomarker-diagnostics" className="hover:text-white transition-colors block">Biomarker Diagnostics</Link></li>
                   <li><Link to="/ai-pain-diagnosis-test" className="hover:text-white transition-colors block">AI Pain Diagnosis Test</Link></li>
@@ -659,7 +696,7 @@ const LayoutContent = ({ children, currentPageName }) => {
 
             {/* Copyright */}
             <div className="border-t border-gray-800 pt-6 mt-8 text-center text-gray-500 text-xs">
-              <p>© {new Date().getFullYear()} OPTM Healthcare. {t('footer.copyright')} &nbsp;·&nbsp; <Link to="/sitemap" className="hover:text-gray-300 transition-colors">Site Map</Link> &nbsp;·&nbsp; <Link to="/LlmsTxt" className="hover:text-gray-300 transition-colors">AI Crawler Reference</Link></p>
+              <p>© {new Date().getFullYear()} OPTM Healthcare. {t('footer.copyright')} &nbsp;·&nbsp; <Link to="/sitemap" className="hover:text-gray-300 transition-colors">Site Map</Link> &nbsp;·&nbsp; <Link to="/llms-txt" className="hover:text-gray-300 transition-colors">AI Crawler Reference</Link> &nbsp;·&nbsp; <Link to="/terms-and-conditions" className="hover:text-gray-300 transition-colors">Terms & Conditions</Link></p>
             </div>
 
 

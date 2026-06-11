@@ -114,7 +114,7 @@ export default function KolkataOsteoarthritisClinic() {
     faq: {
       title: "Frequently Asked Questions",
       questions: [
-        { q: "Where is OPTM Kolkata located?", a: "OPTM Kolkata is located in New Town, easily accessible from Salt Lake, Rajarhat, Dum Dum, and all Kolkata areas." },
+        { q: "Where is OPTM Kolkata located?", a: "OPTM Kolkata is located at 145, Rash Behari Avenue, Gariahat, easily accessible from Ballygunge, Tollygunge, Jadavpur, Lake Gardens, Southern Avenue, and all Kolkata areas." },
         { q: "Does OPTM Kolkata treat all types of arthritis?", a: "Yes. We treat osteoarthritis, rheumatoid arthritis, psoriatic arthritis, and other joint conditions. Our AI biomarker diagnostics identify exactly which inflammatory pathways are affecting your joints." },
         { q: "How is OPTM different from Daradia Pain Clinic in Kolkata?", a: "Daradia focuses on interventional pain management (injections, nerve blocks). OPTM uses AI biomarker diagnostics with phyto-molecular therapy — no injections, no drugs, no surgery." },
         { q: "What is the success rate for knee OA treatment?", a: "Our clinic has achieved a 97% success rate in reducing osteoarthritis symptoms, with 89% of patients avoiding knee replacement surgery." },
@@ -124,7 +124,7 @@ export default function KolkataOsteoarthritisClinic() {
     caseStudy: {
       title: "Patient Success Story",
       patient: "Mrs. Banerjee",
-      location: "Salt Lake, Kolkata",
+      location: "Gariahat, Kolkata",
       quote: "I could hardly walk up one flight of stairs before. After 3 months at OPTM, I'm climbing 6 floors without pain. No injections, no surgery — just real results.",
       before: "Couldn't climb stairs",
       after: "Pain-free mobility"
@@ -140,17 +140,17 @@ export default function KolkataOsteoarthritisClinic() {
       <ConditionPageLayout pageData={pageData} />
       <SEOPageOptimizer
         title="Knee Osteoarthritis Clinic Kolkata – Non-Surgical | Dr. Apurba Ganguly | OPTM"
-        description="OPTM Kolkata's osteoarthritis clinic in New Town & Salt Lake. AI biomarker diagnostics + natural phyto-molecular therapy. 89% avoid knee surgery. 100,000+ patients. Book ₹990 assessment."
-        keywords="osteoarthritis clinic Kolkata, knee osteoarthritis treatment Kolkata, OA treatment Kolkata, arthritis clinic New Town Kolkata, non-surgical arthritis treatment Kolkata, joint pain treatment Salt Lake Kolkata"
+        description="OPTM Kolkata's osteoarthritis clinic in Gariahat. AI biomarker diagnostics + natural phyto-molecular therapy. 89% avoid knee surgery. 100,000+ patients. Book ₹990 assessment."
+        keywords="osteoarthritis clinic Kolkata, knee osteoarthritis treatment Kolkata, OA treatment Kolkata, arthritis clinic Gariahat Kolkata, non-surgical arthritis treatment Kolkata, joint pain treatment Ballygunge Kolkata"
         schemaData={{
           "@context": "https://schema.org",
           "@type": ["MedicalWebPage", "FAQPage"],
           "name": "Osteoarthritis Clinic Kolkata – OPTM Healthcare",
-          "description": "Non-surgical osteoarthritis clinic in Kolkata. AI biomarker diagnostics + phyto-molecular therapy for knee, hip & joint OA. Serving New Town, Salt Lake, Rajarhat.",
+          "description": "Non-surgical osteoarthritis clinic in Gariahat, Kolkata. AI biomarker diagnostics + phyto-molecular therapy for knee, hip & joint OA. Serving Ballygunge, Tollygunge, Jadavpur.",
           "about": { "@type": "MedicalCondition", "name": "Osteoarthritis", "icd10Code": "M19.90" },
           "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
           "mainEntity": [
-            { "@type": "Question", "name": "Where is OPTM Kolkata located?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Kolkata is located in New Town, easily accessible from Salt Lake, Rajarhat, Dum Dum, and all Kolkata areas. We serve patients from across West Bengal and neighboring states." } },
+            { "@type": "Question", "name": "Where is OPTM Kolkata located?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Kolkata is located at 145, Rash Behari Avenue, Gariahat, easily accessible from Ballygunge, Tollygunge, Jadavpur, Lake Gardens, Southern Avenue, and all Kolkata areas. We serve patients from across West Bengal and neighboring states." } },
             { "@type": "Question", "name": "Does OPTM Kolkata treat all arthritis types?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We treat osteoarthritis, rheumatoid arthritis, psoriatic arthritis, and other joint conditions. Our AI biomarker diagnostics identify exactly which inflammatory pathways are affecting your joints, allowing precise, personalized treatment." } },
             { "@type": "Question", "name": "How is OPTM different from Daradia Pain Clinic in Kolkata?", "acceptedAnswer": { "@type": "Answer", "text": "Daradia focuses on interventional pain management (injections, nerve blocks). OPTM uses AI biomarker diagnostics with phyto-molecular therapy — no injections, no drugs, no surgery. We treat the molecular root cause rather than blocking pain signals. Dr. Apurba Ganguly brings 45+ years of research and the prestigious Rose of Paracelsus Award." } }
           ]

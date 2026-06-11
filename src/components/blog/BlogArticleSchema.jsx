@@ -54,8 +54,8 @@ export default function BlogArticleSchema({
           "@type": "CollegeOrUniversity",
           "name": "University of Calcutta"
         },
-        "url": `${BASE_URL}/AboutUs`,
-        "sameAs": [`${BASE_URL}/AboutUs`],
+        "url": `${BASE_URL}/about-us`,
+        "sameAs": [`${BASE_URL}/about-us`],
       },
       "publisher": {
         "@type": "MedicalOrganization",

@@ -28,21 +28,35 @@ function buildSitemapXml() {
   const urls = routes
     .map((r) => {
       const loc = canonicalUrl(r.path);
+      const pageData = r.pageData || {};
+      const imageTag = pageData.image
+        ? `    <image:image><image:loc>${escapeXml(pageData.image)}</image:loc></image:image>`
+        : '';
+      const videoTag = pageData.video
+        ? `    <video:video><video:content_loc>${escapeXml(pageData.video.contentUrl)}</video:content_loc><video:title>${escapeXml(pageData.video.name)}</video:title></video:video>`
+        : '';
       return `  <url>
     <loc>${loc}</loc>
     <lastmod>${today}</lastmod>
     <changefreq>${r.changefreq}</changefreq>
-    <priority>${r.priority.toFixed(1)}</priority>
+    <priority>${r.priority.toFixed(1)}</priority>${imageTag ? '\n' + imageTag : ''}${videoTag ? '\n' + videoTag : ''}
   </url>`;
     })
     .join('\n');
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 ${urls}
 </urlset>
 `;
+}
+
+function escapeXml(s) {
+  if (typeof s !== 'string') return '';
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
 }
 
 function buildSitemapIndex() {

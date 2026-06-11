@@ -32,7 +32,7 @@ const DEFAULT_DESCRIPTION =
 const DEFAULT_KEYWORDS =
   'pain management india, non surgical pain treatment, knee pain specialist, chronic pain clinic, ai pain diagnosis, phytotherapy';
 
-const MAX_TITLE = 60;
+const MAX_TITLE = 65;
 const MAX_DESCRIPTION = 160;
 
 /**
@@ -43,8 +43,12 @@ export function getTitle(path, pageData = {}) {
   const p = normalizePath(path);
   if (STATIC_TITLES[p]) return STATIC_TITLES[p];
   if (pageData.title) {
-    const composed = `${pageData.title} — ${SITE_NAME}`;
-    return composed.length <= MAX_TITLE ? composed : composed.slice(0, MAX_TITLE - 1).trimEnd() + '…';
+    const suffix = ` — ${SITE_NAME}`;
+    const composed = `${pageData.title}${suffix}`;
+    if (composed.length <= MAX_TITLE) return composed;
+    // Truncate the title part so the suffix is always intact
+    const maxTitlePart = MAX_TITLE - suffix.length - 1;
+    return pageData.title.slice(0, maxTitlePart).trimEnd() + '…' + suffix;
   }
   return DEFAULT_TITLE;
 }

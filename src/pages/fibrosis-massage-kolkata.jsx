@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 import EvidenceBlock from '@/components/EvidenceBlock';
 import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle
 } from 'lucide-react';
@@ -206,7 +205,7 @@ export default function FibrosisMassageKolkata() {
           <div className="lg:col-span-2 space-y-12">
 
             {/* Author Byline */}
-            <MedicalAuthorByline />
+            
 
             {/* Introduction */}
             <motion.section

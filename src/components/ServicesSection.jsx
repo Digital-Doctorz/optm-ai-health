@@ -10,7 +10,7 @@ export default function ServicesSection() {
   const services = [
     {
       id: "phytotherapy",
-      link: "/AdvancedPhytotherapy",
+      link: "/advanced-phytotherapy",
       name: t('services.service1Name'),
       description: t('services.service1Description'),
       icon: Leaf,
@@ -31,7 +31,7 @@ export default function ServicesSection() {
     },
     {
       id: "ai-assessment",
-      link: "/AIPoweredDiagnosis",
+      link: "/ai-powered-diagnosis",
       name: t('services.service2Name'),
       description: t('services.service2Description'),
       icon: Brain,
@@ -52,7 +52,7 @@ export default function ServicesSection() {
     },
     {
       id: "movement-rx",
-      link: "/BioMusculoIndex",
+      link: "/bio-musculo-index",
       name: t('services.service3Name'),
       description: t('services.service3Description'),
       icon: Activity,

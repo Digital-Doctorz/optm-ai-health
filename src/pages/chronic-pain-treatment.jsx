@@ -5,7 +5,6 @@ import { ArrowRight, CheckCircle, XCircle, Shield, Brain, Activity, Heart, Chevr
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalAuthorByline from '../components/MedicalAuthorByline';
 import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 import ServiceSchema from '../components/ServiceSchema';
 
@@ -22,29 +21,6 @@ export default function ChronicPainTreatmentPage() {
     { q: "How is OPTM's chronic pain treatment different from painkillers?", a: "Painkillers only mask symptoms temporarily and can cause side effects like GI bleeding, liver damage, and addiction. OPTM's phyto-molecular therapy targets the root molecular cause of pain—inflammation, nerve damage, or tissue degeneration—for lasting relief without side effects or dependency." },
     { q: "Does OPTM treat chronic pain at all clinic locations?", a: "Yes, OPTM provides chronic pain treatment at all our clinics: Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). All locations use the same advanced AI diagnostics and phyto-molecular protocol." }
   ];
-
-  useEffect(() => {
-    if (faqData.length > 0) {
-      const existing = document.querySelectorAll('script[data-faq-schema]');
-      existing.forEach(s => s.remove());
-      const script = document.createElement('script');
-      script.type = 'application/ld+json';
-      script.setAttribute('data-faq-schema', 'true');
-      script.textContent = JSON.stringify({
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": faqData.map(faq => ({
-          "@type": "Question",
-          "name": faq.q,
-          "acceptedAnswer": { "@type": "Answer", "text": faq.a }
-        }))
-      });
-      document.head.appendChild(script);
-    }
-    return () => {
-      document.querySelectorAll('script[data-faq-schema]').forEach(s => s.remove());
-    };
-  }, []);
 
   return (
     <div className="bg-gray-50 min-h-screen">
@@ -244,10 +220,10 @@ export default function ChronicPainTreatmentPage() {
               <div className="bg-purple-50 rounded-xl p-6 border border-purple-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹990</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> AI biomarker blood analysis</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Comprehensive physical exam</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Personalised treatment plan</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> No obligation — honest prognosis</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-green-50 rounded-xl p-6 border border-green-200">
@@ -315,14 +291,7 @@ export default function ChronicPainTreatmentPage() {
         </div>
       </section>
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="4 min"
-        />
-      </div>
+      
 
       <ServiceSchema
         name="Chronic Pain Treatment"

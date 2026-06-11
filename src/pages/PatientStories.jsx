@@ -20,63 +20,63 @@ export default function PatientStories() {
   const successStories = [
     {
       id: "ppkCZRvpgvI",
-      name: "Mrs. Sharma",
-      age: "58",
+      name: "Sri Sunil Shastri",
+      age: "65",
       location: "Delhi",
-      condition: t('patientStories.filterKnee'),
+      condition: "Knee Pain",
       result: t('patientStories.result'),
       category: "knee",
-      quote: t('patientStories.quoteSharma')
+      quote: "Within 15 days, I felt five years younger. His therapy is nothing short of a blessing for those living with chronic pain."
     },
     {
       id: "N6wcH7dAxu0",
-      name: "Mr. Banerjee",
-      age: "62",
+      name: "Mr. Avash Saksaria",
+      age: "60",
       location: "Kolkata",
-      condition: t('patientStories.filterBack'),
+      condition: "Rheumatoid Arthritis",
       result: t('patientStories.result'),
-      category: "back",
-      quote: t('patientStories.quoteBanerjee')
+      category: "knee",
+      quote: "It reversed my Rheumatoid Arthritis completely. Ten years since the treatment and I've never had a relapse."
     },
     {
       id: "udzLFMiYb4Y",
-      name: "Dr. Kumar",
-      age: "45",
-      location: "Panchkula",
-      condition: t('patientStories.filterShoulder'),
+      name: "Press Conference Patient",
+      age: "55",
+      location: "OPTM Clinic",
+      condition: "Chronic Pain",
       result: t('patientStories.result'),
-      category: "shoulder",
-      quote: t('patientStories.quoteKumar')
+      category: "back",
+      quote: "Watch the press conference where patients share their incredible recovery journeys with OPTM's natural treatment."
     },
     {
       id: "hcDEnkWIn5E",
-      name: "Mrs. Patel",
-      age: "55",
-      location: "Delhi",
-      condition: t('patientStories.filterKnee'),
+      name: "Susama Paul",
+      age: "56",
+      location: "Kolkata",
+      condition: "Osteoarthritis",
       result: t('patientStories.result'),
       category: "knee",
-      quote: t('patientStories.quotePatel')
+      quote: "I was diagnosed with severe osteoarthritis. OPTM's non-surgical treatment helped me recover and get back to my normal life."
     },
     {
       id: "7lqhVo2wyB0",
-      name: "Renu Chabbra",
+      name: "Ms. Reenu",
       age: "50",
-      location: "Kolkata",
-      condition: t('patientStories.filterBack'),
+      location: "Delhi",
+      condition: "Joint Pain & Knee Osteoarthritis",
       result: t('patientStories.result'),
-      category: "back",
-      quote: t('patientStories.quoteChabbra')
+      category: "knee",
+      quote: "The joint pain and osteoarthritis were making daily tasks impossible. OPTM changed everything for me and restored my mobility."
     },
     {
       id: "4NmyRp7E-KU",
-      name: "Mr. Singh",
-      age: "67",
-      location: "Panchkula",
-      condition: t('patientStories.filterKnee'),
+      name: "Ms. Ruchi",
+      age: "45",
+      location: "Delhi",
+      condition: "Muscle Pain & Dystrophy",
       result: t('patientStories.result'),
-      category: "knee",
-      quote: t('patientStories.quoteSingh')
+      category: "back",
+      quote: "Living with muscle pain and dystrophy was a constant struggle. Finding OPTM gave me a new lease on life."
     }
   ];
 
@@ -149,10 +149,23 @@ export default function PatientStories() {
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: index * 0.1, duration: 0.5 }}
-                className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-green-200 group"
+                className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-green-200 group flex flex-col"
               >
+                {/* Video Container */}
+                <div className="relative pt-[56.25%] bg-gray-900 w-full">
+                  <iframe
+                    className="absolute inset-0 w-full h-full"
+                    src={`https://www.youtube.com/embed/${story.id}?rel=0`}
+                    title={`${story.name} - OPTM Healthcare Patient Testimonial`}
+                    frameBorder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                    loading="lazy"
+                  ></iframe>
+                </div>
+
                 {/* Story Details */}
-                <div className="p-6">
+                <div className="p-6 flex flex-col flex-1">
                   <div className="flex items-center mb-4">
                     {[...Array(5)].map((_, i) => (
                       <Star key={i} className="w-5 h-5 fill-current text-yellow-400" />
@@ -160,11 +173,11 @@ export default function PatientStories() {
                   </div>
 
                   <Quote className="w-8 h-8 text-green-200 mb-3" />
-                  <p className="text-gray-700 italic mb-4 line-clamp-3">
+                  <p className="text-gray-700 italic mb-4 flex-1">
                     "{story.quote}"
                   </p>
 
-                  <div className="border-t border-gray-200 pt-4">
+                  <div className="border-t border-gray-200 pt-4 mt-auto">
                     <h3 className="font-bold text-gray-900 text-lg mb-2">{story.name}</h3>
                     <div className="flex flex-wrap gap-2 text-sm text-gray-600">
                       <span className="bg-gray-100 px-3 py-1 rounded-full">
@@ -175,8 +188,6 @@ export default function PatientStories() {
                       </span>
                     </div>
                   </div>
-
-
                 </div>
               </motion.div>
             ))}

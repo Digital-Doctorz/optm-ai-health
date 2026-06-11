@@ -45,14 +45,14 @@ export default function NoScriptSEO() {
               <h3 itemProp="name">OPTM Healthcare Delhi Clinic — Non-Surgical Pain Management in New Delhi</h3>
               <span itemProp="telephone">+91-11-4059-5555</span>
               <div itemProp="address" itemScope itemType="https://schema.org/PostalAddress">
-                <span itemProp="streetAddress">B-5/24, Safdarjung Enclave</span>,
+                <span itemProp="streetAddress">F-38, Block-F, South Extension-1</span>,
                 <span itemProp="addressLocality">New Delhi</span>,
                 <span itemProp="addressRegion">Delhi</span>
-                <span itemProp="postalCode">110029</span>,
+                <span itemProp="postalCode">110049</span>,
                 <span itemProp="addressCountry">India</span>
               </div>
               <div itemProp="aggregateRating" itemScope itemType="https://schema.org/AggregateRating">
-                Rating: <span itemProp="ratingValue">4.9</span>/5 based on <span itemProp="reviewCount">523</span> patient reviews
+                Rating: <span itemProp="ratingValue">4.9</span>/5 based on <span itemProp="reviewCount">2000</span> patient reviews
               </div>
               <p>Conditions treated at Delhi clinic: Knee osteoarthritis, slipped disc, sciatica, frozen shoulder, cervical spondylosis, chronic back pain, PCOS, migraine, varicose veins, urinary incontinence, rheumatoid arthritis.</p>
             </div>
@@ -61,14 +61,14 @@ export default function NoScriptSEO() {
               <h3 itemProp="name">OPTM Healthcare Kolkata Clinic — Pain Management in Kolkata</h3>
               <span itemProp="telephone">+91-33-4008-5555</span>
               <div itemProp="address" itemScope itemType="https://schema.org/PostalAddress">
-                <span itemProp="streetAddress">P-15, Gariahat Road</span>,
+                <span itemProp="streetAddress">145, Rash Behari Avenue, Gariahat</span>,
                 <span itemProp="addressLocality">Kolkata</span>,
                 <span itemProp="addressRegion">West Bengal</span>
-                <span itemProp="postalCode">700019</span>,
+                <span itemProp="postalCode">700029</span>,
                 <span itemProp="addressCountry">India</span>
               </div>
               <div itemProp="aggregateRating" itemScope itemType="https://schema.org/AggregateRating">
-                Rating: <span itemProp="ratingValue">4.8</span>/5 based on <span itemProp="reviewCount">389</span> patient reviews
+                Rating: <span itemProp="ratingValue">4.9</span>/5 based on <span itemProp="reviewCount">2000</span> patient reviews
               </div>
             </div>
 
@@ -76,14 +76,14 @@ export default function NoScriptSEO() {
               <h3 itemProp="name">OPTM Healthcare Panchkula Clinic — Pain Management in Panchkula, Haryana</h3>
               <span itemProp="telephone">+91-99886-23407</span>
               <div itemProp="address" itemScope itemType="https://schema.org/PostalAddress">
-                <span itemProp="streetAddress">SCO 18-19, Sector 9</span>,
+                <span itemProp="streetAddress">1003, Sector 11, Near Panchkula Golf Club</span>,
                 <span itemProp="addressLocality">Panchkula</span>,
                 <span itemProp="addressRegion">Haryana</span>
                 <span itemProp="postalCode">134109</span>,
                 <span itemProp="addressCountry">India</span>
               </div>
               <div itemProp="aggregateRating" itemScope itemType="https://schema.org/AggregateRating">
-                Rating: <span itemProp="ratingValue">4.9</span>/5 based on <span itemProp="reviewCount">335</span> patient reviews
+                Rating: <span itemProp="ratingValue">4.9</span>/5 based on <span itemProp="reviewCount">2000</span> patient reviews
               </div>
             </div>
           </section>

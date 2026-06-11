@@ -7,7 +7,6 @@ import AppointmentModal from '@/components/AppointmentModal';
 import ConditionPageSEOContent from '../components/ConditionPageSEOContent';
 import { useLanguage } from '../components/hooks/useLanguage';
 import ServiceSchema from '../components/ServiceSchema';
-import MedicalAuthorByline from '../components/MedicalAuthorByline';
 import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 
 export default function SciaticaPage() {
@@ -46,28 +45,7 @@ export default function SciaticaPage() {
     }
   ];
 
-  useEffect(() => {
-    if (faqData.length > 0) {
-      const existing = document.querySelectorAll('script[data-faq-schema]');
-      existing.forEach(s => s.remove());
-      const script = document.createElement('script');
-      script.type = 'application/ld+json';
-      script.setAttribute('data-faq-schema', 'true');
-      script.textContent = JSON.stringify({
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": faqData.map(faq => ({
-          "@type": "Question",
-          "name": faq.question,
-          "acceptedAnswer": { "@type": "Answer", "text": faq.answer }
-        }))
-      });
-      document.head.appendChild(script);
-    }
-    return () => {
-      document.querySelectorAll('script[data-faq-schema]').forEach(s => s.remove());
-    };
-  }, []);
+
 
   useEffect(() => {
     document.title = "Sciatica Treatment Without Surgery | OPTM Healthcare India";const metaDescription = document.querySelector('meta[name="description"]');
@@ -118,45 +96,8 @@ export default function SciaticaPage() {
     schemaScript.innerHTML = JSON.stringify(schema);
     document.head.appendChild(schemaScript);
 
-    const faqSchema = {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Can sciatica be cured permanently without surgery?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. OPTM Healthcare achieves 95% success rate in treating sciatica without surgery by addressing the root muscular causes. Our AI diagnostics identify why the sciatic nerve is being compressed and our natural therapy reverses those causes."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long does sciatica treatment take?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most patients experience significant pain reduction within 1-2 weeks. Complete resolution typically takes 30-60 days depending on the severity of nerve compression and underlying muscle degeneration."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What causes sciatica pain?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sciatica is caused by compression or irritation of the sciatic nerve, usually due to muscle degeneration in the lower back and hips. Our AI biomarker test identifies your specific muscle imbalances causing the nerve compression."
-          }
-        }
-      ]
-    };
-
-    const faqScript = document.createElement('script');
-    faqScript.type = 'application/ld+json';
-    faqScript.innerHTML = JSON.stringify(faqSchema);
-    document.head.appendChild(faqScript);
-
     return () => {
       if (schemaScript.parentNode) schemaScript.remove();
-      if (faqScript.parentNode) faqScript.remove();
     };
   }, []);
 
@@ -478,11 +419,10 @@ export default function SciaticaPage() {
               <div className="bg-white rounded-xl p-6 shadow-md border border-gray-100">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹990</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> AI biomarker blood test (60+ markers)</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Comprehensive physical examination</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Nerve function assessment</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Personalised treatment plan</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> No obligation — honest prognosis</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-white rounded-xl p-6 shadow-md border border-gray-100">
@@ -633,19 +573,12 @@ export default function SciaticaPage() {
       {/* Citation-Ready SEO Content Block */}
       <ConditionPageSEOContent condition="sciatica" />
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-06-01"
-          nextReviewDue="2026-09-01"
-          readTime="8 min"
-        />
-      </div>
+      
 
       <ServiceSchema
         name="Sciatica Treatment"
         description="Non-surgical sciatica treatment using AI biomarker diagnostics and natural phytotherapy. 95% success rate in avoiding surgery."
-        url="/Sciatica"
+        url="/sciatica"
         serviceType="MedicalTherapy"
         conditions={["Sciatica", "Sciatic Nerve Pain", "Lumbar Radiculopathy", "Herniated Disc"]}
         successRate={95}

@@ -148,7 +148,7 @@ export default function ScientificRevolutionSection() {
                   {t('scientificRevolution.ctaButton1')}
                 </button>
                 <Link
-                  to="/Research"
+                  to="/research"
                   className="w-full sm:w-auto border-2 border-white/80 text-white px-10 py-5 rounded-[16px] font-bold text-lg hover:bg-white/10 transition-all duration-300 backdrop-blur-sm inline-flex items-center justify-center"
                 >
                   {t('scientificRevolution.ctaButton2')}

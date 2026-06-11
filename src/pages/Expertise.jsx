@@ -127,7 +127,7 @@ export default function ExpertisePage() {
             {t('expertise.pioneerBadge')}
           </motion.div>
 
-          <motion.h2
+          <motion.h1
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3, duration: 0.8 }}
@@ -135,7 +135,7 @@ export default function ExpertisePage() {
             className="text-4xl sm:text-5xl lg:text-6xl 2xl:text-7xl font-bold leading-tight mb-6"
           >
             {t('expertise.meetDrGanguly')}
-          </motion.h2>
+          </motion.h1>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}

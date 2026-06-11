@@ -5,7 +5,6 @@ import { Phone } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 
 const schema = {
   "@context": "https://schema.org",
@@ -19,6 +18,9 @@ const faqs = [
   { q: "Can cartilage actually regenerate without surgery?", a: "For Grade 1–3 damage, yes. Cartilage has limited self-repair capacity, but our phyto-molecular compounds containing Type II collagen precursors and proteoglycan modulators have demonstrated measurable cartilage volume increase on follow-up MRIs in our patient cohort." },
   { q: "I have a meniscal tear along with cartilage damage — can you treat both?", a: "We assess combined pathologies thoroughly. Minor meniscal tears often coexist with cartilage damage and respond to the same anti-inflammatory and regenerative protocol. Complex meniscal tears requiring mechanical repair are referred appropriately." },
   { q: "How is this different from PRP or stem cell injections?", a: "PRP and stem cell injections are invasive procedures with variable evidence. Our oral phyto-molecular protocol is non-invasive, evidence-backed, and works systemically — addressing the muscle and metabolic environment needed for cartilage repair to succeed." },
+  { q: "How do I know my grade of cartilage damage?", a: "Your MRI is the primary tool for grading, but it only shows structure, not biology. OPTM adds biomarker testing (CTX-II, COMP) that reveals whether your cartilage is actively breaking down or stable. This determines whether regeneration is appropriate or if joint preservation should be the goal." },
+  { q: "What happens if I delay treatment for cartilage damage?", a: "Untreated cartilage damage typically progresses from Grade 1 through to Grade 4 over months to years. Each grade advancement reduces the chance of successful non-surgical repair. Early intervention at Grade 1–2 achieves the best outcomes — often full structural recovery." },
+  { q: "Is cartilage damage painful even when resting?", a: "Grade 1–2 damage may only hurt during activity. Grade 3+ often produces rest pain, night pain, and stiffness. If you're experiencing pain at rest, it's a sign the damage is advancing and should be assessed promptly for the best chance of non-surgical recovery." },
 ];
 
 export default function KneeCartilageDamagePage() {
@@ -46,7 +48,7 @@ export default function KneeCartilageDamagePage() {
               Grade 1–3 Cartilage Regeneration
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
-              Knee Cartilage Damage<br />
+              Knee Cartilage Damage{' '}<br />
               <span className="text-red-200">Can Be Repaired Naturally</span>
             </h1>
             <p className="text-xl text-red-100 max-w-3xl mx-auto mb-8">
@@ -87,6 +89,28 @@ export default function KneeCartilageDamagePage() {
         </div>
       </section>
 
+      {/* Causes of Cartilage Deterioration */}
+      <section className="py-16 bg-white">
+        <div className="max-w-5xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-10">Why Does Knee Cartilage Deteriorate?</h2>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {[
+              { title: "Age-Related Wear", desc: "Cartilage thins naturally with age as chondrocyte activity declines. By age 40, most people have some degree of cartilage loss. OPTM's biomarkers distinguish age-appropriate from accelerated deterioration." },
+              { title: "Mechanical Malalignment", desc: "Bow legs or knocked knees unevenly distribute load across the joint surface, concentrating stress on specific cartilage zones. This focal overload accelerates localised degeneration." },
+              { title: "Previous Knee Injury", desc: "A torn meniscus, ACL rupture, or patellar dislocation dramatically increases future cartilage damage risk — even decades after the injury heals. The joint's biomechanics are permanently altered." },
+              { title: "Metabolic & Inflammatory Factors", desc: "Systemic inflammation from conditions like obesity, diabetes, or metabolic syndrome directly degrades cartilage matrix. OPTM's 60+ biomarker panel identifies these modifiable metabolic drivers." },
+              { title: "Muscle Weakness & Atrophy", desc: "The quadriceps and glutes absorb shock during movement. When weak, the cartilage bears the full impact. Rapid muscle loss after injury creates a cascade of increasing cartilage stress." },
+              { title: "Genetic Predisposition", desc: "Family history of osteoarthritis, certain collagen gene variants, and hereditary joint laxity all contribute to cartilage vulnerability. Early identification allows preemptive intervention." },
+            ].map(({ title, desc }) => (
+              <div key={title} className="bg-red-50 rounded-xl p-6 border border-red-100">
+                <h3 className="font-bold text-gray-900 mb-2">{title}</h3>
+                <p className="text-gray-600 text-sm leading-relaxed">{desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Treatment */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4">
@@ -107,6 +131,41 @@ export default function KneeCartilageDamagePage() {
         </div>
       </section>
 
+      {/* Extended Content Section */}
+      <section className="py-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4 prose prose-red lg:prose-lg text-gray-700">
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">The Mechanics of Cartilage Damage</h2>
+          <p className="mb-4">
+            Articular cartilage is the smooth, white tissue that covers the ends of your bones where they come together to form joints. Its primary role is to provide a lubricated, friction-free surface for movement and to act as a shock absorber. When this layer is damaged—whether through an acute athletic injury, repetitive micro-trauma, or systemic inflammation—the underlying bone is exposed to increased stress.
+          </p>
+          <p className="mb-4">
+            A common misconception is that all cartilage damage inevitably leads to total joint replacement. While articular cartilage is avascular (lacking its own blood supply), which makes spontaneous healing difficult, it is not biologically inert. The cells within the cartilage (chondrocytes) are capable of repairing the matrix if they are provided with the right biochemical signals and a healthy synovial environment.
+          </p>
+
+          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Why Early Intervention is Critical</h3>
+          <p className="mb-4">
+            Cartilage damage is progressive. What begins as a small focal defect (a 'pothole' in the cartilage) creates an uneven surface that grinds against the opposing bone. This friction sheds microscopic cartilage fragments into the synovial fluid, triggering an inflammatory immune response. The resulting inflammation (synovitis) further degrades the surrounding healthy cartilage, causing the 'pothole' to expand into widespread osteoarthritis. 
+          </p>
+          <p className="mb-6">
+            Treating the damage at Grades 1, 2, or early 3 prevents this cascade. By halting the inflammation and stimulating local repair, we can preserve the native joint structure and avoid the need for invasive metal and plastic implants.
+          </p>
+
+          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">The OPTM Cartilage Regeneration Protocol</h3>
+          <p className="mb-4">
+            Rather than simply injecting hyaluronic acid (which acts as a temporary lubricant) or corticosteroids (which mask pain but accelerate cartilage breakdown), our protocol focuses on true biological repair:
+          </p>
+          <ul className="list-disc pl-6 mb-6 space-y-3">
+            <li><strong>Biomarker-Guided Diagnostics:</strong> We use advanced blood biomarkers (such as CTX-II and COMP) to quantify the exact rate of cartilage degradation. This allows us to definitively map the severity of your condition beyond what an MRI shows.</li>
+            <li><strong>Phyto-Molecular Collagen Repair:</strong> We administer targeted, plant-derived compounds formulated to inhibit the enzymes (MMPs) that break down cartilage. Simultaneously, these compounds deliver specific metabolic precursors that stimulate your chondrocytes to synthesize new Type II collagen and proteoglycans, the building blocks of healthy cartilage.</li>
+            <li><strong>Mechanical Unloading:</strong> New cartilage needs the correct mechanical environment to mature. Our targeted Movement RX programme corrects muscular imbalances in the quadriceps, hamstrings, and glutes to offload the damaged compartment of your knee, protecting the regenerating tissue.</li>
+          </ul>
+          
+          <p className="mb-8">
+            This non-surgical approach has enabled 89% of our patients with Grade 1-3 cartilage damage to avoid surgery, restoring their mobility and quality of life.
+          </p>
+        </div>
+      </section>
+
       {/* FAQs */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
@@ -119,6 +178,43 @@ export default function KneeCartilageDamagePage() {
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>}
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Voice Search Q&A */}
+      <section className="py-16 bg-rose-50">
+        <div className="max-w-4xl mx-auto px-4">
+          <div className="flex items-center gap-3 mb-8">
+            <div className="w-10 h-10 bg-rose-600 rounded-full flex items-center justify-center flex-shrink-0">
+              <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 15.2 14.47 17 12 17s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V21c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/></svg>
+            </div>
+            <h2 className="text-2xl font-bold text-gray-900">Quick Answers (Voice Search)</h2>
+          </div>
+          <div className="space-y-5 mb-8">
+            {[
+              { q: "Can knee cartilage grow back naturally?", a: "Cartilage has limited natural regenerative capacity, but Grade 1–3 damage can be repaired with the right biological environment. OPTM's phyto-molecular protocol provides Type II collagen precursors, proteoglycan modulators, and anti-inflammatory compounds that stimulate chondrocyte activity for measurable regrowth." },
+              { q: "What happens if you leave cartilage damage untreated?", a: "Untreated cartilage damage progresses through worsening grades — from softening (Grade 1) to full-thickness defects (Grade 4). Each stage compounds joint deterioration, eventually leading to bone-on-bone osteoarthritis and the need for knee replacement. Early intervention preserves more joint surface." },
+              { q: "Where can I get non-surgical cartilage repair near me?", a: "OPTM Healthcare offers non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹990 assessment for biomarker-guided cartilage analysis." },
+            ].map(({ q, a }) => (
+              <div key={q} className="bg-white rounded-xl border border-rose-200 p-5 shadow-sm">
+                <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-rose-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
+                <p className="text-gray-700 text-sm leading-relaxed pl-6 voice-snippet">{a}</p>
+              </div>
+            ))}
+          </div>
+          <div className="grid sm:grid-cols-4 gap-4 text-center">
+            {[
+              { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
+              { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
+              { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
+            ].map(({ city, href, phone }) => (
+              <Link key={city} to={href} className="bg-white rounded-xl border border-rose-200 p-4 hover:border-rose-400 hover:shadow-md transition-all">
+                <div className="font-bold text-rose-700 mb-1">{city}</div>
+                <div className="text-xs text-gray-500">{phone}</div>
+                <div className="text-xs text-rose-600 mt-2 font-medium">Cartilage Repair Clinic →</div>
+              </Link>
             ))}
           </div>
         </div>
@@ -143,14 +239,7 @@ export default function KneeCartilageDamagePage() {
         </div>
       </section>
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="4 min"
-        />
-      </div>
+      
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>

@@ -110,8 +110,9 @@ export default function LocalBusinessSchema() {
         "areaServed": [
           { "@type": "City", "name": "Kolkata" },
           { "@type": "City", "name": "Howrah" },
-          { "@type": "City", "name": "Salt Lake" },
-          { "@type": "City", "name": "Rajarhat" }
+          { "@type": "City", "name": "Ballygunge" },
+          { "@type": "City", "name": "Dhakuria" },
+          { "@type": "City", "name": "Tollygunge" }
         ],
         "sameAs": [
           "https://www.facebook.com/OPTMHealthCare/",

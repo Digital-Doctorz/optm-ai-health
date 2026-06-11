@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 // SEO-optimized keyword to URL mapping for internal linking
 export const keywordUrls = {
   // Main service keywords
-  "Pain Management Solutions": "/Services",
+  "Pain Management Solutions": "/services",
   "Chronic Pain Treatment": "/chronic-pain-treatment",
   "AI-Powered Pain Management": "/ai-powered-pain-management", 
   "Natural Pain Relief": "/natural-pain-relief",
@@ -13,10 +13,10 @@ export const keywordUrls = {
   "Root Cause of Pain": "/ai-pain-diagnosis-test",
   
   // Expertise keywords
-  "Dr. Apurba Ganguly": "/Expertise",
-  "Pain Management Specialist": "/Expertise",
-  "Medical Expertise": "/Expertise", 
-  "Our Treatment Process": "/OurProcess",
+  "Dr. Apurba Ganguly": "/expertise",
+  "Pain Management Specialist": "/expertise",
+  "Medical Expertise": "/expertise", 
+  "Our Treatment Process": "/our-process",
   
   // Location-based keywords
   "Pain Management Delhi": "/pain-management-delhi",
@@ -45,7 +45,7 @@ export const keywordUrls = {
   "Plant Based Medicine": "/natural-pain-relief",
   "Herbal Pain Treatment": "/natural-pain-relief", 
   "Alternative Medicine": "/natural-pain-relief",
-  "Holistic Pain Management": "/Services",
+  "Holistic Pain Management": "/services",
   "Non Invasive Treatment": "/non-surgical-pain-management"
 };
 

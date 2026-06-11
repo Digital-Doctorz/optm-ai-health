@@ -374,7 +374,7 @@ export default function FrozenShoulderTherapyPanchkula() {
               </div>
               
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-                Restore Full Shoulder Mobility<br/>
+                Restore Full Shoulder Mobility{' '}<br/>
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-pink-400">
                   Without Surgery or Painful Manipulation
                 </span>

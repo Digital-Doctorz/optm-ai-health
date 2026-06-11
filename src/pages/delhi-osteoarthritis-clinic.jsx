@@ -3,7 +3,6 @@ import { motion } from 'framer-motion';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
 import { Link } from 'react-router-dom';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Users, Heart, AlertTriangle, ArrowRight
@@ -343,14 +342,7 @@ export default function DelhiOsteoarthritisClinic() {
         </div>
       </section>
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="5 min"
-        />
-      </div>
+      
 
       <AppointmentModal 
         isOpen={isBookingModalOpen} 

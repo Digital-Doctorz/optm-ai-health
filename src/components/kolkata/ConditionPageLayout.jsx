@@ -3,7 +3,6 @@ import { motion } from 'framer-motion';
 import { CheckCircle, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import AppointmentModal from '../AppointmentModal';
-import MedicalAuthorByline from '../MedicalAuthorByline';
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
@@ -119,7 +118,7 @@ export default function ConditionPageLayout({ pageData }) {
               </motion.section>
 
               {/* Medical Disclaimer */}
-              <MedicalAuthorByline lastUpdated="2026-05-01" nextReviewDue="2026-08-01" readTime="5 min" />
+              
 
               {/* Related Conditions */}
               <motion.section variants={staggerContainer} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }}>

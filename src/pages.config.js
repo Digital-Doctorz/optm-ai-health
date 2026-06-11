@@ -54,6 +54,7 @@ const AdvancedPhytotherapy = React.lazy(() => import('./pages/AdvancedPhytothera
 const AppointmentDashboard = React.lazy(() => import('./pages/AppointmentDashboard'));
 const BioMusculoIndex = React.lazy(() => import('./pages/BioMusculoIndex'));
 const CervicalSpondylosis = React.lazy(() => import('./pages/CervicalSpondylosis'));
+const ContactUs = React.lazy(() => import('./pages/ContactUs'));
 const DegenerativeDiscDisease = React.lazy(() => import('./pages/DegenerativeDiscDisease'));
 const Delhi = React.lazy(() => import('./pages/Delhi'));
 const Expertise = React.lazy(() => import('./pages/Expertise'));
@@ -135,33 +136,50 @@ const kneePainTreatmentDelhi = React.lazy(() => import('./pages/knee-pain-treatm
 const phytotherapyKneePain = React.lazy(() => import('./pages/phytotherapy-knee-pain'));
 const kneeCartilageRepair = React.lazy(() => import('./pages/knee-cartilage-repair'));
 const kneeOaReversal = React.lazy(() => import('./pages/knee-oa-reversal'));
+const termsAndConditions = React.lazy(() => import('./pages/terms-and-conditions'));
 import __Layout from './Layout.jsx';
 
 
 
 export const PAGES = {
     "AIPoweredDiagnosis": AIPoweredDiagnosis,
+    "ai-powered-diagnosis": AIPoweredDiagnosis,
     "AboutUs": AboutUs,
     "about-us": AboutUs,
     "AdvancedPhytotherapy": AdvancedPhytotherapy,
+    "advanced-phytotherapy": AdvancedPhytotherapy,
     "dashboard": AppointmentDashboard,
     "BioMusculoIndex": BioMusculoIndex,
+    "bio-musculo-index": BioMusculoIndex,
     "CervicalSpondylosis": CervicalSpondylosis,
+    "cervical-spondylosis": CervicalSpondylosis,
     "DegenerativeDiscDisease": DegenerativeDiscDisease,
+    "degenerative-disc-disease": DegenerativeDiscDisease,
     "delhi": Delhi,
+    "ContactUs": ContactUs,
+    "contact-us": ContactUs,
     "Expertise": Expertise,
+    "expertise": Expertise,
     "FibrosisTherapy": FibrosisTherapy,
+    "fibrosis-therapy": FibrosisTherapy,
     "Home": Home,
     "kolkata": Kolkata,
     "panchkula": Panchkula,
     "LanguageTest": LanguageTest,
+    "language-test": LanguageTest,
     "LlmsTxt": LlmsTxt,
+    "llms-txt": LlmsTxt,
     "OurProcess": OurProcess,
+    "our-process": OurProcess,
     "PatientStories": patientStoriesSilo,
     "Research": Research,
+    "research": Research,
     "Sciatica": Sciatica,
+    "sciatica": Sciatica,
     "Services": Services,
+    "services": Services,
     "SpinePainTreatment": SpinePainTreatment,
+    "spine-pain-treatment": SpinePainTreatment,
     "ai-pain-diagnosis-test": aiPainDiagnosisTest,
     "ai-powered-pain-management": aiPoweredPainManagement,
     "avoid-knee-surgery-protocol": avoidKneeSurgeryProtocol,
@@ -225,6 +243,7 @@ export const PAGES = {
     "phytotherapy-knee-pain": phytotherapyKneePain,
     "knee-cartilage-repair": kneeCartilageRepair,
     "knee-oa-reversal": kneeOaReversal,
+    "terms-and-conditions": termsAndConditions,
 }
 
 export const pagesConfig = {

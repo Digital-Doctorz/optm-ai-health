@@ -4,7 +4,6 @@ import { ArrowRight, Award, Activity, Shield, Users, TrendingUp, ChevronDown } f
 import AppointmentModal from '@/components/AppointmentModal';
 import ConditionPageSEOContent from '../components/ConditionPageSEOContent';
 import { useLanguage } from '../components/hooks/useLanguage';
-import MedicalAuthorByline from '../components/MedicalAuthorByline';
 import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 import ServiceSchema from '../components/ServiceSchema';
 
@@ -240,10 +239,10 @@ export default function DegenerativeDiscDiseasePage() {
               <div className="bg-white rounded-xl p-6 shadow-md border border-gray-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹990</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> AI biomarker blood analysis</li>
-                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Spine assessment & MRI review</li>
-                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Personalised treatment plan</li>
-                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> No obligation — honest prognosis</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-green-50 rounded-xl p-6 shadow-md border border-green-200">
@@ -339,7 +338,7 @@ export default function DegenerativeDiscDiseasePage() {
       <ServiceSchema
         name="Degenerative Disc Disease Treatment"
         description="Reverse disc degeneration without surgery. AI biomarker diagnostics combined with phyto-molecular therapy to restore disc height and reduce nerve compression. 91% success rate."
-        url="/DegenerativeDiscDisease"
+        url="/degenerative-disc-disease"
         serviceType="MedicalTherapy"
         conditions={["Degenerative Disc Disease", "Spinal Disc Degeneration", "Lumbar Disc Disease", "Cervical Disc Disease"]}
         successRate={91}

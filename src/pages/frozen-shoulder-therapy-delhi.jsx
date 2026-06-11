@@ -5,7 +5,6 @@ import AppointmentModal from '@/components/AppointmentModal';
 import ServiceSchema from '@/components/ServiceSchema';
 import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle, Wind, ChevronDown
 } from 'lucide-react';
-import MedicalAuthorByline from '../components/MedicalAuthorByline';
 import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 
 export default function FrozenShoulderTherapyDelhi() {
@@ -43,29 +42,6 @@ export default function FrozenShoulderTherapyDelhi() {
       answer: "Yes, we can treat frozen shoulder at any stage—Freezing (painful), Frozen (stiff), or Thawing (recovery). While early treatment in the Freezing stage yields the fastest results, our protocol is effective even for chronic, long-standing frozen shoulder cases."
     }
   ];
-
-  useEffect(() => {
-    if (faqData.length > 0) {
-      const existing = document.querySelectorAll('script[data-faq-schema]');
-      existing.forEach(s => s.remove());
-      const script = document.createElement('script');
-      script.type = 'application/ld+json';
-      script.setAttribute('data-faq-schema', 'true');
-      script.textContent = JSON.stringify({
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": faqData.map(faq => ({
-          "@type": "Question",
-          "name": faq.question,
-          "acceptedAnswer": { "@type": "Answer", "text": faq.answer }
-        }))
-      });
-      document.head.appendChild(script);
-    }
-    return () => {
-      document.querySelectorAll('script[data-faq-schema]').forEach(s => s.remove());
-    };
-  }, []);
 
   const symptoms = [
     "Severe shoulder pain, often worse at night",
@@ -375,11 +351,11 @@ export default function FrozenShoulderTherapyDelhi() {
                 <div className="bg-indigo-50 rounded-lg p-5 border border-indigo-200">
                   <h3 className="font-bold text-gray-900 mb-2">Initial Assessment — ₹990</h3>
                   <ul className="space-y-1 text-sm text-gray-700">
-                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> AI biomarker blood test</li>
-                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Shoulder mobility assessment</li>
-                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Personalised treatment plan</li>
-                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> No obligation — honest prognosis</li>
-                  </ul>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Registration Fees</li>
+                </ul>
                 </div>
                 <div className="bg-green-50 rounded-lg p-5 border border-green-200">
                   <h3 className="font-bold text-gray-900 mb-2">Treatment Packages</h3>
@@ -507,7 +483,7 @@ export default function FrozenShoulderTherapyDelhi() {
             "Active infection in the shoulder area"
           ]}
         />
-        <MedicalAuthorByline lastUpdated="2026-06-01" nextReviewDue="2026-09-01" readTime="6 min" />
+        
       </div>
 
       <ServiceSchema

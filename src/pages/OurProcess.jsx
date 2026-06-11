@@ -42,7 +42,7 @@ export default function OurProcessPage() {
     schemaScript.textContent = JSON.stringify({
       "@context": "https://schema.org",
       "@type": "MedicalTherapy",
-      "@id": "https://optmhealthcare.com/OurProcess#therapy",
+      "@id": "https://optmhealthcare.com/our-process#therapy",
       "name": "OPTM 4-Step Non-Surgical Pain Relief Protocol",
       "description": "OPTM Healthcare's scientifically proven 4-step treatment protocol: AI-powered muscle age diagnostic → expert consultation and personalized plan → natural phyto-molecular therapy → ongoing biomarker monitoring and optimization.",
       "recognizingAuthority": { "@id": "https://optmhealthcare.com/#organization" },
@@ -206,12 +206,12 @@ export default function OurProcessPage() {
             No Guesswork. No Generic Physio. No Surgery Referrals.
           </motion.div>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight">
             Four Steps That Actually{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">
               Fix the Problem — Not Just the Pain.
             </span>
-          </h2>
+          </h1>
           <p className="text-lg sm:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
             Every step in our protocol is evidence-based, biomarker-driven, and designed around one goal: finding the exact biological reason your body is in pain — and reversing it. No guessing. No filler. Just precise, targeted healing that sticks.
           </p>

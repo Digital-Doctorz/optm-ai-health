@@ -6,7 +6,6 @@ import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import PageSchema from '../components/PageSchema';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 
 const PAAItem = ({ q, a, color = "green" }) => {
   const [open, setOpen] = useState(false);
@@ -87,7 +86,7 @@ export default function KneeOANaturalTreatment() {
               Clinical Evidence-Based Article
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
-              Can Knee Osteoarthritis<br />
+              Can Knee Osteoarthritis{' '}<br />
               <span className="text-blue-200">Be Reversed Without Surgery?</span>
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto mb-8">
@@ -298,7 +297,7 @@ export default function KneeOANaturalTreatment() {
               ["/cartilage-regeneration-knee", "Cartilage Regeneration"],
               ["/avoid-knee-replacement", "Avoid Knee Replacement"],
               ["/phytotherapy-knee-pain", "Phytotherapy for Knee Pain"],
-              ["/KneeOsteoarthritis", "Detailed OA Treatment Page"],
+              ["/knee-osteoarthritis", "Detailed OA Treatment Page"],
             ].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-100 border border-blue-200 transition-colors">{label}</Link>
             ))}
@@ -317,14 +316,7 @@ export default function KneeOANaturalTreatment() {
         </div>
       </section>
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="4 min"
-        />
-      </div>
+      
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>

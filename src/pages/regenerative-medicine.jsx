@@ -6,7 +6,6 @@ import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalAuthorByline from '../components/MedicalAuthorByline';
 
 const schema = {
   "@context": "https://schema.org",
@@ -170,10 +169,10 @@ export default function RegenerativeMedicinePage() {
               <div className="bg-teal-50 rounded-xl p-6 border border-teal-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹990</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> 60+ biomarker panel</li>
-                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Tissue regeneration potential assessment</li>
-                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Personalised regenerative protocol</li>
-                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Honest prognosis — no false promises</li>
+                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-green-50 rounded-xl p-6 border border-green-200">
@@ -237,7 +236,7 @@ export default function RegenerativeMedicinePage() {
         <div className="max-w-5xl mx-auto px-4">
           <h3 className="text-lg font-bold text-gray-900 mb-5">Explore Conditions We Treat Regeneratively</h3>
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/knee-pain", "Knee Pain"], ["/knee-osteoarthritis", "Knee OA"], ["/knee-cartilage-damage", "Cartilage Damage"], ["/non-surgical-treatments", "Non-Surgical Treatments"], ["/AdvancedPhytotherapy", "Advanced Phytotherapy"], ["/BioMusculoIndex", "Bio-Musculo Index"]].map(([href, label]) => (
+            {[["/knee-pain", "Knee Pain"], ["/knee-osteoarthritis", "Knee OA"], ["/knee-cartilage-damage", "Cartilage Damage"], ["/non-surgical-treatments", "Non-Surgical Treatments"], ["/advanced-phytotherapy", "Advanced Phytotherapy"], ["/bio-musculo-index", "Bio-Musculo Index"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-white text-teal-700 rounded-full text-sm font-medium hover:bg-teal-100 border border-teal-200 transition-colors">{label}</Link>
             ))}
           </div>
@@ -307,7 +306,7 @@ export default function RegenerativeMedicinePage() {
         </div>
       </section>
 
-      <MedicalAuthorByline lastUpdated="2026-05-01" nextReviewDue="2026-08-01" readTime="5 min" />
+      
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>

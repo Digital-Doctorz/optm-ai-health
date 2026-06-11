@@ -9,7 +9,7 @@
     <meta name="googlebot" content="index, follow" />
     <meta name="google" content="nositelinkssearchbox" />
     <!-- Canonical Sitemap reference -->
-    <link rel="sitemap" type="application/xml" href="https://www.optmhealthcare.com/sitemap.xml" />
+    <link rel="sitemap" type="application/xml" href="https://optmhealthcare.com/sitemap.xml" />
     <!-- Bing Verification -->
     <meta name="msvalidate.01" content="00480F69F6D3BBB434E47908FF5BD893" />
     <!-- Base OG tags (overridden per-page by MetaTagsManager) -->
@@ -18,7 +18,7 @@
     <meta property="og:locale" content="en_IN" />
     <meta property="og:title" content="OPTM Healthcare | Non-Surgical Pain Management India" />
     <meta property="og:description" content="India's top non-surgical pain clinics. AI-powered diagnosis, phytotherapy. 94–97% success rate. 100,000+ patients. ₹990 assessment in Delhi, Kolkata & Panchkula." />
-    <meta property="og:url" content="https://www.optmhealthcare.com/" />
+    <meta property="og:url" content="https://optmhealthcare.com/" />
     <meta property="og:image" content="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -97,22 +97,22 @@
     <meta name="keywords" content="pain management india, non surgical pain treatment, knee pain specialist, chronic pain clinic, ai pain diagnosis, phytotherapy, pain management delhi, pain management kolkata, pain management panchkula" />
     <!-- Canonical is set per-route by prerender.js (correct) and React MetaTagsManager (client-side).
          This default points to home as a last-resort fallback for crawlers that ignore injected meta tags. -->
-    <link rel="canonical" href="https://www.optmhealthcare.com/" />
+    <link rel="canonical" href="https://optmhealthcare.com/" />
     <!-- Contact info for crawlers -->
     <meta name="contact" content="info [at] optmhealthcare [dot] com" />
     <meta name="reply-to" content="info [at] optmhealthcare [dot] com" />
-    <!-- Base Structured Data: MedicalBusiness + Organization -->
+    <!-- Base Structured Data: MedicalBusiness + Organization (fallback — overwritten by prerender pipeline) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
         {
           "@type": ["MedicalBusiness", "LocalBusiness"],
-          "@id": "https://www.optmhealthcare.com/#medicalbusiness",
+          "@id": "https://optmhealthcare.com/#medicalbusiness",
           "name": "OPTM Healthcare",
           "alternateName": "OPTM AI Health Care",
           "description": "India's leading non-surgical pain management clinic using AI diagnostics and advanced phytotherapy. Treating knee pain, slipped disc, frozen shoulder and more.",
-          "url": "https://www.optmhealthcare.com",
+          "url": "https://optmhealthcare.com",
           "telephone": "+91-9555-9555-95",
           "email": "info [at] optmhealthcare [dot] com",
           "priceRange": "₹₹",
@@ -122,42 +122,13 @@
             "@type": "MedicalSpecialty",
             "name": "Pain Management"
           },
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "145 Rash Behari Avenue, Gariahat",
-            "addressLocality": "Kolkata",
-            "addressRegion": "West Bengal",
-            "postalCode": "700029",
-            "addressCountry": "IN"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "22.5126",
-            "longitude": "88.3631"
-          },
-          "openingHoursSpecification": [
-            {
-              "@type": "OpeningHoursSpecification",
-              "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-              "opens": "09:00",
-              "closes": "18:00"
-            }
-          ],
-          "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Kolkata",
-          "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png",
-            "width": 200,
-            "height": 60
-          },
           "founder": {
             "@type": "Physician",
-            "@id": "https://www.optmhealthcare.com/#physician",
+            "@id": "https://optmhealthcare.com/#physician",
             "name": "Dr. Apurba Ganguly",
-            "jobTitle": "Scientist & Founder",
+            "jobTitle": "Chief Scientist & Founder",
             "medicalSpecialty": "Pain Management",
-            "url": "https://www.optmhealthcare.com/about-us",
+            "url": "https://optmhealthcare.com/about-us",
             "knowsAbout": ["Pain Management","Musculoskeletal Medicine","Phytotherapy","Biomarker Diagnostics","Non-Surgical Orthopaedics"]
           },
           "sameAs": [
@@ -168,17 +139,67 @@
           ],
           "aggregateRating": {
             "@type": "AggregateRating",
-            "ratingValue": "4.8",
-            "reviewCount": "320",
+            "ratingValue": "4.9",
+            "reviewCount": "2000",
             "bestRating": "5",
             "worstRating": "1"
-          }
+          },
+          "location": [
+            {
+              "@type": "Place",
+              "name": "OPTM Healthcare Delhi",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "F-38, Block-F, South Extension-1",
+                "addressLocality": "New Delhi",
+                "addressRegion": "Delhi",
+                "postalCode": "110049",
+                "addressCountry": "IN"
+              },
+              "geo": { "@type": "GeoCoordinates", "latitude": "28.5711", "longitude": "77.2195" },
+              "telephone": "+91-11-4059-5555",
+              "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+South+Extension+Delhi",
+              "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", "closes": "18:00" }]
+            },
+            {
+              "@type": "Place",
+              "name": "OPTM Healthcare Kolkata",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "145, Rash Behari Avenue, Gariahat",
+                "addressLocality": "Kolkata",
+                "addressRegion": "West Bengal",
+                "postalCode": "700029",
+                "addressCountry": "IN"
+              },
+              "geo": { "@type": "GeoCoordinates", "latitude": "22.5726", "longitude": "88.3639" },
+              "telephone": "+91-33-4008-5555",
+              "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Gariahat+Kolkata",
+              "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "20:00" }]
+            },
+            {
+              "@type": "Place",
+              "name": "OPTM Healthcare Panchkula",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "1003, Sector 11, Near Panchkula Golf Club",
+                "addressLocality": "Panchkula",
+                "addressRegion": "Haryana",
+                "postalCode": "134109",
+                "addressCountry": "IN"
+              },
+              "geo": { "@type": "GeoCoordinates", "latitude": "30.6942", "longitude": "76.8606" },
+              "telephone": "+91-99886-23407",
+              "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Panchkula+Sector+11",
+              "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:30", "closes": "18:30" }]
+            }
+          ]
         },
         {
           "@type": "Organization",
-          "@id": "https://www.optmhealthcare.com/#organization",
+          "@id": "https://optmhealthcare.com/#organization",
           "name": "OPTM Healthcare",
-          "url": "https://www.optmhealthcare.com",
+          "url": "https://optmhealthcare.com",
           "logo": {
             "@type": "ImageObject",
             "url": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png"
@@ -258,17 +279,17 @@
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
-      "@id": "https://www.optmhealthcare.com/#website",
-      "url": "https://www.optmhealthcare.com",
+      "@id": "https://optmhealthcare.com/#website",
+      "url": "https://optmhealthcare.com",
       "name": "OPTM Healthcare",
       "description": "India's leading non-surgical pain management clinic using AI diagnostics and advanced phytotherapy.",
-      "publisher": { "@id": "https://www.optmhealthcare.com/#organization" },
+      "publisher": { "@id": "https://optmhealthcare.com/#organization" },
       "inLanguage": "en-IN",
       "potentialAction": {
         "@type": "SearchAction",
         "target": {
           "@type": "EntryPoint",
-          "urlTemplate": "https://www.optmhealthcare.com/sitemap?q={search_term_string}"
+          "urlTemplate": "https://optmhealthcare.com/sitemap?q={search_term_string}"
         },
         "query-input": "required name=search_term_string"
       }
@@ -279,16 +300,16 @@
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      "@id": "https://www.optmhealthcare.com/#webpage",
-      "url": "https://www.optmhealthcare.com",
+      "@id": "https://optmhealthcare.com/#webpage",
+      "url": "https://optmhealthcare.com",
       "name": "Non-Surgical Pain Management India — OPTM Healthcare",
       "headline": "Still In Pain After Years of Treatment? There's a Reason — And a Fix.",
       "description": "India's top non-surgical pain clinics. AI-powered diagnosis, phytotherapy. 94–97% success rate. 100,000+ patients. ₹990 assessment in Delhi, Kolkata & Panchkula.",
       "datePublished": "2020-01-01",
       "dateModified": "2026-05-18",
       "inLanguage": "en-IN",
-      "isPartOf": { "@id": "https://www.optmhealthcare.com/#website" },
-      "about": { "@id": "https://www.optmhealthcare.com/#organization" },
+      "isPartOf": { "@id": "https://optmhealthcare.com/#website" },
+      "about": { "@id": "https://optmhealthcare.com/#organization" },
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": ["h1", "h2", ".speakable", ".voice-answer", ".voice-snippet"]
@@ -300,7 +321,7 @@
       "breadcrumb": {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.optmhealthcare.com" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://optmhealthcare.com" }
         ]
       }
     }
@@ -316,68 +337,6 @@
       <p>OPTM Healthcare — Non-Surgical Pain Management Clinics in India</p>
       <p>Phone: <a href="tel:+919555955595">+91-9555-9555-95</a> | Contact us via optmhealthcare.com</p>
       <p>Locations: Delhi | Kolkata | Panchkula</p>
-    </noscript>
-    <!-- Static semantic content served to non-JS crawlers (GPTBot, ClaudeBot, PerplexityBot, Googlebot) -->
-    <!-- Rendered as plain visible HTML inside noscript — NOT hidden via CSS (avoids cloaking penalty) -->
-    <noscript>
-      <main>
-        <h1>Non-Surgical Pain Management India — OPTM Healthcare</h1>
-        <p>India's leading non-surgical pain management clinics in Delhi, Kolkata & Panchkula. AI-powered biomarker diagnosis with 97% accuracy. Advanced phytomolecular therapy. 100,000+ patients treated. 89% of surgery-recommended patients avoided surgery. ₹990 initial assessment. Founded by Dr. Apurba Ganguly, recipient of the Rose of Paracelsus — Europe's highest medical honour.</p>
-
-        <h2>What is OPTM Healthcare?</h2>
-        <p>OPTM Healthcare is India's leading non-surgical pain management centre, treating chronic joint and spine pain using AI diagnostics and plant-based phytomolecular therapy. According to internal clinical data (2019–2024, n=1,000+), OPTM achieves a 94–97% success rate. The protocol is recognised by India's Ministry of AYUSH and published in NIH-indexed peer-reviewed journals.</p>
-
-        <h2>How Does AI-Powered Pain Diagnosis Work?</h2>
-        <p>OPTM's AI analyses over 40 blood biomarkers — including IL-6, TNF-α, CRP, muscle enzyme panels, and cartilage degradation markers — to identify the root cause of pain with 97% accuracy. Standard MRIs only show structural damage; OPTM's AI reveals muscle age, cytokine levels, and inflammatory drivers that MRIs miss entirely.</p>
-
-        <h2>Why Choose Non-Surgical Treatment Over Surgery?</h2>
-        <p>Surgery removes or replaces tissue. OPTM's phytomolecular therapy rebuilds it at the cellular level. 89% of patients told surgery was their only option avoided it; 100,000+ patients treated with zero serious adverse effects. Treatments use boswellic acids, curcuminoids, and proteolytic enzymes — compounds cited in over 120 peer-reviewed studies.</p>
-
-        <h2>OPTM Clinic Locations</h2>
-        <ul>
-          <li><a href="/pain-management-delhi">Pain Management Delhi — South Extension, New Delhi</a> — +91-11-4059-5555</li>
-          <li><a href="/pain-management-kolkata">Pain Management Kolkata — 145 Rash Behari Avenue, Gariahat</a> — +91-33-4008-5555</li>
-          <li><a href="/pain-management-panchkula">Pain Management Panchkula — Sector 11, Panchkula</a> — +91-99886-23407</li>
-        </ul>
-
-        <h2>Conditions Treated</h2>
-        <ul>
-          <li><a href="/knee-osteoarthritis">Knee Osteoarthritis — non-surgical Grade 1–4 treatment</a></li>
-          <li><a href="/degenerative-disc-disease">Degenerative Disc Disease — slipped disc without surgery</a></li>
-          <li><a href="/cervical-spondylosis">Cervical Spondylosis — neck pain, nerve compression</a></li>
-          <li><a href="/sciatica">Sciatica — sciatic nerve pain relief, natural approach</a></li>
-          <li><a href="/chronic-back-pain-treatment-delhi">Chronic Back Pain Treatment in Delhi</a></li>
-          <li><a href="/spine-pain-treatment">Spine Pain Treatment</a></li>
-          <li><a href="/fibrosis-therapy">Fibrosis Therapy</a></li>
-          <li><a href="/natural-pain-relief">Natural Pain Relief</a></li>
-        </ul>
-
-        <h2>Our Science &amp; Technology</h2>
-        <ul>
-          <li><a href="/ai-powered-diagnosis">AI-Powered Diagnosis — 40+ biomarkers, 97% accuracy</a></li>
-          <li><a href="/advanced-phytotherapy">Advanced Phytotherapy — plant-based cellular healing</a></li>
-          <li><a href="/bio-musculo-index">Bio-Musculo Index — muscle age assessment</a></li>
-          <li><a href="/regenerative-medicine">Regenerative Medicine</a></li>
-          <li><a href="/non-surgical-treatments">All Non-Surgical Treatments</a></li>
-        </ul>
-
-        <h2>About OPTM Healthcare</h2>
-        <p>OPTM Healthcare was founded by Dr. Apurba Ganguly, PhD Biochemistry, with 45+ years of research and 120+ published studies. Dr. Ganguly is the recipient of the European Medical Association's Rose of Paracelsus Award — Europe's highest medical honour. The OPTM protocol is accredited by India's Ministry of AYUSH and validated in NIH-listed journals.</p>
-        <ul>
-          <li><a href="/about-us">About OPTM Healthcare</a></li>
-          <li><a href="/expertise">Dr. Ganguly's Expertise and Publications</a></li>
-          <li><a href="/research">Clinical Research and Studies</a></li>
-          <li><a href="/patient-stories">Patient Success Stories</a></li>
-          <li><a href="/blog">Medical Blog</a></li>
-          <li><a href="/treatments">All Treatments</a></li>
-          <li><a href="/sitemap">Site Map</a></li>
-        </ul>
-
-        <h2>Book an Appointment</h2>
-        <p>National Helpline: <a href="tel:+919555955595">+91-9555-9555-95</a></p>
-        <p>₹990 assessment includes AI biomarker test + expert consultation + personalised treatment report.</p>
-        <p>Last updated: May 2026</p>
-      </main>
     </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>

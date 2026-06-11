@@ -65,7 +65,7 @@ export const CLINICS = {
     hours: { opens: '10:00', closes: '20:00' },
     mapUrl: 'https://maps.google.com/?q=OPTM+Healthcare+Gariahat+Kolkata',
     rating: { ratingValue: '4.9', reviewCount: '2000' },
-    areaServed: ['Kolkata', 'Howrah', 'Salt Lake', 'Rajarhat'],
+    areaServed: ['Kolkata', 'Howrah', 'Ballygunge', 'Dhakuria', 'Tollygunge', 'Jadavpur', 'Lake Gardens'],
     languages: ['Bengali', 'Hindi', 'English'],
     pageSlug: 'pain-management-kolkata',
   },
@@ -216,6 +216,7 @@ export const KEYWORDS_BY_PATH = {
   '/sitemap': 'OPTM Healthcare sitemap, all treatment pages OPTM, pain clinic location pages, knee pain back pain condition pages, OPTM website directory',
 
   '/BioMusculoIndex': 'BioMusculo Index OPTM, BMI biological muscle age, AI musculoskeletal health score, muscle health assessment India, biological vs chronological age muscle, OPTM BioMusculo Index test, muscle degeneration early detection',
+  '/bio-musculo-index': 'BioMusculo Index OPTM, BMI biological muscle age, AI musculoskeletal health score, muscle health assessment India, biological vs chronological age muscle, OPTM BioMusculo Index test, muscle degeneration early detection',
 
   '/knee-pain': 'knee pain treatment India, knee pain without surgery, best knee pain specialist, knee pain causes and treatment, chronic knee pain relief, knee pain doctor Delhi Kolkata Panchkula, knee pain exercises, when to see doctor for knee pain, OPTM knee protocol',
   '/non-surgical-knee-guide': 'non surgical knee treatment guide, avoid knee replacement naturally, knee OA treatment without surgery, complete knee care guide, knee preservation protocol, save your knees without surgery, OPTM knee guide India',
@@ -240,6 +241,7 @@ export const KEYWORDS_BY_PATH = {
   '/delhi': 'OPTM Healthcare Delhi, pain management clinic South Extension, non surgical treatment Delhi, best pain clinic Delhi, knee pain back pain treatment South Delhi, AI diagnostics Delhi phytotherapy, Dr Apurba Ganguly Delhi clinic, pain specialist Safdarjung Delhi',
   '/kolkata': 'OPTM Healthcare Kolkata, pain management clinic Gariahat, non surgical treatment Kolkata, best pain clinic Kolkata, knee pain back pain treatment Rashbehari Avenue, AI diagnostics Kolkata phytotherapy, Dr Apurba Ganguly Kolkata clinic, pain specialist Gariahat Kolkata',
   '/panchkula': 'OPTM Healthcare Panchkula, pain management clinic sector 11, non surgical treatment Panchkula, best pain clinic Panchkula, knee pain back pain treatment Tricity, AI diagnostics Panchkula phytotherapy, pain specialist sector 11 Panchkula Chandigarh',
+  '/contact-us': 'contact optm healthcare, pain clinic contact, optm phone number, optm address, optm delhi clinic, optm kolkata clinic, optm panchkula clinic',
 };
 
 export const STATIC_TITLES = {
@@ -262,7 +264,7 @@ export const STATIC_TITLES = {
   '/pain-management-panchkula': 'Pain Management Panchkula | AI Biomarker Diagnostics | OPTM',
 
   '/delhi': 'Pain Management Clinic in Delhi — South Extension | OPTM Healthcare',
-  '/kolkata': 'Pain Management Clinic in Kolkata — Salt Lake & Gariahat | OPTM Healthcare',
+  '/kolkata': 'Pain Management Clinic in Kolkata — Gariahat | South Kolkata\u2019s Choice | OPTM Healthcare',
   '/panchkula': 'Pain Management Clinic in Panchkula — Sector 11 | OPTM Healthcare',
 
   '/kneeosteoarthritis': 'Knee Osteoarthritis – Avoid Surgery | 89% Success Rate | OPTM India',
@@ -352,6 +354,13 @@ export const STATIC_TITLES = {
 
   '/dr-apurba-ganguly': 'Dr. Apurba Ganguly – PhD, Rose of Paracelsus | Founder OPTM',
   '/Dr-Apurba-Ganguly': 'Dr. Apurba Ganguly – PhD, Rose of Paracelsus | Founder OPTM',
+
+  '/avoid-knee-surgery-protocol': 'Avoid Knee Surgery – Non-Surgical Protocol | OPTM Healthcare',
+  '/terms-and-conditions': 'Terms & Conditions | OPTM Healthcare India',
+
+  '/bio-musculo-index': 'Bio-Musculo Index | AI-Powered Muscle Age Testing | OPTM',
+  '/biomusculoindex': 'Bio-Musculo Index | AI-Powered Muscle Age Testing | OPTM',
+  '/contact-us': 'Contact Us | OPTM Healthcare Clinics | Delhi, Kolkata, Panchkula',
 };
 
 export const STATIC_DESCRIPTIONS = {
@@ -372,7 +381,7 @@ export const STATIC_DESCRIPTIONS = {
   '/pain-management-panchkula': "Panchkula's #1 non-surgical pain clinic – Sector 11. AI biomarker diagnostics for chronic pain. 94%+ success rate. Book ₹990 assessment. Call +91-99886-23407.",
 
   '/delhi': "OPTM Healthcare's Delhi clinic in South Extension offers non-surgical treatment for knee pain, slipped disc, frozen shoulder & chronic pain. AI-powered biomarker diagnosis. Book online.",
-  '/kolkata': "OPTM Healthcare's Kolkata clinic offers non-surgical treatment for knee pain, slipped disc, frozen shoulder, sciatica & chronic pain. AI-powered diagnosis. Book online.",
+  '/kolkata': "OPTM Healthcare's Gariahat clinic (Rash Behari Avenue) offers non-surgical treatment for knee pain, slipped disc, frozen shoulder, sciatica & chronic pain. AI-powered diagnosis. Serving Ballygunge, Tollygunge, Jadavpur & Lake Gardens.",
   '/panchkula': "OPTM Healthcare's Panchkula clinic in Sector 11 offers non-surgical treatment for knee pain, slipped disc, frozen shoulder & chronic pain. AI-powered diagnosis. Book online.",
 
   '/kneeosteoarthritis': "Reverse knee osteoarthritis without surgery or steroids. OPTM's 40-biomarker AI diagnosis + phytotherapy regenerates cartilage. 94%+ success. ₹990 assessment. Book now.",
@@ -466,6 +475,8 @@ export const STATIC_DESCRIPTIONS = {
   '/spinepaintreatment': "Non-surgical spine pain treatment at OPTM. Slipped disc, spondylosis & stenosis treated with AI diagnostics + phytotherapy. 94%+ success. Clinics across India.",
 
   '/biomusculoindex': "OPTM's BioMusculo Index measures your muscle biological age via AI biomarker analysis. Know your true musculoskeletal health in minutes. ₹990 assessment.",
+  '/bio-musculo-index': "OPTM's BioMusculo Index measures your muscle biological age via AI biomarker analysis. Know your true musculoskeletal health in minutes. ₹990 assessment.",
+  '/contact-us': "Contact OPTM Healthcare for non-surgical pain management. Visit our clinics in Delhi, Kolkata, and Panchkula for AI-guided biomarker diagnosis.",
 };
 
 export const INTERNAL_PATHS = new Set([
@@ -510,7 +521,8 @@ export const CANONICAL_PATHS = {
   '/biomusculoindex': '/bio-musculo-index',
   '/appointmentdashboard': '/appointment-dashboard',
   '/languagetest': '/language-test',
-  '/llmstxt': '/llms.txt',
+  '/llmstxt': '/llms-txt',
+  '/llms-txt': '/llms-txt',
   '/dr-apurba-ganguly': '/dr-apurba-ganguly',
   '/Dr-Apurba-Ganguly': '/dr-apurba-ganguly',
 };
@@ -544,5 +556,5 @@ export function truncate(str, maxLen = 160) {
 
 export function canonicalUrl(path) {
   const p = toCanonicalPath(path);
-  return p === '/' ? SITE_BASE_URL : `${SITE_BASE_URL}${p}`;
+  return p === '/' ? `${SITE_BASE_URL}/` : `${SITE_BASE_URL}${p}`;
 }

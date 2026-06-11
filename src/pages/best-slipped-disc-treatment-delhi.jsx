@@ -4,7 +4,6 @@ import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
 import ServiceSchema from '@/components/ServiceSchema';
 import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
-import MedicalAuthorByline from '../components/MedicalAuthorByline';
 import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle, Bone, ChevronDown
 } from 'lucide-react';
 
@@ -80,29 +79,6 @@ export default function BestSlippedDiscTreatmentDelhi() {
       answer: "We treat all types of slipped discs including lumbar disc herniation, cervical disc herniation, thoracic disc herniation, disc prolapse, and degenerative disc disease. Our non-surgical approach is effective for single-level and multi-level disc involvement."
     }
   ];
-
-  useEffect(() => {
-    if (faqData.length > 0) {
-      const existing = document.querySelectorAll('script[data-faq-schema]');
-      existing.forEach(s => s.remove());
-      const script = document.createElement('script');
-      script.type = 'application/ld+json';
-      script.setAttribute('data-faq-schema', 'true');
-      script.textContent = JSON.stringify({
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": faqData.map(faq => ({
-          "@type": "Question",
-          "name": faq.question,
-          "acceptedAnswer": { "@type": "Answer", "text": faq.answer }
-        }))
-      });
-      document.head.appendChild(script);
-    }
-    return () => {
-      document.querySelectorAll('script[data-faq-schema]').forEach(s => s.remove());
-    };
-  }, []);
 
   const preventionTips = [
     "Use proper lifting techniques (lift with your legs)",
@@ -379,10 +355,11 @@ export default function BestSlippedDiscTreatmentDelhi() {
                 <div className="bg-red-50 rounded-lg p-5 border border-red-200">
                   <h3 className="font-bold text-gray-900 mb-2">Initial Assessment — ₹990</h3>
                   <ul className="space-y-1 text-sm text-gray-700">
-                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> AI biomarker blood test</li>
-                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> MRI review & physical exam</li>
-                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Personalised treatment plan</li>
-                  </ul>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Registration Fees</li>
+                </ul>
                 </div>
                 <div className="bg-green-50 rounded-lg p-5 border border-green-200">
                   <h3 className="font-bold text-gray-900 mb-2">Treatment Packages</h3>
@@ -510,7 +487,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
             "Severe uncontrolled systemic disease"
           ]}
         />
-        <MedicalAuthorByline lastUpdated="2026-06-01" nextReviewDue="2026-09-01" readTime="7 min" />
+        
       </div>
 
       <ServiceSchema

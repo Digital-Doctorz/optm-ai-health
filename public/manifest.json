@@ -22,7 +22,7 @@
   "categories": ["health", "medical", "pain management"],
   "screenshots": [
     {
-      "src": "https://www.optmhealthcare.com/screenshot-wide.png",
+      "src": "https://optmhealthcare.com/screenshot-wide.png",
       "sizes": "1280x720",
       "type": "image/png",
       "form_factor": "wide"

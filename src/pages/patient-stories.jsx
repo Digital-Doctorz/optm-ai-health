@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Star, Quote, Phone } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 
@@ -16,12 +15,12 @@ const schema = {
 };
 
 const stories = [
-  { id: "ppkCZRvpgvI", name: "Mrs. Sharma", age: "58", location: "Delhi", condition: "Knee Osteoarthritis", category: "knee", quote: "I was scheduled for knee replacement. After 3 months at OPTM I climbed a flight of stairs without pain for the first time in 6 years." },
-  { id: "N6wcH7dAxu0", name: "Mr. Banerjee", age: "62", location: "Kolkata", condition: "Degenerative Disc Disease", category: "back", quote: "10 years of back pain. 4 specialists told me surgery was inevitable. OPTM's protocol gave me my life back in 14 weeks." },
-  { id: "udzLFMiYb4Y", name: "Dr. Kumar", age: "45", location: "Panchkula", condition: "Frozen Shoulder", category: "shoulder", quote: "As a doctor myself I was sceptical. The biomarker approach changed my perspective entirely. Full range of motion restored." },
-  { id: "hcDEnkWIn5E", name: "Mrs. Patel", age: "55", location: "Delhi", condition: "Knee Cartilage Damage", category: "knee", quote: "Grade 3 cartilage damage. Was told I needed microfracture surgery. I'm now pain-free and back to yoga." },
-  { id: "7lqhVo2wyB0", name: "Renu Chhabra", age: "50", location: "Kolkata", condition: "Sciatica", category: "back", quote: "The radiating leg pain was unbearable. Within 6 weeks of starting phyto-molecular therapy the nerve pain had gone completely." },
-  { id: "4NmyRp7E-KU", name: "Mr. Singh", age: "67", location: "Panchkula", condition: "Knee Osteoarthritis", category: "knee", quote: "Both knees Grade 3. Surgeons at three different hospitals said I needed bilateral replacement. Not anymore." },
+  { id: "ppkCZRvpgvI", name: "Sri Sunil Shastri", age: "65", location: "Delhi", condition: "Knee Pain", category: "knee", quote: "Within 15 days, I felt five years younger. His therapy is nothing short of a blessing for those living with chronic pain." },
+  { id: "N6wcH7dAxu0", name: "Mr. Avash Saksaria", age: "60", location: "Kolkata", condition: "Rheumatoid Arthritis", category: "knee", quote: "It reversed my Rheumatoid Arthritis completely. Ten years since the treatment and I've never had a relapse." },
+  { id: "udzLFMiYb4Y", name: "Press Conference Patient", age: "55", location: "OPTM Clinic", condition: "Chronic Pain", category: "back", quote: "Watch the press conference where patients share their incredible recovery journeys with OPTM's natural treatment." },
+  { id: "hcDEnkWIn5E", name: "Susama Paul", age: "56", location: "Kolkata", condition: "Osteoarthritis", category: "knee", quote: "I was diagnosed with severe osteoarthritis. OPTM's non-surgical treatment helped me recover and get back to my normal life." },
+  { id: "7lqhVo2wyB0", name: "Ms. Reenu", age: "50", location: "Delhi", condition: "Joint Pain & Knee Osteoarthritis", category: "knee", quote: "The joint pain and osteoarthritis were making daily tasks impossible. OPTM changed everything for me and restored my mobility." },
+  { id: "4NmyRp7E-KU", name: "Ms. Ruchi", age: "45", location: "Delhi", condition: "Muscle Pain & Dystrophy", category: "back", quote: "Living with muscle pain and dystrophy was a constant struggle. Finding OPTM gave me a new lease on life." },
 ];
 
 const filters = [
@@ -79,14 +78,25 @@ export default function PatientStoriesPage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {filteredStories.map((story, i) => (
               <motion.div key={story.id} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.08 }}
-                className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 group">
-                <div className="p-6">
+                className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 group flex flex-col">
+                <div className="relative pt-[56.25%] bg-gray-900 w-full">
+                  <iframe
+                    className="absolute inset-0 w-full h-full"
+                    src={`https://www.youtube.com/embed/${story.id}?rel=0`}
+                    title={`${story.name} - OPTM Healthcare Patient Testimonial - ${story.condition}`}
+                    frameBorder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                    loading="lazy"
+                  ></iframe>
+                </div>
+                <div className="p-6 flex flex-col flex-1">
                   <div className="flex gap-0.5 mb-3">
                     {[...Array(5)].map((_, j) => <Star key={j} className="w-4 h-4 fill-current text-yellow-400" />)}
                   </div>
                   <Quote className="w-6 h-6 text-green-200 mb-2" />
-                  <p className="text-gray-700 italic text-sm mb-4 line-clamp-3">"{story.quote}"</p>
-                  <div className="border-t border-gray-100 pt-4">
+                  <p className="text-gray-700 italic text-sm mb-4 flex-1">"{story.quote}"</p>
+                  <div className="border-t border-gray-100 pt-4 mt-auto">
                     <p className="font-bold text-gray-900">{story.name}</p>
                     <div className="flex flex-wrap gap-2 mt-2 text-xs">
                       <span className="bg-gray-100 px-2.5 py-1 rounded-full text-gray-600">Age {story.age} · {story.location}</span>
@@ -128,14 +138,7 @@ export default function PatientStoriesPage() {
         </div>
       </section>
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="4 min"
-        />
-      </div>
+      
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>

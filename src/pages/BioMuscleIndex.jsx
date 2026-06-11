@@ -4,7 +4,6 @@ import { Link } from 'react-router-dom';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
 import DataVisualization from '@/components/DataVisualization';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 import MedicalCitationBlock from '@/components/MedicalCitationBlock';
 import MedicalSafetyDisclaimer from '@/components/MedicalSafetyDisclaimer';
 import { useNavigate } from 'react-router-dom';
@@ -224,13 +223,7 @@ const BioMuscleIndexPage = () => {
 
   return (
     <>
-      <MedicalAuthorByline
-        author="OPTM Healthcare Medical Team"
-        reviewedBy="Dr. Apurba Ganguly, PhD Biochemistry"
-        lastUpdated="2026-01-30"
-        nextReviewDue="2026-04-30"
-        readTime="12 min"
-      />
+      
 
       {/* Hero Section */}
       <section className="relative py-20 lg:py-32 bg-gradient-to-br from-emerald-50 to-teal-50 overflow-hidden">

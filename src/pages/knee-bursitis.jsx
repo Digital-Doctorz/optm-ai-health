@@ -5,7 +5,6 @@ import { Phone, CheckCircle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 
 const schema = {
   "@context": "https://schema.org",
@@ -19,6 +18,9 @@ const faqs = [
   { q: "How is knee bursitis diagnosed at OPTM?", a: "We combine clinical examination with AI-guided biomarker analysis to assess inflammation markers (CRP, IL-6) and rule out septic bursitis or underlying OA." },
   { q: "Do you drain the bursa (aspiration)?", a: "Aspiration is reserved for cases of suspected septic bursitis. In most cases our anti-inflammatory phyto-molecular protocol resolves effusion without needles." },
   { q: "How long does recovery take?", a: "Acute bursitis typically improves within 2–4 weeks. Chronic or recurrent cases may take 6–10 weeks with the full protocol." },
+  { q: "Can knee bursitis come back after treatment?", a: "Recurrence is possible if the underlying cause — repetitive pressure, muscle imbalance, or biomechanical issues — is not addressed. OPTM's Movement RX protocol identifies and corrects these root factors to minimise recurrence risk." },
+  { q: "What activities should I avoid with knee bursitis?", a: "Avoid direct kneeling, deep squatting, and high-impact activities like jumping or running until inflammation subsides. Our relative rest approach keeps you active by substituting low-load movements (swimming, cycling with low resistance) that don't aggravate the bursa." },
+  { q: "Is knee bursitis the same as osteoarthritis?", a: "No, but they can coexist. Bursitis is inflammation of the bursa sac, not the joint itself. OA involves cartilage breakdown within the joint. However, chronic bursitis can accelerate joint issues if left untreated, which is why early intervention is important." },
 ];
 
 export default function KneeBursitisPage() {
@@ -46,7 +48,7 @@ export default function KneeBursitisPage() {
               No Steroids · No Aspiration · No Surgery
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
-              Knee Bursitis<br />
+              Knee Bursitis{' '}<br />
               <span className="text-purple-200">Treated Naturally</span>
             </h1>
             <p className="text-xl text-purple-100 max-w-3xl mx-auto mb-8">
@@ -92,6 +94,28 @@ export default function KneeBursitisPage() {
         </div>
       </section>
 
+      {/* Causes & Risk Factors */}
+      <section className="py-16 bg-white">
+        <div className="max-w-5xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-10">What Causes Knee Bursitis?</h2>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {[
+              { title: "Repetitive Pressure or Kneeling", desc: "Occupations requiring prolonged kneeling (floor work, plumbing, gardening) or sports involving frequent kneeling create sustained compression of the bursa, triggering inflammation." },
+              { title: "Direct Trauma or Impact", desc: "A fall onto the knee, a direct blow during contact sports, or minor repetitive impacts can inflame the bursa's lining, causing fluid accumulation and swelling." },
+              { title: "Underlying Joint Conditions", desc: "Pre-existing knee osteoarthritis, rheumatoid arthritis, or gout can predispose the bursa to inflammation. OPTM's biomarker panel distinguishes primary bursitis from secondary involvement." },
+              { title: "Infection (Septic Bursitis)", desc: "Bacteria entering through a small skin abrasion can infect the bursa, causing severe inflammation with fever. OPTM's assessment immediately rules out infection before beginning any protocol." },
+              { title: "Muscle Imbalances", desc: "Weak quadriceps or tight hamstrings alter knee mechanics, concentrating pressure on the bursa. Our Bio-Musculo Index identifies these patterns for targeted correction." },
+              { title: "Overuse Without Recovery", desc: "Sudden increases in walking, running, or cycling volume without adequate recovery time can overload the bursa, especially in deconditioned individuals." },
+            ].map(({ title, desc }) => (
+              <div key={title} className="bg-purple-50 rounded-xl p-6 border border-purple-100">
+                <h3 className="font-bold text-gray-900 mb-2">{title}</h3>
+                <p className="text-gray-600 text-sm leading-relaxed">{desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Treatment */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4">
@@ -112,6 +136,33 @@ export default function KneeBursitisPage() {
         </div>
       </section>
 
+      {/* Extended Content Section */}
+      <section className="py-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4 prose prose-purple lg:prose-lg text-gray-700">
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">A Deeper Look at Knee Bursitis</h2>
+          <p className="mb-4">
+            Bursitis is fundamentally an issue of friction and pressure. The bursae in your knee are designed to be friction-reducing glide planes. When they are subjected to repetitive mechanical stress, the synovial lining inside the bursa responds by producing excess fluid. This is an inflammatory cascade: the sac fills with fluid containing white blood cells and inflammatory cytokines, causing it to swell like a water balloon.
+          </p>
+          <p className="mb-4">
+            While draining the fluid (aspiration) may seem like a logical quick fix, it only addresses the symptom, not the underlying biological response. If the inflammatory cascade isn't shut down, the bursa will simply refill with fluid, often within weeks. Furthermore, repeated aspiration or corticosteroid injections carry a significant risk of introducing infection into the bursa (septic bursitis) or causing local tissue atrophy.
+          </p>
+
+          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">The OPTM Anti-Inflammatory Approach</h3>
+          <p className="mb-4">
+            Our treatment protocol targets the biological mechanism of the swelling, allowing the body to naturally reabsorb the excess fluid without invasive procedures:
+          </p>
+          <ul className="list-disc pl-6 mb-6 space-y-3">
+            <li><strong>Biomarker Validation:</strong> We first run a blood panel to measure your systemic inflammatory load (CRP, ESR) and local markers (like IL-6). This tells us exactly how aggressively the bursa is inflamed and ensures we are not dealing with a bacterial infection.</li>
+            <li><strong>Phyto-Molecular Downregulation:</strong> Instead of synthetic steroids, we use highly concentrated, plant-derived anti-inflammatory molecules (such as specifically formulated boswellic acids and curcumin-phospholipid complexes). These compounds penetrate the bursal sac and actively downregulate the production of inflammatory cytokines. As the inflammation drops, the synovial lining stops producing excess fluid, and the swelling naturally subsides.</li>
+            <li><strong>Bio-Mechanical Correction:</strong> A bursa rarely inflames for no reason. Often, an imbalance in the quadriceps or hamstrings is altering the tracking of your patella (kneecap), creating abnormal friction over the bursa. Our Movement RX programme identifies and corrects these muscular imbalances, ensuring the bursa is no longer subjected to the stress that caused the problem in the first place.</li>
+          </ul>
+          
+          <p className="mb-8">
+            This comprehensive approach not only resolves the painful swelling of the current episode but permanently alters the joint mechanics to prevent the bursitis from returning.
+          </p>
+        </div>
+      </section>
+
       {/* FAQs */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
@@ -124,6 +175,43 @@ export default function KneeBursitisPage() {
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>}
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Voice Search Q&A */}
+      <section className="py-16 bg-purple-50">
+        <div className="max-w-4xl mx-auto px-4">
+          <div className="flex items-center gap-3 mb-8">
+            <div className="w-10 h-10 bg-purple-600 rounded-full flex items-center justify-center flex-shrink-0">
+              <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 15.2 14.47 17 12 17s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V21c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/></svg>
+            </div>
+            <h2 className="text-2xl font-bold text-gray-900">Quick Answers (Voice Search)</h2>
+          </div>
+          <div className="space-y-5 mb-8">
+            {[
+              { q: "What is the fastest way to get rid of knee bursitis?", a: "The fastest evidence-based approach is targeted anti-inflammatory therapy combined with activity modification. OPTM's phyto-molecular compounds (curcumin-phospholipid, boswellic acids) reduce bursal inflammation within 2-3 weeks, often without need for aspiration or cortisone. Call +91-9555-9555-95." },
+              { q: "Can knee bursitis heal on its own?", a: "Mild acute bursitis may resolve with rest and ice within 1-2 weeks. However, chronic or recurrent bursitis requires addressing the underlying cause — muscle imbalance, overuse patterns, or biomechanical issues — which OPTM's Bio-Musculo Index identifies through AI-guided assessment." },
+              { q: "Where can I get non-surgical knee bursitis treatment near me?", a: "OPTM Healthcare specialises in non-surgical bursitis treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹990 assessment for full inflammation biomarker profiling." },
+            ].map(({ q, a }) => (
+              <div key={q} className="bg-white rounded-xl border border-purple-200 p-5 shadow-sm">
+                <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-purple-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
+                <p className="text-gray-700 text-sm leading-relaxed pl-6 voice-snippet">{a}</p>
+              </div>
+            ))}
+          </div>
+          <div className="grid sm:grid-cols-4 gap-4 text-center">
+            {[
+              { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
+              { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
+              { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
+            ].map(({ city, href, phone }) => (
+              <Link key={city} to={href} className="bg-white rounded-xl border border-purple-200 p-4 hover:border-purple-400 hover:shadow-md transition-all">
+                <div className="font-bold text-purple-700 mb-1">{city}</div>
+                <div className="text-xs text-gray-500">{phone}</div>
+                <div className="text-xs text-purple-600 mt-2 font-medium">Bursitis Clinic →</div>
+              </Link>
             ))}
           </div>
         </div>
@@ -151,14 +239,7 @@ export default function KneeBursitisPage() {
         </div>
       </section>
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="4 min"
-        />
-      </div>
+      
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>
