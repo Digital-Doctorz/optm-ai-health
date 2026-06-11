@@ -10,7 +10,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { shouldIndexPage, normalizePath } from './constants.js';
+import { shouldIndexPage, normalizePath, toCanonicalPath } from './constants.js';
+import { getFaqsForPath } from './faq-data.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -72,32 +73,88 @@ function keyToPath(key) {
  * Return all routes defined in pages.config.js.
  * PascalCase keys preserved so React Router matches the route.
  */
+/** Per-route custom pageData overrides (video, service, condition, etc.) */
+const PER_ROUTE_PAGE_DATA = {
+  '/': {
+    video: {
+      name: 'OPTM Healthcare — Non-Surgical Pain Management',
+      description: 'Learn about OPTM Healthcare\'s AI-powered non-surgical pain management approach. 100,000+ patients treated.',
+      contentUrl: 'https://www.youtube.com/@OPTMHealthcare',
+      embedUrl: 'https://www.youtube.com/embed/ppkCZRvpgvI',
+      uploadDate: '2020-01-01',
+      duration: 'PT5M',
+      thumbnailUrl: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png',
+    },
+  },
+  '/patient-stories': {
+    video: {
+      name: 'OPTM Patient Success Stories — Real Results',
+      description: 'Watch real patient video testimonials from OPTM Healthcare. Patients who avoided surgery and found lasting pain relief.',
+      contentUrl: 'https://www.youtube.com/playlist?list=PL6eN-OPTM',
+      embedUrl: 'https://www.youtube.com/embed/ppkCZRvpgvI',
+      uploadDate: '2024-01-01',
+      duration: 'PT3M',
+      thumbnailUrl: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png',
+    },
+  },
+  '/patientstories': {
+    video: {
+      name: 'OPTM Patient Success Stories — Real Results',
+      description: 'Watch real patient video testimonials from OPTM Healthcare. Patients who avoided surgery and found lasting pain relief.',
+      contentUrl: 'https://www.youtube.com/playlist?list=PL6eN-OPTM',
+      embedUrl: 'https://www.youtube.com/embed/ppkCZRvpgvI',
+      uploadDate: '2024-01-01',
+      duration: 'PT3M',
+      thumbnailUrl: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png',
+    },
+  },
+};
+
 export function getAllStaticRoutes() {
   const keys = extractRoutesFromPagesConfig();
-  return keys.map((k) => ({
-    key: k,
-    path: keyToPath(k),
-    source: 'pages',
-  }));
+  return keys.map((k) => {
+    const path = keyToPath(k);
+    const faqs = getFaqsForPath(path);
+    const perRoute = PER_ROUTE_PAGE_DATA[path] || {};
+    const pageData = { ...perRoute };
+    if (faqs.length) {
+      pageData.faqs = faqs;
+    }
+    return {
+      key: k,
+      path,
+      source: 'pages',
+      pageData,
+    };
+  });
 }
 
 /**
  * Return blog post routes.
  */
 export function getBlogRoutes() {
-  return extractBlogPosts().map((p) => ({
-    key: p.id,
-    path: `/blog/${p.id}`,
-    source: 'blog',
-    pageData: {
+  return extractBlogPosts().map((p) => {
+    const pageData = {
       title: p.title,
       description: p.description || p.excerpt,
       author: p.author,
       datePublished: p.date || p.publishedAt,
       image: p.image || p.featuredImage,
       slug: p.id,
-    },
-  }));
+    };
+    if (Array.isArray(p.faqs) && p.faqs.length) {
+      pageData.faqs = p.faqs.map((f) => ({
+        question: f.question,
+        answer: f.answer,
+      }));
+    }
+    return {
+      key: p.id,
+      path: `/blog/${p.id}`,
+      source: 'blog',
+      pageData,
+    };
+  });
 }
 
 /**
@@ -115,7 +172,16 @@ export function getAllIndexableRoutes() {
  */
 export function getSitemapRoutes() {
   const routes = getAllIndexableRoutes();
-  return routes.map((r) => {
+  // Deduplicate by canonical URL — routes like /AboutUs and /about-us both
+  // canonicalize to /about-us, so only keep the first occurrence.
+  const seen = new Set();
+  const unique = routes.filter((r) => {
+    const canon = toCanonicalPath(r.path);
+    if (seen.has(canon)) return false;
+    seen.add(canon);
+    return true;
+  });
+  return unique.map((r) => {
     let priority = 0.7;
     let changefreq = 'monthly';
     if (r.path === '/') {

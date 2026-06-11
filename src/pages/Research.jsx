@@ -151,7 +151,7 @@ export default function ResearchPage() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-50 to-green-50/30">
       <SEOOptimizer 
-        page={{ name: "Clinical Research", url: "/Research" }}
+        page={{ name: "Clinical Research", url: "/research" }}
         customSchema={researchSchema}
         faqData={faqData}
       />
@@ -393,7 +393,7 @@ export default function ResearchPage() {
               </button>
               
               <Link
-                to="/OurProcess"
+                to="/our-process"
                 className="border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/10 transition-all duration-300 flex items-center justify-center"
               >
                 Learn About Our Process

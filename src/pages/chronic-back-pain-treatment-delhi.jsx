@@ -5,7 +5,6 @@ import AppointmentModal from '@/components/AppointmentModal';
 import { Link } from 'react-router-dom';
 import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle, ArrowRight
 } from 'lucide-react';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import { SEOPageOptimizer } from '@/components/SEOHelpers';
 
@@ -354,14 +353,7 @@ export default function ChronicBackPainTreatmentDelhi() {
   { name: "Back Pain Treatment Delhi", url: "/chronic-back-pain-treatment-delhi" }
 ]} />
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="4 min"
-        />
-      </div>
+      
 
       <SEOPageOptimizer
   title="Chronic Back Pain Treatment in Delhi – Non-Surgical | Dr. Apurba Ganguly | OPTM"

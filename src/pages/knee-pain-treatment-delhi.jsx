@@ -5,7 +5,6 @@ import { Phone, CheckCircle, MapPin, Clock, ArrowRight, Star } from 'lucide-reac
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 
 const schema = {
   "@context": "https://schema.org",
@@ -73,7 +72,7 @@ export default function KneePainTreatmentDelhi() {
               <MapPin className="w-4 h-4" /> South Extension, New Delhi
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
-              Knee Pain Treatment Delhi<br />
+              Knee Pain Treatment Delhi{' '}<br />
               <span className="text-green-200">Without Surgery</span>
             </h1>
             <p className="text-xl text-green-100 max-w-3xl mx-auto mb-8">
@@ -135,8 +134,8 @@ export default function KneePainTreatmentDelhi() {
                   ["Knee Bursitis", "/knee-bursitis"],
                   ["Knee Tendonitis / Jumper's Knee", "/knee-tendonitis"],
                   ["Cartilage Damage", "/knee-cartilage-damage"],
-                  ["Chronic Knee Pain", "/KneeOsteoarthritis"],
-                  ["Post-surgical chronic pain", "/KneeOsteoarthritis"],
+                  ["Chronic Knee Pain", "/knee-osteoarthritis"],
+                  ["Post-surgical chronic pain", "/knee-osteoarthritis"],
                 ].map(([condition, href]) => (
                   <Link key={condition} to={href} className="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-green-50 hover:border-green-300 border border-gray-200 transition-all group">
                     <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0" />
@@ -240,7 +239,7 @@ export default function KneePainTreatmentDelhi() {
             {[
               { q: "Where can I find a knee pain specialist near me in Delhi?", a: "OPTM Healthcare, South Extension Part 1, New Delhi. Near AIIMS Metro (Violet line) and INA Metro (Pink line). Serves South Delhi, Noida, Gurgaon, Faridabad, and all of Delhi NCR. Call +91-84202-53297 for a same-week appointment." },
               { q: "Is there a non-surgical knee clinic in Delhi?", a: "Yes. OPTM Healthcare at South Extension is Delhi's specialist non-surgical knee clinic. AI biomarker diagnostics, phyto-molecular therapy, and movement rehabilitation — no surgery, no steroids. ₹990 for a full assessment including 60+ biomarker tests. Call +91-84202-53297." },
-              { q: "How much does knee pain treatment cost in Delhi?", a: "OPTM's initial assessment in Delhi is ₹990 and includes 60+ blood biomarker tests, AI diagnostics, an expert consultation, and a written treatment plan. Full treatment packages typically range from ₹15,000–50,000 — compared to ₹3–8 lakh for knee replacement surgery." },
+              { q: "How much does knee pain treatment cost in Delhi?", a: "OPTM's initial assessment in Delhi is ₹990 and includes a Head to Toe Checkup, Head to Toe Diagnosis, Consultation, and Registration Fees. Full treatment packages typically range from ₹15,000–50,000 — compared to ₹3–8 lakh for knee replacement surgery." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-green-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-green-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -287,14 +286,7 @@ export default function KneePainTreatmentDelhi() {
         </div>
       </section>
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="4 min"
-        />
-      </div>
+      
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>

@@ -34,15 +34,15 @@ import {
   sanitizeStaticHtml,
   getRouteToPageDataMap,
 } from './src/seo/prerender-helpers.js';
-import { normalizePath } from './src/seo/constants.js';
+import { normalizePath, toCanonicalPath } from './src/seo/constants.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const PORT = 5274;
 const BASE_URL = `http://localhost:${PORT}`;
-const RENDER_TIMEOUT_MS = 30000;
-const RENDER_SETTLE_MS = 1500; // Allow MetaTagsManager useEffect to complete
+const RENDER_TIMEOUT_MS = 45000;
+const RENDER_SETTLE_MS = 3000; // Allow all lazy components + MetaTagsManager to complete
 const NETWORKIDLE_TIMEOUT_MS = 15000;
 
 /* ----------------------- Static asset handling ----------------------- */
@@ -169,7 +169,7 @@ async function prerender() {
         page = await activeBrowser.newPage();
         await page.setViewport({ width: 1280, height: 800 });
         await page.setUserAgent(
-          'Mozilla/5.0 (compatible; OPTCrawler/1.0; +https://www.optmhealthcare.com)'
+          'Mozilla/5.0 (compatible; OPTCrawler/1.0; +https://optmhealthcare.com)'
         );
 
         // Listen for console and page errors
@@ -192,8 +192,9 @@ async function prerender() {
           const type = request.resourceType();
           const reqUrl = request.url();
 
-          // Abort all heavy resources
-          if (type === 'image' || type === 'media' || type === 'font') {
+          // Abort images and media to speed up rendering, but allow fonts
+          // (some UI needs fonts to render complete layout)
+          if (type === 'image' || type === 'media') {
             return request.abort();
           }
 
@@ -221,23 +222,38 @@ async function prerender() {
         await page.waitForSelector('#root > *', { timeout: 10000 }).catch(() => {});
 
         // Settle React + MetaTagsManager effects
-        await new Promise((r) => setTimeout(r, 500));
+        await new Promise((r) => setTimeout(r, RENDER_SETTLE_MS));
 
-        // Pull rendered HTML
-        const renderedHtml = await page.evaluate(() => {
-          return '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+        // Pull rendered HTML + content stats
+        const renderResult = await page.evaluate(() => {
+          const root = document.getElementById('root');
+          const main = document.querySelector('main') || root;
+          const text = main ? main.textContent || '' : '';
+          return {
+            html: '<!DOCTYPE html>\n' + document.documentElement.outerHTML,
+            contentLength: text.trim().length,
+            mainChildren: main ? main.children.length : 0,
+          };
         });
 
+        // Content validation — warn on thin pages but still write them
+        if (renderResult.contentLength < 50) {
+          console.warn(`  ⚠ [W${workerId}] ${routePath} — THIN PAGE (${renderResult.contentLength} chars, ${renderResult.mainChildren} children)`);
+        } else if (renderResult.contentLength > 0) {
+          console.log(`  ✓ [W${workerId}] ${routePath} → ${renderResult.contentLength} chars`);
+        }
+
         // Apply metadata injection
-        const finalHtml = injectRouteMetadataIntoHtml(renderedHtml, routePath, pageData);
+        const finalHtml = injectRouteMetadataIntoHtml(renderResult.html, routePath, pageData);
         const sanitized = sanitizeStaticHtml(finalHtml);
 
-        // Save to dist
+        // Save to dist using canonical kebab-case path so file paths match sitemap URLs
         let filePath;
         if (routePath === '/' || routePath === '') {
           filePath = path.resolve(distDir, 'index.html');
         } else {
-          filePath = path.resolve(distDir, routePath.replace(/^\//, ''), 'index.html');
+          const canonicalPath = toCanonicalPath(routePath);
+          filePath = path.resolve(distDir, canonicalPath.replace(/^\//, ''), 'index.html');
         }
 
         const dir = path.dirname(filePath);
@@ -246,7 +262,6 @@ async function prerender() {
         fs.writeFileSync(filePath, sanitized, 'utf8');
         successCount += 1;
 
-        console.log(`  ✓ [W${workerId}] ${routePath} → ${path.relative(distDir, filePath)}`);
       } catch (err) {
         errorCount += 1;
         errors.push({ path: routePath, error: err.message });

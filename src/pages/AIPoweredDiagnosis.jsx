@@ -11,7 +11,6 @@ import MedicalCitationBlock from '@/components/MedicalCitationBlock';
 import PhysicianSchema from '@/components/PhysicianSchema';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import EnhancedLocalBusinessSchema from '@/components/EnhancedLocalBusinessSchema';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 
 export default function AIPoweredDiagnosisPage() {
   const { t } = useLanguage();
@@ -23,10 +22,10 @@ export default function AIPoweredDiagnosisPage() {
       {
         "@context": "https://schema.org",
         "@type": "MedicalWebPage",
-        "@id": "https://optmhealthcare.com/AIPoweredDiagnosis#webpage",
+        "@id": "https://optmhealthcare.com/ai-powered-diagnosis#webpage",
         "name": "AI-Powered Pain Diagnosis | 97% Accuracy | OPTM Healthcare",
         "description": "OPTM's AI diagnostic system analyses 50+ biomarkers to identify the root cause of chronic pain. Personalised treatment starts with precise diagnosis.",
-        "url": "https://optmhealthcare.com/AIPoweredDiagnosis",
+        "url": "https://optmhealthcare.com/ai-powered-diagnosis",
         "author": { "@type": "Person", "name": "Dr. Apurba Ganguly" },
         "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
         "mainEntity": {
@@ -134,7 +133,7 @@ export default function AIPoweredDiagnosisPage() {
       <BreadcrumbSchema 
         breadcrumbs={[
           { name: "Our Science", url: "/treatments" },
-          { name: "AI-Powered Diagnosis", url: "/AIPoweredDiagnosis" }
+          { name: "AI-Powered Diagnosis", url: "/ai-powered-diagnosis" }
         ]}
       />
       <EnhancedLocalBusinessSchema location="all" />

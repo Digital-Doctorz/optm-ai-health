@@ -159,7 +159,8 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
         "areaServed": [
           { "@type": "City", "name": "Kolkata" },
           { "@type": "City", "name": "Howrah" },
-          { "@type": "City", "name": "Salt Lake" }
+          { "@type": "City", "name": "Ballygunge" },
+          { "@type": "City", "name": "Dhakuria" }
         ],
         "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Gariahat+Kolkata",
         "aggregateRating": {

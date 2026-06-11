@@ -44,7 +44,7 @@ export default function NonSurgicalTreatmentsHub() {
               Complete Non-Surgical Care
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
-              Treat the Root Cause.<br />
+              Treat the Root Cause.{' '}<br />
               <span className="text-green-200">Not Just the Symptom.</span>
             </h1>
             <p className="text-xl text-green-100 max-w-3xl mx-auto mb-8">
@@ -116,10 +116,10 @@ export default function NonSurgicalTreatmentsHub() {
               ["/knee-bursitis", "Knee Bursitis"],
               ["/knee-tendonitis", "Knee Tendonitis"],
               ["/knee-cartilage-damage", "Knee Cartilage Damage"],
-              ["/KneeOsteoarthritis", "Advanced Knee OA"],
-              ["/DegenerativeDiscDisease", "Degenerative Disc Disease"],
-              ["/CervicalSpondylosis", "Cervical Spondylosis"],
-              ["/Sciatica", "Sciatica"],
+              ["/knee-osteoarthritis", "Advanced Knee OA"],
+              ["/degenerative-disc-disease", "Degenerative Disc Disease"],
+              ["/cervical-spondylosis", "Cervical Spondylosis"],
+              ["/sciatica", "Sciatica"],
               ["/regenerative-medicine", "Regenerative Medicine →"],
             ].map(([href, label]) => (
               <Link key={href} to={href} className="flex items-center justify-between bg-white rounded-xl px-5 py-4 text-sm font-medium text-gray-800 hover:text-green-700 hover:border-green-400 border border-gray-200 transition-all shadow-sm hover:shadow-md">

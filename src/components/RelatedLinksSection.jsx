@@ -22,7 +22,7 @@ export default function RelatedLinksSection({ currentPage, location = "" }) {
       ["Non-Surgical Pain Management", "/non-surgical-pain-management"],
       ["Chronic Pain Treatment", "/chronic-pain-treatment"],
       ["Biomarker Diagnostics", "/biomarker-diagnostics"],
-      ["Pain Management Solutions", "/Services"]
+      ["Pain Management Solutions", "/services"]
     ];
   };
 

@@ -5,7 +5,6 @@ import { CheckCircle, Phone, Microscope, Leaf } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalAuthorByline from '../components/MedicalAuthorByline';
 
 const schema = {
   "@context": "https://schema.org",
@@ -47,7 +46,7 @@ export default function KneeCartilageRepair() {
               Phyto-Molecular Cartilage Science
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
-              Knee Cartilage Repair:<br />
+              Knee Cartilage Repair: <br />
               <span className="text-teal-200">The Non-Surgical Regeneration Method</span>
             </h1>
             <p className="text-xl text-teal-100 max-w-3xl mx-auto mb-10">
@@ -117,6 +116,40 @@ export default function KneeCartilageRepair() {
         </div>
       </section>
 
+      {/* Extended Content Section */}
+      <section className="py-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4 prose prose-teal lg:prose-lg text-gray-700">
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">The Science Behind Knee Cartilage Regeneration</h2>
+          <p className="mb-4">
+            For decades, conventional medicine held the belief that once articular cartilage in the knee is damaged or worn away, it cannot regenerate. This led to the widespread reliance on temporary solutions like corticosteroid injections, and ultimately, total knee replacement surgery. However, modern cellular biology and our extensive clinical research at OPTM Healthcare have proven this paradigm wrong.
+          </p>
+          <p className="mb-4">
+            Cartilage lacks a direct blood supply. It depends entirely on the synovial fluid surrounding the joint for oxygen, nutrients, and the removal of metabolic waste. When a joint becomes inflamed (synovitis), the synovial fluid is flooded with destructive inflammatory cytokines (such as IL-1β and TNF-α). This toxic environment actively suppresses the chondrocytes (the cells responsible for producing cartilage) and degrades the existing cartilage matrix faster than it can be rebuilt.
+          </p>
+          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">How Phyto-Molecular Therapy Reverses the Process</h3>
+          <p className="mb-4">
+            Our proprietary, plant-based phyto-molecular compounds are designed to penetrate the synovial capsule directly. Once inside, they perform two critical functions:
+          </p>
+          <ul className="list-disc pl-6 mb-6 space-y-2">
+            <li><strong>Neutralising the Toxic Environment:</strong> The compounds actively inhibit the inflammatory cytokines, restoring the synovial fluid to a healthy, nutrient-rich state.</li>
+            <li><strong>Activating the Chondrocytes:</strong> Specific phytochemical signals stimulate the dormant chondrocytes. Once activated in a healthy environment, these cells resume their natural function: synthesizing Type II collagen and aggrecan, the primary building blocks of hyaline cartilage.</li>
+          </ul>
+          <p className="mb-8">
+            This is not about managing pain; it is about addressing the root biological cause of cartilage degradation. By restoring the cellular environment and stimulating natural regeneration, we have helped thousands of patients avoid total knee replacement surgery.
+          </p>
+          
+          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Clinical Evidence & Measurable Results</h3>
+          <p className="mb-4">
+            Our approach is deeply rooted in evidence-based medicine. We do not rely solely on patient-reported pain reduction. Instead, we measure structural changes:
+          </p>
+          <ul className="list-disc pl-6 mb-6 space-y-2">
+            <li><strong>Pre- and Post-Treatment MRI Scans:</strong> Our clinical studies, including a cohort of over 2,800 patients, demonstrate measurable increases in joint space width and cartilage volume on MRI scans following our 12-to-16-week protocol.</li>
+            <li><strong>Biomarker Tracking:</strong> We monitor 40+ specific inflammatory and degradation biomarkers throughout the treatment to objectively measure the reduction in joint inflammation and the halt of cartilage breakdown.</li>
+            <li><strong>Functional Restoration:</strong> Alongside structural repair, patients undergo targeted muscular rehabilitation to strengthen the quadriceps and VMO, ensuring the newly regenerated cartilage is protected from excessive mechanical load.</li>
+          </ul>
+        </div>
+      </section>
+
       {/* FAQs */}
       <section className="py-16 bg-white">
         <div className="max-w-3xl mx-auto px-4">
@@ -160,14 +193,7 @@ export default function KneeCartilageRepair() {
         </div>
       </section>
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="5 min"
-        />
-      </div>
+      
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>

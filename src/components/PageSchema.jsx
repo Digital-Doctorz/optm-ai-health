@@ -66,7 +66,7 @@ export default function PageSchema({
         '@type': 'Physician',
         '@id': `${SITE_BASE_URL}/#physician`,
         name: 'Dr. Apurba Ganguly',
-        url: `${SITE_BASE_URL}/AboutUs`,
+        url: `${SITE_BASE_URL}/about-us`,
       },
       publisher: { '@id': `${SITE_BASE_URL}/#organization` },
       speakable: {

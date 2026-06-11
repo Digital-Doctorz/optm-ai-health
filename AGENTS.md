@@ -1,0 +1,129 @@
+# OPTM Healthcare - SEO & Prerender Project Summary
+
+## Goal
+- Fix all SEO issues across the OPTM Healthcare SPA: technical SEO, on-page/elements, schema, content gaps, routing, internal links, and AEO/GEO readiness.
+
+## Constraints & Preferences
+- All SEO metadata must exist in prerendered static HTML, not just client-side JS
+- Changes go through the existing prerender pipeline (routes.js → prerender-helpers.js → schema.js → generate-sitemap.js)
+- Must preserve existing URL structure; only fix content/metadata/schema
+- No inventing data; label estimates when data is unavailable
+- Apify-first: use Apify MCP/actors for SERP, crawl, local, and backlink data; only ask for APIFY_API_TOKEN
+- Never recommend spam backlinks or keyword stuffing
+- Conversion, local SEO, and AEO/GEO are in scope
+
+## Progress
+### Done
+- **Fixed llms.txt** — rewrote with kebab-case canonical URLs, correct founding year (2011), correct phone numbers, expanded pages (knee-bursitis, knee-tendonitis, etc.), FAQ section, key statistics with sources
+- **Fixed LlmsTxt.jsx** — updated pre block + sr-only block to match corrected llms.txt content
+- **Fixed 12 PascalCase `@id`/`url` fields** in StaticGEOSchema.jsx (KneeOsteoarthritis→knee-osteoarthritis, Sciatica→sciatica, CervicalSpondylosis→cervical-spondylosis, DegenerativeDiscDisease→degenerative-disc-disease, AIPoweredDiagnosis→ai-powered-diagnosis, BioMusculoIndex→bio-musculo-index)
+- **Fixed `@id`/`url` in AIPoweredDiagnosis.jsx** and **OurProcess.jsx** schema (PascalCase→kebab-case)
+- **Fixed seoConfig.js**: `url` for founder → `/about-us`
+- **Fixed SEOHelpers.jsx** demo sitemap: /Services→/services, /OurProcess→/our-process, /Expertise→/expertise
+- **Added homepage Dataset schema** with 6 cited statistics (PropertyValue) for AI/LLM extractability — covers patients treated, surgery avoidance rate, success rate, biomarker count, founder experience, satisfaction rate
+- **Added source citations** to homepage stat cards — visible "n=1,000+ cohort (2019-2024)", "Since 2011", "Dr. Apurba Ganguly" labels beneath each stat
+- **Updated sr-only block** on homepage with full stat context including cited numbers
+- Removed duplicate H1 shell block from `index.html` and MedicallyReviewedBy usage from FibrosisTherapy.jsx, KneeOsteoarthritis.jsx, SpinePainTreatment.jsx
+- Updated `sanitizeStaticHtml` to strip leftover `<noscript><main>...</main></noscript>` and stray shell H1
+- Increased prerender settle time 500ms → 3000ms, re-enabled fonts during prerender, added content-validation logging
+- Created `src/seo/faq-data.js` with centralized FAQ data for 70+ routes and `getFaqsForPath()` helper
+- Wired FAQ data into `routes.js`: `getAllStaticRoutes()` now attaches `pageData.faqs` from faq-data.js via `getFaqsForPath(path)`
+- Added per-route pageData overrides (`PER_ROUTE_PAGE_DATA`) for video and custom FAQ content
+- Removed client-side FAQ schema injections from multiple pages, replaced with centralized faq-data.js
+- Added missing faq-data entries: /BioMusculoIndex, /avoid-knee-replacement, /spine-pain-treatment
+- Added VideoObject schema for `/`, `/patient-stories`, `/patientstories` via `PER_ROUTE_PAGE_DATA`
+- Updated `generate-sitemap.js` to emit `<image:image>` for blog posts and `<video:video>` for video-embed pages
+- Fixed duplicate `/research` entry in faq-data.js
+- Deleted unused `src/components/MedicallyReviewedBy.jsx`
+- Fixed `getBlogRoutes()` to include `pageData.faqs` from blog-posts.json
+- Fixed `getWebPageSchema()` to use `STATIC_TITLES[p]` / `STATIC_DESCRIPTIONS[p]` fallback chain
+- Fixed `prerender.js` file-save path to use `toCanonicalPath(routePath)` — aligns prerender files with sitemap URLs
+- Added missing `STATIC_TITLES` entries for `/avoid-knee-surgery-protocol` and `/terms-and-conditions`
+- Fixed `getSitemapRoutes()` to deduplicate by canonical URL; full build: 112 pages, 0 failures
+- Updated Kolkata SEO: CLINICS.kolkata.areaServed → Gariahat; STATIC_TITLES/STATIC_DESCRIPTIONS/KEYWORDS_BY_PATH for `/kolkata` → Gariahat focus
+- Updated three schema components (LocalBusinessSchema, MedicalBusinessSchema, EnhancedLocalBusinessSchema) — Kolkata areaServed to Ballygunge/Dhakuria/Tollygunge
+- Fixed `Kolkata.jsx` and `kolkata-osteoarthritis-clinic.jsx`: H1, address, phone, FAQ all to Gariahat clinic
+- Added 25 missing frozenShoulder translation keys to `src/components/lib/translations.jsx`
+- Fixed duplicate `LocalBusinessSchema` on pain-management-panchkula.jsx and pain-management-kolkata.jsx — both rendered ALL 3 city schemas + their own EnhancedLocalBusinessSchema; removed the duplicate import/usage
+- Fixed PascalCase `/AboutUs` links → `/about-us` in Layout.jsx (3 nav links), MedicalBusinessSchema.jsx, AboutUs.jsx, LlmsTxt.jsx, sitemap.jsx
+- Fixed city routing bugs in Layout.jsx: default (Delhi) rheumatoid route pointed to `/rheumatoid-arthritis-relief-kolkata` → fixed to `-delhi`; sciatica route pointed to `/Sciatica` → fixed to `/sciatica`
+- Fixed missing H1 on `/expertise` and `/our-process` — changed existing `<h2>` to `<h1>` in Expertise.jsx and OurProcess.jsx
+- Added FAQPage schema entry for `/knee-joint-degeneration-therapy-panchkula` in faq-data.js
+- **Fix blog prerender (all 35 blog pages)**: `BlogPost.list()` now builds local data first and races the Base44 API call with a 1-second timeout. Previously, the API call could hang during prerender, causing all blog pages to render as empty loading spinners. Now local JSON data is available immediately. All 35 blog pages render with 150-254KB of static content.
+- **Added orphan location page links**: Added `/delhi`, `/kolkata`, `/panchkula` city hub links to nav bar dropdown, mobile menu, and footer in Layout.jsx. These pages previously had no nav/footer links pointing to them.
+- **Fixed truncated blog titles**: `src/seo/metadata.js` — increased MAX_TITLE 60→65, changed truncation logic to preserve `— OPTM Healthcare` suffix intact instead of slicing mid-suffix.
+- **Fixed H1 merged words across 15 pages**: Added `{' '}` space before/after `<br />` tags in H1 headings to prevent adjacent text nodes from concatenating (e.g., "BursitisTreated" → "Bursitis Treated"). Fixed: cartilage-regeneration-knee, frozen-shoulder-therapy-panchkula, knee-bursitis, knee-cartilage-damage, knee-oa-natural-treatment, knee-pain, knee-pain-treatment-delhi, natural-pain-relief, non-surgical-knee-guide, non-surgical-treatments, pain-management-delhi, pain-management-kolkata, Panchkula, rheumatoid-arthritis-relief-panchkula, sciatica-treatment-panchkula.
+- Full build: 112 pages prerendered, 0 failures, **no loading spinners anywhere**
+- **Audited schema deduplication**: Confirmed each prerendered page has exactly 1 ld+json `@graph` block in `<head>`. The `REPLACEABLE_HEAD_TAGS_REGEX` correctly strips all `application/ld+json` scripts from the full HTML before injecting the pipeline schema.
+- **Fixed `canonicalUrl()` trailing slash**: `canonicalUrl('/')` now returns `https://optmhealthcare.com/` (with trailing slash) instead of `https://optmhealthcare.com`. This fixes inconsistent `@id` pattern where `#webpage` was `https://optmhealthcare.com#webpage` while all other entities used `https://optmhealthcare.com/#organization`.
+- Full build: 126 pages prerendered, 0 failures
+
+### In Progress
+- (none)
+
+### Blocked
+- `/contact-us` has no route in pages.config.js — cannot be fixed via prerender; needs either a new page or acknowledgement
+- `/bio-musculo-index` page does not exist in dist build — only bio-musculo-dial.png and bio-musculo-ui.png assets exist; route or build artifact may be missing
+- Apify API token not yet requested — will be needed for backlink, SERP, and competitor gap analysis
+
+### Known Non-Critical Issues
+- **~150+ PascalCase internal links** remain in Layout.jsx nav/footer, sitemap.jsx, component links, and page-level breadcrumbs. These all work because pages.config.js has dual PascalCase+kebab-case route entries, but linking to canonical kebab-case URLs is ideal for link equity consolidation.
+
+## Key Decisions
+- Centralized all FAQ data in `src/seo/faq-data.js` keyed by normalized path, matching existing SEO data flow
+- Kept per-route pageData overrides in `PER_ROUTE_PAGE_DATA` lookup table rather than special-case logic
+- Used `toCanonicalPath()` for prerender file save paths so sitemap URLs and disk paths align
+- Used `STATIC_TITLES`/`STATIC_DESCRIPTIONS` as intermediate fallback chain in `getWebPageSchema()`
+- Deduplicated sitemap by canonical URL rather than removing duplicate route keys from pages.config.js
+- Kolkata URLs remain as `/kolkata` and `/pain-management-kolkata`; only metadata/area served updated to Gariahat
+- Fixing frozen-shoulder i18n by adding missing keys to translations.jsx rather than rewriting page to use hardcoded text — preserves i18n architecture
+- Fixed duplicate LocalBusinessSchema by removing the redundant `LocalBusinessSchema` import/usage from pain-management-panchkula.jsx and pain-management-kolkata.jsx; `EnhancedLocalBusinessSchema` already covers the location-specific schema
+- Fixed PascalCase links by changing all `/AboutUs` references to `/about-us` — consistent with kebab-case URL pattern everywhere else
+- Blog data fix: swapped `BlogPost.list()` to build local posts synchronously before attempting API call, and wrapped API call in a 1-second Promise.race timeout. This ensures prerender always gets instant local data without waiting for the external API.
+- Prioritizing fixes by impact-to-effort ratio: broken pages (frozen shoulder → blog posts → schema bugs → H1/title issues → routing/linking → content gaps)
+- City hub links added to nav/footer with secondary visual treatment (grey dots vs green dots, secondary text styling) to distinguish from primary clinic pages
+
+## Next Steps
+1. Expand thin content on 7 knee/info pages from ~55KB to richer body content
+2. Deploy production build and verify with Google Rich Results / Search Console
+3. (Optional) Fix remaining SEO audit items: truncated titles/descriptions on blog pages
+4. Request Apify API token for backlink/SERP/competitor gap audit
+
+## Critical Context
+- Root cause of duplicate H1: `index.html` `<noscript><main><h1>...</h1></main></noscript>` fallback block appearing before real H1 in prerendered HTML
+- Root cause of ~30% shell-only pages: combination of 500ms prerender timeout (too short for lazy-loaded components) AND prerender saving files to lowered-key paths while sitemap linked to kebab-case canonical URLs
+- Root cause of JSON-LD WebPage description being homepage copy: `getWebPageSchema()` lacked intermediate fallback to `STATIC_DESCRIPTIONS[p]`
+- Root cause of placeholder WebPage name: 2 pages missing from `STATIC_TITLES`
+- Root cause of sitemap duplicates: pages.config.js has both PascalCase and kebab-case route keys for same canonical URL
+- Root cause of Kolkata SEO referencing wrong locations: CLINICS.areaServed and page content still referenced Salt Lake/Rajarhat/New Town instead of Gariahat
+- Root cause of frozen-shoulder i18n failure: page references 36+ translation keys not present in translations.jsx frozenShoulder block
+- Root cause of duplicate schemas on pain-management-panchkula/kolkata: both `LocalBusinessSchema` (injects all 3 cities) and `EnhancedLocalBusinessSchema` (injects 1 city) were rendered on the same page
+- Root cause of PascalCase links: `/AboutUs` was hardcoded in Layout.jsx nav, MedicalBusinessSchema.jsx, AboutUs.jsx, LlmsTxt.jsx, and sitemap.jsx — none used the kebab-case `/about-us`
+- Root cause of city routing bug: Layout.jsx `getActiveRoute` default (Delhi) branch had `basePath === "rheumatoid"` returning `/rheumatoid-arthritis-relief-kolkata` instead of `-delhi`
+- **Root cause of empty blog pages**: `BlogPost.list()` attempted `base44.entities.BlogPost.list(sortBy)` (external API call to base44.app) before building local data. During prerender, this API call could hang indefinitely, exceeding the 3000ms settle time before the fallback to local data executed. Fix: build local data synchronously first, then race the API call with a 1-second timeout.
+- `/contact-us` has no route in pages.config.js — user's shell-only report cannot be fixed via prerender
+- `/bio-musculo-index` build artifact missing — route exists in pages.config.js (line 93) but no corresponding file in dist; may be a build exclusion
+
+## Relevant Files
+- `src/seo/constants.js`: STATIC_TITLES, STATIC_DESCRIPTIONS, KEYWORDS_BY_PATH, CLINICS — CRITICAL for all on-page metadata
+- `src/seo/routes.js`: getAllStaticRoutes(), getSitemapRoutes(), getBlogRoutes() — central route generation
+- `src/seo/faq-data.js`: centralized FAQ data for 70+ routes
+- `src/seo/schema.js`: getWebPageSchema(), buildSchemaGraph(), getVideoSchema() — schema generation pipeline
+- `src/seo/prerender-helpers.js`: sanitizeStaticHtml() — post-processing of prerendered output
+- `prerender.js`: settle time, font handling, file save via toCanonicalPath()
+- `generate-sitemap.js`: image/video tags, XML namespaces, dedup
+- `src/components/lib/translations.jsx`: i18n frozenShoulder block — 25 missing keys added
+- `src/pages/frozen-shoulder-therapy-kolkata.jsx`: page using 36+ i18n keys, now fixed
+- `src/pages/Kolkata.jsx`, `kolkata-osteoarthritis-clinic.jsx`: Gariahat location fixes applied
+- `src/components/LocalBusinessSchema.jsx`, `MedicalBusinessSchema.jsx`, `EnhancedLocalBusinessSchema.jsx`: Kolkata areaServed updated
+- `src/Layout.jsx`: `getActiveRoute()` — fixed rheumatoid to Delhi, sciatica to lowercase; 3 nav `/AboutUs` links changed to `/about-us`; added city hub links (`/delhi`, `/kolkata`, `/panchkula`) to nav dropdown, mobile menu, and footer
+- `src/pages/Expertise.jsx`, `OurProcess.jsx`: H1 added (h2→h1)
+- `src/pages/pain-management-panchkula.jsx`, `pain-management-kolkata.jsx`: removed duplicate `LocalBusinessSchema` import/usage
+- `src/components/MedicalBusinessSchema.jsx`: `/AboutUs` → `/about-us` in PHYSICIAN.url
+- `src/pages/AboutUs.jsx`, `LlmsTxt.jsx`, `sitemap.jsx`: `/AboutUs` → `/about-us`
+- `src/components/blog/BlogCard.jsx`: line-clamp-2 on H3 title, line-clamp-3 on excerpt
+- `src/pages/blog-post.jsx`: client-renders via `BlogPost.getBySlug()` — now gets instant local data during prerender
+- `src/entities/BlogPost.js`: `list()` method — local-first with 1s API timeout (key fix for blog prerender)
+- `src/data/blog-posts.json`: full blog data available locally
+- `src/pages.config.js`: all route keys; CityRoutingBugs, missing Panchkula entries
+- `src/seo/routes.js` line ~580: `PER_ROUTE_PAGE_DATA` lookup table — controls per-route VideoObject and FAQPage schema injection

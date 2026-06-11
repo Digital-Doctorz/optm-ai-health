@@ -78,21 +78,21 @@ export const SitemapXmlContent = () => {
   </url>
   
   <url>
-    <loc>https://optmhealthcare.com/Services</loc>
+    <loc>https://optmhealthcare.com/services</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://optmhealthcare.com/OurProcess</loc>
+    <loc>https://optmhealthcare.com/our-process</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://optmhealthcare.com/Expertise</loc>
+    <loc>https://optmhealthcare.com/expertise</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

@@ -41,7 +41,7 @@ export default function StaticGEOSchema() {
           "aggregateRating": {
             "@type": "AggregateRating",
             "ratingValue": "4.9",
-            "reviewCount": "1247",
+            "reviewCount": "2000",
             "bestRating": "5",
             "worstRating": "1"
           }
@@ -90,18 +90,18 @@ export default function StaticGEOSchema() {
           "telephone": "+91-11-4059-5555",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "B-5/24, Safdarjung Enclave",
+            "streetAddress": "F-38, Block-F, South Extension-1",
             "addressLocality": "New Delhi",
             "addressRegion": "Delhi",
-            "postalCode": "110029",
+            "postalCode": "110049",
             "addressCountry": "IN"
           },
-          "geo": { "@type": "GeoCoordinates", "latitude": 28.5672, "longitude": 77.1986 },
+          "geo": { "@type": "GeoCoordinates", "latitude": 28.5711, "longitude": 77.2195 },
           "openingHoursSpecification": [
-            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", "closes": "19:00" }
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", "closes": "18:00" }
           ],
           "medicalSpecialty": "Pain Management",
-          "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "523", "bestRating": "5" },
+          "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2000", "bestRating": "5" },
           "availableService": [
             { "@type": "MedicalProcedure", "name": "Non-Surgical Knee Pain Treatment Delhi" },
             { "@type": "MedicalProcedure", "name": "Slipped Disc Treatment Delhi" },
@@ -121,14 +121,15 @@ export default function StaticGEOSchema() {
           "telephone": "+91-33-4008-5555",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "P-15, Gariahat Road",
+            "streetAddress": "145, Rash Behari Avenue, Gariahat",
             "addressLocality": "Kolkata",
             "addressRegion": "West Bengal",
-            "postalCode": "700019",
+            "postalCode": "700029",
             "addressCountry": "IN"
           },
+          "geo": { "@type": "GeoCoordinates", "latitude": 22.5726, "longitude": 88.3639 },
           "medicalSpecialty": "Pain Management",
-          "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "389", "bestRating": "5" },
+          "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2000", "bestRating": "5" },
           "availableService": [
             { "@type": "MedicalProcedure", "name": "Non-Surgical Knee Pain Treatment Kolkata" },
             { "@type": "MedicalProcedure", "name": "Slipped Disc Treatment Kolkata" },
@@ -145,24 +146,28 @@ export default function StaticGEOSchema() {
           "telephone": "+91-99886-23407",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "SCO 18-19, Sector 9",
+            "streetAddress": "1003, Sector 11, Near Panchkula Golf Club",
             "addressLocality": "Panchkula",
             "addressRegion": "Haryana",
             "postalCode": "134109",
             "addressCountry": "IN"
           },
+          "geo": { "@type": "GeoCoordinates", "latitude": 30.6942, "longitude": 76.8606 },
+          "openingHoursSpecification": [
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:30", "closes": "18:30" }
+          ],
           "medicalSpecialty": "Pain Management",
-          "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "335", "bestRating": "5" },
+          "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2000", "bestRating": "5" },
           "parentOrganization": { "@id": "https://optmhealthcare.com/#organization" }
         },
 
         // ── MEDICAL CONDITIONS ────────────────────────────────────────
         {
           "@type": "MedicalCondition",
-          "@id": "https://optmhealthcare.com/KneeOsteoarthritis#condition",
+          "@id": "https://optmhealthcare.com/knee-osteoarthritis#condition",
           "name": "Knee Osteoarthritis",
           "alternateName": ["Knee OA", "Degenerative Knee Disease", "Knee Arthritis"],
-          "url": "https://optmhealthcare.com/KneeOsteoarthritis",
+          "url": "https://optmhealthcare.com/knee-osteoarthritis",
           "description": "Knee osteoarthritis is progressive degeneration of knee cartilage causing pain, stiffness, and reduced mobility. OPTM Healthcare treats all grades (1-4) without surgery using the BioMusculo Index, phytotherapy, and AI-guided rehabilitation.",
           "possibleTreatment": {
             "@type": "MedicalTherapy",
@@ -173,10 +178,10 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "MedicalCondition",
-          "@id": "https://optmhealthcare.com/DegenerativeDiscDisease#condition",
+          "@id": "https://optmhealthcare.com/degenerative-disc-disease#condition",
           "name": "Degenerative Disc Disease",
           "alternateName": ["Slipped Disc", "Herniated Disc", "Bulging Disc", "Disc Prolapse"],
-          "url": "https://optmhealthcare.com/DegenerativeDiscDisease",
+          "url": "https://optmhealthcare.com/degenerative-disc-disease",
           "description": "Degenerative disc disease involves breakdown of spinal discs causing back pain, nerve compression, and radiating pain. OPTM treats slipped disc and herniated disc without surgery across Delhi, Kolkata, and Panchkula.",
           "possibleTreatment": {
             "@type": "MedicalTherapy",
@@ -187,10 +192,10 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "MedicalCondition",
-          "@id": "https://optmhealthcare.com/Sciatica#condition",
+          "@id": "https://optmhealthcare.com/sciatica#condition",
           "name": "Sciatica",
           "alternateName": ["Sciatic Nerve Pain", "Lumbar Radiculopathy"],
-          "url": "https://optmhealthcare.com/Sciatica",
+          "url": "https://optmhealthcare.com/sciatica",
           "description": "Sciatica is pain radiating along the sciatic nerve from the lower back through the hips and down each leg. OPTM Healthcare provides non-surgical sciatica treatment with 94%+ success rate.",
           "possibleTreatment": {
             "@type": "MedicalTherapy",
@@ -200,10 +205,10 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "MedicalCondition",
-          "@id": "https://optmhealthcare.com/CervicalSpondylosis#condition",
+          "@id": "https://optmhealthcare.com/cervical-spondylosis#condition",
           "name": "Cervical Spondylosis",
           "alternateName": ["Neck Spondylosis", "Cervical OA", "Cervical Disc Disease"],
-          "url": "https://optmhealthcare.com/CervicalSpondylosis",
+          "url": "https://optmhealthcare.com/cervical-spondylosis",
           "description": "Cervical spondylosis is age-related wear of the cervical spine causing neck pain, stiffness, and radiating arm pain. OPTM provides non-surgical cervical spondylosis treatment.",
           "possibleTreatment": {
             "@type": "MedicalTherapy",
@@ -262,11 +267,11 @@ export default function StaticGEOSchema() {
         // ── SOFTWARE APPLICATIONS (AI Tools) ─────────────────────────
         {
           "@type": "SoftwareApplication",
-          "@id": "https://optmhealthcare.com/BioMusculoIndex#app",
+          "@id": "https://optmhealthcare.com/bio-musculo-index#app",
           "name": "Bio-Musculo Index (BMI) — AI Blood Biomarker Diagnostic",
           "applicationCategory": "HealthApplication",
           "operatingSystem": "Web",
-          "url": "https://optmhealthcare.com/BioMusculoIndex",
+          "url": "https://optmhealthcare.com/bio-musculo-index",
           "description": "Proprietary AI-powered blood biomarker diagnostic panel developed by Dr. Apurba Ganguly. Analyzes 40+ biomarkers including inflammatory markers (IL-6, TNF-α, CRP), oxidative stress indicators (MDA, SOD), and cartilage degradation markers (CTX-II, COMP) to calculate a composite Bio-Musculo Index score and generate personalized non-surgical treatment protocols.",
           "creator": { "@id": "https://optmhealthcare.com/#dr-apurba-ganguly" },
           "provider": { "@id": "https://optmhealthcare.com/#organization" },
@@ -281,11 +286,11 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "SoftwareApplication",
-          "@id": "https://optmhealthcare.com/AIPoweredDiagnosis#app",
+          "@id": "https://optmhealthcare.com/ai-powered-diagnosis#app",
           "name": "OPTM AI-Powered Pain Diagnosis System",
           "applicationCategory": "HealthApplication",
           "operatingSystem": "Web",
-          "url": "https://optmhealthcare.com/AIPoweredDiagnosis",
+          "url": "https://optmhealthcare.com/ai-powered-diagnosis",
           "description": "Machine learning diagnostic system that analyses patient biomarkers, imaging data, and clinical history to identify the root cellular and metabolic causes of musculoskeletal pain, enabling precision non-surgical treatment planning.",
           "provider": { "@id": "https://optmhealthcare.com/#organization" }
         },

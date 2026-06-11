@@ -4,7 +4,6 @@ import { motion } from 'framer-motion';
 import { Shield, Heart, Activity, XCircle, Brain } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalAuthorByline from '../components/MedicalAuthorByline';
 import SEOOptimizer from '../components/SEOOptimizer';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { Link } from 'react-router-dom';
@@ -143,7 +142,7 @@ export default function NonSurgicalPainManagementPage() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <p className="text-gray-500 text-sm mb-4">Related conditions we treat</p>
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/SpinePainTreatment", "Spine Pain"], ["/CervicalSpondylosis", "Cervical Spondylosis"], ["/FibrosisTherapy", "Fibrosis Therapy"]].map(([href, label]) => (
+            {[["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/spine-pain-treatment", "Spine Pain"], ["/cervical-spondylosis", "Cervical Spondylosis"], ["/fibrosis-therapy", "Fibrosis Therapy"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-green-50 text-green-700 rounded-full text-sm font-medium hover:bg-green-100 border border-green-200 transition-colors">
                 {label}
               </Link>
@@ -154,11 +153,7 @@ export default function NonSurgicalPainManagementPage() {
 
       {/* Medical Author Byline */}
       <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="5 min"
-        />
+        
       </div>
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />

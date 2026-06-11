@@ -7,7 +7,6 @@ import AppointmentModal from '@/components/AppointmentModal';
 import ConditionPageSEOContent from '../components/ConditionPageSEOContent';
 import { useLanguage } from '../components/hooks/useLanguage';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalAuthorByline from '../components/MedicalAuthorByline';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import SEOOptimizer from '../components/SEOOptimizer';
 import ServiceSchema from '../components/ServiceSchema';
@@ -59,13 +58,13 @@ export default function CervicalSpondylosisPage() {
     <>
       <SEOPageOptimizer title={pageTitle} description={metaDescription} keywords={keywords} />
       <SEOOptimizer 
-        page={{ name: "Cervical Spondylosis", url: "/CervicalSpondylosis" }}
+        page={{ name: "Cervical Spondylosis", url: "/cervical-spondylosis" }}
         customSchema={pageSchema}
         faqData={faqData}
       />
       <BreadcrumbSchema breadcrumbs={[
-        { name: "Spine Pain", url: "/SpinePainTreatment" },
-        { name: "Cervical Spondylosis", url: "/CervicalSpondylosis" }
+        { name: "Spine Pain", url: "/spine-pain-treatment" },
+        { name: "Cervical Spondylosis", url: "/cervical-spondylosis" }
       ]} />
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
       <div className="min-h-screen bg-gradient-to-br from-gray-50 to-white">
@@ -245,10 +244,10 @@ export default function CervicalSpondylosisPage() {
               <div className="bg-purple-50 rounded-xl p-6 border border-purple-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹990</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> AI biomarker blood analysis</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Neck and posture assessment</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Nerve function evaluation</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Personalised treatment plan</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-green-50 rounded-xl p-6 border border-green-200">
@@ -372,7 +371,7 @@ export default function CervicalSpondylosisPage() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <p className="text-gray-500 text-sm mb-4">Related conditions</p>
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/SpinePainTreatment", "Spine Pain Treatment"], ["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/non-surgical-pain-management", "Non-Surgical Pain Management"], ["/FibrosisTherapy", "Fibrosis Therapy"]].map(([href, label]) => (
+            {[["/spine-pain-treatment", "Spine Pain Treatment"], ["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/non-surgical-pain-management", "Non-Surgical Pain Management"], ["/fibrosis-therapy", "Fibrosis Therapy"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-purple-50 text-purple-700 rounded-full text-sm font-medium hover:bg-purple-100 border border-purple-200 transition-colors">
                 {label}
               </Link>
@@ -408,17 +407,13 @@ export default function CervicalSpondylosisPage() {
 
       {/* Medical Author Byline */}
       <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="5 min"
-        />
+        
       </div>
 
       <ServiceSchema
         name="Cervical Spondylosis Treatment"
         description="Non-surgical cervical spondylosis treatment with AI-guided diagnostics. 93% success rate. Relief from neck pain, stiffness, and numbness without surgery."
-        url="/CervicalSpondylosis"
+        url="/cervical-spondylosis"
         serviceType="MedicalTherapy"
         conditions={["Cervical Spondylosis", "Neck Pain", "Cervical Radiculopathy", "Cervical Disc Degeneration"]}
         successRate={93}

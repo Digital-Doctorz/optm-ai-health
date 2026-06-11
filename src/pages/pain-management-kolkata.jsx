@@ -26,13 +26,11 @@ import KolkataSEOSection from '../components/kolkata/KolkataSEOSection';
 import SEOOptimizer from '../components/SEOOptimizer';
 import LeadershipTestimonialsSection from '../components/LeadershipTestimonialsSection';
 import { Link } from 'react-router-dom';
-import LocalBusinessSchema from '../components/LocalBusinessSchema';
 import HighTrafficKeywords from '../components/HighTrafficKeywords';
 import KolkataFAQSection from '../components/kolkata/KolkataFAQSection';
 import LocalKeywordOptimizer from '../components/LocalKeywordOptimizer';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import EnhancedLocalBusinessSchema from '../components/EnhancedLocalBusinessSchema';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 
 
 export default function PainManagementKolkataPage() {
@@ -205,7 +203,6 @@ export default function PainManagementKolkataPage() {
         currentPage={{ name: "Kolkata Pain Management Clinic", url: "/pain-management-kolkata" }}
       />
       <EnhancedLocalBusinessSchema location="kolkata" />
-      <LocalBusinessSchema />
       <HighTrafficKeywords city="Kolkata" />
       <SEOOptimizer
         page={{ name: 'Pain Management Kolkata', url: '/pain-management-kolkata' }}
@@ -323,11 +320,11 @@ export default function PainManagementKolkataPage() {
                   <motion.h1 variants={fadeInUp} className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-extrabold text-gray-900 leading-tight">
                     <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600">
                       {currentSlide.title.main}
-                    </span>
+                    </span>{' '}
                     <br />
-                    <span className="text-gray-800">{currentSlide.title.highlight}</span>
+                    {' '}<span className="text-gray-800">{currentSlide.title.highlight}</span>{' '}
                     <br />
-                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-pink-600 to-purple-700">
+                    {' '}<span className="text-transparent bg-clip-text bg-gradient-to-r from-pink-600 to-purple-700">
                       {currentSlide.title.location}
                     </span>
                   </motion.h1>
@@ -894,12 +891,12 @@ export default function PainManagementKolkataPage() {
                 <h3 className="text-xl font-bold text-gray-900 mb-4">Clinic Information</h3>
                 <ul className="space-y-3">
                   <li>
-                    <Link to="/Expertise" className="flex items-center text-gray-700 hover:text-purple-600 font-medium transition-colors">
+                    <Link to="/expertise" className="flex items-center text-gray-700 hover:text-purple-600 font-medium transition-colors">
                       <ArrowRight className="w-4 h-4 mr-2 text-purple-400" /> About Our Kolkata Clinic
                     </Link>
                   </li>
                   <li>
-                    <Link to="/Expertise" className="flex items-center text-gray-700 hover:text-purple-600 font-medium transition-colors">
+                    <Link to="/expertise" className="flex items-center text-gray-700 hover:text-purple-600 font-medium transition-colors">
                       <ArrowRight className="w-4 h-4 mr-2 text-purple-400" /> Our Doctors
                     </Link>
                   </li>
@@ -1006,14 +1003,7 @@ export default function PainManagementKolkataPage() {
         }
       `}</style>
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="4 min"
-        />
-      </div>
+      
 
       <AppointmentModal
         isOpen={isBookingModalOpen}

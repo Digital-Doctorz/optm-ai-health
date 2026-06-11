@@ -72,7 +72,7 @@ export default function AdvancedPhytotherapyPage() {
         dateModified="2026-05-18"
         breadcrumbs={[
           { name: "Our Science", url: "/treatments" },
-          { name: "Advanced Phytotherapy", url: "/AdvancedPhytotherapy" }
+          { name: "Advanced Phytotherapy", url: "/advanced-phytotherapy" }
         ]}
         faqs={[
           { q: "What is phyto-molecular therapy?", a: "Phyto-molecular therapy uses isolated, pharmaceutical-grade plant compounds at therapeutic concentrations. OPTM's nano-curcumin is 29× more bioavailable than standard turmeric extract." },
@@ -86,7 +86,7 @@ export default function AdvancedPhytotherapyPage() {
       <BreadcrumbSchema 
         breadcrumbs={[
           { name: "Our Science", url: "/treatments" },
-          { name: "Advanced Phytotherapy", url: "/AdvancedPhytotherapy" }
+          { name: "Advanced Phytotherapy", url: "/advanced-phytotherapy" }
         ]}
       />
       <EnhancedLocalBusinessSchema location="all" />

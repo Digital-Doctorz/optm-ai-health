@@ -181,8 +181,8 @@ export default function BlogPostPage() {
                 <div className="space-y-4">
                   {(post.relatedLinks || [
                     { label: "Knee Joint Degeneration", href: "/knee-joint-degeneration-therapy-delhi" },
-                    { label: "Sciatica & Nerve Compression", href: "/Sciatica" },
-                    { label: "Spinal Health Protocol", href: "/SpinePainTreatment" },
+                    { label: "Sciatica & Nerve Compression", href: "/sciatica" },
+                    { label: "Spinal Health Protocol", href: "/spine-pain-treatment" },
                     { label: "Biomarker Diagnostics", href: "/biomarker-diagnostics" }
                   ]).map((link, i) => (
                     <a

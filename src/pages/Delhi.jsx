@@ -6,7 +6,6 @@ import HeroSection from '../components/HeroSection';
 import { Link } from 'react-router-dom';
 import { ArrowRight, MapPin, Phone, Award, Shield, Activity } from 'lucide-react';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalAuthorByline from '../components/MedicalAuthorByline';
 import AppointmentModal from '../components/AppointmentModal';
 import { motion } from 'framer-motion';
 
@@ -185,7 +184,7 @@ export default function Delhi() {
         </div>
       </div>
 
-      <MedicalAuthorByline lastUpdated="2026-05-01" nextReviewDue="2026-08-01" readTime="3 min" />
+      
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </>
   );

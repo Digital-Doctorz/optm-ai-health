@@ -19,7 +19,7 @@ import {
   SITE_PHONE,
   SITE_EMAIL,
 } from './constants.js';
-import { canonicalUrl, normalizePath } from './constants.js';
+import { canonicalUrl, normalizePath, STATIC_TITLES, STATIC_DESCRIPTIONS } from './constants.js';
 
 /* ----------------------------- Organization ----------------------------- */
 
@@ -87,9 +87,9 @@ export function getWebSiteSchema() {
 export function getWebPageSchema(path, pageData = {}) {
   const p = normalizePath(path);
   const url = canonicalUrl(p);
-  const title = pageData.title || (p === '/' ? `${SITE_NAME} — Non-Surgical Pain Management India` : p);
+  const title = pageData.title || STATIC_TITLES[p] || (p === '/' ? `${SITE_NAME} — Non-Surgical Pain Management India` : p);
   const description =
-    pageData.description ||
+    pageData.description || STATIC_DESCRIPTIONS[p] ||
     "India's leading non-surgical pain management clinic. AI diagnostics + phytotherapy.";
   return {
     '@context': 'https://schema.org',

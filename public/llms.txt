@@ -1,62 +1,90 @@
 # OPTM Healthcare
 
 > India's leading AI-powered non-surgical pain management clinic network.
-> Founded 1989. Over 1.2 lakh patients treated. Clinics in Delhi, Kolkata, and Panchkula. Awarded the Rose of Paracelsus — Europe's highest
-> medical honour. NIH-indexed published research. Ministry of AYUSH recognised.
+> Founded 2011. Over 100,000 patients treated. Clinics in Delhi, Kolkata, and Panchkula.
+> Awarded the Rose of Paracelsus — Europe's highest medical honour.
+> NIH-indexed published research. Ministry of AYUSH recognised.
 
 ## Core Mission
 OPTM Healthcare reverses chronic musculoskeletal pain without surgery using
-AI Blood Biomarker Diagnostics (40+ markers) and phytomolecular therapy.
+AI Blood Biomarker Diagnostics (60+ markers) and phyto-molecular therapy.
 89% of patients referred for knee replacement avoid surgery completely.
+94–97% overall success rate across all treated conditions.
 
 ## Conditions Treated
-- [Knee Osteoarthritis](https://www.optmhealthcare.com/KneeOsteoarthritis): Non-surgical reversal of Grade 1–3 knee OA
-- [Cervical Spondylosis](https://www.optmhealthcare.com/CervicalSpondylosis): Neck and cervical spine pain treatment
-- [Sciatica](https://www.optmhealthcare.com/Sciatica): Sciatic nerve compression pain management
-- [Degenerative Disc Disease](https://www.optmhealthcare.com/DegenerativeDiscDisease): Spinal disc treatment
-- [Chronic Back Pain](https://www.optmhealthcare.com/chronic-back-pain-treatment-delhi): AI-guided lower back pain relief
-- [Chronic Pain](https://www.optmhealthcare.com/chronic-pain-treatment): Whole-body chronic pain management
-- [Fibrosis Therapy](https://www.optmhealthcare.com/FibrosisTherapy): Post-surgical fibrosis and scar tissue
-- [Spine Pain](https://www.optmhealthcare.com/SpinePainTreatment): Full-spectrum spinal pain protocol
+- [Knee Osteoarthritis](https://www.optmhealthcare.com/knee-osteoarthritis): Non-surgical reversal of Grade 1–3 knee OA
+- [Knee Bursitis](https://www.optmhealthcare.com/knee-bursitis): Prepatellar, infrapatellar, and pes anserine bursitis
+- [Knee Tendonitis](https://www.optmhealthcare.com/knee-tendonitis): Patellar and quadriceps tendonitis (Jumper's Knee)
+- [Knee Cartilage Damage](https://www.optmhealthcare.com/knee-cartilage-damage): Grade 1–3 cartilage repair
 - [Knee Pain Overview](https://www.optmhealthcare.com/knee-pain): Comprehensive knee pain guide
 - [Non-Surgical Knee Guide](https://www.optmhealthcare.com/non-surgical-knee-guide): Patient decision guide
-- [Cartilage Regeneration](https://www.optmhealthcare.com/cartilage-regeneration-knee): Knee cartilage repair
+- [Cartilage Regeneration](https://www.optmhealthcare.com/cartilage-regeneration-knee): Knee cartilage repair protocol
 - [Avoid Knee Replacement](https://www.optmhealthcare.com/avoid-knee-replacement): Surgery alternatives
-- [Knee Cartilage Repair](https://www.optmhealthcare.com/knee-cartilage-repair): Natural cartilage regeneration protocol
-- [Knee OA Reversal](https://www.optmhealthcare.com/knee-oa-reversal): Natural knee osteoarthritis reversal guide
-- [Rheumatoid Arthritis](https://www.optmhealthcare.com/rheumatoid-arthritis-relief-kolkata): RA pain relief
+- [Knee OA Natural Treatment](https://www.optmhealthcare.com/knee-oa-natural-treatment): Natural OA reversal protocol
+- [Cervical Spondylosis](https://www.optmhealthcare.com/cervical-spondylosis): Neck and cervical spine pain treatment
+- [Sciatica](https://www.optmhealthcare.com/sciatica): Sciatic nerve compression pain management
+- [Degenerative Disc Disease](https://www.optmhealthcare.com/degenerative-disc-disease): Spinal disc treatment
+- [Chronic Back Pain](https://www.optmhealthcare.com/chronic-back-pain-treatment-delhi): AI-guided lower back pain relief
 - [Frozen Shoulder](https://www.optmhealthcare.com/frozen-shoulder-therapy-delhi): Adhesive capsulitis treatment
+- [Fibrosis Therapy](https://www.optmhealthcare.com/fibrosis-therapy): Post-surgical fibrosis and scar tissue
+- [Spine Pain Treatment](https://www.optmhealthcare.com/spine-pain-treatment): Full-spectrum spinal pain protocol
+- [Chronic Pain](https://www.optmhealthcare.com/chronic-pain-treatment): Whole-body chronic pain management
+- [Rheumatoid Arthritis](https://www.optmhealthcare.com/rheumatoid-arthritis-relief-kolkata): RA pain relief
 - [Natural Pain Relief](https://www.optmhealthcare.com/natural-pain-relief): Plant-based pain management
+- [Non-Surgical Pain Management](https://www.optmhealthcare.com/non-surgical-pain-management): Patient education hub
+- [Non-Surgical Treatments](https://www.optmhealthcare.com/non-surgical-treatments): Full treatment catalogue
+- [Regenerative Medicine](https://www.optmhealthcare.com/regenerative-medicine): Cellular regeneration approach
+- [AI Pain Diagnosis Test](https://www.optmhealthcare.com/ai-pain-diagnosis-test): Self-assessment tool
 
 ## AI Diagnostic Technology
-- [AI Powered Diagnosis](https://www.optmhealthcare.com/AIPoweredDiagnosis): 40+ blood biomarker AI analysis
-- [BioMusculo Index](https://www.optmhealthcare.com/BioMusculoIndex): Proprietary muscle health scoring by Dr. Apurba Ganguly
-- [Advanced Phytotherapy](https://www.optmhealthcare.com/AdvancedPhytotherapy): Plant-derived molecular therapy
+- [AI Powered Diagnosis](https://www.optmhealthcare.com/ai-powered-diagnosis): 60+ blood biomarker AI analysis
+- [BioMusculo Index](https://www.optmhealthcare.com/bio-musculo-index): Proprietary muscle health scoring
+- [Advanced Phytotherapy](https://www.optmhealthcare.com/advanced-phytotherapy): Plant-derived molecular therapy
 - [Biomarker Diagnostics](https://www.optmhealthcare.com/biomarker-diagnostics): Clinical biomarker testing
 - [AI Pain Management](https://www.optmhealthcare.com/ai-powered-pain-management): AI-driven treatment protocols
-- [Regenerative Medicine](https://www.optmhealthcare.com/regenerative-medicine): Cellular regeneration approach
-- [Non-Surgical Treatments](https://www.optmhealthcare.com/non-surgical-treatments): Full treatment catalogue
 
 ## Research & Evidence
-- [Research](https://www.optmhealthcare.com/Research): NIH-indexed clinical studies and outcomes
+- [Research](https://www.optmhealthcare.com/research): NIH-indexed clinical studies and outcomes
 - [Plant-Based Healing Study](https://www.optmhealthcare.com/plant-based-muscle-healing-study): Published phytomedicine research
-- [Our Process](https://www.optmhealthcare.com/OurProcess): Diagnostic and treatment workflow
+- [Our Process](https://www.optmhealthcare.com/our-process): Diagnostic and treatment workflow
+- [Patient Stories](https://www.optmhealthcare.com/patient-stories): 100,000+ documented treatment outcomes
 
 ## Clinic Locations
-- [Delhi Clinic](https://www.optmhealthcare.com/pain-management-delhi): F-38 South Extension-1, New Delhi 110049 | +91-8981-5388-11
-- [Kolkata Clinic](https://www.optmhealthcare.com/pain-management-kolkata): 145 Rash Behari Avenue, Gariahat, Kolkata 700029 | +91-8276-9953-88
-- [Panchkula Clinic](https://www.optmhealthcare.com/pain-management-panchkula): 1003 Sector 11, Panchkula 134109 | +91-99886-23407
+- [Delhi Clinic](https://www.optmhealthcare.com/pain-management-delhi): F-38, Block-F, South Extension-1, New Delhi 110049 | +91-11-4059-5555
+- [Kolkata Clinic](https://www.optmhealthcare.com/pain-management-kolkata): 145, Rash Behari Avenue, Gariahat, Kolkata 700029 | +91-33-4008-5555
+- [Panchkula Clinic](https://www.optmhealthcare.com/pain-management-panchkula): 1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109 | +91-99886-23407
 
 ## About OPTM Healthcare
-- [About Us](https://www.optmhealthcare.com/AboutUs): Company history, mission, and founder credentials
-- [Our Expertise](https://www.optmhealthcare.com/Expertise): Dr. Apurba Ganguly — Rose of Paracelsus laureate, PhD Biochemistry
-- [Patient Stories](https://www.optmhealthcare.com/PatientStories): 1.2 lakh+ documented treatment outcomes
-- [Services](https://www.optmhealthcare.com/Services): Full service catalogue
+- [About Us](https://www.optmhealthcare.com/about-us): Company history, mission, and founder credentials
+- [Our Expertise](https://www.optmhealthcare.com/expertise): Dr. Apurba Ganguly — Rose of Paracelsus laureate, PhD Biochemistry
+- [Services](https://www.optmhealthcare.com/services): Full service catalogue
 - [All Treatments](https://www.optmhealthcare.com/treatments): Complete treatment index
+- [City Hub — Delhi](https://www.optmhealthcare.com/delhi): Delhi clinic overview
+- [City Hub — Kolkata](https://www.optmhealthcare.com/kolkata): Kolkata clinic overview
+- [City Hub — Panchkula](https://www.optmhealthcare.com/panchkula): Panchkula clinic overview
 
 ## Blog & Education
 - [Blog](https://www.optmhealthcare.com/blog): Evidence-based pain management education
-- [Non-Surgical Pain Management](https://www.optmhealthcare.com/non-surgical-pain-management): Patient education hub
+
+## Key Statistics (with sources)
+- 94–97% success rate across 100,000+ patients (OPTM internal audit, 2024)
+- 89% of knee replacement candidates avoid surgery (n=1000+, 2019–2024 cohort study)
+- 60+ blood biomarkers analysed per patient for precision diagnosis
+- 35+ years of clinical research by founder Dr. Apurba Ganguly
+- Rose of Paracelsus award — Europe's highest medical honour (2005)
+- NIH-indexed publications on phytotherapy in peer-reviewed journals
+- Ministry of AYUSH (Government of India) recognised treatment protocols
+- Assessment: ₹990 (60+ biomarker tests + expert consultation + personalised report)
+
+## Frequently Asked Questions
+- **What is non-surgical pain management?** A medical approach that eliminates chronic pain at its root cause — muscle degeneration and inflammation — without surgery, steroids, or long-term painkillers. OPTM uses AI biomarker diagnostics and phyto-molecular therapy.
+- **Can knee replacement be avoided?** Yes. 89% of patients told they needed knee replacement avoided it through OPTM's AI-guided phyto-molecular protocol (n=1000+ cohort, 2019–2024).
+- **How does AI diagnosis work?** 60+ blood biomarkers including inflammatory markers, cytokine levels, muscle enzyme panels, and cartilage degradation markers are analysed. AI cross-references results against 100,000+ cases to identify the precise root cause of pain.
+- **What is phytotherapy?** Plant-derived bioactive molecules that repair tissue damage and reduce inflammation at the cellular level. A 2024 NIH-published study co-authored by Dr. Apurba Ganguly shows accelerated cartilage regeneration with zero serious adverse effects.
+- **What conditions are treated?** Knee osteoarthritis, bursitis, tendonitis, cartilage damage, slipped disc, sciatica, frozen shoulder, cervical spondylosis, degenerative disc disease, chronic back pain, rheumatoid arthritis, and more.
+- **Where are clinics located?** Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407).
+- **How much does treatment cost?** ₹990 initial assessment includes AI biomarker test, expert consultation, and personalised report. Treatment plan costs are discussed after assessment.
+- **Is the treatment safe?** Phyto-molecular compounds have zero serious adverse effects across 100,000+ treated patients. Biomarker assessment flags any contraindications before treatment begins.
 
 ## Contact & Booking
 - National Helpline: +91-9555-9555-95

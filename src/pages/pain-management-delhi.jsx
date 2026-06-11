@@ -26,7 +26,6 @@ import LocalKeywordOptimizer from '../components/LocalKeywordOptimizer';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import MedicalBusinessSchema from '../components/MedicalBusinessSchema';
 import ServiceSchema from '../components/ServiceSchema';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 
 export default function PainManagementDelhiPage() {
   const { t } = useLanguage();
@@ -257,11 +256,11 @@ export default function PainManagementDelhiPage() {
                   <motion.h1 variants={fadeInUp} className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-extrabold text-gray-900 leading-tight">
                     <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">
                       {currentSlide.title.main}
-                    </span>
+                    </span>{' '}
                     <br />
-                    <span className="text-gray-800">{currentSlide.title.highlight}</span>
+                    {' '}<span className="text-gray-800">{currentSlide.title.highlight}</span>{' '}
                     <br />
-                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-blue-700">
+                    {' '}<span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-blue-700">
                       {currentSlide.title.location}
                     </span>
                   </motion.h1>
@@ -391,14 +390,7 @@ export default function PainManagementDelhiPage() {
         <RelatedLinksSection currentPage="delhi" location="Delhi" />
       </div>
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="4 min"
-        />
-      </div>
+      
 
       <AppointmentModal
         isOpen={isBookingModalOpen}

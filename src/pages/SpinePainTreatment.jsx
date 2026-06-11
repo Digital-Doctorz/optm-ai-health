@@ -3,10 +3,8 @@ import { useLanguage } from '../components/hooks/useLanguage';
 import { Phone, CheckCircle } from 'lucide-react';
 import ImageOptimizer from '../components/ImageOptimizer';
 import SEOOptimizer from '../components/SEOOptimizer';
-import MedicallyReviewedBy from '../components/MedicallyReviewedBy';
 import DataVisualization from '../components/DataVisualization';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalAuthorByline from '../components/MedicalAuthorByline';
 import { Link } from 'react-router-dom';
 
 export default function SpinePainTreatment() {
@@ -42,13 +40,13 @@ export default function SpinePainTreatment() {
   return (
     <>
       <SEOOptimizer 
-        page={{ name: "Spine Pain Treatment", url: "/SpinePainTreatment" }}
+        page={{ name: "Spine Pain Treatment", url: "/spine-pain-treatment" }}
         customSchema={pageSchema}
         faqData={faqData}
       />
       <BreadcrumbSchema breadcrumbs={[
         { name: "Spine Pain", url: "/treatments" },
-        { name: "Spine Pain Treatment", url: "/SpinePainTreatment" }
+        { name: "Spine Pain Treatment", url: "/spine-pain-treatment" }
       ]} />
       
       <div className="min-h-screen bg-white">
@@ -66,8 +64,6 @@ export default function SpinePainTreatment() {
                 <p className="text-xl text-gray-600 mb-8 font-medium">
                   At OPTM Healthcare, we specialize in non-surgical recovery for Slipped Disc, Sciatica, and Spondylosis. Our AI-driven protocol identifies the precise muscle imbalances causing your spine issues and corrects them using advanced phytotherapy—helping 92% of patients avoid surgery.
                 </p>
-                
-                <MedicallyReviewedBy />
                 
                 <div className="flex flex-wrap gap-4 mt-6">
                   <a href="tel:+919555955595" className="bg-blue-600 text-white px-8 py-3 rounded-full font-bold hover:bg-blue-700 transition-colors flex items-center">
@@ -181,7 +177,7 @@ export default function SpinePainTreatment() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <p className="text-gray-500 text-sm mb-4">Related spine conditions</p>
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/CervicalSpondylosis", "Cervical Spondylosis"], ["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/non-surgical-pain-management", "Non-Surgical Pain Management"], ["/FibrosisTherapy", "Fibrosis Therapy"]].map(([href, label]) => (
+            {[["/cervical-spondylosis", "Cervical Spondylosis"], ["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/non-surgical-pain-management", "Non-Surgical Pain Management"], ["/fibrosis-therapy", "Fibrosis Therapy"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-100 border border-blue-200 transition-colors">
                 {label}
               </Link>
@@ -192,11 +188,7 @@ export default function SpinePainTreatment() {
 
       {/* Medical Author Byline */}
       <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="5 min"
-        />
+        
       </div>
     </>
   );

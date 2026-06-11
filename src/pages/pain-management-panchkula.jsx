@@ -5,7 +5,6 @@ import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '../components/AppointmentModal';
 import SEOOptimizer from '../components/SEOOptimizer';
 import { Link } from 'react-router-dom';
-import LocalBusinessSchema from '../components/LocalBusinessSchema';
 import HighTrafficKeywords from '../components/HighTrafficKeywords';
 import PanchkulaFAQSection from '../components/panchkula/PanchkulaFAQSection';
 import LocalKeywordOptimizer from '../components/LocalKeywordOptimizer';
@@ -231,7 +230,6 @@ export default function PainManagementPanchkula() {
         { name: "Pain Management Panchkula", url: "/pain-management-panchkula" }
       ]} />
       <EnhancedLocalBusinessSchema location="panchkula" />
-      <LocalBusinessSchema />
       <HighTrafficKeywords city="Panchkula" />
       <SEOOptimizer 
         page={{ name: 'Panchkula Pain Management', url: '/pain-management-panchkula' }} 

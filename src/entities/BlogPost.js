@@ -709,10 +709,10 @@ function normalizePost(post) {
     },
     faqs: post.faqs || generateFAQs(post),
     relatedLinks: post.relatedLinks || [
-      { label: "AI-Powered Diagnosis", href: "/AIPoweredDiagnosis" },
-      { label: "Knee Osteoarthritis", href: "/KneeOsteoarthritis" },
-      { label: "Advanced Phytotherapy", href: "/AdvancedPhytotherapy" },
-      { label: "Our Treatment Process", href: "/OurProcess" }
+      { label: "AI-Powered Diagnosis", href: "/ai-powered-diagnosis" },
+      { label: "Knee Osteoarthritis", href: "/knee-osteoarthritis" },
+      { label: "Advanced Phytotherapy", href: "/advanced-phytotherapy" },
+      { label: "Our Treatment Process", href: "/our-process" }
     ],
     // High-authority visuals
     diagramUrl: post.diagramUrl || 'https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80',
@@ -725,41 +725,40 @@ function normalizePost(post) {
 const BlogPost = {
   list: async (sortBy = '-publicationDate') => {
     try {
-      console.log('[BlogPost] Fetching posts from Base44 API...');
-      let apiPosts = [];
-      try {
-        if (base44?.entities?.BlogPost) {
-          apiPosts = await base44.entities.BlogPost.list(sortBy);
-        }
-      } catch (e) {
-        console.warn('[BlogPost] API fetch failed:', e.message);
-      }
-      
-      // Combine local JSON data and fallback hardcoded posts
+      // Build local data immediately (avoids hanging on API timeout during prerender)
       const localDataMerged = [...blogData];
       const fallbacks = getFallbackPosts();
-      
       fallbacks.forEach(fp => {
         if (!localDataMerged.find(ld => ld.slug === fp.slug)) {
           localDataMerged.push(fp);
         }
       });
-
       const localPosts = localDataMerged.map(post => normalizePost(post));
-      
-      if (apiPosts && apiPosts.length > 0) {
-        const normalizedApi = apiPosts.map(post => normalizePost(post));
-        // Merge API posts with local posts, prioritizing API by slug
-        const merged = [...normalizedApi];
-        localPosts.forEach(lp => {
-          if (!merged.find(ap => ap.slug === lp.slug)) {
-            merged.push(lp);
+      localPosts.sort((a, b) => b.publicationDate - a.publicationDate);
+
+      // Try API call with 1-second timeout; fall back to local data if it hangs
+      try {
+        if (base44?.entities?.BlogPost) {
+          const apiPosts = await Promise.race([
+            base44.entities.BlogPost.list(sortBy),
+            new Promise((_, reject) => setTimeout(() => reject(new Error('API timeout')), 1000))
+          ]);
+          if (apiPosts && apiPosts.length > 0) {
+            const normalizedApi = apiPosts.map(post => normalizePost(post));
+            const merged = [...normalizedApi];
+            localPosts.forEach(lp => {
+              if (!merged.find(ap => ap.slug === lp.slug)) {
+                merged.push(lp);
+              }
+            });
+            return merged.sort((a, b) => b.publicationDate - a.publicationDate);
           }
-        });
-        return merged.sort((a, b) => b.publicationDate - a.publicationDate);
+        }
+      } catch (e) {
+        console.warn('[BlogPost] API fetch failed/expired, using local data:', e.message);
       }
-      
-      return localPosts.sort((a, b) => b.publicationDate - a.publicationDate);
+
+      return localPosts;
     } catch (error) {
       console.error('[BlogPost] Error in list:', error);
       return [...blogData, ...getFallbackPosts()].map(post => normalizePost(post));

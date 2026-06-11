@@ -28,7 +28,6 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import EnhancedLocalBusinessSchema from '../components/EnhancedLocalBusinessSchema';
 import HighTrafficKeywords from '../components/HighTrafficKeywords';
 import LocalKeywordOptimizer from '../components/LocalKeywordOptimizer';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 import { Link } from 'react-router-dom';
 
 const fadeInUp = {
@@ -296,11 +295,11 @@ export default function Panchkula() {
                   <motion.h1 variants={fadeInUp} className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-extrabold text-gray-900 leading-tight">
                     <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-teal-600">
                       {currentSlide.title.main}
-                    </span>
+                    </span>{' '}
                     <br />
-                    <span className="text-gray-800">{currentSlide.title.highlight}</span>
+                    {' '}<span className="text-gray-800">{currentSlide.title.highlight}</span>{' '}
                     <br />
-                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-green-700">
+                    {' '}<span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-green-700">
                       {currentSlide.title.location}
                     </span>
                   </motion.h1>
@@ -917,7 +916,7 @@ export default function Panchkula() {
         </section>
       </div>
 
-      <MedicalAuthorByline lastUpdated="2026-06-01" nextReviewDue="2026-09-01" readTime="4 min" />
+      
 
       <AppointmentModal
         isOpen={isBookingModalOpen}

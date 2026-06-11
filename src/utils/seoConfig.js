@@ -296,7 +296,7 @@ export const getMedicalBusinessSchema = (pageData = {}) => ({
     '@type': 'Physician',
     name: 'Dr. Apurba Ganguly',
     medicalSpecialty: 'Pain Management',
-    url: `${SITE_BASE_URL}/AboutUs`,
+    url: `${SITE_BASE_URL}/about-us`,
   },
   sameAs: [
     'https://www.facebook.com/OPTMHealthCare/',

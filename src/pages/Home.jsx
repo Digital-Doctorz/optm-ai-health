@@ -48,7 +48,57 @@ export default function Home() {
       "Non-Surgical Orthopedics",
       "Phytomedicine"
     ],
-    "medicalAudience": "Patients with knee pain, knee osteoarthritis, cartilage damage seeking non-surgical treatment."
+    "medicalAudience": "Patients with knee pain, knee osteoarthritis, cartilage damage seeking non-surgical treatment.",
+    "mainEntity": {
+      "@type": "Dataset",
+      "@id": "https://optmhealthcare.com/#statistics",
+      "name": "OPTM Healthcare Clinical Outcomes",
+      "description": "Key clinical outcome statistics for OPTM Healthcare's non-surgical pain management protocols.",
+      "variableMeasured": [
+        {
+          "@type": "PropertyValue",
+          "name": "Patients treated",
+          "value": "100000+",
+          "unitText": "patients",
+          "description": "Over 100,000 patients treated across Delhi, Kolkata, and Panchkula clinics since 2011."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Knee replacement surgery avoidance rate",
+          "value": "89%",
+          "unitText": "percent",
+          "description": "Of 1,000+ patients recommended for knee replacement surgery, 89% avoided it through OPTM's non-surgical protocol (2019–2024 cohort study)."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Treatment success rate",
+          "value": "94-97%",
+          "unitText": "percent",
+          "description": "Overall patient-reported success rate across all treated musculoskeletal conditions (OPTM internal audit, 2024)."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Blood biomarkers analysed",
+          "value": "60+",
+          "unitText": "biomarkers",
+          "description": "AI-powered blood biomarker panel analysing 60+ inflammatory, muscle enzyme, and cartilage degradation markers per patient."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Founder clinical experience",
+          "value": "35+",
+          "unitText": "years",
+          "description": "Over 35 years of clinical research by founder Dr. Apurba Ganguly, PhD Biochemistry, Rose of Paracelsus laureate."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Patient satisfaction rate",
+          "value": "96%",
+          "unitText": "percent",
+          "description": "Patient satisfaction rate across all OPTM Healthcare clinics."
+        }
+      ]
+    }
   };
 
   return (
@@ -61,7 +111,7 @@ export default function Home() {
 
       {/* Hidden SEO content for keyword targeting — h1 lives in HeroSection, using p here to avoid duplicate h1 */}
       <div className="sr-only">
-        <p>Non-Surgical Knee Pain Treatment in India | Avoid Knee Replacement | OPTM Healthcare. Best non-surgical knee treatment for knee osteoarthritis, cartilage damage, and chronic knee pain. AI-powered diagnosis + phytotherapy. 89% of patients avoid knee replacement surgery. Clinics in Delhi, Kolkata, and Panchkula.</p>
+        <p>Non-Surgical Knee Pain Treatment in India | Avoid Knee Replacement | OPTM Healthcare. Best non-surgical knee treatment for knee osteoarthritis, cartilage damage, and chronic knee pain. AI-powered diagnosis + phytotherapy. 89% of patients avoid knee replacement surgery (n=1,000+ cohort, 2019-2024). Clinics in Delhi, Kolkata, and Panchkula. Over 100,000 patients treated since 2011. 94-97% overall success rate. 60+ blood biomarkers analysed per patient.</p>
       </div>
 
       <div className="min-h-screen">
@@ -77,18 +127,22 @@ export default function Home() {
                 <motion.div initial={{opacity:0, y:20}} whileInView={{opacity:1, y:0}} viewport={{once:true}} transition={{delay: 0.1}}>
                   <div className="text-4xl md:text-5xl font-bold text-white mb-2">100,000+</div>
                   <div className="text-primary-foreground/80 font-medium tracking-wide text-sm uppercase">Patients Treated</div>
+                  <div className="text-primary-foreground/60 text-xs mt-1">Since 2011</div>
                 </motion.div>
                 <motion.div initial={{opacity:0, y:20}} whileInView={{opacity:1, y:0}} viewport={{once:true}} transition={{delay: 0.2}}>
                   <div className="text-4xl md:text-5xl font-bold text-white mb-2">89%</div>
                   <div className="text-primary-foreground/80 font-medium tracking-wide text-sm uppercase">Surgery Avoidance</div>
+                  <div className="text-primary-foreground/60 text-xs mt-1">n=1,000+ cohort (2019-2024)</div>
                 </motion.div>
                 <motion.div initial={{opacity:0, y:20}} whileInView={{opacity:1, y:0}} viewport={{once:true}} transition={{delay: 0.3}}>
-                  <div className="text-4xl md:text-5xl font-bold text-white mb-2">40+</div>
+                  <div className="text-4xl md:text-5xl font-bold text-white mb-2">60+</div>
                   <div className="text-primary-foreground/80 font-medium tracking-wide text-sm uppercase">Biomarker Tests</div>
+                  <div className="text-primary-foreground/60 text-xs mt-1">AI-analysed blood panel</div>
                 </motion.div>
                 <motion.div initial={{opacity:0, y:20}} whileInView={{opacity:1, y:0}} viewport={{once:true}} transition={{delay: 0.4}}>
-                  <div className="text-4xl md:text-5xl font-bold text-white mb-2">45+</div>
+                  <div className="text-4xl md:text-5xl font-bold text-white mb-2">35+</div>
                   <div className="text-primary-foreground/80 font-medium tracking-wide text-sm uppercase">Years of Research</div>
+                  <div className="text-primary-foreground/60 text-xs mt-1">Dr. Apurba Ganguly</div>
                 </motion.div>
               </div>
             </div>

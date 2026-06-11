@@ -4,7 +4,6 @@ import { Leaf, Brain, Activity, Snowflake, CheckCircle, ArrowRight } from "lucid
 import { useLanguage } from '@/components/hooks/useLanguage';
 import { Link } from "react-router-dom";
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalAuthorByline from '../components/MedicalAuthorByline';
 import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 
@@ -108,7 +107,7 @@ export default function ServicesPage() {
     <>
       <SEOPageOptimizer title={pageTitle} description={metaDescription} keywords={keywords} />
       <BreadcrumbSchema breadcrumbs={[
-        { name: "Services", url: "/Services" }
+        { name: "Services", url: "/services" }
       ]} />
       <section className="bg-gray-50/70 py-16 sm:py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
@@ -248,10 +247,10 @@ export default function ServicesPage() {
               <div className="bg-green-50 rounded-xl p-6 border border-green-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">AI Diagnosis — ₹990</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> 40+ biomarker panel</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Physical examination</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Personalised treatment plan</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> No obligation — honest prognosis</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-purple-50 rounded-xl p-6 border border-purple-200">
@@ -315,7 +314,7 @@ export default function ServicesPage() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <p className="text-gray-500 text-sm mb-4">Explore our treatments</p>
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/non-surgical-pain-management", "Non-Surgical Pain Management"], ["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/SpinePainTreatment", "Spine Pain Treatment"], ["/CervicalSpondylosis", "Cervical Spondylosis"]].map(([href, label]) => (
+            {[["/non-surgical-pain-management", "Non-Surgical Pain Management"], ["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/spine-pain-treatment", "Spine Pain Treatment"], ["/cervical-spondylosis", "Cervical Spondylosis"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-green-50 text-green-700 rounded-full text-sm font-medium hover:bg-green-100 border border-green-200 transition-colors">
                 {label}
               </Link>
@@ -326,11 +325,7 @@ export default function ServicesPage() {
 
       {/* Medical Author Byline */}
       <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="4 min"
-        />
+        
       </div>
     </>
   );

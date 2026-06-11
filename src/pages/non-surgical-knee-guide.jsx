@@ -5,7 +5,6 @@ import { ArrowRight, Phone, Shield, Activity, Brain, Leaf } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 
 const schema = {
   "@context": "https://schema.org",
@@ -72,7 +71,7 @@ export default function NonSurgicalKneeGuide() {
               Pillar Guide — 5,000+ words of clinical evidence
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
-              The Ultimate Guide to<br />
+              The Ultimate Guide to{' '}<br />
               <span className="text-green-200">Non-Surgical Knee Pain Relief</span>
             </h1>
             <p className="text-xl text-green-100 max-w-3xl mx-auto mb-8">
@@ -271,7 +270,7 @@ export default function NonSurgicalKneeGuide() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <p className="text-gray-500 text-sm mb-4">Explore related resources</p>
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/knee-pain", "← Knee Pain Hub"], ["/KneeOsteoarthritis", "Knee OA (Detailed)"], ["/avoid-knee-surgery-protocol", "Avoid Surgery Protocol"], ["/AIPoweredDiagnosis", "AI Diagnostics"], ["/AdvancedPhytotherapy", "Phytotherapy Science"], ["/non-surgical-treatments", "All Non-Surgical Options"]].map(([href, label]) => (
+            {[["/knee-pain", "← Knee Pain Hub"], ["/knee-osteoarthritis", "Knee OA (Detailed)"], ["/avoid-knee-surgery-protocol", "Avoid Surgery Protocol"], ["/ai-powered-diagnosis", "AI Diagnostics"], ["/advanced-phytotherapy", "Phytotherapy Science"], ["/non-surgical-treatments", "All Non-Surgical Options"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-green-50 text-green-700 rounded-full text-sm font-medium hover:bg-green-100 border border-green-200 transition-colors">{label}</Link>
             ))}
           </div>
@@ -290,14 +289,7 @@ export default function NonSurgicalKneeGuide() {
         </div>
       </section>
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="4 min"
-        />
-      </div>
+      
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>

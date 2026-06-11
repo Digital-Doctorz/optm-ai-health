@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Leaf, Shield, Heart, Award, CheckCircle, ArrowRight, Star, Phone, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import AppointmentModal from '../components/AppointmentModal';
@@ -94,7 +93,7 @@ export default function NaturalPainReliefPage() {
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              Natural Pain Relief That 
+              Natural Pain Relief That{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600 block">
                 Actually Works
               </span>
@@ -332,14 +331,7 @@ export default function NaturalPainReliefPage() {
         { name: "Natural Pain Relief", url: "/natural-pain-relief" }
       ]} />
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="4 min"
-        />
-      </div>
+      
 
       <SEOPageOptimizer
         title="Natural Pain Relief India – Plant-Based, Drug-Free | OPTM Healthcare"

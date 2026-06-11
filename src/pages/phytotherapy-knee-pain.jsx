@@ -5,7 +5,6 @@ import { Phone, CheckCircle, Leaf } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 
 const schema = {
   "@context": "https://schema.org",
@@ -101,7 +100,7 @@ export default function PhytotherapyKneePain() {
               Natural Science Deep-Dive
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
-              Phytotherapy for Knee Pain:<br />
+              Phytotherapy for Knee Pain: <br />
               <span className="text-teal-200">Natural Healing, Clinical Evidence</span>
             </h1>
             <p className="text-xl text-teal-100 max-w-3xl mx-auto mb-8">
@@ -289,7 +288,7 @@ export default function PhytotherapyKneePain() {
               ["/knee-oa-natural-treatment", "OA Natural Treatment"],
               ["/cartilage-regeneration-knee", "Cartilage Regeneration"],
               ["/avoid-knee-replacement", "Avoid Knee Replacement"],
-              ["/AdvancedPhytotherapy", "Phytotherapy Science (Full)"],
+              ["/advanced-phytotherapy", "Phytotherapy Science (Full)"],
               ["/knee-pain", "Knee Pain Hub"],
             ].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-teal-50 text-teal-700 rounded-full text-sm font-medium hover:bg-teal-100 border border-teal-200 transition-colors">{label}</Link>
@@ -310,14 +309,7 @@ export default function PhytotherapyKneePain() {
         </div>
       </section>
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="4 min"
-        />
-      </div>
+      
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>

@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, TrendingDown, Brain, Leaf, Activity, DollarSign, Clock, AlertTriangle, Award, ArrowRight } from 'lucide-react';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 
 export default function AvoidKneeSurgeryProtocol() {
   const [email, setEmail] = useState('');
@@ -757,14 +756,7 @@ export default function AvoidKneeSurgeryProtocol() {
         </motion.section>
       </div>
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="4 min"
-        />
-      </div>
+      
     </div>
   );
 }

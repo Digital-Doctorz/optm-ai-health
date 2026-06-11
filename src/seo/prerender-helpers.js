@@ -100,8 +100,18 @@ export function injectRouteMetadataIntoHtml(html, path, pageData = {}) {
  * static pre-rendered HTML (e.g., the GTM noscript iframe is fine to keep;
  * the dev server HMR is not — but Vite output already excludes that).
  *
- * Currently a no-op placeholder for future use.
+ * This also removes the shell noscript main block that was previously used
+ * as a fallback for non-JS crawlers. This block contained duplicate H1
+ * tags that appeared on every prerendered page.
  */
 export function sanitizeStaticHtml(html) {
+  // Remove the shell noscript main block that contained duplicate H1 tags
+  // This block was previously used as a fallback for non-JS crawlers
+  // but caused duplicate H1 tags on every prerendered page
+  html = html.replace(/<noscript>\s*<main>[\s\S]*?<\/main>\s*<\/noscript>/g, '');
+  
+  // Also remove any stray H1 with the exact shell title to be safe
+  html = html.replace(/<h1[^>]*>Non-Surgical Pain Management India — OPTM Healthcare<\/h1>/g, '');
+  
   return html;
 }

@@ -19,7 +19,7 @@ const PHYSICIAN = {
   "name": "Dr. Apurba Ganguly",
   "jobTitle": "Chief Scientist & Founder",
   "hasCredential": "PhD Biochemistry",
-  "url": `${BASE_URL}/AboutUs`,
+  "url": `${BASE_URL}/about-us`,
 };
 
 const COMMON_SERVICES = [
@@ -126,8 +126,9 @@ const LOCATIONS = {
     "areaServed": [
       { "@type": "City", "name": "Kolkata" },
       { "@type": "City", "name": "Howrah" },
-      { "@type": "City", "name": "Salt Lake" },
-      { "@type": "City", "name": "Rajarhat" },
+      { "@type": "City", "name": "Ballygunge" },
+      { "@type": "City", "name": "Dhakuria" },
+      { "@type": "City", "name": "Tollygunge" },
     ],
     "physician": [PHYSICIAN],
     "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Gariahat+Kolkata",
@@ -170,9 +171,9 @@ const LOCATIONS = {
     "areaServed": [
       { "@type": "City", "name": "Panchkula" },
       { "@type": "City", "name": "Chandigarh" },
-      { "@type": "City", "name": "Panchkula" },
       { "@type": "City", "name": "Zirakpur" },
       { "@type": "City", "name": "Ambala" },
+      { "@type": "City", "name": "Mohali" },
     ],
     "physician": [PHYSICIAN],
     "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Panchkula+Sector+11",

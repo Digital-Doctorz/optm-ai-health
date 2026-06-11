@@ -287,7 +287,7 @@ export default function RheumatoidArthritisReliefPanchkula() {
               </div>
               
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-                Control Rheumatoid Arthritis<br/>
+                Control Rheumatoid Arthritis{' '}<br/>
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-pink-400">
                   Without Dangerous Medications
                 </span>

@@ -6,7 +6,7 @@ const STAT_SETS = {
     { value: '97%', label: 'Diagnostic Accuracy', sub: 'vs 60% for imaging alone' },
     { value: '14+', label: 'Biomarkers Analysed', sub: 'per patient profile' },
     { value: '48hrs', label: 'Result Turnaround', sub: 'from blood draw to protocol' },
-    { value: '₹990', label: 'Initial Assessment', sub: 'full AI diagnostic panel' },
+    { value: '₹990', label: 'Initial Assessment', sub: 'Includes checkup, diagnosis, consultation & registration' },
   ],
   'Treatment Guide': [
     { value: '94%', label: 'Success Rate', sub: 'Grade 3 OA — 42-day protocol' },
@@ -36,7 +36,7 @@ const STAT_SETS = {
     { value: '3', label: 'Clinic Locations', sub: 'Delhi, Kolkata, Panchkula' },
     { value: '10K+', label: 'Local Patients', sub: 'per clinic annually' },
     { value: 'Same Week', label: 'Appointments', sub: 'all three clinics' },
-    { value: '₹990', label: 'Initial Assessment', sub: 'including full panel' },
+    { value: '₹990', label: 'Initial Assessment', sub: 'Includes checkup, diagnosis, consultation & registration' },
   ],
   'Sports Medicine': [
     { value: '21 Days', label: 'Avg Return to Sport', sub: 'vs 6–8 weeks conventional' },

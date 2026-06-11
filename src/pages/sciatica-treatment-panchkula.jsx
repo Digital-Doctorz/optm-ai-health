@@ -245,7 +245,7 @@ export default function SciaticaTreatmentPanchkula() {
               </div>
               
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-                End Sciatic Nerve Pain<br/>
+                End Sciatic Nerve Pain{' '}<br/>
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-pink-400">
                   Without Surgery or Injections
                 </span>

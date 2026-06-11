@@ -30,16 +30,16 @@ export default function SitemapPage() {
       title: "Main Pages",
       links: [
         { url: "/", text: "Home" },
-        { url: "/AboutUs", text: "About Us" },
-        { url: "/OurProcess", text: "Our Process" },
-        { url: "/Services", text: "Services" },
-        { url: "/Expertise", text: "Our Expertise" },
+        { url: "/about-us", text: "About Us" },
+        { url: "/our-process", text: "Our Process" },
+        { url: "/services", text: "Services" },
+        { url: "/expertise", text: "Our Expertise" },
         { url: "/patient-stories", text: "Patient Success Stories" },
-        { url: "/Research", text: "Research & Innovation" },
+        { url: "/research", text: "Research & Innovation" },
         { url: "/treatments", text: "All Treatments" },
         { url: "/blog", text: "Blog" },
         { url: "/sitemap", text: "Sitemap" },
-        { url: "/LlmsTxt", text: "AI Crawler Reference" },
+        { url: "/llms-txt", text: "AI Crawler Reference" },
       ]
     },
     {
@@ -64,13 +64,13 @@ export default function SitemapPage() {
             </Link>
           </li>
           <li>
-            <Link to="/DegenerativeDiscDisease" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
+            <Link to="/degenerative-disc-disease" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
               Degenerative Disc Disease
             </Link>
           </li>
           <li>
-            <Link to="/CervicalSpondylosis" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
+            <Link to="/cervical-spondylosis" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
               Cervical Spondylosis
             </Link>
@@ -88,7 +88,7 @@ export default function SitemapPage() {
             </Link>
           </li>
           <li>
-            <Link to="/Sciatica" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
+            <Link to="/sciatica" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
               Sciatica Treatment
             </Link>
@@ -154,13 +154,13 @@ export default function SitemapPage() {
             </Link>
           </li>
           <li>
-            <Link to="/SpinePainTreatment" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
+            <Link to="/spine-pain-treatment" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
               Spine Pain Treatment
             </Link>
           </li>
           <li>
-            <Link to="/FibrosisTherapy" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
+            <Link to="/fibrosis-therapy" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
               Fibrosis Therapy
             </Link>
@@ -215,9 +215,9 @@ export default function SitemapPage() {
       icon: FlaskConical,
       title: "Our Science & Technology",
       links: [
-        { url: "/BioMusculoIndex", text: "Bio-Musculo Index" },
-        { url: "/AIPoweredDiagnosis", text: "AI-Powered Diagnosis" },
-        { url: "/AdvancedPhytotherapy", text: "Advanced Phytotherapy" },
+        { url: "/bio-musculo-index", text: "Bio-Musculo Index" },
+        { url: "/ai-powered-diagnosis", text: "AI-Powered Diagnosis" },
+        { url: "/advanced-phytotherapy", text: "Advanced Phytotherapy" },
         { url: "/ai-powered-pain-management", text: "AI Pain Management" },
         { url: "/biomarker-diagnostics", text: "Biomarker Diagnostics" },
         { url: "/ai-pain-diagnosis-test", text: "AI Pain Diagnosis Test" },

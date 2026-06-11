@@ -5,7 +5,6 @@ import { CheckCircle, Phone, TrendingUp, Users, Clock } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalAuthorByline from '@/components/MedicalAuthorByline';
 
 const schema = {
   "@context": "https://schema.org",
@@ -48,7 +47,7 @@ export default function KneeOAReversal() {
               Backed by 35 Years of Clinical Research
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
-              Knee OA Reversal:<br />
+              Knee OA Reversal: <br />
               <span className="text-green-200">Clinical Protocol That Restores Cartilage</span>
             </h1>
             <p className="text-xl text-green-100 max-w-3xl mx-auto mb-4">
@@ -164,6 +163,38 @@ export default function KneeOAReversal() {
         </div>
       </section>
 
+      {/* Extended Content Section */}
+      <section className="py-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4 prose prose-green lg:prose-lg text-gray-700">
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">The Medical Reality of Reversing Knee Osteoarthritis</h2>
+          <p className="mb-4">
+            For generations, patients diagnosed with knee osteoarthritis (OA) were told that it was simply a "wear and tear" disease. The prevailing medical advice was to manage the pain with medications until the joint became so degraded that a total knee replacement was the only remaining option. Today, advanced clinical biology shows us a very different picture: OA is primarily a biochemically driven disease, not merely a mechanical one.
+          </p>
+
+          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Why Cartilage Breaks Down</h3>
+          <p className="mb-4">
+            Cartilage degradation in OA is driven by an imbalance in the synovial fluid. When the joint capsule becomes chronically inflamed (synovitis), the synovial fluid becomes saturated with pro-inflammatory cytokines, specifically Interleukin-1 beta (IL-1β) and Tumor Necrosis Factor-alpha (TNF-α). These cytokines actively signal the body to produce enzymes (like MMPs) that dismantle the collagen matrix of your cartilage. 
+          </p>
+          <p className="mb-6">
+            Simultaneously, this toxic environment forces the chondrocytes (cartilage-producing cells) into a state of metabolic suppression. They stop producing new cartilage to replace what is being lost. The result is the progressive thinning of cartilage, leading to bone-on-bone friction.
+          </p>
+
+          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">How the Reversal Process Works</h3>
+          <p className="mb-4">
+            Reversing Knee OA is entirely possible when you address the biochemical root cause rather than just masking the symptoms. The OPTM protocol achieves reversal through a targeted, sequential approach:
+          </p>
+          <ul className="list-disc pl-6 mb-6 space-y-3">
+            <li><strong>Biochemical Intervention:</strong> We utilise highly concentrated, pharmaceutical-grade phyto-molecular compounds. These plant-derived molecules are specifically selected for their proven ability to inhibit IL-1β and TNF-α. By clearing the synovial fluid of these destructive signals, the breakdown of cartilage is immediately halted.</li>
+            <li><strong>Cellular Reactivation:</strong> Once the toxic inflammatory environment is neutralised, specific phyto-signals in our protocol stimulate the dormant chondrocytes. These cells "wake up" and resume the synthesis of Type II collagen and aggrecans—the vital components that give cartilage its thickness and shock-absorbing properties.</li>
+            <li><strong>Objective Measurement:</strong> We do not guess. We track the reversal process using advanced biomarker testing. By measuring levels of CTX-II (a marker of cartilage degradation) in the blood, we can objectively prove that the breakdown has stopped and regeneration has begun, long before changes are visible on an X-ray.</li>
+          </ul>
+          
+          <p className="mb-8">
+            This isn't a temporary fix. By completely altering the biological environment of the knee joint and stimulating natural cellular repair, the OPTM protocol offers a genuine reversal of the osteoarthritic process, helping patients avoid surgery permanently.
+          </p>
+        </div>
+      </section>
+
       {/* FAQs */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-3xl mx-auto px-4">
@@ -208,14 +239,7 @@ export default function KneeOAReversal() {
         </div>
       </section>
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalAuthorByline
-          lastUpdated="2026-05-01"
-          nextReviewDue="2026-08-01"
-          readTime="4 min"
-        />
-      </div>
+      
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>

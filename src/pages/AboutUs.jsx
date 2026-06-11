@@ -73,7 +73,7 @@ export default function AboutUs() {
   return (
     <div className="min-h-screen bg-white">
       <SEOOptimizer 
-        page={{ name: "About Us", url: "/AboutUs" }}
+        page={{ name: "About Us", url: "/about-us" }}
         customSchema={founderSchema}
       />
       

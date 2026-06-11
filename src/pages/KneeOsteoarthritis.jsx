@@ -4,9 +4,7 @@ import { Phone, TrendingUp, MapPin, ArrowRight, ChevronDown } from 'lucide-react
 import { Link } from 'react-router-dom';
 import ImageOptimizer from '../components/ImageOptimizer';
 import SEOOptimizer from '../components/SEOOptimizer';
-import MedicallyReviewedBy from '../components/MedicallyReviewedBy';
 import DataVisualization from '../components/DataVisualization';
-import MedicalAuthorByline from '../components/MedicalAuthorByline';
 import MedicalConditionSchema from '../components/MedicalConditionSchema';
 import MedicalCitationBlock from '../components/MedicalCitationBlock';
 import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
@@ -85,7 +83,7 @@ export default function KneeOsteoarthritis() {
       <BreadcrumbSchema 
         breadcrumbs={[
           { name: "Conditions Treated", url: "/treatments" },
-          { name: "Knee Osteoarthritis Reversal", url: "/KneeOsteoarthritis" }
+          { name: "Knee Osteoarthritis Reversal", url: "/knee-osteoarthritis" }
         ]}
       />
       <EnhancedLocalBusinessSchema location="all" />
@@ -131,7 +129,7 @@ export default function KneeOsteoarthritis() {
       <ServiceSchema
         name="Knee Osteoarthritis Treatment"
         description="Non-surgical reversal of Grade 1–3 knee osteoarthritis using AI biomarker diagnostics and phyto-molecular therapy. 89% of patients avoid surgery."
-        url="/KneeOsteoarthritis"
+        url="/knee-osteoarthritis"
         serviceType="MedicalTherapy"
         conditions={["Knee Osteoarthritis","Knee Pain","Cartilage Damage","Joint Degeneration"]}
         successRate={89}
@@ -142,7 +140,7 @@ export default function KneeOsteoarthritis() {
         medicalSpecialty="Pain Management"
       />
       <SEOOptimizer 
-        page={{ name: t('kneeOA.metaTitle'), url: "/KneeOsteoarthritis" }}
+        page={{ name: t('kneeOA.metaTitle'), url: "/knee-osteoarthritis" }}
         customSchema={pageSchema}
         faqData={faqData}
       />
@@ -150,13 +148,7 @@ export default function KneeOsteoarthritis() {
       <div className="bg-gradient-to-b from-blue-50 to-white">
         {/* Medical Author Byline - YMYL Compliance */}
         <div className="max-w-6xl mx-auto px-4 pt-8">
-          <MedicalAuthorByline
-            author="OPTM Healthcare Medical Team"
-            reviewedBy="Dr. Apurba Ganguly, PhD Biochemistry"
-            lastUpdated="2026-01-30"
-            nextReviewDue="2026-04-30"
-            readTime="7 min"
-          />
+          
         </div>
 
         {/* Hero Section - Answer-First Architecture */}
@@ -182,10 +174,6 @@ export default function KneeOsteoarthritis() {
                 <p className="text-lg text-gray-600 max-w-3xl mx-auto">
                   50,000+ knee patients. 35 years of research. Zero surgery required in 89% of cases. Here's exactly how it works.
                 </p>
-                
-                <div className="flex justify-center">
-                  <MedicallyReviewedBy />
-                </div>
               </div>
 
               {/* Data Visualization */}
@@ -676,12 +664,11 @@ export default function KneeOsteoarthritis() {
                 <div className="bg-blue-50 rounded-xl p-6 border border-blue-200">
                   <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹990</h3>
                   <ul className="space-y-2 text-gray-700">
-                    <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Comprehensive AI biomarker panel</li>
-                    <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Muscle age assessment</li>
-                    <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Gait and quad strength analysis</li>
-                    <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> MRI/X-ray review (if available)</li>
-                    <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Personalised treatment plan</li>
-                  </ul>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Registration Fees</li>
+                </ul>
                 </div>
                 <div className="bg-green-50 rounded-xl p-6 border border-green-200">
                   <h3 className="text-xl font-bold text-gray-900 mb-3">Treatment Investment</h3>
