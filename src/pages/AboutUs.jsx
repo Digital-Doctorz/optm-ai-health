@@ -91,7 +91,7 @@ export default function AboutUs() {
                 {t('aboutUs.badge')}
               </div>
               <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-                About OPTM Healthcare
+                About OPTM Healthcare – Pain Management Experts Since 2011
               </h1>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
                 {t('aboutUs.heroSubtitle')}

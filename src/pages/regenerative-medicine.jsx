@@ -66,10 +66,10 @@ export default function RegenerativeMedicinePage() {
               35 Years of Clinical Regenerative Research
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
-              Regenerative Medicine Therapy
+              Regenerative Medicine – Joint & Tissue Repair Naturally
             </h1>
             <p className="text-xl text-teal-100 max-w-3xl mx-auto mb-8">
-              OPTM's regenerative approach doesn't block pain signals or cut out damaged tissue. We change the biological environment — so your body does the healing it was always capable of.
+              OPTM's regenerative therapy approach targets joint pain, sports injuries & tissue degeneration without injections or surgery. We change the biological environment — so your body does the healing it was always capable of.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg">
@@ -98,7 +98,7 @@ export default function RegenerativeMedicinePage() {
       {/* The 4 Pillars */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4">
-          <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">The 4 Pillars of OPTM Regenerative Medicine</h2>
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">The 4 Pillars of OPTM Regenerative Medicine for Joint Pain</h2>
           <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">Each pillar reinforces the others. Together they create conditions where your body's repair mechanisms can work at full capacity.</p>
           <div className="grid sm:grid-cols-2 gap-8">
             {pillars.map(({ icon: Icon, title, desc }) => (
@@ -117,7 +117,7 @@ export default function RegenerativeMedicinePage() {
       {/* Conditions Treated Regeneratively */}
       <section className="py-16 bg-white">
         <div className="max-w-6xl mx-auto px-4">
-          <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">Conditions Treated with Regenerative Medicine</h2>
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">Conditions Treated with Regenerative Medicine for Joint & Sports Injury Recovery</h2>
           <p className="text-center text-gray-600 max-w-2xl mx-auto mb-10">Our phyto-molecular approach can regenerate a wide range of degenerated tissues</p>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
             {[

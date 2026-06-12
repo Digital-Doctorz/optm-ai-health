@@ -637,7 +637,7 @@ export default function KneeJointDegenerationPanchkula() {
 
             <div className="text-center mt-12">
               <Link
-                to="/PatientStories"
+                to="/patient-stories"
                 className="inline-flex items-center text-blue-700 hover:text-blue-800 font-bold text-lg group"
               >
                 Read More Success Stories

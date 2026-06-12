@@ -132,14 +132,6 @@ export default function PainManagementPanchkula() {
       description: "Relief from radiating leg pain, numbness, and tingling without invasive procedures",
       icon: Brain,
       color: "from-indigo-600 to-purple-600"
-    },
-    { 
-      name: "Rheumatoid Arthritis", 
-      link: "/rheumatoid-arthritis-relief-panchkula", 
-      success: "89%",
-      description: "Natural immune modulation to control inflammation without dangerous medications",
-      icon: Shield,
-      color: "from-rose-600 to-pink-600"
     }
   ];
 
@@ -585,7 +577,7 @@ export default function PainManagementPanchkula() {
 
             <div className="text-center mt-12">
               <Link
-                to="/PatientStories"
+                to="/patient-stories"
                 className="inline-flex items-center bg-gradient-to-r from-green-600 to-blue-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-700 hover:to-blue-700 transition-all shadow-lg group"
               >
                 Read More Success Stories

@@ -20,6 +20,8 @@ const faqs = [
   { q: "How long does reversal take?", a: "Most patients see 40–60% pain relief in 2–4 weeks. Cartilage regeneration and full functional recovery takes 12–16 weeks on average." },
   { q: "What makes OPTM's treatment different from physiotherapy?", a: "Physiotherapy rebuilds muscle around a damaged joint. Our protocol simultaneously rebuilds the cartilage tissue itself using phyto-molecular compounds — physiotherapy cannot do this." },
   { q: "Is the treatment permanent?", a: "Yes, for the vast majority. Once cartilage regenerates and muscle support is restored, the underlying cause is gone. We also give you a maintenance protocol to prevent recurrence." },
+  { q: "Can I avoid knee replacement surgery?", a: "Yes — 89% of OPTM patients with Grade 1–3 OA avoid surgery entirely. Our protocol addresses the biological root cause, making replacement unnecessary for most patients." },
+  { q: "How does OPTM compare to stem cell therapy for OA?", a: "Stem cell therapy for knee OA is experimental and unregulated in India, costing ₹2–5 lakhs with uncertain outcomes. OPTM's phyto-molecular protocol is evidence-based, costs significantly less, and has a proven 89% success rate across 50,000+ patients." },
 ];
 
 export default function KneeOAReversal() {
@@ -207,6 +209,47 @@ export default function KneeOAReversal() {
                   <span className="text-green-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Voice Search / Quick Answers */}
+      <section className="py-12 bg-green-50">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">Quick Answers</h2>
+          <div className="grid md:grid-cols-2 gap-4">
+            {[
+              { q: "Can knee osteoarthritis be reversed without surgery?", a: "Yes — Grade 1–3 knee OA can be reversed naturally using OPTM's phyto-molecular protocol. 89% of 50,000+ patients avoided surgery." },
+              { q: "How long does it take to reverse knee OA?", a: "Most patients achieve full recovery in 12–16 weeks. Pain relief begins within 2–4 weeks of starting treatment." },
+              { q: "What is the success rate of non-surgical knee OA treatment?", a: "OPTM reports an 89% success rate for reversing Grade 1–3 knee osteoarthritis without surgery, validated by biomarker testing and MRI." },
+              { q: "Is knee replacement the only option for severe knee pain?", a: "No. 89% of patients referred for knee replacement at OPTM had reversible OA. Our protocol addresses the biological root cause." },
+            ].map((item, i) => (
+              <div key={i} className="bg-white rounded-xl p-5 border border-green-100">
+                <p className="font-semibold text-gray-900 text-sm mb-2">{item.q}</p>
+                <p className="text-gray-600 text-sm leading-relaxed">{item.a}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Clinic Locations */}
+      <section className="py-16 bg-white">
+        <div className="max-w-5xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">Visit an OPTM Clinic Near You</h2>
+          <div className="grid md:grid-cols-3 gap-6">
+            {[
+              { city: "Delhi", address: "South Extension Part II", phone: "+91-11-4059-5555", hours: "Mon–Sat: 9 AM – 7 PM" },
+              { city: "Kolkata", address: "Gariahat", phone: "+91-9555-9555-95", hours: "Mon–Sat: 9 AM – 7 PM" },
+              { city: "Panchkula", address: "Sector 11", phone: "+91-9555-9555-95", hours: "Mon–Sat: 9 AM – 7 PM" },
+            ].map(({ city, address, phone, hours }) => (
+              <div key={city} className="bg-green-50 rounded-2xl p-6 border border-green-100 text-center">
+                <h3 className="font-bold text-gray-900 text-lg mb-2">{city}</h3>
+                <p className="text-gray-600 text-sm mb-1">{address}</p>
+                <p className="text-green-700 font-semibold text-sm mb-1">{phone}</p>
+                <p className="text-gray-500 text-xs">{hours}</p>
               </div>
             ))}
           </div>

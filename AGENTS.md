@@ -58,6 +58,20 @@
 - **Fixed `canonicalUrl()` trailing slash**: `canonicalUrl('/')` now returns `https://optmhealthcare.com/` (with trailing slash) instead of `https://optmhealthcare.com`. This fixes inconsistent `@id` pattern where `#webpage` was `https://optmhealthcare.com#webpage` while all other entities used `https://optmhealthcare.com/#organization`.
 - Full build: 126 pages prerendered, 0 failures
 
+- **Added centralized keyword reference file**: Created `src/seo/keywords.js` with all 30 short-tail + 30 long-tail keywords, `PAGE_KEYWORD_MAP` (per-page keyword assignments for 80+ routes), `getKeywordsForPath()`, `getBlogIdeasForPath()` helpers
+- **Updated `KEYWORDS_BY_PATH` in constants.js**: Strategically integrated short-tail and long-tail keywords across all 109+ page entries — each entry now includes relevant short-tail keywords (pain management, chronic pain, arthritis, spine care, AI diagnostics, etc.) + 1-2 long-tail keywords per page. No keyword stuffing: 7-10 keywords per entry max
+- **Updated `STATIC_TITLES`**: All 80+ title tags now incorporate primary keywords (e.g., "Knee Osteoarthritis Treatment – 89% Avoid Surgery | Arthritis Relief | OPTM India")
+- **Updated `STATIC_DESCRIPTIONS`**: All 80+ descriptions now weave in secondary keywords naturally within 160 char limit (e.g., "AI diagnostics + physiotherapy + phytotherapy" instead of just "phytotherapy")
+- **Updated `DEFAULT_KEYWORDS` and `DEFAULT_DESCRIPTION`** in metadata.js: Expanded from 6 to 15 keywords, description now covers chronic pain, back pain, sciatica, arthritis
+
+### Keyword Integration Rules (for future content)
+- **Primary keywords** → H1, title tag, first paragraph
+- **Secondary keywords** → H2/H3 headings, image alt text, body content
+- **Long-tail keywords** → FAQ answers, blog posts, internal link anchor text
+- **Never keyword-stuff**: max 3-5 primary + 3-5 secondary per page
+- **Always reference `src/seo/keywords.js`** before writing new content
+- **For blog posts**: use `getKeywordsForPath()` and `getBlogIdeasForPath()` to find relevant keyword clusters
+
 ### In Progress
 - (none)
 
@@ -106,6 +120,7 @@
 
 ## Relevant Files
 - `src/seo/constants.js`: STATIC_TITLES, STATIC_DESCRIPTIONS, KEYWORDS_BY_PATH, CLINICS — CRITICAL for all on-page metadata
+- `src/seo/keywords.js`: centralized keyword reference with all 60 keywords, per-page keyword map, keyword helpers — ALWAYS reference before writing new content
 - `src/seo/routes.js`: getAllStaticRoutes(), getSitemapRoutes(), getBlogRoutes() — central route generation
 - `src/seo/faq-data.js`: centralized FAQ data for 70+ routes
 - `src/seo/schema.js`: getWebPageSchema(), buildSchemaGraph(), getVideoSchema() — schema generation pipeline

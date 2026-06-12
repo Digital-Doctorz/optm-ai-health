@@ -111,8 +111,7 @@ const painManagementPanchkula = React.lazy(() => import('./pages/pain-management
 const pcosNaturalTreatmentDelhi = React.lazy(() => import('./pages/pcos-natural-treatment-delhi'));
 const pcosNaturalTreatmentKolkata = React.lazy(() => import('./pages/pcos-natural-treatment-kolkata'));
 const plantBasedMuscleHealingStudy = React.lazy(() => import('./pages/plant-based-muscle-healing-study'));
-const rheumatoidArthritisReliefKolkata = React.lazy(() => import('./pages/rheumatoid-arthritis-relief-kolkata'));
-const rheumatoidArthritisReliefPanchkula = React.lazy(() => import('./pages/rheumatoid-arthritis-relief-panchkula'));
+
 const sciaticaTreatmentPanchkula = React.lazy(() => import('./pages/sciatica-treatment-panchkula'));
 const sitemap = React.lazy(() => import('./pages/sitemap'));
 const treatments = React.lazy(() => import('./pages/treatments'));
@@ -137,6 +136,9 @@ const phytotherapyKneePain = React.lazy(() => import('./pages/phytotherapy-knee-
 const kneeCartilageRepair = React.lazy(() => import('./pages/knee-cartilage-repair'));
 const kneeOaReversal = React.lazy(() => import('./pages/knee-oa-reversal'));
 const termsAndConditions = React.lazy(() => import('./pages/terms-and-conditions'));
+const qiSpineVsOptm = React.lazy(() => import('./pages/qi-spine-vs-optm'));
+const dpmcVsOptm = React.lazy(() => import('./pages/dpmc-vs-optm'));
+const jivaAyurvedaVsOptm = React.lazy(() => import('./pages/jiva-ayurveda-vs-optm'));
 import __Layout from './Layout.jsx';
 
 
@@ -218,8 +220,7 @@ export const PAGES = {
     "pcos-natural-treatment-delhi": pcosNaturalTreatmentDelhi,
     "pcos-natural-treatment-kolkata": pcosNaturalTreatmentKolkata,
     "plant-based-muscle-healing-study": plantBasedMuscleHealingStudy,
-    "rheumatoid-arthritis-relief-kolkata": rheumatoidArthritisReliefKolkata,
-    "rheumatoid-arthritis-relief-panchkula": rheumatoidArthritisReliefPanchkula,
+
     "sciatica-treatment-panchkula": sciaticaTreatmentPanchkula,
     "sitemap": sitemap,
     "treatments": treatments,
@@ -244,6 +245,9 @@ export const PAGES = {
     "knee-cartilage-repair": kneeCartilageRepair,
     "knee-oa-reversal": kneeOaReversal,
     "terms-and-conditions": termsAndConditions,
+    "qi-spine-vs-optm": qiSpineVsOptm,
+    "dpmc-vs-optm": dpmcVsOptm,
+    "jiva-ayurveda-vs-optm": jivaAyurvedaVsOptm,
 }
 
 export const pagesConfig = {

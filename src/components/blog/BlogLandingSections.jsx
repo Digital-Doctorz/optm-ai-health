@@ -44,16 +44,16 @@ export const BlogHero = ({ title, cities, subtitle }) => {
                  <div key={i} className="w-12 h-12 md:w-16 md:h-16 rounded-full border-4 border-[#004D40] overflow-hidden bg-slate-800 shadow-xl transition-transform hover:scale-110 hover:z-20">
                    <img 
                      src={`https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=100&q=80&img=${i}`} 
-                     alt="Medical Professional" 
-                     className="w-full h-full object-cover"
-                   />
-                 </div>
-               ))}
-            </div>
-            <div className="flex flex-col">
-              <p className="text-lg md:text-xl font-black text-white leading-none mb-1 md:mb-2">Scientific Protocol</p>
-              <p className="text-[10px] font-black text-green-100/60 uppercase tracking-[0.2em]">
-                Trusted in <span className="text-[#00C853]">{cities}</span>
+                      alt="OPTM Healthcare senior clinical expert" 
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                ))}
+             </div>
+             <div className="flex flex-col">
+               <p className="text-lg md:text-xl font-black text-white leading-none mb-1 md:mb-2">Scientific Protocol</p>
+               <p className="text-[10px] font-black text-green-100/60 uppercase tracking-[0.2em]">
+                 Trusted in <span className="text-[#00C853]">{cities}</span>
               </p>
             </div>
           </div>
@@ -92,8 +92,8 @@ export const BlogHero = ({ title, cities, subtitle }) => {
             </Button>
           </form>
           <div className="mt-10 pt-10 border-t border-slate-100 flex items-center justify-center gap-10 grayscale opacity-50">
-             <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/ISO_9001-2015_Logo.svg/1200px-ISO_9001-2015_Logo.svg.png" className="h-12 object-contain" alt="ISO" />
-             <img src="https://www.who.int/images/default-source/logos/who-logo-png.png?sfvrsn=2d0e2e0_12" className="h-8 object-contain" alt="WHO" />
+             <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/ISO_9001-2015_Logo.svg/1200px-ISO_9001-2015_Logo.svg.png" className="h-12 object-contain" alt="ISO 9001:2015 Quality Certification" />
+             <img src="https://www.who.int/images/default-source/logos/who-logo-png.png?sfvrsn=2d0e2e0_12" className="h-8 object-contain" alt="World Health Organization" />
           </div>
         </motion.div>
       </div>
@@ -126,7 +126,7 @@ export const ScientificOverview = ({ diagramUrl = "https://images.unsplash.com/p
           <div className="relative z-10 p-4 bg-slate-50 rounded-[48px] shadow-inner border border-slate-100">
             <img 
               src={diagramUrl} 
-              alt="Cellular Regeneration Diagram" 
+              alt="Cellular regeneration diagram - phyto-molecular therapy for joint tissue repair" 
               className="w-full aspect-[4/3] object-cover rounded-[40px] shadow-2xl border-4 border-white transition-transform duration-700 hover:scale-[1.02]"
               onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=1200&q=80'; }}
             />
@@ -216,7 +216,7 @@ export const ScientificDifference = ({ doctorImageUrl = "https://images.unsplash
           <div className="relative z-10 p-5 bg-white rounded-[56px] shadow-[0_40px_100px_rgba(0,0,0,0.1)] border border-slate-100">
             <img 
               src={doctorImageUrl} 
-              alt="Medical Professional" 
+              alt="OPTM Healthcare senior medical scientist explaining treatment protocol" 
               className="rounded-[40px] w-full aspect-[4/5] object-cover shadow-inner grayscale-[0.2] hover:grayscale-0 transition-all duration-700"
               onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=800&q=80'; }}
             />
@@ -290,7 +290,7 @@ export const ProofSection = ({ patientImageUrl = "https://images.unsplash.com/ph
           <div className="aspect-[3/4] bg-slate-800 rounded-[56px] overflow-hidden shadow-[0_40px_100px_rgba(0,0,0,0.5)] relative group border-8 border-white/5">
             <img 
               src={patientImageUrl} 
-              alt="Patient Success Story" 
+              alt="Patient testimonial - knee replacement avoided with OPTM non-surgical treatment" 
               className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000 grayscale-[0.3] group-hover:grayscale-0"
               onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80'; }}
             />

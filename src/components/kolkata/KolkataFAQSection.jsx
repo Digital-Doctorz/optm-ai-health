@@ -12,7 +12,7 @@ export default function KolkataFAQSection() {
   const kolkataFAQs = [
     {
       question: "Where is the best arthritis doctor in Gariahat, Kolkata without surgery?",
-      answer: "OPTM Healthcare at 145 Rash Behari Avenue, Gariahat, is Kolkata's leading non-surgical arthritis clinic. Located near Gariahat Metro Station and easily accessible from Southern Avenue, Ballygunge, and Lake Gardens, we specialize in AI-powered diagnosis and phytotherapy. Our clinic has successfully treated 3,500+ Kolkata patients with rheumatoid and osteoarthritis, achieving 95% success in avoiding surgery.",
+      answer: "OPTM Healthcare at 145 Rash Behari Avenue, Gariahat, is Kolkata's leading non-surgical arthritis clinic. Located near Gariahat Metro Station and easily accessible from Southern Avenue, Ballygunge, and Lake Gardens, we specialize in AI-powered diagnosis and phytotherapy. Our clinic has successfully treated 3,500+ Kolkata patients with osteoarthritis and chronic joint pain, achieving 95% success in avoiding surgery.",
       keywords: ["Gariahat", "arthritis doctor", "Rash Behari Avenue"]
     },
     {

@@ -341,7 +341,7 @@ export default function ChronicBackPainTreatmentDelhi() {
             <span className="text-gray-700 group-hover:text-blue-700 font-medium">Knee Degeneration Therapy</span>
             <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-blue-600 transition" />
           </Link>
-          <Link to="/sciatica-treatment-delhi" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
+          <Link to="/sciatica" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
             <span className="text-gray-700 group-hover:text-blue-700 font-medium">Sciatica Treatment Delhi</span>
             <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-blue-600 transition" />
           </Link>

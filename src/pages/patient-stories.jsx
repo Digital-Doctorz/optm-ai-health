@@ -16,7 +16,7 @@ const schema = {
 
 const stories = [
   { id: "ppkCZRvpgvI", name: "Sri Sunil Shastri", age: "65", location: "Delhi", condition: "Knee Pain", category: "knee", quote: "Within 15 days, I felt five years younger. His therapy is nothing short of a blessing for those living with chronic pain." },
-  { id: "N6wcH7dAxu0", name: "Mr. Avash Saksaria", age: "60", location: "Kolkata", condition: "Rheumatoid Arthritis", category: "knee", quote: "It reversed my Rheumatoid Arthritis completely. Ten years since the treatment and I've never had a relapse." },
+
   { id: "udzLFMiYb4Y", name: "Press Conference Patient", age: "55", location: "OPTM Clinic", condition: "Chronic Pain", category: "back", quote: "Watch the press conference where patients share their incredible recovery journeys with OPTM's natural treatment." },
   { id: "hcDEnkWIn5E", name: "Susama Paul", age: "56", location: "Kolkata", condition: "Osteoarthritis", category: "knee", quote: "I was diagnosed with severe osteoarthritis. OPTM's non-surgical treatment helped me recover and get back to my normal life." },
   { id: "7lqhVo2wyB0", name: "Ms. Reenu", age: "50", location: "Delhi", condition: "Joint Pain & Knee Osteoarthritis", category: "knee", quote: "The joint pain and osteoarthritis were making daily tasks impossible. OPTM changed everything for me and restored my mobility." },

@@ -54,13 +54,6 @@ export default function TreatmentsPage() {
           href: "/knee-oa-reversal"
         },
         {
-          name: "Rheumatoid Arthritis",
-          description: "Autoimmune condition causing joint inflammation, morning stiffness, and systemic symptoms affecting multiple joints.",
-          whyOthersFail: "Immunosuppressive drugs increase infection risk. Biologics are expensive with serious side effects including cancer risk.",
-          howOptmHelps: "Natural immune modulators restore balance without suppressing immunity. Biomarker monitoring tracks inflammatory markers safely.",
-          successRate: "89%"
-        },
-        {
           name: "Knee Pain Without Surgery",
           description: "Chronic knee pain from various causes including meniscus tears, ligament strain, or patellofemoral syndrome.",
           whyOthersFail: "Arthroscopic surgery doesn't improve outcomes vs conservative treatment. Recovery is lengthy with no guarantee of success.",
@@ -550,6 +543,24 @@ export default function TreatmentsPage() {
                 </ul>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Comparison Pages Links */}
+      <section className="py-12 bg-gray-50">
+        <div className="max-w-6xl mx-auto px-4 text-center">
+          <p className="text-gray-500 text-sm mb-4">Compare OPTM with other treatment providers</p>
+          <div className="flex flex-wrap justify-center gap-3">
+            {[
+              ["/qi-spine-vs-optm", "QI Spine vs OPTM"],
+              ["/dpmc-vs-optm", "DPMC vs OPTM"],
+              ["/jiva-ayurveda-vs-optm", "Jiva Ayurveda vs OPTM"],
+            ].map(([href, label]) => (
+              <Link key={href} to={href} className="px-4 py-2 bg-white text-green-700 rounded-full text-sm font-medium hover:bg-green-50 border border-green-200 transition-colors shadow-sm">
+                {label}
+              </Link>
+            ))}
           </div>
         </div>
       </section>

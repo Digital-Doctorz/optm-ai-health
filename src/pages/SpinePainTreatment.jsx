@@ -34,6 +34,18 @@ export default function SpinePainTreatment() {
     {
       question: "What is the recovery time for sciatica?",
       answer: "Most patients experience significant relief from sciatica symptoms within 3-4 weeks of starting the OPTM protocol."
+    },
+    {
+      question: "Is spine pain treatment at OPTM covered by insurance?",
+      answer: "Many Indian health insurance plans cover non-surgical pain management treatments. We recommend checking with your provider. Our team can provide the necessary documentation for insurance claims."
+    },
+    {
+      question: "How is non-surgical spine treatment different from chiropractic care?",
+      answer: "Chiropractic care focuses on spinal adjustments and joint manipulation. OPTM's approach combines AI biomarker diagnostics, phyto-molecular therapy to reduce inflammation, and targeted muscle strengthening to correct the root cause of spinal dysfunction — providing longer-lasting results."
+    },
+    {
+      question: "Can spinal stenosis be treated without surgery?",
+      answer: "Yes. While severe stenosis with neurological deficits may require surgery, mild to moderate cases respond well to non-surgical treatment. Our protocol reduces inflammation around the narrowed canal and strengthens the supporting musculature to improve function and reduce pain."
     }
   ];
 
@@ -62,7 +74,7 @@ export default function SpinePainTreatment() {
                   Can You Treat Spine Pain Without Surgery? <span className="text-blue-600">Yes, Here's How.</span>
                 </h1>
                 <p className="text-xl text-gray-600 mb-8 font-medium">
-                  At OPTM Healthcare, we specialize in non-surgical recovery for Slipped Disc, Sciatica, and Spondylosis. Our AI-driven protocol identifies the precise muscle imbalances causing your spine issues and corrects them using advanced phytotherapy—helping 92% of patients avoid surgery.
+                  At OPTM Healthcare, we specialize in non-surgical spine care for Slipped Disc, Sciatica, and Spondylosis. Our AI-driven protocol identifies the precise muscle imbalances causing your back pain and corrects them using advanced phytotherapy and physiotherapy — helping 92% of patients avoid surgery.
                 </p>
                 
                 <div className="flex flex-wrap gap-4 mt-6">
@@ -89,7 +101,7 @@ export default function SpinePainTreatment() {
         <section className="py-16">
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
-              <h2 className="text-3xl font-bold text-center mb-12">Conditions We Treat</h2>
+              <h2 className="text-3xl font-bold text-center mb-12">Spine Conditions We Treat – Back Pain, Sciatica & Neck Pain</h2>
               <div className="grid md:grid-cols-3 gap-8">
                 {[
                   { title: "Slipped Disc / Herniation", desc: "Natural healing of disc bulges without surgery." },
@@ -153,6 +165,74 @@ export default function SpinePainTreatment() {
           </div>
         </section>
       </div>
+
+      {/* Treatment Approach */}
+      <section className="py-16 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="max-w-6xl mx-auto">
+            <h2 className="text-3xl font-bold text-center mb-12">Our Non-Surgical Spine Treatment Protocol</h2>
+            <div className="grid md:grid-cols-3 gap-8 mb-12">
+              {[
+                { step: "01", title: "AI-Powered Diagnosis", desc: "We use biomarker analysis and AI-driven muscle symmetry assessment to identify exactly which spinal muscles are weak, tight, or imbalanced — something MRI alone cannot detect." },
+                { step: "02", title: "Phyto-Molecular Therapy", desc: "Concentrated plant-based compounds are applied to reduce inflammation around affected nerves and discs, creating the optimal environment for natural healing without drugs or injections." },
+                { step: "03", title: "Targeted Muscle Rehabilitation", desc: "A personalized movement protocol strengthens the specific muscles that support your spine, correcting postural imbalances and preventing recurrence of pain." }
+              ].map((item, i) => (
+                <div key={i} className="bg-blue-50 p-8 rounded-xl border border-blue-100 text-center">
+                  <div className="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">{item.step}</div>
+                  <h3 className="text-xl font-bold text-gray-900 mb-3">{item.title}</h3>
+                  <p className="text-gray-600">{item.desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* When to Choose Non-Surgical */}
+      <section className="py-16 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-3xl font-bold text-center mb-8">When to Choose Non-Surgical Spine Care</h2>
+            <p className="text-lg text-gray-600 text-center mb-10 max-w-3xl mx-auto">
+              Not every spine condition requires surgery. Here is how to know if non-surgical treatment is right for you.
+            </p>
+            <div className="grid md:grid-cols-2 gap-8">
+              <div className="bg-green-50 p-6 rounded-xl border border-green-100">
+                <h3 className="text-xl font-bold text-green-800 mb-4">Good Candidates for Non-Surgical Treatment</h3>
+                <ul className="space-y-3">
+                  {[
+                    "Mild to moderate disc bulges without progressive neurological weakness",
+                    "Sciatica that improves with position changes and rest",
+                    "Chronic back pain without structural instability requiring fusion",
+                    "Neck pain and stiffness from cervical spondylosis",
+                    "Postural back pain aggravated by prolonged sitting or standing"
+                  ].map((item, i) => (
+                    <li key={i} className="flex items-start text-gray-700">
+                      <CheckCircle className="w-4 h-4 text-green-500 mr-2 mt-1 flex-shrink-0" /> {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="bg-yellow-50 p-6 rounded-xl border border-yellow-100">
+                <h3 className="text-xl font-bold text-yellow-800 mb-4">Signs You May Need Surgical Consultation</h3>
+                <ul className="space-y-3">
+                  {[
+                    "Progressive muscle weakness or wasting in arms or legs",
+                    "Loss of bladder or bowel control (cauda equina syndrome — emergency)",
+                    "Severe spinal instability visible on flexion/extension X-rays",
+                    "Symptoms that do not improve after 8-12 weeks of non-surgical care",
+                    "Large disc sequestrations causing significant nerve compression"
+                  ].map((item, i) => (
+                    <li key={i} className="flex items-start text-gray-700">
+                      <CheckCircle className="w-4 h-4 text-yellow-500 mr-2 mt-1 flex-shrink-0" /> {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* FAQ Section */}
       <section className="py-16 bg-gray-50">

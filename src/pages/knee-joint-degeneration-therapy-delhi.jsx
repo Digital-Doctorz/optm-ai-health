@@ -21,7 +21,7 @@ export default function KneeJointDegenerationTherapyDelhi() {
   const causes = [
     "Progressive wear and tear of knee cartilage (osteoarthritis)",
     "Previous knee injuries like ligament or meniscus tears",
-    "Chronic inflammation from conditions like rheumatoid arthritis",
+    "Chronic inflammation from joint issues or metabolic factors",
     "Being overweight, which increases stress on the knees",
     "Repetitive stress from certain sports or occupations",
     "Age-related changes in joint fluid and cartilage"

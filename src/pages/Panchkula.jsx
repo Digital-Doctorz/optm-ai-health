@@ -27,7 +27,6 @@ import LocalBusinessSchema from '../components/LocalBusinessSchema';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import EnhancedLocalBusinessSchema from '../components/EnhancedLocalBusinessSchema';
 import HighTrafficKeywords from '../components/HighTrafficKeywords';
-import LocalKeywordOptimizer from '../components/LocalKeywordOptimizer';
 import { Link } from 'react-router-dom';
 
 const fadeInUp = {
@@ -833,7 +832,7 @@ export default function Panchkula() {
                 <ul className="space-y-3">
                   {[
                     "Chronic Back Pain", "Knee Arthritis", "Cervical Spondylosis",
-                    "Frozen Shoulder", "Sciatica", "Slipped Disc", "Rheumatoid Arthritis"
+                    "Frozen Shoulder", "Sciatica", "Slipped Disc"
                   ].map((condition, index) => (
                     <li key={index}>
                       <Link to="/chronic-pain-treatment" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">

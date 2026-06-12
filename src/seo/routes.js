@@ -135,8 +135,8 @@ export function getAllStaticRoutes() {
 export function getBlogRoutes() {
   return extractBlogPosts().map((p) => {
     const pageData = {
-      title: p.title,
-      description: p.description || p.excerpt,
+      title: p.metaTitle || p.title,
+      description: p.metaDescription || p.description || p.excerpt,
       author: p.author,
       datePublished: p.date || p.publishedAt,
       image: p.image || p.featuredImage,

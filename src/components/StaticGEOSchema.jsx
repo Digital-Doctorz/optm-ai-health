@@ -237,13 +237,6 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "MedicalCondition",
-          "name": "Rheumatoid Arthritis",
-          "alternateName": ["RA", "Inflammatory Arthritis"],
-          "description": "Rheumatoid arthritis is an autoimmune inflammatory joint disease. OPTM provides natural, non-surgical rheumatoid arthritis relief.",
-          "possibleTreatment": { "@type": "MedicalTherapy", "name": "Natural Rheumatoid Arthritis Treatment" }
-        },
-        {
-          "@type": "MedicalCondition",
           "name": "Varicose Veins",
           "description": "Varicose veins are enlarged, twisted veins. OPTM provides non-surgical varicose vein relief in Delhi and Kolkata.",
           "possibleTreatment": { "@type": "MedicalTherapy", "name": "Non-Surgical Varicose Vein Treatment" }

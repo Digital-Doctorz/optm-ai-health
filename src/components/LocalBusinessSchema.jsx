@@ -105,7 +105,7 @@ export default function LocalBusinessSchema() {
           { "@type": "MedicalTherapy", "name": "Knee Pain Treatment Kolkata", "description": "Natural osteoarthritis reversal without surgery" },
           { "@type": "MedicalTherapy", "name": "Slipped Disc Treatment", "description": "Non-invasive disc regeneration therapy" },
           { "@type": "MedicalTherapy", "name": "Frozen Shoulder Therapy Kolkata", "description": "97% mobility restoration without surgery" },
-          { "@type": "MedicalTherapy", "name": "Rheumatoid Arthritis Treatment", "description": "Natural RA management without immunosuppressants" }
+          { "@type": "MedicalTherapy", "name": "Chronic Pain Treatment", "description": "AI-guided phytotherapy for lasting relief" }
         ],
         "areaServed": [
           { "@type": "City", "name": "Kolkata" },

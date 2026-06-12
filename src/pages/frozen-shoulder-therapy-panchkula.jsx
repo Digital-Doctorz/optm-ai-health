@@ -158,7 +158,7 @@ export default function FrozenShoulderTherapyPanchkula() {
     {
       icon: Shield,
       title: "Autoimmune Conditions",
-      description: "Rheumatoid arthritis, lupus, and other autoimmune diseases increase risk through systemic inflammation.",
+      description: "Lupus and other autoimmune or chronic inflammatory diseases increase risk through systemic inflammation.",
       prevalence: "5-8% overlap",
       prevention: "Immune system modulation",
       color: "from-indigo-500 to-purple-500"

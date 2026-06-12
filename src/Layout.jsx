@@ -78,7 +78,6 @@ const LayoutContent = ({ children, currentPageName }) => {
       if (basePath === "osteoarthritis") return "/kolkata-osteoarthritis-clinic";
       if (basePath === "knee-joint") return "/knee-joint-degeneration-therapy-kolkata";
       if (basePath === "frozen-shoulder") return "/frozen-shoulder-therapy-kolkata";
-    if (basePath === "rheumatoid") return "/rheumatoid-arthritis-relief-delhi";
       if (basePath === "fibrosis") return "/fibrosis-massage-kolkata";
       if (basePath === "migraine") return "/migraine-specialist-kolkata";
       if (basePath === "pcos") return "/pcos-natural-treatment-kolkata";
@@ -89,7 +88,6 @@ const LayoutContent = ({ children, currentPageName }) => {
       if (basePath === "back-pain") return "/chronic-back-pain-treatment-panchkula";
       if (basePath === "knee-joint") return "/knee-joint-degeneration-therapy-panchkula";
       if (basePath === "frozen-shoulder") return "/frozen-shoulder-therapy-panchkula";
-      if (basePath === "rheumatoid") return "/rheumatoid-arthritis-relief-panchkula";
       if (basePath === "sciatica") return "/sciatica-treatment-panchkula";
     }
     
@@ -99,7 +97,6 @@ const LayoutContent = ({ children, currentPageName }) => {
     if (basePath === "osteoarthritis") return "/delhi-osteoarthritis-clinic";
     if (basePath === "knee-joint") return "/knee-joint-degeneration-therapy-delhi";
     if (basePath === "frozen-shoulder") return "/frozen-shoulder-therapy-delhi";
-    if (basePath === "rheumatoid") return "/rheumatoid-arthritis-relief-kolkata";
     if (basePath === "fibrosis") return "/fibrosis-massage-delhi";
     if (basePath === "migraine") return "/migraine-specialist-delhi";
     if (basePath === "pcos") return "/pcos-natural-treatment-delhi";
@@ -144,7 +141,6 @@ const LayoutContent = ({ children, currentPageName }) => {
         { name: t('footer.osteoarthritisClinic'), href: getActiveRoute("osteoarthritis") },
         { name: t('footer.kneeJointDegeneration'), href: getActiveRoute("knee-joint") },
         { name: t('footer.frozenShoulderTherapy'), href: getActiveRoute("frozen-shoulder") },
-        { name: t('footer.rheumatoidArthritis'), href: getActiveRoute("rheumatoid") },
         { name: t('footer.ankleHeelSpur'), href: "/clinic-for-ankle-heel-spur-kolkata" }
       ]
     },
@@ -599,7 +595,6 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <li><Link to={getActiveRoute("osteoarthritis")} className="hover:text-white transition-colors block">{t('footer.osteoarthritisClinic')}</Link></li>
                   <li><Link to={getActiveRoute("knee-joint")} className="hover:text-white transition-colors block">{t('footer.kneeJointDegeneration')}</Link></li>
                   <li><Link to={getActiveRoute("frozen-shoulder")} className="hover:text-white transition-colors block">{t('footer.frozenShoulderTherapy')}</Link></li>
-                  <li><Link to={getActiveRoute("rheumatoid")} className="hover:text-white transition-colors block">{t('footer.rheumatoidArthritis')}</Link></li>
                   <li><Link to="/clinic-for-ankle-heel-spur-kolkata" className="hover:text-white transition-colors block">{t('footer.ankleHeelSpur')}</Link></li>
                 </ul>
               </div>
