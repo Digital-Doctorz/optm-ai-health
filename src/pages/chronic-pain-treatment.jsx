@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, CheckCircle, XCircle, Shield, Brain, Activity, Heart, ChevronDown } from 'lucide-react';
@@ -17,7 +17,7 @@ export default function ChronicPainTreatmentPage() {
     { q: "Is chronic pain treatment covered by insurance?", a: "Many insurance providers cover chronic pain consultations and diagnostics in India. OPTM provides detailed invoices and medical reports to support insurance claims. Check with your provider for specific coverage." },
     { q: "Can chronic pain return after treatment?", a: "OPTM's treatment addresses the molecular root cause, not just symptoms, so results are long-lasting. We provide maintenance protocols and lifestyle guidance to prevent recurrence. Our 96% patient satisfaction rate reflects sustained outcomes." },
     { q: "What is the cost of chronic pain treatment at OPTM?", a: "OPTM offers transparent pricing. Start with a ₹990 biomarker assessment that includes consultation and diagnostic tests. Treatment costs vary by condition and protocol. Contact us for a personalized quote." },
-    { q: "What types of chronic pain does OPTM treat?", a: "OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, rheumatoid arthritis, fibromyalgia, neuropathy, migraines, tendonitis, and plantar fasciitis. Each patient receives a personalised protocol based on their biomarker profile." },
+    { q: "What types of chronic pain does OPTM treat?", a: "OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, fibromyalgia, neuropathy, migraines, tendonitis, and plantar fasciitis. Each patient receives a personalised protocol based on their biomarker profile." },
     { q: "How is OPTM's chronic pain treatment different from painkillers?", a: "Painkillers only mask symptoms temporarily and can cause side effects like GI bleeding, liver damage, and addiction. OPTM's phyto-molecular therapy targets the root molecular cause of pain—inflammation, nerve damage, or tissue degeneration—for lasting relief without side effects or dependency." },
     { q: "Does OPTM treat chronic pain at all clinic locations?", a: "Yes, OPTM provides chronic pain treatment at all our clinics: Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). All locations use the same advanced AI diagnostics and phyto-molecular protocol." }
   ];
@@ -42,9 +42,9 @@ export default function ChronicPainTreatmentPage() {
       <section className="bg-gradient-to-br from-blue-700 via-teal-600 to-green-600 text-white py-20 sm:py-32">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4">Chronic Pain Treatment Without Surgery</h1>
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4">Chronic Pain Treatment Without Surgery – Root Cause Relief</h1>
             <p className="text-xl sm:text-2xl text-blue-100 max-w-4xl mx-auto">
-              Break free from the cycle of chronic pain with our scientifically-proven, natural, and non-surgical solutions.
+              Break free from the cycle of chronic pain with our scientifically-proven root cause protocol. AI diagnostics, natural phytotherapy & stress management for lasting relief.
             </p>
             <button 
               onClick={() => window.location.href = 'tel:+919555955595'}
@@ -61,9 +61,9 @@ export default function ChronicPainTreatmentPage() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">Understanding Chronic Pain</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">Understanding Chronic Pain & Its Root Causes</h2>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              Chronic pain is defined as pain that persists for 12 weeks or longer, often continuing long after the initial injury or condition has healed. Unlike acute pain which serves as a warning signal, chronic pain becomes a disease in itself — rewiring the nervous system and affecting every aspect of life. It affects approximately 20% of Indians, making it one of the most prevalent yet undertreated health conditions in the country.
+              Chronic pain is defined as pain that persists for 12 weeks or longer, often continuing long after the initial injury or condition has healed. Unlike acute pain which serves as a warning signal, chronic pain becomes a disease in itself — rewiring the nervous system, increasing stress, and affecting mental wellness. It affects approximately 20% of Indians, making it one of the most prevalent yet undertreated health conditions in the country. Understanding the connection between chronic pain and mental health is essential for lasting recovery.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
               At OPTM Healthcare, we've treated over 100,000 chronic pain patients across our three clinics. Our approach is built on a fundamental insight: chronic pain cannot be effectively treated by masking symptoms. Painkillers, steroid injections, and nerve blocks provide temporary relief at best while often causing significant side effects including GI bleeding, liver damage, hormone disruption, and addiction.
@@ -84,7 +84,7 @@ export default function ChronicPainTreatmentPage() {
       <section className="py-16 sm:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }} className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Why Most Pain Treatments Fail</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Why Most Pain Treatments Fail – The Conventional Approach</h2>
             <p className="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">The conventional approach often masks symptoms instead of addressing the true biological root cause.</p>
           </motion.div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -126,7 +126,7 @@ export default function ChronicPainTreatmentPage() {
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
             {[
               "Knee Osteoarthritis", "Chronic Back Pain", "Slipped Disc", "Frozen Shoulder",
-              "Sciatica", "Cervical Spondylosis", "Rheumatoid Arthritis", "Fibromyalgia",
+              "Sciatica", "Cervical Spondylosis", "Ankylosing Spondylitis", "Fibromyalgia",
               "Neuropathy", "Migraines", "Tendonitis", "Plantar Fasciitis",
               "TMJ Pain", "Bursitis", "Chronic Neck Pain", "Post-Surgical Pain"
             ].map(condition => (

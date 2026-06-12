@@ -28,16 +28,7 @@ export default function PatientStories() {
       category: "knee",
       quote: "Within 15 days, I felt five years younger. His therapy is nothing short of a blessing for those living with chronic pain."
     },
-    {
-      id: "N6wcH7dAxu0",
-      name: "Mr. Avash Saksaria",
-      age: "60",
-      location: "Kolkata",
-      condition: "Rheumatoid Arthritis",
-      result: t('patientStories.result'),
-      category: "knee",
-      quote: "It reversed my Rheumatoid Arthritis completely. Ten years since the treatment and I've never had a relapse."
-    },
+
     {
       id: "udzLFMiYb4Y",
       name: "Press Conference Patient",

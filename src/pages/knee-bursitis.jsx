@@ -102,7 +102,7 @@ export default function KneeBursitisPage() {
             {[
               { title: "Repetitive Pressure or Kneeling", desc: "Occupations requiring prolonged kneeling (floor work, plumbing, gardening) or sports involving frequent kneeling create sustained compression of the bursa, triggering inflammation." },
               { title: "Direct Trauma or Impact", desc: "A fall onto the knee, a direct blow during contact sports, or minor repetitive impacts can inflame the bursa's lining, causing fluid accumulation and swelling." },
-              { title: "Underlying Joint Conditions", desc: "Pre-existing knee osteoarthritis, rheumatoid arthritis, or gout can predispose the bursa to inflammation. OPTM's biomarker panel distinguishes primary bursitis from secondary involvement." },
+              { title: "Underlying Joint Conditions", desc: "Pre-existing knee osteoarthritis or gout can predispose the bursa to inflammation. OPTM's biomarker panel distinguishes primary bursitis from secondary involvement." },
               { title: "Infection (Septic Bursitis)", desc: "Bacteria entering through a small skin abrasion can infect the bursa, causing severe inflammation with fever. OPTM's assessment immediately rules out infection before beginning any protocol." },
               { title: "Muscle Imbalances", desc: "Weak quadriceps or tight hamstrings alter knee mechanics, concentrating pressure on the bursa. Our Bio-Musculo Index identifies these patterns for targeted correction." },
               { title: "Overuse Without Recovery", desc: "Sudden increases in walking, running, or cycling volume without adequate recovery time can overload the bursa, especially in deconditioned individuals." },

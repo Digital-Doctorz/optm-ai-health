@@ -34,6 +34,18 @@ export default function FibrosisTherapy() {
     {
       question: "How is OPTM's treatment different from deep tissue massage?",
       answer: "Deep tissue massage applies pressure, but OPTM uses phyto-molecular agents that chemically soften the scar tissue, making physical release much more effective and less painful."
+    },
+    {
+      question: "What conditions are associated with muscle fibrosis?",
+      answer: "Muscle fibrosis is commonly seen in frozen shoulder (adhesive capsulitis), post-surgical scar tissue, chronic back pain from muscle degeneration, sports injuries, and fibrotic changes in conditions like Dupuytren's contracture and plantar fasciitis."
+    },
+    {
+      question: "How many sessions of fibrosis therapy are typically needed?",
+      answer: "Most patients require 8-12 sessions over 8-12 weeks for significant scar tissue remodeling. Some improvement is usually felt after 3-4 sessions, but full collagen remodeling takes time as the body gradually replaces fibrotic tissue with healthy muscle fibers."
+    },
+    {
+      question: "Can fibrosis therapy help with old scars from years ago?",
+      answer: "Yes. Even old, mature scar tissue can be remodeled. While fresh scars (under 6 months) respond fastest, phyto-molecular therapy has been shown to soften and remodel scar tissue that is years or even decades old by reactivating the body's natural collagen turnover process."
     }
   ];
 
@@ -180,6 +192,53 @@ export default function FibrosisTherapy() {
           </div>
         </section>
       </div>
+
+      {/* Conditions Treated */}
+      <section className="py-16 bg-white">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center mb-12">Conditions Treated with Fibrosis Therapy</h2>
+          <div className="grid md:grid-cols-3 gap-6">
+            {[
+              { title: "Frozen Shoulder", desc: "Adhesive capsulitis caused by fibrotic thickening of the shoulder joint capsule, restricting movement and causing chronic pain." },
+              { title: "Post-Surgical Scarring", desc: "Knee replacement, ACL repair, C-section, and other surgeries that produce adhesions limiting range of motion." },
+              { title: "Plantar Fasciitis", desc: "Fibrotic degeneration of the plantar fascia causing heel pain that resists conventional treatment." },
+              { title: "Chronic Back Pain", desc: "Muscle fibrosis in the para-spinal muscles leading to stiffness, reduced mobility, and persistent discomfort." },
+              { title: "Dupuytren's Contracture", desc: "Fibrotic thickening of the palmar fascia causing finger contractures that limit hand function." },
+              { title: "Sports Injuries", desc: "Repetitive strain and trauma-induced fibrosis in athletes that impairs performance and increases injury risk." }
+            ].map((condition, i) => (
+              <div key={i} className="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-md transition-shadow">
+                <h3 className="text-lg font-bold text-gray-900 mb-2">{condition.title}</h3>
+                <p className="text-gray-600 text-sm">{condition.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Why Early Treatment Matters */}
+      <section className="py-16 bg-green-50">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-3xl font-bold text-center mb-8">Why Early Fibrosis Treatment Matters</h2>
+            <p className="text-lg text-gray-600 leading-relaxed mb-6">
+              Fibrosis is a progressive condition. When left untreated, scar tissue continues to accumulate and contract, pulling surrounding tissues out of alignment and creating a cascade of compensatory problems. A frozen shoulder can lead to neck pain, which causes headaches, which affects sleep — all because the original fibrotic process was never addressed.
+            </p>
+            <p className="text-lg text-gray-600 leading-relaxed mb-6">
+              The OPTM approach intervenes early by identifying fibrosis through AI biomarker analysis before it becomes clinically apparent. Our inflammatory markers and connective tissue turnover indicators can detect fibrotic activity months or years before stiffness and pain become severe, enabling preventive treatment that preserves mobility.
+            </p>
+            <div className="bg-white p-6 rounded-xl border border-green-200">
+              <h3 className="text-xl font-bold text-gray-900 mb-3">Key Signs You May Have Fibrosis</h3>
+              <ul className="grid md:grid-cols-2 gap-3">
+                {["Persistent stiffness that does not improve with stretching", "A pulling or tugging sensation during movement", "Limited range of motion compared to your other side", "Pain that worsens with activity and improves with rest", "Visible thickening or tightness of the skin over a muscle", "Numbness or tingling that comes and goes with certain positions"].map((sign, i) => (
+                  <li key={i} className="flex items-start text-gray-700">
+                    <CheckCircle className="w-4 h-4 text-green-500 mr-2 mt-1 flex-shrink-0" /> {sign}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* FAQ Section */}
       <section className="py-16 bg-white">

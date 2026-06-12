@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, XCircle, Calendar, ArrowRight, Phone, MapPin, TrendingUp, DollarSign, Target, Zap, Shield } from 'lucide-react';
 import AppointmentModal from '@/components/AppointmentModal';

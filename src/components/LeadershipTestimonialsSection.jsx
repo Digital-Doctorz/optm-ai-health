@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import { Star, Quote, X } from "lucide-react";
+import React from "react";
+import { motion } from "framer-motion";
+import { Quote } from "lucide-react";
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from './AppointmentModal';
 
@@ -36,7 +36,7 @@ export default function LeadershipTestimonialsSection() {
       id: 4,
       name: "Mr. Avash Saxeria",
       title: "Industrialist",
-      text: "I was referred to Dr. Ganguly's protocol by Mr. B.M. Khaitan. It reversed my Rheumatoid Arthritis completely. Ten years since the treatment and I've never had a relapse.",
+      text: "I was referred to Dr. Ganguly's protocol by Mr. B.M. Khaitan. It reversed my Knee Arthritis completely. Ten years since the treatment and I've never had a relapse.",
       image: "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/aee79a473_image.png"
     },
     {

@@ -96,7 +96,7 @@ export default function BlogFAQAccordion({ faqs = [] }) {
         <div className="absolute bottom-0 left-0 right-0 h-12 bg-gradient-to-t from-white to-transparent pointer-events-none rounded-b-2xl" />
       </div>
 
-      <style jsx="true">{`
+      <style>{`
         .custom-scrollbar::-webkit-scrollbar {
           width: 6px;
         }

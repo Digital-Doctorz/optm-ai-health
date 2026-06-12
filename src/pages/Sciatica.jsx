@@ -7,7 +7,6 @@ import AppointmentModal from '@/components/AppointmentModal';
 import ConditionPageSEOContent from '../components/ConditionPageSEOContent';
 import { useLanguage } from '../components/hooks/useLanguage';
 import ServiceSchema from '../components/ServiceSchema';
-import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 
 export default function SciaticaPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -128,7 +127,7 @@ export default function SciaticaPage() {
             </div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              Sciatica Treatment Without Surgery
+              Sciatica Treatment Without Surgery – Nerve & Back Pain Relief
             </h1>
             
             <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed mb-8">

@@ -29,7 +29,7 @@ export default function KolkataOsteoarthritisClinic() {
     whatIsOsteoarthritis: {
       title: "What is Osteoarthritis?",
       content1: "Osteoarthritis (OA) is a degenerative joint disease where the cartilage that acts as a cushion between bones gradually breaks down. As cartilage deteriorates, bones begin to rub against each other, causing pain, swelling, and loss of motion in the joint.",
-      content2: "Unlike rheumatoid arthritis, which is an autoimmune condition, osteoarthritis is primarily caused by mechanical wear and tear, though inflammation also plays a significant role. The condition most commonly affects weight-bearing joints such as knees, hips, and spine, as well as hands and fingers.",
+      content2: "Unlike inflammatory autoimmune joint conditions, osteoarthritis is primarily caused by mechanical wear and tear, though inflammation also plays a significant role. The condition most commonly affects weight-bearing joints such as knees, hips, and spine, as well as hands and fingers.",
       causes: [
         "Age-related wear and tear of cartilage",
         "Previous joint injuries or trauma",
@@ -115,7 +115,7 @@ export default function KolkataOsteoarthritisClinic() {
       title: "Frequently Asked Questions",
       questions: [
         { q: "Where is OPTM Kolkata located?", a: "OPTM Kolkata is located at 145, Rash Behari Avenue, Gariahat, easily accessible from Ballygunge, Tollygunge, Jadavpur, Lake Gardens, Southern Avenue, and all Kolkata areas." },
-        { q: "Does OPTM Kolkata treat all types of arthritis?", a: "Yes. We treat osteoarthritis, rheumatoid arthritis, psoriatic arthritis, and other joint conditions. Our AI biomarker diagnostics identify exactly which inflammatory pathways are affecting your joints." },
+        { q: "Does OPTM Kolkata treat all types of osteoarthritis?", a: "Yes. We treat knee, hip, spine, and other joint osteoarthritis conditions. Our AI biomarker diagnostics identify exactly which inflammatory pathways are affecting your joints." },
         { q: "How is OPTM different from Daradia Pain Clinic in Kolkata?", a: "Daradia focuses on interventional pain management (injections, nerve blocks). OPTM uses AI biomarker diagnostics with phyto-molecular therapy — no injections, no drugs, no surgery." },
         { q: "What is the success rate for knee OA treatment?", a: "Our clinic has achieved a 97% success rate in reducing osteoarthritis symptoms, with 89% of patients avoiding knee replacement surgery." },
         { q: "How long does each treatment session take?", a: "Initial AI assessment takes about 90 minutes. Follow-up sessions are typically 30–45 minutes. Most patients visit once or twice per week initially." }
@@ -151,7 +151,7 @@ export default function KolkataOsteoarthritisClinic() {
           "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
           "mainEntity": [
             { "@type": "Question", "name": "Where is OPTM Kolkata located?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Kolkata is located at 145, Rash Behari Avenue, Gariahat, easily accessible from Ballygunge, Tollygunge, Jadavpur, Lake Gardens, Southern Avenue, and all Kolkata areas. We serve patients from across West Bengal and neighboring states." } },
-            { "@type": "Question", "name": "Does OPTM Kolkata treat all arthritis types?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We treat osteoarthritis, rheumatoid arthritis, psoriatic arthritis, and other joint conditions. Our AI biomarker diagnostics identify exactly which inflammatory pathways are affecting your joints, allowing precise, personalized treatment." } },
+            { "@type": "Question", "name": "Does OPTM Kolkata treat all osteoarthritis types?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We treat knee, hip, spine, and other joint osteoarthritis conditions. Our AI biomarker diagnostics identify exactly which inflammatory pathways are affecting your joints, allowing precise, personalized treatment." } },
             { "@type": "Question", "name": "How is OPTM different from Daradia Pain Clinic in Kolkata?", "acceptedAnswer": { "@type": "Answer", "text": "Daradia focuses on interventional pain management (injections, nerve blocks). OPTM uses AI biomarker diagnostics with phyto-molecular therapy — no injections, no drugs, no surgery. We treat the molecular root cause rather than blocking pain signals. Dr. Apurba Ganguly brings 45+ years of research and the prestigious Rose of Paracelsus Award." } }
           ]
         }}

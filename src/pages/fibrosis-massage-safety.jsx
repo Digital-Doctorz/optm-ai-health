@@ -42,6 +42,22 @@ export default function FibrosisMassageSafety() {
     {
       question: "Can fibrosis massage break up internal scar tissue?",
       answer: "Yes, specialized manual therapy combined with phyto-molecular agents can effectively soften and remodel internal scar tissue (adhesions) that restricts movement."
+    },
+    {
+      question: "How long after C-section can I start fibrosis massage?",
+      answer: "Generally 8-12 weeks after a C-section, once the incision is fully healed and your obstetrician has cleared you for physical therapy. OPTM uses safe phyto-molecular oils that are compatible with breastfeeding and do not enter the bloodstream."
+    },
+    {
+      question: "Can fibrosis massage help with frozen shoulder?",
+      answer: "Yes. Frozen shoulder (adhesive capsulitis) is a form of fibrosis affecting the shoulder joint capsule. Targeted fibrosis massage combined with phyto-molecular therapy can break down capsular adhesions and restore shoulder range of motion without surgery."
+    },
+    {
+      question: "What is the difference between fibrosis massage and regular deep tissue massage?",
+      answer: "Deep tissue massage targets muscle knots and general tension, while fibrosis massage specifically targets pathological scar tissue and adhesions. Fibrosis massage uses slower, more sustained pressure along with phyto-molecular agents that chemically soften collagen, making it safer and more effective for post-surgical recovery."
+    },
+    {
+      question: "Are there any conditions where fibrosis massage is not recommended?",
+      answer: "Yes. Fibrosis massage is contraindicated for active infections, open wounds, deep vein thrombosis (DVT), uncontrolled lymphedema, cancer at the treatment site, and certain autoimmune conditions like active scleroderma. Always consult with a specialist who can assess your individual risk factors."
     }
   ];
 
@@ -151,6 +167,54 @@ export default function FibrosisMassageSafety() {
           </p>
           <p>
             This allows us to remodel scar tissue with <strong>less force, less pain, and higher safety</strong> compared to traditional Graston or scraping techniques.
+          </p>
+
+          <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Who Needs Fibrosis Massage?</h2>
+          <p>
+            Fibrosis massage is beneficial for anyone recovering from surgery or injury who has developed adhesions, restricted movement, or chronic pulling sensations. Common scenarios include:
+          </p>
+          <ul className="list-disc pl-6 space-y-2 mb-8">
+            <li><strong>Knee replacement or ACL repair</strong> — scar tissue restricting full extension or flexion of the knee joint, often leading to chronic pain and limping.</li>
+            <li><strong>C-section or abdominal surgery</strong> — internal adhesions causing discomfort, bloating, or pulling sensations with movement.</li>
+            <li><strong>Rotator cuff or shoulder surgery</strong> — frozen shoulder symptoms caused by fibrotic tissue limiting range of motion.</li>
+            <li><strong>Spinal surgery (laminectomy, fusion)</strong> — epidural fibrosis and nerve root tethering causing persistent back or leg pain.</li>
+            <li><strong>Sports injuries</strong> — repetitive strain injuries where muscle fibrosis develops from chronic micro-trauma rather than a single surgical event.</li>
+            <li><strong>Burn scars</strong> — hypertrophic scarring that restricts movement and causes cosmetic concern.</li>
+          </ul>
+
+          <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Signs of Healthy vs. Problematic Scar Healing</h2>
+          <p>
+            Not all scar tissue heals the same way. Knowing the difference between normal healing and problematic fibrosis can help you decide when to seek professional intervention:
+          </p>
+          <div className="grid md:grid-cols-2 gap-6 mb-8 not-prose">
+            <div className="bg-green-50 p-6 rounded-xl border border-green-100">
+              <h3 className="font-bold text-green-900 mb-3 text-lg">Healthy Healing</h3>
+              <ul className="space-y-2 text-sm text-green-800">
+                <li className="flex items-start"><CheckCircle className="w-4 h-4 text-green-600 mr-2 mt-0.5 flex-shrink-0" /> Scar fades and softens over time (6-12 months)</li>
+                <li className="flex items-start"><CheckCircle className="w-4 h-4 text-green-600 mr-2 mt-0.5 flex-shrink-0" /> Full range of motion returns gradually</li>
+                <li className="flex items-start"><CheckCircle className="w-4 h-4 text-green-600 mr-2 mt-0.5 flex-shrink-0" /> No persistent pulling or tugging sensation</li>
+                <li className="flex items-start"><CheckCircle className="w-4 h-4 text-green-600 mr-2 mt-0.5 flex-shrink-0" /> Pain decreases steadily week over week</li>
+                <li className="flex items-start"><CheckCircle className="w-4 h-4 text-green-600 mr-2 mt-0.5 flex-shrink-0" /> No numbness or tingling around scar area</li>
+              </ul>
+            </div>
+            <div className="bg-red-50 p-6 rounded-xl border border-red-100">
+              <h3 className="font-bold text-red-900 mb-3 text-lg">Problematic Scarring</h3>
+              <ul className="space-y-2 text-sm text-red-800">
+                <li className="flex items-start"><AlertTriangle className="w-4 h-4 text-red-600 mr-2 mt-0.5 flex-shrink-0" /> Scar remains thick, raised, or red beyond 6 months</li>
+                <li className="flex items-start"><AlertTriangle className="w-4 h-4 text-red-600 mr-2 mt-0.5 flex-shrink-0" /> Movement remains restricted or worsens over time</li>
+                <li className="flex items-start"><AlertTriangle className="w-4 h-4 text-red-600 mr-2 mt-0.5 flex-shrink-0" /> Persistent sharp pain or pulling sensation with activity</li>
+                <li className="flex items-start"><AlertTriangle className="w-4 h-4 text-red-600 mr-2 mt-0.5 flex-shrink-0" /> Numbness, tingling, or burning near the incision site</li>
+                <li className="flex items-start"><AlertTriangle className="w-4 h-4 text-red-600 mr-2 mt-0.5 flex-shrink-0" /> Visible dimpling or tethering of skin when moving</li>
+              </ul>
+            </div>
+          </div>
+
+          <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Types of Fibrosis: Superficial vs. Deep</h2>
+          <p>
+            Fibrosis can affect different tissue layers, and each type requires a different approach. <strong>Superficial fibrosis</strong> involves the skin and subcutaneous layers — easily accessible but often more visible. <strong>Deep fibrosis</strong> affects muscle, fascia, and even organ surfaces, requiring specialized techniques to access safely.
+          </p>
+          <p>
+            The OPTM Phyto-Molecular protocol is uniquely effective for deep fibrosis because the plant-based active compounds penetrate through multiple tissue layers, reaching adhesions that manual massage alone cannot access. This is particularly important for conditions like frozen shoulder, where deep capsular fibrosis is the primary driver of restricted movement.
           </p>
         </div>
 

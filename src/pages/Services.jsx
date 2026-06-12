@@ -124,7 +124,7 @@ export default function ServicesPage() {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-12 mb-12 sm:mb-16">
           {services.map((service, index) => (
-            <Link to={servicePageMap[service.id] || '/Services'} key={index} className="group h-full block">
+            <Link to={servicePageMap[service.id] || '/services'} key={index} className="group h-full block">
               <motion.div
                 initial={{ opacity: 0, y: 50, scale: 0.95 }}
                 whileInView={{ opacity: 1, y: 0, scale: 1 }}

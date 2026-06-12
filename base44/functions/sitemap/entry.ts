@@ -1,6 +1,6 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.25';
 
-Deno.serve(async (req) => {
+Deno.serve(async (req: Request) => {
   try {
     const base44 = createClientFromRequest(req);
     const baseUrl = 'https://optmhealthcare.com';
@@ -68,9 +68,6 @@ Deno.serve(async (req) => {
       // Sciatica by city
       { url: '/sciatica-treatment-panchkula', priority: '0.8', changefreq: 'monthly' },
 
-      // Rheumatoid arthritis by city
-      { url: '/rheumatoid-arthritis-relief-kolkata', priority: '0.8', changefreq: 'monthly' },
-      { url: '/rheumatoid-arthritis-relief-panchkula', priority: '0.8', changefreq: 'monthly' },
       // Fibrosis massage by city
       { url: '/fibrosis-massage-delhi', priority: '0.7', changefreq: 'monthly' },
       { url: '/fibrosis-massage-kolkata', priority: '0.7', changefreq: 'monthly' },
@@ -130,7 +127,7 @@ Deno.serve(async (req) => {
     });
 
     // Blog posts with clean /blog/[slug] URLs
-    blogPosts.forEach(post => {
+    blogPosts.forEach((post: any) => {
       if (!post.slug) return;
       const lastmod = (post.updated_date || post.publicationDate || currentDate).split('T')[0];
       xml += '  <url>\n';

@@ -162,7 +162,7 @@ export default function KneeOsteoarthritis() {
                 
                 {/* Answer-First H1 (Patient Anxiety Relief Protocol) */}
                 <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6">
-                  Knee Osteoarthritis — Natural Reversal
+                  Knee Osteoarthritis — Natural Arthritis Relief & Joint Reversal
                 </h1>
                 
                 <div className="bg-green-50 border-2 border-green-200 rounded-xl p-6 max-w-4xl mx-auto mb-6">
@@ -172,7 +172,7 @@ export default function KneeOsteoarthritis() {
                 </div>
                 
                 <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                  50,000+ knee patients. 35 years of research. Zero surgery required in 89% of cases. Here's exactly how it works.
+                  50,000+ arthritis patients treated. 35 years of research. Zero surgery required in 89% of cases. Here's exactly how our knee OA treatment protocol works.
                 </p>
               </div>
 

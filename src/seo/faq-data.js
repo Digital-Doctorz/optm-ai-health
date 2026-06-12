@@ -258,6 +258,10 @@ export const FAQ_BY_PATH = {
       question: 'Is non-surgical pain treatment safe for everyone?',
       answer: 'Our treatments are natural and non-invasive with minimal risk. We conduct a comprehensive AI biomarker assessment first to ensure the protocol is safe for your specific health profile.',
     },
+    {
+      question: 'What are the benefits of non-invasive pain management solutions?',
+      answer: 'Non-invasive pain management avoids the risks of surgery (infection, scarring, implant failure), has zero recovery downtime, and treats the root cause for lasting relief. OPTM\'s holistic, drug-free approach works with your body\'s natural healing mechanisms.',
+    },
   ],
   '/chronic-pain-treatment': [
     {
@@ -270,7 +274,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What types of chronic pain does OPTM treat?',
-      answer: 'OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, rheumatoid arthritis, fibromyalgia, neuropathy, migraines, tendonitis, and plantar fasciitis.',
+      answer: 'OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, fibromyalgia, neuropathy, migraines, tendonitis, and plantar fasciitis.',
     },
     {
       question: 'How is OPTM\'s chronic pain treatment different from painkillers?',
@@ -279,6 +283,10 @@ export const FAQ_BY_PATH = {
     {
       question: 'Does OPTM treat chronic pain at all clinic locations?',
       answer: 'Yes, OPTM provides chronic pain treatment at all our clinics: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11).',
+    },
+    {
+      question: 'How does chronic pain affect mental health and sleep?',
+      answer: 'Chronic pain disrupts sleep quality and increases stress, anxiety, and depression by altering brain neurotransmitters. OPTM\'s holistic approach addresses both physical pain and its mental wellness impact, helping patients break the pain-stress cycle naturally.',
     },
   ],
   '/knee-pain': [
@@ -311,6 +319,14 @@ export const FAQ_BY_PATH = {
     {
       question: 'Is this treatment safe alongside my current medications?',
       answer: 'In most cases, yes. Our biomarker assessment flags any contraindications (blood thinners, uncontrolled diabetes). Full disclosure at booking is essential.',
+    },
+    {
+      question: 'What are the early symptoms of osteoarthritis to watch for?',
+      answer: 'Early symptoms include morning joint stiffness lasting under 30 minutes, crepitus (grinding sensation), pain after activity, and mild swelling. Early detection through biomarker testing allows intervention before cartilage damage progresses.',
+    },
+    {
+      question: 'What exercises are best for arthritis patients?',
+      answer: 'Low-impact exercises like swimming, cycling, and walking strengthen supporting muscles without stressing joints. OPTM\'s Movement RX creates a personalised exercise plan tailored to your specific arthritis stage and biomarker profile.',
     },
   ],
   '/knee-oa-natural-treatment': [
@@ -637,36 +653,7 @@ export const FAQ_BY_PATH = {
       answer: 'Sciatica is most commonly caused by a herniated disc, spinal stenosis, or piriformis syndrome. Our treatment addresses root cause, significantly reducing recurrence risk.',
     },
   ],
-  '/rheumatoid-arthritis-relief-delhi': [
-    {
-      question: 'Can rheumatoid arthritis be managed without steroids?',
-      answer: 'Yes. OPTM\'s AI biomarker protocol identifies specific inflammatory pathways driving your RA, then targets them with natural anti-inflammatory compounds.',
-    },
-    {
-      question: 'How is OPTM\'s RA treatment different?',
-      answer: 'We use biomarker diagnostics to monitor disease activity and adjust treatment precisely, rather than relying on symptom-based dosing.',
-    },
-  ],
-  '/rheumatoid-arthritis-relief-kolkata': [
-    {
-      question: 'Can rheumatoid arthritis be managed without steroids?',
-      answer: 'Yes. OPTM\'s AI biomarker protocol identifies specific inflammatory pathways driving your RA, then targets them with natural compounds.',
-    },
-    {
-      question: 'How long does treatment take to show results?',
-      answer: 'Most patients notice reduced joint swelling and morning stiffness within 3-4 weeks of starting the protocol.',
-    },
-  ],
-  '/rheumatoid-arthritis-relief-panchkula': [
-    {
-      question: 'Can rheumatoid arthritis be managed without steroids?',
-      answer: 'Yes. OPTM\'s AI biomarker protocol identifies specific inflammatory pathways driving your RA.',
-    },
-    {
-      question: 'How long does treatment take to show results?',
-      answer: 'Most patients notice reduced joint swelling and morning stiffness within 3-4 weeks of starting the protocol.',
-    },
-  ],
+
   '/fibrosis-massage-delhi': [
     {
       question: 'What is fibrosis massage?',
@@ -796,6 +783,10 @@ export const FAQ_BY_PATH = {
       question: 'How quickly does natural pain relief work?',
       answer: 'Most patients experience significant relief within 2-3 weeks as inflammation reduces. Full results take 8-16 weeks depending on severity.',
     },
+    {
+      question: 'What are the best foods for joint health and reducing inflammation naturally?',
+      answer: 'Anti-inflammatory foods like turmeric, omega-3 rich fish, leafy greens, berries, and nuts support joint health. OPTM\'s biomarker testing identifies which dietary changes will most benefit your specific inflammatory profile.',
+    },
   ],
   '/knee-pain-treatment-delhi': [
     {
@@ -906,7 +897,7 @@ export const FAQ_BY_PATH = {
   '/treatments': [
     {
       question: 'What conditions does OPTM treat?',
-      answer: 'OPTM treats 30+ musculoskeletal conditions including knee osteoarthritis, slipped disc, frozen shoulder, sciatica, chronic back pain, rheumatoid arthritis, and more.',
+      answer: 'OPTM treats 30+ musculoskeletal conditions including knee osteoarthritis, slipped disc, frozen shoulder, sciatica, chronic back pain, and more.',
     },
     {
       question: 'Does OPTM treat all conditions without surgery?',
@@ -985,6 +976,10 @@ export const FAQ_BY_PATH = {
     {
       question: 'What is the recovery time for sciatica?',
       answer: 'Most patients experience significant relief from sciatica symptoms within 3-4 weeks of starting the OPTM protocol.',
+    },
+    {
+      question: 'What spine care tips do you recommend for office workers?',
+      answer: 'Office workers should maintain proper posture, take movement breaks every 30 minutes, use lumbar support chairs, and strengthen core muscles. OPTM offers personalised spine care guidance to prevent desk-job related back and neck pain.',
     },
   ],
   '/knee-joint-degeneration-therapy-panchkula': [

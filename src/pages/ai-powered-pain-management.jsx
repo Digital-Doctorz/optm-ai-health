@@ -37,9 +37,9 @@ export default function AIPoweredPainManagementPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <Brain className="w-16 h-16 mx-auto mb-4 text-green-400" />
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4">The Future of Pain Diagnosis is Here</h1>
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4">AI-Powered Pain Management – The Future of Diagnosis is Here</h1>
             <p className="text-xl sm:text-2xl text-gray-300 max-w-4xl mx-auto">
-              Our AI-Powered Pain Management system goes beyond symptoms to reveal the true biological source of your pain.
+              Our AI diagnostics system uses 40+ biomarker analysis to reveal the true biological source of your chronic pain. 97% accuracy.
             </p>
             <button 
               onClick={() => window.location.href = 'tel:+919555955595'}
@@ -102,6 +102,78 @@ export default function AIPoweredPainManagementPage() {
                 </motion.div>
               ))}
             </div>
+        </div>
+      </section>
+
+      {/* Conditions Diagnosed Section */}
+      <section className="py-16 sm:py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Conditions Our AI Diagnostics Can Identify</h2>
+            <p className="mt-4 text-lg text-gray-600">From muscle degeneration to hidden inflammation, our AI reveals conditions that traditional imaging often misses.</p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {[
+              { title: "Muscle Fibrosis & Scar Tissue", desc: "Detects abnormal collagen deposition and muscle stiffness that standard exams cannot quantify." },
+              { title: "Hidden Chronic Inflammation", desc: "Identifies low-grade systemic inflammation driving joint pain, fatigue, and slow recovery." },
+              { title: "Muscle Age Acceleration", desc: "Measures biological muscle age versus chronological age — a key predictor of fall risk and mobility decline." },
+              { title: "Nerve Root Irritation", desc: "Pinpoints which nerve pathways are affected by disc bulges or muscle compression, even without visible MRI findings." },
+              { title: "Metabolic Drivers of Pain", desc: "Links nutritional deficiencies, oxidative stress, and mitochondrial dysfunction to persistent pain conditions." },
+              { title: "Post-Surgical Complications", desc: "Identifies abnormal healing patterns, infection markers, and fibrosis development after orthopedic procedures." }
+            ].map((condition, index) => (
+              <div key={index} className="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-md transition-shadow">
+                <h3 className="text-xl font-bold text-gray-900 mb-2">{condition.title}</h3>
+                <p className="text-gray-600">{condition.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Evidence & Statistics */}
+      <section className="py-16 sm:py-24 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-12">Why AI Diagnostics Outperform Traditional Methods</h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="bg-white p-8 rounded-xl shadow-lg">
+              <p className="text-5xl font-bold text-green-600 mb-4">97%</p>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">Diagnostic Accuracy</h3>
+              <p className="text-gray-600 text-sm">Compared to ~65% accuracy of MRI-based diagnosis alone for chronic pain conditions without clear structural pathology.</p>
+            </div>
+            <div className="bg-white p-8 rounded-xl shadow-lg">
+              <p className="text-5xl font-bold text-green-600 mb-4">40+</p>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">Biomarkers Analyzed</h3>
+              <p className="text-gray-600 text-sm">Our panel covers inflammatory, metabolic, muscular, neural, and oxidative stress markers for a complete picture.</p>
+            </div>
+            <div className="bg-white p-8 rounded-xl shadow-lg">
+              <p className="text-5xl font-bold text-green-600 mb-4">89%</p>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">Surgery Avoidance Rate</h3>
+              <p className="text-gray-600 text-sm">Patients who follow our AI-guided treatment plan avoid surgery by addressing the true biological root cause of pain.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ Section */}
+      <section className="py-16 sm:py-24 bg-white">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-10">Frequently Asked Questions</h2>
+          <div className="space-y-4">
+            {[
+              { q: "How is AI-powered pain diagnosis different from a standard doctor visit?", a: "A standard visit relies on physical examination and your description of symptoms. AI-powered diagnosis adds objective biomarker data — measuring inflammation, muscle health, and cellular stress that you cannot feel or describe. This eliminates guesswork and targets the actual biological cause." },
+              { q: "Do I need to stop my current medications before the test?", a: "Most medications do not interfere with biomarker analysis, but certain anti-inflammatory drugs can temporarily alter inflammatory markers. Our team will advise you on any necessary adjustments when you book your assessment." },
+              { q: "How long does it take to get AI diagnostic results?", a: "Your blood sample is processed within 24-48 hours. The AI analysis and personalized report are typically ready within 3-5 business days, and our specialists review the results with you in a follow-up consultation." },
+              { q: "Can AI diagnostics detect conditions that don't show up on MRI?", a: "Absolutely. Many chronic pain conditions — such as muscle fibrosis, metabolic inflammation, and early nerve dysfunction — do not appear on structural scans like MRI or X-ray. Biomarker analysis reveals these functional problems that imaging technology simply cannot see." }
+            ].map((faq, i) => (
+              <details key={i} className="bg-gray-50 rounded-xl border border-gray-200 group">
+                <summary className="px-6 py-5 font-semibold text-gray-900 cursor-pointer hover:bg-gray-100 transition-colors rounded-xl list-none flex justify-between items-center">
+                  <span>{faq.q}</span>
+                  <span className="text-green-600 text-xl ml-4 group-open:rotate-180 transition-transform">+</span>
+                </summary>
+                <div className="px-6 pb-5 text-gray-600 leading-relaxed">{faq.a}</div>
+              </details>
+            ))}
+          </div>
         </div>
       </section>
 

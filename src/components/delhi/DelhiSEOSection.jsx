@@ -17,7 +17,7 @@ const seoKeywords = [
   { keyword: "migraine specialist Delhi", page: "migraine-specialist-delhi", icon: Heart },
   { keyword: "chronic back pain treatment Delhi", page: "chronic-back-pain-treatment-delhi", icon: Shield },
   { keyword: "clinic for ankle heel spur", page: "clinic-for-ankle-heel-spur-kolkata", icon: Stethoscope },
-  { keyword: "rheumatoid arthritis relief", page: "rheumatoid-arthritis-relief-kolkata", icon: Target }
+  { keyword: "spine pain treatment", page: "spine-pain-treatment", icon: Target }
 ];
 
 const half = Math.ceil(seoKeywords.length / 2);

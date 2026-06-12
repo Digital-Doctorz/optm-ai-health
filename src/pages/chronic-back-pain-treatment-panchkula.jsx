@@ -714,7 +714,7 @@ export default function ChronicBackPainPanchkula() {
 
             <div className="text-center mt-12">
               <Link
-                to="/PatientStories"
+                to="/patient-stories"
                 className="inline-flex items-center text-red-700 hover:text-red-800 font-bold text-lg group"
               >
                 Read More Success Stories

@@ -1,11 +1,8 @@
-import React, { useState, useEffect, useMemo } from 'react';
-import { ArrowRight, Star, Shield, Award, TrendingUp, Users, CheckCircle, XCircle, Activity, Calendar, Zap, Target, Brain, Database, GitBranch, Sparkles } from 'lucide-react';
+import React, { useState } from 'react';
+import { ArrowRight, TrendingUp, CheckCircle, Calendar, Sparkles } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
-import DataVisualization from '@/components/DataVisualization';
-import MedicalCitationBlock from '@/components/MedicalCitationBlock';
-import MedicalSafetyDisclaimer from '@/components/MedicalSafetyDisclaimer';
 import { useNavigate } from 'react-router-dom';
 
 const BioMuscleIndexPage = () => {
@@ -286,7 +283,7 @@ const BioMuscleIndexPage = () => {
                 <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-gray-200">
                   <img
                     src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200&h=800&fit=crop"
-                    alt="BioLeg Clock visualization"
+                    alt="BioLeg Clock - biological age assessment using 24 circulating biomarkers across 7 domains"
                     className="w-full h-64 object-cover rounded-3xl"
                   />
                   <div className="p-6 bg-white rounded-3xl">

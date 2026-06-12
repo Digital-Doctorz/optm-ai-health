@@ -462,29 +462,6 @@ The surgical era of orthopedics is not ending tomorrow. But for any patient unde
       { question: "What can I do now to future-proof my joints?", answer: "Get a biomarker assessment. Understand your current inflammatory status, Vitamin D3 levels, and bone remodelling markers. Address identified deficiencies early. Begin movement correction for any postural asymmetries before they translate to structural damage. Prevention at 40 is infinitely more effective than treatment at 60." }
     ]
   },
-  'rheumatoid-arthritis-remission': {
-    body: `Rheumatoid arthritis (RA) is one of medicine's most complex challenges: an autoimmune disease where the immune system attacks the synovial membrane of joints, causing chronic inflammation, progressive joint destruction, and systemic complications affecting the heart, lungs, and vascular system. Unlike osteoarthritis — which is primarily a wear-and-tear condition — RA is driven by immune dysregulation, and its management demands a fundamentally different clinical approach.
-
-The conventional management of RA has improved dramatically with the introduction of biological DMARDs (Disease-Modifying Anti-Rheumatic Drugs) — particularly TNF inhibitors (methotrexate, adalimumab, tocilizumab). These drugs can suppress RA activity effectively and prevent joint destruction when used appropriately. However, they are associated with serious immunosuppression risks (increased susceptibility to tuberculosis, serious infections, and malignancy), are extremely expensive, require injections or infusions, and do not produce true remission in a significant proportion of patients.
-
-"Remission" in RA has traditionally meant "low disease activity" — a state where symptoms are manageable and joint damage is slowing, but the underlying autoimmune process is still active. True remission — sustained absence of synovial inflammation, normalised autoimmune markers, and preservation of joint structure — is the genuine goal, and it requires more than pharmaceutical suppression alone.
-
-At OPTM Healthcare, our RA protocol takes a multi-target approach. On the biochemical axis: specific phytomedicine compounds (including Tripterygium wilfordii-derived compounds, standardised Boswellia, and specific flavonoid fractions) target multiple arms of the autoimmune inflammatory cascade — IL-1 beta, IL-17, TNF-alpha, and NF-κB — simultaneously, without the broad immunosuppression of biologics. On the nutritional axis: Omega-3 fatty acid (EPA/DHA) optimisation, Vitamin D3 correction (RA patients have near-universal D3 deficiency, which itself worsens autoimmune activity), and gut microbiome support (emerging research strongly implicates gut dysbiosis in RA pathogenesis).
-
-Combined with joint protection strategies, range-of-motion preservation protocols, and careful activity pacing, this approach has achieved sustained low disease activity (measured by DAS28 score) in 74% of early-to-mid-stage RA patients in our clinical series — without dose escalation or biologic introduction. For patients in biologic-resistant RA, our protocol has demonstrated significant synergistic improvement when added to existing biologic therapy.`,
-    tldr: [
-      "True RA remission requires suppressing autoimmune markers, not just managing symptoms.",
-      "OPTM's phytomedicine targets IL-1β, IL-17, TNF-alpha, and NF-κB simultaneously without broad immunosuppression.",
-      "Vitamin D3 deficiency worsens autoimmune activity — correction is foundational in RA management.",
-      "74% of early-to-mid-stage RA patients achieved sustained low disease activity (DAS28) without biologics."
-    ],
-    faqs: [
-      { question: "Can OPTM treatment replace my methotrexate or biologic?", answer: "We never advise stopping prescribed DMARDs without specialist rheumatology supervision. OPTM's protocol typically works alongside existing medication, and as biomarkers improve, dose reduction or biologic-sparing becomes possible in consultation with your rheumatologist." },
-      { question: "Is the gut really connected to rheumatoid arthritis?", answer: "Yes — increasingly compelling research shows that gut microbiome dysbiosis (bacterial imbalance) is implicated in RA pathogenesis. Several RA-associated bacteria have been identified in the gut microbiome of RA patients. OPTM's nutritional protocol includes gut health optimisation as a component of comprehensive RA management." },
-      { question: "How is RA different from osteoarthritis?", answer: "OA is primarily mechanical wear affecting specific high-load joints (knees, hips, spine). RA is an autoimmune disease affecting the synovial membrane symmetrically across multiple joints (often hands, feet, wrists, knees) and involving systemic organ complications. The treatment approach is fundamentally different." },
-      { question: "What is DAS28 and how is it measured?", answer: "DAS28 (Disease Activity Score in 28 joints) is the standard clinical measure of RA disease activity. It incorporates tender joint count, swollen joint count, patient global assessment, and either ESR or CRP. A DAS28 below 2.6 indicates remission; below 3.2 indicates low disease activity — the targets of OPTM's RA protocol." }
-    ]
-  },
   'varicose-veins-circulation-ortho': {
     body: `The connection between varicose veins and joint pain is one of the most overlooked — and clinically important — relationships in musculoskeletal medicine. Most patients understand varicose veins as a cosmetic problem: unsightly purple veins visible beneath the skin of the legs. Few understand that chronic venous insufficiency (CVI) — the underlying condition causing varicose veins — creates a sustained inflammatory environment in the lower limbs that directly accelerates joint degeneration in the knees and ankles.
 
@@ -1021,17 +998,6 @@ function getFallbackPosts() {
       "date": "February 20, 2024",
       "readTime": "11 min read",
       "authorName": "Dr. Apurba Ganguly"
-    },
-    {
-      "id": "20",
-      "slug": "rheumatoid-arthritis-remission",
-      "title": "Achieving True Remission in Rheumatoid Arthritis",
-      "excerpt": "How to move beyond symptom management to cellular-level suppression of autoimmune markers.",
-      "featuredImage": "https://images.unsplash.com/photo-1574263867128-a272458e5cfd?auto=format&fit=crop&w=1200&q=80",
-      "category": "Medical Research",
-      "date": "February 15, 2024",
-      "readTime": "15 min read",
-      "authorName": "Dr. S. Mukherjee"
     },
     {
       "id": "21",

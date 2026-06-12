@@ -155,7 +155,7 @@ The site includes city-specific pages for better local search rankings:
 - `/frozen-shoulder-therapy-kolkata`
 - `/knee-joint-degeneration-therapy-kolkata`
 - `/chronic-back-pain-treatment-kolkata`
-- `/rheumatoid-arthritis-relief-kolkata`
+- `/best-slipped-disc-treatment-kolkata`
 - `/urinary-incontinence-clinic-kolkata`
 - `/varicose-vein-relief-kolkata`
 

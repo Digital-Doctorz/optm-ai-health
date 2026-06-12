@@ -134,6 +134,95 @@ export default function BiomarkerDiagnosticsPage() {
         </div>
       </section>
 
+      {/* Conditions Diagnosed */}
+      <section className="py-16 sm:py-24 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">Conditions Diagnosed Through Biomarker Analysis</h2>
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto">Our comprehensive panel reveals the biological drivers behind a wide range of chronic pain conditions.</p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {[
+              { title: "Chronic Back Pain", desc: "Identifies inflammatory markers and muscle degeneration patterns that indicate the true source of persistent back pain beyond disc pathology." },
+              { title: "Knee Osteoarthritis", desc: "Measures cartilage breakdown markers, synovial inflammation, and oxidative stress to stage OA progression and guide treatment." },
+              { title: "Muscle Fibrosis", desc: "Detects fibrotic activity markers and connective tissue turnover rates that indicate abnormal scar tissue formation." },
+              { title: "Sciatica & Nerve Pain", desc: "Pinpoints neuro-inflammatory markers and nerve health indicators to distinguish nerve root irritation from peripheral nerve dysfunction." },
+              { title: "Inflammatory Joint Conditions", desc: "Measures markers like IL-6, TNF-alpha, and CRP levels to differentiate inflammatory joint conditions from degenerative wear and tear." },
+              { title: "Post-Surgical Complications", desc: "Tracks healing markers, infection indicators, and fibrosis development to guide safe post-operative recovery." }
+            ].map((condition, index) => (
+              <div key={index} className="bg-white p-6 rounded-xl border border-gray-100 hover:shadow-md transition-shadow">
+                <h3 className="text-xl font-bold text-gray-900 mb-2">{condition.title}</h3>
+                <p className="text-gray-600 text-sm">{condition.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Understanding Your Results */}
+      <section className="py-16 sm:py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">Understanding Your Biomarker Results</h2>
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto">Your results are presented in a clear, actionable format — not a confusing lab report.</p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className="text-center p-6">
+              <div className="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-2xl font-bold text-indigo-700">1</span>
+              </div>
+              <h3 className="font-bold text-gray-900 mb-2">Personalized Reference Ranges</h3>
+              <p className="text-gray-600 text-sm">Your biomarkers are compared against age-matched and activity-matched reference populations, not generic lab ranges.</p>
+            </div>
+            <div className="text-center p-6">
+              <div className="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-2xl font-bold text-indigo-700">2</span>
+              </div>
+              <h3 className="font-bold text-gray-900 mb-2">Muscle Age Score</h3>
+              <p className="text-gray-600 text-sm">Your biological muscle age is calculated and compared to your chronological age — a powerful predictor of mobility and fall risk.</p>
+            </div>
+            <div className="text-center p-6">
+              <div className="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-2xl font-bold text-indigo-700">3</span>
+              </div>
+              <h3 className="font-bold text-gray-900 mb-2">Inflammation Index</h3>
+              <p className="text-gray-600 text-sm">A composite score of all inflammatory markers shows your systemic inflammation level and tracks improvement over time.</p>
+            </div>
+            <div className="text-center p-6">
+              <div className="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-2xl font-bold text-indigo-700">4</span>
+              </div>
+              <h3 className="font-bold text-gray-900 mb-2">Treatment Roadmap</h3>
+              <p className="text-gray-600 text-sm">Each biomarker finding is linked to a specific treatment recommendation — phyto-molecular therapy, nutritional support, or movement protocol.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ Section */}
+      <section className="py-16 sm:py-24 bg-gray-50">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-10">Frequently Asked Questions About Biomarker Testing</h2>
+          <div className="space-y-4">
+            {[
+              { q: "Is biomarker testing the same as genetic testing?", a: "No. Biomarker testing measures current biological activity in your body — inflammation levels, muscle health, metabolic function. Genetic testing looks at your DNA predisposition. Biomarkers tell us what is happening right now; genetics tell us what might happen in the future." },
+              { q: "Do I need a doctor's referral for biomarker testing?", a: "No referral is needed. You can book directly with OPTM Healthcare. Our AI-powered analysis and specialist consultation provide everything you need to understand your results and begin treatment." },
+              { q: "How often should I repeat biomarker testing?", a: "We recommend a follow-up test every 3-6 months during active treatment to track progress, and annually for maintenance monitoring. This allows us to adjust your protocol based on objective data rather than subjective feedback alone." },
+              { q: "Can biomarker testing detect early-stage osteoarthritis?", a: "Yes. Biomarkers like COMP (cartilage oligomeric matrix protein), MMPs, and inflammatory cytokines can indicate early cartilage breakdown years before X-ray shows joint space narrowing. This enables preventive intervention before significant damage occurs." },
+              { q: "Is fasting required before the blood test?", a: "A 10-12 hour fast is recommended for accurate metabolic and inflammatory marker readings. Water is permitted. Our team will provide full preparation instructions when you book." }
+            ].map((faq, i) => (
+              <details key={i} className="bg-white rounded-xl border border-gray-200 group">
+                <summary className="px-6 py-5 font-semibold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors rounded-xl list-none flex justify-between items-center">
+                  <span>{faq.q}</span>
+                  <span className="text-indigo-600 text-xl ml-4 group-open:rotate-180 transition-transform">+</span>
+                </summary>
+                <div className="px-6 pb-5 text-gray-600 leading-relaxed">{faq.a}</div>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="py-16 sm:py-24 bg-gradient-to-br from-indigo-700 via-purple-800 to-indigo-700">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">

@@ -150,7 +150,7 @@ export default function ConditionPageLayout({ pageData }) {
               <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.6 }} className="bg-white rounded-2xl shadow-lg p-6 border-t-4 border-purple-500">
                 <h3 className="text-2xl font-bold text-gray-900 mb-4">{pageData.caseStudy.title}</h3>
                 <div className="flex items-center space-x-3 mb-4">
-                  <img src="https://i.pravatar.cc/48?u=patient1" alt="Patient from Kolkata" className="w-12 h-12 rounded-full" onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }} />
+                  <img src="https://i.pravatar.cc/48?u=patient1" alt={`${pageData.caseStudy.patient} - ${pageData.caseStudy.title}`} className="w-12 h-12 rounded-full" onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }} />
                   <div>
                     <p className="font-semibold text-gray-800">{pageData.caseStudy.patient}</p>
                     <p className="text-sm text-gray-500">{pageData.caseStudy.location}</p>

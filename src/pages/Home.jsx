@@ -5,7 +5,6 @@ import SEOOptimizer from '../components/SEOOptimizer';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import LocalBusinessSchema from '../components/LocalBusinessSchema';
 import HighTrafficKeywords from '../components/HighTrafficKeywords';
-import BreadcrumbSchema from '../components/BreadcrumbSchema';
 
 import AppointmentModal from '../components/AppointmentModal';
 import { motion } from 'framer-motion';

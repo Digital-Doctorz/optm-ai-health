@@ -37,7 +37,7 @@ export default function LocalKeywordOptimizer({ city }) {
         "natural pain relief jadavpur",
         "ai biomarker testing gariahat",
         "non surgical joint treatment lake gardens",
-        "rheumatoid arthritis natural treatment kolkata",
+        "chronic joint pain natural treatment kolkata",
         "sports injury doctor near gariahat metro"
       ]
     },
@@ -109,7 +109,7 @@ export default function LocalKeywordOptimizer({ city }) {
             <p>
               Serving {city} and surrounding areas with advanced biomarker-driven pain management. 
               Our clinic specializes in treating knee osteoarthritis, chronic back pain, frozen shoulder, 
-              sciatica, rheumatoid arthritis, and sports injuries without surgery. Located in the heart of {' '}
+              sciatica, and sports injuries without surgery. Located in the heart of {' '}
               {city === 'Delhi' ? 'South Extension' : city === 'Kolkata' ? 'Gariahat' : 'Sector 11 Panchkula'}, 
               we provide accessible, evidence-based natural healing for all {city} residents.
             </p>
