@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Quote } from "lucide-react";
+import { Quote, Star } from "lucide-react";
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from './AppointmentModal';
 
