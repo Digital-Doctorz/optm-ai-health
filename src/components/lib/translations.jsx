@@ -324,6 +324,24 @@ export const translations = {
         bn: "পঞ্চকুলা",
         pa: "ਪੰਚਕੂਲਾ"
       },
+      delhi: {
+        en: "Delhi",
+        hi: "दिल्ली",
+        bn: "দিল্লি",
+        pa: "ਦਿੱਲੀ"
+      },
+      kolkata: {
+        en: "Kolkata",
+        hi: "কলকাতা",
+        bn: "কলকাতা",
+        pa: "ਕੋਲਕਾਤਾ"
+      },
+      panchkula: {
+        en: "Panchkula",
+        hi: "पंचकूला",
+        bn: "পঞ্চকুলা",
+        pa: "ਪੰਚਕੂਲਾ"
+      },
       conditions: {
         en: "Conditions",
         hi: "स्थितियां",

@@ -118,9 +118,9 @@ const LayoutContent = ({ children, currentPageName }) => {
     { name: t('nav.panchkulaClinic'), href: "/pain-management-panchkula" },
   ];
   const cityHubs = [
-    { name: t('nav.delhiClinic'), href: "/delhi" },
-    { name: t('nav.kolkataClinic'), href: "/kolkata" },
-    { name: t('nav.panchkulaClinic'), href: "/panchkula" },
+    { name: t('nav.delhi'), href: "/delhi" },
+    { name: t('nav.kolkata'), href: "/kolkata" },
+    { name: t('nav.panchkula'), href: "/panchkula" },
   ];
 
   const navCategories = [
