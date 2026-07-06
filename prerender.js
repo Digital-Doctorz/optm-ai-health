@@ -133,9 +133,11 @@ async function prerender() {
   let browserPromise = null;
   let successCount = 0;
   let errorCount = 0;
+  let chromeAvailable = true;
   const errors = [];
 
   async function getBrowser() {
+    if (!chromeAvailable) return null;
     if (browserPromise && browser && browser.connected) {
       return browser;
     }
@@ -149,6 +151,24 @@ async function prerender() {
       })();
     }
     return browserPromise;
+  }
+
+  // Pre-flight: verify Chrome is available before spawning workers.
+  // If Chrome isn't installed (e.g. local/dev build environments without
+  // `puppeteer browsers install chrome`), skip prerendering gracefully
+  // instead of failing every route and breaking the build.
+  try {
+    await getBrowser();
+  } catch (err) {
+    chromeAvailable = false;
+    console.warn('⚠ Chrome not available — skipping pre-render step.');
+    console.warn(`  ${err.message}`);
+    console.warn('  To enable pre-rendering, run: npx puppeteer browsers install chrome');
+    server.close();
+    console.log('═'.repeat(70));
+    console.log('Pre-render skipped (Chrome not installed). Build continues with SPA fallback.');
+    console.log('═'.repeat(70));
+    process.exit(0);
   }
 
   const CONCURRENCY = 5;
@@ -304,4 +324,3 @@ async function prerender() {
 }
 
 prerender();
-
