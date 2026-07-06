@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowRight, TrendingUp, CheckCircle, Calendar, Sparkles } from 'lucide-react';
+import { ArrowRight, TrendingUp, CheckCircle, Calendar, Sparkles, Phone } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
