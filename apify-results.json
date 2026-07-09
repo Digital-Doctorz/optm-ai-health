@@ -1,0 +1,836 @@
+[
+  {
+    "#debug": {
+      "requestId": "jYDSQC415avObNK",
+      "url": "http://www.google.co.in/search?q=knee+cartilage+repair+without+surgery&hl=en",
+      "loadedUrl": "http://www.google.co.in/search?q=knee+cartilage+repair+without+surgery&hl=en",
+      "method": "GET",
+      "retryCount": 0,
+      "errorMessages": [],
+      "statusCode": 200
+    },
+    "#error": false,
+    "searchQuery": {
+      "term": "knee cartilage repair without surgery",
+      "url": "http://www.google.co.in/search?q=knee+cartilage+repair+without+surgery&hl=en",
+      "device": "DESKTOP",
+      "page": 1,
+      "type": "SEARCH",
+      "domain": "google.co.in",
+      "countryCode": "IN",
+      "languageCode": "en",
+      "locationUule": null,
+      "resultsPerPage": 10
+    },
+    "url": "http://www.google.co.in/search?q=knee+cartilage+repair+without+surgery&hl=en",
+    "hasNextPage": true,
+    "serpProviderCode": "N",
+    "resultsTotal": null,
+    "relatedQueries": [
+      {
+        "title": "Knee cartilage repair without surgery india",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Knee+cartilage+repair+without+surgery+india&sa=X&ved=2ahUKEwjVh6iax_-UAxVfP_sDHbWXGycQ1QJ6BAhNEAE"
+      },
+      {
+        "title": "Knee cartilage repair exercises",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Knee+cartilage+repair+exercises&sa=X&ved=2ahUKEwjVh6iax_-UAxVfP_sDHbWXGycQ1QJ6BAhUEAE"
+      },
+      {
+        "title": "Best medicine for knee cartilage repair",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Best+medicine+for+knee+cartilage+repair&sa=X&ved=2ahUKEwjVh6iax_-UAxVfP_sDHbWXGycQ1QJ6BAhTEAE"
+      },
+      {
+        "title": "How to regenerate knee cartilage naturally",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=How+to+regenerate+knee+cartilage+naturally&sa=X&ved=2ahUKEwjVh6iax_-UAxVfP_sDHbWXGycQ1QJ6BAhSEAE"
+      },
+      {
+        "title": "Knee cartilage repair surgery",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Knee+cartilage+repair+surgery&sa=X&ved=2ahUKEwjVh6iax_-UAxVfP_sDHbWXGycQ1QJ6BAhQEAE"
+      },
+      {
+        "title": "Knee cartilage repair without surgery reddit",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Knee+cartilage+repair+without+surgery+reddit&sa=X&ved=2ahUKEwjVh6iax_-UAxVfP_sDHbWXGycQ1QJ6BAhPEAE"
+      },
+      {
+        "title": "Knee cartilage damage symptoms",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Knee+cartilage+damage+symptoms&sa=X&ved=2ahUKEwjVh6iax_-UAxVfP_sDHbWXGycQ1QJ6BAhOEAE"
+      },
+      {
+        "title": "Best medicine for cartilage repair",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Best+medicine+for+cartilage+repair&sa=X&ved=2ahUKEwjVh6iax_-UAxVfP_sDHbWXGycQ1QJ6BAhREAE"
+      },
+      {
+        "title": "Knee cartilage repair without surgery india",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Knee+cartilage+repair+without+surgery+india&sa=X&ved=2ahUKEwjVh6iax_-UAxVfP_sDHbWXGycQ1QJ6BAhNEAE"
+      },
+      {
+        "title": "Knee cartilage repair exercises",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Knee+cartilage+repair+exercises&sa=X&ved=2ahUKEwjVh6iax_-UAxVfP_sDHbWXGycQ1QJ6BAhUEAE"
+      },
+      {
+        "title": "Best medicine for knee cartilage repair",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Best+medicine+for+knee+cartilage+repair&sa=X&ved=2ahUKEwjVh6iax_-UAxVfP_sDHbWXGycQ1QJ6BAhTEAE"
+      },
+      {
+        "title": "How to regenerate knee cartilage naturally",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=How+to+regenerate+knee+cartilage+naturally&sa=X&ved=2ahUKEwjVh6iax_-UAxVfP_sDHbWXGycQ1QJ6BAhSEAE"
+      },
+      {
+        "title": "Knee cartilage repair surgery",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Knee+cartilage+repair+surgery&sa=X&ved=2ahUKEwjVh6iax_-UAxVfP_sDHbWXGycQ1QJ6BAhQEAE"
+      },
+      {
+        "title": "Knee cartilage repair without surgery reddit",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Knee+cartilage+repair+without+surgery+reddit&sa=X&ved=2ahUKEwjVh6iax_-UAxVfP_sDHbWXGycQ1QJ6BAhPEAE"
+      },
+      {
+        "title": "Knee cartilage damage symptoms",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Knee+cartilage+damage+symptoms&sa=X&ved=2ahUKEwjVh6iax_-UAxVfP_sDHbWXGycQ1QJ6BAhOEAE"
+      },
+      {
+        "title": "Best medicine for cartilage repair",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Best+medicine+for+cartilage+repair&sa=X&ved=2ahUKEwjVh6iax_-UAxVfP_sDHbWXGycQ1QJ6BAhREAE"
+      }
+    ],
+    "paidResults": [],
+    "paidProducts": [],
+    "organicResults": [
+      {
+        "title": "Nonsurgical Treatment for Knee Cartilage Injuries",
+        "websiteTitle": "NYU Langone Health",
+        "url": "https://nyulangone.org/conditions/knee-cartilage-injuries/treatments/nonsurgical-treatment-for-knee-cartilage-injuries",
+        "displayedUrl": "https://nyulangone.org › conditions › treatments › nons...",
+        "description": "These include anti-inflammatory medication, physical therapy, and injections into the joint, including steroids; hyaluronic acid, also known as synthetic joint ...Read more",
+        "emphasizedKeywords": [
+          "anti-inflammatory medication, physical therapy, and injections into the joint"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 1
+      },
+      {
+        "title": "Effective Ways to Restore Knee Cartilage Without Surgery",
+        "websiteTitle": "London Cartilage Clinic",
+        "url": "https://londoncartilage.com/insights/effective-ways-to-restore-knee-cartilage-without-surgery",
+        "displayedUrl": "https://londoncartilage.com › Insights",
+        "description": "Non-surgical methods for restoring knee cartilage, such as physical therapy, PRP, and stem cell treatments, can effectively manage and repair ...Read more",
+        "date": "2024-07-18T12:00:00.000Z",
+        "emphasizedKeywords": [
+          "physical therapy, PRP, and stem cell treatments"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 2
+      },
+      {
+        "title": "Knee Cartilage Regeneration Treatment: Causes & Recovery",
+        "websiteTitle": "Sports Orthopedics Institute",
+        "url": "https://www.sportsorthopedics.in/knee-cartilage-regeneration-treatment",
+        "displayedUrl": "https://www.sportsorthopedics.in › knee-cartilage-regen...",
+        "description": "Complete regeneration of damaged cartilage without surgery is unlikely. However, minor cartilage damage may stabilize with conservative ...Read more",
+        "date": "2025-10-23T12:00:00.000Z",
+        "emphasizedKeywords": [
+          "Complete regeneration of damaged cartilage without surgery is unlikely"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 3
+      },
+      {
+        "title": "Alternatives to a knee replacement",
+        "websiteTitle": "nhs.uk",
+        "url": "https://www.nhs.uk/tests-and-treatments/knee-replacement/alternatives/",
+        "displayedUrl": "https://www.nhs.uk › ... › Knee replacement",
+        "description": "Treatments that may be tried first · weight loss to reduce the strain on your knee if you're overweight · low-impact exercise such as swimming, walking or cycling ...Read more",
+        "emphasizedKeywords": [
+          "weight loss to reduce the strain on your knee if you're overweight"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 4
+      },
+      {
+        "title": "Knee Cartilage Restoration",
+        "websiteTitle": "University of Utah Health",
+        "url": "https://healthcare.utah.edu/orthopaedics/specialties/knee-pain/cartilage-restoration",
+        "displayedUrl": "https://healthcare.utah.edu › specialties › knee-pain › cart...",
+        "description": "Knee Cartilage Repair without Surgery · anti-inflammatory medications, · physical therapy to learn knee exercises, and · temporarily stopping activities that ...Read more",
+        "emphasizedKeywords": [
+          "Knee Cartilage Repair without Surgery"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 5
+      },
+      {
+        "title": "Nonsurgical Management of Cartilage Defects of the Knee",
+        "websiteTitle": "National Institutes of Health (.gov)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7606792/",
+        "displayedUrl": "https://pmc.ncbi.nlm.nih.gov › articles › PMC7606792",
+        "description": "by C Hanaoka · 2020 · Cited by 13 — Nonsurgical treatment of focal cartilage lesions involves similar goals: to improve pain, function, quality of life, and limit structural disease progression.Read more",
+        "emphasizedKeywords": [
+          "to improve pain, function, quality of life, and limit structural disease progression"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "personalInfo": {
+          "rawText": "by C Hanaoka · 2020 · Cited by 13 — Nonsurgical treatment of focal cartilage lesions involves similar goals: to improve pain, function, quality of life, and limit structural disease progression.Read more"
+        },
+        "type": "organic",
+        "position": 6
+      },
+      {
+        "title": "How To Repair Your Knee Cartilage Without Surgery",
+        "websiteTitle": "Fit2Function Clinics",
+        "url": "https://fit2functionclinic.co.uk/how-to-repair-your-knee-cartilage-without-surgery/",
+        "displayedUrl": "https://fit2functionclinic.co.uk › how-to-repair-your-kne...",
+        "description": "Knee cartilage damage doesn't always require surgery, physiotherapy offers a safe and effective way to restore function and reduce pain.Read more",
+        "date": "2025-08-05T12:00:00.000Z",
+        "emphasizedKeywords": [
+          "Knee cartilage damage doesn't always require surgery"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 7
+      },
+      {
+        "title": "Have scientists just found a way to regrow knee cartilage?",
+        "websiteTitle": "Chris Bailey Orthopaedics",
+        "url": "https://www.chrisbaileyorthopaedics.com/blog/have-scientists-found-way-to-regrow-knee-cartilage/",
+        "displayedUrl": "https://www.chrisbaileyorthopaedics.com › blog › have...",
+        "description": "Microfracture – is a technique that involves making tiny holes in the bone surface beneath damaged cartilage. The holes encourage the bone to ...Read more",
+        "date": "2026-02-22T12:00:00.000Z",
+        "emphasizedKeywords": [
+          "Microfracture"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 8
+      },
+      {
+        "title": "Knee Replacement Alternatives to Consider",
+        "websiteTitle": "Johns Hopkins Medicine",
+        "url": "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/knee-replacement-alternatives-to-consider",
+        "displayedUrl": "https://www.hopkinsmedicine.org › health › knee-replac...",
+        "description": "Autologous chondrocyte implantation (ACI), for example, involves taking a sample of your cartilage cells, growing them in a lab and then surgically replanting ...Read more",
+        "emphasizedKeywords": [
+          "cartilage"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 9
+      }
+    ],
+    "suggestedResults": [],
+    "peopleAlsoAsk": [
+      {
+        "answer": null,
+        "question": "How do you treat knee cartilage without surgery?",
+        "title": null,
+        "url": null,
+        "date": null
+      },
+      {
+        "answer": null,
+        "question": "Which medicine is best for cartilage repair?",
+        "title": null,
+        "url": null,
+        "date": null
+      },
+      {
+        "answer": "Yes, you read that right—age 15 or 16 would be about the average age for bones to stop growing, so from that point on, there is no collagen regeneration in the cartilage. Your body, on its own, cannot regenerate the cartilage it loses in its adult years.",
+        "question": "At what age does cartilage stop regenerating?",
+        "title": "does cartilage heal on its own - Regenexx",
+        "url": "https://regenexx.com/blog/does-cartilage-heal-on-its-own/#:~:text=Yes%2C%20you%20read%20that%20right,loses%20in%20its%20adult%20years.",
+        "date": "26 Jul 2016"
+      },
+      {
+        "answer": null,
+        "question": "Can you rebuild cartilage in your knee naturally?",
+        "title": null,
+        "url": null,
+        "date": null
+      }
+    ],
+    "aiOverview": {
+      "type": "static",
+      "content": "While human knee cartilage cannot fully regenerate into its original hyaline state without surgery, non-surgical treatments can significantly relieve pain, promote natural healing through scar tissue, and improve joint function. The most effective approaches combine biomechanical offloading, regenerative therapies, and lifestyle changes.Correct Muscle Imbalances: Strengthening the glute, hamstring, and calf muscles offloads stress from the kneecap and prevents the joint from compressing.Low-Impact Movement: Cartilage lacks a direct blood supply; it relies on synovial fluid for nourishment. Activities like cycling, swimming, or elliptical use circulate this fluid to promote healing without heavy joint impact.Supportive Devices:",
+      "sources": [
+        {
+          "url": "https://www.chrisbaileyorthopaedics.com/blog/have-scientists-found-way-to-regrow-knee-cartilage/",
+          "title": "Have scientists just found a way to regrow knee cartilage?",
+          "description": "Osteoarthritis, as you probably know, is what happens when the smooth surface of a joint gets damaged, either by injury or long-te..."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=CIDOKPTlZ4I&t=112",
+          "title": "This is How Knee Cartilage Can Heal Without Surgery",
+          "description": "Knee cartilage can heal through the development of scar tissue. This scar tissue can provide cushioning and improve knee motion, r..."
+        },
+        {
+          "url": "https://orthobiologicsassociates.com/knee-cartilage-repair-without-surgery/",
+          "title": "Knee Cartilage Repair Without Surgery - Orthobiologics Associates",
+          "description": "While cartilage has limited ability to regenerate on its own, certain non-surgical treatments like PRP and stem cell therapy can h..."
+        }
+      ]
+    },
+    "customData": {
+      "pageTitle": "knee cartilage repair without surgery - Google Search"
+    }
+  },
+  {
+    "#debug": {
+      "requestId": "FAoOBzS9IXrCHf4",
+      "url": "http://www.google.co.in/search?q=phyto-molecular+arthritis+therapy&hl=en",
+      "loadedUrl": "http://www.google.co.in/search?q=phyto-molecular+arthritis+therapy&hl=en",
+      "method": "GET",
+      "retryCount": 0,
+      "errorMessages": [],
+      "statusCode": 200
+    },
+    "#error": false,
+    "searchQuery": {
+      "term": "phyto-molecular arthritis therapy",
+      "url": "http://www.google.co.in/search?q=phyto-molecular+arthritis+therapy&hl=en",
+      "device": "DESKTOP",
+      "page": 1,
+      "type": "SEARCH",
+      "domain": "google.co.in",
+      "countryCode": "IN",
+      "languageCode": "en",
+      "locationUule": null,
+      "resultsPerPage": 10
+    },
+    "url": "http://www.google.co.in/search?q=phyto-molecular+arthritis+therapy&hl=en",
+    "hasNextPage": true,
+    "serpProviderCode": "N",
+    "resultsTotal": null,
+    "relatedQueries": [],
+    "paidResults": [],
+    "paidProducts": [],
+    "organicResults": [
+      {
+        "title": "Therapeutic potential of phytocompounds in rheumatoid ...",
+        "websiteTitle": "National Institutes of Health (.gov)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40174276/",
+        "displayedUrl": "https://pubmed.ncbi.nlm.nih.gov › ...",
+        "description": "Phytocompounds have potential as a treatment for RA by altering signaling pathways, reducing oxidative stress, and protecting cartilage and bone.Read more",
+        "emphasizedKeywords": [
+          "Phytocompounds have potential as a treatment for RA"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 1
+      },
+      {
+        "title": "Chondroprotection and Molecular Mechanism of Action ...",
+        "websiteTitle": "MDPI",
+        "url": "https://www.mdpi.com/1420-3049/26/8/2391",
+        "displayedUrl": "https://www.mdpi.com › ...",
+        "description": "by S Sukhikh · 2021 · Cited by 43 — They have anti-inflammatory and antimetabolic effects on the OA symptoms and a great potential for protection against oxidative stress [13]. This review ...Read more",
+        "emphasizedKeywords": [
+          "They have anti-inflammatory and antimetabolic effects on the OA symptoms"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "personalInfo": {
+          "rawText": "by S Sukhikh · 2021 · Cited by 43 — They have anti-inflammatory and antimetabolic effects on the OA symptoms and a great potential for protection against oxidative stress [13]. This review ...Read more"
+        },
+        "type": "organic",
+        "position": 2
+      },
+      {
+        "title": "Phytochemicals as a Promising Approach to Rheumatoid ...",
+        "websiteTitle": "ScienceOpen",
+        "url": "https://www.scienceopen.com/hosted-document?doi=10.15212/bioi-2025-0142",
+        "displayedUrl": "https://www.scienceopen.com › hosted-document › bioi...",
+        "description": "by VC Bala · 2026 · Cited by 3 — In recent years, phytochemicals and medicinal plants have increasingly been used to treat autoimmune diseases, such as rheumatoid arthritis (RA) ...Read more",
+        "emphasizedKeywords": [
+          "phytochemicals",
+          "arthritis"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "personalInfo": {
+          "rawText": "by VC Bala · 2026 · Cited by 3 — In recent years, phytochemicals and medicinal plants have increasingly been used to treat autoimmune diseases, such as rheumatoid arthritis (RA) ...Read more"
+        },
+        "type": "organic",
+        "position": 3
+      },
+      {
+        "title": "Unlocking the potential of phytochemicals in rheumatoid ...",
+        "websiteTitle": "News-Medical",
+        "url": "https://www.news-medical.net/news/20260216/Unlocking-the-potential-of-phytochemicals-in-rheumatoid-arthritis-treatment.aspx",
+        "displayedUrl": "https://www.news-medical.net › news › Unlocking-the-...",
+        "description": "In recent years, phytochemicals and medicinal plants have increasingly been used to treat autoimmune diseases, such as rheumatoid arthritis (RA) ...Read more",
+        "date": "2026-02-16T12:00:00.000Z",
+        "emphasizedKeywords": [
+          "phytochemicals",
+          "arthritis"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 4
+      },
+      {
+        "title": "Phytochemicals as a Promising Approach to Rheumatoid ...",
+        "websiteTitle": "Bio Integration",
+        "url": "https://bio-integration.org/10-15212-bioi-2025-0142/",
+        "displayedUrl": "https://bio-integration.org › 10-15212-bioi-2025-0142",
+        "description": "In recent years, phytochemicals and medicinal plants have increasingly been used to treat autoimmune diseases, such as rheumatoid arthritis (RA). RA, a systemic ...Read more",
+        "emphasizedKeywords": [
+          "phytochemicals and medicinal plants have increasingly been used to treat autoimmune diseases"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 5
+      },
+      {
+        "title": "Phytochemicals and Arthritis | Your Phyto",
+        "websiteTitle": "YourPhyto",
+        "url": "https://yourphyto.com/phytochemicals-arthritis",
+        "displayedUrl": "https://yourphyto.com › phytochemicals-arthritis",
+        "description": "Their regular intake is linked to a lower risk of cancer, better cancer outcomes, improved joint health and exercise performance.Read more",
+        "date": "2024-02-22T12:00:00.000Z",
+        "emphasizedKeywords": [],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 6
+      },
+      {
+        "title": "phytochemicals in the treatment of arthritis",
+        "websiteTitle": "Innovare Academic Sciences",
+        "url": "https://journals.innovareacademics.in/index.php/ijcpr/article/view/39050/23172",
+        "displayedUrl": "https://journals.innovareacademics.in › article › view",
+        "description": "Phytochemicals are most helpful in the treatment of arthritis, which are very much effective in inflammatory, autoimmune and infectious diseases [13]. In the ...Read more",
+        "emphasizedKeywords": [
+          "Phytochemicals are most helpful in the treatment of arthritis"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 7
+      },
+      {
+        "title": "In Silico Analysis Of Phytoconstituents As Potential Cox 2 ...",
+        "websiteTitle": "Journal of Applied Bioanalysis",
+        "url": "https://journalofappliedbioanalysis.com/in-silico-analysis-of-phytoconstituents-as-potential-cox-2-inhibitors-for-rheumatoid-arthritis-therapy",
+        "displayedUrl": "https://journalofappliedbioanalysis.com › in-silico-analys...",
+        "description": "These newer observations indicate that the plant derived materials and particularly EGCG can be an effective and safer COX-2 inhibitor in the treatment of RA.Read more",
+        "emphasizedKeywords": [
+          "treatment"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 8
+      },
+      {
+        "title": "Potential of Phytomolecules in sync with nanotechnology to ...",
+        "websiteTitle": "University of Lancashire",
+        "url": "https://knowledge.lancashire.ac.uk/id/eprint/42146/1/AAM%20Phytomolecules%20oesteoarthritis.pdf",
+        "displayedUrl": "https://knowledge.lancashire.ac.uk › eprint › AA...",
+        "description": "by A Mourya · 2022 · Cited by 13 — Therefore, in the present review, we have discussed various promising phytomolecules,. SAR as well as their nano-based delivery systems for the treatment of OA ...Read more",
+        "emphasizedKeywords": [
+          "phytomolecules",
+          "treatment"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "personalInfo": {
+          "rawText": "by A Mourya · 2022 · Cited by 13 — Therefore, in the present review, we have discussed various promising phytomolecules,. SAR as well as their nano-based delivery systems for the treatment of OA ...Read more"
+        },
+        "type": "organic",
+        "position": 9
+      },
+      {
+        "title": "Scholarly articles for phyto-molecular arthritis therapy",
+        "url": "https://scholar.google.co.in/scholar?q=phyto-molecular+arthritis+therapy&hl=en&as_sdt=0&as_vis=1&oi=scholart",
+        "displayedUrl": "‎Panday",
+        "description": "",
+        "emphasizedKeywords": [],
+        "siteLinks": [
+          {
+            "title": "Scholarly articles for phyto-molecular arthritis therapy",
+            "url": "https://scholar.google.co.in/scholar?q=phyto-molecular+arthritis+therapy&hl=en&as_sdt=0&as_vis=1&oi=scholart",
+            "description": ""
+          },
+          {
+            "title": "Effect of root-extracts of Ficus benghalensis (Banyan)  …… , phytochemical profiles and antioxidative properties of  …A scoping review of Ayurvedic rasayana adaptogens in …",
+            "url": "https://scholar.google.co.in/scholar_url?url=https://link.springer.com/article/10.1186/s12906-016-1413-5&hl=en&sa=X&ei=eNsqaoiHBsSjieoPqOXP8A0&scisig=ANDmEU5VJSY9CfACEIkHMJJuWnvu&oi=scholarr",
+            "description": ""
+          }
+        ],
+        "productInfo": {},
+        "type": "organic",
+        "position": 10
+      },
+      {
+        "title": "(PDF) Pharmacological and immunomodulatory modes of ...",
+        "websiteTitle": "ResearchGate",
+        "url": "https://www.researchgate.net/publication/379335634_Pharmacological_and_immunomodulatory_modes_of_action_of_medically_important_phytochemicals_against_arthritis_A_molecular_insight",
+        "displayedUrl": "https://www.researchgate.net › ... › Phytochemicals",
+        "description": "Studies have explored the potential benefits of medicinal plants in treating RA. These benefits include up-regulating antioxidant potential, ...Read more",
+        "date": "2024-03-28T12:00:00.000Z",
+        "emphasizedKeywords": [],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 11
+      }
+    ],
+    "suggestedResults": [],
+    "peopleAlsoAsk": [
+      {
+        "answer": null,
+        "question": "What is the new treatment for rheumatoid arthritis in 2026?",
+        "title": null,
+        "url": null,
+        "date": null
+      },
+      {
+        "answer": null,
+        "question": "Can Ayurveda reverse rheumatoid arthritis?",
+        "title": null,
+        "url": null,
+        "date": null
+      },
+      {
+        "answer": "In Japan, Japanese herbal (Kampo) medicine is frequently practiced to treat RA clinically, and its efficacy and safety have been reported [8], [9], [10]. Additionally, immunomodulatory effects have been demonstrated using mouse arthritis models, such as collagen induced arthritis [11], [12].",
+        "question": "How did the Japanese treat rheumatoid arthritis?",
+        "title": "Persistent undifferentiated arthritis successfully treated with the ...",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1876382012011134#:~:text=In%20Japan%2C%20Japanese%20herbal%20(Kampo,11%5D%2C%20%5B12%5D.",
+        "date": null
+      },
+      {
+        "answer": null,
+        "question": "What is the most powerful herb for arthritis?",
+        "title": null,
+        "url": null,
+        "date": null
+      }
+    ],
+    "aiOverview": {
+      "type": "live",
+      "content": "Phyto-molecular arthritis therapy refers to the use of plant-derived compounds (phytochemicals) to target the specific cellular and molecular pathways that drive joint inflammation and cartilage degradation. It acts as a promising complementary approach to conventional treatments.Rather than simply masking pain, active plant compounds target the root causes of arthritis:Rather than simply masking pain, active plant compounds target the root causes of arthritis:Cytokine Blockade: They inhibit pro-inflammatory signals like TNF-α, IL-1β, and IL-6.Pathway Modulation: They suppress inflammatory pathways like NF-κB, MAPK, and JAK/STAT.Chondroprotection: They block enzymes (matrix metalloproteinases or MMPs) that destroy joint cartilage.Antioxidant Action: They neutralize free radicals that accelerate joint deterioration.Key Phytochemicals and SourcesCurcumin: Found in turmeri Found in frankincense (Boswellia); frequently used for reducing cartilage loss and improving mobility.Flavonoids (Quercetin, EGCG, Resveratrol): Abundant in green tea, apples, onions, and berries; these heavily regulate immune cell responses.Withaferin A: Found in Ashwagandha; acts as a powerful inhibitor of joint-destroying enzymes.Current Challenges & AdvancementsWhile preclinical and in vitro studies show profound therapeutic benefits, clinical trials validating long-term safety and standard dosing are still limited. A major hurdle with many phytochemicals is low bioavailability—the body struggles to absorb them. To overcome this, researchers are turning to phyto-nanomedicine, which encapsulates plant molecules in nanoparticles to improve targeted absorption and efficacy at the joint site.While preclinical and in vitro studies show profound therapeutic benefits, clinical trials validating long-term safety and standard dosing are still limited. A major hurdle with many phytochemicals is low bioavailability—the body struggles to absorb them. To overcome this, researchers are turning to phyto-nanomedicine, which encapsulates plant molecules in nanoparticles to improve targeted absorption and efficacy at the joint site.For detailed, research-backed breakdowns of how specific herbs affect molecular pathways, explore the comprehensive Arthritis Foundation Supplement and Herb Guide.For detailed, research-backed breakdowns of how specific herbs affect molecular pathways, explore the comprehensive Arthritis Foundation Supplement and Herb Guide.If you are exploring these options for a specific condition, let me know:If you are exploring these options for a specific condition, let me know:Is this for Osteoarthritis or Rheumatoid Arthritis?Are you currently taking conventional medications (like NSAIDs or DMARDs)?I can help you understand potential synergies, drug interactions, or nanomedicine delivery methods.I can help you understand potential synergies, drug interactions, or nanomedicine delivery methods.",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40174276/",
+          "title": "Therapeutic potential of phytocompounds in rheumatoid arthritis",
+          "description": "15 May 2025 — This review explores the therapeutic potential of phytocompounds in treating RA by targeting key inflammation and immunological re..."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40993911/",
+          "title": "Therapeutic Targeting of Apoptosis-Driven Inflammation in ... - PubMed",
+          "description": "15 Sept 2025 — Using an integrated computational approach, 12 bioactive compounds were evaluated for their interactions with key apoptosis-associ..."
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0344033825001372",
+          "title": "Therapeutic potential of phytocompounds in rheumatoid arthritis",
+          "description": "Natural JAK/STAT inhibitors could be an affordable, safe, and economical treatment option [29]. Dietary polyphenols have anti-infl..."
+        }
+      ]
+    },
+    "customData": {
+      "pageTitle": "phyto-molecular arthritis therapy - Google Search"
+    }
+  },
+  {
+    "#debug": {
+      "requestId": "HjcAO3Ax1234SaM",
+      "url": "http://www.google.co.in/search?q=non-surgical+knee+osteoarthritis+treatment&hl=en",
+      "loadedUrl": "http://www.google.co.in/search?q=non-surgical+knee+osteoarthritis+treatment&hl=en",
+      "method": "GET",
+      "retryCount": 0,
+      "errorMessages": [],
+      "statusCode": 200
+    },
+    "#error": false,
+    "searchQuery": {
+      "term": "non-surgical knee osteoarthritis treatment",
+      "url": "http://www.google.co.in/search?q=non-surgical+knee+osteoarthritis+treatment&hl=en",
+      "device": "DESKTOP",
+      "page": 1,
+      "type": "SEARCH",
+      "domain": "google.co.in",
+      "countryCode": "IN",
+      "languageCode": "en",
+      "locationUule": null,
+      "resultsPerPage": 10
+    },
+    "url": "http://www.google.co.in/search?q=non-surgical+knee+osteoarthritis+treatment&hl=en",
+    "hasNextPage": true,
+    "serpProviderCode": "N",
+    "resultsTotal": null,
+    "relatedQueries": [
+      {
+        "title": "New treatments for osteoarthritis of the knee",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=New+treatments+for+osteoarthritis+of+the+knee&sa=X&ved=2ahUKEwiE47Gdx_-UAxW3PhAIHRBWCy4Q1QJ6BAgpEAE"
+      },
+      {
+        "title": "How I cured my knee osteoarthritis",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=How+I+cured+my+knee+osteoarthritis&sa=X&ved=2ahUKEwiE47Gdx_-UAxW3PhAIHRBWCy4Q1QJ6BAhCEAE"
+      },
+      {
+        "title": "Knee osteoarthritis treatment injection",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Knee+osteoarthritis+treatment+injection&sa=X&ved=2ahUKEwiE47Gdx_-UAxW3PhAIHRBWCy4Q1QJ6BAg7EAE"
+      },
+      {
+        "title": "Stage 4 arthritis knee treatment without surgery",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Stage+4+arthritis+knee+treatment+without+surgery&sa=X&ved=2ahUKEwiE47Gdx_-UAxW3PhAIHRBWCy4Q1QJ6BAg1EAE"
+      },
+      {
+        "title": "Osteoarthritis knee treatment Medicine",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Osteoarthritis+knee+treatment+Medicine&sa=X&ved=2ahUKEwiE47Gdx_-UAxW3PhAIHRBWCy4Q1QJ6BAg0EAE"
+      },
+      {
+        "title": "Treatment for knee osteoarthritis",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Treatment+for+knee+osteoarthritis&sa=X&ved=2ahUKEwiE47Gdx_-UAxW3PhAIHRBWCy4Q1QJ6BAgyEAE"
+      },
+      {
+        "title": "Non surgical knee cartilage treatment",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Non+surgical+knee+cartilage+treatment&sa=X&ved=2ahUKEwiE47Gdx_-UAxW3PhAIHRBWCy4Q1QJ6BAgsEAE"
+      },
+      {
+        "title": "Osteoarthritis knee treatment exercise",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Osteoarthritis+knee+treatment+exercise&sa=X&ved=2ahUKEwiE47Gdx_-UAxW3PhAIHRBWCy4Q1QJ6BAgrEAE"
+      },
+      {
+        "title": "New treatments for osteoarthritis of the knee",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=New+treatments+for+osteoarthritis+of+the+knee&sa=X&ved=2ahUKEwiE47Gdx_-UAxW3PhAIHRBWCy4Q1QJ6BAgpEAE"
+      },
+      {
+        "title": "How I cured my knee osteoarthritis",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=How+I+cured+my+knee+osteoarthritis&sa=X&ved=2ahUKEwiE47Gdx_-UAxW3PhAIHRBWCy4Q1QJ6BAhCEAE"
+      },
+      {
+        "title": "Knee osteoarthritis treatment injection",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Knee+osteoarthritis+treatment+injection&sa=X&ved=2ahUKEwiE47Gdx_-UAxW3PhAIHRBWCy4Q1QJ6BAg7EAE"
+      },
+      {
+        "title": "Stage 4 arthritis knee treatment without surgery",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Stage+4+arthritis+knee+treatment+without+surgery&sa=X&ved=2ahUKEwiE47Gdx_-UAxW3PhAIHRBWCy4Q1QJ6BAg1EAE"
+      },
+      {
+        "title": "Osteoarthritis knee treatment Medicine",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Osteoarthritis+knee+treatment+Medicine&sa=X&ved=2ahUKEwiE47Gdx_-UAxW3PhAIHRBWCy4Q1QJ6BAg0EAE"
+      },
+      {
+        "title": "Treatment for knee osteoarthritis",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Treatment+for+knee+osteoarthritis&sa=X&ved=2ahUKEwiE47Gdx_-UAxW3PhAIHRBWCy4Q1QJ6BAgyEAE"
+      },
+      {
+        "title": "Non surgical knee cartilage treatment",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Non+surgical+knee+cartilage+treatment&sa=X&ved=2ahUKEwiE47Gdx_-UAxW3PhAIHRBWCy4Q1QJ6BAgsEAE"
+      },
+      {
+        "title": "Osteoarthritis knee treatment exercise",
+        "url": "https://www.google.co.in/search?sca_esv=7a94fc558b0520c3&gl=IN&hl=en&q=Osteoarthritis+knee+treatment+exercise&sa=X&ved=2ahUKEwiE47Gdx_-UAxW3PhAIHRBWCy4Q1QJ6BAgrEAE"
+      }
+    ],
+    "paidResults": [],
+    "paidProducts": [],
+    "organicResults": [
+      {
+        "title": "Non-surgical Treatments for Knee Osteoarthritis at Sutter Health",
+        "websiteTitle": "Sutter Health",
+        "url": "https://www.sutterhealth.org/health/non-surgical-treatment-knee-osteoarthritis",
+        "displayedUrl": "https://www.sutterhealth.org › Health and Wellness",
+        "description": "",
+        "emphasizedKeywords": [],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 1
+      },
+      {
+        "title": "Non-operative treatment options for knee osteoarthritis",
+        "websiteTitle": "National Institutes of Health (.gov)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31728369/",
+        "displayedUrl": "https://pubmed.ncbi.nlm.nih.gov › ...",
+        "description": "by M DeRogatis · 2019 · Cited by 132 — NSAIDs, weight loss, intraarticular injections, and physical therapy have all been shown to be effective non-surgical treatment options for knee OA.",
+        "emphasizedKeywords": [
+          "NSAIDs, weight loss, intraarticular injections, and physical therapy"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "personalInfo": {
+          "rawText": "by M DeRogatis · 2019 · Cited by 132 — NSAIDs, weight loss, intraarticular injections, and physical therapy have all been shown to be effective non-surgical treatment options for knee OA."
+        },
+        "type": "organic",
+        "position": 2
+      },
+      {
+        "title": "Current Non-surgical Management of Knee Osteoarthritis - PMC",
+        "websiteTitle": "National Institutes of Health (.gov)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10370281/",
+        "displayedUrl": "https://pmc.ncbi.nlm.nih.gov › articles › PMC10370281",
+        "description": "by JA Mintarjo · 2023 · Cited by 60 — Non-regeneration treatments include physiotherapy (exercise, biomechanical intervention, electrotherapy, diathermy), pharmacology, intra-articular injections.Read more",
+        "emphasizedKeywords": [
+          "Non",
+          "treatments",
+          "physiotherapy (exercise, biomechanical intervention, electrotherapy, diathermy)"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "personalInfo": {
+          "rawText": "by JA Mintarjo · 2023 · Cited by 60 — Non-regeneration treatments include physiotherapy (exercise, biomechanical intervention, electrotherapy, diathermy), pharmacology, intra-articular injections.Read more"
+        },
+        "type": "organic",
+        "position": 3
+      },
+      {
+        "title": "Knee Replacement Alternatives to Consider",
+        "websiteTitle": "Johns Hopkins Medicine",
+        "url": "https://www.hopkinsmedicine.org/health/treatment-tests-and-therapies/knee-replacement-alternatives-to-consider",
+        "displayedUrl": "https://www.hopkinsmedicine.org › health › knee-replac...",
+        "description": "Experts recommend a regular low-impact exercise, such as riding a bike or walking on a treadmill. A course of physical therapy can really help. A physical ...Read more",
+        "emphasizedKeywords": [
+          "regular low-impact exercise"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 4
+      },
+      {
+        "title": "KNEE OSTEOARTHRITIS: NON-SURGICAL PAIN RELIEF",
+        "websiteTitle": "Max Healthcare",
+        "url": "https://www.maxhealthcare.in/blogs/knee-osteoarthritis-non-surgical-pain-relief",
+        "displayedUrl": "https://www.maxhealthcare.in › Blogs",
+        "description": "What can be done for chronic knee pain? Initial management involves lifestyle modification, weight management, physiotherapy and simple pain killers. Cooled ...Read more",
+        "emphasizedKeywords": [
+          "lifestyle modification, weight management, physiotherapy and simple pain killers"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 5
+      },
+      {
+        "title": "Knee arthritis: 5 alternatives to knee replacement surgery",
+        "websiteTitle": "Mayo Clinic Health System",
+        "url": "https://www.mayoclinichealthsystem.org/hometown-health/speaking-of-health/troubled-by-knee-arthritis-but-not-ready-for-knee-replacement",
+        "displayedUrl": "https://www.mayoclinichealthsystem.org › troubled-by-...",
+        "description": "Here are five minimally invasive options you and your orthopedic surgeon can try before committing to knee replacement surgery.Read more",
+        "date": "2025-04-09T12:00:00.000Z",
+        "emphasizedKeywords": [
+          "five minimally invasive options"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 6
+      },
+      {
+        "title": "Non-Surgical Options For Knee Osteoarthritis",
+        "websiteTitle": "Dr Vishal Pai",
+        "url": "https://vishalpai.com.au/news/knee-oa-nonop/",
+        "displayedUrl": "https://vishalpai.com.au › Patient Resources",
+        "description": "by V Pai — Non-surgical treatment options for knee osteoarthritis · 1. Weight loss · 2. Medications · 3. Exercise and physiotherapy · 4. Lifestyle ...Read more",
+        "emphasizedKeywords": [
+          "1. Weight loss"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 7
+      },
+      {
+        "title": "10 Non-Surgical Treatments for Knee Arthritis",
+        "websiteTitle": "Star Health Insurance",
+        "url": "https://www.starhealth.in/answers/are-non-surgical-treatments-for-knee-arthritis-available/",
+        "displayedUrl": "https://www.starhealth.in › answers › are-non-surgical-tre...",
+        "description": "10 Non-Surgical Treatments for Knee Arthritis includes anti-inflammatory medications, injections, bracing & supporting devices, kinesiology tape, ...",
+        "emphasizedKeywords": [
+          "anti-inflammatory medications, injections, bracing & supporting devices, kinesiology tape"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 8
+      },
+      {
+        "title": "Knee Osteoarthritis Treatment Without Surgery in India",
+        "websiteTitle": "Alleviate pain clinic",
+        "url": "https://alleviatepainclinic.com/blog/knee-osteoarthritis-treatment-without-surgery-india/",
+        "displayedUrl": "https://alleviatepainclinic.com › Blog",
+        "description": "Why Choose Non-Surgical Treatments First? · PRP, Prolotherapy, and Stem Cells target the root cause biologically · They reduce inflammation, strengthen tissues, ...Read more",
+        "emphasizedKeywords": [
+          "PRP, Prolotherapy, and Stem Cells target the root cause biologically"
+        ],
+        "siteLinks": [],
+        "productInfo": {},
+        "type": "organic",
+        "position": 9
+      },
+      {
+        "title": "Scholarly articles for non-surgical knee osteoarthritis treatment",
+        "url": "https://scholar.google.co.in/scholar?q=non-surgical+knee+osteoarthritis+treatment&hl=en&as_sdt=0&as_vis=1&oi=scholart",
+        "displayedUrl": "‎Kan",
+        "description": "",
+        "emphasizedKeywords": [],
+        "siteLinks": [
+          {
+            "title": "Scholarly articles for non-surgical knee osteoarthritis treatment",
+            "url": "https://scholar.google.co.in/scholar?q=non-surgical+knee+osteoarthritis+treatment&hl=en&as_sdt=0&as_vis=1&oi=scholart",
+            "description": ""
+          },
+          {
+            "title": "Non-surgical treatment of knee osteoarthritisNon-surgical management of early knee osteoarthritisNon-surgical management of knee osteoarthritis:  …",
+            "url": "https://scholar.google.co.in/scholar_url?url=https://hub.hku.hk/bitstream/10722/277497/1/Content.pdf%3Faccept%3D1&hl=en&sa=X&ei=fdsqas_5O4yXieoP_ZX04Q4&scisig=ANDmEU4cL51eKXukMLF2KQBGxG6c&oi=scholarr",
+            "description": ""
+          }
+        ],
+        "productInfo": {},
+        "type": "organic",
+        "position": 10
+      }
+    ],
+    "suggestedResults": [],
+    "peopleAlsoAsk": [
+      {
+        "answer": null,
+        "question": "What is the best non-surgical treatment for osteoarthritis of the knee?",
+        "title": null,
+        "url": null,
+        "date": null
+      },
+      {
+        "answer": null,
+        "question": "What to avoid with knee osteoarthritis?",
+        "title": null,
+        "url": null,
+        "date": null
+      },
+      {
+        "answer": null,
+        "question": "How to slow down osteoarthritis?",
+        "title": null,
+        "url": null,
+        "date": null
+      },
+      {
+        "answer": null,
+        "question": "What is end stage arthritis?",
+        "title": null,
+        "url": null,
+        "date": null
+      }
+    ],
+    "customData": {
+      "pageTitle": "non-surgical knee osteoarthritis treatment - Google Search"
+    }
+  }
+]

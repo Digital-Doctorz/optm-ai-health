@@ -5,6 +5,7 @@ import SEOOptimizer from '../components/SEOOptimizer';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import LocalBusinessSchema from '../components/LocalBusinessSchema';
 import HighTrafficKeywords from '../components/HighTrafficKeywords';
+import BiologicalProblemSection from '../components/home/BiologicalProblemSection';
 
 import AppointmentModal from '../components/AppointmentModal';
 import { motion } from 'framer-motion';
@@ -119,26 +120,28 @@ export default function Home() {
             <HeroSection />
           </ErrorBoundary>
 
+
+
           <section className="bg-primary py-12 relative overflow-hidden">
             <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10 mix-blend-overlay"></div>
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
               <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-                <motion.div initial={{opacity:0, y:20}} whileInView={{opacity:1, y:0}} viewport={{once:true}} transition={{delay: 0.1}}>
+                <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }}>
                   <div className="text-4xl md:text-5xl font-bold text-white mb-2">100,000+</div>
                   <div className="text-primary-foreground/80 font-medium tracking-wide text-sm uppercase">Patients Treated</div>
                   <div className="text-primary-foreground/60 text-xs mt-1">Since 2011</div>
                 </motion.div>
-                <motion.div initial={{opacity:0, y:20}} whileInView={{opacity:1, y:0}} viewport={{once:true}} transition={{delay: 0.2}}>
+                <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }}>
                   <div className="text-4xl md:text-5xl font-bold text-white mb-2">89%</div>
                   <div className="text-primary-foreground/80 font-medium tracking-wide text-sm uppercase">Surgery Avoidance</div>
                   <div className="text-primary-foreground/60 text-xs mt-1">n=1,000+ cohort (2019-2024)</div>
                 </motion.div>
-                <motion.div initial={{opacity:0, y:20}} whileInView={{opacity:1, y:0}} viewport={{once:true}} transition={{delay: 0.3}}>
+                <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.3 }}>
                   <div className="text-4xl md:text-5xl font-bold text-white mb-2">60+</div>
                   <div className="text-primary-foreground/80 font-medium tracking-wide text-sm uppercase">Biomarker Tests</div>
                   <div className="text-primary-foreground/60 text-xs mt-1">AI-analysed blood panel</div>
                 </motion.div>
-                <motion.div initial={{opacity:0, y:20}} whileInView={{opacity:1, y:0}} viewport={{once:true}} transition={{delay: 0.4}}>
+                <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.4 }}>
                   <div className="text-4xl md:text-5xl font-bold text-white mb-2">35+</div>
                   <div className="text-primary-foreground/80 font-medium tracking-wide text-sm uppercase">Years of Research</div>
                   <div className="text-primary-foreground/60 text-xs mt-1">Dr. Apurba Ganguly</div>
@@ -152,18 +155,18 @@ export default function Home() {
             <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-96 h-96 rounded-full bg-secondary/5 blur-3xl"></div>
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
               <div className="text-center max-w-3xl mx-auto mb-16">
-                <motion.h2 initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} className="text-sm font-bold tracking-widest text-primary uppercase mb-3">The OPTM Advantage</motion.h2>
-                <motion.h3 initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:0.1}} className="text-4xl md:text-5xl font-extrabold text-foreground mb-6 leading-tight">Precision Diagnosis. <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Natural Healing.</span></motion.h3>
-                <motion.p initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:0.2}} className="text-lg text-muted-foreground leading-relaxed">India's most advanced non-surgical, drug-free pain treatment utilizing AI-driven biomarker diagnostics and pharmaceutical-grade phyto-molecular therapy.</motion.p>
+                <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-sm font-bold tracking-widest text-primary uppercase mb-3">The OPTM Advantage</motion.h2>
+                <motion.h3 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }} className="text-4xl md:text-5xl font-extrabold text-foreground mb-6 leading-tight">Precision Diagnosis. <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Natural Healing.</span></motion.h3>
+                <motion.p initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }} className="text-lg text-muted-foreground leading-relaxed">India's most advanced non-surgical, drug-free pain treatment utilizing AI-driven biomarker diagnostics and pharmaceutical-grade phyto-molecular therapy.</motion.p>
               </div>
-              
+
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                 {[
                   { icon: Brain, title: "AI-Powered Diagnostics", desc: "40+ biomarker panels analyzed by our proprietary AI to identify the molecular root cause of your pain with unprecedented precision." },
                   { icon: Shield, title: "Phyto-Molecular Therapy", desc: "Pharmaceutical-grade plant compounds that target specific inflammatory and degenerative pathways at the cellular level." },
                   { icon: Heart, title: "No Surgery, No Drugs", desc: "Evidence-based non-surgical alternative for 30+ chronic pain conditions. Enjoy a 96% patient satisfaction rate across our clinics." }
                 ].map((item, i) => (
-                  <motion.div key={i} initial={{opacity:0, y:30}} whileInView={{opacity:1, y:0}} viewport={{once:true}} transition={{delay: 0.1 * i}} 
+                  <motion.div key={i} initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 * i }}
                     className="bg-card rounded-[24px] p-8 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_10px_30px_rgba(16,185,129,0.08)] transition-shadow duration-300 border border-border/50 group">
                     <div className="w-16 h-16 bg-primary/10 rounded-[16px] flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                       <item.icon className="w-8 h-8 text-primary" />
@@ -181,6 +184,10 @@ export default function Home() {
 
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><ProblemSection /></ErrorBoundary></React.Suspense></div>
 
+          <ErrorBoundary>
+            <BiologicalProblemSection />
+          </ErrorBoundary>
+          
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><ProcessSection /></ErrorBoundary></React.Suspense></div>
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><ScientificRevolutionSection /></ErrorBoundary></React.Suspense></div>
 
@@ -188,12 +195,12 @@ export default function Home() {
             <div className="absolute inset-0 bg-primary"></div>
             <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary/90 to-secondary opacity-90"></div>
             <div className="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10 mix-blend-overlay"></div>
-            
+
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-              <motion.h2 initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} className="text-4xl md:text-5xl font-extrabold text-white mb-6">Start Your Recovery Journey</motion.h2>
-              <motion.p initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:0.1}} className="text-primary-foreground text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed">Book a ₹990 biomarker assessment at any of our highly-equipped clinics and discover the true molecular root cause of your pain.</motion.p>
-              
-              <motion.div initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:0.2}} className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+              <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-4xl md:text-5xl font-extrabold text-white mb-6">Start Your Recovery Journey</motion.h2>
+              <motion.p initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }} className="text-primary-foreground text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed">Book a ₹990 biomarker assessment at any of our highly-equipped clinics and discover the true molecular root cause of your pain.</motion.p>
+
+              <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }} className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <button onClick={() => setIsBookingModalOpen(true)} className="w-full sm:w-auto bg-white text-primary px-10 py-4 rounded-[16px] font-bold text-lg hover:bg-gray-50 transition-all shadow-[0_10px_30px_rgba(0,0,0,0.15)] hover:-translate-y-1">
                   Book ₹990 Assessment
                 </button>
