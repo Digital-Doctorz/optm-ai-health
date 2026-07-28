@@ -170,7 +170,7 @@ const BioMuscleIndexPage = () => {
     {
       icon: '🩸',
       title: 'Clinically Accessible',
-      description: 'Built entirely on routine fasting blood tests available in any ISO-certified laboratory — no epigenetic sequencing, no specialized imaging, no proprietary platforms required.'
+      description: 'Built entirely on routine fasting blood tests available in any standard clinical laboratory — no epigenetic sequencing, no specialized imaging, no proprietary platforms required.'
     },
     {
       icon: '🌐',

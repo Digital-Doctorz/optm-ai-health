@@ -66,7 +66,7 @@ export const BlogHero = ({ title, cities, subtitle }) => {
             </a>
             <div className="flex items-center gap-4 px-10 py-5 bg-white/5 backdrop-blur-md rounded-2xl border border-white/10">
                <Activity className="w-8 h-8 text-[#00C853]" />
-               <span className="text-xs font-black uppercase tracking-[0.2em]">ISO Certified</span>
+               <span className="text-xs font-black uppercase tracking-[0.2em]">Medically Verified</span>
             </div>
           </div>
         </motion.div>
@@ -91,9 +91,8 @@ export const BlogHero = ({ title, cities, subtitle }) => {
               GET EXPERT ANALYSIS
             </Button>
           </form>
-          <div className="mt-10 pt-10 border-t border-slate-100 flex items-center justify-center gap-10 grayscale opacity-50">
-             <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/ISO_9001-2015_Logo.svg/1200px-ISO_9001-2015_Logo.svg.png" className="h-12 object-contain" alt="ISO 9001:2015 Quality Certification" />
-             <img src="https://www.who.int/images/default-source/logos/who-logo-png.png?sfvrsn=2d0e2e0_12" className="h-8 object-contain" alt="World Health Organization" />
+          <div className="mt-10 pt-10 border-t border-slate-100 flex flex-wrap items-center justify-center gap-8 text-center">
+             <p className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400">AI Biomarker Diagnostics · 100,000+ Patients · Non-Surgical Care</p>
           </div>
         </motion.div>
       </div>

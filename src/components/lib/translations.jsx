@@ -4815,10 +4815,10 @@ export const translations = {
         pa: "100% ਦਰਦ-ਮੁਕਤ ਗਾਰੰਟੀ"
       },
       trust2: {
-        en: "ISO 9001:2015 Certified",
-        hi: "ISO 9001:2015 प्रमाणित",
-        bn: "ISO 9001:2015 প্রত্যয়িত",
-        pa: "ISO 9001:2015 ਪ੍ਰਮਾਣਿਤ"
+        en: "AI Biomarker Diagnostics",
+        hi: "AI बायोमार्कर डायग्नोस्टिक्स",
+        bn: "AI বায়োমার্কার ডায়াগনস্টিক্স",
+        pa: "AI ਬਾਇਓਮਾਰਕਰ ਡਾਇਗਨੌਸਟਿਕਸ"
       },
       trust3: {
         en: "10,000+ Verified Patient Reviews",
