@@ -911,7 +911,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How do I schedule an appointment at OPTM Healthcare?',
-      answer: 'You can book through our website, call +91-95559-55595, or fill out the contact form. We have clinics in Delhi, Kolkata, and Panchkula.',
+      answer: 'You can book through our website, call +91-9555-9555-95, or fill out the contact form. We have clinics in Delhi, Kolkata, and Panchkula.',
     },
   ],
   '/patient-stories': [

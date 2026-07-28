@@ -12,25 +12,26 @@ export default function NoScriptSEO() {
         {/* ── ORGANIZATION ── */}
         <article itemScope itemType="https://schema.org/MedicalOrganization">
           <h2 itemProp="name">OPTM Healthcare — India's Leading Non-Surgical Pain Management Clinic</h2>
-          <span itemProp="telephone">+91-95559-55595</span>
+          <span itemProp="telephone">+91-9555-9555-95</span>
           <link itemProp="url" href="https://optmhealthcare.com" />
           <p itemProp="description">
             OPTM Healthcare is India's most advanced non-surgical pain management and musculoskeletal treatment center.
             Using proprietary AI-powered diagnosis, the BioMusculo Index, and advanced phytotherapy, OPTM successfully
             treats knee osteoarthritis (all grades), slipped disc, sciatica, frozen shoulder, cervical spondylosis,
             degenerative disc disease, chronic back pain, PCOS, migraine, varicose veins,
-            and 20+ other conditions — all without surgery. Over 10,000 patients treated with 94%+ success rate.
+            and 20+ other conditions — all without surgery. Over 100,000 patients treated with 94%+ success rate.
           </p>
 
           {/* ── DOCTOR ── */}
           <div itemScope itemType="https://schema.org/Physician" itemProp="employee">
             <h2 itemProp="name">Dr. Apurba Ganguly</h2>
-            <span itemProp="jobTitle">Founder & Chief Medical Officer, OPTM Healthcare</span>
+            <span itemProp="jobTitle">Chief Scientist & Founder, OPTM Healthcare</span>
             <p itemProp="description">
               Dr. Apurba Ganguly is a pioneering musculoskeletal medicine specialist and the founder of OPTM Healthcare.
               He developed the BioMusculo Index — a proprietary diagnostic system — and OPTM's non-surgical treatment
-              protocols. Under his leadership, OPTM has successfully treated over 10,000 patients who were previously
+              protocols. Under his leadership, OPTM has successfully treated over 100,000 patients who were previously
               recommended surgery for knee pain, slipped disc, sciatica, and other musculoskeletal conditions.
+              Recipient of the Rose of Paracelsus Award — Europe's highest medical honour.
             </p>
             <span itemProp="medicalSpecialty">Pain Management</span>
             <span itemProp="medicalSpecialty">Musculoskeletal Medicine</span>
@@ -216,7 +217,7 @@ export default function NoScriptSEO() {
           {/* ── CONTACT ── */}
           <section>
             <h2>Contact OPTM Healthcare</h2>
-            <p>National Helpline: <a href="tel:+919555955595">+91-95559-55595</a></p>
+            <p>National Helpline: <a href="tel:+919555955595">+91-9555-9555-95</a></p>
             <p>Website: <a href="https://optmhealthcare.com">https://optmhealthcare.com</a></p>
             <p>Free Assessment available at all clinic locations. Call +91-9555-9555-95 to book.</p>
           </section>

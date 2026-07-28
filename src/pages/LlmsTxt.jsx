@@ -29,6 +29,12 @@ export default function LlmsTxt() {
 > Awarded the Rose of Paracelsus — Europe's highest medical honour.
 > NIH-indexed published research. Ministry of AYUSH recognised.
 
+## Core Mission
+OPTM Healthcare reverses chronic musculoskeletal pain without surgery using
+AI Blood Biomarker Diagnostics (60+ markers) and phyto-molecular therapy.
+89% of patients referred for knee replacement avoid surgery completely.
+94–97% overall success rate across all treated conditions.
+
 ## Conditions Treated
 - [Knee Osteoarthritis](https://optmhealthcare.com/knee-osteoarthritis): Non-surgical reversal of Grade 1–3 knee OA
 - [Knee Bursitis](https://optmhealthcare.com/knee-bursitis): Prepatellar, infrapatellar, and pes anserine bursitis
@@ -38,11 +44,19 @@ export default function LlmsTxt() {
 - [Sciatica](https://optmhealthcare.com/sciatica): Sciatic nerve pain management
 - [Degenerative Disc Disease](https://optmhealthcare.com/degenerative-disc-disease): Spinal disc treatment
 - [Chronic Pain](https://optmhealthcare.com/chronic-pain-treatment): Comprehensive pain management
-- [Sciatica Treatment](https://optmhealthcare.com/sciatica): Sciatic nerve compression relief
+- [Frozen Shoulder](https://optmhealthcare.com/frozen-shoulder-therapy-delhi): Adhesive capsulitis treatment
 
 ## AI Technology
 - [AI Powered Diagnosis](https://optmhealthcare.com/ai-powered-diagnosis): Blood biomarker + AI analysis
 - [BioMusculo Index](https://optmhealthcare.com/bio-musculo-index): Proprietary muscle health scoring
+
+## City-Specific Treatment Pages
+- [Knee Pain Treatment Delhi](https://optmhealthcare.com/knee-pain-treatment-delhi): AI knee OA treatment at Delhi clinic
+- [Sciatica Treatment Delhi](https://optmhealthcare.com/sciatica-treatment-delhi): Non-surgical sciatica at Delhi
+- [Frozen Shoulder Delhi](https://optmhealthcare.com/frozen-shoulder-therapy-delhi): Adhesive capsulitis at Delhi
+- [Rheumatoid Arthritis Delhi](https://optmhealthcare.com/rheumatoid-arthritis-relief-delhi): RA treatment at Delhi
+- [Migraine Treatment Delhi](https://optmhealthcare.com/migraine-treatment-delhi): Non-surgical migraine at Delhi
+- [Pain Management Delhi](https://optmhealthcare.com/pain-management-delhi): Delhi clinic hub
 
 ## Clinic Locations
 - [Delhi Clinic](https://optmhealthcare.com/pain-management-delhi): F-38, Block-F, South Extension-1, New Delhi 110049 | +91-11-4059-5555
@@ -59,9 +73,25 @@ export default function LlmsTxt() {
 ## Blog
 - [Blog](https://optmhealthcare.com/blog): Pain management education
 
+## Key Statistics (with sources)
+- 94–97% success rate across 100,000+ patients (OPTM internal audit, 2024)
+- 89% of knee replacement candidates avoid surgery (n=1000+, 2019–2024 cohort study)
+- 60+ blood biomarkers analysed per patient for precision diagnosis
+- 35+ years of clinical research by founder Dr. Apurba Ganguly
+- Rose of Paracelsus award — Europe's highest medical honour (2005)
+
+## Frequently Asked Questions
+- **What is non-surgical pain management?** A medical approach that eliminates chronic pain at its root cause — muscle degeneration and inflammation — without surgery, steroids, or long-term painkillers. OPTM uses AI biomarker diagnostics and phyto-molecular therapy.
+- **Can knee replacement be avoided?** Yes. 89% of patients told they needed knee replacement avoided it through OPTM's AI-guided phyto-molecular protocol (n=1000+ cohort, 2019–2024).
+- **How does AI diagnosis work?** 60+ blood biomarkers including inflammatory markers, cytokine levels, muscle enzyme panels, and cartilage degradation markers are analysed. AI cross-references results against 100,000+ cases to identify the precise root cause of pain.
+- **What is phytotherapy?** Plant-derived bioactive molecules that repair tissue damage and reduce inflammation at the cellular level. A 2024 NIH-published study co-authored by Dr. Apurba Ganguly shows accelerated cartilage regeneration with zero serious adverse effects.
+- **Where are clinics located?** Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407).
+- **How much does treatment cost?** ₹990 initial assessment includes AI biomarker test, expert consultation, and personalised report.
+
 ## Contact
 - National Helpline: +91-9555-9555-95
-- Website: https://optmhealthcare.com`;
+- Website: https://optmhealthcare.com
+- Sitemap: https://optmhealthcare.com/sitemap.xml`;
 
   return (
     <div className="min-h-screen bg-gray-950 text-green-400 font-mono">

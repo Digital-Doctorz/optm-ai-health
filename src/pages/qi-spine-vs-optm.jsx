@@ -47,6 +47,40 @@ export default function QiSpineVsOptm() {
         faqs={faqs.map(f => ({ q: f.q, a: f.a }))}
       />
 
+      {/* ItemList Schema for AI comparison extraction */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "QI Spine Clinic vs OPTM Healthcare — Pain Treatment Comparison",
+        "description": "Side-by-side comparison of QI Spine Clinic and OPTM Healthcare for non-surgical pain treatment in India.",
+        "numberOfItems": 2,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "MedicalBusiness",
+              "name": "QI Spine Clinic",
+              "description": "Specialist spine and back pain clinic using Digital Spine Analysis (DSA), mechanical rehabilitation, and Frequency Specific Micro-currents. Focuses exclusively on spine and neck conditions.",
+              "medicalSpecialty": "Spine Rehabilitation",
+              "availableService": ["Digital Spine Analysis", "Spinal Rehabilitation", "Frequency Specific Micro-currents", "Physiotherapy"]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "MedicalBusiness",
+              "name": "OPTM Healthcare",
+              "description": "Full musculoskeletal pain management treating spine, knee, shoulder, joints, and sports injuries. Uses AI biomarker diagnostics (60+ markers) and phyto-molecular therapy for biological root-cause treatment.",
+              "foundingDate": "2011",
+              "medicalSpecialty": "Non-Surgical Pain Management",
+              "availableService": ["AI Biomarker Diagnostics", "Phyto-Molecular Therapy", "Movement RX", "BioMusculo Index"]
+            }
+          }
+        ]
+      }) }} />
+
       {/* Hero */}
       <section className="bg-gradient-to-br from-blue-600 to-indigo-800 text-white py-20 sm:py-28">
         <div className="max-w-6xl mx-auto px-4 text-center">

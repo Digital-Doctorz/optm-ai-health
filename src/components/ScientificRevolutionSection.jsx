@@ -9,8 +9,8 @@ export default function ScientificRevolutionSection() {
   const [isBookingModalOpen, setIsBookingModalOpen] = React.useState(false);
 
   return (
-    <section className="py-24 bg-background relative overflow-hidden">
-      {/* SEO Schema for Research & Innovation */}
+    <section className="pt-0 pb-24 bg-background relative overflow-hidden">
+      {/* SEO Schema for Research & Innovation + Banner Image */}
       <script type="application/ld+json">
         {JSON.stringify({
           "@context": "https://schema.org",
@@ -18,7 +18,7 @@ export default function ScientificRevolutionSection() {
           "name": "OPTM Healthcare Research & Innovation",
           "description": "Pioneering AI-driven biomarker diagnostics and phyto-molecular therapy research for chronic pain management in India",
           "founder": {
-            "@type": "Person",
+            "@type": "Physician",
             "name": "Dr. Apurba Ganguly",
             "description": "Leading researcher in biomarker diagnostics and natural pain management solutions",
             "award": ["Rose of Paracelsus by EMA", "Ministry of AYUSH Recognition"],
@@ -37,6 +37,14 @@ export default function ScientificRevolutionSection() {
                 }
               }
             ]
+          },
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://optmhealthcare.com/banner%201.jpeg",
+            "caption": "OPTM Healthcare — non-surgical knee pain treatment with AI biomarker diagnostics and phyto-molecular therapy by Dr. Apurba Ganguly",
+            "width": 1200,
+            "height": 630,
+            "description": "Banner showing OPTM Healthcare's approach to knee pain treatment using AI-powered diagnostics and natural phyto-molecular therapy"
           }
         })}
       </script>
@@ -51,6 +59,28 @@ export default function ScientificRevolutionSection() {
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        {/* Banner Image — responsive, SEO-tagged */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          viewport={{ once: true }}
+          className="pt-8 mb-12"
+        >
+          <picture>
+            <source srcSet="/banner 1.jpeg" type="image/jpeg" />
+            <img
+              src="/banner 1.jpeg"
+              alt="OPTM Healthcare — non-surgical knee pain treatment with AI biomarker diagnostics and phyto-molecular therapy by Dr. Apurba Ganguly"
+              width="1200"
+              height="630"
+              decoding="async"
+              className="w-full max-w-5xl mx-auto rounded-2xl shadow-[0_8px_30px_rgba(0,0,0,0.08)] border border-border/50 object-cover"
+              loading="lazy"
+            />
+          </picture>
+        </motion.div>
+
         {/* Header - SEO Optimized */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}

@@ -232,65 +232,6 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
           "@id": "https://optmhealthcare.com/#organization"
         },
         "availableLanguage": ["Punjabi", "Hindi", "English"]
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "MedicalBusiness",
-        "name": "OPTM Healthcare - Mohali Pain Management Clinic",
-        "@id": "https://optmhealthcare.com/locations/mohali#clinic",
-        "url": "https://optmhealthcare.com/pain-management-mohali",
-        "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
-        "telephone": "+91-9555-9555-95",
-        "email": "mohali@optmhealthcare.com",
-        "priceRange": "₹₹",
-        "medicalSpecialty": ["Pain Management Clinic", "Sports Medicine", "Orthopedic Rehabilitation"],
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "SCF 43, Phase 11, Sector 71, Near Mohali Market",
-          "addressLocality": "Mohali",
-          "addressRegion": "Punjab",
-          "postalCode": "160071",
-          "addressCountry": "IN"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": "30.7046",
-          "longitude": "76.7179"
-        },
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "09:30",
-            "closes": "18:30"
-          }
-        ],
-        "physician": [
-          {
-            "@type": "Physician",
-            "name": "Dr. Apurba Ganguly",
-            "medicalSpecialty": "Pain Management",
-            "availableAt": "https://optmhealthcare.com/pain-management-mohali"
-          }
-        ],
-        "areaServed": [
-          { "@type": "City", "name": "Mohali" },
-          { "@type": "City", "name": "Chandigarh" },
-          { "@type": "City", "name": "Kharar" },
-          { "@type": "City", "name": "Panchkula" }
-        ],
-        "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Mohali+Sector+71",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "2000",
-          "bestRating": "5"
-        },
-        "parentOrganization": {
-          "@type": "MedicalOrganization",
-          "@id": "https://optmhealthcare.com/#organization"
-        },
-        "availableLanguage": ["Punjabi", "Hindi", "English"]
       }
     ];
 

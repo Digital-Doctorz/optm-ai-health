@@ -44,6 +44,40 @@ export default function JivaAyurvedaVsOptm() {
         faqs={faqs.map(f => ({ q: f.q, a: f.a }))}
       />
 
+      {/* ItemList Schema for AI comparison extraction */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Jiva Ayurveda vs OPTM Healthcare — Pain Treatment Comparison",
+        "description": "Side-by-side comparison of Jiva Ayurveda and OPTM Healthcare for non-surgical pain management.",
+        "numberOfItems": 2,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "MedicalBusiness",
+              "name": "Jiva Ayurveda",
+              "description": "Traditional Ayurvedic clinic using whole-herb preparations, pulse diagnosis (Nadi Pariksha), and Panchakarma detox for general wellness and pain management.",
+              "medicalSpecialty": "Ayurveda",
+              "availableService": ["Pulse Diagnosis", "Panchakarma Detox", "Herbal Medicine", "General Wellness"]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "MedicalBusiness",
+              "name": "OPTM Healthcare",
+              "description": "Modern non-surgical pain management using AI biomarker diagnostics (60+ markers, 97% accuracy) and standardised pharmaceutical-grade phyto-molecular compounds with published clinical research.",
+              "foundingDate": "2011",
+              "medicalSpecialty": "Non-Surgical Pain Management",
+              "availableService": ["AI Biomarker Diagnostics", "Phyto-Molecular Therapy", "Movement RX", "BioMusculo Index"]
+            }
+          }
+        ]
+      }) }} />
+
       {/* Hero */}
       <section className="bg-gradient-to-br from-amber-600 to-amber-800 text-white py-20 sm:py-28">
         <div className="max-w-6xl mx-auto px-4 text-center">

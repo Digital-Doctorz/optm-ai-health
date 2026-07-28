@@ -62,6 +62,12 @@ export default function DegenerativeDiscDiseasePage() {
               {t('degenerativeDisc.heroSubtitle')}
             </p>
 
+            <div className="bg-blue-50 border-2 border-blue-200 rounded-xl p-6 max-w-4xl mx-auto mb-8">
+              <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
+                <strong className="text-blue-700">94% of degenerative disc disease patients avoid surgery with OPTM's protocol.</strong> Degenerative disc disease — progressive breakdown of spinal discs causing chronic back pain, stiffness, and nerve compression — is treated at OPTM using AI biomarker diagnostics to identify inflammatory and muscular drivers, then phyto-molecular therapy restores disc health and reduces nerve inflammation without surgery.
+              </p>
+            </div>
+
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
               <motion.button
                 whileHover={{ scale: 1.05 }}

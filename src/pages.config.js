@@ -86,11 +86,14 @@ const chronicBackPainTreatmentDelhi = React.lazy(() => import('./pages/chronic-b
 const chronicBackPainTreatmentKolkata = React.lazy(() => import('./pages/chronic-back-pain-treatment-kolkata'));
 const chronicBackPainTreatmentPanchkula = React.lazy(() => import('./pages/chronic-back-pain-treatment-panchkula'));
 const chronicPainTreatment = React.lazy(() => import('./pages/chronic-pain-treatment'));
+const clinicForAnkleHeelSpurDelhi = React.lazy(() => import('./pages/clinic-for-ankle-heel-spur-delhi'));
 const clinicForAnkleHeelSpurKolkata = React.lazy(() => import('./pages/clinic-for-ankle-heel-spur-kolkata'));
+const clinicForAnkleHeelSpurPanchkula = React.lazy(() => import('./pages/clinic-for-ankle-heel-spur-panchkula'));
 const delhiOsteoarthritisClinic = React.lazy(() => import('./pages/delhi-osteoarthritis-clinic'));
 const directorySubmission = React.lazy(() => import('./pages/directory-submission'));
 const fibrosisMassageDelhi = React.lazy(() => import('./pages/fibrosis-massage-delhi'));
 const fibrosisMassageKolkata = React.lazy(() => import('./pages/fibrosis-massage-kolkata'));
+const fibrosisMassagePanchkula = React.lazy(() => import('./pages/fibrosis-massage-panchkula'));
 const fibrosisMassageSafety = React.lazy(() => import('./pages/fibrosis-massage-safety'));
 const frozenShoulderTherapyDelhi = React.lazy(() => import('./pages/frozen-shoulder-therapy-delhi'));
 const frozenShoulderTherapyKolkata = React.lazy(() => import('./pages/frozen-shoulder-therapy-kolkata'));
@@ -103,6 +106,7 @@ const kolkataOsteoarthritisClinic = React.lazy(() => import('./pages/kolkata-ost
 const localSeoDashboard = React.lazy(() => import('./pages/local-seo-dashboard'));
 const migraineSpecialistDelhi = React.lazy(() => import('./pages/migraine-specialist-delhi'));
 const migraineSpecialistKolkata = React.lazy(() => import('./pages/migraine-specialist-kolkata'));
+const migraineSpecialistPanchkula = React.lazy(() => import('./pages/migraine-specialist-panchkula'));
 const naturalPainRelief = React.lazy(() => import('./pages/natural-pain-relief'));
 const nonSurgicalPainManagement = React.lazy(() => import('./pages/non-surgical-pain-management'));
 const painManagementDelhi = React.lazy(() => import('./pages/pain-management-delhi'));
@@ -110,15 +114,20 @@ const painManagementKolkata = React.lazy(() => import('./pages/pain-management-k
 const painManagementPanchkula = React.lazy(() => import('./pages/pain-management-panchkula'));
 const pcosNaturalTreatmentDelhi = React.lazy(() => import('./pages/pcos-natural-treatment-delhi'));
 const pcosNaturalTreatmentKolkata = React.lazy(() => import('./pages/pcos-natural-treatment-kolkata'));
+const pcosNaturalTreatmentPanchkula = React.lazy(() => import('./pages/pcos-natural-treatment-panchkula'));
 const plantBasedMuscleHealingStudy = React.lazy(() => import('./pages/plant-based-muscle-healing-study'));
 
+const sciaticaTreatmentDelhi = React.lazy(() => import('./pages/sciatica-treatment-delhi'));
+const sciaticaTreatmentKolkata = React.lazy(() => import('./pages/sciatica-treatment-kolkata'));
 const sciaticaTreatmentPanchkula = React.lazy(() => import('./pages/sciatica-treatment-panchkula'));
 const sitemap = React.lazy(() => import('./pages/sitemap'));
 const treatments = React.lazy(() => import('./pages/treatments'));
 const urinaryIncontinenceClinicDelhi = React.lazy(() => import('./pages/urinary-incontinence-clinic-delhi'));
 const urinaryIncontinenceClinicKolkata = React.lazy(() => import('./pages/urinary-incontinence-clinic-kolkata'));
+const urinaryIncontinenceClinicPanchkula = React.lazy(() => import('./pages/urinary-incontinence-clinic-panchkula'));
 const varicoseVeinReliefDelhi = React.lazy(() => import('./pages/varicose-vein-relief-delhi'));
 const varicoseVeinReliefKolkata = React.lazy(() => import('./pages/varicose-vein-relief-kolkata'));
+const varicoseVeinReliefPanchkula = React.lazy(() => import('./pages/varicose-vein-relief-panchkula'));
 const kneePain = React.lazy(() => import('./pages/knee-pain'));
 const kneeOsteoarthritis = React.lazy(() => import('./pages/knee-osteoarthritis'));
 const kneeBursitis = React.lazy(() => import('./pages/knee-bursitis'));
@@ -196,10 +205,13 @@ export const PAGES = {
     "chronic-back-pain-treatment-panchkula": chronicBackPainTreatmentPanchkula,
     "chronic-pain-treatment": chronicPainTreatment,
     "clinic-for-ankle-heel-spur-kolkata": clinicForAnkleHeelSpurKolkata,
+    "clinic-for-ankle-heel-spur-delhi": clinicForAnkleHeelSpurDelhi,
+    "clinic-for-ankle-heel-spur-panchkula": clinicForAnkleHeelSpurPanchkula,
     "delhi-osteoarthritis-clinic": delhiOsteoarthritisClinic,
     "directory-submission": directorySubmission,
     "fibrosis-massage-delhi": fibrosisMassageDelhi,
     "fibrosis-massage-kolkata": fibrosisMassageKolkata,
+    "fibrosis-massage-panchkula": fibrosisMassagePanchkula,
     "fibrosis-massage-safety": fibrosisMassageSafety,
     "frozen-shoulder-therapy-delhi": frozenShoulderTherapyDelhi,
     "frozen-shoulder-therapy-kolkata": frozenShoulderTherapyKolkata,
@@ -212,6 +224,7 @@ export const PAGES = {
     "local-seo-dashboard": localSeoDashboard,
     "migraine-specialist-delhi": migraineSpecialistDelhi,
     "migraine-specialist-kolkata": migraineSpecialistKolkata,
+    "migraine-specialist-panchkula": migraineSpecialistPanchkula,
     "natural-pain-relief": naturalPainRelief,
     "non-surgical-pain-management": nonSurgicalPainManagement,
     "pain-management-delhi": painManagementDelhi,
@@ -219,15 +232,20 @@ export const PAGES = {
     "pain-management-panchkula": painManagementPanchkula,
     "pcos-natural-treatment-delhi": pcosNaturalTreatmentDelhi,
     "pcos-natural-treatment-kolkata": pcosNaturalTreatmentKolkata,
+    "pcos-natural-treatment-panchkula": pcosNaturalTreatmentPanchkula,
     "plant-based-muscle-healing-study": plantBasedMuscleHealingStudy,
 
+    "sciatica-treatment-delhi": sciaticaTreatmentDelhi,
+    "sciatica-treatment-kolkata": sciaticaTreatmentKolkata,
     "sciatica-treatment-panchkula": sciaticaTreatmentPanchkula,
     "sitemap": sitemap,
     "treatments": treatments,
     "urinary-incontinence-clinic-delhi": urinaryIncontinenceClinicDelhi,
     "urinary-incontinence-clinic-kolkata": urinaryIncontinenceClinicKolkata,
+    "urinary-incontinence-clinic-panchkula": urinaryIncontinenceClinicPanchkula,
     "varicose-vein-relief-delhi": varicoseVeinReliefDelhi,
     "varicose-vein-relief-kolkata": varicoseVeinReliefKolkata,
+    "varicose-vein-relief-panchkula": varicoseVeinReliefPanchkula,
     "knee-pain": kneePain,
     "knee-osteoarthritis": kneeOsteoarthritis,
     "knee-bursitis": kneeBursitis,
