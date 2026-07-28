@@ -1018,6 +1018,32 @@ export const FAQ_BY_PATH = {
       answer: 'Our clinics are open Monday to Saturday from 10:00 AM to 7:00 PM. We are closed on Sundays.',
     },
   ],
+  '/blog/best-orthopedic-doctor-kolkata': [
+    {
+      question: 'What is the best natural treatment for knee pain in Kolkata?',
+      answer: 'Effective natural treatment for knee pain starts with identifying the specific cause — inflammation, cartilage wear, or both — through detailed diagnostics, followed by a treatment plan such as phytomedicine matched to those findings.'
+    },
+    {
+      question: 'How effective is phytomedicine for joint pain relief in West Bengal?',
+      answer: 'Phytomedicine has been used with reported success for chronic conditions like osteoarthritis and spondylitis, with formulations targeting inflammation and supporting tissue repair. Outcomes vary by individual.'
+    },
+    {
+      question: 'Can osteoarthritis be treated without surgery in Kolkata?',
+      answer: 'Yes. Non-surgical options including diagnostics-led phytomedicine therapy, physiotherapy, and lifestyle intervention are viable for many osteoarthritis cases, particularly earlier-stage or moderate degeneration.'
+    },
+    {
+      question: 'What are the alternatives to knee replacement surgery in India?',
+      answer: 'Alternatives include structured physical therapy, lifestyle and weight management, certain regenerative injections, and phytomedicine-based non-surgical protocols focused on reducing inflammation and supporting cartilage health.'
+    },
+    {
+      question: 'Where can I find an AI-powered pain management clinic in Kolkata?',
+      answer: 'OPTM Healthcare\'s Kolkata clinic at Gariahat uses AI-assisted diagnostics to identify the underlying cause of chronic joint pain before building a personalised phytomedicine treatment plan.'
+    },
+    {
+      question: 'Is non-surgical treatment right for every joint condition?',
+      answer: 'No. Acute fractures, severe structural instability, and certain advanced degenerative cases may still require surgical intervention. A proper diagnostic evaluation should guide the decision.'
+    },
+  ],
 };
 
 /**

@@ -229,6 +229,7 @@ export const KEYWORDS_BY_PATH = {
   '/qi-spine-vs-optm': 'QI Spine alternative, QI Spine vs OPTM, best spine clinic India comparison, non-surgical spine treatment comparison, QI Spine Clinic review vs OPTM, AI diagnostics vs DSA, phyto-molecular therapy vs physiotherapy, OPTM vs QI Spine for back pain, best non-surgical pain treatment in India',
   '/dpmc-vs-optm': 'Delhi Pain Management Centre alternative, DPMC vs OPTM, best pain hospital Delhi comparison, non-surgical pain treatment Delhi, interventional pain management vs AI diagnostics, drug-free pain relief vs medications, DPMC review vs OPTM, OPTM vs Delhi Pain Management Centre',
   '/jiva-ayurveda-vs-optm': 'Jiva Ayurveda alternative, Jiva Ayurveda vs OPTM, Ayurveda vs modern plant medicine, traditional Ayurveda vs phyto-molecular therapy, best Ayurveda clinic vs OPTM, Jiva Ayurveda review vs OPTM, scientific Ayurveda vs traditional, evidence based pain treatment vs Ayurveda, OPTM vs Jiva comparison',
+  '/blog/best-orthopedic-doctor-kolkata': 'best orthopedic doctor Kolkata, osteoarthritis natural treatment Kolkata, non-surgical joint pain treatment Kolkata, knee pain relief phytomedicine Kolkata, spondylitis natural remedy, AI-powered pain management clinic Kolkata',
 };
 
 export const STATIC_TITLES = {
@@ -346,6 +347,7 @@ export const STATIC_TITLES = {
   '/qi-spine-vs-optm': 'QI Spine vs OPTM Healthcare — Non-Surgical Pain Treatment Comparison | India',
   '/dpmc-vs-optm': 'Delhi Pain Management Centre vs OPTM — Pain Clinic Comparison | India',
   '/jiva-ayurveda-vs-optm': 'Jiva Ayurveda vs OPTM Healthcare — Ayurveda vs Modern Pain Treatment | India',
+  '/blog/best-orthopedic-doctor-kolkata': 'Best Orthopedic Doctor Kolkata | Non-Surgical Joint Pain Relief | OPTM',
 };
 
 export const STATIC_DESCRIPTIONS = {
@@ -463,6 +465,7 @@ export const STATIC_DESCRIPTIONS = {
   '/qi-spine-vs-optm': "Compare QI Spine vs OPTM Healthcare. QI Spine focuses on spine rehab; OPTM adds AI biomarker diagnostics & phytotherapy for full-body pain relief.",
   '/dpmc-vs-optm': "Compare DPMC vs OPTM Healthcare. DPMC uses interventional procedures; OPTM uses AI biomarker diagnostics & phytotherapy for non-surgical pain relief.",
   '/jiva-ayurveda-vs-optm': "Compare Jiva Ayurveda vs OPTM Healthcare. Jiva offers traditional Ayurveda; OPTM uses AI biomarker diagnostics & standardised phytotherapy for pain relief.",
+  '/blog/best-orthopedic-doctor-kolkata': "Searching for the best orthopedic doctor in Kolkata? OPTM Healthcare offers AI-guided, non-surgical phytomedicine for lasting joint pain relief without surgery.",
 };
 
 export const INTERNAL_PATHS = new Set([
