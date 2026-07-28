@@ -217,11 +217,13 @@ const totalRating = reviews.reduce((acc, curr) => acc + (curr.rating || 0), 0);
         "https://schema.org/Physiatry",
         "https://schema.org/Rheumatology"
       ],
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "ISO Certified Medical Clinic",
-        "credentialCategory": "certification"
-      }
+      "knowsAbout": [
+        "Non-surgical pain management",
+        "AI biomarker diagnostics",
+        "Phytomedicine",
+        "Osteoarthritis",
+        "Chronic musculoskeletal pain"
+      ]
     };
 
     // Combine all schemas — only include faqSchema when explicitly provided

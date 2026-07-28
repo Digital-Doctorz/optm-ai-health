@@ -4,6 +4,47 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, BookOpen, TrendingUp, CheckCircle2, Lightbulb } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 
+/**
+ * True when content is a full HTML article (blog-posts.json format).
+ * Those must be rendered with dangerouslySetInnerHTML — never as escaped text.
+ */
+function looksLikeHtmlDocument(raw = '') {
+  const t = String(raw || '').trim();
+  if (!t) return false;
+  if (/^<[a-zA-Z!/?]/.test(t)) return true;
+  const blockTags = (t.match(/<\/?(?:p|div|h[1-6]|hr|ul|ol|li|blockquote|table|section|article|strong|em|a|span)\b/gi) || []).length;
+  return blockTags >= 3;
+}
+
+/**
+ * Repair common authoring glitches from \n\n splits:
+ * - Orphan attribute blocks where `<div` was lost: `style="...">` → `<div style="...">`
+ */
+function repairBrokenHtml(html = '') {
+  let out = String(html || '');
+  // Orphan opening: block starts with style=/class=/id= and ends attributes with >
+  out = out.replace(
+    /(^|\n\n)(\s*)((?:style|class|id)=["'][\s\S]*?["'][^>]*>)/gi,
+    (match, sep, space, attrs) => {
+      // Only repair if it doesn't already start with a tag
+      if (/^\s*</.test(attrs)) return match;
+      return `${sep}${space}<div ${attrs}`;
+    }
+  );
+  // Same at the very start of the string
+  if (/^(style|class|id)=/i.test(out.trim()) && !out.trim().startsWith('<')) {
+    out = out.replace(/^\s*/, (ws) => `${ws}<div `);
+  }
+  // Repair mangled CTA openers: <div "background: → <div style="background:
+  out = out.replace(/<div\s+("background:)/gi, '<div style=$1');
+  out = out.replace(/<div\s+('background:)/gi, "<div style=$1");
+  return out;
+}
+
+function containsHtmlTags(text = '') {
+  return /<\/?[a-zA-Z][^>]*>/.test(text);
+}
+
 // Parses narrative content into rich blocks
 // Supports: ##Heading ##, **bold**, >callout>, HTML blocks
 function parseContent(raw = '') {
@@ -11,9 +52,18 @@ function parseContent(raw = '') {
   return paragraphs.map((p, i) => {
     const trimmed = p.trim();
 
-    // HTML Block
-    if (trimmed.startsWith('<')) {
-      return { type: 'html', text: trimmed, key: i };
+    // HTML Block — tag start, orphan attributes, OR any fragment that contains tags
+    // (plain-text + inline/block HTML was previously escaped as React text → raw code on page)
+    if (
+      trimmed.startsWith('<') ||
+      /^(style|class|id|data-|href|src|alt|rel|target)=/i.test(trimmed) ||
+      containsHtmlTags(trimmed)
+    ) {
+      let text = trimmed;
+      if (/^(style|class|id)=/i.test(text) && !text.startsWith('<')) {
+        text = `<div ${text}`;
+      }
+      return { type: 'html', text, key: i };
     }
 
     // ## Section heading
@@ -53,14 +103,16 @@ function renderInlineBold(text) {
 }
 
 const calloutColors = [
-'border-l-[#00C853] bg-green-50',
-'border-l-blue-500 bg-blue-50',
-'border-l-amber-500 bg-amber-50',
-'border-l-purple-500 bg-purple-50'];
-
+  'border-l-[#00C853] bg-green-50',
+  'border-l-blue-500 bg-blue-50',
+  'border-l-amber-500 bg-amber-50',
+  'border-l-purple-500 bg-purple-50',
+];
 
 export default function BlogNarrativeRenderer({ title, content, relatedLinks = [] }) {
-  const blocks = parseContent(content);
+  const raw = content || '';
+  const isHtmlArticle = looksLikeHtmlDocument(raw);
+  const blocks = isHtmlArticle ? null : parseContent(raw);
   let highlightCount = 0;
 
   return (
@@ -75,82 +127,93 @@ export default function BlogNarrativeRenderer({ title, content, relatedLinks = [
         {title}
       </h2>
 
-      {/* Content Blocks */}
-      <div className="space-y-8">
-        {blocks.map((block) => {
-          if (block.type === 'heading') {
-            return (
-              <motion.h3
-                key={block.key}
-                initial={{ opacity: 0, x: -10 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                className="text-xl md:text-2xl font-bold text-slate-900 tracking-tight pt-4 border-t-2 border-slate-100">
-                
-                {block.text}
-              </motion.h3>);
+      {/* Full HTML articles (blog-posts.json) — single innerHTML pass so tags never escape as text */}
+      {isHtmlArticle ? (
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="blog-html-content w-full text-slate-700 font-medium leading-relaxed space-y-4 [&_h2]:text-slate-900 [&_h3]:text-slate-900 [&_a]:text-[#004D40] [&_a]:underline"
+          dangerouslySetInnerHTML={{ __html: repairBrokenHtml(raw) }}
+        />
+      ) : (
+        /* Markdown / legacy plain-text blocks */
+        <div className="space-y-8">
+          {blocks.map((block) => {
+            if (block.type === 'heading') {
+              return (
+                <motion.h3
+                  key={block.key}
+                  initial={{ opacity: 0, x: -10 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  className="text-xl md:text-2xl font-bold text-slate-900 tracking-tight pt-4 border-t-2 border-slate-100"
+                >
+                  {block.text}
+                </motion.h3>
+              );
+            }
 
-          }
+            if (block.type === 'highlight') {
+              const colorClass = calloutColors[highlightCount % calloutColors.length];
+              highlightCount++;
+              return (
+                <motion.div
+                  key={block.key}
+                  initial={{ opacity: 0, y: 10 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  className={`border-l-4 pl-6 py-4 rounded-r-2xl ${colorClass}`}
+                >
+                  <p className="text-sm font-black text-slate-500 uppercase tracking-widest mb-2 flex items-center gap-2">
+                    <Lightbulb className="w-4 h-4" />
+                    {block.title}
+                  </p>
+                  <p className="text-slate-700 text-lg font-medium leading-relaxed">
+                    {renderInlineBold(block.body)}
+                  </p>
+                </motion.div>
+              );
+            }
 
-          if (block.type === 'highlight') {
-            const colorClass = calloutColors[highlightCount % calloutColors.length];
-            highlightCount++;
+            if (block.type === 'html') {
+              return (
+                <motion.div
+                  key={block.key}
+                  initial={{ opacity: 0, y: 10 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  className="w-full text-slate-700 font-medium"
+                  dangerouslySetInnerHTML={{ __html: block.text }}
+                />
+              );
+            }
+
+            // Normal paragraph
             return (
-              <motion.div
+              <motion.p
                 key={block.key}
-                initial={{ opacity: 0, y: 10 }}
+                initial={{ opacity: 0, y: 8 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                className={`border-l-4 pl-6 py-4 rounded-r-2xl ${colorClass}`}>
-                
-                <p className="text-sm font-black text-slate-500 uppercase tracking-widest mb-2 flex items-center gap-2">
-                  <Lightbulb className="w-4 h-4" />
-                  {block.title}
-                </p>
-                <p className="text-slate-700 text-lg font-medium leading-relaxed">
-                  {renderInlineBold(block.body)}
-                </p>
-              </motion.div>);
-
-          }
-
-          if (block.type === 'html') {
-            return (
-              <motion.div
-                key={block.key}
-                initial={{ opacity: 0, y: 10 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                className="w-full text-slate-700 font-medium"
-                dangerouslySetInnerHTML={{ __html: block.text }}
-              />
+                className="relative pl-6 md:pl-12 border-l-4 border-slate-100 hover:border-[#00C853] transition-all duration-700 group text-slate-700 text-lg md:text-xl leading-[1.7] font-medium"
+              >
+                <span className="absolute -left-[4px] md:-left-[8px] top-0 w-[4px] md:w-[8px] h-full bg-[#00C853] scale-y-0 group-hover:scale-y-100 transition-transform origin-top duration-700 pointer-events-none" />
+                {renderInlineBold(block.text)}
+              </motion.p>
             );
-          }
-
-          // Normal paragraph
-          return (
-            <motion.p
-              key={block.key}
-              initial={{ opacity: 0, y: 8 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="relative pl-6 md:pl-12 border-l-4 border-slate-100 hover:border-[#00C853] transition-all duration-700 group text-slate-700 text-lg md:text-xl leading-[1.7] font-medium">
-              
-              <span className="absolute -left-[4px] md:-left-[8px] top-0 w-[4px] md:w-[8px] h-full bg-[#00C853] scale-y-0 group-hover:scale-y-100 transition-transform origin-top duration-700 pointer-events-none" />
-              {renderInlineBold(block.text)}
-            </motion.p>);
-
-        })}
-      </div>
+          })}
+        </div>
+      )}
 
       {/* Internal Cross-Links Section */}
-      {relatedLinks && relatedLinks.length > 0 &&
-      <motion.div
-        initial={{ opacity: 0, y: 16 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        className="mt-14 bg-gradient-to-br from-slate-900 to-[#004D40] rounded-[32px] p-8 md:p-10">
-        
+      {relatedLinks && relatedLinks.length > 0 && (
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="mt-14 bg-gradient-to-br from-slate-900 to-[#004D40] rounded-[32px] p-8 md:p-10"
+        >
           <div className="flex items-center gap-3 mb-6">
             <div className="w-10 h-10 bg-[#00C853] rounded-xl flex items-center justify-center">
               <TrendingUp className="w-5 h-5 text-[#004D40]" />
@@ -163,20 +226,20 @@ export default function BlogNarrativeRenderer({ title, content, relatedLinks = [
             </div>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            {relatedLinks.map((link, i) =>
-          <Link
-            key={i}
-            to={link.href}
-            className="flex items-center gap-3 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-[#00C853]/40 rounded-2xl px-4 py-3 text-sm font-bold text-white/80 hover:text-white transition-all duration-300 group">
-            
+            {relatedLinks.map((link, i) => (
+              <Link
+                key={i}
+                to={link.href}
+                className="flex items-center gap-3 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-[#00C853]/40 rounded-2xl px-4 py-3 text-sm font-bold text-white/80 hover:text-white transition-all duration-300 group"
+              >
                 <CheckCircle2 className="w-4 h-4 text-[#00C853] flex-shrink-0" />
                 <span className="flex-1">{link.label}</span>
                 <ArrowRight className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity text-[#00C853]" />
               </Link>
-          )}
+            ))}
           </div>
         </motion.div>
-      }
-    </article>);
-
+      )}
+    </article>
+  );
 }
