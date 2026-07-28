@@ -63,6 +63,8 @@
 - **Updated `STATIC_TITLES`**: All 80+ title tags now incorporate primary keywords (e.g., "Knee Osteoarthritis Treatment – 89% Avoid Surgery | Arthritis Relief | OPTM India")
 - **Updated `STATIC_DESCRIPTIONS`**: All 80+ descriptions now weave in secondary keywords naturally within 160 char limit (e.g., "AI diagnostics + physiotherapy + phytotherapy" instead of just "phytotherapy")
 - **Updated `DEFAULT_KEYWORDS` and `DEFAULT_DESCRIPTION`** in metadata.js: Expanded from 6 to 15 keywords, description now covers chronic pain, back pain, sciatica, arthritis
+- **Formatted all 36 blog posts** with professional HTML structure: semantic H2/H3 with inline styles, `<hr>` section separators, FAQ sections with Q&A pairs, CTA blocks, cited-stat formatting, and deduplicated definition blocks
+- **Created `src/seo/blog-format-template.md`**: reusable formatting guide and inline-style reference for all future blog content
 
 ### Keyword Integration Rules (for future content)
 - **Primary keywords** → H1, title tag, first paragraph
@@ -71,6 +73,14 @@
 - **Never keyword-stuff**: max 3-5 primary + 3-5 secondary per page
 - **Always reference `src/seo/keywords.js`** before writing new content
 - **For blog posts**: use `getKeywordsForPath()` and `getBlogIdeasForPath()` to find relevant keyword clusters
+
+### Blog Content Formatting Rules
+- **Always follow** `src/seo/blog-format-template.md` for new blog narrative content
+- **Inline styles only** in blog content HTML (Tailwind JIT ignores .json files)
+- **Required structure**: hook paragraph → definition block → H2 sections with <hr> → FAQ → CTA block
+- **Tables** must be wrapped in `<figure>` + `<figcaption>` + `<div style="overflow-x:auto">`
+- **Cited statistics** wrapped in `<span class="cited-stat">` with `<cite class="source-ref"><a>`
+- **CTA block** always last: gradient dark card with phone + book appointment buttons
 
 ### In Progress
 - (none)
@@ -139,6 +149,7 @@
 - `src/components/blog/BlogCard.jsx`: line-clamp-2 on H3 title, line-clamp-3 on excerpt
 - `src/pages/blog-post.jsx`: client-renders via `BlogPost.getBySlug()` — now gets instant local data during prerender
 - `src/entities/BlogPost.js`: `list()` method — local-first with 1s API timeout (key fix for blog prerender)
-- `src/data/blog-posts.json`: full blog data available locally
+- `src/data/blog-posts.json`: full blog data available locally — all 36 posts formatted with professional HTML (inline-styled H2/H3, HR sections, FAQ, CTA)
+- `src/seo/blog-format-template.md`: reusable formatting guide with inline-style reference for all new blog content
 - `src/pages.config.js`: all route keys; CityRoutingBugs, missing Panchkula entries
 - `src/seo/routes.js` line ~580: `PER_ROUTE_PAGE_DATA` lookup table — controls per-route VideoObject and FAQPage schema injection
