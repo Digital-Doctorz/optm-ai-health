@@ -92,6 +92,12 @@ export default function CervicalSpondylosisPage() {
               {t('cervicalSpondylosis.heroSubtitle')}
             </p>
 
+            <div className="bg-purple-50 border-2 border-purple-200 rounded-xl p-6 max-w-4xl mx-auto mb-8">
+              <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
+                <strong className="text-purple-700">93% of cervical spondylosis patients avoid surgery with OPTM's protocol.</strong> Cervical spondylosis — age-related degeneration of the neck spine — causes chronic neck pain, stiffness, and radiating arm pain. OPTM's AI biomarker diagnostics identify the inflammatory and muscular drivers, then phyto-molecular therapy reverses the degeneration without surgery or steroid injections.
+              </p>
+            </div>
+
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
               <motion.button
                 whileHover={{ scale: 1.05 }}

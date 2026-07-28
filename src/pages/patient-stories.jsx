@@ -115,7 +115,7 @@ export default function PatientStoriesPage() {
         <div className="max-w-4xl mx-auto px-4">
           <p className="text-gray-500 text-sm mb-4">Conditions featured in these stories</p>
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/knee-pain", "Knee Pain"], ["/knee-osteoarthritis", "Knee OA"], ["/non-surgical-treatments", "Non-Surgical Treatments"], ["/regenerative-medicine", "Regenerative Medicine"], ["/PatientStories", "Full Video Library"]].map(([href, label]) => (
+            {[["/knee-pain", "Knee Pain"], ["/knee-osteoarthritis", "Knee OA"], ["/non-surgical-treatments", "Non-Surgical Treatments"], ["/regenerative-medicine", "Regenerative Medicine"], ["/patient-stories", "Full Video Library"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-green-50 text-green-700 rounded-full text-sm font-medium hover:bg-green-100 border border-green-200 transition-colors">{label}</Link>
             ))}
           </div>

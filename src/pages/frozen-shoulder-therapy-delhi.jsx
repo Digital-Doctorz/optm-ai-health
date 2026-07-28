@@ -103,6 +103,11 @@ export default function FrozenShoulderTherapyDelhi() {
               <p className="text-xl text-indigo-200 mb-6">
                 Targeted Pain Relief & Mobility Restoration
               </p>
+              <div className="bg-white/10 border border-white/20 rounded-xl p-5 mb-6">
+                <p className="text-lg text-white leading-relaxed font-medium">
+                  <strong className="text-indigo-200">Frozen shoulder (adhesive capsulitis) causes severe stiffness and pain that limits arm movement for months or years.</strong> OPTM Healthcare's non-surgical protocol uses AI biomarker diagnostics to identify the inflammatory drivers, then targets them with phyto-molecular therapy — restoring full shoulder mobility in 8–12 weeks without surgery, steroids, or manipulation under anesthesia.
+                </p>
+              </div>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-indigo-800 px-8 py-4 rounded-full font-bold text-lg hover:bg-indigo-50 transition-all shadow-lg flex items-center"

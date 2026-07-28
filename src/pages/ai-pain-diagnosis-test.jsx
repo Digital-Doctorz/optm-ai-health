@@ -57,7 +57,7 @@ export default function AIPainDiagnosisTest() {
     },
     {
       question: "How do I schedule an appointment at OPTM Healthcare?",
-      answer: "You can book directly through our website, call our patient care line at +91-95559-55595, or fill out the contact form below. Our team will get you scheduled at the location most convenient for you: Delhi, Kolkata, or Panchkula."
+      answer: "You can book directly through our website, call our patient care line at +91-9555-9555-95, or fill out the contact form below. Our team will get you scheduled at the location most convenient for you: Delhi, Kolkata, or Panchkula."
     },
     {
       question: "What is AI biomarker testing for pain?",
@@ -559,7 +559,7 @@ export default function AIPainDiagnosisTest() {
                 className="border-2 border-white text-white px-10 py-5 rounded-full font-bold text-xl hover:bg-white hover:text-red-600 transition-all duration-300 inline-flex items-center justify-center"
               >
                 <Phone className="mr-3 w-6 h-6" />
-                Call +91-95559-55595
+                Call +91-9555-9555-95
               </a>
             </div>
 
@@ -824,7 +824,7 @@ export default function AIPainDiagnosisTest() {
                 className="border-2 border-white text-white px-10 py-5 rounded-full font-bold text-xl hover:bg-white hover:text-green-700 transition-all duration-300 inline-flex items-center justify-center"
               >
                 <Phone className="mr-3 w-6 h-6" />
-                Call +91-95559-55595
+                Call +91-9555-9555-95
               </a>
             </div>
 

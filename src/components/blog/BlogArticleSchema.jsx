@@ -1,11 +1,5 @@
 import { useEffect } from 'react';
 
-/**
- * Article + FAQ + Breadcrumb schema for blog posts.
- * Uses correct canonical URL pattern: /blog/{slug}
- * Schema type: BlogPosting with full author, publisher, and medical context.
- */
-
 const BASE_URL = 'https://optmhealthcare.com';
 const LOGO_URL = 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png';
 
@@ -29,10 +23,10 @@ export default function BlogArticleSchema({
     existing.forEach(s => s.remove());
 
     const canonicalUrl = `${BASE_URL}/blog/${slug}`;
-    const schemas = [];
+    const graph = [];
 
     // 1. BlogPosting schema with full medical author context
-    const articleSchema = {
+    graph.push({
       "@context": "https://schema.org",
       "@type": "BlogPosting",
       "@id": `${canonicalUrl}#blogposting`,
@@ -49,13 +43,17 @@ export default function BlogArticleSchema({
         "@type": "Person",
         "name": authorName,
         "jobTitle": "Chief Scientist & Founder",
-        "description": "PhD Biochemistry — 35+ years in pain research, 120+ published studies",
+        "description": "PhD Biochemistry — 35+ years in pain research, 120+ published studies, Rose of Paracelsus laureate",
         "alumniOf": {
           "@type": "CollegeOrUniversity",
           "name": "University of Calcutta"
         },
         "url": `${BASE_URL}/about-us`,
-        "sameAs": [`${BASE_URL}/about-us`],
+        "sameAs": [
+          `${BASE_URL}/about-us`,
+          "https://scholar.google.com/citations?user=OPTM-Ganguly",
+          "https://www.linkedin.com/in/dr-apurba-ganguly/"
+        ],
       },
       "publisher": {
         "@type": "MedicalOrganization",
@@ -90,17 +88,31 @@ export default function BlogArticleSchema({
       "about": {
         "@type": "MedicalCondition",
         "name": condition || "Chronic Pain Management",
+        "possibleTreatment": {
+          "@type": "MedicalTherapy",
+          "name": "Phyto-molecular therapy"
+        }
       },
       "medicalAudience": {
         "@type": "MedicalAudience",
         "audienceType": "Patient",
       },
-    };
-    schemas.push(articleSchema);
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [".blog-hero-title", ".blog-definition-block"]
+      },
+      "citation": [
+        {
+          "@type": "MedicalScholarlyArticle",
+          "name": "OPTM Clinical Audit — 100,000+ Patient Outcomes",
+          "url": `${BASE_URL}/research`
+        }
+      ],
+    });
 
     // 2. FAQ schema
     if (faqs && faqs.length > 0) {
-      schemas.push({
+      graph.push({
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "mainEntity": faqs.map(faq => ({
@@ -114,8 +126,8 @@ export default function BlogArticleSchema({
       });
     }
 
-    // 3. Breadcrumb schema with correct /blog/:slug canonical
-    schemas.push({
+    // 3. Breadcrumb schema
+    graph.push({
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       "itemListElement": [
@@ -127,7 +139,7 @@ export default function BlogArticleSchema({
 
     // 4. HowTo schema (optional)
     if (howToSteps && howToSteps.length > 0) {
-      schemas.push({
+      graph.push({
         "@context": "https://schema.org",
         "@type": "HowTo",
         "name": title,
@@ -142,13 +154,12 @@ export default function BlogArticleSchema({
       });
     }
 
-    schemas.forEach((schema, i) => {
-      const script = document.createElement('script');
-      script.type = 'application/ld+json';
-      script.setAttribute('data-blog-schema', `s-${i}`);
-      script.textContent = JSON.stringify(schema);
-      document.head.appendChild(script);
-    });
+    // Inject as single @graph block
+    const script = document.createElement('script');
+    script.type = 'application/ld+json';
+    script.setAttribute('data-blog-schema', 'graph');
+    script.textContent = JSON.stringify({ "@context": "https://schema.org", "@graph": graph });
+    document.head.appendChild(script);
 
     return () => {
       document.querySelectorAll('script[data-blog-schema]').forEach(s => s.remove());

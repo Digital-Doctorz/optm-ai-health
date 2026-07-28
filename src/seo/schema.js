@@ -47,6 +47,17 @@ export function getOrganizationSchema() {
       'https://www.linkedin.com/company/optm-health-care/',
       'https://www.instagram.com/optmhealthcare/',
       'https://www.youtube.com/@OPTMHealthcare',
+      'https://www.crunchbase.com/organization/optm-health-care',
+    ],
+    knowsAbout: [
+      'Non-surgical pain management',
+      'AI biomarker diagnostics',
+      'Phyto-molecular therapy',
+      'Knee osteoarthritis treatment',
+      'Sciatica treatment',
+      'Frozen shoulder therapy',
+      'Chronic pain management',
+      'Musculoskeletal medicine',
     ],
     founder: {
       '@type': 'Physician',
@@ -54,6 +65,8 @@ export function getOrganizationSchema() {
       jobTitle: PHYSICIAN.jobTitle,
       hasCredential: PHYSICIAN.hasCredential,
       url: PHYSICIAN.url,
+      sameAs: PHYSICIAN.sameAs,
+      award: PHYSICIAN.award,
     },
   };
 }
@@ -246,7 +259,7 @@ export function getMedicalBusinessSchema(locationKey = null) {
     name: SITE_NAME,
     alternateName: 'OPTM AI Health Care',
     description:
-      "India's leading non-surgical pain management clinic using AI diagnostics and advanced phytotherapy. Clinics in Delhi, Kolkata, Panchkula & Mohali.",
+      "India's leading non-surgical pain management clinic using AI diagnostics and advanced phytotherapy. Clinics in Delhi, Kolkata & Panchkula.",
     url: SITE_BASE_URL,
     telephone: SITE_PHONE,
     email: SITE_EMAIL,
@@ -276,6 +289,7 @@ export function getMedicalBusinessSchema(locationKey = null) {
       'https://www.linkedin.com/company/optm-health-care/',
       'https://www.instagram.com/optmhealthcare/',
       'https://www.youtube.com/@OPTMHealthcare',
+      'https://www.crunchbase.com/organization/optm-health-care',
     ],
     aggregateRating: {
       '@type': 'AggregateRating',
@@ -298,13 +312,14 @@ export function getPhysicianSchema() {
     jobTitle: PHYSICIAN.jobTitle,
     hasCredential: PHYSICIAN.hasCredential,
     url: PHYSICIAN.url,
+    sameAs: PHYSICIAN.sameAs,
+    award: PHYSICIAN.award,
     knowsAbout: PHYSICIAN.knowsAbout,
     worksFor: { '@id': `${SITE_BASE_URL}/#organization` },
     memberOf: {
       '@type': 'Organization',
       name: 'European Medical Association',
     },
-    award: 'Rose of Paracelsus Award',
   };
 }
 
@@ -431,7 +446,7 @@ export function getVideoSchema({ name, description, thumbnailUrl, contentUrl, em
     name: name || 'OPTM Healthcare - Non-Surgical Pain Management',
     description: description || 'Learn about OPTM Healthcare\'s AI-powered non-surgical pain management approach.',
     thumbnailUrl: thumbnailUrl || LOGO_URL,
-    contentUrl: contentUrl || 'https://www.youtube.com/@OPTMHealthcare',
+    contentUrl: contentUrl || 'https://www.youtube.com/watch?v=ppkCZRvpgvI',
     embedUrl: embedUrl,
     uploadDate: uploadDate || '2020-01-01',
     duration: duration || 'PT5M',

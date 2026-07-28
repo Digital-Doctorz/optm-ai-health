@@ -512,7 +512,7 @@ const BioMuscleIndexPage = () => {
               className="border-2 border-white/50 text-white px-10 py-5 rounded-full font-bold text-xl hover:bg-white hover:text-green-700 transition-all duration-300 inline-flex items-center"
             >
               <Phone className="mr-3 w-5 h-5" />
-              Call +91-95559-55595
+              Call +91-9555-9555-95
             </a>
           </div>
 

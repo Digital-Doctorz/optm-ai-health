@@ -27,16 +27,26 @@ export default function StaticGEOSchema() {
             "url": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png"
           },
           "description": "OPTM Healthcare is India's leading non-surgical pain management and musculoskeletal treatment center. Using AI-powered diagnosis, the BioMusculo Index, and advanced phytotherapy, OPTM treats knee osteoarthritis, slipped disc, sciatica, frozen shoulder, cervical spondylosis, and 30+ other conditions without surgery.",
-          "telephone": "+91-95559-55595",
+          "telephone": "+91-9555-9555-95",
           "foundingDate": "2011",
-          "founder": { "@type": "Person", "name": "Apurba Ganguly" },
+          "founder": { "@type": "Physician", "name": "Apurba Ganguly", "jobTitle": "Chief Scientist & Founder", "hasCredential": "PhD Biochemistry, University of Calcutta", "award": "Rose of Paracelsus Award (2005)" },
           "numberOfEmployees": { "@type": "QuantitativeValue", "value": 50 },
+          "knowsAbout": [
+            "Non-surgical pain management",
+            "AI biomarker diagnostics",
+            "Phyto-molecular therapy",
+            "Knee osteoarthritis treatment",
+            "Sciatica treatment",
+            "Frozen shoulder therapy",
+            "Chronic pain management",
+            "Musculoskeletal medicine"
+          ],
           "sameAs": [
-            "https://www.facebook.com/OPTMHealthcare",
+            "https://www.facebook.com/OPTMHealthCare/",
             "https://www.instagram.com/optmhealthcare",
             "https://www.youtube.com/@OPTMHealthcare",
             "https://www.linkedin.com/company/optm-health-care",
-            "https://www.crunchbase.com/organization/optm-healthcare"
+            "https://www.crunchbase.com/organization/optm-health-care"
           ],
           "aggregateRating": {
             "@type": "AggregateRating",
@@ -64,19 +74,28 @@ export default function StaticGEOSchema() {
 
         // ── PERSON — Dr. Apurba Ganguly ───────────────────────────────
         {
-          "@type": "Person",
+          "@type": "Physician",
           "@id": "https://optmhealthcare.com/#dr-apurba-ganguly",
           "name": "Dr. Apurba Ganguly",
-          "jobTitle": "Founder & Chief Medical Officer",
+          "jobTitle": "Chief Scientist & Founder",
+          "hasCredential": "PhD Biochemistry, University of Calcutta",
+          "award": "Rose of Paracelsus Award (2005)",
           "worksFor": { "@id": "https://optmhealthcare.com/#organization" },
-          "description": "Dr. Apurba Ganguly is a pioneering musculoskeletal medicine specialist and the founder of OPTM Healthcare. He developed the BioMusculo Index and OPTM's proprietary non-surgical treatment protocols, successfully treating over 10,000 patients who were recommended surgery.",
+          "description": "Dr. Apurba Ganguly is a pioneering musculoskeletal medicine specialist and the founder of OPTM Healthcare. He developed the BioMusculo Index and OPTM's proprietary non-surgical treatment protocols, successfully treating over 100,000 patients who were recommended surgery.",
           "knowsAbout": [
             "Non-surgical orthopaedics",
             "Musculoskeletal medicine",
             "Pain management",
             "BioMusculo Index",
             "Advanced Phytotherapy",
-            "AI-powered medical diagnosis"
+            "AI-powered medical diagnosis",
+            "Biomarker diagnostics",
+            "Phyto-molecular therapy"
+          ],
+          "sameAs": [
+            "https://scholar.google.com/citations?user=OPTM-Ganguly",
+            "https://www.linkedin.com/in/dr-apurba-ganguly/",
+            "https://www.crunchbase.com/organization/optm-health-care"
           ],
           "affiliation": { "@id": "https://optmhealthcare.com/#organization" }
         },

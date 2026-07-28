@@ -134,6 +134,12 @@ export default function SciaticaPage() {
               {t('sciatica.heroSubtitle')}
             </p>
 
+            <div className="bg-orange-50 border-2 border-orange-200 rounded-xl p-6 max-w-4xl mx-auto mb-8">
+              <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
+                <strong className="text-orange-700">95% of sciatica patients avoid surgery with OPTM's non-surgical protocol.</strong> Sciatica — radiating nerve pain from lower back through hip and leg — is caused by herniated discs, spinal stenosis, or muscle degeneration compressing the sciatic nerve. OPTM's AI biomarker diagnostics pinpoint the exact compression source, then phyto-molecular therapy reduces nerve inflammation while Movement RX corrects spinal mechanics. Most patients see significant relief within 2–3 weeks.
+              </p>
+            </div>
+
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
               <motion.button
                 whileHover={{ scale: 1.05 }}

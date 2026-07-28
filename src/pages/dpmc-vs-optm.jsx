@@ -44,6 +44,41 @@ export default function DpmcVsOptm() {
         faqs={faqs.map(f => ({ q: f.q, a: f.a }))}
       />
 
+      {/* ItemList Schema for AI comparison extraction */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "DPMC vs OPTM Healthcare — Pain Treatment Comparison",
+        "description": "Side-by-side comparison of Delhi Pain Management Centre and OPTM Healthcare for non-surgical pain treatment in Delhi.",
+        "numberOfItems": 2,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "MedicalBusiness",
+              "name": "Delhi Pain Management Centre (DPMC)",
+              "description": "Comprehensive pain management clinic offering interventional procedures, medications, PRP, nerve blocks, and surgical options including knee replacement.",
+              "foundingDate": "2005",
+              "medicalSpecialty": "Interventional Pain Management",
+              "availableService": ["Nerve Blocks", "PRP Injections", "Epidurals", "Radiofrequency Ablation", "Knee Replacement Surgery"]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "MedicalBusiness",
+              "name": "OPTM Healthcare",
+              "description": "100% non-surgical, drug-free pain management using AI biomarker diagnostics (60+ markers, 97% accuracy) and phyto-molecular therapy. 89% of surgery-referred patients avoid surgery.",
+              "foundingDate": "2011",
+              "medicalSpecialty": "Non-Surgical Pain Management",
+              "availableService": ["AI Biomarker Diagnostics", "Phyto-Molecular Therapy", "Movement RX", "BioMusculo Index"]
+            }
+          }
+        ]
+      }) }} />
+
       {/* Hero */}
       <section className="bg-gradient-to-br from-orange-600 to-red-700 text-white py-20 sm:py-28">
         <div className="max-w-6xl mx-auto px-4 text-center">
