@@ -1044,6 +1044,32 @@ export const FAQ_BY_PATH = {
       answer: 'No. Acute fractures, severe structural instability, and certain advanced degenerative cases may still require surgical intervention. A proper diagnostic evaluation should guide the decision.'
     },
   ],
+  '/blog/best-pain-clinic-kolkata-optm-healthcare': [
+    {
+      question: 'What makes OPTM the best pain clinic in Kolkata?',
+      answer: 'OPTM Healthcare in Gariahat combines AI biomarker diagnostics (PAINDIAGNO C2A2R protocol) with pharmaceutical-grade phytomedicine to treat chronic joint pain at the source. Unlike conventional clinics that prescribe the same approach for everyone, OPTM runs a full diagnostic workup before prescribing treatment. Published outcomes show 89% of patients across a 1,000+ cohort avoided knee replacement surgery.'
+    },
+    {
+      question: 'Is phytomedicine backed by clinical research?',
+      answer: 'OPTM\'s phytomedicine formulations are plant-derived but evidence-driven. Treatment plans are matched to individual diagnostic findings, and the company cites peer-reviewed publications in journals including the International Journal of Phytomedicine and Pharmacognosy Journal.'
+    },
+    {
+      question: 'How long does treatment at the Kolkata pain clinic take?',
+      answer: 'The diagnostic workup takes 1\u20132 weeks, followed by treatment where most patients see noticeable improvement within 4\u20138 weeks. The goal is tissue-level repair rather than symptom suppression.'
+    },
+    {
+      question: 'Where is OPTM\'s clinic in Kolkata located?',
+      answer: 'OPTM Healthcare\'s Kolkata clinic is at 145, Rash Behari Avenue, Gariahat, Kolkata \u2014 700029. It serves patients from Ballygunge, Dhakuria, Tollygunge, Salt Lake, and New Town.'
+    },
+    {
+      question: 'What does the initial assessment cost at OPTM Kolkata?',
+      answer: 'The initial AI biomarker diagnostic assessment starts from \u20B9990. A full written cost estimate is provided at consultation before any treatment begins.'
+    },
+    {
+      question: 'Will I definitely avoid surgery with non-surgical treatment?',
+      answer: 'Not always. Some cartilage and structural damage cannot be reversed with any non-surgical protocol. OPTM reports 89% surgery avoidance across its published cohort, but outcomes depend on the stage of joint damage, age, and overall health.'
+    },
+  ],
 };
 
 /**
