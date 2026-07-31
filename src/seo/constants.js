@@ -231,6 +231,7 @@ export const KEYWORDS_BY_PATH = {
   '/jiva-ayurveda-vs-optm': 'Jiva Ayurveda alternative, Jiva Ayurveda vs OPTM, Ayurveda vs modern plant medicine, traditional Ayurveda vs phyto-molecular therapy, best Ayurveda clinic vs OPTM, Jiva Ayurveda review vs OPTM, scientific Ayurveda vs traditional, evidence based pain treatment vs Ayurveda, OPTM vs Jiva comparison',
   '/blog/best-orthopedic-doctor-kolkata': 'best orthopedic doctor Kolkata, osteoarthritis natural treatment Kolkata, non-surgical joint pain treatment Kolkata, knee pain relief phytomedicine Kolkata, spondylitis natural remedy, AI-powered pain management clinic Kolkata',
   '/blog/best-pain-clinic-kolkata-optm-healthcare': 'best pain clinic Kolkata, non-surgical joint pain treatment Kolkata, knee pain clinic Gariahat, phytomedicine treatment Kolkata, osteoarthritis natural treatment Kolkata, Dr Apurba Ganguly pain clinic, AI biomarker diagnostics Kolkata, pain clinic without surgery Kolkata',
+  '/blog/best-orthopedic-doctor-kolkata-your-guide-to-natural-joint-pain-relief': 'best orthopedic doctor Kolkata, skip knee surgery, natural joint pain relief Kolkata, osteoarthritis treatment without surgery Kolkata, when to avoid orthopedic surgery, root cause joint pain treatment, knee replacement alternative Kolkata',
 };
 
 export const STATIC_TITLES = {
@@ -350,6 +351,7 @@ export const STATIC_TITLES = {
   '/jiva-ayurveda-vs-optm': 'Jiva Ayurveda vs OPTM Healthcare — Ayurveda vs Modern Pain Treatment | India',
   '/blog/best-orthopedic-doctor-kolkata': 'Best Orthopedic Doctor Kolkata | Non-Surgical Joint Pain Relief | OPTM',
   '/blog/best-pain-clinic-kolkata-optm-healthcare': 'Best Pain Clinic in Kolkata | Non-Surgical Joint Pain Relief | OPTM Healthcare',
+  '/blog/best-orthopedic-doctor-kolkata-your-guide-to-natural-joint-pain-relief': 'Best Orthopedic Doctor in Kolkata? Why Skip Surgery | OPTM',
 };
 
 export const STATIC_DESCRIPTIONS = {
@@ -469,6 +471,7 @@ export const STATIC_DESCRIPTIONS = {
   '/jiva-ayurveda-vs-optm': "Compare Jiva Ayurveda vs OPTM Healthcare. Jiva offers traditional Ayurveda; OPTM uses AI biomarker diagnostics & standardised phytotherapy for pain relief.",
   '/blog/best-orthopedic-doctor-kolkata': "Searching for the best orthopedic doctor in Kolkata? OPTM Healthcare offers AI-guided, non-surgical phytomedicine for lasting joint pain relief without surgery.",
   '/blog/best-pain-clinic-kolkata-optm-healthcare': "Looking for the best pain clinic in Kolkata for knee pain, osteoarthritis, or spondylitis? OPTM Healthcare's AI diagnostics and phytomedicine offer lasting relief without surgery.",
+  '/blog/best-orthopedic-doctor-kolkata-your-guide-to-natural-joint-pain-relief': "Searching for the best orthopedic doctor in Kolkata? For chronic joint pain, the best specialist may skip surgery and treat the root cause instead.",
 };
 
 export const INTERNAL_PATHS = new Set([
