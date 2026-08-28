@@ -128,6 +128,7 @@ export default function Kolkata() {
               { name: "Knee Joint Degeneration", url: "/knee-joint-degeneration-therapy-kolkata" },
               { name: "Migraine", url: "/migraine-specialist-kolkata" },
               { name: "Pain Management", url: "/pain-management-kolkata" },
+              { name: "Sciatica", url: "/sciatica-treatment-kolkata" },
               { name: "Fibrosis & Massage Therapy", url: "/fibrosis-massage-kolkata" },
               { name: "Varicose Veins", url: "/varicose-vein-relief-kolkata" },
               { name: "PCOS", url: "/pcos-natural-treatment-kolkata" },

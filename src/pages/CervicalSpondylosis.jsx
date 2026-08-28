@@ -110,7 +110,7 @@ export default function CervicalSpondylosisPage() {
               </motion.button>
               
               <Link
-                to={createPageUrl("OurProcess")}
+                to={createPageUrl("our-process")}
                 className="border-2 border-purple-700 text-purple-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-purple-50 transition-all duration-300 flex items-center justify-center"
               >
                 {t('common.learnMore')}

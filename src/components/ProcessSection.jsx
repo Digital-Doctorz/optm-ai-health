@@ -183,7 +183,7 @@ export default function ProcessSection() {
             className="flex justify-center mt-16 px-4"
           >
             <Link
-              to={createPageUrl("OurProcess")}
+              to={createPageUrl("our-process")}
               className="inline-flex items-center bg-primary text-primary-foreground px-10 py-4 rounded-[16px] font-bold text-lg hover:bg-primary/90 transition-all shadow-[0_10px_30px_rgba(76,29,149,0.2)] transform hover:-translate-y-1 group"
             >
               <span>Learn More About Our Process</span>

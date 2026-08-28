@@ -209,7 +209,7 @@ export default function AdvancedPhytotherapyPage() {
               ))}
             </div>
 
-            <Link to={createPageUrl("/plant-based-muscle-healing-study")}>
+            <Link to={createPageUrl("plant-based-muscle-healing-study")}>
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}

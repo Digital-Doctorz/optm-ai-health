@@ -27,7 +27,7 @@ export default function ServicesPage() {
 
   const servicePageMap = {
     'ai-assessment': '/ai-pain-diagnosis-test',
-    'phytotherapy': '/AdvancedPhytotherapy',
+    'phytotherapy': '/advanced-phytotherapy',
     'movement-rx': '/treatments',
     'cryotherapy': '/treatments',
   };

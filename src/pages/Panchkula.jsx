@@ -68,7 +68,7 @@ export default function Panchkula() {
         highlight: "That Finds the Root Cause.",
         location: "Panchkula, Tricity.",
       },
-      description: "Most Tricity patients come to us after months of physiotherapy, painkillers that stopped working, and being told surgery is the only option. Our AI reads 40+ biomarkers from your blood and pinpoints what everyone else missed — in one session, for ₹990. Serving Chandigarh, Mohali, Zirakpur & all of Tricity.",
+      description: "Most Tricity patients come to us after months of physiotherapy, painkillers that stopped working, and being told surgery is the only option. Our AI reads 40+ biomarkers from your blood and pinpoints what everyone else missed — in one session, for ₹990. Serving Chandigarh, Zirakpur & all of Tricity.",
       stats: { value: "5,000+", label: "Tricity Patients Healed" },
       icon: Brain
     }
@@ -96,7 +96,7 @@ export default function Panchkula() {
     },
     {
       name: "Sunita Sharma",
-      location: "Mohali",
+      location: "Tricity",
       rating: 5,
       review: "My knee arthritis was so bad I couldn't climb stairs. OPTM's natural treatment protocol saved me from knee replacement surgery. Six months later, I walk 5km daily without pain.",
       condition: "Knee Arthritis",
@@ -633,7 +633,7 @@ export default function Panchkula() {
                 Visit Our Panchkula Clinic
               </h2>
               <p className="text-lg text-gray-600">
-                Located in Sector 11 — easily accessible from Chandigarh, Mohali, Zirakpur & all of Tricity
+                Located in Sector 11 — easily accessible from Chandigarh, Zirakpur & all of Tricity
               </p>
             </motion.div>
 
@@ -906,6 +906,36 @@ export default function Panchkula() {
                   <li>
                     <Link to="/sciatica-treatment-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
                       <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Sciatica Treatment
+                    </Link>
+                  </li>
+                  <li>
+                    <Link to="/fibrosis-massage-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
+                      <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Fibrosis Massage Therapy
+                    </Link>
+                  </li>
+                  <li>
+                    <Link to="/migraine-specialist-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
+                      <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Migraine Specialist
+                    </Link>
+                  </li>
+                  <li>
+                    <Link to="/varicose-vein-relief-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
+                      <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Varicose Vein Relief
+                    </Link>
+                  </li>
+                  <li>
+                    <Link to="/pcos-natural-treatment-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
+                      <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> PCOS Natural Treatment
+                    </Link>
+                  </li>
+                  <li>
+                    <Link to="/urinary-incontinence-clinic-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
+                      <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Urinary Incontinence Clinic
+                    </Link>
+                  </li>
+                  <li>
+                    <Link to="/clinic-for-ankle-heel-spur-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
+                      <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Ankle &amp; Heel Spur Clinic
                     </Link>
                   </li>
                 </ul>
