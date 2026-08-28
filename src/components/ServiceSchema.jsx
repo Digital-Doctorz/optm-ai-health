@@ -8,7 +8,7 @@ import { useEffect } from 'react';
  *   <ServiceSchema
  *     name="Knee Osteoarthritis Treatment"
  *     description="Non-surgical reversal of Grade 1–3 knee OA using AI biomarker diagnostics and phyto-molecular therapy."
- *     url="/KneeOsteoarthritis"
+ *     url="/knee-osteoarthritis"
  *     serviceType="MedicalTherapy"
  *     conditions={["Knee Osteoarthritis", "Knee Pain", "Cartilage Damage"]}
  *     locations={["delhi","kolkata","panchkula"]}

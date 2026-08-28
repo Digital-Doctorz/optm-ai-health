@@ -653,11 +653,6 @@ function generateFAQs(post) {
 }
 
 function normalizePost(post) {
-  // Fix slug mismatches if needed
-  if (post.slug === 'revolutionizing-pain-management-with-ai') {
-    post.slug = 'revolutionizing-pain-management-ai';
-  }
-
   const normalized = {
     ...post,
     id: post.id || post.slug,
@@ -703,14 +698,9 @@ const BlogPost = {
   list: async (sortBy = '-publicationDate') => {
     try {
       // Build local data immediately (avoids hanging on API timeout during prerender)
-      const localDataMerged = [...blogData];
-      const fallbacks = getFallbackPosts();
-      fallbacks.forEach(fp => {
-        if (!localDataMerged.find(ld => ld.slug === fp.slug)) {
-          localDataMerged.push(fp);
-        }
-      });
-      const localPosts = localDataMerged.map(post => normalizePost(post));
+      // Only posts defined in blog-posts.json have prerendered HTML pages, so we
+      // exclude legacy fallback slugs here to avoid broken links on the /blog index.
+      const localPosts = blogData.map(post => normalizePost(post));
       localPosts.sort((a, b) => b.publicationDate - a.publicationDate);
 
       // Try API call with 1-second timeout; fall back to local data if it hangs
@@ -721,11 +711,14 @@ const BlogPost = {
             new Promise((_, reject) => setTimeout(() => reject(new Error('API timeout')), 1000))
           ]);
           if (apiPosts && apiPosts.length > 0) {
-            const normalizedApi = apiPosts.map(post => normalizePost(post));
-            const merged = [...normalizedApi];
-            localPosts.forEach(lp => {
-              if (!merged.find(ap => ap.slug === lp.slug)) {
-                merged.push(lp);
+            const localSlugs = new Set(blogData.map(p => p.slug));
+            const normalizedApi = apiPosts
+              .map(post => normalizePost(post))
+              .filter(p => localSlugs.has(p.slug));
+            const merged = [...localPosts];
+            normalizedApi.forEach(ap => {
+              if (!merged.find(m => m.slug === ap.slug)) {
+                merged.push(ap);
               }
             });
             return merged.sort((a, b) => b.publicationDate - a.publicationDate);
@@ -738,7 +731,7 @@ const BlogPost = {
       return localPosts;
     } catch (error) {
       console.error('[BlogPost] Error in list:', error);
-      return [...blogData, ...getFallbackPosts()].map(post => normalizePost(post));
+      return blogData.map(post => normalizePost(post));
     }
   },
 
@@ -746,12 +739,21 @@ const BlogPost = {
     try {
       // Direct lookup in both sources to ensure speed and accuracy
       const allPosts = await BlogPost.list();
-      const post = allPosts.find(p => p.slug === slug);
+      let post = allPosts.find(p => p.slug === slug);
       if (post) return post;
       
+      // Secondary fallthrough: legacy HERMES-style slugs with curated CONTENT_MAP body.
+      // Keep these pages client-rendered only (no prerendered HTML) — they are not
+      // linked from the /blog index, but old bookmarks / primary links at getBySlug still work.
+      post = getFallbackPosts().find(fp => fp.slug === slug);
+      if (post) return normalizePost(post);
+
       // Secondary safety check for specific slug normalization
       if (slug === 'revolutionizing-pain-management-with-ai') {
-        return allPosts.find(p => p.slug === 'revolutionizing-pain-management-ai');
+        return allPosts.find(p => p.slug === 'revolutionizing-pain-management-with-ai');
+      }
+      if (slug === 'revolutionizing-pain-management-ai') {
+        return allPosts.find(p => p.slug === 'revolutionizing-pain-management-with-ai');
       }
       
       return null;

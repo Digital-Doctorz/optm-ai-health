@@ -492,7 +492,6 @@ export const INTERNAL_PATHS = new Set([
   '/Settings',
   '/ContactUs',
   '/contactus',
-  '/contact-us',
 ]);
 
 /**

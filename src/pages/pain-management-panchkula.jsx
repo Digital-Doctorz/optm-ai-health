@@ -464,7 +464,7 @@ export default function PainManagementPanchkula() {
                 </span>
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Specialized treatment protocols for chronic pain conditions serving Panchkula, Chandigarh, Mohali, and the entire Tricity region
+                Specialized treatment protocols for chronic pain conditions serving Panchkula, Chandigarh, Zirakpur, and the entire Tricity region
               </p>
             </div>
 
@@ -777,7 +777,7 @@ export default function PainManagementPanchkula() {
           "about": { "@type": "MedicalCondition", "name": "Chronic Pain", "icd10Code": "G89.4" },
           "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
           "mainEntity": [
-            { "@type": "Question", "name": "Where is OPTM's Panchkula pain clinic located?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Panchkula is located in Sector 8, Panchkula, easily accessible from Chandigarh, Mohali, Zirakpur, and all Tricity areas. Same-week appointments available." } },
+            { "@type": "Question", "name": "Where is OPTM's Panchkula pain clinic located?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Panchkula is located in Sector 8, Panchkula, easily accessible from Chandigarh, Zirakpur, and all Tricity areas. Same-week appointments available." } },
             { "@type": "Question", "name": "What pain conditions does OPTM Panchkula treat?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Panchkula treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, neck pain, arthritis, and more. Each patient receives personalized treatment based on their unique biomarker profile." } },
             { "@type": "Question", "name": "Is the Panchkula treatment different from Delhi or Kolkata?", "acceptedAnswer": { "@type": "Answer", "text": "No — all OPTM clinics follow the same evidence-based, standardized protocol: AI biomarker diagnostics + pharmaceutical-grade phyto-molecular therapy. You receive identical quality care at any OPTM location." } }
           ]

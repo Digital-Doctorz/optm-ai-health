@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 
 /**
  * Panchkula-Specific FAQ Section
- * Addresses Tricity patient concerns (Chandigarh, Mohali, Panchkula)
+ * Addresses Tricity patient concerns (Chandigarh, Zirakpur, Panchkula)
  */
 export default function PanchkulaFAQSection() {
   const [expandedFAQ, setExpandedFAQ] = useState(null);
@@ -38,7 +38,7 @@ export default function PanchkulaFAQSection() {
     {
       question: "Which is better - OPTM Panchkula physiotherapy or other options for back pain?",
       answer: "While other clinics offer physiotherapy services, OPTM adds AI biomarker diagnostics that identify WHY physiotherapy alone often fails—underlying muscle degeneration, metabolic dysfunction, chronic inflammation. We combine targeted phytomolecular therapy with Movement RX exercises for 94% success in chronic back pain vs. 55-65% with physiotherapy alone.",
-      keywords: ["Fortis Mohali", "physiotherapy", "back pain"]
+      keywords: ["physiotherapy comparison", "back pain"]
     },
     {
       question: "Can OPTM help with knee pain from working at IT companies in Chandigarh?",

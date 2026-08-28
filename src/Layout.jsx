@@ -562,6 +562,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <li><Link to="/research" className="hover:text-white transition-colors">{t('footer.research')}</Link></li>
                   <li><Link to="/services" className="hover:text-white transition-colors">{t('footer.services')}</Link></li>
                   <li><Link to="/treatments" className="hover:text-white transition-colors">{t('footer.allTreatments')}</Link></li>
+                  <li><Link to="/contact-us" className="hover:text-white transition-colors">Contact Us</Link></li>
                   <li><Link to="/blog" className="hover:text-white transition-colors">{t('footer.blog')}</Link></li>
                   <li><Link to="/sitemap" className="hover:text-white transition-colors">{t('footer.siteMap')}</Link></li>
                   <li className="pt-2 mt-2 border-t border-gray-700/50">

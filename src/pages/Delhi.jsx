@@ -131,7 +131,8 @@ export default function Delhi() {
                   { name: "Varicose Veins", url: "/varicose-vein-relief-delhi" },
                   { name: "PCOS", url: "/pcos-natural-treatment-delhi" },
                   { name: "Urinary Incontinence", url: "/urinary-incontinence-clinic-delhi" },
-                  { name: "Knee Pain", url: "/knee-pain-treatment-delhi" }
+                  { name: "Knee Pain", url: "/knee-pain-treatment-delhi" },
+                  { name: "Ankle & Heel Spur", url: "/clinic-for-ankle-heel-spur-delhi" }
                 ].map((condition, i) => (
                   <Link key={i} to={condition.url} className="flex items-center justify-between p-4 bg-gray-50 rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
                     <span className="text-gray-700 group-hover:text-purple-700 font-medium">{condition.name}</span>

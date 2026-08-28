@@ -1,0 +1,654 @@
+{
+  "orphans": [],
+  "broken": [],
+  "toInternal": [
+    {
+      "t": "/llms-txt",
+      "from": [
+        "/about-us",
+        "/advanced-phytotherapy",
+        "/ai-pain-diagnosis-test",
+        "/ai-powered-diagnosis",
+        "/ai-powered-pain-management",
+        "/avoid-knee-replacement",
+        "/avoid-knee-surgery-protocol",
+        "/best-slipped-disc-treatment-delhi",
+        "/best-slipped-disc-treatment-kolkata",
+        "/best-slipped-disc-treatment-panchkula",
+        "/bio-musculo-index",
+        "/biomarker-diagnostics",
+        "/blog/5-natural-pain-management-tips-that-work",
+        "/blog/ai-biomarker-testing-pain-diagnosis",
+        "/blog/ai-diagnostics-revolutionizing-pain-management",
+        "/blog/ai-pain-diagnosis-97-percent-accuracy",
+        "/blog/ai-pain-diagnosis-kolkata",
+        "/blog/ai-vs-traditional-pain-diagnosis",
+        "/blog/avoid-knee-surgery-naturally",
+        "/blog/avoid-knee-surgery-protocol",
+        "/blog/best-orthopedic-doctor-kolkata",
+        "/blog/best-orthopedic-doctor-kolkata-your-guide-to-natural-joint-pain-relief",
+        "/blog/best-pain-clinic-kolkata-optm-healthcare",
+        "/blog/breakthrough-research-natural-pain-management-published",
+        "/blog/chandigarh-fitness-sports-injury-natural-treatment-panchkula",
+        "/blog/chronic-back-pain-specialist-near-me",
+        "/blog/chronic-back-pain-treatment-without-surgery",
+        "/blog/chronic-knee-pain-success-rate-research",
+        "/blog/chronic-pain-patient-success-stories",
+        "/blog/clinical-audit-35-years-data",
+        "/blog/delhi-air-pollution-joint-pain-inflammation",
+        "/blog/fibromyalgia-natural-treatment-success-stories",
+        "/blog/how-long-term-pain-affects-mental-health",
+        "/blog",
+        "/blog/knee-pain-non-surgical-therapy-kolkata",
+        "/blog/knee-pain-phytomedicine-heals-without-surgery",
+        "/blog/knee-replacement-surgery-kolkata-hidden-costs",
+        "/blog/kolkata-humidity-arthritis-monsoon-pain-relief",
+        "/blog/metabolic-markers-chemical-signal",
+        "/blog/natural-osteoarthritis-treatment-avoid-surgery",
+        "/blog/natural-osteoarthritis-treatment-success",
+        "/blog/natural-pain-relief-without-surgery",
+        "/blog/non-surgical-knee-pain-treatment-india",
+        "/blog/panchkula-government-employees-desk-job-pain-cervical-spondylosis",
+        "/blog/panchkula-standards-orthopedics",
+        "/blog/patient-success-story-pain-free-living",
+        "/blog/phytomedicine-osteoarthritis-grade-4",
+        "/blog/post-treatment-longevity-tips",
+        "/blog/revolutionizing-pain-management-with-ai",
+        "/blog/spinal-rehydration-science",
+        "/blog/wheelchair-to-marathon-patient-success",
+        "/blog/why-traditional-pain-management-fails",
+        "/cartilage-regeneration-knee",
+        "/cervical-spondylosis",
+        "/chronic-back-pain-treatment-delhi",
+        "/chronic-back-pain-treatment-kolkata",
+        "/chronic-back-pain-treatment-panchkula",
+        "/chronic-pain-treatment",
+        "/clinic-for-ankle-heel-spur-delhi",
+        "/clinic-for-ankle-heel-spur-kolkata",
+        "/clinic-for-ankle-heel-spur-panchkula",
+        "/contact-us",
+        "/degenerative-disc-disease",
+        "/delhi",
+        "/delhi-osteoarthritis-clinic",
+        "/dpmc-vs-optm",
+        "/expertise",
+        "/fibrosis-massage-delhi",
+        "/fibrosis-massage-kolkata",
+        "/fibrosis-massage-panchkula",
+        "/fibrosis-massage-safety",
+        "/fibrosis-therapy",
+        "/frozen-shoulder-therapy-delhi",
+        "/frozen-shoulder-therapy-kolkata",
+        "/frozen-shoulder-therapy-panchkula",
+        "/",
+        "/jiva-ayurveda-vs-optm",
+        "/knee-bursitis",
+        "/knee-cartilage-damage",
+        "/knee-cartilage-repair",
+        "/knee-joint-degeneration-therapy-delhi",
+        "/knee-joint-degeneration-therapy-kolkata",
+        "/knee-joint-degeneration-therapy-panchkula",
+        "/knee-oa-natural-treatment",
+        "/knee-oa-reversal",
+        "/knee-osteoarthritis",
+        "/knee-pain",
+        "/knee-pain-treatment-delhi",
+        "/knee-tendonitis",
+        "/kolkata",
+        "/kolkata-osteoarthritis-clinic",
+        "/migraine-specialist-delhi",
+        "/migraine-specialist-kolkata",
+        "/migraine-specialist-panchkula",
+        "/natural-pain-relief",
+        "/non-surgical-knee-guide",
+        "/non-surgical-pain-management",
+        "/non-surgical-treatments",
+        "/our-process",
+        "/pain-management-delhi",
+        "/pain-management-kolkata",
+        "/pain-management-panchkula",
+        "/panchkula",
+        "/patient-stories",
+        "/pcos-natural-treatment-delhi",
+        "/pcos-natural-treatment-kolkata",
+        "/pcos-natural-treatment-panchkula",
+        "/phytotherapy-knee-pain",
+        "/plant-based-muscle-healing-study",
+        "/qi-spine-vs-optm",
+        "/regenerative-medicine",
+        "/research",
+        "/sciatica",
+        "/sciatica-treatment-delhi",
+        "/sciatica-treatment-kolkata",
+        "/sciatica-treatment-panchkula",
+        "/services",
+        "/sitemap",
+        "/spine-pain-treatment",
+        "/terms-and-conditions",
+        "/treatments",
+        "/urinary-incontinence-clinic-delhi",
+        "/urinary-incontinence-clinic-kolkata",
+        "/urinary-incontinence-clinic-panchkula",
+        "/varicose-vein-relief-delhi",
+        "/varicose-vein-relief-kolkata",
+        "/varicose-vein-relief-panchkula"
+      ]
+    }
+  ],
+  "toRedirect": [],
+  "chains": [],
+  "mohali": [],
+  "mismatch": [],
+  "counts": [
+    {
+      "path": "/sitemap",
+      "n": 122
+    },
+    {
+      "path": "/blog",
+      "n": 107
+    },
+    {
+      "path": "/blog/ai-vs-traditional-pain-diagnosis",
+      "n": 103
+    },
+    {
+      "path": "/blog/best-pain-clinic-kolkata-optm-healthcare",
+      "n": 100
+    },
+    {
+      "path": "/blog/best-orthopedic-doctor-kolkata",
+      "n": 99
+    },
+    {
+      "path": "/blog/ai-biomarker-testing-pain-diagnosis",
+      "n": 98
+    },
+    {
+      "path": "/blog/ai-diagnostics-revolutionizing-pain-management",
+      "n": 98
+    },
+    {
+      "path": "/blog/ai-pain-diagnosis-97-percent-accuracy",
+      "n": 98
+    },
+    {
+      "path": "/blog/ai-pain-diagnosis-kolkata",
+      "n": 98
+    },
+    {
+      "path": "/blog/avoid-knee-surgery-naturally",
+      "n": 98
+    },
+    {
+      "path": "/blog/avoid-knee-surgery-protocol",
+      "n": 98
+    },
+    {
+      "path": "/blog/best-orthopedic-doctor-kolkata-your-guide-to-natural-joint-pain-relief",
+      "n": 98
+    },
+    {
+      "path": "/blog/breakthrough-research-natural-pain-management-published",
+      "n": 98
+    },
+    {
+      "path": "/blog/chandigarh-fitness-sports-injury-natural-treatment-panchkula",
+      "n": 98
+    },
+    {
+      "path": "/blog/chronic-back-pain-specialist-near-me",
+      "n": 98
+    },
+    {
+      "path": "/blog/chronic-back-pain-treatment-without-surgery",
+      "n": 98
+    },
+    {
+      "path": "/blog/chronic-knee-pain-success-rate-research",
+      "n": 98
+    },
+    {
+      "path": "/blog/chronic-pain-patient-success-stories",
+      "n": 98
+    },
+    {
+      "path": "/blog/clinical-audit-35-years-data",
+      "n": 98
+    },
+    {
+      "path": "/blog/delhi-air-pollution-joint-pain-inflammation",
+      "n": 98
+    },
+    {
+      "path": "/blog/fibromyalgia-natural-treatment-success-stories",
+      "n": 98
+    },
+    {
+      "path": "/blog/knee-pain-phytomedicine-heals-without-surgery",
+      "n": 98
+    },
+    {
+      "path": "/blog/knee-replacement-surgery-kolkata-hidden-costs",
+      "n": 98
+    },
+    {
+      "path": "/blog/kolkata-humidity-arthritis-monsoon-pain-relief",
+      "n": 98
+    },
+    {
+      "path": "/blog/metabolic-markers-chemical-signal",
+      "n": 98
+    },
+    {
+      "path": "/blog/natural-osteoarthritis-treatment-avoid-surgery",
+      "n": 98
+    },
+    {
+      "path": "/blog/natural-osteoarthritis-treatment-success",
+      "n": 98
+    },
+    {
+      "path": "/blog/natural-pain-relief-without-surgery",
+      "n": 98
+    },
+    {
+      "path": "/blog/non-surgical-knee-pain-treatment-india",
+      "n": 98
+    },
+    {
+      "path": "/blog/panchkula-government-employees-desk-job-pain-cervical-spondylosis",
+      "n": 98
+    },
+    {
+      "path": "/blog/panchkula-standards-orthopedics",
+      "n": 98
+    },
+    {
+      "path": "/blog/patient-success-story-pain-free-living",
+      "n": 98
+    },
+    {
+      "path": "/blog/phytomedicine-osteoarthritis-grade-4",
+      "n": 98
+    },
+    {
+      "path": "/blog/post-treatment-longevity-tips",
+      "n": 98
+    },
+    {
+      "path": "/blog/revolutionizing-pain-management-with-ai",
+      "n": 98
+    },
+    {
+      "path": "/blog/spinal-rehydration-science",
+      "n": 98
+    },
+    {
+      "path": "/blog/wheelchair-to-marathon-patient-success",
+      "n": 98
+    },
+    {
+      "path": "/blog/why-traditional-pain-management-fails",
+      "n": 98
+    },
+    {
+      "path": "/blog/5-natural-pain-management-tips-that-work",
+      "n": 96
+    },
+    {
+      "path": "/blog/how-long-term-pain-affects-mental-health",
+      "n": 96
+    },
+    {
+      "path": "/blog/knee-pain-non-surgical-therapy-kolkata",
+      "n": 96
+    },
+    {
+      "path": "/pain-management-delhi",
+      "n": 96
+    },
+    {
+      "path": "/panchkula",
+      "n": 90
+    },
+    {
+      "path": "/delhi",
+      "n": 84
+    },
+    {
+      "path": "/kolkata",
+      "n": 84
+    },
+    {
+      "path": "/non-surgical-knee-guide",
+      "n": 84
+    },
+    {
+      "path": "/knee-pain",
+      "n": 81
+    },
+    {
+      "path": "/pain-management-kolkata",
+      "n": 81
+    },
+    {
+      "path": "/knee-pain-treatment-delhi",
+      "n": 78
+    },
+    {
+      "path": "/regenerative-medicine",
+      "n": 78
+    },
+    {
+      "path": "/non-surgical-treatments",
+      "n": 76
+    },
+    {
+      "path": "/pain-management-panchkula",
+      "n": 76
+    },
+    {
+      "path": "/avoid-knee-replacement",
+      "n": 75
+    },
+    {
+      "path": "/cartilage-regeneration-knee",
+      "n": 75
+    },
+    {
+      "path": "/phytotherapy-knee-pain",
+      "n": 75
+    },
+    {
+      "path": "/services",
+      "n": 75
+    },
+    {
+      "path": "/knee-bursitis",
+      "n": 74
+    },
+    {
+      "path": "/knee-cartilage-damage",
+      "n": 74
+    },
+    {
+      "path": "/knee-oa-natural-treatment",
+      "n": 74
+    },
+    {
+      "path": "/knee-osteoarthritis",
+      "n": 74
+    },
+    {
+      "path": "/knee-tendonitis",
+      "n": 74
+    },
+    {
+      "path": "/non-surgical-pain-management",
+      "n": 73
+    },
+    {
+      "path": "/treatments",
+      "n": 73
+    },
+    {
+      "path": "/cervical-spondylosis",
+      "n": 72
+    },
+    {
+      "path": "/",
+      "n": 72
+    },
+    {
+      "path": "/advanced-phytotherapy",
+      "n": 71
+    },
+    {
+      "path": "/chronic-back-pain-treatment-delhi",
+      "n": 71
+    },
+    {
+      "path": "/delhi-osteoarthritis-clinic",
+      "n": 71
+    },
+    {
+      "path": "/fibrosis-therapy",
+      "n": 71
+    },
+    {
+      "path": "/knee-cartilage-repair",
+      "n": 71
+    },
+    {
+      "path": "/knee-oa-reversal",
+      "n": 71
+    },
+    {
+      "path": "/patient-stories",
+      "n": 71
+    },
+    {
+      "path": "/chronic-pain-treatment",
+      "n": 70
+    },
+    {
+      "path": "/kolkata-osteoarthritis-clinic",
+      "n": 70
+    },
+    {
+      "path": "/natural-pain-relief",
+      "n": 70
+    },
+    {
+      "path": "/spine-pain-treatment",
+      "n": 70
+    },
+    {
+      "path": "/ai-powered-diagnosis",
+      "n": 68
+    },
+    {
+      "path": "/sciatica",
+      "n": 68
+    },
+    {
+      "path": "/best-slipped-disc-treatment-delhi",
+      "n": 67
+    },
+    {
+      "path": "/chronic-back-pain-treatment-panchkula",
+      "n": 67
+    },
+    {
+      "path": "/contact-us",
+      "n": 67
+    },
+    {
+      "path": "/degenerative-disc-disease",
+      "n": 67
+    },
+    {
+      "path": "/frozen-shoulder-therapy-delhi",
+      "n": 67
+    },
+    {
+      "path": "/knee-joint-degeneration-therapy-panchkula",
+      "n": 67
+    },
+    {
+      "path": "/research",
+      "n": 67
+    },
+    {
+      "path": "/terms-and-conditions",
+      "n": 67
+    },
+    {
+      "path": "/about-us",
+      "n": 66
+    },
+    {
+      "path": "/ai-pain-diagnosis-test",
+      "n": 66
+    },
+    {
+      "path": "/ai-powered-pain-management",
+      "n": 66
+    },
+    {
+      "path": "/avoid-knee-surgery-protocol",
+      "n": 66
+    },
+    {
+      "path": "/best-slipped-disc-treatment-kolkata",
+      "n": 66
+    },
+    {
+      "path": "/best-slipped-disc-treatment-panchkula",
+      "n": 66
+    },
+    {
+      "path": "/bio-musculo-index",
+      "n": 66
+    },
+    {
+      "path": "/biomarker-diagnostics",
+      "n": 66
+    },
+    {
+      "path": "/chronic-back-pain-treatment-kolkata",
+      "n": 66
+    },
+    {
+      "path": "/clinic-for-ankle-heel-spur-delhi",
+      "n": 66
+    },
+    {
+      "path": "/clinic-for-ankle-heel-spur-kolkata",
+      "n": 66
+    },
+    {
+      "path": "/clinic-for-ankle-heel-spur-panchkula",
+      "n": 66
+    },
+    {
+      "path": "/dpmc-vs-optm",
+      "n": 66
+    },
+    {
+      "path": "/expertise",
+      "n": 66
+    },
+    {
+      "path": "/fibrosis-massage-delhi",
+      "n": 66
+    },
+    {
+      "path": "/fibrosis-massage-kolkata",
+      "n": 66
+    },
+    {
+      "path": "/fibrosis-massage-panchkula",
+      "n": 66
+    },
+    {
+      "path": "/fibrosis-massage-safety",
+      "n": 66
+    },
+    {
+      "path": "/frozen-shoulder-therapy-kolkata",
+      "n": 66
+    },
+    {
+      "path": "/frozen-shoulder-therapy-panchkula",
+      "n": 66
+    },
+    {
+      "path": "/jiva-ayurveda-vs-optm",
+      "n": 66
+    },
+    {
+      "path": "/knee-joint-degeneration-therapy-delhi",
+      "n": 66
+    },
+    {
+      "path": "/knee-joint-degeneration-therapy-kolkata",
+      "n": 66
+    },
+    {
+      "path": "/migraine-specialist-delhi",
+      "n": 66
+    },
+    {
+      "path": "/migraine-specialist-kolkata",
+      "n": 66
+    },
+    {
+      "path": "/migraine-specialist-panchkula",
+      "n": 66
+    },
+    {
+      "path": "/our-process",
+      "n": 66
+    },
+    {
+      "path": "/pcos-natural-treatment-delhi",
+      "n": 66
+    },
+    {
+      "path": "/pcos-natural-treatment-kolkata",
+      "n": 66
+    },
+    {
+      "path": "/pcos-natural-treatment-panchkula",
+      "n": 66
+    },
+    {
+      "path": "/plant-based-muscle-healing-study",
+      "n": 66
+    },
+    {
+      "path": "/qi-spine-vs-optm",
+      "n": 66
+    },
+    {
+      "path": "/sciatica-treatment-delhi",
+      "n": 66
+    },
+    {
+      "path": "/sciatica-treatment-kolkata",
+      "n": 66
+    },
+    {
+      "path": "/sciatica-treatment-panchkula",
+      "n": 66
+    },
+    {
+      "path": "/urinary-incontinence-clinic-delhi",
+      "n": 66
+    },
+    {
+      "path": "/urinary-incontinence-clinic-kolkata",
+      "n": 66
+    },
+    {
+      "path": "/urinary-incontinence-clinic-panchkula",
+      "n": 66
+    },
+    {
+      "path": "/varicose-vein-relief-delhi",
+      "n": 66
+    },
+    {
+      "path": "/varicose-vein-relief-kolkata",
+      "n": 66
+    },
+    {
+      "path": "/varicose-vein-relief-panchkula",
+      "n": 66
+    }
+  ],
+  "noOut": [],
+  "missingDist": []
+}
