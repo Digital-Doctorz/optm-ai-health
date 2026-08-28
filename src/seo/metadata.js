@@ -22,6 +22,7 @@ import {
   INTERNAL_PATHS,
   shouldIndexPage as _shouldIndex,
   normalizePath,
+  toCanonicalPath,
   truncate,
   canonicalUrl,
 } from './constants.js';
@@ -41,6 +42,8 @@ const MAX_DESCRIPTION = 160;
  */
 export function getTitle(path, pageData = {}) {
   const p = normalizePath(path);
+  const canonicalKey = toCanonicalPath(p);
+  if (STATIC_TITLES[canonicalKey]) return STATIC_TITLES[canonicalKey];
   if (STATIC_TITLES[p]) return STATIC_TITLES[p];
   if (pageData.title) {
     const suffix = ` — ${SITE_NAME}`;
@@ -58,6 +61,8 @@ export function getTitle(path, pageData = {}) {
  */
 export function getDescription(path, pageData = {}) {
   const p = normalizePath(path);
+  const canonicalKey = toCanonicalPath(p);
+  if (STATIC_DESCRIPTIONS[canonicalKey]) return truncate(STATIC_DESCRIPTIONS[canonicalKey], MAX_DESCRIPTION);
   if (STATIC_DESCRIPTIONS[p]) return truncate(STATIC_DESCRIPTIONS[p], MAX_DESCRIPTION);
   if (pageData.description) return truncate(pageData.description, MAX_DESCRIPTION);
   return truncate(DEFAULT_DESCRIPTION, MAX_DESCRIPTION);
