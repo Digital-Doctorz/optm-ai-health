@@ -3,7 +3,6 @@ import { Shield, Brain, Heart } from 'lucide-react';
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
 import { useLanguage } from '@/components/hooks/useLanguage';
-import LocalBusinessSchema from '../components/LocalBusinessSchema';
 import HighTrafficKeywords from '../components/HighTrafficKeywords';
 import BiologicalProblemSection from '../components/home/BiologicalProblemSection';
 
@@ -103,7 +102,6 @@ export default function Home() {
 
   return (
     <>
-      <LocalBusinessSchema />
       <HighTrafficKeywords city="Delhi" />
       <HighTrafficKeywords city="Kolkata" />
       <HighTrafficKeywords city="Panchkula" />

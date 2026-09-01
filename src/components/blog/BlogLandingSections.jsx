@@ -374,7 +374,7 @@ export const LocationFinder = ({ isNested = false }) => {
       title: 'Delhi Clinic',
       img: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80',
       addr: 'F,38 Block-F, South Extension-1\nNew Delhi - 110049',
-      phone: '+91-8981-5388-11'
+      phone: '+91-11-4059-5555'
     },
     {
       id: 'kolkata',
@@ -382,7 +382,7 @@ export const LocationFinder = ({ isNested = false }) => {
       title: 'Kolkata (HO)',
       img: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80',
       addr: '145, Rash Behari Avenue, Gariahat\nKolkata - 700029',
-      phone: '+91-8276-9953-88'
+      phone: '+91-33-4008-5555'
     },
     {
       id: 'panchkula',
