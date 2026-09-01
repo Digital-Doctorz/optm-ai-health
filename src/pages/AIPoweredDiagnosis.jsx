@@ -4,7 +4,6 @@ import { Brain, Target, TrendingUp, Award, CheckCircle, ArrowRight, Sparkles, Da
 import { Link } from 'react-router-dom';
 import AppointmentModal from '@/components/AppointmentModal';
 import { useLanguage } from '@/components/hooks/useLanguage';
-import LocalBusinessSchema from '@/components/LocalBusinessSchema';
 import HighTrafficKeywords from '@/components/HighTrafficKeywords';
 import MedicalSafetyDisclaimer from '@/components/MedicalSafetyDisclaimer';
 import MedicalCitationBlock from '@/components/MedicalCitationBlock';
@@ -137,7 +136,6 @@ export default function AIPoweredDiagnosisPage() {
         ]}
       />
       <EnhancedLocalBusinessSchema location="all" />
-      <LocalBusinessSchema />
       <HighTrafficKeywords city="Delhi" />
       <HighTrafficKeywords city="Kolkata" />
       <HighTrafficKeywords city="Panchkula" />

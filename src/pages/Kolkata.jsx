@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, MapPin, Phone, Award, Shield, Activity } from 'lucide-react';
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
-import LocalBusinessSchema from '../components/LocalBusinessSchema';
 import HeroSection from '../components/HeroSection';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import AppointmentModal from '../components/AppointmentModal';
@@ -26,7 +25,6 @@ export default function Kolkata() {
 
   return (
     <>
-      <LocalBusinessSchema />
       <SEOOptimizer page={{ name: 'Kolkata', url: '/kolkata' }} customSchema={schema} />
 
       <div className="sr-only">
@@ -170,7 +168,7 @@ export default function Kolkata() {
             { q: "Where is OPTM Kolkata located?", a: "OPTM Kolkata is located at 145, Rash Behari Avenue, Gariahat, conveniently accessible from Ballygunge, Tollygunge, Jadavpur, Lake Gardens, and all parts of Kolkata. We serve patients from across West Bengal and neighboring states." },
             { q: "What makes OPTM Kolkata different from other pain clinics in the city?", a: "Unlike Daradia Pain Clinic (interventional injections) or Samobathi (physiotherapy), OPTM uses AI biomarker diagnostics with phyto-molecular therapy — no injections, no drugs, no surgery. We treat the molecular root cause, not just symptoms." },
             { q: "Does OPTM Kolkata offer the same treatment as the Delhi clinic?", a: "Yes — all OPTM clinics follow the same standardized, evidence-based protocol. You receive identical quality care whether you visit Delhi, Kolkata, or Panchkula, with the same AI diagnostics and phyto-molecular therapy." },
-            { q: "How do I book an appointment at OPTM Kolkata?", a: "Book online by clicking the 'Book Assessment' button, or call +91-33-6826-8888. We offer same-week appointments and flexible scheduling." }
+            { q: "How do I book an appointment at OPTM Kolkata?", a: "Book online by clicking the 'Book Assessment' button, or call +91-33-4008-5555. We offer same-week appointments and flexible scheduling." }
           ].map((faq, i) => (
             <details key={i} className="group bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
               <summary className="flex items-center justify-between p-5 cursor-pointer list-none">

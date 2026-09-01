@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
-import LocalBusinessSchema from '../components/LocalBusinessSchema';
 import HeroSection from '../components/HeroSection';
 import { Link } from 'react-router-dom';
 import { ArrowRight, MapPin, Phone, Award, Shield, Activity } from 'lucide-react';
@@ -27,7 +26,6 @@ export default function Delhi() {
 
   return (
     <>
-      <LocalBusinessSchema />
       <SEOOptimizer page={{ name: 'Delhi', url: '/delhi' }} customSchema={schema} />
 
       <div className="sr-only">

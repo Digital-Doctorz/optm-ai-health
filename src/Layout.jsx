@@ -675,7 +675,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <div>
                     <Link to="/pain-management-delhi" className="text-white font-semibold text-sm hover:text-green-400 transition-colors">Delhi – South Extension</Link>
                     <p className="text-gray-400 text-xs mt-0.5 leading-relaxed">F-38, Block-F, South Extension-1, New Delhi</p>
-                    <a href="tel:+919555955595" className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">+91-8981-5388-11</a>
+                    <a href="tel:+911140595555" className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">+91-11-4059-5555</a>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
@@ -685,7 +685,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <div>
                     <Link to="/pain-management-kolkata" className="text-white font-semibold text-sm hover:text-green-400 transition-colors">Kolkata – Gariahat</Link>
                     <p className="text-gray-400 text-xs mt-0.5 leading-relaxed">145, Rash Behari Avenue, Gariahat, Kolkata</p>
-                    <a href="tel:+919555955595" className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">+91-8276-9953-88</a>
+                    <a href="tel:+913340085555" className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">+91-33-4008-5555</a>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">

@@ -23,7 +23,6 @@ import {
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '../components/AppointmentModal';
 import SEOOptimizer from '../components/SEOOptimizer';
-import LocalBusinessSchema from '../components/LocalBusinessSchema';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import EnhancedLocalBusinessSchema from '../components/EnhancedLocalBusinessSchema';
 import HighTrafficKeywords from '../components/HighTrafficKeywords';
@@ -195,7 +194,6 @@ export default function Panchkula() {
         currentPage={{ name: "Panchkula Pain Management Clinic", url: "/panchkula" }}
       />
       <EnhancedLocalBusinessSchema location="panchkula" />
-      <LocalBusinessSchema />
       <HighTrafficKeywords city="Panchkula" />
       <SEOOptimizer
         page={{ name: 'Panchkula', url: '/panchkula' }}

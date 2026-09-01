@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
-import LocalBusinessSchema from '../components/LocalBusinessSchema';
 import HeroSection from '../components/HeroSection';
 import { MapPin, Phone } from 'lucide-react';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
@@ -23,7 +22,6 @@ export default function ContactUs() {
 
   return (
     <>
-      <LocalBusinessSchema />
       <SEOOptimizer page={{ name: 'Contact Us', url: '/contact-us' }} customSchema={schema} />
 
       <div className="sr-only">
