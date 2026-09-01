@@ -40,6 +40,8 @@ export default function SitemapPage() {
         { url: "/blog", text: "Blog" },
         { url: "/sitemap", text: "Sitemap" },
         { url: "/llms-txt", text: "AI Crawler Reference" },
+        { url: "/contact-us", text: "Contact Us" },
+        { url: "/terms-and-conditions", text: "Terms & Conditions" },
       ]
     },
     {
@@ -216,6 +218,31 @@ export default function SitemapPage() {
         { url: "/biomarker-diagnostics", text: "Biomarker Diagnostics" },
         { url: "/ai-pain-diagnosis-test", text: "AI Pain Diagnosis Test" },
         { url: "/plant-based-muscle-healing-study", text: "Plant-Based Muscle Healing Study" },
+      ]
+    },
+    {
+      icon: Stethoscope,
+      title: "Location-Specific Care",
+      links: [
+        { url: "/delhi", text: "Delhi Hub" },
+        { url: "/kolkata", text: "Kolkata Hub" },
+        { url: "/panchkula", text: "Panchkula Hub" },
+        { url: "/sciatica-treatment-delhi", text: "Sciatica Treatment Delhi" },
+        { url: "/sciatica-treatment-kolkata", text: "Sciatica Treatment Kolkata" },
+        { url: "/clinic-for-ankle-heel-spur-delhi", text: "Heel Spur Clinic Delhi" },
+        { url: "/clinic-for-ankle-heel-spur-panchkula", text: "Heel Spur Clinic Panchkula" },
+        { url: "/fibrosis-massage-safety", text: "Fibrosis Massage Safety" },
+        { url: "/knee-cartilage-repair", text: "Knee Cartilage Repair" },
+        { url: "/knee-oa-reversal", text: "Knee OA Reversal" },
+      ]
+    },
+    {
+      icon: BookOpen,
+      title: "Compare OPTM",
+      links: [
+        { url: "/qi-spine-vs-optm", text: "OPTM vs Qi Spine" },
+        { url: "/dpmc-vs-optm", text: "OPTM vs DPMC" },
+        { url: "/jiva-ayurveda-vs-optm", text: "OPTM vs Jiva Ayurveda" },
       ]
     },
     {
