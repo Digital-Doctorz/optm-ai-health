@@ -31,6 +31,20 @@
   status = 301
   force = true
 
+# Sitemap redirects — /sitemap (HTML page) → /sitemap.xml (real XML)
+# This MUST come before the SPA fallback so Google gets XML not HTML.
+[[redirects]]
+  from = "/sitemap"
+  to = "/sitemap.xml"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sitemap/"
+  to = "/sitemap.xml"
+  status = 301
+  force = true
+
 # SPA fallback — MUST be last. Only kicks in for routes that don't have a
 # pre-rendered dist/{route}/index.html. Crawlers and users hitting an
 # unknown path get the same React shell, which then routes client-side.
@@ -63,11 +77,20 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
-# Sitemap and robots.txt — short cache so updates ship quickly
+# Sitemap XML — explicit Content-Type prevents Google treating it as HTML
 [[headers]]
-  for = "/sitemap*.xml"
+  for = "/sitemap.xml"
   [headers.values]
+    Content-Type = "application/xml; charset=utf-8"
     Cache-Control = "public, max-age=3600, must-revalidate"
+    X-Content-Type-Options = "nosniff"
+
+[[headers]]
+  for = "/sitemap-index.xml"
+  [headers.values]
+    Content-Type = "application/xml; charset=utf-8"
+    Cache-Control = "public, max-age=3600, must-revalidate"
+    X-Content-Type-Options = "nosniff"
 
 [[headers]]
   for = "/robots.txt"
