@@ -367,7 +367,7 @@ export function getServiceSchema({ name, description, url, areaServed = [], prov
 
 /* ----------------------------- Article (blog) -------------------------- */
 
-export function getArticleSchema({ title, description, image, datePublished, author, slug }) {
+export function getArticleSchema({ title, description, image, datePublished, author, authorImage, authorUrl, slug }) {
   return {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -380,6 +380,8 @@ export function getArticleSchema({ title, description, image, datePublished, aut
     author: {
       '@type': 'Person',
       name: author || 'OPTM Healthcare Editorial Team',
+      ...(authorImage ? { image: authorImage } : {}),
+      ...(authorUrl ? { url: authorUrl, sameAs: [authorUrl] } : {}),
     },
     publisher: {
       '@type': 'Organization',
@@ -500,13 +502,16 @@ export function buildSchemaGraph(path, pageData = {}) {
 
   // Blog article
   if (p.startsWith('/blog/') && pageData.title) {
+    const authorName = pageData.author || 'OPTM Healthcare Editorial Team';
     graph.push(
       getArticleSchema({
         title: pageData.title,
         description: pageData.description,
-        image: pageData.ogImage,
+        image: pageData.ogImage || pageData.image,
         datePublished: pageData.datePublished,
-        author: pageData.author,
+        author: authorName,
+        authorImage: pageData.authorImage,
+        authorUrl: /ganguly/i.test(authorName) ? PHYSICIAN.url : undefined,
         slug: p.replace('/blog/', ''),
       })
     );

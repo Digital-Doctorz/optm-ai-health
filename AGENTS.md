@@ -65,6 +65,10 @@
 - **Updated `DEFAULT_KEYWORDS` and `DEFAULT_DESCRIPTION`** in metadata.js: Expanded from 6 to 15 keywords, description now covers chronic pain, back pain, sciatica, arthritis
 - **Formatted all 36 blog posts** with professional HTML structure: semantic H2/H3 with inline styles, `<hr>` section separators, FAQ sections with Q&A pairs, CTA blocks, cited-stat formatting, and deduplicated definition blocks
 - **Created `src/seo/blog-format-template.md`**: reusable formatting guide and inline-style reference for all future blog content
+- **Fixed blog Article schema author wiring (E-E-A-T)**: `getBlogRoutes()` pageData now maps `author` from `authorName`/`author` (fallback "OPTM Healthcare Editorial Team") plus `authorBio`/`authorTitle`/`authorImage`; `getArticleSchema()` now injects `image`, `url`, and `sameAs` on the Person (Dr. Apurba Ganguly → PHYSICIAN.url `/about-us`). Verified in prerendered HTML: `/blog/knee-pain-phytomedicine-heals-without-surgery` Article author = "Dr. Apurba Ganguly" with image + url. Full build: 140 pages prerendered, 0 failures
+- **Created 5 strategic SEO plan deliverables in `docs/seo/`**: SEO-STRATEGY.md (positioning "AI-first, root-cause, non-surgical pain care", keyword clusters, KPI table w/ labeled estimates, quality gates, next-5 actions), COMPETITOR-ANALYSIS.md (5 India competitors incl. Eshna Pain, Dr. Amod Manocha removemypain.com, Samobathi Pain, Trinity, Pain Medics + gap matrix), CONTENT-CALENDAR.md (7 thin knee pages ≥800 words + 12-month blog calendar + E-E-A-T/local/GEO checklists), IMPLEMENTATION-ROADMAP.md (4 phases, dependency map, risk register), SITE-STRUCTURE.md (current 127-URL map → target hub-and-spoke, internal-linking rules, location-page gates 30/50 limits)
+- **Resolved stale "blocked" items**: verified `/contact-us` (H1 "Contact OPTM Healthcare", 1 @graph, ~70KB) and `/bio-musculo-index` (~81KB, H1+schema) render real prereendered content; removed from Blocked. "spinner=True" was a false positive from `loading="lazy"` regex
+- **Verified PascalCase internal links CLEAN**: only remaining upper-segment refs are intentional data keys (`INTERNAL_PATHS`, faq-data `/BioMusculoIndex`, routes.js `"/KneeOsteoarthritis"`, seoConfig). No component/nav/footer/breadcrumb PascalCase links remain (audit log: `internal-links-audit.json`)
 
 ### Keyword Integration Rules (for future content)
 - **Primary keywords** → H1, title tag, first paragraph
@@ -86,12 +90,11 @@
 - (none)
 
 ### Blocked
-- `/contact-us` has no route in pages.config.js — cannot be fixed via prerender; needs either a new page or acknowledgement
-- `/bio-musculo-index` page does not exist in dist build — only bio-musculo-dial.png and bio-musculo-ui.png assets exist; route or build artifact may be missing
 - Apify API token not yet requested — will be needed for backlink, SERP, and competitor gap analysis
 
 ### Known Non-Critical Issues
-- **~150+ PascalCase internal links** remain in Layout.jsx nav/footer, sitemap.jsx, component links, and page-level breadcrumbs. These all work because pages.config.js has dual PascalCase+kebab-case route entries, but linking to canonical kebab-case URLs is ideal for link equity consolidation.
+- **No PascalCase internal links remain in components** — verified clean. Intentional PascalCase data keys remain in `pages.config.js` route map and `INTERNAL_PATHS` (works via dual route entries); canonical URLs all kebab-case.
+- **Pre-existing build-log noise**: prerender streams `[Request Failed]` warnings for `images.unsplash.com` on blog pages (external image CDN fetch during prerender) — warnings only, not page failures.
 
 ## Key Decisions
 - Centralized all FAQ data in `src/seo/faq-data.js` keyed by normalized path, matching existing SEO data flow
@@ -108,10 +111,12 @@
 - City hub links added to nav/footer with secondary visual treatment (grey dots vs green dots, secondary text styling) to distinguish from primary clinic pages
 
 ## Next Steps
-1. Expand thin content on 7 knee/info pages from ~55KB to richer body content
-2. Deploy production build and verify with Google Rich Results / Search Console
-3. (Optional) Fix remaining SEO audit items: truncated titles/descriptions on blog pages
-4. Request Apify API token for backlink/SERP/competitor gap audit
+1. Push Phase 1 to `main` for Netlify auto-deploy (this commit: docs/seo/ + blog author schema)
+2. User action (from IMPLEMENTATION-ROADMAP Phase 1): grant GSC + GA4 (with events) access; verify Google Business Profile for all 3 clinics (esp. Panchkula lead play)
+3. Expand thin content on 7 knee/info pages to ≥800 words (see docs/seo/CONTENT-CALENDAR.md) — content approval needed from Dr. Ganguly
+4. Add `ContactPage` schema type to `/contact-us` (low-risk gap; see docs/seo/SITE-STRUCTURE.md)
+5. Request Apify API token for backlink/SERP/competitor gap audit
+6. (Optional) Fix remaining SEO audit items: truncated titles/descriptions on blog pages
 
 ## Critical Context
 - Root cause of duplicate H1: `index.html` `<noscript><main><h1>...</h1></main></noscript>` fallback block appearing before real H1 in prerendered HTML
@@ -125,8 +130,7 @@
 - Root cause of PascalCase links: `/AboutUs` was hardcoded in Layout.jsx nav, MedicalBusinessSchema.jsx, AboutUs.jsx, LlmsTxt.jsx, and sitemap.jsx — none used the kebab-case `/about-us`
 - Root cause of city routing bug: Layout.jsx `getActiveRoute` default (Delhi) branch had `basePath === "rheumatoid"` returning `/rheumatoid-arthritis-relief-kolkata` instead of `-delhi`
 - **Root cause of empty blog pages**: `BlogPost.list()` attempted `base44.entities.BlogPost.list(sortBy)` (external API call to base44.app) before building local data. During prerender, this API call could hang indefinitely, exceeding the 3000ms settle time before the fallback to local data executed. Fix: build local data synchronously first, then race the API call with a 1-second timeout.
-- `/contact-us` has no route in pages.config.js — user's shell-only report cannot be fixed via prerender
-- `/bio-musculo-index` build artifact missing — route exists in pages.config.js (line 93) but no corresponding file in dist; may be a build exclusion
+- **Stale blocked items resolved 2026-09-01**: `/contact-us` and `/bio-musculo-index` both have routes in pages.config.js and render full prereendered content in dist. Prior "shell-only" report could not be reproduced. Blog Article schema previously lacked real author (empty `author` in blog-posts.json; fixed via authorName mapping).
 
 ## Relevant Files
 - `src/seo/constants.js`: STATIC_TITLES, STATIC_DESCRIPTIONS, KEYWORDS_BY_PATH, CLINICS — CRITICAL for all on-page metadata
