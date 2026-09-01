@@ -69,6 +69,8 @@
 - **Created 5 strategic SEO plan deliverables in `docs/seo/`**: SEO-STRATEGY.md (positioning "AI-first, root-cause, non-surgical pain care", keyword clusters, KPI table w/ labeled estimates, quality gates, next-5 actions), COMPETITOR-ANALYSIS.md (5 India competitors incl. Eshna Pain, Dr. Amod Manocha removemypain.com, Samobathi Pain, Trinity, Pain Medics + gap matrix), CONTENT-CALENDAR.md (7 thin knee pages ≥800 words + 12-month blog calendar + E-E-A-T/local/GEO checklists), IMPLEMENTATION-ROADMAP.md (4 phases, dependency map, risk register), SITE-STRUCTURE.md (current 127-URL map → target hub-and-spoke, internal-linking rules, location-page gates 30/50 limits)
 - **Resolved stale "blocked" items**: verified `/contact-us` (H1 "Contact OPTM Healthcare", 1 @graph, ~70KB) and `/bio-musculo-index` (~81KB, H1+schema) render real prereendered content; removed from Blocked. "spinner=True" was a false positive from `loading="lazy"` regex
 - **Verified PascalCase internal links CLEAN**: only remaining upper-segment refs are intentional data keys (`INTERNAL_PATHS`, faq-data `/BioMusculoIndex`, routes.js `"/KneeOsteoarthritis"`, seoConfig). No component/nav/footer/breadcrumb PascalCase links remain (audit log: `internal-links-audit.json`)
+- **Added `ContactPage` schema to `/contact-us`**: `src/seo/schema.js` now exports `getContactPageSchema()` and `buildSchemaGraph()` injects it for the `/contact-us` path. The old client-side `customSchema` in `ContactUs.jsx` was silently stripped by the prerender pipeline (all head ld+json replaced by pipeline schema) — only a microdata `itemtype` survived. Now emits a real `"@type":"ContactPage"` JSON-LD entity statically.
+- **Deleted stale root draft `SEO-STRATEGY-COMPETITIVE-ANALYSIS.md`** — fully superseded by `docs/seo/` bundle (GBP addresses, directory/GSC setup, keyword table, projections all covered there)
 
 ### Keyword Integration Rules (for future content)
 - **Primary keywords** → H1, title tag, first paragraph
@@ -114,9 +116,8 @@
 1. Push Phase 1 to `main` for Netlify auto-deploy (this commit: docs/seo/ + blog author schema)
 2. User action (from IMPLEMENTATION-ROADMAP Phase 1): grant GSC + GA4 (with events) access; verify Google Business Profile for all 3 clinics (esp. Panchkula lead play)
 3. Expand thin content on 7 knee/info pages to ≥800 words (see docs/seo/CONTENT-CALENDAR.md) — content approval needed from Dr. Ganguly
-4. Add `ContactPage` schema type to `/contact-us` (low-risk gap; see docs/seo/SITE-STRUCTURE.md)
-5. Request Apify API token for backlink/SERP/competitor gap audit
-6. (Optional) Fix remaining SEO audit items: truncated titles/descriptions on blog pages
+4. Request Apify API token for backlink/SERP/competitor gap audit
+5. (Optional) Fix remaining SEO audit items: truncated titles/descriptions on blog pages
 
 ## Critical Context
 - Root cause of duplicate H1: `index.html` `<noscript><main><h1>...</h1></main></noscript>` fallback block appearing before real H1 in prerendered HTML

@@ -107,5 +107,5 @@ Current: 3 city hubs + 3 pain-management + ~36 condition×city = ~42 location-ty
 - ✓ `/bio-musculo-index` — VERIFIED: prerendered (H1 + schema + ~81KB). Prior "blocked" note was stale.
 - ✓ PascalCase internal links — no uppercase-segment links remain in components; only intentional data keys in SEO configs.
 - ⚠ Blog author wiring — FIXED in this session (routes.js maps `authorName`/`authorBio`); on-page bio rendering still to be enhanced.
-- ○ `/contact-us` currently lacks a ContactPage schema type — add `ContactPage` alongside its LocalBusiness/WebPage when touching ContactUs.jsx next.
+- ✓ `/contact-us` — ContactPage JSON-LD now injected via schema pipeline (`getContactPageSchema()` in `src/seo/schema.js`); the old client-side `customSchema` was being stripped in prerender.
 - ○ Few thin pages remain (knee cluster ≤ ~55KB) — expansion in CONTENT-CALENDAR §1.

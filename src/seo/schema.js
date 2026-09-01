@@ -396,6 +396,26 @@ export function getArticleSchema({ title, description, image, datePublished, aut
   };
 }
 
+/* ----------------------------- ContactPage ----------------------------- */
+
+export function getContactPageSchema() {
+  const url = canonicalUrl('/contact-us');
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ContactPage',
+    '@id': url,
+    url,
+    name: STATIC_TITLES['/contact-us'] || 'Contact OPTM | Delhi, Kolkata & Panchkula Clinics',
+    description:
+      STATIC_DESCRIPTIONS['/contact-us'] ||
+      'Contact OPTM Healthcare for non-surgical pain management. Visit our clinics in Delhi, Kolkata & Panchkula for AI-guided biomarker diagnosis.',
+    inLanguage: 'en-IN',
+    isPartOf: { '@id': `${SITE_BASE_URL}/#website` },
+    about: { '@id': `${SITE_BASE_URL}/#organization` },
+    mainEntity: { '@id': `${SITE_BASE_URL}/#medicalbusiness` },
+  };
+}
+
 /* ----------------------------- MedicalCondition ------------------------- */
 
 export function getMedicalConditionSchema({ name, description, url, alternateName }) {
@@ -482,6 +502,11 @@ export function buildSchemaGraph(path, pageData = {}) {
     getBreadcrumbSchema(buildBreadcrumbForPath(p, pageData)),
     getAssessmentOfferSchema(),
   ];
+
+  // Contact page
+  if (p === '/contact-us') {
+    graph.push(getContactPageSchema());
+  }
 
   // Per-clinic schema for location pages
   const locationMatch = p.match(/^\/pain-management-(delhi|kolkata|panchkula)$/);
