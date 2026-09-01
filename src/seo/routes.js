@@ -138,7 +138,10 @@ export function getBlogRoutes() {
     const pageData = {
       title: p.metaTitle || p.title,
       description: p.metaDescription || p.description || p.excerpt,
-      author: p.author,
+      author: p.authorName || p.author || 'OPTM Healthcare Editorial Team',
+      authorBio: p.authorBio || '',
+      authorTitle: p.authorTitle || '',
+      authorImage: p.authorImage || '',
       datePublished: p.date || p.publishedAt,
       image: p.image || p.featuredImage,
       slug: p.id,
