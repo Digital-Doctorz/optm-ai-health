@@ -83,12 +83,15 @@ const LayoutContent = ({ children, currentPageName }) => {
       if (basePath === "pcos") return "/pcos-natural-treatment-kolkata";
       if (basePath === "incontinence") return "/urinary-incontinence-clinic-kolkata";
       if (basePath === "varicose") return "/varicose-vein-relief-kolkata";
+      if (basePath === "ankle-heel-spur") return "/clinic-for-ankle-heel-spur-kolkata";
+      if (basePath === "sciatica") return "/sciatica-treatment-kolkata";
     } else if (activeCity === "panchkula") {
       if (basePath === "slipped-disc") return "/best-slipped-disc-treatment-panchkula";
       if (basePath === "back-pain") return "/chronic-back-pain-treatment-panchkula";
       if (basePath === "knee-joint") return "/knee-joint-degeneration-therapy-panchkula";
       if (basePath === "frozen-shoulder") return "/frozen-shoulder-therapy-panchkula";
       if (basePath === "sciatica") return "/sciatica-treatment-panchkula";
+      if (basePath === "ankle-heel-spur") return "/clinic-for-ankle-heel-spur-panchkula";
     }
     
     // Default to Delhi
@@ -141,7 +144,7 @@ const LayoutContent = ({ children, currentPageName }) => {
         { name: t('footer.osteoarthritisClinic'), href: getActiveRoute("osteoarthritis") },
         { name: t('footer.kneeJointDegeneration'), href: getActiveRoute("knee-joint") },
         { name: t('footer.frozenShoulderTherapy'), href: getActiveRoute("frozen-shoulder") },
-        { name: t('footer.ankleHeelSpur'), href: "/clinic-for-ankle-heel-spur-kolkata" }
+        { name: t('footer.ankleHeelSpur'), href: getActiveRoute("ankle-heel-spur") }
       ]
     },
     {
@@ -596,7 +599,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <li><Link to={getActiveRoute("osteoarthritis")} className="hover:text-white transition-colors block">{t('footer.osteoarthritisClinic')}</Link></li>
                   <li><Link to={getActiveRoute("knee-joint")} className="hover:text-white transition-colors block">{t('footer.kneeJointDegeneration')}</Link></li>
                   <li><Link to={getActiveRoute("frozen-shoulder")} className="hover:text-white transition-colors block">{t('footer.frozenShoulderTherapy')}</Link></li>
-                  <li><Link to="/clinic-for-ankle-heel-spur-kolkata" className="hover:text-white transition-colors block">{t('footer.ankleHeelSpur')}</Link></li>
+                  <li><Link to={getActiveRoute("ankle-heel-spur")} className="hover:text-white transition-colors block">{t('footer.ankleHeelSpur')}</Link></li>
                 </ul>
               </div>
 
@@ -649,6 +652,14 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <li><Link to="/regenerative-medicine" className="hover:text-white transition-colors block">Regenerative Medicine</Link></li>
                   <li><Link to="/non-surgical-pain-management" className="hover:text-white transition-colors block">Non-Surgical Pain Mgmt</Link></li>
                   <li><Link to="/non-surgical-treatments" className="hover:text-white transition-colors block">Non-Surgical Treatments</Link></li>
+                  <li className="pt-2 mt-2 border-t border-gray-700/50">
+                    <h4 className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">Compare OPTM</h4>
+                    <ul className="space-y-1">
+                      <li><Link to="/qi-spine-vs-optm" className="hover:text-white transition-colors block">OPTM vs Qi Spine</Link></li>
+                      <li><Link to="/dpmc-vs-optm" className="hover:text-white transition-colors block">OPTM vs DPMC</Link></li>
+                      <li><Link to="/jiva-ayurveda-vs-optm" className="hover:text-white transition-colors block">OPTM vs Jiva Ayurveda</Link></li>
+                    </ul>
+                  </li>
                 </ul>
               </div>
 

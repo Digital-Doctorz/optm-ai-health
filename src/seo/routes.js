@@ -115,7 +115,8 @@ export function getAllStaticRoutes() {
   return keys.map((k) => {
     const path = keyToPath(k);
     const faqs = getFaqsForPath(path);
-    const perRoute = PER_ROUTE_PAGE_DATA[path] || {};
+    const canon = toCanonicalPath(path);
+    const perRoute = PER_ROUTE_PAGE_DATA[path] || PER_ROUTE_PAGE_DATA[canon] || {};
     const pageData = { ...perRoute };
     if (faqs.length) {
       pageData.faqs = faqs;
