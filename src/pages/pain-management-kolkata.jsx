@@ -59,8 +59,8 @@ export default function PainManagementKolkataPage() {
     {
       badge: "🔬 Kolkata's Only AI Biomarker Pain Clinic — Gariahat",
       title: {
-        main: "Decades of Pain.",
-        highlight: "Answers in One Visit.",
+        main: "Pain Clinic Kolkata:",
+        highlight: "Decades of Pain, Answers in One Visit.",
         location: "Gariahat, Kolkata.",
       },
       description: "Most Kolkata patients come to us after 3–5 specialists, years of pain medication, and sometimes a surgery that didn't fix anything. Our AI reads 40+ biomarkers from your blood and finds what everyone else missed — in one session, for ₹990. 10,000+ Kolkata patients. 97% diagnostic accuracy.",

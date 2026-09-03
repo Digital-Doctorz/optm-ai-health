@@ -68,7 +68,7 @@ export default function KneeJointDegenerationTherapyKolkata() {
               transition={{ duration: 0.6 }}
             >
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-                Knee Joint Degeneration Therapy in Kolkata
+                Knee Pain Specialist Kolkata – Reverse Joint Degeneration Naturally
               </h1>
               <p className="text-xl text-teal-200 mb-6">
                 Strengthen and Restore Knee Function Naturally

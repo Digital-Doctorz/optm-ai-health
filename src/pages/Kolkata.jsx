@@ -28,8 +28,8 @@ export default function Kolkata() {
       <SEOOptimizer page={{ name: 'Kolkata', url: '/kolkata' }} customSchema={schema} />
 
       <div className="sr-only">
-        <h1>Pain Management Clinic in Kolkata — Gariahat</h1>
-        <p>Expert non-surgical treatments for knee pain, back pain, and joint issues at our state-of-the-art clinic in Kolkata.</p>
+        <h1>Pain Clinic Kolkata — Best Pain Management Clinic in Gariahat | OPTM</h1>
+        <p>OPTM Healthcare is the leading pain clinic in Kolkata — your trusted pain clinic Gariahat for non-surgical back pain treatment, knee pain specialist care, neck pain doctor consultation, and slipped disc treatment in Kolkata.</p>
       </div>
 
       <div className="min-h-screen">
@@ -42,6 +42,16 @@ export default function Kolkata() {
           </ErrorBoundary>
           
           <div className="container mx-auto py-12 px-4">
+            <div className="max-w-4xl mx-auto text-center mb-10">
+              <h2 className="text-3xl md:text-4xl font-bold mb-4">Your Trusted Pain Clinic Kolkata — Pain Management Made Simple</h2>
+              <p className="text-lg text-gray-600 leading-relaxed">
+                OPTM Healthcare is the leading <strong>pain clinic Kolkata</strong> patients trust for lasting relief. Our
+                <strong> pain management clinic Kolkata</strong> delivers non-surgical, drug-free treatment for
+                <strong> back pain treatment Kolkata</strong>, <strong>knee pain specialist Kolkata</strong> care,
+                <strong> neck pain doctor Kolkata</strong> consultation, and <strong>slipped disc treatment Kolkata</strong> —
+                all with AI biomarker diagnostics and scientific phyto-molecular therapy.
+              </p>
+            </div>
             <h2 className="text-3xl font-bold mb-6">Our Kolkata Clinic Location</h2>
             <p className="mb-6">Visit us at our Gariahat clinic for a comprehensive diagnosis and customized treatment plan.</p>
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -71,7 +81,7 @@ export default function Kolkata() {
               </div>
               <div className="rounded-xl overflow-hidden shadow-sm border border-gray-100 h-80 bg-gray-50 flex items-center justify-center">
                 <iframe
-                  title="OPTM Kolkata Gariahat Map"
+                  title="Pain Clinic Kolkata Map — OPTM Gariahat Back Pain & Knee Pain Treatment"
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3685.2443026367375!2d88.3653155!3d22.5137592!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0276a16eb88383%3A0xc48deee3839217e1!2sOPTM%20Healthcare!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
                   className="w-full h-full border-0"
                   allowFullScreen=""
@@ -165,6 +175,7 @@ export default function Kolkata() {
         <h2 className="text-3xl md:text-4xl font-bold text-center mb-8">Frequently Asked Questions About OPTM Kolkata</h2>
         <div className="max-w-3xl mx-auto space-y-4">
           {[
+            { q: "Is OPTM the best pain clinic in Kolkata for treatment without surgery?", a: "For non-surgical treatment, yes — OPTM Healthcare is a leading pain clinic in Kolkata at Gariahat. We treat low back pain, neck pain, knee osteoarthritis, and slipped discs without surgery, drugs, or injections using AI biomarker diagnostics plus phyto-molecular therapy. Published cohort data shows 89% of patients avoided knee replacement surgery." },
             { q: "Where is OPTM Kolkata located?", a: "OPTM Kolkata is located at 145, Rash Behari Avenue, Gariahat, conveniently accessible from Ballygunge, Tollygunge, Jadavpur, Lake Gardens, and all parts of Kolkata. We serve patients from across West Bengal and neighboring states." },
             { q: "What makes OPTM Kolkata different from other pain clinics in the city?", a: "Unlike Daradia Pain Clinic (interventional injections) or Samobathi (physiotherapy), OPTM uses AI biomarker diagnostics with phyto-molecular therapy — no injections, no drugs, no surgery. We treat the molecular root cause, not just symptoms." },
             { q: "Does OPTM Kolkata offer the same treatment as the Delhi clinic?", a: "Yes — all OPTM clinics follow the same standardized, evidence-based protocol. You receive identical quality care whether you visit Delhi, Kolkata, or Panchkula, with the same AI diagnostics and phyto-molecular therapy." },

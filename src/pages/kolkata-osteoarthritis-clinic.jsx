@@ -14,7 +14,7 @@ export default function KolkataOsteoarthritisClinic() {
     },
     hero: {
       breadcrumb: "Specialized Non-Surgical Joint Care",
-      title: "Knee Osteoarthritis Treatment in Kolkata",
+      title: "Knee Pain Specialist Kolkata – Osteoarthritis Treatment That Avoids Surgery",
       subtitle: "Avoid surgery with our advanced phytotherapy and AI-based diagnostics. Get relief from chronic knee joint degeneration and restore mobility naturally.",
       buttonText: "Book Your Assessment in Kolkata",
       stats: {
