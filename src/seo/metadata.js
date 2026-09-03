@@ -31,7 +31,7 @@ const DEFAULT_TITLE = `${SITE_NAME} | Non-Surgical Pain Management Clinics in In
 const DEFAULT_DESCRIPTION =
   "India's leading AI-powered pain clinic. Non-surgical treatment for chronic pain, knee pain, back pain, sciatica & arthritis. AI diagnostics + physiotherapy + phytotherapy. 94%+ success. Clinics in Delhi, Kolkata & Panchkula. Book ₹990 assessment.";
 const DEFAULT_KEYWORDS =
-  'pain management india, non surgical pain treatment, chronic pain relief, knee pain specialist, back pain treatment, joint pain therapy, ai diagnostics, physiotherapy, spine care, arthritis relief, regenerative therapy, inflammation treatment, orthopedic care, wellness healthcare, OPTM Healthcare';
+  'pain management india, non surgical pain treatment, chronic pain relief, knee pain specialist, back pain treatment, joint pain therapy, ai diagnostics, physiotherapy, spine care, arthritis relief, regenerative therapy, inflammation treatment, orthopedic care, wellness healthcare, pain clinic Kolkata, back pain treatment Kolkata, knee pain specialist Kolkata, neck pain doctor Kolkata, slipped disc treatment Kolkata, OPTM Healthcare';
 
 const MAX_TITLE = 65;
 const MAX_DESCRIPTION = 160;

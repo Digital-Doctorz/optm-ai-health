@@ -71,6 +71,7 @@
 - **Verified PascalCase internal links CLEAN**: only remaining upper-segment refs are intentional data keys (`INTERNAL_PATHS`, faq-data `/BioMusculoIndex`, routes.js `"/KneeOsteoarthritis"`, seoConfig). No component/nav/footer/breadcrumb PascalCase links remain (audit log: `internal-links-audit.json`)
 - **Added `ContactPage` schema to `/contact-us`**: `src/seo/schema.js` now exports `getContactPageSchema()` and `buildSchemaGraph()` injects it for the `/contact-us` path. The old client-side `customSchema` in `ContactUs.jsx` was silently stripped by the prerender pipeline (all head ld+json replaced by pipeline schema) — only a microdata `itemtype` survived. Now emits a real `"@type":"ContactPage"` JSON-LD entity statically.
 - **Deleted stale root draft `SEO-STRATEGY-COMPETITIVE-ANALYSIS.md`** — fully superseded by `docs/seo/` bundle (GBP addresses, directory/GSC setup, keyword table, projections all covered there)
+- **Language translation QA (2026-09-01)**: Playwright test against `vite preview` — 10/10 scenarios pass. Selector switching (English/हिंदी/বাংলা/ਪੰਜਾਬੀ), per-language script rendering, `localStorage['optm_language']` persistence, `document.documentElement.lang` sync, `/LanguageTest` QA page, zero hydration-mismatch warnings even with saved non-en lang, zero "Translation key not found" warnings. Audits: `translations.jsx` healthy (1058 `{en,hi,bn,pa}` leaves; 29k Devanagari / 30k Bengali / 27k Gurmukhi codepoints — earlier `?????` was a console display artifact), and all 735 literal `t()` keys resolve. **Known coverage gap**: 39 of 64 files importing `useLanguage` never call `t()` (~1,122 hardcoded English strings) — e.g. frozen-shoulder delhi/panchkula, city SEO pages, `Home.jsx`, `FAQSection`, `Services.jsx`; only page chrome (Layout nav/footer + `HeroSection`) translates there. Frozen-shoulder parity demo: kolkata page content translates (2610 Devanagari cps) vs delhi chrome-only (860 cps).
 
 ### Keyword Integration Rules (for future content)
 - **Primary keywords** → H1, title tag, first paragraph
@@ -87,6 +88,23 @@
 - **Tables** must be wrapped in `<figure>` + `<figcaption>` + `<div style="overflow-x:auto">`
 - **Cited statistics** wrapped in `<span class="cited-stat">` with `<cite class="source-ref"><a>`
 - **CTA block** always last: gradient dark card with phone + book appointment buttons
+
+### Done (Kolkata keyword architecture)
+- **Added 5 Kolkata-specific keywords** to `src/seo/keywords.js` (Pain Clinic Kolkata, Back Pain Treatment Kolkata, Knee Pain Specialist Kolkata, Neck Pain Doctor Kolkata, Slipped Disc Treatment Kolkata) + 10 associated long-tail keywords, all with `PAGE_KEYWORD_MAP` assignments across the 7 target Kolkata routes
+- **Wired new keywords into metadata**: `DEFAULT_KEYWORDS` (metadata.js), `KEYWORDS_BY_PATH` + `STATIC_TITLES` + `STATIC_DESCRIPTIONS` (constants.js) — titles/descriptions now carry the target phrases across `/pain-management-kolkata`, `/kolkata`, `/best-slipped-disc-treatment-kolkata`, `/knee-joint-degeneration-therapy-kolkata`, `/kolkata-osteoarthritis-clinic`, `/chronic-back-pain-treatment-kolkata`, `/sciatica-treatment-kolkata`
+- **Structured data**: added 5 Kolkata keywords to Organization `knowsAbout` + `areaServed` (+ South Kolkata localities Howrah/Ballygunge/Dhakuria/Tollygunge) and a keyword-rich Kolkata clinic description in `schema.js`
+- **AEO/GEO surfaces**: added a "## Kolkata Pain Clinic — Gariahat" section with all 5 keywords to `public/llms.txt` and mirrored it into `LlmsTxt.jsx`
+- **On-page H1 keyword integration** (this session):
+  - `/pain-management-kolkata` → H1 "Pain Clinic Kolkata: Decades of Pain, Answers in One Visit. Gariahat, Kolkata." (led with primary keyword)
+  - `/kneejoint-degeneration-therapy-kolkata` → H1 "Knee Pain Specialist Kolkata – Reverse Joint Degeneration Naturally"
+  - `/kolkata-osteoarthritis-clinic` → H1 "Knee Pain Specialist Kolkata – Osteoarthritis Treatment That Avoids Surgery"
+  - `/kolkata.jsx` (prior session) already had keyword-rich H1 + body section + On-page keyword-rich body section
+- **FAQ schema + on-page FAQ keyword coverage** (this session):
+  - Expanded `/kolkata` in `src/seo/faq-data.js` from 3 → 7 FAQ entries, each targeting one of the 5 new Kolkata keywords (best pain clinic Kolkata, knee pain specialist Kolkata, back pain treatment Kolkata, neck pain doctor Kolkata, slipped disc treatment Kolkata) — feeds the FAQPage JSON-LD rich result
+  - Added "Is OPTM the best pain clinic in Kolkata for treatment without surgery?" question to the on-page FAQ in `Kolkata.jsx` (aligns visible content + FAQ schema)
+  - Verified all 5 new keywords now appear in prerendered `/kolkata` static HTML via both FAQPage schema and on-page FAQ
+- **Removed stale `/blog/*` metadata overrides** (this session): `constants.js` `KEYWORDS_BY_PATH`, `STATIC_TITLES`, and `STATIC_DESCRIPTIONS` all contained 3 entries each for `/blog/best-orthopedic-doctor-kolkata`, `/blog/best-pain-clinic-kolkata-optm-healthcare`, `/blog/best-orthopedic-doctor-kolkata-your-guide-to-natural-joint-pain-relief`. These SHADOWED the per-post `metaTitle`/`metaDescription` from `blog-posts.json` (checked first in `getTitle()`/`getDescription()`), producing brand-less titles and a duplicate conflicting metadata source. Deleted all 9 entries (entries are data-only; blog metadata is single-sourced from `blog-posts.json` → `getBlogRoutes()`). Verified: **0 of 39 blog posts** now carry a title missing "OPTM Healthcare" (was 3); all titles ≤65 chars with intact suffix; per-post descriptions (≤160 chars) now used. Full build: 140 pages, 0 failures.
+- **Verified** full build: 140 pages prerendered, 0 failures; target keywords confirmed present in prerendered static HTML (H1 + `<title>` + JSON-LD) on all edited pages. `npm run typecheck` and `eslint` both pass clean.
 
 ### In Progress
 - (none)

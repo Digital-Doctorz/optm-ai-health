@@ -868,12 +868,28 @@ export const FAQ_BY_PATH = {
   ],
   '/kolkata': [
     {
-      question: 'Where is OPTM\'s Kolkata clinic?',
-      answer: 'OPTM Healthcare is at 145 Rash Behari Avenue, Gariahat, Kolkata 700029.',
+      question: 'Where does the best pain clinic in Kolkata for chronic pain treat patients?',
+      answer: 'OPTM Healthcare is a pain clinic in Kolkata at 145 Rash Behari Avenue, Gariahat, Kolkata 700029. Serving Ballygunge, Dhakuria, Tollygunge, Jadavpur and Lake Gardens, it offers AI biomarker diagnostics and non-surgical pain treatment.',
     },
     {
       question: 'What conditions do you treat in Kolkata?',
       answer: 'We treat 30+ conditions including knee pain, back pain, slipped disc, frozen shoulder, sciatica, and chronic pain.',
+    },
+    {
+      question: 'Is knee pain specialist Kolkata treatment available without surgery?',
+      answer: 'Yes. Our knee pain specialist team in Kolkata treats knee osteoarthritis and joint degeneration non-surgically. Published cohort data shows 89% of patients avoided knee replacement surgery with our AI-guided phytotherapy protocol.',
+    },
+    {
+      question: 'Can I get back pain treatment in Kolkata without surgery?',
+      answer: 'Yes. OPTM Healthcare provides non-surgical back pain treatment in Kolkata using AI muscle-age diagnostics and phytotherapy, achieving reported success rates around 97% without surgery, drugs, or steroids.',
+    },
+    {
+      question: 'Do you have a neck pain doctor in Kolkata?',
+      answer: 'Yes. OPTM Healthcare\'s neck pain doctors in Kolkata treat cervical spondylosis and neck pain non-surgically. AI pinpoints the root cause, then targeted phytotherapy and movement therapy relieve pain without injections or surgery.',
+    },
+    {
+      question: 'Is slipped disc treatment in Kolkata available without surgery?',
+      answer: 'Yes. OPTM Healthcare offers non-surgical slipped disc treatment in Kolkata that heals the disc naturally. Our protocol focuses on reducing inflammation and restoring disc height without surgery, drugs, or steroids.',
     },
     {
       question: 'How do I book an appointment?',

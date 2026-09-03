@@ -58,6 +58,20 @@ export function getOrganizationSchema() {
       'Frozen shoulder therapy',
       'Chronic pain management',
       'Musculoskeletal medicine',
+      'Pain clinic Kolkata',
+      'Back pain treatment Kolkata',
+      'Knee pain specialist Kolkata',
+      'Neck pain doctor Kolkata',
+      'Slipped disc treatment Kolkata',
+    ],
+    areaServed: [
+      { '@type': 'City', name: 'Kolkata' },
+      { '@type': 'City', name: 'Delhi' },
+      { '@type': 'City', name: 'Panchkula' },
+      { '@type': 'City', name: 'Howrah' },
+      { '@type': 'City', name: 'Ballygunge' },
+      { '@type': 'City', name: 'Dhakuria' },
+      { '@type': 'City', name: 'Tollygunge' },
     ],
     founder: {
       '@type': 'Physician',
@@ -190,12 +204,20 @@ export function buildBreadcrumbForPath(path, pageData = {}) {
 export function getClinicSchema(locationKey) {
   const c = CLINICS[locationKey];
   if (!c) return null;
+  const keywordDescriptions = {
+    kolkata:
+      `${c.shortName} — Best pain clinic Kolkata and pain management clinic Kolkata. Non-surgical back pain treatment, knee pain specialist, neck pain doctor and slipped disc treatment in Kolkata. AI-powered diagnostics and evidence-based phyto-molecular therapy. 89%+ surgery avoidance rate.`,
+    delhi:
+      `${c.shortName} — AI-powered diagnostics and evidence-based non-surgical pain treatment. 89%+ surgery avoidance rate.`,
+    panchkula:
+      `${c.shortName} — AI-powered diagnostics and evidence-based non-surgical pain treatment. 89%+ surgery avoidance rate.`,
+  };
   return {
     '@context': 'https://schema.org',
     '@type': 'MedicalBusiness',
     '@id': `${SITE_BASE_URL}/${c.pageSlug}#clinic`,
     name: c.name,
-    description: `${c.shortName} — AI-powered diagnostics and evidence-based non-surgical pain treatment. 89%+ surgery avoidance rate.`,
+    description: keywordDescriptions[locationKey] || `${c.shortName} — AI-powered diagnostics and evidence-based non-surgical pain treatment. 89%+ surgery avoidance rate.`,
     url: `${SITE_BASE_URL}/${c.pageSlug}`,
     telephone: c.phone,
     email: c.email,

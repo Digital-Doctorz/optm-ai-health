@@ -35,6 +35,18 @@ AI Blood Biomarker Diagnostics (60+ markers) and phyto-molecular therapy.
 89% of patients referred for knee replacement avoid surgery completely.
 94–97% overall success rate across all treated conditions.
 
+## Kolkata Pain Clinic — Gariahat
+OPTM Healthcare is the leading pain clinic in Kolkata, located at 145 Rash
+Behari Avenue, Gariahat (near South Kolkata). We are a trusted pain clinic
+Gariahat and a full-service pain management clinic Kolkata offering
+non-surgical, drug-free root-cause treatment for chronic pain.
+- Back pain treatment Kolkata: AI biomarker-guided relief for slipped disc, sciatica, and chronic lower back pain without surgery.
+- Knee pain specialist Kolkata: Knee OA reversal and cartilage regeneration to help patients avoid knee replacement.
+- Neck pain doctor Kolkata: Non-surgical relief for cervical spondylosis and stiff neck.
+- Slipped disc treatment Kolkata: Natural disc healing without epidurals or back surgery.
+- Best knee replacement alternative Kolkata: 89% of knee replacement candidates avoid surgery.
+- Phone: +91-33-4008-5555 | Services: knee, back, neck, sciatica, frozen shoulder, arthritis.
+
 ## Conditions Treated
 - [Knee Osteoarthritis](https://optmhealthcare.com/knee-osteoarthritis): Non-surgical reversal of Grade 1–3 knee OA
 - [Knee Bursitis](https://optmhealthcare.com/knee-bursitis): Prepatellar, infrapatellar, and pes anserine bursitis
