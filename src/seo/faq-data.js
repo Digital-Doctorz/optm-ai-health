@@ -16,7 +16,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How does OPTM Healthcare\'s AI-powered diagnosis work?',
-      answer: 'OPTM\'s AI system analyses 40+ blood biomarkers including inflammatory markers, cytokine levels, muscle enzyme panels, and cartilage degradation markers. The AI cross-references results against a database of 100,000+ cases to identify the precise root cause of pain with 97% diagnostic accuracy.',
+      answer: 'OPTM\'s AI system analyses 60+ blood biomarkers including inflammatory markers, cytokine levels, muscle enzyme panels, and cartilage degradation markers. The AI cross-references results against a database of 100,000+ cases to identify the precise root cause of pain with 97% diagnostic accuracy.',
     },
     {
       question: 'Can I avoid knee replacement surgery with OPTM treatment?',
@@ -168,7 +168,7 @@ export const FAQ_BY_PATH = {
   '/services': [
     {
       question: 'What is AI-powered pain diagnosis?',
-      answer: 'Our AI-powered pain diagnosis analyzes 40+ biomarkers from a simple blood test to identify the root cause of your pain, providing data-driven treatment recommendations with 97% accuracy.',
+      answer: 'Our AI-powered pain diagnosis analyzes 60+ biomarkers from a simple blood test to identify the root cause of your pain, providing data-driven treatment recommendations with 97% accuracy.',
     },
     {
       question: 'How does phytotherapy help with pain?',
@@ -809,7 +809,7 @@ export const FAQ_BY_PATH = {
   '/biomarker-diagnostics': [
     {
       question: 'What is AI biomarker testing for pain?',
-      answer: 'It\'s a diagnostic test that analyzes 40+ biomarkers in your blood. Our AI platform identifies the precise biological mechanism causing your pain.',
+      answer: 'It\'s a diagnostic test that analyzes 60+ biomarkers in your blood. Our AI platform identifies the precise biological mechanism causing your pain.',
     },
     {
       question: 'How does AI diagnose chronic pain?',
@@ -973,7 +973,7 @@ export const FAQ_BY_PATH = {
   '/our-process': [
     {
       question: 'What is the first step at OPTM?',
-      answer: 'The first step is our AI biomarker assessment (₹990) which analyzes 40+ biomarkers to identify the root cause of your pain.',
+      answer: 'The first step is our AI biomarker assessment (₹990) which analyzes 60+ biomarkers to identify the root cause of your pain.',
     },
     {
       question: 'How long does the full treatment process take?',

@@ -1,16 +1,14 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Plus, Minus, HelpCircle } from 'lucide-react';
-import { useLanguage } from './hooks/useLanguage';
 
 export default function FAQSection() {
-  const { t } = useLanguage();
   const [activeIndex, setActiveIndex] = useState(null);
 
   const faqs = [
     {
       question: "Honestly — how is this different from physiotherapy or other clinics I've tried?",
-      answer: `Most physiotherapy is generalised — the same exercises for everyone with 'back pain', regardless of their actual biology. We start with a completely different question: <em>what is uniquely wrong in your body?</em><br/><br/>We analyse 40+ biomarkers from your blood — inflammatory markers, muscle enzyme panels, cytokine levels, cartilage degradation markers — to build a picture of your pain that's specific to you. Then we design a protocol around that. It's the difference between a tailor-made suit and one off the rack. <a href="https://pubmed.ncbi.nlm.nih.gov/25536022/" target="_blank" rel="noopener noreferrer" class="text-green-700 underline font-semibold">Independent Cochrane Library research</a> confirms this personalised approach outperforms generic physio by a wide margin.`
+      answer: `Most physiotherapy is generalised — the same exercises for everyone with 'back pain', regardless of their actual biology. We start with a completely different question: <em>what is uniquely wrong in your body?</em><br/><br/>We analyse 60+ biomarkers from your blood — inflammatory markers, muscle enzyme panels, cytokine levels, cartilage degradation markers — to build a picture of your pain that's specific to you. Then we design a protocol around that. It's the difference between a tailor-made suit and one off the rack. <a href="https://pubmed.ncbi.nlm.nih.gov/25536022/" target="_blank" rel="noopener noreferrer" class="text-green-700 underline font-semibold">Independent Cochrane Library research</a> confirms this personalised approach outperforms generic physio by a wide margin.`
     },
     {
       question: "Is the treatment completely non-surgical? Even for severe cases?",
@@ -49,10 +47,13 @@ export default function FAQSection() {
           </p>
         </div>
 
-        <div className="space-y-4">
+        <div className="space-y-4" itemScope itemType="https://schema.org/FAQPage">
           {faqs.map((faq, index) => (
             <div 
               key={index}
+              itemScope
+              itemProp="mainEntity"
+              itemType="https://schema.org/Question"
               className="bg-card rounded-2xl shadow-sm border border-border/50 hover:border-primary/20 transition-colors overflow-hidden"
             >
               <button
@@ -60,7 +61,7 @@ export default function FAQSection() {
                 className="w-full px-6 py-5 flex items-center justify-between text-left hover:bg-muted/50 transition-colors"
                 aria-expanded={activeIndex === index}
               >
-                <span className="text-base sm:text-lg font-semibold text-card-foreground pr-8">
+                <span itemProp="name" className="text-base sm:text-lg font-semibold text-card-foreground pr-8">
                   {faq.question}
                 </span>
                 {activeIndex === index ? (
@@ -77,9 +78,12 @@ export default function FAQSection() {
                     animate={{ height: "auto", opacity: 1 }}
                     exit={{ height: 0, opacity: 0 }}
                     transition={{ duration: 0.3 }}
+                    itemScope
+                    itemProp="acceptedAnswer"
+                    itemType="https://schema.org/Answer"
                   >
                     <div className="px-6 pb-6 pt-0 text-muted-foreground leading-relaxed border-t border-border/50 mt-2">
-                      <div className="pt-4 text-sm sm:text-base prose prose-sm sm:prose-base dark:prose-invert" dangerouslySetInnerHTML={{ __html: faq.answer }} />
+                      <div itemProp="text" className="pt-4 text-sm sm:text-base prose prose-sm sm:prose-base dark:prose-invert voice-answer speakable" dangerouslySetInnerHTML={{ __html: faq.answer }} />
                     </div>
                   </motion.div>
                 )}

@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import { Shield, Brain, Heart } from 'lucide-react';
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
-import { useLanguage } from '@/components/hooks/useLanguage';
 import HighTrafficKeywords from '../components/HighTrafficKeywords';
 import BiologicalProblemSection from '../components/home/BiologicalProblemSection';
 
@@ -22,8 +21,6 @@ const TeamSection = React.lazy(() => import("../components/TeamSection"));
 const FAQSection = React.lazy(() => import("../components/FAQSection"));
 
 export default function Home() {
-  const { t } = useLanguage();
-
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   const homepageSchema = {
@@ -160,7 +157,7 @@ export default function Home() {
 
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                 {[
-                  { icon: Brain, title: "AI-Powered Diagnostics", desc: "40+ biomarker panels analyzed by our proprietary AI to identify the molecular root cause of your pain with unprecedented precision." },
+                  { icon: Brain, title: "AI-Powered Diagnostics", desc: "60+ biomarker panels analyzed by our proprietary AI to identify the molecular root cause of your pain with unprecedented precision." },
                   { icon: Shield, title: "Phyto-Molecular Therapy", desc: "Pharmaceutical-grade plant compounds that target specific inflammatory and degenerative pathways at the cellular level." },
                   { icon: Heart, title: "No Surgery, No Drugs", desc: "Evidence-based non-surgical alternative for 30+ chronic pain conditions. Enjoy a 96% patient satisfaction rate across our clinics." }
                 ].map((item, i) => (

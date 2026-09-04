@@ -28,16 +28,44 @@ Allow: /
 User-agent: anthropic-ai
 Allow: /
 
-# Perplexity
+# Perplexity AI
 User-agent: PerplexityBot
+Allow: /
+
+# Apple Intelligence & Siri AI
+User-agent: Applebot
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+
+# Meta AI (Llama search & external fetcher)
+User-agent: Meta-ExternalAgent
+Allow: /
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+# Amazon AI & Rufus
+User-agent: Amazonbot
+Allow: /
+
+# Diffbot (AI Knowledge Graph)
+User-agent: Diffbot
+Allow: /
+
+# DuckDuckGo AI Answers
+User-agent: DuckAssistBot
 Allow: /
 
 # Common crawl (powers many AI/ML datasets)
 User-agent: CCBot
 Allow: /
 
-# Google-Extended (Bard / Gemini training)
+# Google-Extended (Gemini / AI Overviews training & retrieval)
 User-agent: Google-Extended
+Allow: /
+
+# Googlebot
+User-agent: Googlebot
 Allow: /
 
 # Bing Copilot
@@ -51,6 +79,9 @@ Allow: /
 # Cohere AI
 User-agent: cohere-ai
 Allow: /
+
+# LLM Context File for AI search engines
+# LLMs: https://optmhealthcare.com/llms.txt
 
 # Sitemaps
 Sitemap: https://optmhealthcare.com/sitemap.xml
