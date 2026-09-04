@@ -29,7 +29,7 @@ export default function HeroSection() {
 
   const slides = useMemo(() => [
     {
-      eyebrow: "Rose of Paracelsus — Europe's Highest Medical Honour",
+      eyebrow: "Non-Surgical Pain Management — Rose of Paracelsus Award",
       headline: "Still In Pain After Years of Treatment?",
       highlight: "There's a Reason —\nAnd a Fix.",
       subheadline: "Pills, injections, repeat visits — none fix the underlying muscle degeneration destroying your joints. We do. 100,000+ patients healed. 35 years of research. Zero surgery.",
@@ -37,10 +37,10 @@ export default function HeroSection() {
       cta2: t('hero.slide1.cta2')
     },
     {
-      eyebrow: "AI Biomarker Testing — 40+ Markers Standard MRIs Miss",
+      eyebrow: "AI Biomarker Testing — 60+ Markers Standard MRIs Miss",
       headline: "Your MRI Is Normal But Your Pain Is a 9/10.",
       highlight: "We Know Exactly Why.",
-      subheadline: "MRIs show structure. They don't show muscle age, cytokine levels, or inflammatory markers — the real drivers of chronic pain. Our AI reads 40+ biomarkers to find what's actually wrong, in one visit, for ₹990.",
+      subheadline: "MRIs show structure. They don't show muscle age, cytokine levels, or inflammatory markers — the real drivers of chronic pain. Our AI reads 60+ biomarkers to find what's actually wrong, in one visit, for ₹990.",
       cta1: t('bookingButton.text'),
       cta2: t('hero.slide2.cta2')
     },
@@ -75,8 +75,8 @@ export default function HeroSection() {
       {/* Static HTML fallback for non-JS crawlers (GPTBot, PerplexityBot, ClaudeBot) */}
       <noscript>
         <div style={{padding:'2rem',color:'#fff',maxWidth:'900px',margin:'0 auto'}}>
-          <h2>Still In Pain After Years of Treatment? There's a Reason — And a Fix.</h2>
-          <p>OPTM Healthcare: India's leading non-surgical pain management clinics. Rose of Paracelsus — Europe's highest medical honour. 100,000+ patients healed. 35 years of research. Zero surgery. AI biomarker testing — 40+ markers standard MRIs miss. 89% of patients told surgery was their only option avoided it completely.</p>
+          <h2>Non-Surgical Pain Management & Knee, Spine Relief in India</h2>
+          <p>OPTM Healthcare: India's leading non-surgical pain management clinics. Rose of Paracelsus — Europe's highest medical honour. 100,000+ patients healed. 35 years of research. Zero surgery. AI biomarker testing — 60+ markers standard MRIs miss. 89% of patients told surgery was their only option avoided it completely.</p>
           <p>₹990 initial assessment. Clinics in Delhi, Kolkata, and Panchkula.</p>
           <p>Call: <a href="tel:+919555955595" style={{color:'#6ee7b7'}}>+91-9555-9555-95</a></p>
         </div>
@@ -116,6 +116,7 @@ export default function HeroSection() {
                 {/* Headline */}
                 <div className="space-y-2">
                   <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-4xl xl:text-5xl font-black text-white leading-[1.2] tracking-tight pb-1">
+                    <span className="sr-only">Non-Surgical Pain Management & Knee, Spine Relief India — </span>
                     {slides[activeSlide].headline}
                   </h1>
                   <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-4xl xl:text-5xl font-black leading-[1.2] tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-green-300 to-teal-300 whitespace-pre-line pb-1">
@@ -131,7 +132,7 @@ export default function HeroSection() {
                 </div>
 
                 {/* Subheadline */}
-                <p className="text-base sm:text-lg text-gray-300/90 leading-relaxed max-w-xl mx-auto lg:mx-0 font-light">
+                <p className="text-base sm:text-lg text-gray-300/90 leading-relaxed max-w-xl mx-auto lg:mx-0 font-light voice-snippet speakable">
                   {slides[activeSlide].subheadline}
                 </p>
 

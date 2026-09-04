@@ -54,15 +54,28 @@ export function getOrganizationSchema() {
       'AI biomarker diagnostics',
       'Phyto-molecular therapy',
       'Knee osteoarthritis treatment',
-      'Sciatica treatment',
+      'Avoid knee replacement surgery',
+      'Knee cartilage regeneration',
+      'Sciatica nerve pain relief',
       'Frozen shoulder therapy',
-      'Chronic pain management',
+      'Chronic back pain treatment',
+      'Slipped disc natural healing',
+      'Cervical spondylosis treatment',
+      'Degenerative disc disease care',
       'Musculoskeletal medicine',
+      'BioMusculo Index muscle health assessment',
       'Pain clinic Kolkata',
       'Back pain treatment Kolkata',
       'Knee pain specialist Kolkata',
       'Neck pain doctor Kolkata',
       'Slipped disc treatment Kolkata',
+      'Pain clinic Delhi',
+      'Pain clinic Panchkula',
+      'Chronic pain management',
+      'Anti-inflammatory phytotherapy',
+      'Regenerative therapy',
+      'Knee bursitis relief',
+      'Knee tendonitis treatment',
     ],
     areaServed: [
       { '@type': 'City', name: 'Kolkata' },
@@ -119,9 +132,9 @@ export function getWebPageSchema(path, pageData = {}) {
   const description =
     pageData.description || STATIC_DESCRIPTIONS[canonicalKey] || STATIC_DESCRIPTIONS[p] ||
     "India's leading non-surgical pain management clinic. AI diagnostics + phytotherapy.";
-  return {
+  const pageSchema = {
     '@context': 'https://schema.org',
-    '@type': 'WebPage',
+    '@type': ['MedicalWebPage', 'WebPage'],
     '@id': `${url}#webpage`,
     url,
     name: title,
@@ -130,6 +143,7 @@ export function getWebPageSchema(path, pageData = {}) {
     inLanguage: 'en-IN',
     isPartOf: { '@id': `${SITE_BASE_URL}/#website` },
     about: { '@id': `${SITE_BASE_URL}/#organization` },
+    specialty: ['Pain Management', 'Orthopedics', 'Rheumatology'],
     datePublished: pageData.datePublished || '2020-01-01',
     dateModified: pageData.dateModified || new Date().toISOString().split('T')[0],
     mainContentOfPage: { '@type': 'WebPageElement', cssSelector: 'main' },
@@ -138,6 +152,12 @@ export function getWebPageSchema(path, pageData = {}) {
       cssSelector: ['h1', 'h2', '.speakable', '.voice-answer', '.voice-snippet'],
     },
   };
+
+  if (p === '/') {
+    pageSchema.mainEntity = { '@id': `${SITE_BASE_URL}/#statistics` };
+  }
+
+  return pageSchema;
 }
 
 /* ----------------------------- Breadcrumb ----------------------------- */
@@ -199,6 +219,55 @@ export function buildBreadcrumbForPath(path, pageData = {}) {
   return crumbs;
 }
 
+const COMMON_OFFER_CATALOG = {
+  '@type': 'OfferCatalog',
+  name: 'Non-Surgical Pain Care Services',
+  itemListElement: [
+    {
+      '@type': 'Offer',
+      itemOffered: {
+        '@type': 'MedicalProcedure',
+        name: 'Comprehensive AI 60+ Biomarker Pain Assessment',
+        description: 'AI evaluation of 60+ inflammatory, muscle enzyme and cartilage degradation biomarkers with expert consultation.',
+      },
+      price: ASSESSMENT_PRICE,
+      priceCurrency: ASSESSMENT_CURRENCY,
+    },
+    {
+      '@type': 'Offer',
+      itemOffered: {
+        '@type': 'MedicalProcedure',
+        name: 'Non-Surgical Knee Osteoarthritis Reversal',
+        description: 'Phyto-molecular therapy and AI-guided cartilage regeneration protocol avoiding knee replacement.',
+      },
+    },
+    {
+      '@type': 'Offer',
+      itemOffered: {
+        '@type': 'MedicalProcedure',
+        name: 'Sciatica & Slipped Disc Non-Surgical Care',
+        description: 'Targeted nerve anti-inflammatory therapy and spinal mechanics rebalancing.',
+      },
+    },
+    {
+      '@type': 'Offer',
+      itemOffered: {
+        '@type': 'MedicalProcedure',
+        name: 'Cervical Spondylosis & Neck Pain Treatment',
+        description: 'Natural non-surgical protocol for cervical radiculopathy and neck stiffness.',
+      },
+    },
+    {
+      '@type': 'Offer',
+      itemOffered: {
+        '@type': 'MedicalProcedure',
+        name: 'Frozen Shoulder Adhesive Capsulitis Protocol',
+        description: 'Deep tissue mobilisation and phytotherapy to restore complete shoulder range of motion.',
+      },
+    },
+  ],
+};
+
 /* ----------------------------- MedicalClinic per location ---------------- */
 
 export function getClinicSchema(locationKey) {
@@ -224,10 +293,12 @@ export function getClinicSchema(locationKey) {
     priceRange: '₹₹',
     currenciesAccepted: 'INR',
     paymentAccepted: 'Cash, Credit Card, UPI, Net Banking',
+    isAcceptingNewPatients: true,
     medicalSpecialty: {
       '@type': 'MedicalSpecialty',
       name: 'Pain Management',
     },
+    hasOfferCatalog: COMMON_OFFER_CATALOG,
     address: {
       '@type': 'PostalAddress',
       streetAddress: c.streetAddress,
@@ -289,10 +360,12 @@ export function getMedicalBusinessSchema(locationKey = null) {
     priceRange: '₹₹',
     currenciesAccepted: 'INR',
     paymentAccepted: 'Cash, Credit Card, UPI, Net Banking',
+    isAcceptingNewPatients: true,
     medicalSpecialty: {
       '@type': 'MedicalSpecialty',
       name: 'Pain Management',
     },
+    hasOfferCatalog: COMMON_OFFER_CATALOG,
     address: getAllClinicSchemas().map((c) => c.address),
     geo: getAllClinicSchemas().map((c) => c.geo),
     openingHoursSpecification: getAllClinicSchemas().flatMap((c) => c.openingHoursSpecification),
@@ -438,6 +511,64 @@ export function getContactPageSchema() {
   };
 }
 
+/* ----------------------------- Dataset (Clinical Statistics) ------------ */
+
+export function getDatasetSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    '@id': `${SITE_BASE_URL}/#statistics`,
+    name: 'OPTM Healthcare Clinical Outcomes Dataset',
+    description:
+      'Verified clinical outcome statistics for OPTM Healthcare non-surgical musculoskeletal pain management protocols.',
+    creator: { '@id': `${SITE_BASE_URL}/#organization` },
+    variableMeasured: [
+      {
+        '@type': 'PropertyValue',
+        name: 'Patients treated',
+        value: '100000+',
+        unitText: 'patients',
+        description: 'Over 100,000 patients treated across Delhi, Kolkata, and Panchkula clinics since 2011.',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'Knee replacement surgery avoidance rate',
+        value: '89%',
+        unitText: 'percent',
+        description: 'Of 1,000+ patients recommended for knee replacement surgery, 89% avoided it through OPTM non-surgical protocol (2019–2024 cohort study).',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'Treatment success rate',
+        value: '94-97%',
+        unitText: 'percent',
+        description: 'Overall patient-reported success rate across all treated musculoskeletal conditions (OPTM internal audit, 2024).',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'Blood biomarkers analysed',
+        value: '60+',
+        unitText: 'biomarkers',
+        description: 'AI-powered blood biomarker panel analysing 60+ inflammatory, muscle enzyme, cytokine, and cartilage degradation markers per patient.',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'Founder clinical experience',
+        value: '35+',
+        unitText: 'years',
+        description: 'Over 35 years of clinical research by founder Dr. Apurba Ganguly, PhD Biochemistry, Rose of Paracelsus laureate.',
+      },
+      {
+        '@type': 'PropertyValue',
+        name: 'Patient satisfaction rate',
+        value: '96%',
+        unitText: 'percent',
+        description: 'Patient satisfaction rate across all OPTM Healthcare clinics.',
+      },
+    ],
+  };
+}
+
 /* ----------------------------- MedicalCondition ------------------------- */
 
 export function getMedicalConditionSchema({ name, description, url, alternateName }) {
@@ -458,7 +589,7 @@ export function getMedicalConditionSchema({ name, description, url, alternateNam
       {
         '@type': 'DiagnosticProcedure',
         name: 'AI Biomarker Diagnostic',
-        description: '40+ biomarker panel analyzed by AI for root-cause identification.',
+        description: '60+ biomarker panel analyzed by AI for root-cause identification.',
       },
     ],
   };
@@ -472,7 +603,7 @@ export function getAssessmentOfferSchema() {
     '@type': 'Offer',
     name: 'OPTM Pain Assessment',
     description:
-      'Comprehensive AI biomarker assessment + expert consultation + personalised treatment report.',
+      'Comprehensive AI 60+ biomarker assessment + expert consultation + personalised treatment report.',
     price: ASSESSMENT_PRICE,
     priceCurrency: ASSESSMENT_CURRENCY,
     availability: 'https://schema.org/InStock',
@@ -503,18 +634,171 @@ export function getVideoSchema({ name, description, thumbnailUrl, contentUrl, em
   };
 }
 
+/* ----------------- Automated Condition & Procedure Schema Maps ------------ */
+
+export const CONDITION_SCHEMA_MAP = {
+  '/knee-osteoarthritis': {
+    name: 'Knee Osteoarthritis',
+    alternateName: 'Degenerative Knee Joint Disease (Grade 1–3)',
+    description: 'Cartilage degeneration and chronic inflammation of the knee joint. Reversible non-surgically using phyto-molecular therapy and AI monitoring.',
+  },
+  '/kneeosteoarthritis': {
+    name: 'Knee Osteoarthritis',
+    alternateName: 'Degenerative Knee Joint Disease (Grade 1–3)',
+    description: 'Cartilage degeneration and chronic inflammation of the knee joint. Reversible non-surgically using phyto-molecular therapy and AI monitoring.',
+  },
+  '/knee-pain': {
+    name: 'Chronic Knee Pain',
+    alternateName: 'Patellofemoral Pain Syndrome',
+    description: 'Chronic knee joint pain, stiffness, and reduced mobility caused by muscle imbalances, inflammation, and cartilage degradation.',
+  },
+  '/sciatica': {
+    name: 'Sciatica',
+    alternateName: 'Lumbar Radiculopathy',
+    description: 'Compression and inflammation of the sciatic nerve causing radiating leg pain, numbness, and burning sensation.',
+  },
+  '/cervical-spondylosis': {
+    name: 'Cervical Spondylosis',
+    alternateName: 'Cervical Osteoarthritis & Radiculopathy',
+    description: 'Degenerative wear and tear affecting cervical spinal discs and facet joints in the neck.',
+  },
+  '/cervicalspondylosis': {
+    name: 'Cervical Spondylosis',
+    alternateName: 'Cervical Osteoarthritis & Radiculopathy',
+    description: 'Degenerative wear and tear affecting cervical spinal discs and facet joints in the neck.',
+  },
+  '/degenerative-disc-disease': {
+    name: 'Degenerative Disc Disease',
+    alternateName: 'Spinal Disc Degeneration',
+    description: 'Dehydration and breakdown of intervertebral discs causing chronic lower back pain and spinal stiffness.',
+  },
+  '/degenerativediscdisease': {
+    name: 'Degenerative Disc Disease',
+    alternateName: 'Spinal Disc Degeneration',
+    description: 'Dehydration and breakdown of intervertebral discs causing chronic lower back pain and spinal stiffness.',
+  },
+  '/knee-bursitis': {
+    name: 'Knee Bursitis',
+    alternateName: 'Pes Anserine & Prepatellar Bursitis',
+    description: 'Inflammation of fluid-filled bursa sacs cushioning the knee joint, causing localized swelling and pain.',
+  },
+  '/knee-tendonitis': {
+    name: 'Knee Tendonitis',
+    alternateName: "Patellar Tendonitis / Jumper's Knee",
+    description: 'Inflammation and micro-tearing of the patellar tendon connecting kneecap to shinbone.',
+  },
+  '/knee-cartilage-damage': {
+    name: 'Knee Cartilage Damage',
+    alternateName: 'Chondromalacia Patellae / Chondral Defect',
+    description: 'Focal breakdown and thinning of articular cartilage in the knee joint.',
+  },
+  '/fibrosis-therapy': {
+    name: 'Internal Fibrosis & Scar Tissue',
+    alternateName: 'Post-Surgical Fibrosis',
+    description: 'Fibrotic scar tissue formation causing chronic stiffness, tissue contracture, and nerve entrapment.',
+  },
+  '/fibrosistherapy': {
+    name: 'Internal Fibrosis & Scar Tissue',
+    alternateName: 'Post-Surgical Fibrosis',
+    description: 'Fibrotic scar tissue formation causing chronic stiffness, tissue contracture, and nerve entrapment.',
+  },
+  '/chronic-pain-treatment': {
+    name: 'Chronic Musculoskeletal Pain',
+    alternateName: 'Persistent Pain Syndrome',
+    description: 'Long-standing musculoskeletal inflammation, muscle degeneration, and neurological sensitization.',
+  },
+};
+
+export const PROCEDURE_SCHEMA_MAP = {
+  '/cartilage-regeneration-knee': {
+    name: 'Non-Surgical Knee Cartilage Regeneration',
+    description: 'Evidence-based protocol using bioactive phyto-compounds to stimulate chondrocyte activity and halt cartilage degradation.',
+  },
+  '/avoid-knee-replacement': {
+    name: 'Knee Replacement Surgery Avoidance Protocol',
+    description: 'Comprehensive clinical protocol enabling 89% of knee replacement candidates to avoid surgery.',
+  },
+  '/avoid-knee-surgery-protocol': {
+    name: 'Knee Surgery Avoidance Protocol',
+    description: 'Comprehensive clinical protocol enabling 89% of knee surgery candidates to preserve joints naturally.',
+  },
+  '/knee-oa-natural-treatment': {
+    name: 'Natural Knee Osteoarthritis Reversal Therapy',
+    description: 'Non-invasive phyto-molecular protocol targeting inflammatory cascades and restoring knee mobility.',
+  },
+  '/spine-pain-treatment': {
+    name: 'Non-Surgical Spine Pain Management Protocol',
+    description: 'Integrated protocol treating slipped disc, spinal stenosis, and spondylosis without surgery or epidural injections.',
+  },
+  '/spinepaintreatment': {
+    name: 'Non-Surgical Spine Pain Management Protocol',
+    description: 'Integrated protocol treating slipped disc, spinal stenosis, and spondylosis without surgery or epidural injections.',
+  },
+  '/natural-pain-relief': {
+    name: 'Phyto-Molecular Natural Pain Relief Therapy',
+    description: 'Pharmaceutical-grade plant extracts targeting cellular inflammatory pathways with zero systemic toxicity.',
+  },
+  '/ai-powered-diagnosis': {
+    name: 'AI-Powered 60+ Blood Biomarker Diagnostic Assessment',
+    description: 'Machine learning analysis of 60+ inflammatory, muscle enzyme, and cartilage degradation markers for root-cause diagnosis.',
+  },
+  '/aipowereddiagnosis': {
+    name: 'AI-Powered 60+ Blood Biomarker Diagnostic Assessment',
+    description: 'Machine learning analysis of 60+ inflammatory, muscle enzyme, and cartilage degradation markers for root-cause diagnosis.',
+  },
+  '/biomarker-diagnostics': {
+    name: 'Clinical Blood Biomarker Diagnostic Panel',
+    description: 'Comprehensive panel testing 60+ biomarkers to uncover root causes of chronic musculoskeletal pain.',
+  },
+  '/bio-musculo-index': {
+    name: 'BioMusculo Index Assessment',
+    description: 'AI-calculated score of musculoskeletal biological age and functional mobility.',
+  },
+  '/biomusculoindex': {
+    name: 'BioMusculo Index Assessment',
+    description: 'AI-calculated score of musculoskeletal biological age and functional mobility.',
+  },
+  '/knee-cartilage-repair': {
+    name: 'Non-Surgical Knee Cartilage Repair Protocol',
+    description: 'Cellular-level regeneration therapy repairing cartilage degradation without surgery.',
+  },
+  '/knee-oa-reversal': {
+    name: 'Clinical Knee Osteoarthritis Reversal Protocol',
+    description: 'Evidence-based non-surgical osteoarthritis reversal protocol with 96% success in clinical trials.',
+  },
+  '/non-surgical-pain-management': {
+    name: 'Whole-Body Non-Surgical Pain Management Protocol',
+    description: 'Multi-modal root-cause pain management combining AI biomarker testing with phyto-molecular medicine.',
+  },
+  '/non-surgical-treatments': {
+    name: 'OPTM Non-Surgical Clinical Treatments',
+    description: 'Full catalogue of non-surgical pain treatments across 30+ musculoskeletal conditions.',
+  },
+  '/advanced-phytotherapy': {
+    name: 'Advanced Phyto-Molecular Therapy',
+    description: 'Standardized botanical bioactive compounds for cellular-level anti-inflammatory and tissue repair effects.',
+  },
+  '/advancedphytotherapy': {
+    name: 'Advanced Phyto-Molecular Therapy',
+    description: 'Standardized botanical bioactive compounds for cellular-level anti-inflammatory and tissue repair effects.',
+  },
+};
+
 /* ----------------------------- @graph assembly ------------------------- */
 
 /**
  * Build the @graph array for a given path + pageData.
  * - Always includes: Organization, WebSite, WebPage, Breadcrumb, Physician
+ * - Adds Dataset if path is homepage ('/')
  * - Adds FAQPage if pageData.faqs is provided
  * - Adds Article if path starts with /blog/
- * - Adds the location's MedicalClinic if path matches /pain-management-<city>
- * - Adds Service if pageData.service is provided
+ * - Adds the location's MedicalClinic if path matches /pain-management-<city> or city hub
+ * - Adds Service if pageData.service or PROCEDURE_SCHEMA_MAP matches
+ * - Adds MedicalCondition if pageData.condition or CONDITION_SCHEMA_MAP matches
  */
 export function buildSchemaGraph(path, pageData = {}) {
   const p = normalizePath(path);
+  const canonicalKey = toCanonicalPath(p);
   const graph = [
     getOrganizationSchema(),
     getWebSiteSchema(),
@@ -524,6 +808,11 @@ export function buildSchemaGraph(path, pageData = {}) {
     getBreadcrumbSchema(buildBreadcrumbForPath(p, pageData)),
     getAssessmentOfferSchema(),
   ];
+
+  // Homepage dataset schema with verified clinical outcomes
+  if (p === '/') {
+    graph.push(getDatasetSchema());
+  }
 
   // Contact page
   if (p === '/contact-us') {
@@ -564,14 +853,15 @@ export function buildSchemaGraph(path, pageData = {}) {
     );
   }
 
-  // Service schema (for treatment pages)
-  if (pageData.service && pageData.service.name) {
+  // Service schema (for treatment pages) - explicit or auto-mapped
+  const serviceData = pageData.service || PROCEDURE_SCHEMA_MAP[p] || PROCEDURE_SCHEMA_MAP[canonicalKey];
+  if (serviceData && serviceData.name) {
     graph.push(
       getServiceSchema({
-        name: pageData.service.name,
-        description: pageData.service.description || pageData.description,
+        name: serviceData.name,
+        description: serviceData.description || pageData.description,
         url: canonicalUrl(p),
-        areaServed: pageData.service.areaServed,
+        areaServed: serviceData.areaServed,
       })
     );
   }
@@ -581,14 +871,15 @@ export function buildSchemaGraph(path, pageData = {}) {
     graph.push(getVideoSchema(pageData.video));
   }
 
-  // Medical condition
-  if (pageData.condition && pageData.condition.name) {
+  // Medical condition - explicit or auto-mapped
+  const conditionData = pageData.condition || CONDITION_SCHEMA_MAP[p] || CONDITION_SCHEMA_MAP[canonicalKey];
+  if (conditionData && conditionData.name) {
     graph.push(
       getMedicalConditionSchema({
-        name: pageData.condition.name,
-        description: pageData.condition.description || pageData.description,
+        name: conditionData.name,
+        description: conditionData.description || pageData.description,
         url: canonicalUrl(p),
-        alternateName: pageData.condition.alternateName,
+        alternateName: conditionData.alternateName,
       })
     );
   }
