@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, TrendingDown, Brain, Leaf, Activity, DollarSign, Clock, AlertTriangle, Award, ArrowRight } from 'lucide-react';
 
@@ -157,12 +157,12 @@ export default function AvoidKneeSurgeryProtocol() {
                   Download Free Guide Now
                 </button>
                 {showSuccess && (
-                  <p className="text-green-600 font-semibold text-center">✅ Success! Check your email.</p>
+                  <p className="text-green-600 font-semibold text-center">âœ… Success! Check your email.</p>
                 )}
               </form>
 
               <p className="text-xs text-gray-500 mt-4 text-center">
-                🔒 Your information is 100% secure. We never share your data.
+                ðŸ”’ Your information is 100% secure. We never share your data.
               </p>
             </motion.div>
           </div>
@@ -274,7 +274,7 @@ export default function AvoidKneeSurgeryProtocol() {
 
           <div className="bg-yellow-100 border-l-4 border-yellow-500 rounded-lg p-6">
             <p className="text-lg font-bold text-gray-900">
-              💡 This isn't your fault. You're playing a game that's rigged against you. To win, you have to change the game.
+              ðŸ’¡ This isn't your fault. You're playing a game that's rigged against you. To win, you have to change the game.
             </p>
           </div>
         </motion.section>
@@ -373,7 +373,7 @@ export default function AvoidKneeSurgeryProtocol() {
 
               <div className="mt-8 bg-gradient-to-r from-blue-50 to-purple-50 rounded-xl p-6 border-2 border-blue-200">
                 <p className="text-lg font-bold text-gray-900">
-                  🎯 We stop asking "Where does it hurt?" and start answering "<span className="text-blue-600">Why does it hurt?</span>"
+                  ðŸŽ¯ We stop asking "Where does it hurt?" and start answering "<span className="text-blue-600">Why does it hurt?</span>"
                 </p>
               </div>
             </div>
@@ -445,7 +445,7 @@ export default function AvoidKneeSurgeryProtocol() {
               Step 2: Plant Power Backed by Science
             </h2>
             <p className="text-xl text-gray-700">
-              Not Just <em>Nani's Nuskhe</em> — Clinically Validated Phytotherapy
+              Not Just <em>Nani's Nuskhe</em> â€” Clinically Validated Phytotherapy
             </p>
           </div>
 
@@ -571,7 +571,7 @@ export default function AvoidKneeSurgeryProtocol() {
                   <span className="font-semibold">Aldolase A (AldoA)</span>
                   <div className="text-sm">
                     <span className="text-red-600 font-bold">Before: 8.09 U/L</span>
-                    <span className="mx-2">→</span>
+                    <span className="mx-2">â†’</span>
                     <span className="text-green-600 font-bold">After: 6.8 U/L</span>
                   </div>
                 </div>
@@ -588,7 +588,7 @@ export default function AvoidKneeSurgeryProtocol() {
 
               <div className="bg-green-100 rounded-xl p-6 border-2 border-green-300">
                 <p className="text-lg font-bold text-green-900 text-center">
-                  ✅ When your AldoA levels drop from a pathological 8.09 U/L to under 7.6 U/L, it's not a placebo. It's objective, measurable proof that your body is fundamentally healing.
+                  âœ… When your AldoA levels drop from a pathological 8.09 U/L to under 7.6 U/L, it's not a placebo. It's objective, measurable proof that your body is fundamentally healing.
                 </p>
               </div>
             </div>
@@ -608,7 +608,7 @@ export default function AvoidKneeSurgeryProtocol() {
           
           <div className="bg-red-50 rounded-2xl p-8 mb-8 border-2 border-red-200">
             <p className="text-lg text-gray-900 leading-relaxed">
-              A private knee replacement surgery in India can cost anywhere from <strong className="text-red-600">₹2 lakh to ₹5 lakh, or even more</strong>. And that's before you factor in the costs of recovery, time off work, and potential complications.
+              A private knee replacement surgery in India can cost anywhere from <strong className="text-red-600">â‚¹2 lakh to â‚¹5 lakh, or even more</strong>. And that's before you factor in the costs of recovery, time off work, and potential complications.
             </p>
           </div>
 
@@ -657,7 +657,7 @@ export default function AvoidKneeSurgeryProtocol() {
                     <td className="px-6 py-4 font-bold text-green-900">Total Savings</td>
                     <td className="px-6 py-4">
                       <span className="inline-flex items-center px-4 py-2 rounded-full text-lg font-black bg-green-300 text-green-900">
-                        ₹1 Lakh+ on average
+                        â‚¹1 Lakh+ on average
                       </span>
                     </td>
                     <td className="px-6 py-4 font-semibold text-green-900">A smarter financial and physical investment</td>
@@ -670,7 +670,7 @@ export default function AvoidKneeSurgeryProtocol() {
           <div className="mt-8 text-center">
             <div className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full text-gray-900 font-black text-xl shadow-xl">
               <DollarSign className="w-6 h-6 mr-2" />
-              Save ₹1+ Lakh While Getting Better Results
+              Save â‚¹1+ Lakh While Getting Better Results
             </div>
           </div>
         </motion.section>
@@ -720,11 +720,11 @@ export default function AvoidKneeSurgeryProtocol() {
             </p>
             <div className="grid md:grid-cols-2 gap-6 text-left">
               <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6">
-                <p className="text-xl font-semibold mb-2">❌ Option 1:</p>
+                <p className="text-xl font-semibold mb-2">âŒ Option 1:</p>
                 <p>A lifetime of managing symptoms and facing a risky surgery</p>
               </div>
               <div className="bg-white/20 backdrop-blur-sm rounded-xl p-6 border-2 border-yellow-400">
-                <p className="text-xl font-semibold mb-2 text-yellow-300">✅ Option 2:</p>
+                <p className="text-xl font-semibold mb-2 text-yellow-300">âœ… Option 2:</p>
                 <p>13 weeks of a systematic, proven protocol to reclaim your life</p>
               </div>
             </div>
@@ -750,7 +750,7 @@ export default function AvoidKneeSurgeryProtocol() {
               <ArrowRight className="ml-3 w-6 h-6" />
             </a>
             <p className="mt-6 text-red-100 text-sm">
-              🔒 100% Free. No Credit Card Required. Instant Download.
+              ðŸ”’ 100% Free. No Credit Card Required. Instant Download.
             </p>
           </div>
         </motion.section>
@@ -760,3 +760,4 @@ export default function AvoidKneeSurgeryProtocol() {
     </div>
   );
 }
+

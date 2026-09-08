@@ -29,7 +29,7 @@ import {
 
 const DEFAULT_TITLE = `${SITE_NAME} | Non-Surgical Pain Management Clinics in India`;
 const DEFAULT_DESCRIPTION =
-  "India's leading AI pain clinic. Non-surgical treatment for knee pain, back pain, sciatica & arthritis. 60+ biomarkers. 94%+ success. Book ₹990 assessment.";
+  "India's leading AI pain clinic. Non-surgical treatment for knee pain, back pain, sciatica & arthritis. 60+ biomarkers. 94%+ success. Book your assessment.";
 const DEFAULT_KEYWORDS =
   'pain management india, non surgical pain treatment, chronic pain relief, knee pain specialist, back pain treatment, joint pain therapy, ai diagnostics, physiotherapy, spine care, arthritis relief, regenerative therapy, inflammation treatment, orthopedic care, wellness healthcare, pain clinic Kolkata, back pain treatment Kolkata, knee pain specialist Kolkata, neck pain doctor Kolkata, slipped disc treatment Kolkata, OPTM Healthcare';
 

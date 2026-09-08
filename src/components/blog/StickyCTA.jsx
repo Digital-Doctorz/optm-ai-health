@@ -66,7 +66,7 @@ export default function StickyCTA({
                   >
                     <div className="relative z-10 flex items-center justify-center">
                       <Phone className="w-3.5 h-3.5 mr-2" />
-                      Call to Book (Rs. 990)
+                      Call to Book
                       <ArrowRight className="w-3.5 h-3.5 ml-2 group-hover:translate-x-1 transition-transform" />
                     </div>
                     {/* Shine effect */}

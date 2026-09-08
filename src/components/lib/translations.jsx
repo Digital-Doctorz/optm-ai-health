@@ -19,10 +19,10 @@ export const translations = {
         pa: "ਸ਼ੁਰੂਆਤੀ ਸੁਧਾਰ"
       },
       bookAssessment: {
-        en: "Call to Book ₹990 Assessment",
-        hi: "₹990 मूल्यांकन के लिए कॉल करें",
-        bn: "₹৯৯০ মূল্যায়নের জন্য কল করুন",
-        pa: "₹990 ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
+        en: "Call to Book an Assessment",
+        hi: "मूल्यांकन के लिए कॉल करें",
+        bn: "মূল্যায়নের জন্য কল করুন",
+        pa: "ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
       },
       loading: {
         en: "Loading...",
@@ -379,10 +379,10 @@ export const translations = {
         pa: "ਬਲੌਗ"
       },
       bookOffer: {
-        en: "Call for ₹990 Consultation",
-        hi: "₹990 परामर्श के लिए कॉल करें",
-        bn: "₹৯৯০ পরামর্শের জন্য কল করুন",
-        pa: "₹990 ਸਲਾਹ ਲਈ ਕਾਲ ਕਰੋ"
+        en: "Call for a Consultation",
+        hi: "परामर्श के लिए कॉल करें",
+        bn: "পরামর্শের জন্য কল করুন",
+        pa: "ਸਲਾਹ ਲਈ ਕਾਲ ਕਰੋ"
       },
       ourClinics: {
         en: "Our Clinics",
@@ -403,10 +403,10 @@ export const translations = {
         pa: "ਸਥਾਨ"
       },
       book990: {
-        en: "Call @₹990",
-        hi: "₹990 पर कॉल करें",
-        bn: "₹৯৯০ এ কল করুন",
-        pa: "₹990 'ਤੇ ਕਾਲ ਕਰੋ"
+        en: "Call to Book",
+        hi: "कॉल करें",
+        bn: "কল করুন",
+        pa: "ਕਾਲ ਕਰੋ"
       },
       spineBackCare: {
         en: "Spine & Back Care",
@@ -985,10 +985,10 @@ export const translations = {
     },
     bookingButton: {
       text: {
-        en: "Call for ₹990 Assessment",
-        hi: "₹990 मूल्यांकन के लिए कॉल करें",
-        bn: "₹৯৯০ মূল্যায়নের জন্য কল করুন",
-        pa: "₹990 ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
+        en: "Book an Assessment",
+        hi: "मूल्यांकन के लिए कॉल करें",
+        bn: "মূল্যায়নের জন্য কল করুন",
+        pa: "ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
       }
     },
     hero: {
@@ -1012,10 +1012,10 @@ export const translations = {
           pa: "ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਲੰਬੇ ਸਮੇਂ ਦਾ ਦਰਦ ਖਤਮ ਕਰੋ: 97% AI ਸਟੀਕਤਾ, ਜ਼ੀਰੋ ਸਰਜਰੀ"
         },
         cta1: {
-          en: "Call for ₹990 Assessment",
-          hi: "₹990 मूल्यांकन के लिए कॉल करें",
-          bn: "₹৯৯০ মূল্যায়নের জন্য কল করুন",
-          pa: "₹990 ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
+          en: "Book an Assessment",
+          hi: "मूल्यांकन के लिए कॉल करें",
+          bn: "মূল্যায়নের জন্য কল করুন",
+          pa: "ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
         },
         cta2: {
           en: "Watch How It Works",
@@ -1044,10 +1044,10 @@ export const translations = {
           pa: "ਕੁਦਰਤੀ ਕਾਰਟੀਲੇਜ ਪੁਨਰਜੀਵਨ ਪ੍ਰੋਟੋਕੋਲ ਗ੍ਰੇਡ 3-4 ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ ਨੂੰ ਠੀਕ ਕਰਦੇ ਹਨ। ਕੋਈ ਟੀਕੇ ਨਹੀਂ, ਕੋਈ ਸਟੀਰੌਇਡ ਨਹੀਂ, ਕੋਈ ਦਰਦ ਨਿਵਾਰਕ ਨਹੀਂ - ਸਿਰਫ਼ ਸ਼ੁੱਧ ਇਲਾਜ ਵਿਗਿਆਨ।"
         },
         cta1: {
-          en: "Call for ₹990 Assessment",
-          hi: "₹990 मूल्यांकन के लिए कॉल करें",
-          bn: "₹৯৯০ মূল্যায়নের জন্য কল করুন",
-          pa: "₹990 ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
+          en: "Book an Assessment",
+          hi: "मूल्यांकन के लिए कॉल करें",
+          bn: "মূল্যায়নের জন্য কল করুন",
+          pa: "ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
         },
         cta2: {
           en: "See Treatment Protocols",
@@ -1076,10 +1076,10 @@ export const translations = {
           pa: "ਸਾਡਾ ਵਿਸ਼ੇਸ਼ ਬਾਇਓ-ਮਸਕੁਲੋ ਸੂਚਕਾਂਕ ਮਾਸਪੇਸ਼ੀ ਉਮਰ ਗਿਰਾਵਟ ਨੂੰ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ ਜੋ ਮਿਆਰੀ ਟੈਸਟਾਂ ਲਈ ਅਦਿੱਖ ਹੈ। ਅੰਤਰਰਾਸ਼ਟਰੀ ਰਸਾਲਿਆਂ ਵਿੱਚ ਪ੍ਰਕਾਸ਼ਿਤ ਖੋਜ ਸਾਡੇ ਸਫਲਤਾ ਦੇ ਤਰੀਕੇ ਨੂੰ ਪ੍ਰਮਾਣਿਤ ਕਰਦੀ ਹੈ।"
         },
         cta1: {
-          en: "Call for ₹990 Assessment",
-          hi: "₹990 मूल्यांकन के लिए कॉल करें",
-          bn: "₹৯৯০ মূল্যায়নের জন্য কল করুন",
-          pa: "₹990 ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
+          en: "Book an Assessment",
+          hi: "मूल्यांकन के लिए कॉल करें",
+          bn: "মূল্যায়নের জন্য কল করুন",
+          pa: "ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
         },
         cta2: {
           en: "Read Research Papers",
@@ -1265,10 +1265,10 @@ export const translations = {
         pa: "ਦੁਨੀਆ ਦੇ ਸਭ ਤੋਂ ਉੱਨਤ ਦਰਦ ਪ੍ਰਬੰਧਨ ਪ੍ਰੋਟੋਕੋਲ ਦਾ ਅਨੁਭਵ ਕਰੋ"
       },
       ctaButton1: {
-        en: "Call for ₹990 Assessment",
-        hi: "₹990 मूल्यांकन के लिए कॉल करें",
-        bn: "₹৯৯০ মূল্যায়নের জন্য কল করুন",
-        pa: "₹990 ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
+        en: "Book an Assessment",
+        hi: "मूल्यांकन के लिए कॉल करें",
+        bn: "মূল্যায়নের জন্য কল করুন",
+        pa: "ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
       },
       ctaButton2: {
         en: "Read Research Papers",
@@ -1657,10 +1657,10 @@ export const translations = {
         pa: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 60+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time."
       },
       heroCta: {
-        en: "Get Your BMI Assessment - ₹990",
-        hi: "Get Your BMI Assessment - ₹990",
-        bn: "Get Your BMI Assessment - ₹990",
-        pa: "Get Your BMI Assessment - ₹990"
+        en: "Get Your BMI Assessment",
+        hi: "अपना BMI मूल्यांकन प्राप्त करें",
+        bn: "আপনার BMI মূল্যায়ন পান",
+        pa: "ਆਪਣਾ BMI ਮੁਲਾਂਕਣ ਪ੍ਰਾਪਤ ਕਰੋ"
       },
       stat1Label: {
         en: "Diagnostic Accuracy",
@@ -2011,16 +2011,16 @@ export const translations = {
         pa: "Find Out Your Muscle Age. Finally Understand Your Pain."
       },
       ctaDescription: {
-        en: "In one blood test, our AI will tell you more about why you're in pain than years of MRIs and specialist visits. Your muscle age. Your inflammation cascade. Your specific cellular dysfunctions. And precisely which treatment will reverse them. For ₹990. With no obligation. Just the most important health data you've ever had.",
-        hi: "In one blood test, our AI will tell you more about why you're in pain than years of MRIs and specialist visits. Your muscle age. Your inflammation cascade. Your specific cellular dysfunctions. And precisely which treatment will reverse them. For ₹990. With no obligation. Just the most important health data you've ever had.",
-        bn: "In one blood test, our AI will tell you more about why you're in pain than years of MRIs and specialist visits. Your muscle age. Your inflammation cascade. Your specific cellular dysfunctions. And precisely which treatment will reverse them. For ₹990. With no obligation. Just the most important health data you've ever had.",
-        pa: "In one blood test, our AI will tell you more about why you're in pain than years of MRIs and specialist visits. Your muscle age. Your inflammation cascade. Your specific cellular dysfunctions. And precisely which treatment will reverse them. For ₹990. With no obligation. Just the most important health data you've ever had."
+        en: "In one blood test, our AI will tell you more about why you're in pain than years of MRIs and specialist visits. Your muscle age. Your inflammation cascade. Your specific cellular dysfunctions. And precisely which treatment will reverse them. With no obligation. Just the most important health data you've ever had.",
+        hi: "एक ही रक्त परीक्षण में, हमारा AI आपको बताएगा कि आप दर्द में क्यों हैं, उससे कहीं अधिक जो वर्षों के MRI और विशेषज्ञ परामर्श बताएँगे। आपकी मांसपेशियों की उम्र, सूजन का स्तर, आपकी विशिष्ट कोशिका समस्याएँ, और वास्तव में कौन सा उपचार उन्हें ठीक करेगा। बिना किसी दायित्व के — बस सबसे महत्वपूर्ण स्वास्थ्य डेटा जो आपके पास कभी था।",
+        bn: "একটি রক্ত পরীক্ষাতেই, আমাদের AI আপনাকে বলবে কেন আপনি ব্যথায় আছেন — বছরের পর বছরের MRI এবং বিশেষজ্ঞ পরামর্শের চেয়ে বেশি। আপনার পেশির বয়স, প্রদাহ মাত্রা, আপনার নির্দিষ্ট কোষীয় সমস্যা, এবং কোন চিকিৎসা সেগুলি ঠিক করবে। কোনো বাধ্যবাধকতা ছাড়াই — শুধু সবচেয়ে গুরুত্বপূর্ণ স্বাস্থ্য তথ্য যা আপনার কখনও ছিল।",
+        pa: "ਇੱਕ ਖੂਨ ਦੇ ਟੈਸਟ ਵਿੱਚ, ਸਾਡਾ AI ਤੁਹਾਨੂੰ ਦੱਸੇਗਾ ਕਿ ਤੁਸੀਂ ਦਰਦ ਵਿੱਚ ਕਿਉਂ ਹੋ — ਸਾਲਾਂ ਦੇ MRI ਅਤੇ ਮਾਹਰ ਸਲਾਹਾਂ ਨਾਲੋਂ ਵੱਧ। ਤੁਹਾਡੀ ਮਾਸਪੇਸ਼ੀ ਦੀ ਉਮਰ, ਸੋਜ ਦਾ ਪੱਧਰ, ਤੁਹਾਡੀਆਂ ਖਾਸ ਸੈੱਲ ਸਮੱਸਿਆਵਾਂ, ਅਤੇ ਕਿਹੜਾ ਇਲਾਜ ਇਹਨਾਂ ਨੂੰ ਠੀਕ ਕਰੇਗਾ। ਬਿਨਾਂ ਕਿਸੇ ਜ਼ਿੰਮੇਵਾਰੀ ਦੇ — ਬੱਸ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਸਿਹਤ ਡੇਟਾ ਜੋ ਤੁਹਾਡੇ ਕੋਲ ਕਦੇ ਸੀ।"
       },
       ctaButton: {
-        en: "Call for BMI Assessment - ₹990",
-        hi: "Call for BMI Assessment - ₹990",
-        bn: "Call for BMI Assessment - ₹990",
-        pa: "Call for BMI Assessment - ₹990"
+        en: "Book Your Assessment",
+        hi: "अपना मूल्यांकन बुक करें",
+        bn: "আপনার মূল্যায়ন বুক করুন",
+        pa: "ਆਪਣਾ ਮੁਲਾਂਕਣ ਬੁੱਕ ਕਰੋ"
       },
       trust1: {
         en: "97% Diagnostic Accuracy",
@@ -2079,10 +2079,10 @@ export const translations = {
         pa: "Ministry of AYUSH recognised. Backed by 120+ peer-reviewed publications. Winner of the Rose of Paracelsus — Europe's most prestigious medical honour. This isn't alternative medicine. This is biochemistry that works."
       },
       heroCta: {
-        en: "Start Natural Healing - ₹990",
-        hi: "Start Natural Healing - ₹990",
-        bn: "Start Natural Healing - ₹990",
-        pa: "Start Natural Healing - ₹990"
+        en: "Start Natural Healing",
+        hi: "प्राकृतिक उपचार शुरू करें",
+        bn: "প্রাকৃতিক চিকিৎসা শুরু করুন",
+        pa: "ਕੁਦਰਤੀ ਇਲਾਜ ਸ਼ੁਰੂ ਕਰੋ"
       },
       stat1Label: {
         en: "Side Effects",
@@ -2793,10 +2793,10 @@ export const translations = {
         pa: "Where can I get phyto-molecular therapy near me in India?"
       },
       paaA6: {
-        en: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). A ₹990 assessment includes 60+ biomarker tests and a personalised treatment plan.",
-        hi: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). A ₹990 assessment includes 60+ biomarker tests and a personalised treatment plan.",
-        bn: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). A ₹990 assessment includes 60+ biomarker tests and a personalised treatment plan.",
-        pa: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). A ₹990 assessment includes 60+ biomarker tests and a personalised treatment plan."
+        en: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
+        hi: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
+        bn: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
+        pa: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan."
       },
       voiceTitle: {
         en: "Quick Answers (Voice Search)",
@@ -2835,10 +2835,10 @@ export const translations = {
         pa: "Where can I get natural joint pain treatment near me?"
       },
       voiceA3: {
-        en: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). ₹990 biomarker assessment. Same-week appointments.",
-        hi: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). ₹990 biomarker assessment. Same-week appointments.",
-        bn: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). ₹990 biomarker assessment. Same-week appointments.",
-        pa: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). ₹990 biomarker assessment. Same-week appointments."
+        en: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
+        hi: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
+        bn: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
+        pa: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments."
       },
       clinicLink: {
         en: "Phytotherapy Clinic →",
@@ -2853,16 +2853,16 @@ export const translations = {
         pa: "Your Body Wants to Heal. It Just Needs the Right Biological Signal."
       },
       ctaDesc: {
-        en: "Every compound we use is selected based on your AI biomarker profile — so you're not getting a generic protocol, you're getting the exact molecules your body is missing. For ₹990, we'll test what's actually wrong and design a phytotherapy plan around your biology. Not a guess. A blueprint.",
-        hi: "Every compound we use is selected based on your AI biomarker profile — so you're not getting a generic protocol, you're getting the exact molecules your body is missing. For ₹990, we'll test what's actually wrong and design a phytotherapy plan around your biology. Not a guess. A blueprint.",
-        bn: "Every compound we use is selected based on your AI biomarker profile — so you're not getting a generic protocol, you're getting the exact molecules your body is missing. For ₹990, we'll test what's actually wrong and design a phytotherapy plan around your biology. Not a guess. A blueprint.",
-        pa: "Every compound we use is selected based on your AI biomarker profile — so you're not getting a generic protocol, you're getting the exact molecules your body is missing. For ₹990, we'll test what's actually wrong and design a phytotherapy plan around your biology. Not a guess. A blueprint."
+        en: "Every compound we use is selected based on your AI biomarker profile — so you're not getting a generic protocol, you're getting the exact molecules your body is missing. We'll test what's actually wrong and design a phytotherapy plan around your biology. Not a guess. A blueprint.",
+        hi: "Every compound we use is selected based on your AI biomarker profile — so you're not getting a generic protocol, you're getting the exact molecules your body is missing. We'll test what's actually wrong and design a phytotherapy plan around your biology. Not a guess. A blueprint.",
+        bn: "Every compound we use is selected based on your AI biomarker profile — so you're not getting a generic protocol, you're getting the exact molecules your body is missing. We'll test what's actually wrong and design a phytotherapy plan around your biology. Not a guess. A blueprint.",
+        pa: "Every compound we use is selected based on your AI biomarker profile — so you're not getting a generic protocol, you're getting the exact molecules your body is missing. We'll test what's actually wrong and design a phytotherapy plan around your biology. Not a guess. A blueprint."
       },
       ctaButton: {
-        en: "Start Natural Treatment - ₹990",
-        hi: "Start Natural Treatment - ₹990",
-        bn: "Start Natural Treatment - ₹990",
-        pa: "Start Natural Treatment - ₹990"
+        en: "Start Natural Treatment",
+        hi: "प्राकृतिक उपचार शुरू करें",
+        bn: "প্রাকৃতিক চিকিৎসা শুরু করুন",
+        pa: "ਕੁਦਰਤੀ ਇਲਾਜ ਸ਼ੁਰੂ ਕਰੋ"
       },
       ctaNatural: {
         en: "100% Natural",
@@ -2903,10 +2903,10 @@ export const translations = {
         pa: "ਭਾਰਤ ਦਾ ਮੋਹਰੀ AI-ਸੰਚਾਲਿਤ ਦਰਦ ਪ੍ਰਬੰਧਨ ਕਲੀਨਿਕ 97% ਸਟੀਕਤਾ ਨਾਲ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਲਈ ਕੁਦਰਤੀ, ਗੈਰ-ਸਰਜੀਕਲ ਹੱਲ ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ।"
       },
       assessmentOffer: {
-        en: "Special Offer: ₹990 Complete Assessment",
-        hi: "विशेष प्रस्ताव: ₹990 पूर्ण मूल्यांकन",
-        bn: "বিশেষ অফার: ₹৯৯০ সম্পূর্ণ মূল্যায়ন",
-        pa: "ਵਿਸ਼ੇਸ਼ ਪੇਸ਼ਕਸ਼: ₹990 ਪੂਰਾ ਮੁਲਾਂਕਣ"
+        en: "Complete Assessment",
+        hi: "पूर्ण मूल्यांकन",
+        bn: "সম্পূর্ণ মূল্যায়ন",
+        pa: "ਪੂਰਾ ਮੁਲਾਂਕਣ"
       },
       assessmentDetails: {
         en: "Includes AI Diagnosis + Consultation",
@@ -3403,10 +3403,10 @@ export const translations = {
         pa: "ਤੁਹਾਡੀ ਅਪਾਇੰਟਮੈਂਟ ਦੀ ਪੁਸ਼ਟੀ ਹੋ ਗਈ ਹੈ। ਸਾਡੀ ਟੀਮ ਜਲਦੀ ਹੀ ਤੁਹਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੇਗੀ।"
       },
       packageIncludes: {
-        en: "Your ₹990 Assessment Includes:",
-        hi: "आपके ₹990 मूल्यांकन में शामिल हैं:",
-        bn: "আপনার ₹৯৯০ মূল্যায়নে অন্তর্ভুক্ত:",
-        pa: "ਤੁਹਾਡੇ ₹990 ਮੁਲਾਂਕਣ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ:"
+        en: "Your Assessment Includes:",
+        hi: "आपके मूल्यांकन में शामिल हैं:",
+        bn: "আপনার মূল্যায়নে অন্তর্ভুক্ত:",
+        pa: "ਤੁਹਾਡੇ ਮੁਲਾਂਕਣ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ:"
       },
       package1: {
         en: "AI-Powered Biomarker Analysis",
@@ -4085,10 +4085,10 @@ export const translations = {
         pa: "48 ਸਾਲ ਦੀ ਉਮਰ ਦੇ ਵਿਅਕਤੀ ਵਿੱਚ ਜੇਕਰ 68 ਸਾਲ ਦੀ ਮਾਸਪੇਸ਼ੀ ਜੀਵ-ਵਿਗਿਆਨ ਹੋਵੇ ਤਾਂ ਉਸ ਨੂੰ 68 ਸਾਲ ਵਾਲਾ ਦਰਦ ਹੋਵੇਗਾ। ਪਰ ਤੁਹਾਡੇ ਡਾਕਟਰ ਨੇ ਤੁਹਾਡੀ ਐਕਸ-ਰੇ ਦੇਖੀ, ਮਾਸਪੇਸ਼ੀਆਂ ਨਹੀਂ। ਬਾਇਓ-ਮਸਕੁਲੋ ਇੰਡੈਕਸ — ਡਾ. ਗਾਂਗੁਲੀ ਦਾ 35 ਸਾਲਾਂ ਦਾ ਮਲਕੀਅਤ ਨਿਦਾਨ — 40+ ਖੂਨ ਦੇ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦਾ ਹੈ ਤਾਂ ਜੋ ਤੁਹਾਡੀ ਅਸਲ ਮਾਸਪੇਸ਼ੀ ਜੈਵਿਕ ਉਮਰ ਦੀ ਗਣਨਾ ਕੀਤੀ ਜਾ ਸਕੇ ਅਤੇ ਹਰ ਉਸ ਮੈਟਾਬੋਲਿਕ ਨੁਕਸ ਦੀ ਪਛਾਣ ਕੀਤੀ ਜਾ ਸਕੇ ਜੋ ਚੁੱਪਚਾਪ ਤੁਹਾਡੇ ਜੋੜਾਂ ਨੂੰ ਤਬਾਹ ਕਰ ਰਿਹਾ ਹੈ। ਇਸ ਲਈ ਅਸੀਂ ਉਹ ਜਵਾਬ ਲੱਭ ਲੈਂਦੇ ਹਾਂ ਜੋ ਹੋਰ ਮਾਹਰ ਖੁੰਝ ਜਾਂਦੇ ਹਨ। ਹਰ ਵਾਰ।"
       },
       ctaButton: {
-        en: "Get Your BMI Assessment - ₹990",
-        hi: "अपना BMI मूल्यांकन करवाएं - ₹990",
-        bn: "আপনার BMI মূল্যায়ন করুন - ₹৯৯০",
-        pa: "ਆਪਣਾ BMI ਮੁਲਾਂਕਣ ਕਰਵਾਓ - ₹990"
+        en: "Get Your BMI Assessment",
+        hi: "अपना BMI मूल्यांकन करवाएं",
+        bn: "আপনার BMI মূল্যায়ন করুন",
+        pa: "ਆਪਣਾ BMI ਮੁਲਾਂਕਣ ਕਰਵਾਓ"
       },
       statDiagnosticAccuracy: {
         en: "Diagnostic Accuracy",
@@ -4487,10 +4487,10 @@ export const translations = {
         pa: "ਜਦੋਂ ਕਿ ਰਵਾਇਤੀ ਦਵਾਈ ਲੱਛਣਾਂ ਦੇ ਆਧਾਰ 'ਤੇ ਅੰਦਾਜ਼ਾ ਲਗਾਉਂਦੀ ਹੈ, ਸਾਡੀ AI 40+ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦੀ ਹੈ।"
       },
       ctaButton: {
-        en: "Experience AI Diagnosis - ₹990",
-        hi: "AI निदान का अनुभव करें - ₹990",
-        bn: "AI রোগ নির্ণয় অনুভব করুন - ₹৯৯০",
-        pa: "AI ਨਿਦਾਨ ਦਾ ਅਨੁਭਵ ਕਰੋ - ₹990"
+        en: "Experience AI Diagnosis",
+        hi: "AI निदान का अनुभव करें",
+        bn: "AI রোগ নির্ণয় অনুভব করুন",
+        pa: "AI ਨਿਦਾਨ ਦਾ ਅਨੁਭਵ ਕਰੋ"
       },
       ctaTitle: {
         en: "Experience the Future of Pain Diagnosis",
@@ -5093,10 +5093,10 @@ export const translations = {
         pa: "Your Neck Was Built to Last 100 Years. Let's Help It Do That."
       },
       ctaDesc: {
-        en: "One AI biomarker session reveals the exact cellular drivers of your cervical pain — inflammation markers, muscle enzyme levels, cartilage degradation signals. Then we build a treatment plan around your biology. Not a generic protocol. Your plan. For ₹990.",
-        hi: "One AI biomarker session reveals the exact cellular drivers of your cervical pain — inflammation markers, muscle enzyme levels, cartilage degradation signals. Then we build a treatment plan around your biology. Not a generic protocol. Your plan. For ₹990.",
-        bn: "One AI biomarker session reveals the exact cellular drivers of your cervical pain — inflammation markers, muscle enzyme levels, cartilage degradation signals. Then we build a treatment plan around your biology. Not a generic protocol. Your plan. For ₹990.",
-        pa: "One AI biomarker session reveals the exact cellular drivers of your cervical pain — inflammation markers, muscle enzyme levels, cartilage degradation signals. Then we build a treatment plan around your biology. Not a generic protocol. Your plan. For ₹990."
+        en: "One AI biomarker session reveals the exact cellular drivers of your cervical pain — inflammation markers, muscle enzyme levels, cartilage degradation signals. Then we build a treatment plan around your biology. Not a generic protocol. Your plan.",
+        hi: "One AI biomarker session reveals the exact cellular drivers of your cervical pain — inflammation markers, muscle enzyme levels, cartilage degradation signals. Then we build a treatment plan around your biology. Not a generic protocol. Your plan.",
+        bn: "One AI biomarker session reveals the exact cellular drivers of your cervical pain — inflammation markers, muscle enzyme levels, cartilage degradation signals. Then we build a treatment plan around your biology. Not a generic protocol. Your plan.",
+        pa: "One AI biomarker session reveals the exact cellular drivers of your cervical pain — inflammation markers, muscle enzyme levels, cartilage degradation signals. Then we build a treatment plan around your biology. Not a generic protocol. Your plan."
       }
     },
     pageContent: {
@@ -5137,10 +5137,10 @@ export const translations = {
         pa: "ਦਰਦ ਪ੍ਰਬੰਧਨ"
       },
       bookAssessment: {
-        en: "Call to Book ₹990 Assessment",
-        hi: "₹990 मूल्यांकन के लिए कॉल करें",
-        bn: "₹৯৯০ মূল্যায়নের জন্য কল করুন",
-        pa: "₹990 ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
+        en: "Call to Book an Assessment",
+        hi: "मूल्यांकन के लिए कॉल करें",
+        bn: "মূল্যায়নের জন্য কল করুন",
+        pa: "ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
       },
       localSeoKeywordsFor: {
         en: "Local SEO Keywords for {location}",
@@ -5483,10 +5483,10 @@ export const translations = {
         pa: "Every epidural, every pain pill, every round of physio — they all target the wrong thing. Sciatica isn't a nerve problem. It's a muscle problem that's compressing your nerve. Fix the muscles, and the pain stops. Our AI finds exactly which muscles are failing, and our therapy reverses it. No surgery. No steroids. No guessing."
       },
       heroCta: {
-        en: "Call for ₹990 Assessment",
-        hi: "Call for ₹990 Assessment",
-        bn: "Call for ₹990 Assessment",
-        pa: "Call for ₹990 Assessment"
+        en: "Book an Assessment",
+        hi: "मूल्यांकन के लिए कॉल करें",
+        bn: "মূল্যায়নের জন্য কল করুন",
+        pa: "ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
       },
       learnMoreCta: {
         en: "Learn How It Works",
@@ -5765,16 +5765,16 @@ export const translations = {
         pa: "You Don't Have to Live Like This. Book the Test That Finds the Real Cause."
       },
       ctaDesc: {
-        en: "For ₹990, our AI analyses 60+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
-        hi: "For ₹990, our AI analyses 60+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
-        bn: "For ₹990, our AI analyses 60+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
-        pa: "For ₹990, our AI analyses 60+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation."
+        en: "Our AI analyses 60+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
+        hi: "Our AI analyses 60+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
+        bn: "Our AI analyses 60+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
+        pa: "Our AI analyses 60+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation."
       },
       ctaButton: {
-        en: "Book Your ₹990 Assessment Now",
-        hi: "Book Your ₹990 Assessment Now",
-        bn: "Book Your ₹990 Assessment Now",
-        pa: "Book Your ₹990 Assessment Now"
+        en: "Book Your Assessment Now",
+        hi: "Book Your Assessment Now",
+        bn: "Book Your Assessment Now",
+        pa: "Book Your Assessment Now"
       },
       badge1: {
         en: "95% Success Rate",
@@ -6551,10 +6551,10 @@ export const translations = {
         pa: "You've Tried Everything Else. Try the One Thing That Actually Looks for the Root Cause."
       },
       ctaDesc: {
-        en: "For ₹990 — a complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for.",
-        hi: "For ₹990 — a complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for.",
-        bn: "For ₹990 — a complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for.",
-        pa: "For ₹990 — a complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for."
+        en: "A complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for.",
+        hi: "A complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for.",
+        bn: "A complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for.",
+        pa: "A complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for."
       },
       metric1Value: {
         en: "96%",

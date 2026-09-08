@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { useLanguage } from '../components/hooks/useLanguage';
 
 export default function LanguageTest() {
@@ -62,10 +62,10 @@ export default function LanguageTest() {
           <h2 className="text-xl font-semibold mb-4">Script Detection</h2>
           <div className="space-y-2">
             <p><strong>Test Text:</strong> {t('hero.slide1.headline')}</p>
-            {language === 'hi' && <p className="text-green-600">✓ Should contain Devanagari (Hindi) script</p>}
-            {language === 'bn' && <p className="text-green-600">✓ Should contain Bengali script</p>}
-            {language === 'pa' && <p className="text-green-600">✓ Should contain Gurmukhi (Punjabi) script</p>}
-            {language === 'en' && <p className="text-green-600">✓ Should contain Latin (English) script</p>}
+            {language === 'hi' && <p className="text-green-600">âœ“ Should contain Devanagari (Hindi) script</p>}
+            {language === 'bn' && <p className="text-green-600">âœ“ Should contain Bengali script</p>}
+            {language === 'pa' && <p className="text-green-600">âœ“ Should contain Gurmukhi (Punjabi) script</p>}
+            {language === 'en' && <p className="text-green-600">âœ“ Should contain Latin (English) script</p>}
           </div>
         </div>
 
@@ -86,3 +86,4 @@ export default function LanguageTest() {
     </div>
   );
 }
+

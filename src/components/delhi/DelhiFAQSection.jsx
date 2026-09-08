@@ -21,9 +21,9 @@ export default function DelhiFAQSection() {
       keywords: ["AIIMS", "back pain Delhi", "physiotherapy"]
     },
     {
-      question: "How much does AI pain diagnosis cost in Delhi? Is it covered by insurance?",
-      answer: "OPTM's comprehensive AI biomarker assessment costs ₹990 in Delhi (South Extension clinic), including muscle age analysis, 60+ biomarker testing, consultation with pain specialists, and personalized treatment plan. Currently classified as Alternative Medicine under Ministry of AYUSH, it may not be covered by standard mediclaim policies. However, many patients find it more cost-effective than years of ineffective treatments or surgery.",
-      keywords: ["cost Delhi", "insurance", "₹990 assessment"]
+      question: "What is involved in OPTM's AI pain diagnosis in Delhi? Is it covered by insurance?",
+      answer: "OPTM's comprehensive AI biomarker assessment in Delhi (South Extension clinic) includes muscle age analysis, 60+ biomarker testing, consultation with pain specialists, and a personalized treatment plan. Currently classified as Alternative Medicine under Ministry of AYUSH, it may not be covered by standard mediclaim policies. However, many patients find it more cost-effective than years of ineffective treatments or surgery.",
+      keywords: ["AI diagnosis Delhi", "insurance", "assessment"]
     },
     {
       question: "Can OPTM treat frozen shoulder without surgery in New Delhi? What's the success rate?",
@@ -120,7 +120,7 @@ export default function DelhiFAQSection() {
             <strong>Serving Delhi NCR:</strong> Our South Extension clinic is easily accessible from Defence Colony, Greater Kailash, Hauz Khas, Nehru Place, Lajpat Nagar, CR Park, and all South Delhi areas. We also serve patients from Noida, Gurgaon, Faridabad, and Ghaziabad seeking advanced non-surgical pain management.
           </p>
           <p>
-            <strong>Delhi-Specific Expertise:</strong> As Delhi's first AI-powered pain clinic, we understand the unique challenges of NCR residents—pollution-related joint inflammation, sedentary lifestyles from traffic congestion, and the need for rapid results in India's busiest city. Book your ₹990 assessment at our South Extension clinic today.
+            <strong>Delhi-Specific Expertise:</strong> As Delhi's first AI-powered pain clinic, we understand the unique challenges of NCR residents—pollution-related joint inflammation, sedentary lifestyles from traffic congestion, and the need for rapid results in India's busiest city. Book your assessment at our South Extension clinic today.
           </p>
         </div>
       </div>

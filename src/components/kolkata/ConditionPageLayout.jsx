@@ -176,7 +176,7 @@ export default function ConditionPageLayout({ pageData }) {
                 <h3 className="text-2xl font-bold mb-4">Take the First Step to Relief</h3>
                 <p className="mb-6">Book your AI-powered assessment today and discover the true cause of your pain.</p>
                 <a href="tel:+919555955595" className="w-full bg-white text-purple-600 font-bold py-3 px-6 rounded-full hover:bg-gray-100 transition shadow-lg block text-center mt-4">
-                  Call to Book - ₹990
+                  Call to Book
                 </a>
               </motion.div>
             </aside>

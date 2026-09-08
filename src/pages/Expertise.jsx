@@ -1,4 +1,4 @@
-import React from "react";
+﻿import React from "react";
 import { motion } from "framer-motion";
 import { Award, BookOpen, Users, Microscope, Brain, Target, Zap, CheckCircle, Star } from "lucide-react";
 import { useLanguage } from '@/components/hooks/useLanguage';
@@ -444,3 +444,4 @@ export default function ExpertisePage() {
     </section>
   );
 }
+

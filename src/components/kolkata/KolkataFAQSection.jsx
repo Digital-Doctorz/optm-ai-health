@@ -46,8 +46,8 @@ export default function KolkataFAQSection() {
       keywords: ["Ayurveda", "traditional medicine", "modern science"]
     },
     {
-      question: "Is the ₹990 assessment really comprehensive, or are there hidden charges in Kolkata?",
-      answer: "The ₹990 assessment at our Gariahat clinic is completely comprehensive with zero hidden charges: Head to Toe Checkup, Head to Toe Diagnosis, Consultation, and Registration Fees. Treatment costs vary based on condition severity (₹15,000-₹45,000 for full protocol), discussed transparently during consultation. No surprise bills—ever.",
+      question: "Is the assessment really comprehensive, or are there hidden charges in Kolkata?",
+      answer: "Our assessment at our Gariahat clinic is completely comprehensive with zero hidden charges: Head to Toe Checkup, Head to Toe Diagnosis, Consultation, and Registration Fees. Treatment protocols are discussed transparently during consultation based on your condition severity. No surprise bills—ever.",
       keywords: ["pricing", "transparent", "no hidden charges"]
     }
   ];

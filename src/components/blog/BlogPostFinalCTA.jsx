@@ -36,7 +36,7 @@ export default function BlogPostFinalCTA({ onBookingClick, city = "Delhi" }) {
           <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6 hover:bg-white/20 transition-all">
             <Calendar className="w-12 h-12 mx-auto mb-4 text-blue-400" />
             <h3 className="font-bold text-lg mb-2">Call to Book</h3>
-            <p className="text-gray-300 text-sm mb-4">₹990 comprehensive AI diagnosis</p>
+            <p className="text-gray-300 text-sm mb-4">Comprehensive AI diagnosis</p>
             <a 
               href="tel:+919555955595"
               className="inline-block bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-md font-semibold transition-colors"

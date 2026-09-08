@@ -1,4 +1,4 @@
-
+﻿
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/components/hooks/useLanguage';
@@ -68,7 +68,7 @@ export default function KneeJointDegenerationTherapyKolkata() {
               transition={{ duration: 0.6 }}
             >
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-                Knee Pain Specialist Kolkata – Reverse Joint Degeneration Naturally
+                Knee Pain Specialist Kolkata â€“ Reverse Joint Degeneration Naturally
               </h1>
               <p className="text-xl text-teal-200 mb-6">
                 Strengthen and Restore Knee Function Naturally
@@ -259,7 +259,7 @@ export default function KneeJointDegenerationTherapyKolkata() {
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Restore Your Knees</h3>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-teal-600 mb-2">₹990/-</div>
+                  <div className="text-3xl font-bold text-teal-600 mb-2">â‚¹/-</div>
                   <div className="text-gray-600">Complete Knee Assessment</div>
                 </div>
                 
@@ -316,3 +316,5 @@ export default function KneeJointDegenerationTherapyKolkata() {
     </div>
   );
 }
+
+

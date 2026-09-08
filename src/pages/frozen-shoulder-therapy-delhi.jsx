@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
@@ -19,7 +19,7 @@ export default function FrozenShoulderTherapyDelhi() {
     },
     {
       question: "How long does frozen shoulder treatment take to work?",
-      answer: "Most patients experience significant pain reduction (especially at night) within 2–4 weeks. By 2–3 months, there is a gradual increase in both passive and active range of motion. Near-full restoration of shoulder function is typically achieved within 4–6 months."
+      answer: "Most patients experience significant pain reduction (especially at night) within 2â€“4 weeks. By 2â€“3 months, there is a gradual increase in both passive and active range of motion. Near-full restoration of shoulder function is typically achieved within 4â€“6 months."
     },
     {
       question: "Is the treatment painful? Do you use injections?",
@@ -39,7 +39,7 @@ export default function FrozenShoulderTherapyDelhi() {
     },
     {
       question: "Can you treat frozen shoulder at any stage?",
-      answer: "Yes, we can treat frozen shoulder at any stage—Freezing (painful), Frozen (stiff), or Thawing (recovery). While early treatment in the Freezing stage yields the fastest results, our protocol is effective even for chronic, long-standing frozen shoulder cases."
+      answer: "Yes, we can treat frozen shoulder at any stageâ€”Freezing (painful), Frozen (stiff), or Thawing (recovery). While early treatment in the Freezing stage yields the fastest results, our protocol is effective even for chronic, long-standing frozen shoulder cases."
     }
   ];
 
@@ -105,7 +105,7 @@ export default function FrozenShoulderTherapyDelhi() {
               </p>
               <div className="bg-white/10 border border-white/20 rounded-xl p-5 mb-6">
                 <p className="text-lg text-white leading-relaxed font-medium">
-                  <strong className="text-indigo-200">Frozen shoulder (adhesive capsulitis) causes severe stiffness and pain that limits arm movement for months or years.</strong> OPTM Healthcare's non-surgical protocol uses AI biomarker diagnostics to identify the inflammatory drivers, then targets them with phyto-molecular therapy — restoring full shoulder mobility in 8–12 weeks without surgery, steroids, or manipulation under anesthesia.
+                  <strong className="text-indigo-200">Frozen shoulder (adhesive capsulitis) causes severe stiffness and pain that limits arm movement for months or years.</strong> OPTM Healthcare's non-surgical protocol uses AI biomarker diagnostics to identify the inflammatory drivers, then targets them with phyto-molecular therapy â€” restoring full shoulder mobility in 8â€“12 weeks without surgery, steroids, or manipulation under anesthesia.
                 </p>
               </div>
               <button
@@ -141,10 +141,10 @@ export default function FrozenShoulderTherapyDelhi() {
               Frozen shoulder, medically known as adhesive capsulitis, is a condition characterized by progressive stiffness, pain, and loss of range of motion in the shoulder joint. It occurs when the capsule of connective tissue surrounding the shoulder joint thickens, becomes inflamed, and develops tight bands of tissue called adhesions. These adhesions restrict normal shoulder movement, making even simple activities like reaching for a shelf, dressing, or combing hair extremely painful and difficult.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              The condition typically progresses through three stages: the Freezing stage (painful with progressive stiffness), the Frozen stage (stiff but less painful), and the Thawing stage (gradual return of motion). Without intervention, this cycle can take 1–3 years to complete. At OPTM Healthcare Delhi, our targeted therapy can accelerate this process to 4–6 months, with a 97% success rate in restoring full shoulder function without injections or surgery.
+              The condition typically progresses through three stages: the Freezing stage (painful with progressive stiffness), the Frozen stage (stiff but less painful), and the Thawing stage (gradual return of motion). Without intervention, this cycle can take 1â€“3 years to complete. At OPTM Healthcare Delhi, our targeted therapy can accelerate this process to 4â€“6 months, with a 97% success rate in restoring full shoulder function without injections or surgery.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed">
-              What makes our approach unique is that we don't just stretch the shoulder — we address the underlying inflammation and adhesion formation at the cellular level using AI-guided diagnostics and pharmaceutical-grade natural compounds, then progressively restore mobility with our proprietary Movement RX protocol.
+              What makes our approach unique is that we don't just stretch the shoulder â€” we address the underlying inflammation and adhesion formation at the cellular level using AI-guided diagnostics and pharmaceutical-grade natural compounds, then progressively restore mobility with our proprietary Movement RX protocol.
             </p>
           </div>
         </div>
@@ -243,7 +243,7 @@ export default function FrozenShoulderTherapyDelhi() {
                   <p className="text-gray-700 text-sm leading-relaxed">Pharmaceutical-grade natural compounds including proteolytic enzymes and anti-inflammatory botanicals target the capsular adhesions at the molecular level, breaking down restrictive tissue and reducing inflammation without steroids or NSAIDs.</p>
                 </div>
                 <div className="bg-green-50 rounded-lg p-5">
-                  <h3 className="font-bold text-gray-900 mb-2">Step 3: Movement RX — Progressive Mobility Restoration</h3>
+                  <h3 className="font-bold text-gray-900 mb-2">Step 3: Movement RX â€” Progressive Mobility Restoration</h3>
                   <p className="text-gray-700 text-sm leading-relaxed">Our personalised Movement RX protocol uses gentle, pain-free stretching and strengthening exercises that progressively restore range of motion. Unlike aggressive physiotherapy that can worsen inflammation, our approach works with your body's healing rhythm.</p>
                 </div>
               </div>
@@ -304,10 +304,10 @@ export default function FrozenShoulderTherapyDelhi() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">Treatment Protocol & Recovery Timeline</h2>
               <div className="space-y-4">
                 {[
-                  { phase: "Week 1–2", title: "Initial Assessment", detail: "AI biomarker testing, physical exam, range-of-motion measurement. Personalised phyto-molecular protocol designed. Inflammation levels measured as baseline." },
-                  { phase: "Week 2–4", title: "Pain Reduction Phase", detail: "Phytotherapy begins. Most patients experience significant pain reduction, especially at night. Sleep quality improves. Gentle pendulum exercises introduced." },
-                  { phase: "Month 2–3", title: "Mobility Restoration", detail: "Movement RX progresses to active-assisted stretching. Capsular adhesions begin to dissolve. Gradual increase in both passive and active range of motion." },
-                  { phase: "Month 4–6", title: "Functional Recovery", detail: "Near-full restoration of shoulder function. Return to all normal activities. Strengthening phase begins to prevent recurrence. Most patients achieve full pain-free movement." },
+                  { phase: "Week 1â€“2", title: "Initial Assessment", detail: "AI biomarker testing, physical exam, range-of-motion measurement. Personalised phyto-molecular protocol designed. Inflammation levels measured as baseline." },
+                  { phase: "Week 2â€“4", title: "Pain Reduction Phase", detail: "Phytotherapy begins. Most patients experience significant pain reduction, especially at night. Sleep quality improves. Gentle pendulum exercises introduced." },
+                  { phase: "Month 2â€“3", title: "Mobility Restoration", detail: "Movement RX progresses to active-assisted stretching. Capsular adhesions begin to dissolve. Gradual increase in both passive and active range of motion." },
+                  { phase: "Month 4â€“6", title: "Functional Recovery", detail: "Near-full restoration of shoulder function. Return to all normal activities. Strengthening phase begins to prevent recurrence. Most patients achieve full pain-free movement." },
                 ].map(({ phase, title, detail }) => (
                   <div key={phase} className="flex items-start gap-3 bg-indigo-50 rounded-lg p-4">
                     <div className="bg-indigo-600 text-white px-3 py-1 rounded-full text-sm font-bold whitespace-nowrap mt-1">{phase}</div>
@@ -354,21 +354,21 @@ export default function FrozenShoulderTherapyDelhi() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">Cost of Frozen Shoulder Treatment in Delhi</h2>
               <div className="grid md:grid-cols-2 gap-4">
                 <div className="bg-indigo-50 rounded-lg p-5 border border-indigo-200">
-                  <h3 className="font-bold text-gray-900 mb-2">Initial Assessment — ₹990</h3>
+                  <h3 className="font-bold text-gray-900 mb-2">Initial Assessment â€” â‚¹</h3>
                   <ul className="space-y-1 text-sm text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Checkup</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Diagnosis</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Consultation</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Registration Fees</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Registration Fees</li>
                 </ul>
                 </div>
                 <div className="bg-green-50 rounded-lg p-5 border border-green-200">
                   <h3 className="font-bold text-gray-900 mb-2">Treatment Packages</h3>
                   <ul className="space-y-1 text-sm text-gray-700">
-                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Custom-priced by severity</li>
-                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> All compounds & sessions included</li>
-                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Follow-up monitoring included</li>
-                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> EMI options available</li>
+                    <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Custom-priced by severity</li>
+                    <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> All compounds & sessions included</li>
+                    <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Follow-up monitoring included</li>
+                    <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> EMI options available</li>
                   </ul>
                 </div>
               </div>
@@ -388,7 +388,7 @@ export default function FrozenShoulderTherapyDelhi() {
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Unfreeze Your Shoulder</h3>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-indigo-600 mb-2">₹990/-</div>
+                  <div className="text-3xl font-bold text-indigo-600 mb-2">â‚¹/-</div>
                   <div className="text-gray-600">Complete Shoulder Mobility Assessment</div>
                 </div>
                 
@@ -482,7 +482,7 @@ export default function FrozenShoulderTherapyDelhi() {
             "Concurrent rotator cuff tear requiring repair"
           ]}
           contraindications={[
-            "Active pregnancy — requires medical clearance",
+            "Active pregnancy â€” requires medical clearance",
             "Recent shoulder surgery or fracture",
             "Uncontrolled diabetes (HbA1c > 9%)",
             "Active infection in the shoulder area"
@@ -513,3 +513,4 @@ export default function FrozenShoulderTherapyDelhi() {
     </div>
   );
 }
+

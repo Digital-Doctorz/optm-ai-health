@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+﻿import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { FileText, MapPin, Stethoscope, BookOpen, Building2, FlaskConical, Leaf } from 'lucide-react';
 
@@ -48,9 +48,9 @@ export default function SitemapPage() {
       icon: MapPin,
       title: "Clinic Locations",
       links: [
-        { url: "/pain-management-delhi", text: "Delhi Clinic – South Extension" },
-        { url: "/pain-management-kolkata", text: "Kolkata Clinic – Gariahat" },
-        { url: "/pain-management-panchkula", text: "Panchkula Clinic – Sector 11" },
+        { url: "/pain-management-delhi", text: "Delhi Clinic â€“ South Extension" },
+        { url: "/pain-management-kolkata", text: "Kolkata Clinic â€“ Gariahat" },
+        { url: "/pain-management-panchkula", text: "Panchkula Clinic â€“ Sector 11" },
       ]
     },
     {
@@ -193,7 +193,7 @@ export default function SitemapPage() {
       title: "Knee Pain Hub & Cluster",
       links: [
         { url: "/knee-pain", text: "Knee Pain Hub (Overview)" },
-        { url: "/non-surgical-knee-guide", text: "Ultimate Non-Surgical Knee Guide ★" },
+        { url: "/non-surgical-knee-guide", text: "Ultimate Non-Surgical Knee Guide â˜…" },
         { url: "/knee-osteoarthritis", text: "Knee Osteoarthritis" },
         { url: "/knee-oa-natural-treatment", text: "OA Natural Treatment" },
         { url: "/cartilage-regeneration-knee", text: "Cartilage Regeneration" },
@@ -325,3 +325,4 @@ export default function SitemapPage() {
     </div>
   );
 }
+

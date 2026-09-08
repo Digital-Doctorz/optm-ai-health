@@ -33,7 +33,7 @@ export default function FinalCTASection({
           </div>
           <h3 className="text-xl font-bold mb-3">Call to Book</h3>
           <p className="text-green-100 mb-6 text-sm">
-            Schedule your Rs. 990 AI diagnostic assessment and get a personalized treatment plan
+            Schedule your AI diagnostic assessment and get a personalized treatment plan
           </p>
           <a 
             href="tel:+919555955595"

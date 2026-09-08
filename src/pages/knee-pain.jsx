@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Phone, CheckCircle } from 'lucide-react';
@@ -37,7 +37,7 @@ const conditions = [
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  "name": "Knee Pain Treatment – OPTM Healthcare",
+  "name": "Knee Pain Treatment â€“ OPTM Healthcare",
   "description": "Comprehensive non-surgical knee pain treatment hub covering osteoarthritis, bursitis, tendonitis, and cartilage damage. Expert care across Delhi, Kolkata, and Panchkula.",
   "about": { "@type": "MedicalCondition", "name": "Knee Pain" },
   "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" }
@@ -50,7 +50,7 @@ export default function KneePainHub() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Knee Pain Treatment Without Surgery | OPTM Healthcare"
-        description="Find the right non-surgical knee pain solution — from osteoarthritis to cartilage damage. OPTM's AI-guided protocols have helped 10,000+ patients avoid surgery."
+        description="Find the right non-surgical knee pain solution â€” from osteoarthritis to cartilage damage. OPTM's AI-guided protocols have helped 10,000+ patients avoid surgery."
         keywords="knee pain treatment, knee pain specialist, non-surgical knee treatment, knee osteoarthritis, knee bursitis, knee tendonitis, knee cartilage"
         schemaData={schema}
       />
@@ -68,14 +68,14 @@ export default function KneePainHub() {
               <span className="text-blue-200">Mean Surgery</span>
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto mb-8">
-              89% of our knee patients avoided surgery entirely. Discover which condition is causing your pain and how we treat it — naturally and permanently.
+              89% of our knee patients avoided surgery entirely. Discover which condition is causing your pain and how we treat it â€” naturally and permanently.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg"
               >
-                Book ₹990 Assessment
+                Book â‚¹ Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -126,7 +126,7 @@ export default function KneePainHub() {
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">Why OPTM's Approach is Different</h2>
           <div className="grid md:grid-cols-3 gap-8">
             {[
-              { title: "AI Biomarker Diagnostics", desc: "60+ biomarkers identify the true root cause — not just what an X-ray can show." },
+              { title: "AI Biomarker Diagnostics", desc: "60+ biomarkers identify the true root cause â€” not just what an X-ray can show." },
               { title: "Phyto-Molecular Therapy", desc: "Plant-based compounds that regenerate tissue and reduce inflammation without steroids." },
               { title: "Movement RX", desc: "Personalised muscle-rebuilding protocols that restore joint stability permanently." }
             ].map((item) => (
@@ -147,12 +147,12 @@ export default function KneePainHub() {
           <p className="text-gray-600 text-center max-w-3xl mx-auto mb-10 text-lg">Not all knee pain requires professional care, but these signs indicate it's time for a thorough assessment.</p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {[
-              { icon: "⚠", title: "Pain Lasting Over 2 Weeks", desc: "If rest, ice, and activity modification haven't resolved your pain within two weeks, the underlying cause likely needs professional diagnosis." },
-              { icon: "🛌", title: "Night Pain or Rest Pain", desc: "Pain that wakes you at night or hurts when you're not bearing weight suggests more than simple overuse — often cartilage damage or inflammatory arthritis." },
-              { icon: "🔒", title: "Knee Locking or Giving Way", desc: "Your knee buckling unexpectedly or catching/locking during movement indicates a mechanical problem — torn meniscus, loose body, or ligament instability." },
-              { icon: "📉", title: "Sudden Swelling After Injury", desc: "Rapid swelling (within hours) after a twist or fall often signals ligament damage, meniscal tear, or fracture and requires prompt imaging." },
-              { icon: "🚶", title: "Difficulty Walking Normally", desc: "Changing your gait to avoid pain creates secondary problems in your hips, back, and opposite knee. Early treatment prevents compensation patterns." },
-              { icon: "💊", title: "Relying on Painkillers Daily", desc: "Daily NSAID or paracetamol use for knee pain masks the underlying problem while it continues to progress. Biomarker testing identifies the true cause." },
+              { icon: "âš ", title: "Pain Lasting Over 2 Weeks", desc: "If rest, ice, and activity modification haven't resolved your pain within two weeks, the underlying cause likely needs professional diagnosis." },
+              { icon: "ðŸ›Œ", title: "Night Pain or Rest Pain", desc: "Pain that wakes you at night or hurts when you're not bearing weight suggests more than simple overuse â€” often cartilage damage or inflammatory arthritis." },
+              { icon: "ðŸ”’", title: "Knee Locking or Giving Way", desc: "Your knee buckling unexpectedly or catching/locking during movement indicates a mechanical problem â€” torn meniscus, loose body, or ligament instability." },
+              { icon: "ðŸ“‰", title: "Sudden Swelling After Injury", desc: "Rapid swelling (within hours) after a twist or fall often signals ligament damage, meniscal tear, or fracture and requires prompt imaging." },
+              { icon: "ðŸš¶", title: "Difficulty Walking Normally", desc: "Changing your gait to avoid pain creates secondary problems in your hips, back, and opposite knee. Early treatment prevents compensation patterns." },
+              { icon: "ðŸ’Š", title: "Relying on Painkillers Daily", desc: "Daily NSAID or paracetamol use for knee pain masks the underlying problem while it continues to progress. Biomarker testing identifies the true cause." },
             ].map(({ icon, title, desc }) => (
               <div key={title} className="bg-gray-50 rounded-xl p-5 border border-gray-200">
                 <div className="text-2xl mb-3">{icon}</div>
@@ -189,7 +189,7 @@ export default function KneePainHub() {
           </p>
           <ul className="list-disc pl-6 mb-6 space-y-3">
             <li><strong>AI-Powered Biomarker Analysis:</strong> Before prescribing any treatment, we conduct a comprehensive assessment measuring over 40 distinct inflammatory and structural biomarkers. This allows us to pinpoint precisely whether your pain is driven by cartilage degradation, tendon inflammation, synovial toxicity, or mechanical overload.</li>
-            <li><strong>Targeted Phyto-Molecular Therapy:</strong> Based on your specific biomarker profile, we administer proprietary plant-derived compounds. These compounds are clinically proven to neutralise inflammatory cytokines (like IL-1β) within the joint capsule and stimulate the cellular repair processes for cartilage and soft tissue.</li>
+            <li><strong>Targeted Phyto-Molecular Therapy:</strong> Based on your specific biomarker profile, we administer proprietary plant-derived compounds. These compounds are clinically proven to neutralise inflammatory cytokines (like IL-1Î²) within the joint capsule and stimulate the cellular repair processes for cartilage and soft tissue.</li>
             <li><strong>Bio-Mechanical Restoration:</strong> Pain leads to altered movement patterns, which inevitably cause muscular atrophy (particularly in the quadriceps and VMO). Our targeted rehabilitation protocols rebuild joint stability, ensuring that once the tissue heals, the mechanical forces that caused the original injury are permanently corrected.</li>
           </ul>
           
@@ -212,7 +212,7 @@ export default function KneePainHub() {
             {[
               { q: "What is the most common cause of knee pain?", a: "Knee osteoarthritis is the most common cause, affecting 22.7% of adults over 40. Other common causes include bursitis, tendonitis, cartilage damage, and meniscal tears. OPTM's AI biomarker analysis can identify the specific cause in a single assessment." },
               { q: "When should I worry about knee pain?", a: "Worry if your pain persists beyond 2 weeks despite rest, occurs at night or while resting, causes knee locking or giving way, or requires daily painkillers. These signs suggest the problem won't resolve on its own and needs professional evaluation." },
-              { q: "Can knee pain go away without treatment?", a: "Mild knee pain from temporary overuse can resolve with rest and ice within 1-2 weeks. However, if the pain is caused by an underlying structural problem — cartilage damage, bursitis, or tendonitis — it typically recurs and worsens without targeted treatment." },
+              { q: "Can knee pain go away without treatment?", a: "Mild knee pain from temporary overuse can resolve with rest and ice within 1-2 weeks. However, if the pain is caused by an underlying structural problem â€” cartilage damage, bursitis, or tendonitis â€” it typically recurs and worsens without targeted treatment." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-blue-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-blue-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -229,7 +229,7 @@ export default function KneePainHub() {
               <Link key={city} to={href} className="bg-white rounded-xl border border-blue-200 p-4 hover:border-blue-400 hover:shadow-md transition-all">
                 <div className="font-bold text-blue-700 mb-1">{city}</div>
                 <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-blue-600 mt-2 font-medium">Knee Pain Clinic →</div>
+                <div className="text-xs text-blue-600 mt-2 font-medium">Knee Pain Clinic â†’</div>
               </Link>
             ))}
           </div>
@@ -264,8 +264,8 @@ export default function KneePainHub() {
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-blue-600 to-blue-800 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-4">Get a ₹990 AI Knee Assessment</h2>
-          <p className="text-blue-100 mb-8 text-lg">Find out if your knee can heal without surgery — in a single visit.</p>
+          <h2 className="text-3xl font-bold mb-4">Get a â‚¹ AI Knee Assessment</h2>
+          <p className="text-blue-100 mb-8 text-lg">Find out if your knee can heal without surgery â€” in a single visit.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-xl">
             Book My Assessment
           </button>
@@ -278,3 +278,4 @@ export default function KneePainHub() {
     </div>
   );
 }
+

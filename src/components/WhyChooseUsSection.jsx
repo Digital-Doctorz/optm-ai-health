@@ -166,13 +166,13 @@ export default function WhyChooseUsSection() {
             onClick={() => window.location.href = 'tel:+919555955595'}
             className="inline-flex items-center bg-primary text-primary-foreground px-10 py-5 rounded-[16px] font-bold text-lg hover:bg-primary/90 transition-all shadow-[0_10px_30px_rgba(76,29,149,0.2)] transform hover:-translate-y-1"
           >
-            Book Your ₹990 Assessment — Stop Guessing, Start Healing
+            Book Your Assessment — Stop Guessing, Start Healing
             <ArrowRight className="ml-3 w-5 h-5" />
           </button>
           
           <p className="mt-6 text-sm text-muted-foreground font-medium">
             <CheckCircle className="w-4 h-4 inline text-primary mr-2" />
-            Includes AI Biomarker Test + Expert Consultation + Personalised Report — All for ₹990
+            Includes AI Biomarker Test + Expert Consultation + Personalised Report
           </p>
         </div>
       </div>

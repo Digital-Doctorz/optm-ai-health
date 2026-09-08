@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '../components/hooks/useLanguage';
 import { Award, Users, Target, TrendingUp, Heart, Microscope, CheckCircle } from 'lucide-react';
@@ -91,7 +91,7 @@ export default function AboutUs() {
                 {t('aboutUs.badge')}
               </div>
               <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-                About OPTM Healthcare – Non-Surgical Pain Management Since 2011
+                About OPTM Healthcare â€“ Non-Surgical Pain Management Since 2011
               </h1>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
                 {t('aboutUs.heroSubtitle')}
@@ -201,10 +201,10 @@ export default function AboutUs() {
                   He Was Told It Couldn't Be Done. <span className="text-purple-600">He Did It Anyway.</span>
                 </h2>
                 <p className="text-lg text-gray-600 mb-4 leading-relaxed">
-                  In the 1980s, Dr. Apurba Ganguly — a PhD biochemist with a relentless obsession with <em>why</em> — started asking a question nobody else was asking: "What if chronic joint pain isn't primarily a joint problem?" 35+ years, 10,000+ patients, and a European Medical Association award later, he has his answer. And yours.
+                  In the 1980s, Dr. Apurba Ganguly â€” a PhD biochemist with a relentless obsession with <em>why</em> â€” started asking a question nobody else was asking: "What if chronic joint pain isn't primarily a joint problem?" 35+ years, 10,000+ patients, and a European Medical Association award later, he has his answer. And yours.
                 </p>
                 <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-                  His research uncovered that most musculoskeletal pain begins with hidden muscle degeneration — a condition he termed <strong>MD-OADs</strong> — that standard MRIs and X-rays completely miss. His response? Build an AI that doesn't miss it. And then develop the world's most targeted plant-molecular therapy to reverse it.
+                  His research uncovered that most musculoskeletal pain begins with hidden muscle degeneration â€” a condition he termed <strong>MD-OADs</strong> â€” that standard MRIs and X-rays completely miss. His response? Build an AI that doesn't miss it. And then develop the world's most targeted plant-molecular therapy to reverse it.
                 </p>
                 
                 <div className="space-y-4 mb-8">
@@ -232,7 +232,7 @@ export default function AboutUs() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">We Started Because the System Was Failing Real People</h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">Since 2011, one question has driven everything we do: <em>what if we could give people their lives back — without surgery, without steroids, and without a lifetime of painkillers?</em></p>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">Since 2011, one question has driven everything we do: <em>what if we could give people their lives back â€” without surgery, without steroids, and without a lifetime of painkillers?</em></p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-12">
@@ -299,13 +299,13 @@ export default function AboutUs() {
                 Ready to Find Out What's Actually Causing Your Pain?
               </h2>
               <p className="text-green-100 text-xl mb-10 leading-relaxed">
-                For ₹990, you get a complete AI biomarker assessment, a one-on-one consultation with a pain specialist, and a personalised report that explains — in plain language — exactly what's going on in your body and what we can do about it. No pressure. No obligation. Just answers.
+                For â‚¹, you get a complete AI biomarker assessment, a one-on-one consultation with a pain specialist, and a personalised report that explains â€” in plain language â€” exactly what's going on in your body and what we can do about it. No pressure. No obligation. Just answers.
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-green-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-green-50 transition-all shadow-xl transform hover:scale-105"
               >
-                Book My ₹990 Assessment
+                Book My â‚¹ Assessment
               </button>
               <p className="text-green-200 text-sm mt-4">Includes AI Diagnosis + Expert Consultation + Full Health Report</p>
             </div>
@@ -322,3 +322,4 @@ export default function AboutUs() {
     </div>
   );
 }
+

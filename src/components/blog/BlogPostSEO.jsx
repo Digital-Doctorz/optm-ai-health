@@ -89,7 +89,6 @@ export function generateBaseSchemas() {
         "url": "https://optmhealthcare.com",
         "telephone": "+919555955595",
         "email": "info@optmhealthcare.com",
-        "priceRange": "₹₹",
         "currenciesAccepted": "INR",
         "medicalSpecialty": {
           "@type": "MedicalSpecialty",

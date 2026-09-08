@@ -24,7 +24,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How much does an OPTM assessment cost?',
-      answer: 'OPTM Healthcare offers a comprehensive ₹990 initial assessment that includes an AI biomarker test, expert consultation, and a personalised treatment report.',
+      answer: 'OPTM Healthcare\'s comprehensive initial assessment includes an AI biomarker test, expert consultation, and a personalised treatment report.',
     },
   ],
   '/sciatica': [
@@ -208,7 +208,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What is the best non-surgical treatment for knee pain near me?',
-      answer: 'OPTM Healthcare offers non-surgical knee pain treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Our ₹990 assessment includes AI biomarker diagnostics.',
+      answer: 'OPTM Healthcare offers non-surgical knee pain treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Our assessment includes AI biomarker diagnostics.',
     },
     {
       question: 'How do I know if I need knee replacement surgery?',
@@ -354,7 +354,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What is the best non-surgical treatment for knee pain near me?',
-      answer: 'OPTM Healthcare offers non-surgical knee pain treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Our ₹990 assessment includes AI biomarker diagnostics.',
+      answer: 'OPTM Healthcare offers non-surgical knee pain treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Our assessment includes AI biomarker diagnostics.',
     },
     {
       question: 'How do I know if I need knee replacement surgery?',
@@ -699,7 +699,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What is the cost of treatment?',
-      answer: 'Start with a ₹990 AI biomarker assessment. Treatment costs vary by condition and protocol.',
+      answer: 'Start with an AI biomarker assessment. Treatment protocols are personalised to your condition and tailored after diagnosis.',
     },
     {
       question: 'How do I book an appointment?',
@@ -835,7 +835,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How much does an OPTM AI biomarker assessment cost?',
-      answer: 'OPTM\'s comprehensive AI biomarker assessment costs ₹990. This includes the full 60+ biomarker panel, AI analysis, consultation with a pain specialist, and a personalised treatment plan.',
+      answer: 'OPTM\'s comprehensive AI biomarker assessment includes the full 60+ biomarker panel, AI analysis, consultation with a pain specialist, and a personalised treatment plan.',
     },
     {
       question: 'Is the AI diagnosis available at all OPTM clinics?',
@@ -973,7 +973,7 @@ export const FAQ_BY_PATH = {
   '/our-process': [
     {
       question: 'What is the first step at OPTM?',
-      answer: 'The first step is our AI biomarker assessment (₹990) which analyzes 60+ biomarkers to identify the root cause of your pain.',
+      answer: 'The first step is our AI biomarker assessment which analyzes 60+ biomarkers to identify the root cause of your pain.',
     },
     {
       question: 'How long does the full treatment process take?',

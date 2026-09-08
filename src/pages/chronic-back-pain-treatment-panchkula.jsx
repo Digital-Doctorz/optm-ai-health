@@ -1,4 +1,4 @@
-
+﻿
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, ArrowRight, Phone, AlertTriangle, Target, Award, Activity, Heart, Brain, Clock, Star, ChevronDown, ChevronUp, TrendingUp } from 'lucide-react';
@@ -54,14 +54,14 @@ export default function ChronicBackPainPanchkula() {
   ];
 
   const symptoms = [
-    { symptom: "Persistent dull ache in lower back", severity: "Very Common", icon: "🔴" },
-    { symptom: "Sharp, shooting pain down legs (sciatica)", severity: "Common", icon: "⚡" },
-    { symptom: "Morning stiffness lasting >30 minutes", severity: "Common", icon: "🌅" },
-    { symptom: "Pain worsens with sitting or standing", severity: "Very Common", icon: "💺" },
-    { symptom: "Muscle spasms or cramping", severity: "Common", icon: "💪" },
-    { symptom: "Limited range of motion", severity: "Progressive", icon: "🔄" },
-    { symptom: "Weakness in legs or difficulty walking", severity: "Advanced", icon: "🚶" },
-    { symptom: "Numbness or tingling in extremities", severity: "Concerning", icon: "⚠️" }
+    { symptom: "Persistent dull ache in lower back", severity: "Very Common", icon: "ðŸ”´" },
+    { symptom: "Sharp, shooting pain down legs (sciatica)", severity: "Common", icon: "âš¡" },
+    { symptom: "Morning stiffness lasting >30 minutes", severity: "Common", icon: "ðŸŒ…" },
+    { symptom: "Pain worsens with sitting or standing", severity: "Very Common", icon: "ðŸ’º" },
+    { symptom: "Muscle spasms or cramping", severity: "Common", icon: "ðŸ’ª" },
+    { symptom: "Limited range of motion", severity: "Progressive", icon: "ðŸ”„" },
+    { symptom: "Weakness in legs or difficulty walking", severity: "Advanced", icon: "ðŸš¶" },
+    { symptom: "Numbness or tingling in extremities", severity: "Concerning", icon: "âš ï¸" }
   ];
 
   const rootCauses = [
@@ -185,8 +185,8 @@ export default function ChronicBackPainPanchkula() {
     },
     {
       aspect: "Cost",
-      optm: "₹60,000-90,000 total",
-      traditional: "Surgery: ₹4-7 lakhs + complications"
+      optm: "â‚¹60,000-90,000 total",
+      traditional: "Surgery: â‚¹4-7 lakhs + complications"
     }
   ];
 
@@ -207,7 +207,7 @@ export default function ChronicBackPainPanchkula() {
       location: "Panchkula",
       duration: "Chronic mechanical pain",
       text: "I was scheduled for spinal fusion surgery. The Panchkula clinic's biomarker testing showed metabolic issues causing muscle weakness. Their phytotherapy and exercises worked - surgery cancelled! I can work and exercise pain-free now.",
-      result: "Avoided ₹6 lakh surgery",
+      result: "Avoided â‚¹6 lakh surgery",
       treatment: "12 weeks",
       rating: 5
     },
@@ -250,7 +250,7 @@ export default function ChronicBackPainPanchkula() {
     },
     {
       question: "Is the treatment covered by insurance?",
-      answer: "As a natural therapy protocol, insurance coverage varies. However, our treatment costs ₹60,000-90,000 total - significantly less than back surgery (₹4-7 lakhs) with no surgical risks, complications, or lost work time. Many patients find it more economical even without insurance coverage."
+      answer: "As a natural therapy protocol, insurance coverage varies. However, our treatment costs â‚¹60,000-90,000 total - significantly less than back surgery (â‚¹4-7 lakhs) with no surgical risks, complications, or lost work time. Many patients find it more economical even without insurance coverage."
     },
     {
       question: "Can I continue working during treatment?",
@@ -278,7 +278,7 @@ export default function ChronicBackPainPanchkula() {
             >
               <div className="inline-flex items-center px-6 py-3 bg-white/10 backdrop-blur-md rounded-full border border-white/20 mb-6">
                 <Heart className="w-5 h-5 mr-2 text-red-400" />
-                <span className="font-bold text-sm">🎯 94% Success Rate - End Chronic Back Pain Naturally</span>
+                <span className="font-bold text-sm">ðŸŽ¯ 94% Success Rate - End Chronic Back Pain Naturally</span>
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
@@ -312,7 +312,7 @@ export default function ChronicBackPainPanchkula() {
                   onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-white text-red-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition-all duration-300 shadow-2xl flex items-center justify-center group"
                 >
-                  Book ₹990 Back Pain Assessment
+                  Book â‚¹ Back Pain Assessment
                   <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </button>
                 <a
@@ -694,7 +694,7 @@ export default function ChronicBackPainPanchkula() {
 
                   <div className="space-y-2 mb-4">
                     <div className="bg-green-50 rounded-lg p-3">
-                      <p className="text-sm font-bold text-green-800">✓ {testimonial.result}</p>
+                      <p className="text-sm font-bold text-green-800">âœ“ {testimonial.result}</p>
                     </div>
                     <div className="bg-blue-50 rounded-lg p-3">
                       <p className="text-sm font-bold text-blue-800">
@@ -787,7 +787,7 @@ export default function ChronicBackPainPanchkula() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-red-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition-all duration-300 shadow-2xl"
               >
-                Book ₹990 Comprehensive Assessment
+                Book â‚¹ Comprehensive Assessment
               </button>
               <a
                 href="tel:+919555955595"
@@ -818,7 +818,7 @@ export default function ChronicBackPainPanchkula() {
             </div>
 
             <p className="mt-8 text-sm text-gray-300">
-              📍 Located at 1003 Sector 11, Panchkula | Serving Chandigarh & Zirakpur & Beyond
+              ðŸ“ Located at 1003 Sector 11, Panchkula | Serving Chandigarh & Zirakpur & Beyond
             </p>
           </div>
         </div>
@@ -834,3 +834,5 @@ export default function ChronicBackPainPanchkula() {
     </div>
   );
 }
+
+

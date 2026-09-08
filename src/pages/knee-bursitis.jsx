@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle } from 'lucide-react';
@@ -10,7 +10,7 @@ import EvidenceBlock from '../components/EvidenceBlock';
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  "name": "Knee Bursitis Treatment – OPTM Healthcare",
+  "name": "Knee Bursitis Treatment â€“ OPTM Healthcare",
   "description": "Natural, non-surgical treatment for knee bursitis. Phyto-molecular therapy reduces bursal inflammation without steroids or aspiration.",
   "about": { "@type": "MedicalCondition", "name": "Knee Bursitis", "icd10Code": "M70.5" }
 };
@@ -18,8 +18,8 @@ const schema = {
 const faqs = [
   { q: "How is knee bursitis diagnosed at OPTM?", a: "We combine clinical examination with AI-guided biomarker analysis to assess inflammation markers (CRP, IL-6) and rule out septic bursitis or underlying OA." },
   { q: "Do you drain the bursa (aspiration)?", a: "Aspiration is reserved for cases of suspected septic bursitis. In most cases our anti-inflammatory phyto-molecular protocol resolves effusion without needles." },
-  { q: "How long does recovery take?", a: "Acute bursitis typically improves within 2–4 weeks. Chronic or recurrent cases may take 6–10 weeks with the full protocol." },
-  { q: "Can knee bursitis come back after treatment?", a: "Recurrence is possible if the underlying cause — repetitive pressure, muscle imbalance, or biomechanical issues — is not addressed. OPTM's Movement RX protocol identifies and corrects these root factors to minimise recurrence risk." },
+  { q: "How long does recovery take?", a: "Acute bursitis typically improves within 2â€“4 weeks. Chronic or recurrent cases may take 6â€“10 weeks with the full protocol." },
+  { q: "Can knee bursitis come back after treatment?", a: "Recurrence is possible if the underlying cause â€” repetitive pressure, muscle imbalance, or biomechanical issues â€” is not addressed. OPTM's Movement RX protocol identifies and corrects these root factors to minimise recurrence risk." },
   { q: "What activities should I avoid with knee bursitis?", a: "Avoid direct kneeling, deep squatting, and high-impact activities like jumping or running until inflammation subsides. Our relative rest approach keeps you active by substituting low-load movements (swimming, cycling with low resistance) that don't aggravate the bursa." },
   { q: "Is knee bursitis the same as osteoarthritis?", a: "No, but they can coexist. Bursitis is inflammation of the bursa sac, not the joint itself. OA involves cartilage breakdown within the joint. However, chronic bursitis can accelerate joint issues if left untreated, which is why early intervention is important." },
 ];
@@ -46,18 +46,18 @@ export default function KneeBursitisPage() {
         <div className="max-w-6xl mx-auto px-4 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <div className="inline-block bg-white/20 border border-white/30 px-5 py-2 rounded-full text-sm font-semibold mb-6">
-              No Steroids · No Aspiration · No Surgery
+              No Steroids Â· No Aspiration Â· No Surgery
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
               Knee Bursitis{' '}<br />
               <span className="text-purple-200">Treated Naturally</span>
             </h1>
             <p className="text-xl text-purple-100 max-w-3xl mx-auto mb-8">
-              Swollen, tender knee that doesn't improve? Bursitis responds exceptionally well to targeted phyto-molecular anti-inflammatory therapy — no cortisone required.
+              Swollen, tender knee that doesn't improve? Bursitis responds exceptionally well to targeted phyto-molecular anti-inflammatory therapy â€” no cortisone required.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-purple-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-purple-50 transition-all shadow-lg">
-                Book ₹990 Assessment
+                Book â‚¹ Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -74,7 +74,7 @@ export default function KneeBursitisPage() {
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-5">What is Knee Bursitis?</h2>
               <p className="text-gray-600 leading-relaxed mb-4">
-                Bursae are small fluid-filled sacs that cushion bones, tendons, and muscles around your joints. When they become inflamed — due to repetitive pressure, trauma, or infection — the result is bursitis: localised swelling, warmth, and often disabling pain.
+                Bursae are small fluid-filled sacs that cushion bones, tendons, and muscles around your joints. When they become inflamed â€” due to repetitive pressure, trauma, or infection â€” the result is bursitis: localised swelling, warmth, and often disabling pain.
               </p>
               <p className="text-gray-600 leading-relaxed">
                 The most common types affecting the knee are prepatellar (kneecap), infrapatellar (below kneecap), and pes anserine (inner side) bursitis. Each has a distinct root cause that our diagnostic protocol identifies.
@@ -172,7 +172,7 @@ export default function KneeBursitisPage() {
             {faqs.map((faq, i) => (
               <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 flex justify-between items-center">
-                  {faq.q} <span className="text-purple-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                  {faq.q} <span className="text-purple-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>}
               </div>
@@ -193,8 +193,8 @@ export default function KneeBursitisPage() {
           <div className="space-y-5 mb-8">
             {[
               { q: "What is the fastest way to get rid of knee bursitis?", a: "The fastest evidence-based approach is targeted anti-inflammatory therapy combined with activity modification. OPTM's phyto-molecular compounds (curcumin-phospholipid, boswellic acids) reduce bursal inflammation within 2-3 weeks, often without need for aspiration or cortisone. Call +91-9555-9555-95." },
-              { q: "Can knee bursitis heal on its own?", a: "Mild acute bursitis may resolve with rest and ice within 1-2 weeks. However, chronic or recurrent bursitis requires addressing the underlying cause — muscle imbalance, overuse patterns, or biomechanical issues — which OPTM's Bio-Musculo Index identifies through AI-guided assessment." },
-              { q: "Where can I get non-surgical knee bursitis treatment near me?", a: "OPTM Healthcare specialises in non-surgical bursitis treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹990 assessment for full inflammation biomarker profiling." },
+              { q: "Can knee bursitis heal on its own?", a: "Mild acute bursitis may resolve with rest and ice within 1-2 weeks. However, chronic or recurrent bursitis requires addressing the underlying cause â€” muscle imbalance, overuse patterns, or biomechanical issues â€” which OPTM's Bio-Musculo Index identifies through AI-guided assessment." },
+              { q: "Where can I get non-surgical knee bursitis treatment near me?", a: "OPTM Healthcare specialises in non-surgical bursitis treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a â‚¹ assessment for full inflammation biomarker profiling." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-purple-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-purple-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -211,7 +211,7 @@ export default function KneeBursitisPage() {
               <Link key={city} to={href} className="bg-white rounded-xl border border-purple-200 p-4 hover:border-purple-400 hover:shadow-md transition-all">
                 <div className="font-bold text-purple-700 mb-1">{city}</div>
                 <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-purple-600 mt-2 font-medium">Bursitis Clinic →</div>
+                <div className="text-xs text-purple-600 mt-2 font-medium">Bursitis Clinic â†’</div>
               </Link>
             ))}
           </div>
@@ -222,7 +222,7 @@ export default function KneeBursitisPage() {
       <section className="py-12 bg-white text-center">
         <div className="max-w-4xl mx-auto px-4">
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/knee-pain", "← All Knee Pain"], ["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/knee-tendonitis", "Knee Tendonitis"], ["/knee-cartilage-damage", "Cartilage Damage"], ["/non-surgical-treatments", "Non-Surgical Treatments"]].map(([href, label]) => (
+            {[["/knee-pain", "â† All Knee Pain"], ["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/knee-tendonitis", "Knee Tendonitis"], ["/knee-cartilage-damage", "Cartilage Damage"], ["/non-surgical-treatments", "Non-Surgical Treatments"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-purple-50 text-purple-700 rounded-full text-sm font-medium hover:bg-purple-100 border border-purple-200 transition-colors">{label}</Link>
             ))}
           </div>
@@ -235,7 +235,7 @@ export default function KneeBursitisPage() {
       <section className="py-20 bg-gradient-to-r from-purple-600 to-purple-800 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Stop Living Around Knee Pain</h2>
-          <p className="text-purple-100 mb-8">Book your ₹990 assessment — biomarker profiling + expert consultation in one visit.</p>
+          <p className="text-purple-100 mb-8">Book your â‚¹ assessment â€” biomarker profiling + expert consultation in one visit.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-purple-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-purple-50 transition-all shadow-xl">
             Book My Assessment
           </button>
@@ -248,3 +248,4 @@ export default function KneeBursitisPage() {
     </div>
   );
 }
+

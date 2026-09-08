@@ -37,7 +37,6 @@ export default function ServiceSchema({
   conditions = [],
   locations = ["delhi", "kolkata", "panchkula"],
   successRate = null,
-  priceRange = "₹990 onwards",
   bodyLocation = null,
   howPerformed = null,
   followup = null,
@@ -81,8 +80,6 @@ export default function ServiceSchema({
       "offers": {
         "@type": "Offer",
         "name": "Initial Assessment",
-        "price": "990",
-        "priceCurrency": "INR",
         "description": "Comprehensive AI biomarker assessment + expert consultation + personalised treatment plan",
         "availability": "https://schema.org/InStock",
         "validFrom": "2024-01-01",
@@ -139,7 +136,7 @@ export default function ServiceSchema({
     return () => {
       document.querySelectorAll('script[data-service-schema]').forEach(s => s.remove());
     };
-  }, [name, description, url, serviceType, conditions, locations, successRate, priceRange, bodyLocation, howPerformed, followup, status, medicalSpecialty]);
+  }, [name, description, url, serviceType, conditions, locations, successRate, bodyLocation, howPerformed, followup, status, medicalSpecialty]);
 
   return null;
 }

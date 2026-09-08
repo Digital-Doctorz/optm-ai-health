@@ -19,7 +19,6 @@ export default function LocalSEOEnhancer({ location, services, address, phone, h
       "logo": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png",
       "telephone": phone,
       "email": "info@optmhealthcare.com",
-      "priceRange": "₹₹",
       "currenciesAccepted": "INR",
       "paymentAccepted": "Cash, Credit Card, UPI, Net Banking",
       "address": {
@@ -65,17 +64,15 @@ export default function LocalSEOEnhancer({ location, services, address, phone, h
         "@type": "OfferCatalog",
         "name": "Pain Management Services",
         "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "MedicalProcedure",
-              "name": "Complete AI Pain Assessment",
-              "description": "Comprehensive biomarker testing and AI diagnosis for chronic pain with expert consultation."
-            },
-            "price": "990",
-            "priceCurrency": "INR"
-          }
-        ]
+{
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "MedicalProcedure",
+                "name": "Complete AI Pain Assessment",
+                "description": "Comprehensive biomarker testing and AI diagnosis for chronic pain with expert consultation."
+              }
+            }
+          ]
       },
       "aggregateRating": {
         "@type": "AggregateRating",

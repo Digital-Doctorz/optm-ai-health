@@ -1,4 +1,4 @@
-
+﻿
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, Brain, Target, BarChart2, XCircle } from 'lucide-react';
@@ -116,7 +116,7 @@ export default function AIPoweredPainManagementPage() {
             {[
               { title: "Muscle Fibrosis & Scar Tissue", desc: "Detects abnormal collagen deposition and muscle stiffness that standard exams cannot quantify." },
               { title: "Hidden Chronic Inflammation", desc: "Identifies low-grade systemic inflammation driving joint pain, fatigue, and slow recovery." },
-              { title: "Muscle Age Acceleration", desc: "Measures biological muscle age versus chronological age — a key predictor of fall risk and mobility decline." },
+              { title: "Muscle Age Acceleration", desc: "Measures biological muscle age versus chronological age â€” a key predictor of fall risk and mobility decline." },
               { title: "Nerve Root Irritation", desc: "Pinpoints which nerve pathways are affected by disc bulges or muscle compression, even without visible MRI findings." },
               { title: "Metabolic Drivers of Pain", desc: "Links nutritional deficiencies, oxidative stress, and mitochondrial dysfunction to persistent pain conditions." },
               { title: "Post-Surgical Complications", desc: "Identifies abnormal healing patterns, infection markers, and fibrosis development after orthopedic procedures." }
@@ -160,10 +160,10 @@ export default function AIPoweredPainManagementPage() {
           <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-10">Frequently Asked Questions</h2>
           <div className="space-y-4">
             {[
-              { q: "How is AI-powered pain diagnosis different from a standard doctor visit?", a: "A standard visit relies on physical examination and your description of symptoms. AI-powered diagnosis adds objective biomarker data — measuring inflammation, muscle health, and cellular stress that you cannot feel or describe. This eliminates guesswork and targets the actual biological cause." },
+              { q: "How is AI-powered pain diagnosis different from a standard doctor visit?", a: "A standard visit relies on physical examination and your description of symptoms. AI-powered diagnosis adds objective biomarker data â€” measuring inflammation, muscle health, and cellular stress that you cannot feel or describe. This eliminates guesswork and targets the actual biological cause." },
               { q: "Do I need to stop my current medications before the test?", a: "Most medications do not interfere with biomarker analysis, but certain anti-inflammatory drugs can temporarily alter inflammatory markers. Our team will advise you on any necessary adjustments when you book your assessment." },
               { q: "How long does it take to get AI diagnostic results?", a: "Your blood sample is processed within 24-48 hours. The AI analysis and personalized report are typically ready within 3-5 business days, and our specialists review the results with you in a follow-up consultation." },
-              { q: "Can AI diagnostics detect conditions that don't show up on MRI?", a: "Absolutely. Many chronic pain conditions — such as muscle fibrosis, metabolic inflammation, and early nerve dysfunction — do not appear on structural scans like MRI or X-ray. Biomarker analysis reveals these functional problems that imaging technology simply cannot see." }
+              { q: "Can AI diagnostics detect conditions that don't show up on MRI?", a: "Absolutely. Many chronic pain conditions â€” such as muscle fibrosis, metabolic inflammation, and early nerve dysfunction â€” do not appear on structural scans like MRI or X-ray. Biomarker analysis reveals these functional problems that imaging technology simply cannot see." }
             ].map((faq, i) => (
               <details key={i} className="bg-gray-50 rounded-xl border border-gray-200 group">
                 <summary className="px-6 py-5 font-semibold text-gray-900 cursor-pointer hover:bg-gray-100 transition-colors rounded-xl list-none flex justify-between items-center">
@@ -181,3 +181,5 @@ export default function AIPoweredPainManagementPage() {
     </div>
   );
 }
+
+

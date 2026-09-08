@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle, Leaf } from 'lucide-react';
@@ -15,10 +15,10 @@ const schema = {
   "about": { "@type": "MedicalCondition", "name": "Knee Pain" },
   "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
   "mainEntity": [
-    { "@type": "Question", "name": "What is phytotherapy for knee pain?", "acceptedAnswer": { "@type": "Answer", "text": "Phytotherapy for knee pain uses isolated, medicinal-grade plant compounds — like boswellic acids (AKBA) from Boswellia serrata and curcumin-phospholipid complexes from turmeric — to reduce inflammation and stimulate cartilage repair. This is distinct from herbal supplements: OPTM uses pharmaceutical-grade doses with documented clinical mechanisms." } },
-    { "@type": "Question", "name": "Does plant-based treatment actually work for knee pain?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Boswellic acids (AKBA) have 12 randomised controlled trials showing clinical equivalence to NSAIDs for OA pain. Curcumin-phospholipid complexes are equivalent to ibuprofen per Cochrane Review. OPTM's combined protocol achieves 89% surgery avoidance in Grade 1–3 knee OA." } },
-    { "@type": "Question", "name": "Is phytotherapy safer than painkillers for knee pain?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. NSAIDs cause GI side effects in 30–40% of patients and may accelerate cartilage damage. OPTM's phyto-molecular compounds have less than 5% mild GI sensitivity, no cardiovascular risk, and are actually protective of cartilage rather than damaging to it." } },
-    { "@type": "Question", "name": "Where can I get phytotherapy for knee pain near me?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers phyto-molecular knee treatment at clinics in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95 for a ₹990 biomarker assessment and personalised treatment plan." } },
+    { "@type": "Question", "name": "What is phytotherapy for knee pain?", "acceptedAnswer": { "@type": "Answer", "text": "Phytotherapy for knee pain uses isolated, medicinal-grade plant compounds â€” like boswellic acids (AKBA) from Boswellia serrata and curcumin-phospholipid complexes from turmeric â€” to reduce inflammation and stimulate cartilage repair. This is distinct from herbal supplements: OPTM uses pharmaceutical-grade doses with documented clinical mechanisms." } },
+    { "@type": "Question", "name": "Does plant-based treatment actually work for knee pain?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Boswellic acids (AKBA) have 12 randomised controlled trials showing clinical equivalence to NSAIDs for OA pain. Curcumin-phospholipid complexes are equivalent to ibuprofen per Cochrane Review. OPTM's combined protocol achieves 89% surgery avoidance in Grade 1â€“3 knee OA." } },
+    { "@type": "Question", "name": "Is phytotherapy safer than painkillers for knee pain?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. NSAIDs cause GI side effects in 30â€“40% of patients and may accelerate cartilage damage. OPTM's phyto-molecular compounds have less than 5% mild GI sensitivity, no cardiovascular risk, and are actually protective of cartilage rather than damaging to it." } },
+    { "@type": "Question", "name": "Where can I get phytotherapy for knee pain near me?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers phyto-molecular knee treatment at clinics in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95 for a â‚¹ biomarker assessment and personalised treatment plan." } },
   ]
 };
 
@@ -27,23 +27,23 @@ const compounds = [
     name: "Boswellic Acids (AKBA)",
     plant: "Boswellia serrata (Indian Frankincense)",
     color: "amber",
-    actions: ["5-LOX enzyme inhibition — blocks leukotriene B4", "MMP-3 inhibition — protects cartilage matrix", "Reduces synovial inflammation by 60–70%"],
+    actions: ["5-LOX enzyme inhibition â€” blocks leukotriene B4", "MMP-3 inhibition â€” protects cartilage matrix", "Reduces synovial inflammation by 60â€“70%"],
     evidence: "12 randomised controlled trials. Clinical equivalence to NSAIDs for OA pain without gastrointestinal side effects.",
-    optmDose: "AKBA-enriched extract, standardised to ≥30% boswellic acids. 3–4× standard supplement dosing.",
+    optmDose: "AKBA-enriched extract, standardised to â‰¥30% boswellic acids. 3â€“4Ã— standard supplement dosing.",
   },
   {
     name: "Curcumin Phytosome Complex",
     plant: "Curcuma longa (Turmeric)",
     color: "yellow",
-    actions: ["NF-κB pathway blockade — reduces TNF-α and IL-1β gene expression", "COX-2 inhibition — reduces prostaglandin E2", "Antioxidant protection of chondrocytes"],
-    evidence: "Cochrane Review: equivalent to ibuprofen for OA pain. Phospholipid complex increases bioavailability 29× vs standard curcumin extract.",
+    actions: ["NF-ÎºB pathway blockade â€” reduces TNF-Î± and IL-1Î² gene expression", "COX-2 inhibition â€” reduces prostaglandin E2", "Antioxidant protection of chondrocytes"],
+    evidence: "Cochrane Review: equivalent to ibuprofen for OA pain. Phospholipid complex increases bioavailability 29Ã— vs standard curcumin extract.",
     optmDose: "Phytosome-complexed curcumin for superior absorption. Standardised to 95% curcuminoids.",
   },
   {
     name: "Andrographolide",
     plant: "Andrographis paniculata (King of Bitters)",
     color: "green",
-    actions: ["Wnt/β-catenin pathway activation — stimulates chondrocyte matrix synthesis", "NF-κB inhibition — anti-inflammatory", "Unique dual action: anti-inflammatory AND pro-regenerative"],
+    actions: ["Wnt/Î²-catenin pathway activation â€” stimulates chondrocyte matrix synthesis", "NF-ÎºB inhibition â€” anti-inflammatory", "Unique dual action: anti-inflammatory AND pro-regenerative"],
     evidence: "Phase 2 data from OPTM clinical research programme. Only compound with documented dual action for OA reversal.",
     optmDose: "Proprietary OPTM formulation. Standardised andrographolide extract with bioavailability enhancement.",
   },
@@ -61,17 +61,17 @@ const compounds = [
     color: "purple",
     actions: ["Synergistic 5-LOX + COX inhibition", "Subchondral bone vascularisation support", "Proteoglycan and collagen synthesis stimulation"],
     evidence: "OPTM proprietary combination with 35 years of clinical validation. Key differentiator from standard phytotherapy.",
-    optmDose: "Proprietary OPTM formulation — not available commercially. Ratio and standardisation is clinically optimised.",
+    optmDose: "Proprietary OPTM formulation â€” not available commercially. Ratio and standardisation is clinically optimised.",
   },
 ];
 
 const faqs = [
-  { q: "What is phytotherapy and does it work for knee pain?", a: "Phyto-molecular therapy uses isolated, medicinal-grade plant compounds at therapeutic concentrations — not supplements. For knee pain, AKBA boswellic acids have 12 RCTs showing clinical equivalence to NSAIDs. OPTM's combined protocol achieves 89% surgery avoidance in Grade 1–3 OA." },
-  { q: "Is plant-based knee treatment safer than anti-inflammatory drugs?", a: "Yes. NSAIDs cause GI side effects in 30–40% of patients and may accelerate cartilage damage. OPTM's phyto-molecular compounds have less than 5% mild side effects, no cardiovascular risk, and are protective of cartilage." },
-  { q: "Is phytotherapy the same as herbal medicine?", a: "Not exactly. Herbal medicine uses whole plant preparations. Phyto-molecular therapy (as practised at OPTM) uses isolated, purified, and standardised plant compounds at medicinal concentrations — with documented mechanisms and clinical trial data. It's closer to pharmaceutical drug therapy in precision, but using natural compounds." },
+  { q: "What is phytotherapy and does it work for knee pain?", a: "Phyto-molecular therapy uses isolated, medicinal-grade plant compounds at therapeutic concentrations â€” not supplements. For knee pain, AKBA boswellic acids have 12 RCTs showing clinical equivalence to NSAIDs. OPTM's combined protocol achieves 89% surgery avoidance in Grade 1â€“3 OA." },
+  { q: "Is plant-based knee treatment safer than anti-inflammatory drugs?", a: "Yes. NSAIDs cause GI side effects in 30â€“40% of patients and may accelerate cartilage damage. OPTM's phyto-molecular compounds have less than 5% mild side effects, no cardiovascular risk, and are protective of cartilage." },
+  { q: "Is phytotherapy the same as herbal medicine?", a: "Not exactly. Herbal medicine uses whole plant preparations. Phyto-molecular therapy (as practised at OPTM) uses isolated, purified, and standardised plant compounds at medicinal concentrations â€” with documented mechanisms and clinical trial data. It's closer to pharmaceutical drug therapy in precision, but using natural compounds." },
   { q: "Are there any side effects of phyto-molecular therapy?", a: "The compounds used in OPTM's protocol have significantly fewer side effects than NSAIDs, steroids, or surgical anaesthesia. Minor gastrointestinal sensitivity is occasionally reported. A complete biomarker assessment at the start of treatment screens for any contraindications." },
   { q: "Can phytotherapy work if I've already tried supplements like glucosamine?", a: "Yes. Glucosamine and chondroitin have limited and inconsistent clinical evidence. OPTM's phyto-molecular compounds operate through completely different mechanisms (inflammatory pathway inhibition, growth factor activation) and have far stronger clinical data. Most patients who failed supplements respond well to our protocol." },
-  { q: "How long do I need to take phyto-molecular compounds?", a: "The active treatment phase is typically 12–16 weeks. After that, most patients move to a lower-maintenance protocol for 3–6 months, then discontinue entirely once the biological environment is stable. This is very different from lifelong NSAID prescriptions." },
+  { q: "How long do I need to take phyto-molecular compounds?", a: "The active treatment phase is typically 12â€“16 weeks. After that, most patients move to a lower-maintenance protocol for 3â€“6 months, then discontinue entirely once the biological environment is stable. This is very different from lifelong NSAID prescriptions." },
 ];
 
 export default function PhytotherapyKneePain() {
@@ -104,11 +104,11 @@ export default function PhytotherapyKneePain() {
               <span className="text-teal-200">Natural Healing, Clinical Evidence</span>
             </h1>
             <p className="text-xl text-teal-100 max-w-3xl mx-auto mb-8">
-              How OPTM's phyto-molecular protocol uses clinically tested plant compounds — not supplements — to reverse knee inflammation and regenerate cartilage at the molecular level.
+              How OPTM's phyto-molecular protocol uses clinically tested plant compounds â€” not supplements â€” to reverse knee inflammation and regenerate cartilage at the molecular level.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg">
-                Book ₹990 Assessment
+                Book â‚¹ Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -132,7 +132,7 @@ export default function PhytotherapyKneePain() {
               { label: "Phyto-Molecular Therapy", desc: "Isolated, standardised active compounds at therapeutic concentrations. Documented mechanisms. Clinical trial evidence.", notOptm: false },
             ].map(item => (
               <div key={item.label} className={`rounded-xl p-5 border-2 ${item.notOptm ? 'border-gray-200 bg-gray-50' : 'border-teal-300 bg-teal-50'}`}>
-                <div className={`text-xs font-bold mb-2 ${item.notOptm ? 'text-gray-500' : 'text-teal-700'}`}>{item.notOptm ? 'NOT OPTM' : '✓ OPTM APPROACH'}</div>
+                <div className={`text-xs font-bold mb-2 ${item.notOptm ? 'text-gray-500' : 'text-teal-700'}`}>{item.notOptm ? 'NOT OPTM' : 'âœ“ OPTM APPROACH'}</div>
                 <h3 className="font-bold text-gray-900 mb-2 text-sm">{item.label}</h3>
                 <p className="text-xs text-gray-600">{item.desc}</p>
               </div>
@@ -204,10 +204,10 @@ export default function PhytotherapyKneePain() {
               </thead>
               <tbody>
                 {[
-                  ["GI side effects", "30–40% patients", "Significant", "< 5% (mild)"],
+                  ["GI side effects", "30â€“40% patients", "Significant", "< 5% (mild)"],
                   ["Cardiovascular risk", "Moderate", "High", "None documented"],
                   ["Cartilage impact", "May accelerate damage", "Confirmed degenerative", "Protective + regenerative"],
-                  ["Long-term use safety", "Not recommended", "Not recommended", "Safe 12–18+ months"],
+                  ["Long-term use safety", "Not recommended", "Not recommended", "Safe 12â€“18+ months"],
                   ["Dependence", "Common", "Common", "None"],
                 ].map(([param, nsaid, steroid, optm]) => (
                   <tr key={param} className="border-t border-gray-100">
@@ -232,7 +232,7 @@ export default function PhytotherapyKneePain() {
               <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 transition-colors flex justify-between items-center">
                   {faq.q}
-                  <span className="text-teal-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                  <span className="text-teal-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed text-sm">{faq.a}</div>}
               </div>
@@ -252,9 +252,9 @@ export default function PhytotherapyKneePain() {
           </div>
           <div className="space-y-5 mb-8">
             {[
-              { q: "Does phytotherapy work for knee pain?", a: "Yes. OPTM's phyto-molecular protocol uses clinically proven plant compounds — boswellic acids (12 RCTs, equivalent to NSAIDs), curcumin-phospholipid complexes (equivalent to ibuprofen, Cochrane Review), and proprietary formulations. Combined, they achieve 89% surgery avoidance in Grade 1–3 knee OA." },
-              { q: "What plant-based treatment is best for knee arthritis?", a: "AKBA boswellic acids from Boswellia serrata are the most evidence-based plant compound for knee osteoarthritis. Combined with curcumin-phospholipid complex and andrographolide — as in OPTM's protocol — they address inflammation, synovial fluid quality, and cartilage matrix synthesis simultaneously." },
-              { q: "Where can I get plant-based knee pain treatment near me in India?", a: "OPTM Healthcare offers phyto-molecular knee treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹990 biomarker assessment online or by phone." },
+              { q: "Does phytotherapy work for knee pain?", a: "Yes. OPTM's phyto-molecular protocol uses clinically proven plant compounds â€” boswellic acids (12 RCTs, equivalent to NSAIDs), curcumin-phospholipid complexes (equivalent to ibuprofen, Cochrane Review), and proprietary formulations. Combined, they achieve 89% surgery avoidance in Grade 1â€“3 knee OA." },
+              { q: "What plant-based treatment is best for knee arthritis?", a: "AKBA boswellic acids from Boswellia serrata are the most evidence-based plant compound for knee osteoarthritis. Combined with curcumin-phospholipid complex and andrographolide â€” as in OPTM's protocol â€” they address inflammation, synovial fluid quality, and cartilage matrix synthesis simultaneously." },
+              { q: "Where can I get plant-based knee pain treatment near me in India?", a: "OPTM Healthcare offers phyto-molecular knee treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a â‚¹ biomarker assessment online or by phone." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-teal-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-teal-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -271,7 +271,7 @@ export default function PhytotherapyKneePain() {
               <Link key={city} to={href} className="bg-white rounded-xl border border-teal-200 p-4 hover:border-teal-400 hover:shadow-md transition-all">
                 <div className="font-bold text-teal-700 mb-1">{city}</div>
                 <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-teal-600 mt-2 font-medium">Phytotherapy Clinic →</div>
+                <div className="text-xs text-teal-600 mt-2 font-medium">Phytotherapy Clinic â†’</div>
               </Link>
             ))}
           </div>
@@ -284,7 +284,7 @@ export default function PhytotherapyKneePain() {
           <p className="text-gray-500 text-sm mb-4">Continue in this series</p>
           <div className="flex flex-wrap justify-center gap-3">
             {[
-              ["/non-surgical-knee-guide", "← Pillar Guide"],
+              ["/non-surgical-knee-guide", "â† Pillar Guide"],
               ["/knee-oa-natural-treatment", "OA Natural Treatment"],
               ["/cartilage-regeneration-knee", "Cartilage Regeneration"],
               ["/avoid-knee-replacement", "Avoid Knee Replacement"],
@@ -302,7 +302,7 @@ export default function PhytotherapyKneePain() {
         <div className="max-w-3xl mx-auto px-4">
           <Leaf className="w-14 h-14 mx-auto mb-5 text-teal-200" />
           <h2 className="text-3xl font-bold mb-4">Get Your Personalised Phyto-Molecular Protocol</h2>
-          <p className="text-teal-100 mb-8">₹990 biomarker assessment identifies which inflammatory pathways are active in your knee — so we can target them precisely.</p>
+          <p className="text-teal-100 mb-8">â‚¹ biomarker assessment identifies which inflammatory pathways are active in your knee â€” so we can target them precisely.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-teal-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-xl">
             Book My Assessment
           </button>
@@ -315,3 +315,5 @@ export default function PhytotherapyKneePain() {
     </div>
   );
 }
+
+

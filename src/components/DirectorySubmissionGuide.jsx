@@ -95,7 +95,7 @@ export default function DirectorySubmissionGuide() {
     "Business Name: OPTM Healthcare - [City] Pain Management Clinic",
     "Category: Pain Management Clinic / Physiotherapy / Alternative Medicine",
     "Description: AI-powered non-surgical pain management. Specializing in knee pain, back pain, arthritis, sciatica. 97% diagnostic accuracy. Natural healing without surgery. Serving [City] since [Year].",
-    "Services: AI Pain Diagnosis (₹990), Knee Osteoarthritis Treatment, Chronic Back Pain, Sciatica, Phytotherapy, Bio-Musculo Rehab",
+    "Services: AI Pain Diagnosis, Knee Osteoarthritis Treatment, Chronic Back Pain, Sciatica, Phytotherapy, Bio-Musculo Rehab",
     "Upload same photos across all platforms for brand consistency",
     "Add website URL: https://optmhealthcare.com",
     "Link to social media profiles (Facebook, Instagram, LinkedIn)",

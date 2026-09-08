@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Award, Activity, Shield, Users, TrendingUp, ChevronDown } from 'lucide-react';
 import AppointmentModal from '@/components/AppointmentModal';
@@ -64,7 +64,7 @@ export default function DegenerativeDiscDiseasePage() {
 
             <div className="bg-blue-50 border-2 border-blue-200 rounded-xl p-6 max-w-4xl mx-auto mb-8">
               <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
-                <strong className="text-blue-700">94% of degenerative disc disease patients avoid surgery with OPTM's protocol.</strong> Degenerative disc disease — progressive breakdown of spinal discs causing chronic back pain, stiffness, and nerve compression — is treated at OPTM using AI biomarker diagnostics to identify inflammatory and muscular drivers, then phyto-molecular therapy restores disc health and reduces nerve inflammation without surgery.
+                <strong className="text-blue-700">94% of degenerative disc disease patients avoid surgery with OPTM's protocol.</strong> Degenerative disc disease â€” progressive breakdown of spinal discs causing chronic back pain, stiffness, and nerve compression â€” is treated at OPTM using AI biomarker diagnostics to identify inflammatory and muscular drivers, then phyto-molecular therapy restores disc health and reduces nerve inflammation without surgery.
               </p>
             </div>
 
@@ -218,10 +218,10 @@ export default function DegenerativeDiscDiseasePage() {
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6 text-center">Non-Surgical Treatment Protocol & Recovery Timeline</h2>
             <div className="space-y-4">
               {[
-                { phase: "Week 1–2", title: "AI Diagnostics & Planning", detail: "Comprehensive biomarker panel measuring inflammation, muscle age, and metabolic health. MRI review (if available). Physical exam and functional assessment. Personalised protocol generated." },
-                { phase: "Week 2–6", title: "Inflammation Reduction & Pain Relief", detail: "Pharmaceutical-grade phyto-molecular therapy targets disc inflammation. Pain reduces 40–60%. Mobility begins to improve. Sleep quality enhances." },
-                { phase: "Week 6–12", title: "Disc Matrix Support & Muscle Rebuilding", detail: "Collagen precursors and proteoglycan-supporting compounds promote disc matrix health. Movement RX strengthens core and paraspinal muscles to offload discs." },
-                { phase: "Week 12–16", title: "Functional Restoration", detail: "Advanced strengthening and proprioceptive training. Return to normal activities. Maintenance protocol established. Follow-up biomarker confirmation." },
+                { phase: "Week 1â€“2", title: "AI Diagnostics & Planning", detail: "Comprehensive biomarker panel measuring inflammation, muscle age, and metabolic health. MRI review (if available). Physical exam and functional assessment. Personalised protocol generated." },
+                { phase: "Week 2â€“6", title: "Inflammation Reduction & Pain Relief", detail: "Pharmaceutical-grade phyto-molecular therapy targets disc inflammation. Pain reduces 40â€“60%. Mobility begins to improve. Sleep quality enhances." },
+                { phase: "Week 6â€“12", title: "Disc Matrix Support & Muscle Rebuilding", detail: "Collagen precursors and proteoglycan-supporting compounds promote disc matrix health. Movement RX strengthens core and paraspinal muscles to offload discs." },
+                { phase: "Week 12â€“16", title: "Functional Restoration", detail: "Advanced strengthening and proprioceptive training. Return to normal activities. Maintenance protocol established. Follow-up biomarker confirmation." },
               ].map(({ phase, title, detail }) => (
                 <div key={phase} className="bg-blue-50 rounded-xl p-6 border-l-4 border-blue-500">
                   <div className="flex items-start gap-4">
@@ -245,21 +245,21 @@ export default function DegenerativeDiscDiseasePage() {
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6 text-center">Cost of DDD Treatment</h2>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 shadow-md border border-gray-200">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹990</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment â€” â‚¹</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Head to Toe Checkup</li>
-                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Head to Toe Diagnosis</li>
-                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Consultation</li>
-                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Registration Fees</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">âœ“</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">âœ“</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">âœ“</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-green-50 rounded-xl p-6 shadow-md border border-green-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Treatment Packages</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Custom-priced by condition severity</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> All compounds and sessions included</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Biomarker monitoring throughout</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> EMI options available</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Custom-priced by condition severity</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> All compounds and sessions included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Biomarker monitoring throughout</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> EMI options available</li>
                 </ul>
               </div>
             </div>
@@ -335,8 +335,8 @@ export default function DegenerativeDiscDiseasePage() {
             "Failed conservative treatment with documented progression"
           ]}
           contraindications={[
-            "Active pregnancy — requires medical clearance",
-            "Blood thinning medications — full disclosure required",
+            "Active pregnancy â€” requires medical clearance",
+            "Blood thinning medications â€” full disclosure required",
             "Active infection or recent spine surgery (within 3 months)",
             "Severe uncontrolled systemic disease"
           ]}
@@ -359,3 +359,4 @@ export default function DegenerativeDiscDiseasePage() {
     </div>
   );
 }
+

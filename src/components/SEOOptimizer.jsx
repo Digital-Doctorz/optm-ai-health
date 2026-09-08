@@ -36,7 +36,6 @@ export default function SEOOptimizer({
       },
       "description": "India's leading AI-driven pain management clinics specializing in natural, non-surgical chronic pain treatment.",
       "telephone": "+919555955595",
-      "priceRange": "₹₹",
       "sameAs": [
         "https://www.facebook.com/OPTMHealthCare/",
         "https://www.linkedin.com/company/optm-health-care/",

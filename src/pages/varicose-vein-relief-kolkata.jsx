@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
@@ -271,7 +271,7 @@ export default function VaricoseVeinReliefKolkata() {
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Improve Circulation</h3>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-blue-600 mb-2">₹990/-</div>
+                  <div className="text-3xl font-bold text-blue-600 mb-2">â‚¹/-</div>
                   <div className="text-gray-600">Complete Vascular Assessment</div>
                 </div>
                 
@@ -328,3 +328,4 @@ export default function VaricoseVeinReliefKolkata() {
     </div>
   );
 }
+

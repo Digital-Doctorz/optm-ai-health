@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+﻿import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   Phone,
@@ -49,78 +49,78 @@ export default function PainManagementDelhiPage() {
 
   const heroSlides = [
     {
-      badge: "🏆 Delhi's First AI-Powered Pain Clinic — South Extension",
+      badge: "ðŸ† Delhi's First AI-Powered Pain Clinic â€” South Extension",
       title: {
         main: "Comprehensive Pain Management",
         highlight: "Clinic in Delhi,",
         location: "India"
       },
-      description: "Most Delhi pain clinics treat your symptoms. We find out what's actually causing them — using 60+ biomarker tests your previous doctors never ran. One visit. Real answers. For ₹990.",
+      description: "Most Delhi pain clinics treat your symptoms. We find out what's actually causing them â€” using 60+ biomarker tests your previous doctors never ran. One visit. Real answers. For â‚¹.",
       stats: { value: "5,000+", label: "Delhi Patients Healed" },
       icon: Award
     },
     {
-      badge: "🔬 97% Diagnostic Accuracy — Beats Standard MRI",
+      badge: "ðŸ”¬ 97% Diagnostic Accuracy â€” Beats Standard MRI",
       title: {
         main: "Advanced Diagnostics Show",
         highlight: "What Standard MRI",
         location: "Misses"
       },
-      description: "MRIs show structure. They don't show muscle degeneration, inflammatory cytokine cascades, or your muscle biological age — the real drivers of chronic pain. Our AI reads all of it in one blood test.",
+      description: "MRIs show structure. They don't show muscle degeneration, inflammatory cytokine cascades, or your muscle biological age â€” the real drivers of chronic pain. Our AI reads all of it in one blood test.",
       stats: { value: "97%", label: "Diagnostic Accuracy" },
       icon: Brain
     },
     {
-      badge: "🌿 Zero Surgery. Zero Steroids. 100% Natural.",
+      badge: "ðŸŒ¿ Zero Surgery. Zero Steroids. 100% Natural.",
       title: {
         main: "Non-Surgical Pain Management:",
         highlight: "Get a Second Opinion",
         location: "First"
       },
-      description: "89% of our Delhi patients who were told surgery was inevitable — avoided it completely. Our phytomolecular therapy rebuilds at the cellular level. No scalpel needed.",
+      description: "89% of our Delhi patients who were told surgery was inevitable â€” avoided it completely. Our phytomolecular therapy rebuilds at the cellular level. No scalpel needed.",
       stats: { value: "89%", label: "Avoided Surgery" },
       icon: CheckCircle
     }
   ];
 
   const specialtyConditions = [
-    { condition: "Chronic Back Pain", success: "97%", patients: "12,000+", icon: "🔥" },
-    { condition: "Knee Arthritis", success: "95%", patients: "10,000+", icon: "🦵" },
-    { condition: "Cervical Spondylitis", success: "94%", patients: "8,000+", icon: "🔄" },
-    { condition: "Shoulder Pain", success: "92%", patients: "6,000+", icon: "⚡" },
-    { condition: "Sciatica Treatment", success: "91%", patients: "5,000+", icon: "⚡" },
-    { condition: "Fibromyalgia", success: "89%", patients: "4,000+", icon: "🛡️" }
+    { condition: "Chronic Back Pain", success: "97%", patients: "12,000+", icon: "ðŸ”¥" },
+    { condition: "Knee Arthritis", success: "95%", patients: "10,000+", icon: "ðŸ¦µ" },
+    { condition: "Cervical Spondylitis", success: "94%", patients: "8,000+", icon: "ðŸ”„" },
+    { condition: "Shoulder Pain", success: "92%", patients: "6,000+", icon: "âš¡" },
+    { condition: "Sciatica Treatment", success: "91%", patients: "5,000+", icon: "âš¡" },
+    { condition: "Fibromyalgia", success: "89%", patients: "4,000+", icon: "ðŸ›¡ï¸" }
   ];
 
   const specializedTreatments = [
     {
       icon: <Stethoscope className="w-8 h-8 text-blue-600 mb-2" />,
       title: "AI Biomarker Diagnosis",
-      description: "60+ blood biomarkers analyzed by AI to identify the exact cellular dysfunction driving your pain — including muscle enzyme panels, inflammatory cytokines, and cartilage degradation markers that standard tests miss entirely.",
+      description: "60+ blood biomarkers analyzed by AI to identify the exact cellular dysfunction driving your pain â€” including muscle enzyme panels, inflammatory cytokines, and cartilage degradation markers that standard tests miss entirely.",
       keywords: ["AI Diagnostics", "60+ Biomarkers"]
     },
     {
       icon: <Shield className="w-8 h-8 text-blue-600 mb-2" />,
       title: "Surgery-Free Treatment",
-      description: "89% of patients referred to us after being told surgery was their only option avoided it completely. We reverse the root cause — not mask the symptom — using evidence-based phytomolecular therapy.",
+      description: "89% of patients referred to us after being told surgery was their only option avoided it completely. We reverse the root cause â€” not mask the symptom â€” using evidence-based phytomolecular therapy.",
       keywords: ["No Surgery", "Root Cause Treatment"]
     },
     {
       icon: <Heart className="w-8 h-8 text-blue-600 mb-2" />,
       title: "Your Biology. Your Plan.",
-      description: "No two pain patients are the same. Your biomarker profile creates a treatment blueprint unique to your muscle age, inflammation levels, and metabolic state. Not a template — a protocol built for you.",
+      description: "No two pain patients are the same. Your biomarker profile creates a treatment blueprint unique to your muscle age, inflammation levels, and metabolic state. Not a template â€” a protocol built for you.",
       keywords: ["Personalised", "Biomarker-Driven"]
     },
     {
       icon: <Zap className="w-8 h-8 text-blue-600 mb-2" />,
-      title: "Results in 2–3 Weeks",
-      description: "Most patients feel meaningful reduction in pain within 2–3 weeks as inflammation pathways are shut down at the molecular level. Full restoration takes 3–6 months depending on condition severity.",
+      title: "Results in 2â€“3 Weeks",
+      description: "Most patients feel meaningful reduction in pain within 2â€“3 weeks as inflammation pathways are shut down at the molecular level. Full restoration takes 3â€“6 months depending on condition severity.",
       keywords: ["Fast Relief", "Measurable Progress"]
     },
     {
       icon: <Activity className="w-8 h-8 text-blue-600 mb-2" />,
       title: "Movement RX Protocol",
-      description: "Personalised movement therapy that rebuilds the specific muscles losing their battle against gravity and time. Not generic physio — targeted neuromuscular reconditioning based on your biomarker data.",
+      description: "Personalised movement therapy that rebuilds the specific muscles losing their battle against gravity and time. Not generic physio â€” targeted neuromuscular reconditioning based on your biomarker data.",
       keywords: ["Movement Therapy", "Muscle Rebuilding"]
     },
     {
@@ -196,7 +196,7 @@ export default function PainManagementDelhiPage() {
       />
       <MedicalBusinessSchema location="delhi" />
       <ServiceSchema
-        name="Pain Management – Delhi"
+        name="Pain Management â€“ Delhi"
         description="AI-powered non-surgical pain treatment at South Extension, New Delhi. Covers knee osteoarthritis, back pain, sciatica, frozen shoulder, and more."
         url="/pain-management-delhi"
         conditions={["Knee Osteoarthritis","Chronic Back Pain","Sciatica","Cervical Spondylosis","Frozen Shoulder"]}
@@ -275,7 +275,7 @@ export default function PainManagementDelhiPage() {
                       className="group inline-flex items-center justify-center px-4 sm:px-6 py-3 sm:py-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold rounded-full text-sm sm:text-base hover:from-blue-700 hover:to-indigo-700 transform hover:scale-105 transition-all shadow-lg hover:shadow-xl w-full sm:w-auto"
                     >
                       <Calendar className="w-4 h-4 mr-2 group-hover:animate-bounce" />
-                      Book Consultation - ₹990
+                      Book Consultation - â‚¹
                       <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
                     </button>
                     <a
@@ -344,7 +344,7 @@ export default function PainManagementDelhiPage() {
                 What Actually Happens When You Walk Into Our Delhi Clinic
               </h2>
               <p className="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto">
-                No waiting 45 minutes for a 5-minute consult. No generic advice. We run the tests, read your biology, and give you a specific, honest plan — in one session.
+                No waiting 45 minutes for a 5-minute consult. No generic advice. We run the tests, read your biology, and give you a specific, honest plan â€” in one session.
               </p>
             </motion.div>
 
@@ -400,3 +400,4 @@ export default function PainManagementDelhiPage() {
     </>
   );
 }
+

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, ArrowRight, Phone, MapPin, Award, Target, Shield } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
@@ -52,7 +52,7 @@ export default function SlippedDiscTreatmentPanchkula() {
               animate={{ opacity: 1, y: 0 }}
               className="inline-block bg-white/10 backdrop-blur-sm px-6 py-2 rounded-full text-sm font-bold mb-6"
             >
-              🎯 Panchkula's Non-Surgical Slipped Disc Treatment Center
+              ðŸŽ¯ Panchkula's Non-Surgical Slipped Disc Treatment Center
             </motion.div>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
@@ -68,7 +68,7 @@ export default function SlippedDiscTreatmentPanchkula() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-full font-bold text-lg transition-all shadow-xl flex items-center justify-center group"
               >
-                Book ₹990 Assessment
+                Book â‚¹ Assessment
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </button>
               <a
@@ -207,21 +207,21 @@ export default function SlippedDiscTreatmentPanchkula() {
                 <div className="w-12 h-12 rounded-full bg-blue-600 text-white font-bold text-lg flex items-center justify-center mb-5">01</div>
                 <h3 className="text-lg font-bold text-gray-900 mb-3">AI Biomarker Assessment</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">
-                  A 60+ biomarker panel maps inflammation markers (CRP, IL-6) and muscle-age signals around the affected spinal segment. This tells us how the disc tissue is behaving — not just how it looks on an MRI.
+                  A 60+ biomarker panel maps inflammation markers (CRP, IL-6) and muscle-age signals around the affected spinal segment. This tells us how the disc tissue is behaving â€” not just how it looks on an MRI.
                 </p>
               </div>
               <div className="bg-gray-50 rounded-2xl p-8 border border-gray-100">
                 <div className="w-12 h-12 rounded-full bg-blue-600 text-white font-bold text-lg flex items-center justify-center mb-5">02</div>
                 <h3 className="text-lg font-bold text-gray-900 mb-3">Phyto-Molecular Disc Therapy</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">
-                  Concentrated plant compounds reduce the inflammatory cascade around the herniated disc and support soft-tissue repair — without the side effects of oral steroids, injections, or narcotic painkillers.
+                  Concentrated plant compounds reduce the inflammatory cascade around the herniated disc and support soft-tissue repair â€” without the side effects of oral steroids, injections, or narcotic painkillers.
                 </p>
               </div>
               <div className="bg-gray-50 rounded-2xl p-8 border border-gray-100">
                 <div className="w-12 h-12 rounded-full bg-blue-600 text-white font-bold text-lg flex items-center justify-center mb-5">03</div>
                 <h3 className="text-lg font-bold text-gray-900 mb-3">Spinal Movement RX</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">
-                  Targeted movement programmes rebuild the deep core and paraspinal muscles that stabilise each spinal segment. Most patients notice meaningful relief within 8–12 weeks of starting the protocol.
+                  Targeted movement programmes rebuild the deep core and paraspinal muscles that stabilise each spinal segment. Most patients notice meaningful relief within 8â€“12 weeks of starting the protocol.
                 </p>
               </div>
             </div>
@@ -290,3 +290,4 @@ export default function SlippedDiscTreatmentPanchkula() {
     </div>
   );
 }
+

@@ -14,8 +14,6 @@ import {
   LOGO_URL,
   CLINICS,
   PHYSICIAN,
-  ASSESSMENT_PRICE,
-  ASSESSMENT_CURRENCY,
   SITE_PHONE,
   SITE_EMAIL,
 } from './constants.js';
@@ -230,8 +228,6 @@ const COMMON_OFFER_CATALOG = {
         name: 'Comprehensive AI 60+ Biomarker Pain Assessment',
         description: 'AI evaluation of 60+ inflammatory, muscle enzyme and cartilage degradation biomarkers with expert consultation.',
       },
-      price: ASSESSMENT_PRICE,
-      priceCurrency: ASSESSMENT_CURRENCY,
     },
     {
       '@type': 'Offer',
@@ -290,7 +286,6 @@ export function getClinicSchema(locationKey) {
     url: `${SITE_BASE_URL}/${c.pageSlug}`,
     telephone: c.phone,
     email: c.email,
-    priceRange: '₹₹',
     currenciesAccepted: 'INR',
     paymentAccepted: 'Cash, Credit Card, UPI, Net Banking',
     isAcceptingNewPatients: true,
@@ -357,7 +352,6 @@ export function getMedicalBusinessSchema(locationKey = null) {
     url: SITE_BASE_URL,
     telephone: SITE_PHONE,
     email: SITE_EMAIL,
-    priceRange: '₹₹',
     currenciesAccepted: 'INR',
     paymentAccepted: 'Cash, Credit Card, UPI, Net Banking',
     isAcceptingNewPatients: true,
@@ -636,8 +630,6 @@ export function getAssessmentOfferSchema() {
     name: 'OPTM Pain Assessment',
     description:
       'Comprehensive AI 60+ biomarker assessment + expert consultation + personalised treatment report.',
-    price: ASSESSMENT_PRICE,
-    priceCurrency: ASSESSMENT_CURRENCY,
     availability: 'https://schema.org/InStock',
     url: canonicalUrl('/'),
     seller: { '@id': `${SITE_BASE_URL}/#organization` },

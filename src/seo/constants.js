@@ -116,8 +116,7 @@ export const PHYSICIAN = {
   ],
 };
 
-export const ASSESSMENT_PRICE = '990';
-export const ASSESSMENT_CURRENCY = 'INR';
+
 
 export const KEYWORDS_BY_PATH = {
   '/': 'pain management India, chronic pain relief, AI diagnostics healthcare, non surgical pain treatment, knee pain specialist, back pain treatment, joint pain therapy, wellness healthcare India, regenerative therapy, best non-surgical pain treatment in India, advanced healthcare technologies India, OPTM Healthcare Dr Apurba Ganguly, biomarker diagnostics 60 markers, 89 percent surgery avoidance',
@@ -354,13 +353,13 @@ export const STATIC_TITLES = {
 };
 
 export const STATIC_DESCRIPTIONS = {
-  '/': "India's #1 AI non-surgical pain clinic. 60+ biomarker diagnostics. 89% avoid knee surgery. Clinics in Delhi, Kolkata & Panchkula. Book ₹990 assessment.",
+  '/': "India's #1 AI non-surgical pain clinic. 60+ biomarker diagnostics. 89% avoid knee surgery. Clinics in Delhi, Kolkata & Panchkula. Book your assessment today.",
   '/services': "Explore OPTM's non-surgical treatments: knee OA, slipped disc, frozen shoulder, sciatica & more. AI diagnostics + physiotherapy + phytotherapy. 94%+ success.",
   '/blog': "Expert articles on chronic pain treatment, AI diagnostics, wellness & stress management. Written by Dr. Apurba Ganguly's team at OPTM Healthcare.",
   '/aboutus': "Meet Dr. Apurba Ganguly – PhD Biochemistry, 35+ years pain research, Rose of Paracelsus Award. Founder of OPTM. AI + phytotherapy achieves 94%+ success.",
   '/about-us': "Meet Dr. Apurba Ganguly – PhD Biochemistry, 35+ years pain research, Rose of Paracelsus Award. Founder of OPTM. AI + phytotherapy achieves 94%+ success.",
-  '/ourprocess': "OPTM's 4-step pain therapy: biomarker assessment → AI diagnosis → phytotherapy → monitored recovery. No surgery, no steroids, no injections. ₹990 to start.",
-  '/our-process': "OPTM's 4-step pain therapy: biomarker assessment → AI diagnosis → phytotherapy → monitored recovery. No surgery, no steroids, no injections. ₹990 to start.",
+  '/ourprocess': "OPTM's 4-step pain therapy: biomarker assessment → AI diagnosis → phytotherapy → monitored recovery. No surgery, no steroids, no injections. Start today.",
+  '/our-process': "OPTM's 4-step pain therapy: biomarker assessment → AI diagnosis → phytotherapy → monitored recovery. No surgery, no steroids, no injections. Start today.",
   '/patientstories': "Real patient success stories from OPTM Healthcare. Knee OA, slipped disc, frozen shoulder – chronic pain healed without surgery. 10,000+ patients treated.",
   '/patient-stories': "Real patient success stories from OPTM Healthcare. Knee OA, slipped disc, frozen shoulder – chronic pain healed without surgery. 10,000+ patients treated.",
   '/expertise': "OPTM combines AI-powered 60-biomarker analysis with advanced phytotherapy & orthopedic care. 94%+ success reversing chronic pain. Evidence-based.",
@@ -370,49 +369,49 @@ export const STATIC_DESCRIPTIONS = {
 
   '/pain-management-delhi': "Delhi's best non-surgical pain clinic – South Extension. AI-powered 60-biomarker diagnosis for knee, back & 30+ conditions. 94%+ success. Call +91-11-4059-5555.",
   '/pain-management-kolkata': "Best pain clinic Kolkata at Gariahat. Non-surgical knee, back & neck pain relief using AI diagnostics & phytotherapy. 94%+ success. Call +91-33-4008-5555.",
-  '/pain-management-panchkula': "Panchkula's #1 non-surgical pain clinic – Sector 11. AI biomarker diagnostics for chronic pain. 94%+ success. Book ₹990 assessment. Call +91-99886-23407.",
+  '/pain-management-panchkula': "Panchkula's #1 non-surgical pain clinic – Sector 11. AI biomarker diagnostics for chronic pain. 94%+ success. Book an assessment today. Call +91-99886-23407.",
 
   '/delhi': "OPTM Healthcare's Delhi clinic in South Extension: non-surgical treatment for knee pain, slipped disc, frozen shoulder & chronic back pain. AI-powered.",
   '/kolkata': "Non-surgical pain clinic Kolkata at Gariahat. Knee pain specialist, back pain treatment & neck doctor without surgery. Slipped disc relief. Serving South Kolkata.",
   '/panchkula': "OPTM Healthcare's Panchkula clinic in Sector 11 offers non-surgical treatment for knee pain, slipped disc, frozen shoulder & chronic pain. AI-powered diagnosis.",
 
-  '/kneeosteoarthritis': "Reverse knee osteoarthritis without surgery or steroids. OPTM's 60-biomarker AI + phytotherapy regenerates cartilage. 94%+ success. ₹990. Book now.",
+  '/kneeosteoarthritis': "Reverse knee osteoarthritis without surgery or steroids. OPTM's 60-biomarker AI + phytotherapy regenerates cartilage. 94%+ success. Book now.",
   '/degenerativediscdisease': "Treat degenerative disc disease naturally without surgery. Biomarker-guided phytotherapy & spine care at OPTM slows degeneration & restores mobility.",
   '/degenerative-disc-disease': "Treat degenerative disc disease naturally without surgery. Biomarker-guided phytotherapy & spine care at OPTM slows degeneration & restores mobility.",
-  '/sciatica': "Relieve sciatica & nerve pain naturally without surgery or epidurals. AI diagnoses nerve compression. Phytotherapy provides targeted, lasting relief. ₹990.",
+  '/sciatica': "Relieve sciatica & nerve pain naturally without surgery or epidurals. AI diagnoses nerve compression. Phytotherapy provides targeted, lasting relief. Book now.",
   '/cervicalspondylosis': "Treat cervical spondylosis & neck pain without surgery. AI-guided protocol relieves stiffness & radiculopathy naturally. Consult Dr. Ganguly at OPTM. Book now.",
   '/cervical-spondylosis': "Treat cervical spondylosis & neck pain without surgery. AI-guided protocol relieves stiffness & radiculopathy naturally. Consult Dr. Ganguly at OPTM. Book now.",
-  '/aipowereddiagnosis': "OPTM's AI diagnoses 60+ biomarkers to find your pain's root cause. Precision diagnostics for faster, lasting relief. No guesswork. Start with ₹990.",
-  '/ai-powered-diagnosis': "OPTM's AI diagnoses 60+ biomarkers to find your pain's root cause. Precision diagnostics for faster, lasting relief. No guesswork. Start with ₹990.",
+  '/aipowereddiagnosis': "OPTM's AI diagnoses 60+ biomarkers to find your pain's root cause. Precision diagnostics for faster, lasting relief. No guesswork. Start today.",
+  '/ai-powered-diagnosis': "OPTM's AI diagnoses 60+ biomarkers to find your pain's root cause. Precision diagnostics for faster, lasting relief. No guesswork. Start today.",
   '/advancedphytotherapy': "OPTM's proprietary phytotherapy uses clinically validated plant compounds to reduce inflammation & reverse muscle degeneration. No steroids. Learn more.",
   '/advanced-phytotherapy': "OPTM's proprietary phytotherapy uses clinically validated plant compounds to reduce inflammation & reverse muscle degeneration. No steroids. Learn more.",
   '/fibrosistherapy': "OPTM's natural fibrosis therapy dissolves internal scar tissue and restores mobility without surgery. Clinically validated plant-based protocol. Book today.",
   '/fibrosis-therapy': "OPTM's natural fibrosis therapy dissolves internal scar tissue and restores mobility without surgery. Clinically validated plant-based protocol. Book today.",
-  '/avoid-knee-surgery-protocol': "Facing knee replacement? OPTM's proven non-surgical protocol helps 89% avoid surgery. Regenerative therapy & biomarker-guided phytotherapy. ₹990 to start.",
+  '/avoid-knee-surgery-protocol': "Facing knee replacement? OPTM's proven non-surgical protocol helps 89% avoid surgery. Regenerative therapy & biomarker-guided phytotherapy. Start today.",
   '/fibrosis-massage-safety': "Is fibrosis massage safe? OPTM's medical team explains benefits, risks & who should avoid it. Evidence-based guide to scar tissue physiotherapy.",
 
-  '/chronic-back-pain-treatment-delhi': "End chronic back pain in Delhi at OPTM. AI + 60-biomarker protocol treats root cause. 89% avoid surgery. 10,000+ patients. Dr. Ganguly's team. ₹990 assessment.",
+  '/chronic-back-pain-treatment-delhi': "End chronic back pain in Delhi at OPTM. AI + 60-biomarker protocol treats root cause. 89% avoid surgery. 10,000+ patients. Dr. Ganguly's team. Book assessment today.",
   '/chronic-back-pain-treatment-kolkata': "Back pain treatment in Kolkata without surgery. Chronic back pain specialist Gariahat. AI biomarker analysis + phytotherapy treats root cause. 94%+ success.",
-  '/chronic-back-pain-treatment-panchkula': "Chronic back pain relief in Panchkula without surgery. OPTM's AI + biomarker protocol finds & treats root cause. 10,000+ patients. Book ₹990 assessment.",
+  '/chronic-back-pain-treatment-panchkula': "Chronic back pain relief in Panchkula without surgery. OPTM's AI + biomarker protocol finds & treats root cause. 10,000+ patients. Book an assessment.",
 
   '/best-slipped-disc-treatment-delhi': "Delhi's #1 non-surgical slipped disc clinic. AI-guided protocol with spine care relieves pain & heals disc naturally. 94%+ success. Call +91-11-4059-5555.",
   '/best-slipped-disc-treatment-kolkata': "Avoid slipped disc surgery in Kolkata. OPTM's non-surgical slipped disc treatment heals discs naturally. Best back pain relief. 94%+ success. Book now.",
   '/best-slipped-disc-treatment-panchkula': "Panchkula's non-surgical slipped disc clinic. OPTM's biomarker-guided protocol relieves disc pain without surgery. 94%+ success. Call +91-99886-23407.",
 
-  '/frozen-shoulder-therapy-delhi': "Regain shoulder mobility in Delhi without surgery. OPTM's AI diagnostics + phytotherapy for frozen shoulder. Restore full range of motion. ₹990 assessment.",
+  '/frozen-shoulder-therapy-delhi': "Regain shoulder mobility in Delhi without surgery. OPTM's AI diagnostics + phytotherapy for frozen shoulder. Restore full range of motion. Book an assessment.",
   '/frozen-shoulder-therapy-kolkata': "Frozen shoulder treatment in Kolkata without surgery. AI-guided protocol restores full shoulder mobility naturally. Best joint pain clinic Gariahat. Book now.",
   '/frozen-shoulder-therapy-panchkula': "Frozen shoulder treatment in Panchkula – no surgery needed. OPTM restores full range of motion with AI-guided phytotherapy. Natural joint care. Book now.",
 
-  '/knee-joint-degeneration-therapy-delhi': "Avoid knee replacement in Delhi. OPTM reverses cartilage degeneration with AI diagnostics + phytotherapy. 89% avoid surgery. Book ₹990 assessment today.",
+  '/knee-joint-degeneration-therapy-delhi': "Avoid knee replacement in Delhi. OPTM reverses cartilage degeneration with AI diagnostics + phytotherapy. 89% avoid surgery. Book your assessment today.",
   '/knee-joint-degeneration-therapy-kolkata': "Knee pain specialist Kolkata. Reverse knee degeneration without surgery at OPTM Gariahat. Regenerative therapy restores cartilage. 89% avoid knee surgery.",
   '/knee-joint-degeneration-therapy-panchkula': "Avoid knee replacement in Panchkula. OPTM's natural regenerative therapy reverses cartilage damage using AI + phytotherapy. 89% success. Book assessment today.",
 
-  '/delhi-osteoarthritis-clinic': "Delhi's trusted OA clinic. OPTM treats knee & joint arthritis without surgery. AI-guided natural protocols for osteoarthritis pain relief. ₹990 assessment.",
-  '/kolkata-osteoarthritis-clinic': "Kolkata osteoarthritis & knee clinic – avoid knee replacement. Knee pain specialist Gariahat treats OA naturally with AI-guided care. Book ₹990 assessment.",
+  '/delhi-osteoarthritis-clinic': "Delhi's trusted OA clinic. OPTM treats knee & joint arthritis without surgery. AI-guided natural protocols for osteoarthritis pain relief. Book assessment today.",
+  '/kolkata-osteoarthritis-clinic': "Kolkata osteoarthritis & knee clinic – avoid knee replacement. Knee pain specialist Gariahat treats OA naturally with AI-guided care. Book an assessment.",
 
   '/sciatica-treatment-delhi': "Sciatica & nerve pain relief in Delhi without surgery. AI diagnosis identifies nerve root compression. Phytotherapy targets inflammation. Dr. Ganguly. Book now.",
   '/sciatica-treatment-kolkata': "Sciatica treatment in Kolkata without surgery. AI finds nerve root cause. Phytotherapy provides targeted relief. Best sciatica clinic Gariahat. Book today.",
-  '/sciatica-treatment-panchkula': "Sciatica & nerve pain relief in Panchkula without surgery. AI diagnosis + phytotherapy targets nerve root compression. Natural, lasting relief. ₹990. Book now.",
+  '/sciatica-treatment-panchkula': "Sciatica & nerve pain relief in Panchkula without surgery. AI diagnosis + phytotherapy targets nerve root compression. Natural, lasting relief. Book now.",
 
   '/fibrosis-massage-delhi': "Professional fibrosis massage in Delhi at OPTM. Break down scar tissue, restore movement & reduce pain naturally. Safe physiotherapy approach. Book today.",
   '/fibrosis-massage-kolkata': "Break down internal scar tissue in Kolkata at OPTM. Professional fibrosis massage restores movement & relieves chronic pain naturally. Book your session.",
@@ -438,19 +437,19 @@ export const STATIC_DESCRIPTIONS = {
   '/clinic-for-ankle-heel-spur-kolkata': "Heel spur & ankle pain relief in Kolkata without surgery. OPTM's natural plant-based protocol heals bone deposits & joint inflammation. Book now.",
   '/clinic-for-ankle-heel-spur-panchkula': "Heel spur treatment in Panchkula without surgery. OPTM's anti-inflammatory phytotherapy protocol relieves joint pain & heals naturally. Book today.",
 
-  '/knee-pain': "Complete guide to knee pain relief without surgery. 89% of OPTM patients avoid replacement with AI diagnostics + phytotherapy. Start with ₹990 assessment.",
-  '/non-surgical-knee-guide': "Your complete non-surgical knee treatment guide. OPTM's phyto-molecular therapy reverses OA naturally. Tips to avoid replacement. ₹990 assessment.",
-  '/knee-osteoarthritis': "Reverse knee OA without surgery. OPTM's AI biomarker diagnosis + phytotherapy regenerates cartilage. 89% avoid replacement. ₹990 assessment. Book now.",
+  '/knee-pain': "Complete guide to knee pain relief without surgery. 89% of OPTM patients avoid replacement with AI diagnostics + phytotherapy. Start with an assessment.",
+  '/non-surgical-knee-guide': "Your complete non-surgical knee treatment guide. OPTM's phyto-molecular therapy reverses OA naturally. Tips to avoid replacement. Book an assessment.",
+  '/knee-osteoarthritis': "Reverse knee OA without surgery. OPTM's AI biomarker diagnosis + phytotherapy regenerates cartilage. 89% avoid replacement. Book your assessment now.",
   '/knee-oa-natural-treatment': "Natural knee OA treatment at OPTM. Phyto-molecular compounds reverse osteoarthritis at the cellular level. Anti-inflammatory relief without surgery. Book now.",
   '/cartilage-regeneration-knee': "Regenerate knee cartilage naturally at OPTM. Clinical trials show 96% success in 2,847 patients. Regenerative therapy repairs without surgery. Book assessment.",
-  '/avoid-knee-replacement': "Avoid knee replacement with OPTM's non-surgical protocol. 89% of Grade 1-3 OA patients avoid surgery. AI diagnostics + phytotherapy. ₹990. Book today.",
+  '/avoid-knee-replacement': "Avoid knee replacement with OPTM's non-surgical protocol. 89% of Grade 1-3 OA patients avoid surgery. AI diagnostics + phytotherapy. Book today.",
   '/knee-pain-treatment-delhi': "Best knee pain treatment in Delhi without surgery. OPTM's AI diagnostics + phytotherapy achieves 89% surgery avoidance. Dr. Ganguly. Call +91-11-4059-5555.",
   '/phytotherapy-knee-pain': "Phytotherapy for knee pain at OPTM. AKBA boswellic acids + curcumin-phospholipid complexes reduce inflammation & reverse OA naturally. No surgery. Book now.",
   '/knee-bursitis': "Non-surgical knee bursitis treatment at OPTM. Natural anti-inflammatory protocol reduces bursa swelling without steroids or injections. Effective. Book now.",
   '/knee-tendonitis': "Heal knee tendonitis at OPTM. Phyto-molecular therapy repairs tendon degeneration. 94%+ success. Sports injury recovery. No surgery, no steroids. Book today.",
   '/knee-cartilage-damage': "Treat knee cartilage damage at OPTM without replacement surgery. Biomarker-guided phytotherapy activates natural repair. 89% avoid surgery. Book assessment.",
-  '/knee-cartilage-repair': "Knee cartilage repair without surgery at OPTM. Regenerative therapy reverses degeneration at the cellular level. Sports injury recovery. ₹990 assessment.",
-  '/knee-oa-reversal': "Reverse knee OA at OPTM – 96% success in 2,847 patients. Arthritis reversal without surgery or steroids. AI-guided phytotherapy. Start with ₹990 assessment.",
+  '/knee-cartilage-repair': "Knee cartilage repair without surgery at OPTM. Regenerative therapy reverses degeneration at the cellular level. Sports injury recovery. Book an assessment.",
+  '/knee-oa-reversal': "Reverse knee OA at OPTM – 96% success in 2,847 patients. Arthritis reversal without surgery or steroids. AI-guided phytotherapy. Start with an assessment.",
 
   '/regenerative-medicine': "Natural regenerative medicine for joints & sports injury recovery at OPTM. Phyto-molecular therapy repairs cartilage without injections or surgery.",
   '/non-surgical-treatments': "All non-surgical pain treatments at OPTM – 30+ conditions. AI diagnosis + phytotherapy. Pain therapy & rehab. No surgery, no steroids. Clinics across India.",
@@ -461,15 +460,15 @@ export const STATIC_DESCRIPTIONS = {
   '/ai-pain-diagnosis-test': "Take OPTM's free AI pain assessment. Get your personalised pain score & root cause analysis in minutes. No registration needed. Start your recovery today.",
   '/non-surgical-pain-management': "Complete guide to non-surgical pain management at OPTM. AI + BioMusculo Index + phytotherapy eliminates chronic pain. Pain therapy & rehab. Learn more.",
   '/natural-pain-relief': "Discover OPTM's plant-based, AI-guided natural pain relief. Anti-inflammatory protocols for joint, muscle & nerve pain. Clinically validated. Book assessment.",
-  '/chronic-pain-treatment': "End chronic pain at its source with OPTM's AI-guided protocol. 94%+ success across 10,000+ patients. Mental wellness support included. ₹990 to start.",
+  '/chronic-pain-treatment': "End chronic pain at its source with OPTM's AI-guided protocol. 94%+ success across 10,000+ patients. Mental wellness support included. Start today.",
   '/ai-powered-pain-management': "How OPTM's AI & machine learning diagnose chronic pain. 60+ biomarker precision medicine achieves 94%+ success. No guesswork. Book your assessment today.",
-  '/biomarker-diagnostics': "OPTM tests 60+ inflammatory & musculoskeletal biomarkers for precision diagnosis of chronic pain. Find your pain's root cause. AI diagnostics. ₹990 assessment.",
+  '/biomarker-diagnostics': "OPTM tests 60+ inflammatory & musculoskeletal biomarkers for precision diagnosis of chronic pain. Find your pain's root cause. AI diagnostics. Book an assessment.",
   '/plant-based-muscle-healing-study': "Read OPTM's clinical research on plant-based compounds for muscle regeneration & sports injury recovery. Evidence-based results. Published & peer-reviewed.",
   '/spinepaintreatment': "Non-surgical spine pain treatment at OPTM. Slipped disc, spondylosis & stenosis treated with AI diagnostics + physiotherapy + phytotherapy. 94%+ success.",
   '/spine-pain-treatment': "Non-surgical spine pain treatment at OPTM. Slipped disc, spondylosis & stenosis treated with AI diagnostics + physiotherapy + phytotherapy. 94%+ success.",
 
-  '/biomusculoindex': "OPTM's BioMusculo Index measures your muscle biological age via AI biomarker analysis. Mobility & aging assessment. Know your musculoskeletal health. ₹990.",
-  '/bio-musculo-index': "OPTM's BioMusculo Index measures your muscle biological age via AI biomarker analysis. Mobility & aging assessment. Know your musculoskeletal health. ₹990.",
+  '/biomusculoindex': "OPTM's BioMusculo Index measures your muscle biological age via AI biomarker analysis. Mobility & aging assessment. Know your musculoskeletal health. Book today.",
+  '/bio-musculo-index': "OPTM's BioMusculo Index measures your muscle biological age via AI biomarker analysis. Mobility & aging assessment. Know your musculoskeletal health. Book today.",
   '/contact-us': "Contact OPTM Healthcare for non-surgical pain management. Visit our clinics in Delhi, Kolkata & Panchkula for AI-guided biomarker diagnosis.",
   '/qi-spine-vs-optm': "Compare QI Spine vs OPTM Healthcare. QI Spine focuses on spine rehab; OPTM adds AI biomarker diagnostics & phytotherapy for full-body pain relief.",
   '/dpmc-vs-optm': "Compare DPMC vs OPTM Healthcare. DPMC uses interventional procedures; OPTM uses AI biomarker diagnostics & phytotherapy for non-surgical pain relief.",

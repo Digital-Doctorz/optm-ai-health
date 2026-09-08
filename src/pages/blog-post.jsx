@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { ChevronRight, ShieldCheck, Activity, AlertCircle } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
@@ -66,7 +66,7 @@ export default function BlogPostPage() {
       <div className="min-h-screen flex items-center justify-center bg-white">
         <div className="flex flex-col items-center gap-6">
           <div className="w-14 h-14 border-4 border-[#00C853] border-t-transparent rounded-full animate-spin" />
-          <p className="text-slate-400 font-black uppercase tracking-[0.3em] text-xs animate-pulse">Consulting Medical Database…</p>
+          <p className="text-slate-400 font-black uppercase tracking-[0.3em] text-xs animate-pulse">Consulting Medical Databaseâ€¦</p>
         </div>
       </div>
     );
@@ -108,7 +108,7 @@ export default function BlogPostPage() {
       {/* Progress bar */}
       <BlogPostProgressBar />
 
-      {/* ── 1. HERO ── */}
+      {/* â”€â”€ 1. HERO â”€â”€ */}
       <BlogHero
         title={post.title}
         highlight={post.highlight || "OPTM Protocol"}
@@ -116,7 +116,7 @@ export default function BlogPostPage() {
         subtitle={post.excerpt}
       />
 
-      {/* ── AI Content Disclosure (LEGAL / Google QA requirement) ── */}
+      {/* â”€â”€ AI Content Disclosure (LEGAL / Google QA requirement) â”€â”€ */}
       <div className="max-w-5xl mx-auto px-4 mt-4 relative z-20">
         <div className="flex items-start gap-3 bg-amber-50 border-l-4 border-amber-400 rounded-r-xl px-4 py-3 text-amber-900">
           <AlertCircle className="w-5 h-5 flex-shrink-0 mt-0.5" />
@@ -128,7 +128,7 @@ export default function BlogPostPage() {
         </div>
       </div>
 
-      {/* ── 2. TLDR + KEY STATS (immediately below hero) ── */}
+      {/* â”€â”€ 2. TLDR + KEY STATS (immediately below hero) â”€â”€ */}
       <div className="max-w-5xl mx-auto px-4 -mt-16 relative z-30 space-y-6">
         <TLDRBox
           items={post.tldr || [
@@ -141,12 +141,12 @@ export default function BlogPostPage() {
         <BlogKeyStats category={post.category} tldr={post.tldr} />
       </div>
 
-      {/* ── 3. MAIN CONTENT GRID (Article starts here) ── */}
+      {/* â”€â”€ 3. MAIN CONTENT GRID (Article starts here) â”€â”€ */}
       <div id="article" className="scroll-mt-28 max-w-7xl mx-auto px-4 py-16 relative">
 
         <div className="flex flex-col lg:flex-row gap-12 xl:gap-20 relative">
 
-          {/* ── SIDEBAR (sticky, desktop only) ── */}
+          {/* â”€â”€ SIDEBAR (sticky, desktop only) â”€â”€ */}
           <aside className="hidden lg:block lg:w-72 xl:w-80 flex-shrink-0">
             <div className="sticky top-36 space-y-8">
 
@@ -165,7 +165,7 @@ export default function BlogPostPage() {
                 <div className="space-y-3 mb-6 text-left">
                   <div className="flex justify-between items-center text-[10px] border-b border-white/10 pb-3">
                     <span className="text-white/60 font-bold uppercase tracking-widest">Reading Time</span>
-                    <span className="font-black">8–10 Mins</span>
+                    <span className="font-black">8â€“10 Mins</span>
                   </div>
                   <div className="flex justify-between items-center text-[10px] border-b border-white/10 pb-3">
                     <span className="text-white/60 font-bold uppercase tracking-widest">Last Verified</span>
@@ -211,7 +211,7 @@ export default function BlogPostPage() {
             </div>
           </aside>
 
-          {/* ── MAIN ARTICLE COLUMN ── */}
+          {/* â”€â”€ MAIN ARTICLE COLUMN â”€â”€ */}
           <main className="lg:flex-1 min-w-0 space-y-12">
 
             {/* Mobile: verification + TOC */}
@@ -226,7 +226,7 @@ export default function BlogPostPage() {
               <TableOfContents headings={headings} />
             </div>
 
-            {/* ── FEATURED IMAGE ── */}
+            {/* â”€â”€ FEATURED IMAGE â”€â”€ */}
             <motion.div
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
@@ -244,7 +244,7 @@ export default function BlogPostPage() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent pointer-events-none" />
             </motion.div>
 
-            {/* ── NARRATIVE ARTICLE ── */}
+            {/* â”€â”€ NARRATIVE ARTICLE â”€â”€ */}
             <div className="prose prose-lg prose-slate max-w-none">
               <NarrativeSection
                 title={post.narrative?.title || post.title}
@@ -258,7 +258,7 @@ export default function BlogPostPage() {
         </div>
       </div>
 
-      {/* ── FULL-WIDTH MODULAR SECTIONS ── */}
+      {/* â”€â”€ FULL-WIDTH MODULAR SECTIONS â”€â”€ */}
       <div className="space-y-20 pb-32">
 
         <div id="overview" className="scroll-mt-24">
@@ -299,7 +299,7 @@ export default function BlogPostPage() {
         <BottomCTA />
       </div>
 
-      {/* ── TREATMENT DIRECTORY ── */}
+      {/* â”€â”€ TREATMENT DIRECTORY â”€â”€ */}
       <div className="bg-slate-50 py-24 border-t border-slate-200 rounded-t-[48px] relative overflow-hidden">
         <div className="max-w-5xl mx-auto px-4 text-center mb-16">
           <Badge className="bg-[#004D40] text-[#00C853] border-none mb-5 px-5 py-2 text-[10px] font-black uppercase tracking-[0.3em]">Global Treatment Repository</Badge>
@@ -311,7 +311,7 @@ export default function BlogPostPage() {
 
       <StickyCTA />
 
-      {/* Hidden SEO content — h1 lives in BlogHero above, using p to avoid duplicate h1 */}
+      {/* Hidden SEO content â€” h1 lives in BlogHero above, using p to avoid duplicate h1 */}
       <div className="sr-only" aria-hidden="true">
         <p>{post.title}</p>
         <p>{post.excerpt}</p>
@@ -320,3 +320,4 @@ export default function BlogPostPage() {
     </div>
   );
 }
+
