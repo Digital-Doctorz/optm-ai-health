@@ -75,7 +75,7 @@ export default function NonSurgicalKneeGuide() {
               <span className="text-green-200">Non-Surgical Knee Pain Relief</span>
             </h1>
             <p className="text-xl text-green-100 max-w-3xl mx-auto mb-8">
-              Before agreeing to knee replacement surgery, read this. OPTM's 35-year clinical research has helped 50,000+ patients eliminate knee pain permanently — without going under the knife.
+              Before agreeing to knee replacement surgery, read this. OPTM's 35-year clinical research has helped 10,000+ patients eliminate knee pain permanently — without going under the knife.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
@@ -92,7 +92,7 @@ export default function NonSurgicalKneeGuide() {
       {/* Stats */}
       <div className="bg-green-50 border-b border-green-100">
         <div className="max-w-6xl mx-auto px-4 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-          {[["89%", "Surgery Avoided"], ["50,000+", "Patients Treated"], ["35 Years", "Clinical Research"], ["Grade 1–3", "OA Reversible"]].map(([val, label]) => (
+          {[["89%", "Surgery Avoided"], ["10,000+", "Patients Treated"], ["35 Years", "Clinical Research"], ["Grade 1–3", "OA Reversible"]].map(([val, label]) => (
             <div key={label}>
               <div className="text-2xl font-bold text-green-700">{val}</div>
               <div className="text-sm text-gray-600">{label}</div>
@@ -282,7 +282,7 @@ export default function NonSurgicalKneeGuide() {
         <div className="max-w-3xl mx-auto px-4">
           <Shield className="w-14 h-14 mx-auto mb-5 text-green-200" />
           <h2 className="text-3xl font-bold mb-4">Get Your Personalised Non-Surgical Knee Plan</h2>
-          <p className="text-green-100 mb-8 text-lg">₹990 includes 40+ biomarker tests, expert consultation, and a written treatment roadmap. Available at all 4 clinics.</p>
+          <p className="text-green-100 mb-8 text-lg">₹990 includes 60+ biomarker tests, expert consultation, and a written treatment roadmap. Available at all 4 clinics.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
             Book My Assessment
           </button>

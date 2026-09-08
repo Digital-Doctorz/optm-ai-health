@@ -37,7 +37,7 @@ export default function KneeOsteoarthritisPage() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Knee Osteoarthritis Treatment Without Surgery | OPTM Healthcare"
-        description="Reverse Grade 1–3 knee osteoarthritis naturally. AI biomarker diagnostics + phyto-molecular therapy. 89% of 50,000+ patients avoided surgery. Delhi, Kolkata, and Panchkula."
+        description="Reverse Grade 1–3 knee osteoarthritis naturally. AI biomarker diagnostics + phyto-molecular therapy. 89% of 10,000+ patients avoided surgery. Delhi, Kolkata, and Panchkula."
         keywords="knee osteoarthritis treatment, knee OA reversal, non-surgical knee treatment, knee cartilage regeneration, avoid knee replacement"
         schemaData={schema}
       />
@@ -237,7 +237,7 @@ export default function KneeOsteoarthritisPage() {
       <section className="py-20 bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Before You Agree to Surgery, Get a Second Opinion</h2>
-          <p className="text-blue-100 mb-8">For ₹990 — 40+ biomarker tests + expert consultation + personalised report.</p>
+          <p className="text-blue-100 mb-8">For ₹990 — 60+ biomarker tests + expert consultation + personalised report.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-xl">
             Book My Assessment
           </button>

@@ -44,7 +44,7 @@ export default function ChronicBackPainTreatmentDelhi() {
     "Focus on treating the root cause, not just masking symptoms with painkillers",
     "Helps patients avoid invasive spinal surgery",
     "Comprehensive diagnostics for a precise and effective plan",
-    "Over 20,000 back pain cases successfully treated",
+    "Over 10,000 back pain cases successfully treated",
     "Empowers patients with tools for lifelong back health"
   ];
 
@@ -72,10 +72,10 @@ export default function ChronicBackPainTreatmentDelhi() {
                 🏆 Delhi's Most Trusted Non-Surgical Back Pain Clinic
               </div>
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">
-                You've Tried Everything for Your Back Pain. Now Try the One Thing That Actually Looks for the Cause.
+                Chronic Back Pain Treatment in Delhi: Find and Treat the Root Cause
               </h1>
               <p className="text-xl text-red-100 mb-4 leading-relaxed">
-                20,000+ Delhi patients came to us after years of painkillers, physio, injections, and specialists who said "live with it." Our AI found the real problem — weak, degenerated spinal muscles — in one blood test. Then we fixed it. Naturally. Permanently.
+                10,000+ Delhi patients came to us after years of painkillers, physio, injections, and specialists who said "live with it." Our AI found the real problem — weak, degenerated spinal muscles — in one blood test. Then we fixed it. Naturally. Permanently.
               </p>
               <p className="text-red-200 mb-6 text-base">
                 96% success rate. Zero surgery. For ₹990.
@@ -95,7 +95,7 @@ export default function ChronicBackPainTreatmentDelhi() {
               className="grid grid-cols-2 gap-4"
             >
               {[
-                { value: "20,000+", label: "Delhi Backs Healed" },
+                { value: "10,000+", label: "Delhi Backs Healed" },
                 { value: "96%", label: "Success Rate" },
                 { value: "₹990", label: "Full AI Assessment" },
                 { value: "0", label: "Surgeries Needed (89%)" }
@@ -128,7 +128,7 @@ export default function ChronicBackPainTreatmentDelhi() {
                 Chronic back pain affects over 540 million people globally. In India, it's the #1 reason for lost work days. And the standard medical response — painkillers, physiotherapy, maybe a steroid injection — works for about 40% of people. The other 60%? They keep hurting, keep spending, and start believing this is just who they are now.
               </p>
               <p className="text-gray-700 leading-relaxed">
-                It doesn't have to be that way. The reason most treatments fail is that they treat the symptom — pain — without ever asking <em>why</em> the pain exists. At OPTM Healthcare Delhi, we ask why. Our AI analyses 40+ blood biomarkers to measure your spinal support muscle health, inflammation cascades, and tissue degeneration — the real drivers of chronic back pain. Once we know what's broken, we fix it. Not manage it. Fix it.
+                It doesn't have to be that way. The reason most treatments fail is that they treat the symptom — pain — without ever asking <em>why</em> the pain exists. At OPTM Healthcare Delhi, we ask why. Our AI analyses 60+ blood biomarkers to measure your spinal support muscle health, inflammation cascades, and tissue degeneration — the real drivers of chronic back pain. Once we know what's broken, we fix it. Not manage it. Fix it.
               </p>
             </motion.section>
 
@@ -270,7 +270,7 @@ export default function ChronicBackPainTreatmentDelhi() {
                 className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-red-700"
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-2 text-center">Your Back Pain Has a Cause. Let's Find It.</h3>
-                <p className="text-gray-600 text-sm text-center mb-4">One session. 40+ biomarkers. A real answer — not more guesswork.</p>
+                <p className="text-gray-600 text-sm text-center mb-4">One session. 60+ biomarkers. A real answer — not more guesswork.</p>
                 <div className="text-center mb-6">
                   <div className="text-3xl font-bold text-red-700 mb-1">₹990/-</div>
                   <div className="text-gray-600 text-sm">AI Biomarker Assessment + Expert Consultation + Treatment Plan</div>
@@ -369,7 +369,7 @@ export default function ChronicBackPainTreatmentDelhi() {
     "mainEntity": [
       { "@type": "Question", "name": "Can chronic back pain be cured without surgery in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM's AI biomarker diagnostics identify the root cause of your back pain — whether it's disc degeneration, muscle fibrosis, or nerve compression. Our phyto-molecular therapy addresses the cause directly, not just the symptoms. 96% of our Delhi patients experience significant relief without surgery." } },
       { "@type": "Question", "name": "Where is OPTM's back pain clinic located in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Delhi is located in South Extension Part 1, New Delhi 110049. We're easily accessible from Safdarjung, Lajpat Nagar, Greater Kailash, and all parts of Delhi. Same-week appointments available. Call +91-11-4059-5555." } },
-      { "@type": "Question", "name": "How is OPTM different from a physiotherapy clinic for back pain?", "acceptedAnswer": { "@type": "Answer", "text": "Physiotherapy manages symptoms through exercise and massage. OPTM runs 40+ biomarker diagnostics to identify the molecular root cause of your back pain, then uses pharmaceutical-grade phyto-molecular compounds to reverse tissue damage at the cellular level. We treat the cause, not just the symptoms." } }
+      { "@type": "Question", "name": "How is OPTM different from a physiotherapy clinic for back pain?", "acceptedAnswer": { "@type": "Answer", "text": "Physiotherapy manages symptoms through exercise and massage. OPTM runs 60+ biomarker diagnostics to identify the molecular root cause of your back pain, then uses pharmaceutical-grade phyto-molecular compounds to reverse tissue damage at the cellular level. We treat the cause, not just the symptoms." } }
     ]
   }}
 />

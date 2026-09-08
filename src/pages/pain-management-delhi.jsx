@@ -51,20 +51,20 @@ export default function PainManagementDelhiPage() {
     {
       badge: "🏆 Delhi's First AI-Powered Pain Clinic — South Extension",
       title: {
-        main: "Still In Pain After",
-        highlight: "Years of Treatment?",
-        location: "We Know Why."
+        main: "Comprehensive Pain Management",
+        highlight: "Clinic in Delhi,",
+        location: "India"
       },
-      description: "Most Delhi pain clinics treat your symptoms. We find out what's actually causing them — using 40+ biomarker tests your previous doctors never ran. One visit. Real answers. For ₹990.",
+      description: "Most Delhi pain clinics treat your symptoms. We find out what's actually causing them — using 60+ biomarker tests your previous doctors never ran. One visit. Real answers. For ₹990.",
       stats: { value: "5,000+", label: "Delhi Patients Healed" },
       icon: Award
     },
     {
       badge: "🔬 97% Diagnostic Accuracy — Beats Standard MRI",
       title: {
-        main: "Your MRI Said Normal.",
-        highlight: "Your Pain Says Otherwise.",
-        location: "We Agree With Your Pain."
+        main: "Advanced Diagnostics Show",
+        highlight: "What Standard MRI",
+        location: "Misses"
       },
       description: "MRIs show structure. They don't show muscle degeneration, inflammatory cytokine cascades, or your muscle biological age — the real drivers of chronic pain. Our AI reads all of it in one blood test.",
       stats: { value: "97%", label: "Diagnostic Accuracy" },
@@ -73,9 +73,9 @@ export default function PainManagementDelhiPage() {
     {
       badge: "🌿 Zero Surgery. Zero Steroids. 100% Natural.",
       title: {
-        main: "Surgeon Said You Need",
-        highlight: "an Operation?",
-        location: "Get a Second Opinion First."
+        main: "Non-Surgical Pain Management:",
+        highlight: "Get a Second Opinion",
+        location: "First"
       },
       description: "89% of our Delhi patients who were told surgery was inevitable — avoided it completely. Our phytomolecular therapy rebuilds at the cellular level. No scalpel needed.",
       stats: { value: "89%", label: "Avoided Surgery" },
@@ -96,8 +96,8 @@ export default function PainManagementDelhiPage() {
     {
       icon: <Stethoscope className="w-8 h-8 text-blue-600 mb-2" />,
       title: "AI Biomarker Diagnosis",
-      description: "40+ blood biomarkers analyzed by AI to identify the exact cellular dysfunction driving your pain — including muscle enzyme panels, inflammatory cytokines, and cartilage degradation markers that standard tests miss entirely.",
-      keywords: ["AI Diagnostics", "40+ Biomarkers"]
+      description: "60+ blood biomarkers analyzed by AI to identify the exact cellular dysfunction driving your pain — including muscle enzyme panels, inflammatory cytokines, and cartilage degradation markers that standard tests miss entirely.",
+      keywords: ["AI Diagnostics", "60+ Biomarkers"]
     },
     {
       icon: <Shield className="w-8 h-8 text-blue-600 mb-2" />,
@@ -126,7 +126,7 @@ export default function PainManagementDelhiPage() {
     {
       icon: <Target className="w-8 h-8 text-blue-600 mb-2" />,
       title: "Zero Side Effects",
-      description: "Every compound in our phytomolecular therapy is plant-derived, topically applied, and validated in over 120 peer-reviewed studies. In 100,000+ patients, we have recorded zero serious adverse effects.",
+      description: "Every compound in our phytomolecular therapy is plant-derived, topically applied, and validated in over 120 peer-reviewed studies. In 10,000+ patients, we have recorded zero serious adverse effects.",
       keywords: ["100% Natural", "NIH Validated"]
     }
   ];

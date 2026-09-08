@@ -16,7 +16,7 @@ export default function WhyChooseUsSection() {
   const problemSolutions = [
     {
       problem: "You've seen 3 doctors. Done physio. Tried every supplement. And you're still waking up at 3am in pain, wondering if this is just your life now.",
-      solution: "We run 40+ biomarker tests that most doctors have never heard of. In one visit, we know more about your muscle biology than years of X-rays and MRIs told you. That's where real treatment starts.",
+      solution: "We run 60+ biomarker tests that most doctors have never heard of. In one visit, we know more about your muscle biology than years of X-rays and MRIs told you. That's where real treatment starts.",
       icon: Target
     },
     {

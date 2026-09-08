@@ -90,7 +90,7 @@ export default function QiSpineVsOptm() {
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
               QI Spine vs OPTM Healthcare:{" "}
-              <span className="text-blue-200">Which Is Right for You?</span>
+              <span className="text-blue-200">Comparison of Non-Surgical Spine Clinics</span>
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto mb-8">
               Both QI Spine and OPTM offer non-surgical pain treatment, but their approaches differ significantly. Here's an honest, side-by-side comparison to help you decide.

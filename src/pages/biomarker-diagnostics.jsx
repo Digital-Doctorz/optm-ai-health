@@ -42,7 +42,7 @@ export default function BiomarkerDiagnosticsPage() {
             transition={{ delay: 0.2, duration: 0.8 }}
             className="text-xl sm:text-2xl text-indigo-200 max-w-4xl mx-auto leading-relaxed mb-8"
           >
-            See what MRIs and X-rays miss. Our AI-powered analysis of 40+ key biomarkers reveals the precise biological root cause of your chronic pain.
+            See what MRIs and X-rays miss. Our AI-powered analysis of 60+ key biomarkers reveals the precise biological root cause of your chronic pain.
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -105,7 +105,7 @@ export default function BiomarkerDiagnosticsPage() {
             <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: 0.2, duration: 0.6 }} viewport={{ once: true }} className="bg-white p-8 rounded-xl border border-gray-100">
               <BrainCircuit className="w-12 h-12 text-indigo-600 mx-auto mb-4" />
               <h3 className="text-xl font-bold text-gray-900 mb-3">2. AI-Powered Analysis</h3>
-              <p className="text-gray-600">Our platform analyzes 40+ biomarkers, comparing your data against a massive database to find hidden patterns of dysfunction.</p>
+              <p className="text-gray-600">Our platform analyzes 60+ biomarkers, comparing your data against a massive database to find hidden patterns of dysfunction.</p>
             </motion.div>
             <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: 0.3, duration: 0.6 }} viewport={{ once: true }} className="bg-white p-8 rounded-xl border border-gray-100">
               <FileText className="w-12 h-12 text-indigo-600 mx-auto mb-4" />

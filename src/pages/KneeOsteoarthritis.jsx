@@ -50,7 +50,7 @@ export default function KneeOsteoarthritis() {
   const faqData = [
     {
       question: "Can knee osteoarthritis be reversed without surgery?",
-      answer: "Yes. OPTM Healthcare has reversed Grade 1–3 knee osteoarthritis in 89% of 50,000+ patients using AI biomarker diagnostics and phyto-molecular therapy. Only Grade 4 bone-on-bone OA may require surgery."
+      answer: "Yes. OPTM Healthcare has reversed Grade 1–3 knee osteoarthritis in 89% of 10,000+ patients using AI biomarker diagnostics and phyto-molecular therapy. Only Grade 4 bone-on-bone OA may require surgery."
     },
     {
       question: "How long does it take to see results with OPTM's knee OA treatment?",
@@ -172,7 +172,7 @@ export default function KneeOsteoarthritis() {
                 </div>
                 
                 <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-                  50,000+ arthritis patients treated. 35 years of research. Zero surgery required in 89% of cases. Here's exactly how our knee OA treatment protocol works.
+                  10,000+ arthritis patients treated. 35 years of research. Zero surgery required in 89% of cases. Here's exactly how our knee OA treatment protocol works.
                 </p>
               </div>
 
@@ -196,7 +196,7 @@ export default function KneeOsteoarthritis() {
                   <div className="text-sm text-gray-500 mt-1">{t('kneeOA.avoidSurgery')}</div>
                 </div>
                 <div className="bg-white rounded-xl p-6 shadow-lg text-center">
-                  <div className="text-4xl font-bold text-blue-600 mb-2">50,000+</div>
+                  <div className="text-4xl font-bold text-blue-600 mb-2">10,000+</div>
                   <div className="text-gray-700">{t('kneeOA.patientsTreated')}</div>
                   <div className="text-sm text-gray-500 mt-1">{t('kneeOA.forKneeOA')}</div>
                 </div>
@@ -590,7 +590,7 @@ export default function KneeOsteoarthritis() {
               </div>
               <div className="space-y-5 mb-8">
                 {[
-                  { q: "Can knee osteoarthritis be cured without surgery?", a: "Yes — for Grade 1, 2, and most Grade 3 OA. OPTM Healthcare has helped 89% of 50,000+ patients reverse knee osteoarthritis without surgery using AI biomarker diagnostics and phyto-molecular therapy. Call +91-9555-9555-95 for a ₹990 assessment." },
+                  { q: "Can knee osteoarthritis be cured without surgery?", a: "Yes — for Grade 1, 2, and most Grade 3 OA. OPTM Healthcare has helped 89% of 10,000+ patients reverse knee osteoarthritis without surgery using AI biomarker diagnostics and phyto-molecular therapy. Call +91-9555-9555-95 for a ₹990 assessment." },
                   { q: "What is the best knee osteoarthritis treatment near me?", a: "OPTM Healthcare specialises in non-surgical knee OA treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Same-week appointments available." },
                   { q: "How quickly does knee osteoarthritis treatment work?", a: "Most patients feel significant pain reduction within 2–3 weeks of starting OPTM's protocol. Full reversal of Grade 1–2 OA typically takes 10–14 weeks; Grade 3 takes 12–16 weeks." },
                 ].map(({ q, a }) => (
@@ -696,7 +696,7 @@ export default function KneeOsteoarthritis() {
                 Before You Say Yes to Surgery, Give Us One Visit.
               </h2>
               <p className="text-xl mb-8 opacity-90">
-                For ₹990 we'll run 40+ biomarker tests and tell you honestly whether your knee can heal without surgery. If it can't, we'll tell you that too. No false hope. No upselling. Just the truth — backed by 35 years of research and 50,000+ treated knee patients.
+                For ₹990 we'll run 60+ biomarker tests and tell you honestly whether your knee can heal without surgery. If it can't, we'll tell you that too. No false hope. No upselling. Just the truth — backed by 35 years of research and 10,000+ treated knee patients.
               </p>
               <a 
                 href="tel:+919555955595"

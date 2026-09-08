@@ -11,7 +11,7 @@ const schema = {
   "@context": "https://schema.org",
   "@type": ["MedicalWebPage", "FAQPage"],
   "name": "Regenerative Medicine – OPTM Healthcare",
-  "description": "Advanced regenerative medicine using AI-guided phyto-molecular therapy for natural tissue repair and regeneration. Dr. Apurba Ganguly's 45+ years of research.",
+  "description": "Advanced regenerative medicine using AI-guided phyto-molecular therapy for natural tissue repair and regeneration. Dr. Apurba Ganguly's 35+ years of research.",
   "about": { "@type": "MedicalCondition", "name": "Tissue Degeneration" },
   "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
   "mainEntity": [
@@ -86,7 +86,7 @@ export default function RegenerativeMedicinePage() {
       {/* Stats */}
       <div className="bg-teal-50 border-b border-teal-100">
         <div className="max-w-5xl mx-auto px-4 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-          {[["50,000+", "Patients Treated"], ["89%", "Surgery Avoided"], ["35 Years", "Research Foundation"], ["3 Pubs", "PubMed-Indexed Studies"]].map(([val, label]) => (
+          {[["10,000+", "Patients Treated"], ["89%", "Surgery Avoided"], ["35 Years", "Research Foundation"], ["3 Pubs", "PubMed-Indexed Studies"]].map(([val, label]) => (
             <div key={label}>
               <div className="text-2xl font-bold text-teal-700">{val}</div>
               <div className="text-sm text-gray-600">{label}</div>

@@ -102,7 +102,7 @@ export default function Delhi() {
               </div>
               <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
                 <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4"><Activity className="w-6 h-6 text-purple-600" /></div>
-                <h3 className="text-xl font-bold text-gray-900 mb-2">40+ Biomarker Diagnostics</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-2">60+ Biomarker Diagnostics</h3>
                 <p className="text-gray-600">We run India's most comprehensive AI-powered biomarker analysis to identify the root molecular cause of your pain — not just treat symptoms.</p>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
@@ -165,7 +165,7 @@ export default function Delhi() {
             <div className="max-w-3xl mx-auto space-y-4">
               {[
                 { q: "Where is OPTM Delhi located?", a: "OPTM Delhi is located in South Extension Part 1, New Delhi 110049. We are easily accessible from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and all parts of Delhi and NCR." },
-                { q: "What makes OPTM Delhi different from other pain clinics?", a: "OPTM is the only clinic in Delhi combining AI-driven 40+ biomarker diagnostics with pharmaceutical-grade phyto-molecular therapy. Unlike conventional clinics that use painkillers or physiotherapy, we identify and treat the molecular root cause of your pain." },
+                { q: "What makes OPTM Delhi different from other pain clinics?", a: "OPTM is the only clinic in Delhi combining AI-driven 60+ biomarker diagnostics with pharmaceutical-grade phyto-molecular therapy. Unlike conventional clinics that use painkillers or physiotherapy, we identify and treat the molecular root cause of your pain." },
                 { q: "Does OPTM Delhi accept insurance?", a: "We provide detailed invoices and medical reports to support insurance claims. Coverage varies by provider — please check with your insurance company for specific policy terms regarding chronic pain treatment." },
                 { q: "How do I book an appointment at OPTM Delhi?", a: "You can book online by clicking the 'Book Assessment' button, or call us at +91-11-4059-5555. We offer same-week appointments for most conditions." }
               ].map((faq, i) => (

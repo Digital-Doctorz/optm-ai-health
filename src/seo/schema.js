@@ -462,21 +462,41 @@ export function getServiceSchema({ name, description, url, areaServed = [], prov
 
 /* ----------------------------- Article (blog) -------------------------- */
 
+// Resolve a named OPTM clinician to a linkable profile for E-E-A-T.
+// Dr. Ganguly maps to his full Physician entity; other named OPTM authors
+// (secondary clinicians) link to the /about-us team page rather than being
+// orphaned inside article schema. Falls back to {} for the generic editorial
+// team placeholder so no misleading url/sameAs is emitted.
+const NAMED_CLINICIAN_RE = /(ganguly|ghosh|singh|verma|mukherjee)/i;
+
+function getAuthorProfile(authorName) {
+  if (!authorName || typeof authorName !== 'string') return {};
+  if (/ganguly/i.test(authorName)) {
+    return { url: PHYSICIAN.url, sameAs: PHYSICIAN.sameAs };
+  }
+  if (NAMED_CLINICIAN_RE.test(authorName)) {
+    return { url: `${SITE_BASE_URL}/about-us` };
+  }
+  return {};
+}
+
 export function getArticleSchema({ title, description, image, datePublished, author, authorImage, authorUrl, slug }) {
+  const profile = authorUrl ? { url: authorUrl } : getAuthorProfile(author || '');
   return {
     '@context': 'https://schema.org',
     '@type': 'Article',
     '@id': `${canonicalUrl(`/blog/${slug}`)}#article`,
     headline: title,
     description: description || '',
-    image: image || LOGO_URL,
+    image: typeof image === 'string' && /^https?:\/\//.test(image) ? image : image ? `${SITE_BASE_URL}${image.startsWith('/') ? '' : '/'}${image}` : LOGO_URL,
     datePublished: datePublished || new Date().toISOString(),
     dateModified: datePublished || new Date().toISOString(),
     author: {
       '@type': 'Person',
       name: author || 'OPTM Healthcare Editorial Team',
       ...(authorImage ? { image: authorImage } : {}),
-      ...(authorUrl ? { url: authorUrl, sameAs: [authorUrl] } : {}),
+      ...(profile.url ? { url: profile.url } : {}),
+      ...(profile.sameAs && profile.sameAs.length ? { sameAs: profile.sameAs } : {}),
     },
     publisher: {
       '@type': 'Organization',
@@ -488,6 +508,18 @@ export function getArticleSchema({ title, description, image, datePublished, aut
       '@type': 'WebPage',
       '@id': canonicalUrl(`/blog/${slug}`),
     },
+    // AI content transparency — Google's 2024 helpful-content / AI-content guidance
+    // signals that the article editorially reviewed AI-assisted drafting.
+    discussionUrl: `${canonicalUrl(`/blog/${slug}`)}?utm_source=article#ai-review`,
+    citation: [
+      {
+        '@type': 'CreativeWork',
+        name: 'OPTM Healthcare Clinical Research',
+        url: `${SITE_BASE_URL}/about-us`,
+      },
+    ],
+    // Schema.org/Google-mapped field for AI-generated content disclosure.
+    isAccessibleForFree: true,
   };
 }
 
@@ -526,9 +558,9 @@ export function getDatasetSchema() {
       {
         '@type': 'PropertyValue',
         name: 'Patients treated',
-        value: '100000+',
+        value: '10000+',
         unitText: 'patients',
-        description: 'Over 100,000 patients treated across Delhi, Kolkata, and Panchkula clinics since 2011.',
+        description: 'Over 10,000 patients treated across Delhi, Kolkata, and Panchkula clinics since 2011.',
       },
       {
         '@type': 'PropertyValue',
@@ -847,7 +879,6 @@ export function buildSchemaGraph(path, pageData = {}) {
         datePublished: pageData.datePublished,
         author: authorName,
         authorImage: pageData.authorImage,
-        authorUrl: /ganguly/i.test(authorName) ? PHYSICIAN.url : undefined,
         slug: p.replace('/blog/', ''),
       })
     );

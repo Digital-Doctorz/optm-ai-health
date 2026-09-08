@@ -17,7 +17,7 @@ export default function ServicesPage() {
   const keywords = "pain management services, AI pain diagnosis, phytotherapy treatment, movement therapy, cryotherapy pain relief";
 
   const faqData = [
-    { question: "What is AI-powered pain diagnosis?", answer: "Our AI-powered pain diagnosis analyzes 40+ biomarkers from a simple blood test to identify the root cause of your pain, providing data-driven treatment recommendations with 97% accuracy." },
+    { question: "What is AI-powered pain diagnosis?", answer: "Our AI-powered pain diagnosis analyzes 60+ biomarkers from a simple blood test to identify the root cause of your pain, providing data-driven treatment recommendations with 97% accuracy." },
     { question: "How does phytotherapy help with pain?", answer: "Phytotherapy uses concentrated plant-based compounds to reduce inflammation, promote tissue regeneration, and support the body's natural healing process — with zero side effects." },
     { question: "What is Movement RX and who is it for?", answer: "Movement RX is a personalized physical therapy protocol designed to strengthen supporting muscles, restore proper biomechanics, and prevent future injuries. It's suitable for all ages." },
     { question: "How does cryotherapy work for pain relief?", answer: "Cryotherapy applies targeted cold therapy to reduce inflammation and numb pain instantly. Each session takes less than 5 minutes and accelerates your recovery process." },
@@ -42,7 +42,7 @@ export default function ServicesPage() {
       bgColor: 'from-blue-50 to-sky-50',
       stats: [
         { value: '97%', label: 'Diagnostic Accuracy' },
-        { value: '40+', label: 'Biomarkers Analyzed' },
+        { value: '60+', label: 'Biomarkers Analyzed' },
       ],
       benefits: [
         "Identifies the true source of pain",
@@ -193,7 +193,7 @@ export default function ServicesPage() {
             <div className="space-y-6">
               <div className="bg-blue-50 rounded-xl p-6 border border-blue-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">1. AI-Powered Diagnosis — The Foundation</h3>
-                <p className="text-gray-700 leading-relaxed">Every journey begins with our AI biomarker analysis. A simple blood test measures 40+ biomarkers including inflammatory markers, muscle age, metabolic health, and tissue repair capacity. This gives us an unprecedented window into the root cause of your pain, allowing us to design a truly personalised treatment protocol.</p>
+                <p className="text-gray-700 leading-relaxed">Every journey begins with our AI biomarker analysis. A simple blood test measures 60+ biomarkers including inflammatory markers, muscle age, metabolic health, and tissue repair capacity. This gives us an unprecedented window into the root cause of your pain, allowing us to design a truly personalised treatment protocol.</p>
               </div>
               <div className="bg-green-50 rounded-xl p-6 border border-green-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">2. Phytotherapy — Cellular Healing</h3>

@@ -23,7 +23,7 @@ export default function AIPoweredDiagnosisPage() {
         "@type": "MedicalWebPage",
         "@id": "https://optmhealthcare.com/ai-powered-diagnosis#webpage",
         "name": "AI-Powered Pain Diagnosis | 97% Accuracy | OPTM Healthcare",
-        "description": "OPTM's AI diagnostic system analyses 50+ biomarkers to identify the root cause of chronic pain. Personalised treatment starts with precise diagnosis.",
+        "description": "OPTM's AI diagnostic system analyses 60+ biomarkers to identify the root cause of chronic pain. Personalised treatment starts with precise diagnosis.",
         "url": "https://optmhealthcare.com/ai-powered-diagnosis",
         "author": { "@type": "Person", "name": "Dr. Apurba Ganguly" },
         "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
@@ -31,7 +31,7 @@ export default function AIPoweredDiagnosisPage() {
           "@type": "MedicalProcedure",
           "name": "AI-Powered Biomarker Pain Diagnosis",
           "procedureType": "Diagnostic",
-          "description": "Advanced AI analysis of 50+ blood and metabolic biomarkers to identify the root cause of chronic musculoskeletal pain with 97% accuracy.",
+          "description": "Advanced AI analysis of 60+ blood and metabolic biomarkers to identify the root cause of chronic musculoskeletal pain with 97% accuracy.",
           "followup": "Personalised phytotherapy protocol prescribed based on biomarker profile",
           "preparation": "No fasting required. Simple blood draw takes 10 minutes.",
           "howPerformed": "Blood sample analysed against 1.2 lakh+ patient database using machine learning pattern recognition.",
@@ -84,7 +84,7 @@ export default function AIPoweredDiagnosisPage() {
             "name": "What is AI-powered pain diagnosis?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "OPTM's AI diagnostic system analyses 50+ blood biomarkers — including inflammatory cytokines, muscle enzymes, and metabolic markers — using machine learning to identify the precise root cause of chronic pain. It achieves 97% diagnostic accuracy by cross-referencing your profile against 1.2 lakh+ patient cases."
+              "text": "OPTM's AI diagnostic system analyses 60+ blood biomarkers — including inflammatory cytokines, muscle enzymes, and metabolic markers — using machine learning to identify the precise root cause of chronic pain. It achieves 97% diagnostic accuracy by cross-referencing your profile against 1.2 lakh+ patient cases."
             }
           },
           {
@@ -100,7 +100,7 @@ export default function AIPoweredDiagnosisPage() {
             "name": "How much does an OPTM AI biomarker assessment cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "OPTM's comprehensive AI biomarker assessment costs ₹990. This includes the full 50+ biomarker panel, AI analysis, consultation with a pain specialist, and a personalised treatment plan."
+              "text": "OPTM's comprehensive AI biomarker assessment costs ₹990. This includes the full 60+ biomarker panel, AI analysis, consultation with a pain specialist, and a personalised treatment plan."
             }
           },
           {
@@ -160,12 +160,12 @@ export default function AIPoweredDiagnosisPage() {
             </div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              Your MRI Shows "Nothing Serious." But Your Pain Says Otherwise. Here's Why.
+              AI-Powered Pain Diagnosis: Biomarker Analysis for Chronic Pain
             </h1>
             
             <div className="bg-purple-50 border-2 border-purple-200 rounded-xl p-6 max-w-4xl mx-auto mb-6">
               <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
-                MRIs and X-rays show bones, discs, and gross structural damage. What they <em>don't</em> show: muscle enzyme levels, cytokine panels, inflammatory biomarkers, and muscle biological age — the actual drivers of 80% of chronic musculoskeletal pain. Our AI reads 40+ of these markers in one blood test and cross-references them against 100,000+ patient cases to find what's <strong>actually wrong with you</strong>. With 97% accuracy.
+                MRIs and X-rays show bones, discs, and gross structural damage. What they <em>don't</em> show: muscle enzyme levels, cytokine panels, inflammatory biomarkers, and muscle biological age — the actual drivers of 80% of chronic musculoskeletal pain. Our AI reads 60+ of these markers in one blood test and cross-references them against 100,000+ patient cases to find what's <strong>actually wrong with you</strong>. With 97% accuracy.
               </p>
             </div>
             
@@ -289,7 +289,7 @@ export default function AIPoweredDiagnosisPage() {
               How Our AI Finds What 10 Years of Specialists Missed — In One Session
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              It's not magic. It's pattern recognition at a scale no human doctor can match — 100,000+ patient profiles, 40+ simultaneous biomarker signals, cross-referenced in seconds. Here's what happens when you walk in for your ₹990 assessment.
+              It's not magic. It's pattern recognition at a scale no human doctor can match — 100,000+ patient profiles, 60+ simultaneous biomarker signals, cross-referenced in seconds. Here's what happens when you walk in for your ₹990 assessment.
             </p>
           </motion.div>
 
@@ -303,6 +303,8 @@ export default function AIPoweredDiagnosisPage() {
               <img
                 src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80"
                 alt="AI-powered biomarker analysis and pattern recognition at OPTM Healthcare"
+                width="800"
+                height="533"
                 className="rounded-2xl shadow-2xl"
                 loading="lazy"
                 onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}

@@ -52,7 +52,7 @@ export const FAQ_BY_PATH = {
   '/kneeosteoarthritis': [
     {
       question: 'Can knee osteoarthritis be reversed without surgery?',
-      answer: 'Yes. OPTM Healthcare has reversed Grade 1–3 knee osteoarthritis in 89% of 50,000+ patients using AI biomarker diagnostics and phyto-molecular therapy. Only Grade 4 bone-on-bone OA may require surgery.',
+      answer: 'Yes. OPTM Healthcare has reversed Grade 1–3 knee osteoarthritis in 89% of 10,000+ patients using AI biomarker diagnostics and phyto-molecular therapy. Only Grade 4 bone-on-bone OA may require surgery.',
     },
     {
       question: 'How long does it take to see results with OPTM\'s knee OA treatment?',
@@ -190,11 +190,11 @@ export const FAQ_BY_PATH = {
   '/BioMusculoIndex': [
     {
       question: 'What is the BioLeg Clock?',
-      answer: 'The BioLeg Clock is a biological aging assessment tool that measures the age of your lower limbs using 24 circulating biomarkers. It provides a biological leg age compared to your chronological age, helping identify accelerated aging in the lower extremities.',
+      answer: 'The BioLeg Clock is a biological aging assessment tool that measures the age of your lower limbs using 60+ circulating biomarkers. It provides a biological leg age compared to your chronological age, helping identify accelerated aging in the lower extremities.',
     },
     {
       question: 'How is the test performed?',
-      answer: 'The test uses a simple fasting blood draw to analyze 24 biomarkers across 7 physiological domains. No special preparation is needed beyond fasting for 8-12 hours prior to the test.',
+      answer: 'The test uses a simple fasting blood draw to analyze 60+ biomarkers across 7 physiological domains. No special preparation is needed beyond fasting for 8-12 hours prior to the test.',
     },
     {
       question: 'What does a higher biological age mean?',
@@ -827,7 +827,7 @@ export const FAQ_BY_PATH = {
   '/aipowereddiagnosis': [
     {
       question: 'What is AI-powered pain diagnosis?',
-      answer: 'OPTM\'s AI diagnostic system analyses 50+ blood biomarkers — including inflammatory cytokines, muscle enzymes, and metabolic markers — using machine learning to identify the precise root cause of chronic pain. It achieves 97% diagnostic accuracy by cross-referencing your profile against 1.2 lakh+ patient cases.',
+      answer: 'OPTM\'s AI diagnostic system analyses 60+ blood biomarkers — including inflammatory cytokines, muscle enzymes, and metabolic markers — using machine learning to identify the precise root cause of chronic pain. It achieves 97% diagnostic accuracy by cross-referencing your profile against 1.2 lakh+ patient cases.',
     },
     {
       question: 'Why do MRI and X-rays miss the cause of my pain?',
@@ -835,7 +835,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How much does an OPTM AI biomarker assessment cost?',
-      answer: 'OPTM\'s comprehensive AI biomarker assessment costs ₹990. This includes the full 50+ biomarker panel, AI analysis, consultation with a pain specialist, and a personalised treatment plan.',
+      answer: 'OPTM\'s comprehensive AI biomarker assessment costs ₹990. This includes the full 60+ biomarker panel, AI analysis, consultation with a pain specialist, and a personalised treatment plan.',
     },
     {
       question: 'Is the AI diagnosis available at all OPTM clinics?',
@@ -953,7 +953,7 @@ export const FAQ_BY_PATH = {
   '/about-us': [
     {
       question: 'Who founded OPTM Healthcare?',
-      answer: 'OPTM Healthcare was founded by Dr. Apurba Ganguly, PhD Biochemistry, with over 45 years of research in musculoskeletal medicine.',
+      answer: 'OPTM Healthcare was founded by Dr. Apurba Ganguly, PhD Biochemistry, with over 35 years of research in musculoskeletal medicine.',
     },
     {
       question: 'What is the Rose of Paracelsus award?',
@@ -967,7 +967,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How many patients has OPTM treated?',
-      answer: 'OPTM has treated over 100,000 patients across India with a 94–97% success rate.',
+      answer: 'OPTM has treated over 10,000 patients across India with a 94–97% success rate.',
     },
   ],
   '/our-process': [

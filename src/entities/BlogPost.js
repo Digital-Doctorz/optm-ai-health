@@ -8,13 +8,13 @@ const CONTENT_MAP = {
 
 Traditional orthopedic diagnosis has long relied on structural imaging — looking at bones, discs, and cartilage under a scanner. But structure tells only half the story. Two patients with identical MRI findings can have completely different pain levels, different inflammation profiles, and different recovery trajectories. Why? Because pain is not just structural — it is biochemical.
 
-OPTM's AI system analyses over 14 specific protein biomarkers — including C-Reactive Protein (CRP), Interleukin-6 (IL-6), Aldolase-A, and joint-specific inflammatory enzymes — to build a molecular portrait of each patient's condition. Within 72 hours of initial assessment, the system generates a personalised treatment protocol calibrated to that individual's unique cellular environment.
+OPTM's AI system analyses over 60+ specific protein biomarkers — including C-Reactive Protein (CRP), Interleukin-6 (IL-6), Aldolase-A, and joint-specific inflammatory enzymes — to build a molecular portrait of each patient's condition. Within 72 hours of initial assessment, the system generates a personalised treatment protocol calibrated to that individual's unique cellular environment.
 
 What makes this approach clinically significant is its predictive capability. The AI can estimate recovery timelines, flag patients at risk of rapid cartilage degeneration, and dynamically adjust the treatment protocol as new biomarker data comes in. This is not guesswork — it is evidence-based precision medicine applied to the most common source of human suffering: musculoskeletal pain.
 
 At our clinics in Delhi, Kolkata, and Panchkula, this AI framework has helped over 1.2 lakh patients avoid surgery they were told was their only option. The future of orthopedics is not in the operating theatre — it is in the algorithm, the biomarker panel, and the personalised protocol.`,
     tldr: [
-      "AI analyses 14+ biomarkers to build a molecular diagnosis unique to each patient.",
+      "AI analyses 60+ biomarkers to build a molecular diagnosis unique to each patient.",
       "Predictive algorithms estimate recovery timelines and adjust protocols in real time.",
       "Over 1.2 lakh patients treated without surgery using AI-guided protocols.",
       "Bridges the gap between structural imaging and biochemical root-cause analysis."
@@ -104,13 +104,13 @@ Interleukin-6 (IL-6) is a pro-inflammatory cytokine directly implicated in carti
 
 Aldolase-A (Aldo-A) is a muscle enzyme that becomes elevated when muscle tissue is under metabolic stress or breakdown. In chronic musculoskeletal patients, elevated Aldo-A indicates that the supporting musculature around affected joints is under strain — a factor that dramatically accelerates joint degeneration. Normalising Aldo-A through targeted muscle metabolic support is a unique element of the OPTM protocol not seen in standard orthopedic care.
 
-Additional markers in our panel include TNF-alpha, Ferritin, ESR, Uric Acid, Vitamin D3, B12, and specific joint enzymes that vary by condition (knee, spine, shoulder). Together, this 14+ marker panel allows our AI system to construct a comprehensive biochemical map of each patient — and design a treatment protocol that addresses every measurable imbalance simultaneously.
+Additional markers in our panel include TNF-alpha, Ferritin, ESR, Uric Acid, Vitamin D3, B12, and specific joint enzymes that vary by condition (knee, spine, shoulder). Together, this 60+ marker panel allows our AI system to construct a comprehensive biochemical map of each patient — and design a treatment protocol that addresses every measurable imbalance simultaneously.
 
 Understanding your own biomarkers is empowering. It transforms the conversation from "your cartilage is worn" to "here is exactly what is happening at a cellular level, and here is the precise intervention to reverse it." This is the OPTM difference.`,
     tldr: [
       "CRP signals inflammation presence; IL-6 directly drives cartilage-breaking enzymes (MMPs).",
       "Elevated Aldo-A reveals muscle metabolic stress — a hidden accelerator of joint degeneration.",
-      "OPTM's 14+ biomarker panel builds a complete biochemical map unique to each patient.",
+      "OPTM's 60+ biomarker panel builds a complete biochemical map unique to each patient.",
       "Targeting specific biomarker normalisation is what makes OPTM treatment precise, not generic."
     ],
     faqs: [
@@ -121,7 +121,7 @@ Understanding your own biomarkers is empowering. It transforms the conversation 
     ]
   },
   'the-art-of-non-surgical-orthopedics': {
-    body: `There is a phrase that OPTM's founder, Dr. Apurba Ganguly, has used for three decades: "Symmetry is the silent language of a healthy body." When the body loses anatomical symmetry — through injury, posture, metabolic imbalance, or sedentary habits — it sends a very loud signal in return: pain.
+    body: `There is a phrase that OPTM's founder, Dr. Apurba Ganguly, has used for 35+ years: "Symmetry is the silent language of a healthy body." When the body loses anatomical symmetry — through injury, posture, metabolic imbalance, or sedentary habits — it sends a very loud signal in return: pain.
 
 Non-surgical orthopedics at OPTM is built on a dual-axis framework: biochemical restoration and anatomical symmetry correction. Most practitioners address one or the other. We address both simultaneously, because neither is sustainable without the other.
 
@@ -457,7 +457,7 @@ The surgical era of orthopedics is not ending tomorrow. But for any patient unde
     ],
     faqs: [
       { question: "Is stem cell therapy for joints available at OPTM currently?", answer: "OPTM's current protocol focuses on biochemical and phytomedicine-based regeneration, which achieves excellent outcomes for Grade 1–3 disease. Stem cell integration for Grade 4 cases is an area we are actively monitoring in the research literature, and our protocols evolve as evidence matures." },
-      { question: "What makes OPTM's patient database significant for AI development?", answer: "With over 1.2 lakh non-surgical musculoskeletal patients treated since 1989, OPTM has one of the largest longitudinal datasets of its kind in Asia. This dataset informs our AI's predictive models with real-world South Asian patient data — which is underrepresented in global orthopedic research dominated by Western populations." },
+      { question: "What makes OPTM's patient database significant for AI development?", answer: "With over 1.2 lakh non-surgical musculoskeletal patients treated since 2011, OPTM has one of the largest longitudinal datasets of its kind in Asia. This dataset informs our AI's predictive models with real-world South Asian patient data — which is underrepresented in global orthopedic research dominated by Western populations." },
       { question: "Will joint replacements become completely obsolete?", answer: "Unlikely by 2030. For patients with catastrophic joint destruction, severe bone deformity, or failed regenerative treatment, surgical replacement will remain necessary. But the percentage of patients reaching that stage should dramatically reduce as early molecular diagnosis and prevention become standard." },
       { question: "What can I do now to future-proof my joints?", answer: "Get a biomarker assessment. Understand your current inflammatory status, Vitamin D3 levels, and bone remodelling markers. Address identified deficiencies early. Begin movement correction for any postural asymmetries before they translate to structural damage. Prevention at 40 is infinitely more effective than treatment at 60." }
     ]
@@ -568,7 +568,7 @@ function generateRichContent(post) {
   const categoryContent = {
     'AI in Healthcare': `Artificial intelligence is fundamentally changing how musculoskeletal conditions are diagnosed and treated. For patients dealing with ${title}, this technological shift offers something genuinely new: a diagnosis that goes beyond what imaging can show, into the molecular environment driving the condition.
 
-OPTM Healthcare's AI diagnostic platform analyses a panel of 14+ specific inflammatory biomarkers — including CRP, IL-6, Aldolase-A, MMP-3, and TNF-alpha — to construct a biochemical portrait of each patient's condition. This portrait guides a personalised treatment protocol calibrated to that individual's exact cellular and inflammatory profile, not a generic protocol designed for the average patient.
+OPTM Healthcare's AI diagnostic platform analyses a panel of 60+ specific inflammatory biomarkers — including CRP, IL-6, Aldolase-A, MMP-3, and TNF-alpha — to construct a biochemical portrait of each patient's condition. This portrait guides a personalised treatment protocol calibrated to that individual's exact cellular and inflammatory profile, not a generic protocol designed for the average patient.
 
 The clinical implications for ${title} are significant. By identifying the precise inflammatory drivers at work — rather than simply observing structural changes on imaging — our AI system can predict disease progression, estimate recovery timelines, and adapt the treatment protocol as the patient responds. This dynamic personalisation is what conventional care cannot offer.
 
@@ -639,7 +639,7 @@ function generateFAQs(post) {
     },
     {
       question: "What biomarkers does OPTM measure to guide treatment?",
-      answer: "Our panel includes CRP, IL-6, Aldolase-A, MMP-3, TNF-alpha, Vitamin D3, B12, and additional joint-specific markers tailored to your condition. This 14+ marker panel guides personalised protocol design and monitors recovery progress every 14 days."
+      answer: "Our panel includes CRP, IL-6, Aldolase-A, MMP-3, TNF-alpha, Vitamin D3, B12, and additional joint-specific markers tailored to your condition. This 60+ marker panel guides personalised protocol design and monitors recovery progress every 14 days."
     },
     {
       question: "Which cities have OPTM clinics?",

@@ -76,7 +76,7 @@ export default function FibrosisMassageSafety() {
             Patient Education & Safety
           </span>
           <h1 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-            Is Fibrosis Massage Safe After Surgery?
+            Fibrosis Massage Safety After Surgery: Healing Without Fluid Retention
           </h1>
           <p className="text-xl text-gray-600">
             Everything you need to know about timeline, risks, and safe protocols for breaking down post-surgical scar tissue.

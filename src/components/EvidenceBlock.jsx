@@ -163,7 +163,7 @@ export default function EvidenceBlock() {
             <CheckCircle className="w-4 h-4" /> About the Bio-Musculo Index Methodology
           </h3>
           <p className="text-sm text-blue-800 leading-relaxed">
-            The Bio-Musculo Index (BMI) is a proprietary multi-biomarker diagnostic panel developed by Dr. Apurba Ganguly (PhD Biochemistry, DSc, Post-Doctorate Fellow) over 45+ years of clinical research. It aggregates individually validated blood biomarkers — including inflammatory cytokines, oxidative stress markers, cartilage degradation indicators, and metabolic parameters — into a composite AI-assisted index. Dr. Ganguly's own peer-reviewed publications (indexed on NIH/PubMed, ResearchGate, IABCR, and Longdom Publishing) form the primary evidence base for this protocol.
+            The Bio-Musculo Index (BMI) is a proprietary multi-biomarker diagnostic panel developed by Dr. Apurba Ganguly (PhD Biochemistry, DSc, Post-Doctorate Fellow) over 35+ years of clinical research. It aggregates individually validated blood biomarkers — including inflammatory cytokines, oxidative stress markers, cartilage degradation indicators, and metabolic parameters — into a composite AI-assisted index. Dr. Ganguly's own peer-reviewed publications (indexed on NIH/PubMed, ResearchGate, IABCR, and Longdom Publishing) form the primary evidence base for this protocol.
           </p>
           <p className="text-xs text-blue-700 mt-3 font-medium">
             All citations below are authored or co-authored by Dr. Apurba Ganguly — Founder & Chief Research Officer, OPTM Healthcare. View full publication list at{" "}

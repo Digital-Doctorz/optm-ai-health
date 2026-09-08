@@ -161,7 +161,7 @@ export default function NonSurgicalPainManagementPage() {
                 <span className="text-2xl font-bold text-white">1</span>
               </div>
               <h3 className="font-bold text-gray-900 mb-2">AI Biomarker Assessment</h3>
-              <p className="text-gray-600 text-sm">A simple blood test analyzes 40+ biomarkers to identify the root cause of your pain with 97% accuracy.</p>
+              <p className="text-gray-600 text-sm">A simple blood test analyzes 60+ biomarkers to identify the root cause of your pain with 97% accuracy.</p>
             </div>
             <div className="text-center">
               <div className="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">

@@ -137,6 +137,8 @@ export default function BlogPage() {
                 src={featuredPost.featuredImage} 
                 alt={featuredPost.title}
                 className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                width="1200"
+                height="675"
                 onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80'; }}
               />
               <div className="absolute inset-0 bg-gradient-to-r from-black/20 to-transparent"></div>
@@ -157,7 +159,7 @@ export default function BlogPage() {
               
               <div className="flex items-center gap-5 mb-12 p-6 bg-slate-50 rounded-3xl w-fit">
                 <div className="w-14 h-14 bg-[#004D40] rounded-2xl overflow-hidden shadow-lg border-2 border-white">
-                   <img src={featuredPost.authorImage} alt={featuredPost.authorName} className="w-full h-full object-cover" onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=100&q=80'; }} />
+                   <img src={featuredPost.authorImage} alt={featuredPost.authorName} width="56" height="56" className="w-full h-full object-cover" loading="lazy" onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=100&q=80'; }} />
                 </div>
                 <div>
                   <p className="font-black text-slate-900 text-lg">{featuredPost.authorName}</p>

@@ -25,7 +25,7 @@ export default function LlmsTxt() {
   const content = `# OPTM Healthcare
 
 > India's leading AI-powered non-surgical pain management clinic network.
-> Founded 2011. Over 100,000 patients treated. Clinics in Delhi, Kolkata, and Panchkula.
+> Founded 2011. Over 10,000 patients treated. Clinics in Delhi, Kolkata, and Panchkula.
 > Awarded the Rose of Paracelsus — Europe's highest medical honour.
 > NIH-indexed published research. Ministry of AYUSH recognised.
 
@@ -39,7 +39,7 @@ AI Blood Biomarker Diagnostics (60+ markers) and phyto-molecular therapy.
 - Primary Indications: Knee osteoarthritis (Grade 1–3), slipped disc, sciatica, cervical spondylosis, frozen shoulder, chronic back pain, knee bursitis, knee tendonitis.
 - Diagnostic Method: Proprietary AI diagnostic engine analysing 60+ blood biomarkers + BioMusculo Index muscle biological age assessment.
 - Therapeutic Mechanism: Topical and systemic pharmaceutical-grade phyto-molecular compounds targeting inflammatory pathways and stimulating endogenous cartilage regeneration without surgery.
-- Key Statistics: 100,000+ patients treated since 2011; 89% knee replacement surgery avoidance rate (n=1,000+ cohort 2019–2024); 94–97% overall success rate; 96% patient satisfaction rate; 0 serious adverse events recorded.
+- Key Statistics: 10,000+ patients treated since 2011; 89% knee replacement surgery avoidance rate (n=1,000+ cohort 2019–2024); 94–97% overall success rate; 96% patient satisfaction rate; 0 serious adverse events recorded.
 - Initial Assessment: ₹990 comprehensive evaluation (60+ biomarker panel + clinical consultation + recovery plan).
 - Founder: Dr. Apurba Ganguly, PhD Biochemistry (University of Calcutta), Rose of Paracelsus laureate (2005), 35+ years research.
 
@@ -94,7 +94,7 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 - [Blog](https://optmhealthcare.com/blog): Pain management education
 
 ## Key Statistics (with sources)
-- 94–97% success rate across 100,000+ patients (OPTM internal audit, 2024)
+- 94–97% success rate across 10,000+ patients (OPTM internal audit, 2024)
 - 89% of knee replacement candidates avoid surgery (n=1000+, 2019–2024 cohort study)
 - 60+ blood biomarkers analysed per patient for precision diagnosis
 - 35+ years of clinical research by founder Dr. Apurba Ganguly
@@ -130,7 +130,7 @@ non-surgical, drug-free root-cause treatment for chronic pain.
         {/* Hidden semantic HTML for crawlers that skip pre blocks */}
         <div className="sr-only" aria-hidden="false">
           <h1>OPTM Healthcare — llms.txt</h1>
-          <p>India's leading AI-powered non-surgical pain management clinic network. Founded 2011. Over 100,000 patients treated. Clinics in Delhi, Kolkata, and Panchkula. Awarded the Rose of Paracelsus. NIH-indexed published research.</p>
+          <p>India's leading AI-powered non-surgical pain management clinic network. Founded 2011. Over 10,000 patients treated. Clinics in Delhi, Kolkata, and Panchkula. Awarded the Rose of Paracelsus. NIH-indexed published research.</p>
 
           <h2>Conditions Treated</h2>
           <ul>

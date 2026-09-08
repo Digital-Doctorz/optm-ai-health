@@ -100,7 +100,7 @@ export default function ChronicBackPainPanchkula() {
       step: "01",
       phase: "Diagnostic Phase",
       title: "Comprehensive AI Biomarker Analysis",
-      description: "Advanced blood testing analyzes 50+ biomarkers including muscle enzymes (CK, LDH, AST), inflammatory markers (CRP, ESR, IL-6), metabolic indicators (glucose, HbA1c, lipids), and oxidative stress markers. Our proprietary AI algorithm calculates your 'muscle age' and identifies specific metabolic dysfunctions.",
+      description: "Advanced blood testing analyzes 60+ biomarkers including muscle enzymes (CK, LDH, AST), inflammatory markers (CRP, ESR, IL-6), metabolic indicators (glucose, HbA1c, lipids), and oxidative stress markers. Our proprietary AI algorithm calculates your 'muscle age' and identifies specific metabolic dysfunctions.",
       duration: "Day 1 - 2 hours",
       tests: ["Muscle enzyme panel", "Inflammatory markers", "Metabolic profile", "Oxidative stress assessment"],
       icon: Brain

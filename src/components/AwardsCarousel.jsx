@@ -40,6 +40,8 @@ export default function AwardsCarousel() {
                 <img 
                   src={award.logo} 
                   alt={award.alt}
+                  width="128"
+                  height="64"
                   className="h-16 w-auto object-contain filter grayscale group-hover:grayscale-0 transition-all duration-300"
                   loading="lazy"
                   onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
@@ -73,6 +75,8 @@ export default function AwardsCarousel() {
                 <img 
                   src={award.logo} 
                   alt={award.alt}
+                  width="64"
+                  height="48"
                   className="h-12 w-16 object-contain filter grayscale group-hover:grayscale-0 transition-all duration-300 flex-shrink-0"
                   loading="lazy"
                   onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}

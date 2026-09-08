@@ -45,7 +45,10 @@ export const BlogHero = ({ title, cities, subtitle }) => {
                    <img 
                      src={`https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=100&q=80&img=${i}`} 
                       alt="OPTM Healthcare senior clinical expert" 
+                      width="64"
+                      height="64"
                       className="w-full h-full object-cover"
+                      loading="lazy"
                     />
                   </div>
                 ))}
@@ -127,6 +130,9 @@ export const ScientificOverview = ({ diagramUrl = "https://images.unsplash.com/p
               src={diagramUrl} 
               alt="Cellular regeneration diagram - phyto-molecular therapy for joint tissue repair" 
               className="w-full aspect-[4/3] object-cover rounded-[40px] shadow-2xl border-4 border-white transition-transform duration-700 hover:scale-[1.02]"
+              width="1200"
+              height="900"
+              loading="lazy"
               onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=1200&q=80'; }}
             />
           </div>
@@ -190,7 +196,7 @@ export const ScientificDifference = ({ doctorImageUrl = "https://images.unsplash
           <div className="space-y-10">
             {[
               { title: "No Surgery, No Stitches", desc: "100% non-invasive approach using medical-grade phytomedicine and external applications. Zero downtime required.", status: "Superior" },
-              { title: "AI-Powered Diagnostics", desc: "Our proprietary AI systems analyze over 14 biomarker protein levels with unprecedented accuracy to identify metabolic roots.", status: "Exclusive" },
+              { title: "AI-Powered Diagnostics", desc: "Our proprietary AI systems analyze over 60+ biomarker protein levels with unprecedented accuracy to identify metabolic roots.", status: "Exclusive" },
               { title: "Biochemical Restoration", desc: "Every patient receives a custom 42-day treatment protocol calibrated to their specific systemic inflammatory profile.", status: "Precision" }
             ].map((item, i) => (
               <div key={i} className="relative pl-10 border-l-4 border-slate-200 hover:border-[#00C853] transition-all duration-500 group">
@@ -217,6 +223,9 @@ export const ScientificDifference = ({ doctorImageUrl = "https://images.unsplash
               src={doctorImageUrl} 
               alt="OPTM Healthcare senior medical scientist explaining treatment protocol" 
               className="rounded-[40px] w-full aspect-[4/5] object-cover shadow-inner grayscale-[0.2] hover:grayscale-0 transition-all duration-700"
+              width="800"
+              height="1000"
+              loading="lazy"
               onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=800&q=80'; }}
             />
             <div className="absolute -bottom-10 -left-10 bg-white p-10 rounded-[32px] shadow-[0_30px_60px_rgba(0,0,0,0.15)] z-20 max-w-sm border border-slate-50">
@@ -254,7 +263,7 @@ export const ProofSection = ({ patientImageUrl = "https://images.unsplash.com/ph
         <div className={`${isNested ? 'lg:col-span-7' : ''} space-y-12`}>
           <div className="grid grid-cols-2 gap-6">
             {[
-              { label: "Patients Restored", value: "1.2 Lakh+", sub: "Since 1989" },
+              { label: "Patients Restored", value: "1.2 Lakh+", sub: "Since 2011" },
               { label: "Success Quotient", value: "92.4%", sub: "Clinical audits" },
               { label: "Peer Reviewed", value: "120+", sub: "Research papers" },
               { label: "Global Reach", value: "25+", sub: "Expert centres" }
@@ -291,6 +300,9 @@ export const ProofSection = ({ patientImageUrl = "https://images.unsplash.com/ph
               src={patientImageUrl} 
               alt="Patient testimonial - knee replacement avoided with OPTM non-surgical treatment" 
               className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000 grayscale-[0.3] group-hover:grayscale-0"
+              width="900"
+              height="1200"
+              loading="lazy"
               onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80'; }}
             />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent opacity-80 group-hover:opacity-60 transition-opacity"></div>
@@ -399,6 +411,9 @@ export const LocationFinder = ({ isNested = false }) => {
                   src={loc.img} 
                   alt={loc.city} 
                   className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-60 group-hover:opacity-100" 
+                  width="400"
+                  height="224"
+                  loading="lazy"
                   onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80'; }}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent"></div>
@@ -484,6 +499,9 @@ export const AuthorBlock = ({ authorName, authorImage, authorTitle = "Senior Cli
             src={authorImage || `https://i.pravatar.cc/300?u=${authorName}`} 
             alt={authorName} 
             className="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all duration-700" 
+            width="224"
+            height="224"
+            loading="lazy"
             onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=300&q=80'; }}
           />
         </div>

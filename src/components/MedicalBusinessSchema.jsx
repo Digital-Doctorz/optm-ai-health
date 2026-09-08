@@ -23,7 +23,7 @@ const PHYSICIAN = {
 };
 
 const COMMON_SERVICES = [
-  { name: "AI Biomarker Diagnostic Panel", type: "MedicalProcedure", procedureType: "Diagnostic", desc: "40+ biomarker blood analysis identifying muscle age, inflammation, and metabolic root causes of chronic pain.", price: "990", currency: "INR" },
+  { name: "AI Biomarker Diagnostic Panel", type: "MedicalProcedure", procedureType: "Diagnostic", desc: "60+ biomarker blood analysis identifying muscle age, inflammation, and metabolic root causes of chronic pain.", price: "990", currency: "INR" },
   { name: "Phyto-Molecular Therapy", type: "MedicalTherapy", desc: "Pharmaceutical-grade plant compounds targeting cartilage regeneration, inflammation, and nerve healing." },
   { name: "Movement RX Rehabilitation", type: "MedicalTherapy", desc: "Personalised biomechanics-based exercise protocol to restore joint stability and prevent recurrence." },
   { name: "Bio-Musculo Index Optimisation", type: "MedicalTest", desc: "Proprietary muscle-age vs. chronological-age assessment guiding regenerative treatment planning." },

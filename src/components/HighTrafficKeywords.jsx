@@ -97,7 +97,7 @@ export default function HighTrafficKeywords({ city = "Delhi" }) {
         <li>96% of knee osteoarthritis patients avoid knee replacement surgery</li>
         <li>Treat 30+ conditions: knee OA, slipped disc, sciatica, frozen shoulder, sports injuries</li>
         <li>Comprehensive ₹990 assessment includes AI diagnosis, biomarker analysis, and treatment plan</li>
-        <li>Founded by Dr. Apurba Ganguly with 45+ years of musculoskeletal medicine expertise</li>
+        <li>Founded by Dr. Apurba Ganguly with 35+ years of musculoskeletal medicine expertise</li>
       </ul>
     </section>
   );

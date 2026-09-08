@@ -43,7 +43,7 @@ export default function KolkataOsteoarthritisClinic() {
       steps: [
         { 
           title: "AI Biomarker & Inflammation Analysis", 
-          description: "We perform a comprehensive evaluation tracking 40 inflammatory biomarkers in the blood to identify the exact biochemical markers causing joint degradation." 
+          description: "We perform a comprehensive evaluation tracking 60+ inflammatory biomarkers in the blood to identify the exact biochemical markers causing joint degradation." 
         },
         { 
           title: "BioMusculo Index (BMI) Mapping", 
@@ -115,7 +115,7 @@ export default function KolkataOsteoarthritisClinic() {
           "mainEntity": [
             { "@type": "Question", "name": "Where is OPTM Kolkata located?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Kolkata is located at 145, Rash Behari Avenue, Gariahat, easily accessible from Ballygunge, Tollygunge, Jadavpur, Lake Gardens, Southern Avenue, and all Kolkata areas. We serve patients from across West Bengal and neighboring states." } },
             { "@type": "Question", "name": "Does OPTM Kolkata treat all osteoarthritis types?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We treat knee, hip, spine, and other joint osteoarthritis conditions. Our AI biomarker diagnostics identify exactly which inflammatory pathways are affecting your joints, allowing precise, personalized treatment." } },
-            { "@type": "Question", "name": "How is OPTM different from Daradia Pain Clinic in Kolkata?", "acceptedAnswer": { "@type": "Answer", "text": "Daradia focuses on interventional pain management (injections, nerve blocks). OPTM uses AI biomarker diagnostics with phyto-molecular therapy — no injections, no drugs, no surgery. We treat the molecular root cause rather than blocking pain signals. Dr. Apurba Ganguly brings 45+ years of research and the prestigious Rose of Paracelsus Award." } }
+            { "@type": "Question", "name": "How is OPTM different from Daradia Pain Clinic in Kolkata?", "acceptedAnswer": { "@type": "Answer", "text": "Daradia focuses on interventional pain management (injections, nerve blocks). OPTM uses AI biomarker diagnostics with phyto-molecular therapy — no injections, no drugs, no surgery. We treat the molecular root cause rather than blocking pain signals. Dr. Apurba Ganguly brings 35+ years of research and the prestigious Rose of Paracelsus Award." } }
           ]
         }}
       />

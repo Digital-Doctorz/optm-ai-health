@@ -171,6 +171,8 @@ export default function BioMusculoIndexPage() {
                 <img
                   src="/bio-musculo-dial.png"
                   alt={t('bioMusculo.bioMusculoDialAlt')}
+                  width="728"
+                  height="552"
                   className="w-full max-w-md mx-auto h-auto object-contain"
                   loading="lazy"
                 />

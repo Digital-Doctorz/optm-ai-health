@@ -5,6 +5,7 @@ import { ArrowRight, Phone, CheckCircle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import EvidenceBlock from '../components/EvidenceBlock';
 
 const conditions = [
   {
@@ -49,7 +50,7 @@ export default function KneePainHub() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Knee Pain Treatment Without Surgery | OPTM Healthcare"
-        description="Find the right non-surgical knee pain solution — from osteoarthritis to cartilage damage. OPTM's AI-guided protocols have helped 50,000+ patients avoid surgery."
+        description="Find the right non-surgical knee pain solution — from osteoarthritis to cartilage damage. OPTM's AI-guided protocols have helped 10,000+ patients avoid surgery."
         keywords="knee pain treatment, knee pain specialist, non-surgical knee treatment, knee osteoarthritis, knee bursitis, knee tendonitis, knee cartilage"
         schemaData={schema}
       />
@@ -87,7 +88,7 @@ export default function KneePainHub() {
       {/* Stats Bar */}
       <div className="bg-blue-50 border-b border-blue-100">
         <div className="max-w-6xl mx-auto px-4 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-          {[["89%", "Surgery Avoided"], ["50,000+", "Knee Patients"], ["35 Years", "Clinical Research"], ["3 Weeks", "Average Relief"]].map(([val, label]) => (
+          {[["89%", "Surgery Avoided"], ["10,000+", "Knee Patients"], ["35 Years", "Clinical Research"], ["3 Weeks", "Average Relief"]].map(([val, label]) => (
             <div key={label}>
               <div className="text-2xl font-bold text-blue-700">{val}</div>
               <div className="text-sm text-gray-600">{label}</div>
@@ -257,6 +258,8 @@ export default function KneePainHub() {
           </div>
         </div>
       </section>
+
+      <EvidenceBlock />
 
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-blue-600 to-blue-800 text-white text-center">
