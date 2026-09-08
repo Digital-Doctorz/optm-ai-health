@@ -24,7 +24,7 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
         ],
         "telephone": "+91-11-4059-5555",
         "email": "delhi@optmhealthcare.com",
-        "priceRange": "₹₹",
+        "currenciesAccepted": "INR",
         "medicalSpecialty": ["Pain Management Clinic", "Regenerative Medicine", "Physical Medicine & Rehabilitation", "Sports Medicine"],
         "address": {
           "@type": "PostalAddress",
@@ -73,9 +73,7 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
                 "name": "AI Biomarker Diagnostic Panel",
                 "procedureType": "Diagnostic",
                 "description": "Comprehensive 60+ biomarker analysis for chronic pain diagnosis"
-              },
-              "price": "990",
-              "priceCurrency": "INR"
+              }
             },
             {
               "@type": "Offer",
@@ -108,14 +106,13 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
           "reviewCount": "2000",
           "bestRating": "5"
         },
-        "parentOrganization": {
-          "@type": "MedicalOrganization",
-          "@id": "https://optmhealthcare.com/#organization"
+          "parentOrganization": {
+            "@type": "MedicalOrganization",
+            "@id": "https://optmhealthcare.com/#organization"
+          },
+          "paymentAccepted": ["Cash", "Credit Card", "Debit Card", "UPI", "Net Banking"]
         },
-        "paymentAccepted": ["Cash", "Credit Card", "Debit Card", "UPI", "Net Banking"],
-        "currenciesAccepted": "INR"
-      },
-      {
+        {
         "@context": "https://schema.org",
         "@type": "MedicalBusiness",
         "name": "OPTM Healthcare - Kolkata Pain Management Clinic",
@@ -125,7 +122,7 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
         "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
         "telephone": "+91-33-4008-5555",
         "email": "kolkata@optmhealthcare.com",
-        "priceRange": "₹₹",
+        "currenciesAccepted": "INR",
         "medicalSpecialty": ["Pain Management Clinic", "Regenerative Medicine", "Rheumatology"],
         "address": {
           "@type": "PostalAddress",
@@ -185,7 +182,7 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
         "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
         "telephone": "+91-99886-23407",
         "email": "panchkula@optmhealthcare.com",
-        "priceRange": "₹₹",
+        "currenciesAccepted": "INR",
         "medicalSpecialty": ["Pain Management Clinic", "Sports Medicine", "Orthopedic Rehabilitation"],
         "address": {
           "@type": "PostalAddress",

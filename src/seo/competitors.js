@@ -29,7 +29,7 @@ export const COMPETITORS = [
     surgeriesAvoided: 13000,
     successRate: '92-95%',
     doctors: 300,
-    consultationFee: '₹500-1,000',
+    consultationFee: 'affordable consultation',
     focus: 'Spine, back pain, neck pain — non-surgical rehabilitation',
     approach: 'Digital Spine Analysis (DSA), 4-step spine care approach, Doctor QI AI diagnosis',
     differentiators: [
@@ -147,7 +147,7 @@ export const COMPETITORS = [
     surgeriesAvoided: null,
     successRate: null,
     doctors: null,
-    consultationFee: '₹299 (valid 3 months)',
+    consultationFee: 'low-cost consultation',
     focus: 'Ayurvedic treatment for all diseases — chronic and acute',
     approach: 'Ayurvedic diagnosis (pulse diagnosis), Panchakarma detox, herbal medicines, dietary and lifestyle counselling',
     differentiators: [
@@ -167,7 +167,7 @@ export const COMPETITORS = [
     strengths: [
       'Massive clinic network: 120+ clinics across India',
       'Strong brand recognition in Ayurveda segment',
-      'Low consultation fee (₹299)',
+      'Low consultation fee',
       'Integrated Panchakarma centres',
       'Product line for recurring revenue',
     ],
@@ -230,7 +230,7 @@ export const COMPETITORS = [
       '1.5M+ patients helped globally',
       'Published research in peer-reviewed journals',
       'Trains international doctors in Ayurveda',
-      'Revenue: ₹49Cr (FY2025)',
+      'Strong revenue growth (FY2025)',
     ],
     weaknesses: [
       'Mumbai-only clinics in India — limited physical presence',

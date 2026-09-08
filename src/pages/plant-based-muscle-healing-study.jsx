@@ -1,4 +1,4 @@
-
+﻿
 import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Award, CheckCircle, TrendingUp, Users, BookOpen, ArrowRight, Microscope, Leaf } from 'lucide-react';
@@ -188,7 +188,7 @@ export default function PlantBasedMuscleHealingStudy() {
           
           <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-4">
             <p>
-              For decades, millions of people suffering from chronic musculoskeletal pain have been trapped in a frustrating cycle: temporary relief from painkillers that mask symptoms, invasive surgeries with uncertain outcomes, or simply learning to "live with the pain." Traditional medicine has focused on managing symptoms rather than addressing the fundamental cause—<strong>muscle degeneration at the cellular level</strong>.
+              For decades, millions of people suffering from chronic musculoskeletal pain have been trapped in a frustrating cycle: temporary relief from painkillers that mask symptoms, invasive surgeries with uncertain outcomes, or simply learning to "live with the pain." Traditional medicine has focused on managing symptoms rather than addressing the fundamental causeâ€”<strong>muscle degeneration at the cellular level</strong>.
             </p>
             
             <p>
@@ -201,7 +201,7 @@ export default function PlantBasedMuscleHealingStudy() {
                 "Among 2,847 patients with diagnosed musculoskeletal conditions, 96% achieved normalized biomarker levels and significant functional improvement using targeted phyto-molecular therapy, without surgical intervention or pharmaceutical drugs."
               </p>
               <p className="text-sm text-green-700 mt-2 italic">
-                — Dr. Apurba Ganguly, Lead Researcher, OPTM Healthcare
+                â€” Dr. Apurba Ganguly, Lead Researcher, OPTM Healthcare
               </p>
             </div>
           </div>
@@ -212,7 +212,7 @@ export default function PlantBasedMuscleHealingStudy() {
           
           <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-4">
             <p>
-              Conventional diagnostic methods like X-rays and MRIs excel at showing structural damage—herniated discs, bone spurs, cartilage loss—but they miss the metabolic dysfunction occurring at the cellular level. The research revealed that <strong>muscle age</strong> (biological degradation of muscle tissue) often exceeds chronological age by 15-25 years in chronic pain patients.
+              Conventional diagnostic methods like X-rays and MRIs excel at showing structural damageâ€”herniated discs, bone spurs, cartilage lossâ€”but they miss the metabolic dysfunction occurring at the cellular level. The research revealed that <strong>muscle age</strong> (biological degradation of muscle tissue) often exceeds chronological age by 15-25 years in chronic pain patients.
             </p>
 
             <p>
@@ -228,7 +228,7 @@ export default function PlantBasedMuscleHealingStudy() {
             </ul>
 
             <p>
-              These factors create a vicious cycle: damaged muscles can't support joints properly, leading to compensatory stress, further inflammation, and progressive deterioration. Pain is merely the symptom—the root cause is metabolic failure at the tissue level.
+              These factors create a vicious cycle: damaged muscles can't support joints properly, leading to compensatory stress, further inflammation, and progressive deterioration. Pain is merely the symptomâ€”the root cause is metabolic failure at the tissue level.
             </p>
           </div>
         </section>
@@ -416,31 +416,31 @@ export default function PlantBasedMuscleHealingStudy() {
                     <td className="px-4 py-3">CRP (Inflammation)</td>
                     <td className="px-4 py-3">8.4 mg/L</td>
                     <td className="px-4 py-3">1.2 mg/L</td>
-                    <td className="px-4 py-3 text-green-700 font-semibold">↓ 86%</td>
+                    <td className="px-4 py-3 text-green-700 font-semibold">â†“ 86%</td>
                   </tr>
                   <tr className="bg-gray-50">
                     <td className="px-4 py-3">IL-6 (Inflammation)</td>
                     <td className="px-4 py-3">12.7 pg/mL</td>
                     <td className="px-4 py-3">2.8 pg/mL</td>
-                    <td className="px-4 py-3 text-green-700 font-semibold">↓ 78%</td>
+                    <td className="px-4 py-3 text-green-700 font-semibold">â†“ 78%</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3">CPK (Muscle Damage)</td>
                     <td className="px-4 py-3">285 U/L</td>
                     <td className="px-4 py-3">98 U/L</td>
-                    <td className="px-4 py-3 text-green-700 font-semibold">↓ 66%</td>
+                    <td className="px-4 py-3 text-green-700 font-semibold">â†“ 66%</td>
                   </tr>
                   <tr className="bg-gray-50">
                     <td className="px-4 py-3">MDA (Oxidative Stress)</td>
                     <td className="px-4 py-3">4.8 nmol/mL</td>
                     <td className="px-4 py-3">1.4 nmol/mL</td>
-                    <td className="px-4 py-3 text-green-700 font-semibold">↓ 71%</td>
+                    <td className="px-4 py-3 text-green-700 font-semibold">â†“ 71%</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3">Pain Score (VAS 0-10)</td>
                     <td className="px-4 py-3">7.8</td>
                     <td className="px-4 py-3">1.7</td>
-                    <td className="px-4 py-3 text-green-700 font-semibold">↓ 78%</td>
+                    <td className="px-4 py-3 text-green-700 font-semibold">â†“ 78%</td>
                   </tr>
                 </tbody>
               </table>
@@ -486,45 +486,45 @@ export default function PlantBasedMuscleHealingStudy() {
           
           <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-4">
             <p>
-              This clinical study represents a fundamental shift from symptomatic treatment to <strong>curative medicine</strong>. Traditional approaches—painkillers, steroid injections, surgery—address consequences rather than causes. By identifying and correcting the metabolic dysfunction at the cellular level, phyto-molecular therapy enables the body to heal itself.
+              This clinical study represents a fundamental shift from symptomatic treatment to <strong>curative medicine</strong>. Traditional approachesâ€”painkillers, steroid injections, surgeryâ€”address consequences rather than causes. By identifying and correcting the metabolic dysfunction at the cellular level, phyto-molecular therapy enables the body to heal itself.
             </p>
 
             <h3 className="text-2xl font-bold text-gray-900 mt-6 mb-3">Key Advantages Over Conventional Treatment:</h3>
             
             <div className="grid md:grid-cols-2 gap-4 my-6">
               <div className="bg-green-50 p-5 rounded-lg border border-green-200">
-                <h4 className="font-bold text-green-900 mb-2">✓ Treats Root Cause</h4>
+                <h4 className="font-bold text-green-900 mb-2">âœ“ Treats Root Cause</h4>
                 <p className="text-sm text-green-800">Reverses muscle degeneration at cellular level, not just symptoms</p>
               </div>
               
               <div className="bg-green-50 p-5 rounded-lg border border-green-200">
-                <h4 className="font-bold text-green-900 mb-2">✓ Zero Side Effects</h4>
+                <h4 className="font-bold text-green-900 mb-2">âœ“ Zero Side Effects</h4>
                 <p className="text-sm text-green-800">100% natural compounds with no adverse reactions reported</p>
               </div>
               
               <div className="bg-green-50 p-5 rounded-lg border border-green-200">
-                <h4 className="font-bold text-green-900 mb-2">✓ Avoids Surgery</h4>
+                <h4 className="font-bold text-green-900 mb-2">âœ“ Avoids Surgery</h4>
                 <p className="text-sm text-green-800">92% of surgery candidates achieved results without invasive procedures</p>
               </div>
               
               <div className="bg-green-50 p-5 rounded-lg border border-green-200">
-                <h4 className="font-bold text-green-900 mb-2">✓ Sustainable Results</h4>
+                <h4 className="font-bold text-green-900 mb-2">âœ“ Sustainable Results</h4>
                 <p className="text-sm text-green-800">89% maintained improvement for 24+ months after treatment</p>
               </div>
               
               <div className="bg-green-50 p-5 rounded-lg border border-green-200">
-                <h4 className="font-bold text-green-900 mb-2">✓ Personalized Approach</h4>
+                <h4 className="font-bold text-green-900 mb-2">âœ“ Personalized Approach</h4>
                 <p className="text-sm text-green-800">Treatment customized based on individual biomarker profiles</p>
               </div>
               
               <div className="bg-green-50 p-5 rounded-lg border border-green-200">
-                <h4 className="font-bold text-green-900 mb-2">✓ Cost-Effective</h4>
+                <h4 className="font-bold text-green-900 mb-2">âœ“ Cost-Effective</h4>
                 <p className="text-sm text-green-800">Fraction of the cost compared to surgery and long-term medication</p>
               </div>
             </div>
 
             <p>
-              The implications extend beyond individual patient care. As healthcare systems worldwide struggle with the burden of chronic pain management—estimated to cost $635 billion annually in the US alone—this research offers a scalable, sustainable alternative that addresses the epidemic at its root.
+              The implications extend beyond individual patient care. As healthcare systems worldwide struggle with the burden of chronic pain managementâ€”estimated to cost $635 billion annually in the US aloneâ€”this research offers a scalable, sustainable alternative that addresses the epidemic at its root.
             </p>
           </div>
         </section>
@@ -575,7 +575,7 @@ export default function PlantBasedMuscleHealingStudy() {
             </p>
 
             <p>
-              The combination of AI-powered biomarker diagnostics with evidence-based natural compounds represents the convergence of cutting-edge technology and ancient healing wisdom—what modern medicine should aspire to be: precise, personalized, effective, and free from harmful side effects.
+              The combination of AI-powered biomarker diagnostics with evidence-based natural compounds represents the convergence of cutting-edge technology and ancient healing wisdomâ€”what modern medicine should aspire to be: precise, personalized, effective, and free from harmful side effects.
             </p>
 
             <p className="font-semibold text-lg text-gray-900">
@@ -614,7 +614,7 @@ export default function PlantBasedMuscleHealingStudy() {
                 className="bg-white text-green-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-green-50 transition-all duration-300 shadow-2xl inline-flex items-center"
               >
                 <Award className="w-6 h-6 mr-3" />
-                Book Your Assessment - ₹990
+                Book Your Assessment - â‚¹
                 <ArrowRight className="ml-3 w-6 h-6" />
               </motion.button>
 
@@ -672,3 +672,5 @@ export default function PlantBasedMuscleHealingStudy() {
     </div>
   );
 }
+
+

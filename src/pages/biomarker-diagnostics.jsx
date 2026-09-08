@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+﻿import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { TestTube2, BrainCircuit, FileText, CheckCircle, ArrowRight } from "lucide-react";
 import AppointmentModal from '../components/AppointmentModal';
@@ -53,7 +53,7 @@ export default function BiomarkerDiagnosticsPage() {
               onClick={() => window.location.href = 'tel:+919555955595'}
               className="bg-white text-indigo-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-indigo-50 transition-all duration-300 transform hover:scale-105 shadow-xl"
             >
-              Book Your Biomarker Test - ₹990
+              Book Your Biomarker Test - â‚¹
             </button>
           </motion.div>
         </div>
@@ -71,7 +71,7 @@ export default function BiomarkerDiagnosticsPage() {
                 Biomarkers are measurable indicators in your blood that provide a clear picture of your body's biological processes. For chronic pain, they tell us exactly what's going wrong at a cellular level.
               </p>
               <p className="text-lg text-gray-600">
-                While an MRI shows structural problems, biomarkers reveal the functional problems — inflammation, degeneration, and metabolic imbalances that are often the true drivers of persistent pain.
+                While an MRI shows structural problems, biomarkers reveal the functional problems â€” inflammation, degeneration, and metabolic imbalances that are often the true drivers of persistent pain.
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -164,7 +164,7 @@ export default function BiomarkerDiagnosticsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">Understanding Your Biomarker Results</h2>
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">Your results are presented in a clear, actionable format — not a confusing lab report.</p>
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto">Your results are presented in a clear, actionable format â€” not a confusing lab report.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center p-6">
@@ -179,7 +179,7 @@ export default function BiomarkerDiagnosticsPage() {
                 <span className="text-2xl font-bold text-indigo-700">2</span>
               </div>
               <h3 className="font-bold text-gray-900 mb-2">Muscle Age Score</h3>
-              <p className="text-gray-600 text-sm">Your biological muscle age is calculated and compared to your chronological age — a powerful predictor of mobility and fall risk.</p>
+              <p className="text-gray-600 text-sm">Your biological muscle age is calculated and compared to your chronological age â€” a powerful predictor of mobility and fall risk.</p>
             </div>
             <div className="text-center p-6">
               <div className="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -193,7 +193,7 @@ export default function BiomarkerDiagnosticsPage() {
                 <span className="text-2xl font-bold text-indigo-700">4</span>
               </div>
               <h3 className="font-bold text-gray-900 mb-2">Treatment Roadmap</h3>
-              <p className="text-gray-600 text-sm">Each biomarker finding is linked to a specific treatment recommendation — phyto-molecular therapy, nutritional support, or movement protocol.</p>
+              <p className="text-gray-600 text-sm">Each biomarker finding is linked to a specific treatment recommendation â€” phyto-molecular therapy, nutritional support, or movement protocol.</p>
             </div>
           </div>
         </div>
@@ -205,7 +205,7 @@ export default function BiomarkerDiagnosticsPage() {
           <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-10">Frequently Asked Questions About Biomarker Testing</h2>
           <div className="space-y-4">
             {[
-              { q: "Is biomarker testing the same as genetic testing?", a: "No. Biomarker testing measures current biological activity in your body — inflammation levels, muscle health, metabolic function. Genetic testing looks at your DNA predisposition. Biomarkers tell us what is happening right now; genetics tell us what might happen in the future." },
+              { q: "Is biomarker testing the same as genetic testing?", a: "No. Biomarker testing measures current biological activity in your body â€” inflammation levels, muscle health, metabolic function. Genetic testing looks at your DNA predisposition. Biomarkers tell us what is happening right now; genetics tell us what might happen in the future." },
               { q: "Do I need a doctor's referral for biomarker testing?", a: "No referral is needed. You can book directly with OPTM Healthcare. Our AI-powered analysis and specialist consultation provide everything you need to understand your results and begin treatment." },
               { q: "How often should I repeat biomarker testing?", a: "We recommend a follow-up test every 3-6 months during active treatment to track progress, and annually for maintenance monitoring. This allows us to adjust your protocol based on objective data rather than subjective feedback alone." },
               { q: "Can biomarker testing detect early-stage osteoarthritis?", a: "Yes. Biomarkers like COMP (cartilage oligomeric matrix protein), MMPs, and inflammatory cytokines can indicate early cartilage breakdown years before X-ray shows joint space narrowing. This enables preventive intervention before significant damage occurs." },
@@ -244,3 +244,4 @@ export default function BiomarkerDiagnosticsPage() {
     </div>
   );
 }
+

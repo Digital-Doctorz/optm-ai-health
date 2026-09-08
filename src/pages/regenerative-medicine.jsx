@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, Leaf, Dna, Activity, Brain, ArrowRight, ChevronDown } from 'lucide-react';
@@ -10,36 +10,36 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 const schema = {
   "@context": "https://schema.org",
   "@type": ["MedicalWebPage", "FAQPage"],
-  "name": "Regenerative Medicine – OPTM Healthcare",
+  "name": "Regenerative Medicine â€“ OPTM Healthcare",
   "description": "Advanced regenerative medicine using AI-guided phyto-molecular therapy for natural tissue repair and regeneration. Dr. Apurba Ganguly's 35+ years of research.",
   "about": { "@type": "MedicalCondition", "name": "Tissue Degeneration" },
   "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
   "mainEntity": [
     { "@type": "Question", "name": "How is OPTM's regenerative medicine different from stem cell therapy?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM's phyto-molecular therapy doesn't require injections, stem cells, or any invasive procedures. Our pharmaceutical-grade plant compounds stimulate your body's own natural repair mechanisms at the cellular level, promoting tissue regeneration without the risks or costs of stem cell therapy." } },
     { "@type": "Question", "name": "What conditions can regenerative medicine treat?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM's regenerative approach treats knee osteoarthritis, cartilage degeneration, disc degeneration, tendon injuries, ligament tears, frozen shoulder, and more. Our AI biomarker diagnostics identify exactly which tissues need repair and how to target treatment." } },
-    { "@type": "Question", "name": "How long does regenerative treatment take?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience initial improvement within 3-4 weeks. True tissue regeneration is a gradual process — optimal results typically develop over 3-6 months of treatment. OPTM provides a personalized timeline based on your condition severity and biomarker profile." } }
+    { "@type": "Question", "name": "How long does regenerative treatment take?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience initial improvement within 3-4 weeks. True tissue regeneration is a gradual process â€” optimal results typically develop over 3-6 months of treatment. OPTM provides a personalized timeline based on your condition severity and biomarker profile." } }
   ]
 };
 
 const pillars = [
-  { icon: Dna, title: "AI Biomarker Diagnostics", desc: "60+ biomarkers measure your biological age, inflammatory status, and tissue repair capacity — the foundation of all regenerative therapy." },
+  { icon: Dna, title: "AI Biomarker Diagnostics", desc: "60+ biomarkers measure your biological age, inflammatory status, and tissue repair capacity â€” the foundation of all regenerative therapy." },
   { icon: Leaf, title: "Phyto-Molecular Therapy", desc: "Clinically studied plant compounds (boswellia, curcumin, proteolytic enzymes, collagen precursors) that activate the body's own repair mechanisms." },
   { icon: Activity, title: "Bio-Musculo Index", desc: "Dr. Ganguly's proprietary metric measuring muscle-to-biological-age ratio. Reversing your BMI is the cornerstone of lasting joint regeneration." },
-  { icon: Brain, title: "Nutritional Regeneration", desc: "Condition-specific micronutrient protocols that change the biochemical environment — enabling cartilage, tendon, and muscle regeneration." },
+  { icon: Brain, title: "Nutritional Regeneration", desc: "Condition-specific micronutrient protocols that change the biochemical environment â€” enabling cartilage, tendon, and muscle regeneration." },
 ];
 
 const faqs2 = [
-  { q: "Is phyto-molecular therapy the same as herbal medicine?", a: "No. Our compounds are pharmaceutical-grade, clinically dosed plant extracts — standardised to active compound levels and supported by published peer-reviewed research, not traditional herbal medicine." },
-  { q: "How is this different from PRP (platelet-rich plasma)?", a: "PRP is an injection-based procedure relying on growth factors in your own blood. Our approach is fully oral and systemic — treating the whole biochemical environment, not just the injection site. No needles required." },
+  { q: "Is phyto-molecular therapy the same as herbal medicine?", a: "No. Our compounds are pharmaceutical-grade, clinically dosed plant extracts â€” standardised to active compound levels and supported by published peer-reviewed research, not traditional herbal medicine." },
+  { q: "How is this different from PRP (platelet-rich plasma)?", a: "PRP is an injection-based procedure relying on growth factors in your own blood. Our approach is fully oral and systemic â€” treating the whole biochemical environment, not just the injection site. No needles required." },
   { q: "Is there published research behind OPTM's approach?", a: "Yes. Dr. Apurba Ganguly's research has been published in PubMed-indexed journals including the Caspian Journal of Internal Medicine. Studies document significant improvements in OA biomarkers, pain scores, and functional outcomes." },
   { q: "How quickly does regenerative medicine work?", a: "Most patients experience initial improvement within 3-4 weeks. True tissue regeneration takes 3-6 months. Unlike surgery which has a fixed recovery timeline, regenerative healing continues to improve for 12+ months." },
   { q: "Who is a good candidate for regenerative medicine?", a: "Good candidates include patients with Grade 1-3 osteoarthritis, tendon degeneration, disc degeneration, and those wanting to avoid surgery. We evaluate each patient's regenerative potential through our AI biomarker panel." },
-  { q: "Are there any side effects of phyto-molecular therapy?", a: "Side effects are extremely rare and mild when they occur — typically minor digestive sensitivity that resolves quickly. Unlike NSAIDs, steroids, or surgery, there are no significant risks." },
+  { q: "Are there any side effects of phyto-molecular therapy?", a: "Side effects are extremely rare and mild when they occur â€” typically minor digestive sensitivity that resolves quickly. Unlike NSAIDs, steroids, or surgery, there are no significant risks." },
 ];
 
 const faqs = [
-  { q: "Is phyto-molecular therapy the same as herbal medicine?", a: "No. Our compounds are pharmaceutical-grade, clinically dosed plant extracts — standardised to active compound levels and supported by published peer-reviewed research, not traditional herbal medicine." },
-  { q: "How is this different from PRP (platelet-rich plasma)?", a: "PRP is an injection-based procedure relying on growth factors in your own blood. Our approach is fully oral and systemic — treating the whole biochemical environment, not just the injection site. No needles required." },
+  { q: "Is phyto-molecular therapy the same as herbal medicine?", a: "No. Our compounds are pharmaceutical-grade, clinically dosed plant extracts â€” standardised to active compound levels and supported by published peer-reviewed research, not traditional herbal medicine." },
+  { q: "How is this different from PRP (platelet-rich plasma)?", a: "PRP is an injection-based procedure relying on growth factors in your own blood. Our approach is fully oral and systemic â€” treating the whole biochemical environment, not just the injection site. No needles required." },
   { q: "Is there published research behind OPTM's approach?", a: "Yes. Dr. Apurba Ganguly's research has been published in PubMed-indexed journals including the Caspian Journal of Internal Medicine. Studies document significant improvements in OA biomarkers, pain scores, and functional outcomes." },
 ];
 
@@ -51,8 +51,8 @@ export default function RegenerativeMedicinePage() {
   return (
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
-        title="Regenerative Medicine India – Phyto-Molecular Therapy | OPTM Healthcare"
-        description="India's advanced regenerative medicine with AI diagnostics + phyto-molecular therapy. Natural tissue repair without injections or stem cells. Treats arthritis, disc issues, cartilage damage. Book ₹990 assessment."
+        title="Regenerative Medicine India â€“ Phyto-Molecular Therapy | OPTM Healthcare"
+        description="India's advanced regenerative medicine with AI diagnostics + phyto-molecular therapy. Natural tissue repair without injections or stem cells. Treats arthritis, disc issues, cartilage damage. Book â‚¹ assessment."
         keywords="regenerative medicine India, phyto-molecular therapy, natural tissue regeneration, joint regeneration treatment, cartilage repair naturally, non-surgical regenerative medicine"
         schemaData={schema}
       />
@@ -66,14 +66,14 @@ export default function RegenerativeMedicinePage() {
               35 Years of Clinical Regenerative Research
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
-              Regenerative Medicine – Joint & Tissue Repair Naturally
+              Regenerative Medicine â€“ Joint & Tissue Repair Naturally
             </h1>
             <p className="text-xl text-teal-100 max-w-3xl mx-auto mb-8">
-              OPTM's regenerative therapy approach targets joint pain, sports injuries & tissue degeneration without injections or surgery. We change the biological environment — so your body does the healing it was always capable of.
+              OPTM's regenerative therapy approach targets joint pain, sports injuries & tissue degeneration without injections or surgery. We change the biological environment â€” so your body does the healing it was always capable of.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg">
-                Book ₹990 Assessment
+                Book â‚¹ Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -140,10 +140,10 @@ export default function RegenerativeMedicinePage() {
           <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">Your body's natural repair mechanisms, activated and accelerated by precise molecular targeting</p>
           <div className="max-w-4xl mx-auto space-y-5">
             {[
-              { phase: "Week 1–2", title: "Deep Biomarker Mapping", detail: "Comprehensive blood analysis measuring 60+ biomarkers including inflammatory cytokines, growth factors, oxidative stress markers, and tissue repair capacity. Your unique regenerative potential is quantified." },
-              { phase: "Week 2–6", title: "Cellular Activation Phase", detail: "Pharmaceutical-grade phyto-molecular compounds target specific regeneration pathways. Anti-inflammatory compounds reduce catabolic environment while growth-promoting compounds activate tissue repair. Most patients feel initial improvements." },
-              { phase: "Week 6–12", title: "Active Tissue Regeneration", detail: "During this critical phase, collagen synthesis increases, cartilage matrix rebuilding occurs, and tendon/ligament structure strengthens. Movement RX begins to guide proper tissue alignment during regeneration." },
-              { phase: "Week 12–24", title: "Functional Remodeling", detail: "Newly regenerated tissue undergoes functional remodeling. Strengthening exercises integrate the repaired tissue into normal movement patterns. Follow-up biomarker panel confirms regenerative progress." },
+              { phase: "Week 1â€“2", title: "Deep Biomarker Mapping", detail: "Comprehensive blood analysis measuring 60+ biomarkers including inflammatory cytokines, growth factors, oxidative stress markers, and tissue repair capacity. Your unique regenerative potential is quantified." },
+              { phase: "Week 2â€“6", title: "Cellular Activation Phase", detail: "Pharmaceutical-grade phyto-molecular compounds target specific regeneration pathways. Anti-inflammatory compounds reduce catabolic environment while growth-promoting compounds activate tissue repair. Most patients feel initial improvements." },
+              { phase: "Week 6â€“12", title: "Active Tissue Regeneration", detail: "During this critical phase, collagen synthesis increases, cartilage matrix rebuilding occurs, and tendon/ligament structure strengthens. Movement RX begins to guide proper tissue alignment during regeneration." },
+              { phase: "Week 12â€“24", title: "Functional Remodeling", detail: "Newly regenerated tissue undergoes functional remodeling. Strengthening exercises integrate the repaired tissue into normal movement patterns. Follow-up biomarker panel confirms regenerative progress." },
             ].map(({ phase, title, detail }) => (
               <div key={phase} className="bg-white rounded-xl p-6 shadow-md border-l-4 border-teal-500">
                 <div className="flex items-start gap-4">
@@ -164,25 +164,25 @@ export default function RegenerativeMedicinePage() {
         <div className="max-w-6xl mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-center text-gray-900 mb-6">Cost of Regenerative Medicine at OPTM</h2>
-            <p className="text-center text-gray-600 mb-8">Invest in regeneration — not temporary relief</p>
+            <p className="text-center text-gray-600 mb-8">Invest in regeneration â€” not temporary relief</p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-teal-50 rounded-xl p-6 border border-teal-200">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹990</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment â€” â‚¹</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Head to Toe Checkup</li>
-                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Head to Toe Diagnosis</li>
-                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Consultation</li>
-                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Registration Fees</li>
+                  <li className="flex items-start"><span className="text-teal-600 mr-2">âœ“</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-teal-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-teal-600 mr-2">âœ“</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-teal-600 mr-2">âœ“</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-green-50 rounded-xl p-6 border border-green-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Regenerative Program</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Custom-priced by condition and extent</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> All pharmaceutical-grade compounds included</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Movement RX sessions included</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Biomarker monitoring throughout</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> EMI options available</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Custom-priced by condition and extent</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> All pharmaceutical-grade compounds included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Movement RX sessions included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Biomarker monitoring throughout</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> EMI options available</li>
                 </ul>
               </div>
             </div>
@@ -197,14 +197,14 @@ export default function RegenerativeMedicinePage() {
           <div className="space-y-4">
             {[
               { title: "Management of muscular dystrophy during osteoarthritis disorder", journal: "Caspian J Intern Med, 2019", pmid: "31363397" },
-              { title: "Role of Jumpstart Nutrition® in Ca:P ratio and PTH in OA patients", journal: "Med Sci (Basel), 2019", pmid: "31766751" },
-              { title: "Outcome measures in OA patients with Jumpstart Nutrition® supplementation", journal: "Caspian J Intern Med, 2024", pmid: "38440199" },
+              { title: "Role of Jumpstart NutritionÂ® in Ca:P ratio and PTH in OA patients", journal: "Med Sci (Basel), 2019", pmid: "31766751" },
+              { title: "Outcome measures in OA patients with Jumpstart NutritionÂ® supplementation", journal: "Caspian J Intern Med, 2024", pmid: "38440199" },
             ].map(({ title, journal, pmid }) => (
               <div key={pmid} className="bg-white rounded-xl p-5 border border-gray-200 shadow-sm">
                 <p className="font-semibold text-gray-900 text-sm mb-1">{title}</p>
                 <p className="text-gray-500 text-xs">{journal}</p>
                 <a href={`https://pubmed.ncbi.nlm.nih.gov/${pmid}/`} target="_blank" rel="noopener noreferrer" className="text-teal-600 text-xs font-medium mt-1 inline-block hover:underline">
-                  PubMed ID: {pmid} →
+                  PubMed ID: {pmid} â†’
                 </a>
               </div>
             ))}
@@ -260,8 +260,8 @@ export default function RegenerativeMedicinePage() {
             "Failed regenerative protocol after 6 months"
           ]}
           contraindications={[
-            "Active pregnancy — requires medical clearance",
-            "Blood thinning medications — full disclosure required",
+            "Active pregnancy â€” requires medical clearance",
+            "Blood thinning medications â€” full disclosure required",
             "Active cancer or chemotherapy",
             "Active infection or recent surgery (within 6 weeks)"
           ]}
@@ -272,7 +272,7 @@ export default function RegenerativeMedicinePage() {
       <section className="py-20 bg-gradient-to-r from-teal-600 to-cyan-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Start Your Regenerative Journey</h2>
-          <p className="text-teal-100 mb-8 text-lg">₹990 assessment — full biomarker mapping + personalised regenerative plan.</p>
+          <p className="text-teal-100 mb-8 text-lg">â‚¹ assessment â€” full biomarker mapping + personalised regenerative plan.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-teal-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-xl">
             Book My Assessment
           </button>
@@ -312,3 +312,4 @@ export default function RegenerativeMedicinePage() {
     </div>
   );
 }
+

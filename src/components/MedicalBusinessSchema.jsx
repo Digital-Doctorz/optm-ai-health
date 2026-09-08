@@ -23,7 +23,7 @@ const PHYSICIAN = {
 };
 
 const COMMON_SERVICES = [
-  { name: "AI Biomarker Diagnostic Panel", type: "MedicalProcedure", procedureType: "Diagnostic", desc: "60+ biomarker blood analysis identifying muscle age, inflammation, and metabolic root causes of chronic pain.", price: "990", currency: "INR" },
+  { name: "AI Biomarker Diagnostic Panel", type: "MedicalProcedure", procedureType: "Diagnostic", desc: "60+ biomarker blood analysis identifying muscle age, inflammation, and metabolic root causes of chronic pain." },
   { name: "Phyto-Molecular Therapy", type: "MedicalTherapy", desc: "Pharmaceutical-grade plant compounds targeting cartilage regeneration, inflammation, and nerve healing." },
   { name: "Movement RX Rehabilitation", type: "MedicalTherapy", desc: "Personalised biomechanics-based exercise protocol to restore joint stability and prevent recurrence." },
   { name: "Bio-Musculo Index Optimisation", type: "MedicalTest", desc: "Proprietary muscle-age vs. chronological-age assessment guiding regenerative treatment planning." },
@@ -35,7 +35,6 @@ function buildServices(locationName) {
     "name": `${locationName} Pain Management Services`,
     "itemListElement": COMMON_SERVICES.map(s => ({
       "@type": "Offer",
-      ...(s.price ? { "price": s.price, "priceCurrency": s.currency } : {}),
       "itemOffered": {
         "@type": s.type,
         "name": s.name,
@@ -57,7 +56,6 @@ const LOCATIONS = {
     "url": `${BASE_URL}/pain-management-delhi`,
     "telephone": "+91-11-4059-5555",
     "email": "delhi@optmhealthcare.com",
-    "priceRange": "₹₹",
     "image": LOGO_URL,
     "logo": LOGO_URL,
     "address": {
@@ -104,7 +102,6 @@ const LOCATIONS = {
     "url": `${BASE_URL}/pain-management-kolkata`,
     "telephone": "+91-33-4008-5555",
     "email": "kolkata@optmhealthcare.com",
-    "priceRange": "₹₹",
     "image": LOGO_URL,
     "logo": LOGO_URL,
     "address": {
@@ -149,7 +146,6 @@ const LOCATIONS = {
     "url": `${BASE_URL}/pain-management-panchkula`,
     "telephone": "+91-99886-23407",
     "email": "panchkula@optmhealthcare.com",
-    "priceRange": "₹₹",
     "image": LOGO_URL,
     "logo": LOGO_URL,
     "address": {

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, ArrowRight, Phone, AlertTriangle, Target, Award, Activity, TrendingUp, Heart, Brain, Clock, Star, ChevronDown, ChevronUp } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
@@ -168,7 +168,7 @@ export default function KneeJointDegenerationPanchkula() {
     },
     {
       question: "Is this treatment covered by insurance?",
-      answer: "While our treatment is not typically covered by insurance (as it's natural therapy), it costs significantly less than knee replacement surgery (₹3-5 lakhs) and has no surgical risks or extended recovery period. We offer flexible payment options."
+      answer: "While our treatment is not typically covered by insurance (as it's natural therapy), it costs significantly less than knee replacement surgery (â‚¹3-5 lakhs) and has no surgical risks or extended recovery period. We offer flexible payment options."
     },
     {
       question: "What's the success rate for different stages of knee OA?",
@@ -191,7 +191,7 @@ export default function KneeJointDegenerationPanchkula() {
       location: "Chandigarh",
       grade: "Grade 3 OA",
       text: "I was scheduled for bilateral knee replacement. Both my knees had severe arthritis and pain. After OPTM's treatment, I cancelled my surgery. Now I walk 5km daily pain-free! The AI testing found muscle weakness that no doctor had mentioned before.",
-      result: "Avoided ₹8 lakh surgery",
+      result: "Avoided â‚¹8 lakh surgery",
       duration: "12 weeks",
       rating: 5
     },
@@ -250,8 +250,8 @@ export default function KneeJointDegenerationPanchkula() {
     },
     {
       aspect: "Cost",
-      optm: "₹50,000-80,000 total",
-      traditional: "Surgery: ₹3-5 lakhs + complications"
+      optm: "â‚¹50,000-80,000 total",
+      traditional: "Surgery: â‚¹3-5 lakhs + complications"
     }
   ];
 
@@ -275,7 +275,7 @@ export default function KneeJointDegenerationPanchkula() {
             >
               <div className="inline-flex items-center px-6 py-3 bg-white/10 backdrop-blur-md rounded-full border border-white/20 mb-6">
                 <Activity className="w-5 h-5 mr-2 text-green-400" />
-                <span className="font-bold text-sm">🏆 96% Success Rate - Avoid Knee Replacement Surgery</span>
+                <span className="font-bold text-sm">ðŸ† 96% Success Rate - Avoid Knee Replacement Surgery</span>
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
@@ -309,7 +309,7 @@ export default function KneeJointDegenerationPanchkula() {
                   onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition-all duration-300 shadow-2xl flex items-center justify-center group"
                 >
-                  Book ₹990 Knee Assessment
+                  Book â‚¹ Knee Assessment
                   <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </button>
                 <a
@@ -617,7 +617,7 @@ export default function KneeJointDegenerationPanchkula() {
 
                   <div className="space-y-2 mb-4">
                     <div className="bg-green-50 rounded-lg p-3">
-                      <p className="text-sm font-bold text-green-800">✓ {testimonial.result}</p>
+                      <p className="text-sm font-bold text-green-800">âœ“ {testimonial.result}</p>
                     </div>
                     <div className="bg-blue-50 rounded-lg p-3">
                       <p className="text-sm font-bold text-blue-800">
@@ -710,7 +710,7 @@ export default function KneeJointDegenerationPanchkula() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition-all duration-300 shadow-2xl"
               >
-                Book ₹990 AI Assessment
+                Book â‚¹ AI Assessment
               </button>
               <a
                 href="tel:+919555955595"
@@ -741,7 +741,7 @@ export default function KneeJointDegenerationPanchkula() {
             </div>
 
             <p className="mt-8 text-sm text-gray-300">
-              📍 Located at 1003 Sector 11, Panchkula | Serving Chandigarh & Zirakpur & Beyond
+              ðŸ“ Located at 1003 Sector 11, Panchkula | Serving Chandigarh & Zirakpur & Beyond
             </p>
           </div>
         </div>
@@ -755,3 +755,4 @@ export default function KneeJointDegenerationPanchkula() {
     </div>
   );
 }
+

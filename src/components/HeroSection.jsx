@@ -40,7 +40,7 @@ export default function HeroSection() {
       eyebrow: "AI Biomarker Testing — 60+ Markers Standard MRIs Miss",
       headline: "Get a Non-Surgical Second Opinion First",
       highlight: "We Know Exactly Why.",
-      subheadline: "MRIs show structure. They don't show muscle age, cytokine levels, or inflammatory markers — the real drivers of chronic pain. Our AI reads 60+ biomarkers to find what's actually wrong, in one visit, for ₹990.",
+      subheadline: "MRIs show structure. They don't show muscle age, cytokine levels, or inflammatory markers — the real drivers of chronic pain. Our AI reads 60+ biomarkers to find what's actually wrong, in a single visit.",
       cta1: t('bookingButton.text'),
       cta2: t('hero.slide2.cta2')
     },
@@ -77,7 +77,7 @@ export default function HeroSection() {
         <div style={{padding:'2rem',color:'#fff',maxWidth:'900px',margin:'0 auto'}}>
           <h2>Non-Surgical Pain Management & Knee, Spine Relief in India</h2>
           <p>OPTM Healthcare: India's leading non-surgical pain management clinics. Rose of Paracelsus — Europe's highest medical honour. 100,000+ patients healed. 35 years of research. Zero surgery. AI biomarker testing — 60+ markers standard MRIs miss. 89% of patients told surgery was their only option avoided it completely.</p>
-          <p>₹990 initial assessment. Clinics in Delhi, Kolkata, and Panchkula.</p>
+          <p>Comprehensive AI biomarker assessment. Clinics in Delhi, Kolkata, and Panchkula.</p>
           <p>Call: <a href="tel:+919555955595" style={{color:'#6ee7b7'}}>+91-9555-9555-95</a></p>
         </div>
       </noscript>

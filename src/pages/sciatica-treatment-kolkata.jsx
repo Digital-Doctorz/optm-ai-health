@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, ArrowRight, Phone, AlertTriangle, Target, Activity, Heart, Brain, Clock, ChevronDown, ChevronUp } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
@@ -56,14 +56,14 @@ export default function SciaticaTreatmentKolkata() {
   ];
 
   const symptoms = [
-    { symptom: "Sharp, shooting pain from lower back down the leg", severity: "Very Common", icon: "⚡", location: "Buttock to foot" },
-    { symptom: "Burning or tingling sensation (pins and needles)", severity: "Very Common", icon: "🔥", location: "Leg and foot" },
-    { symptom: "Numbness in leg or foot", severity: "Common", icon: "🦵", location: "Specific dermatomes" },
-    { symptom: "Muscle weakness in affected leg", severity: "Concerning", icon: "💪", location: "Calf, foot, toes" },
-    { symptom: "Pain worse with sitting, standing, or walking", severity: "Very Common", icon: "💺", location: "Entire pathway" },
-    { symptom: "Difficulty lifting foot (foot drop)", severity: "Advanced", icon: "⚠️", location: "Ankle/foot" },
-    { symptom: "Loss of reflexes in leg", severity: "Advanced", icon: "🔴", location: "Knee or ankle" },
-    { symptom: "Bowel or bladder dysfunction", severity: "EMERGENCY", icon: "🚨", location: "Cauda equina syndrome" }
+    { symptom: "Sharp, shooting pain from lower back down the leg", severity: "Very Common", icon: "âš¡", location: "Buttock to foot" },
+    { symptom: "Burning or tingling sensation (pins and needles)", severity: "Very Common", icon: "ðŸ”¥", location: "Leg and foot" },
+    { symptom: "Numbness in leg or foot", severity: "Common", icon: "ðŸ¦µ", location: "Specific dermatomes" },
+    { symptom: "Muscle weakness in affected leg", severity: "Concerning", icon: "ðŸ’ª", location: "Calf, foot, toes" },
+    { symptom: "Pain worse with sitting, standing, or walking", severity: "Very Common", icon: "ðŸ’º", location: "Entire pathway" },
+    { symptom: "Difficulty lifting foot (foot drop)", severity: "Advanced", icon: "âš ï¸", location: "Ankle/foot" },
+    { symptom: "Loss of reflexes in leg", severity: "Advanced", icon: "ðŸ”´", location: "Knee or ankle" },
+    { symptom: "Bowel or bladder dysfunction", severity: "EMERGENCY", icon: "ðŸš¨", location: "Cauda equina syndrome" }
   ];
 
   const rootCauses = [
@@ -156,7 +156,7 @@ export default function SciaticaTreatmentKolkata() {
       sideEffects: "None",
       recurrence: "8%",
       surgery: "No",
-      cost: "₹₹",
+      cost: "â‚¹â‚¹",
       color: "from-green-600 to-emerald-600"
     },
     {
@@ -166,7 +166,7 @@ export default function SciaticaTreatmentKolkata() {
       sideEffects: "Infection risk, nerve damage, bone loss",
       recurrence: "40%",
       surgery: "Invasive procedure",
-      cost: "₹₹₹",
+      cost: "â‚¹â‚¹â‚¹",
       color: "from-yellow-600 to-orange-600"
     },
     {
@@ -176,7 +176,7 @@ export default function SciaticaTreatmentKolkata() {
       sideEffects: "Addiction, organ damage, drowsiness",
       recurrence: "70%",
       surgery: "No",
-      cost: "₹",
+      cost: "â‚¹",
       color: "from-red-600 to-rose-600"
     },
     {
@@ -186,7 +186,7 @@ export default function SciaticaTreatmentKolkata() {
       sideEffects: "Surgical risks, scar tissue, instability",
       recurrence: "15-20%",
       surgery: "Yes - irreversible",
-      cost: "₹₹₹₹₹",
+      cost: "â‚¹â‚¹â‚¹â‚¹â‚¹",
       color: "from-purple-600 to-pink-600"
     }
   ];
@@ -198,7 +198,7 @@ export default function SciaticaTreatmentKolkata() {
     },
     {
       question: "Can sciatica be cured without surgery?",
-      answer: "Yes! 95% of sciatica cases resolve with proper conservative treatment. Surgery should only be considered for cauda equina syndrome (emergency) or after 12+ weeks of failed conservative care. Our natural protocol addresses the root cause—disc inflammation and nerve compression—without surgical risks."
+      answer: "Yes! 95% of sciatica cases resolve with proper conservative treatment. Surgery should only be considered for cauda equina syndrome (emergency) or after 12+ weeks of failed conservative care. Our natural protocol addresses the root causeâ€”disc inflammation and nerve compressionâ€”without surgical risks."
     },
     {
       question: "Why is OPTM's treatment more effective than pain medications?",
@@ -206,11 +206,11 @@ export default function SciaticaTreatmentKolkata() {
     },
     {
       question: "Will the numbness and tingling go away?",
-      answer: "Yes, in most cases. As nerve compression reduces and inflammation resolves, sensory symptoms (numbness, tingling) typically improve. Nerve regeneration takes longer than pain relief—expect gradual improvement over 8-12 weeks. Our nerve healing protocols accelerate this process significantly."
+      answer: "Yes, in most cases. As nerve compression reduces and inflammation resolves, sensory symptoms (numbness, tingling) typically improve. Nerve regeneration takes longer than pain reliefâ€”expect gradual improvement over 8-12 weeks. Our nerve healing protocols accelerate this process significantly."
     },
     {
       question: "What causes sciatica to keep coming back?",
-      answer: "Recurrence happens when underlying muscle weakness, poor posture, and biomechanical dysfunction aren't addressed. Our comprehensive approach strengthens supporting muscles, corrects movement patterns, and heals disc tissue—reducing recurrence rate to just 8% compared to 40% with injections."
+      answer: "Recurrence happens when underlying muscle weakness, poor posture, and biomechanical dysfunction aren't addressed. Our comprehensive approach strengthens supporting muscles, corrects movement patterns, and heals disc tissueâ€”reducing recurrence rate to just 8% compared to 40% with injections."
     },
     {
       question: "Can I continue my normal activities during treatment?",
@@ -218,7 +218,7 @@ export default function SciaticaTreatmentKolkata() {
     },
     {
       question: "How do I know if I need emergency care?",
-      answer: "Seek immediate emergency care if you experience: loss of bowel/bladder control, saddle anesthesia (numbness in groin/buttocks), bilateral leg weakness, or rapidly progressive weakness. These indicate cauda equina syndrome—a surgical emergency. For other symptoms, our assessment can determine urgency."
+      answer: "Seek immediate emergency care if you experience: loss of bowel/bladder control, saddle anesthesia (numbness in groin/buttocks), bilateral leg weakness, or rapidly progressive weakness. These indicate cauda equina syndromeâ€”a surgical emergency. For other symptoms, our assessment can determine urgency."
     }
   ];
 
@@ -241,7 +241,7 @@ export default function SciaticaTreatmentKolkata() {
               className="text-center mb-8"
             >
               <div className="inline-block bg-white/10 backdrop-blur-sm px-6 py-2 rounded-full text-sm font-bold mb-4">
-                ⚡ Sciatica & Nerve Pain Treatment
+                âš¡ Sciatica & Nerve Pain Treatment
               </div>
               
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
@@ -252,7 +252,7 @@ export default function SciaticaTreatmentKolkata() {
               </h1>
 
               <p className="text-xl md:text-2xl text-purple-100 mb-8 leading-relaxed">
-                95% success rate with natural nerve healing therapy • Relief in 8-12 weeks • Serving Gariahat, Kolkata, Howrah, Ballygunge & Tollygunge
+                95% success rate with natural nerve healing therapy â€¢ Relief in 8-12 weeks â€¢ Serving Gariahat, Kolkata, Howrah, Ballygunge & Tollygunge
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
@@ -260,7 +260,7 @@ export default function SciaticaTreatmentKolkata() {
                   onClick={() => window.location.href = 'tel:+913340085555'}
                   className="bg-gradient-to-r from-cyan-500 to-pink-500 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-cyan-600 hover:to-pink-600 transition-all shadow-xl transform hover:scale-105 flex items-center"
                 >
-                  Book ₹990 Assessment <ArrowRight className="ml-2 w-5 h-5" />
+                  Book â‚¹ Assessment <ArrowRight className="ml-2 w-5 h-5" />
                 </button>
                 <a
                   href="tel:+913340085555"
@@ -651,7 +651,7 @@ export default function SciaticaTreatmentKolkata() {
                 onClick={() => window.location.href = 'tel:+913340085555'}
                 className="bg-white text-indigo-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-xl transform hover:scale-105 flex items-center justify-center"
               >
-                Book ₹990 Assessment <ArrowRight className="ml-2 w-5 h-5" />
+                Book â‚¹ Assessment <ArrowRight className="ml-2 w-5 h-5" />
               </button>
               <a
                 href="tel:+913340085555"
@@ -730,3 +730,5 @@ export default function SciaticaTreatmentKolkata() {
     </div>
   );
 }
+
+

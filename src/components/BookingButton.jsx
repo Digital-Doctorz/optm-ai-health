@@ -3,7 +3,7 @@ import { Calendar, ArrowRight } from 'lucide-react';
 import AppointmentModal from './AppointmentModal';
 
 export default function BookingButton({ 
-  text = "Book Complete Assessment - ₹990/-", 
+  text = "Book Complete Assessment", 
   className = "", 
   variant = "primary",
   location = "" 

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle } from 'lucide-react';
@@ -10,16 +10,16 @@ import EvidenceBlock from '../components/EvidenceBlock';
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  "name": "Knee Tendonitis Treatment – OPTM Healthcare",
+  "name": "Knee Tendonitis Treatment â€“ OPTM Healthcare",
   "description": "Non-surgical treatment for patellar tendonitis (Jumper's Knee) and quadriceps tendonitis. Phyto-molecular therapy accelerates tendon healing without cortisone.",
   "about": { "@type": "MedicalCondition", "name": "Knee Tendonitis", "icd10Code": "M76.5" }
 };
 
 const faqs = [
-  { q: "What's the difference between tendonitis and tendinopathy?", a: "Tendonitis implies acute inflammation; tendinopathy is a broader term covering chronic, degenerative tendon changes. Our protocol addresses both — targeting inflammation biomarkers and stimulating collagen repair." },
+  { q: "What's the difference between tendonitis and tendinopathy?", a: "Tendonitis implies acute inflammation; tendinopathy is a broader term covering chronic, degenerative tendon changes. Our protocol addresses both â€” targeting inflammation biomarkers and stimulating collagen repair." },
   { q: "Should I rest completely?", a: "Complete rest can weaken the tendon further. Our 'relative rest' + Movement RX approach keeps you active while systematically offloading the injured tendon to promote healing." },
   { q: "Will I need cortisone injections?", a: "No. Cortisone provides short-term relief but weakens tendon tissue long-term. Our phyto-molecular approach builds tendon resilience rather than degrading it." },
-  { q: "How long does it take to heal patellar tendonitis?", a: "With our phyto-molecular protocol, most patients experience significant pain reduction within 2–4 weeks. Full tendon healing and return to sport typically takes 8–12 weeks depending on severity and chronicity." },
+  { q: "How long does it take to heal patellar tendonitis?", a: "With our phyto-molecular protocol, most patients experience significant pain reduction within 2â€“4 weeks. Full tendon healing and return to sport typically takes 8â€“12 weeks depending on severity and chronicity." },
   { q: "Can I still run or exercise with knee tendonitis?", a: "Running through tendonitis typically worsens the condition by perpetuating the inflammatory cycle. We prescribe specific low-impact alternatives (swimming, cycling with low resistance) during the acute phase, then guide your graded return to running." },
   { q: "What is the difference between patellar tendonitis and quadriceps tendonitis?", a: "Patellar tendonitis affects the tendon below the kneecap and is more common in jumpers and runners. Quadriceps tendonitis affects the tendon above the kneecap and is more common in older athletes. Both respond well to the same OPTM protocol with tailored Movement RX." },
 ];
@@ -32,7 +32,7 @@ export default function KneeTendonitisPage() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Knee Tendonitis (Jumper's Knee) Treatment | OPTM Healthcare"
-        description="Heal patellar and quadriceps tendonitis naturally. AI biomarker analysis + phyto-molecular therapy for faster tendon recovery — no steroids or surgery."
+        description="Heal patellar and quadriceps tendonitis naturally. AI biomarker analysis + phyto-molecular therapy for faster tendon recovery â€” no steroids or surgery."
         keywords="knee tendonitis treatment, patellar tendonitis, jumpers knee treatment, quadriceps tendonitis, knee tendon pain natural treatment"
         schemaData={schema}
       />
@@ -53,11 +53,11 @@ export default function KneeTendonitisPage() {
               <span className="text-amber-200">Knee Tendonitis Healed</span>
             </h1>
             <p className="text-xl text-orange-100 max-w-3xl mx-auto mb-8">
-              Chronic tendon pain doesn't respond to rest alone. Our tissue-repair protocol targets inflamed tendons at a cellular level — getting you back to activity faster and permanently.
+              Chronic tendon pain doesn't respond to rest alone. Our tissue-repair protocol targets inflamed tendons at a cellular level â€” getting you back to activity faster and permanently.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-orange-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition-all shadow-lg">
-                Book ₹990 Assessment
+                Book â‚¹ Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -137,7 +137,7 @@ export default function KneeTendonitisPage() {
           </p>
           <ul className="list-disc pl-6 mb-6 space-y-3">
             <li><strong>Identifying the Inflammatory Stage:</strong> Our AI-guided biomarker assessment determines the exact ratio of inflammatory vs. degenerative markers in your tendon, allowing us to tailor the treatment specifically to your tissue's current state.</li>
-            <li><strong>Phyto-Molecular Collagen Synthesis:</strong> We employ proprietary plant-based compounds that act as natural precursors to Type I collagen—the primary structural component of tendons. These compounds are formulated to penetrate the avascular tendon tissue and stimulate tenocyte (tendon cell) activity, accelerating the repair of micro-tears.</li>
+            <li><strong>Phyto-Molecular Collagen Synthesis:</strong> We employ proprietary plant-based compounds that act as natural precursors to Type I collagenâ€”the primary structural component of tendons. These compounds are formulated to penetrate the avascular tendon tissue and stimulate tenocyte (tendon cell) activity, accelerating the repair of micro-tears.</li>
             <li><strong>Eccentric Loading & Bio-Mechanics:</strong> Tendons require mechanical load to heal properly. Our Movement RX programme utilizes highly specific eccentric loading exercises. This controlled stress signals the newly synthesized collagen fibres to align correctly along the line of tension, restoring the tendon's full strength and elasticity.</li>
           </ul>
           
@@ -155,7 +155,7 @@ export default function KneeTendonitisPage() {
             {faqs.map((faq, i) => (
               <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 flex justify-between items-center">
-                  {faq.q} <span className="text-orange-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                  {faq.q} <span className="text-orange-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>}
               </div>
@@ -175,9 +175,9 @@ export default function KneeTendonitisPage() {
           </div>
           <div className="space-y-5 mb-8">
             {[
-              { q: "What is the fastest way to heal knee tendonitis?", a: "Healing patellar or quadriceps tendonitis requires combining anti-inflammatory therapy with targeted loading. OPTM's phyto-molecular compounds (collagen precursors, silica, proteolytic enzymes) accelerate tendon matrix repair while Movement RX prescribes the precise load to stimulate — not irritate — the tendon." },
-              { q: "How is tendonitis different from tendonosis?", a: "Tendonitis is acute inflammation of the tendon, often from overuse. Tendonosis is chronic degeneration without significant inflammation — the tendon has begun to break down at a cellular level. Our biomarker panel distinguishes them because they require different treatment approaches." },
-              { q: "Where can I get non-surgical knee tendonitis treatment near me?", a: "OPTM Healthcare treats knee tendonitis at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹990 assessment for biomarker-guided tendon recovery planning." },
+              { q: "What is the fastest way to heal knee tendonitis?", a: "Healing patellar or quadriceps tendonitis requires combining anti-inflammatory therapy with targeted loading. OPTM's phyto-molecular compounds (collagen precursors, silica, proteolytic enzymes) accelerate tendon matrix repair while Movement RX prescribes the precise load to stimulate â€” not irritate â€” the tendon." },
+              { q: "How is tendonitis different from tendonosis?", a: "Tendonitis is acute inflammation of the tendon, often from overuse. Tendonosis is chronic degeneration without significant inflammation â€” the tendon has begun to break down at a cellular level. Our biomarker panel distinguishes them because they require different treatment approaches." },
+              { q: "Where can I get non-surgical knee tendonitis treatment near me?", a: "OPTM Healthcare treats knee tendonitis at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a â‚¹ assessment for biomarker-guided tendon recovery planning." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-orange-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-orange-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -194,7 +194,7 @@ export default function KneeTendonitisPage() {
               <Link key={city} to={href} className="bg-white rounded-xl border border-orange-200 p-4 hover:border-orange-400 hover:shadow-md transition-all">
                 <div className="font-bold text-orange-700 mb-1">{city}</div>
                 <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-orange-600 mt-2 font-medium">Tendonitis Clinic →</div>
+                <div className="text-xs text-orange-600 mt-2 font-medium">Tendonitis Clinic â†’</div>
               </Link>
             ))}
           </div>
@@ -205,7 +205,7 @@ export default function KneeTendonitisPage() {
       <section className="py-12 bg-white text-center">
         <div className="max-w-4xl mx-auto px-4">
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/knee-pain", "← All Knee Pain"], ["/knee-osteoarthritis", "Osteoarthritis"], ["/knee-bursitis", "Knee Bursitis"], ["/knee-cartilage-damage", "Cartilage Damage"], ["/non-surgical-treatments", "Non-Surgical Treatments"]].map(([href, label]) => (
+            {[["/knee-pain", "â† All Knee Pain"], ["/knee-osteoarthritis", "Osteoarthritis"], ["/knee-bursitis", "Knee Bursitis"], ["/knee-cartilage-damage", "Cartilage Damage"], ["/non-surgical-treatments", "Non-Surgical Treatments"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-orange-50 text-orange-700 rounded-full text-sm font-medium hover:bg-orange-100 border border-orange-200 transition-colors">{label}</Link>
             ))}
           </div>
@@ -217,7 +217,7 @@ export default function KneeTendonitisPage() {
       <section className="py-20 bg-gradient-to-r from-orange-500 to-amber-600 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Tired of Tendon Pain Ruining Your Training?</h2>
-          <p className="text-orange-100 mb-8">Book your ₹990 assessment and get a personalised tendon recovery plan.</p>
+          <p className="text-orange-100 mb-8">Book your â‚¹ assessment and get a personalised tendon recovery plan.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-orange-600 px-10 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition-all shadow-xl">Book My Assessment</button>
         </div>
       </section>
@@ -228,3 +228,4 @@ export default function KneeTendonitisPage() {
     </div>
   );
 }
+

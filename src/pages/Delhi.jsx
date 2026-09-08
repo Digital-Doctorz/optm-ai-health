@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+﻿import React, { useState } from "react";
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
 import HeroSection from '../components/HeroSection';
@@ -29,7 +29,7 @@ export default function Delhi() {
       <SEOOptimizer page={{ name: 'Delhi', url: '/delhi' }} customSchema={schema} />
 
       <div className="sr-only">
-        <h1>Pain Management Clinic in Delhi — South Extension</h1>
+        <h1>Pain Management Clinic in Delhi â€” South Extension</h1>
         <p>Expert non-surgical treatments for knee pain, back pain, and joint issues at our state-of-the-art clinic in Delhi.</p>
       </div>
 
@@ -53,7 +53,7 @@ export default function Delhi() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               <div className="bg-white p-8 rounded-xl shadow-sm border border-gray-100 flex flex-col justify-between">
                 <div>
-                  <h3 className="font-bold text-2xl text-gray-900 mb-4">OPTM Healthcare – South Extension Clinic</h3>
+                  <h3 className="font-bold text-2xl text-gray-900 mb-4">OPTM Healthcare â€“ South Extension Clinic</h3>
                   <div className="space-y-4 text-gray-600">
                     <p className="flex items-start gap-3">
                       <MapPin className="w-5 h-5 text-purple-600 flex-shrink-0 mt-1" />
@@ -65,7 +65,7 @@ export default function Delhi() {
                     </p>
                     <p className="flex items-start gap-3">
                       <span className="font-semibold text-gray-900 flex-shrink-0">Hours:</span>
-                      <span>Monday – Saturday: 10:00 AM – 7:00 PM (Sunday Closed)</span>
+                      <span>Monday â€“ Saturday: 10:00 AM â€“ 7:00 PM (Sunday Closed)</span>
                     </p>
                   </div>
                 </div>
@@ -103,7 +103,7 @@ export default function Delhi() {
               <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
                 <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4"><Activity className="w-6 h-6 text-purple-600" /></div>
                 <h3 className="text-xl font-bold text-gray-900 mb-2">60+ Biomarker Diagnostics</h3>
-                <p className="text-gray-600">We run India's most comprehensive AI-powered biomarker analysis to identify the root molecular cause of your pain — not just treat symptoms.</p>
+                <p className="text-gray-600">We run India's most comprehensive AI-powered biomarker analysis to identify the root molecular cause of your pain â€” not just treat symptoms.</p>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
                 <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4"><Shield className="w-6 h-6 text-purple-600" /></div>
@@ -149,12 +149,12 @@ export default function Delhi() {
                   <div className="space-y-2 text-gray-600">
                     <p className="flex items-center gap-2"><MapPin className="w-5 h-5 text-purple-600 flex-shrink-0" /> South Extension Part 1, New Delhi 110049</p>
                     <p className="flex items-center gap-2"><Phone className="w-5 h-5 text-purple-600 flex-shrink-0" /> +91-11-4059-5555</p>
-                    <p>Monday – Saturday, 10:00 AM – 7:00 PM</p>
+                    <p>Monday â€“ Saturday, 10:00 AM â€“ 7:00 PM</p>
                   </div>
                   <p className="mt-4 text-gray-600">Conveniently located near Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and accessible from all Delhi areas.</p>
                 </div>
                 <button onClick={() => setIsBookingModalOpen(true)} className="bg-purple-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-purple-700 transition text-center whitespace-nowrap">
-                  Book ₹990 Assessment
+                  Book â‚¹ Assessment
                 </button>
               </div>
             </div>
@@ -166,7 +166,7 @@ export default function Delhi() {
               {[
                 { q: "Where is OPTM Delhi located?", a: "OPTM Delhi is located in South Extension Part 1, New Delhi 110049. We are easily accessible from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and all parts of Delhi and NCR." },
                 { q: "What makes OPTM Delhi different from other pain clinics?", a: "OPTM is the only clinic in Delhi combining AI-driven 60+ biomarker diagnostics with pharmaceutical-grade phyto-molecular therapy. Unlike conventional clinics that use painkillers or physiotherapy, we identify and treat the molecular root cause of your pain." },
-                { q: "Does OPTM Delhi accept insurance?", a: "We provide detailed invoices and medical reports to support insurance claims. Coverage varies by provider — please check with your insurance company for specific policy terms regarding chronic pain treatment." },
+                { q: "Does OPTM Delhi accept insurance?", a: "We provide detailed invoices and medical reports to support insurance claims. Coverage varies by provider â€” please check with your insurance company for specific policy terms regarding chronic pain treatment." },
                 { q: "How do I book an appointment at OPTM Delhi?", a: "You can book online by clicking the 'Book Assessment' button, or call us at +91-11-4059-5555. We offer same-week appointments for most conditions." }
               ].map((faq, i) => (
                 <details key={i} className="group bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
@@ -188,3 +188,5 @@ export default function Delhi() {
     </>
   );
 }
+
+

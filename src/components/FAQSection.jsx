@@ -28,7 +28,7 @@ export default function FAQSection() {
     },
     {
       question: "I was recommended a knee replacement. Is it too late for me?",
-      answer: `We hear this every single day — and our answer is always: "Come in first. Let the data decide." Of all the patients referred to us <em>after</em> being told surgery was inevitable, <strong>89% avoided it completely</strong>. Even in advanced cases, our protocol can halt further degeneration and restore enough function to make surgery unnecessary. The only way to know for certain is a proper assessment. That's exactly what the ₹990 session is for — not a sales pitch, just an honest look at your biology and what's actually possible for you.`
+      answer: `We hear this every single day — and our answer is always: "Come in first. Let the data decide." Of all the patients referred to us <em>after</em> being told surgery was inevitable, <strong>89% avoided it completely</strong>. Even in advanced cases, our protocol can halt further degeneration and restore enough function to make surgery unnecessary. The only way to know for certain is a proper assessment. That's exactly what that first session is for — not a sales pitch, just an honest look at your biology and what's actually possible for you.`
     }
   ];
 

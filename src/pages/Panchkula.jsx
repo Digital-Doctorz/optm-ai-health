@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+﻿import React, { useState, useEffect } from "react";
 import { motion, useScroll, useTransform, AnimatePresence } from "framer-motion";
 import {
   MapPin,
@@ -61,13 +61,13 @@ export default function Panchkula() {
 
   const heroSlides = [
     {
-      badge: "Panchkula's AI Biomarker Pain Clinic — Sector 11",
+      badge: "Panchkula's AI Biomarker Pain Clinic â€” Sector 11",
       title: {
         main: "Panchkula Pain Management Clinic:",
         highlight: "Root-Cause Diagnosis",
         location: "& Treatment",
       },
-      description: "Most Tricity patients come to us after months of physiotherapy, painkillers that stopped working, and being told surgery is the only option. Our AI reads 60+ biomarkers from your blood and pinpoints what everyone else missed — in one session, for ₹990. Serving Chandigarh, Zirakpur & all of Tricity.",
+      description: "Most Tricity patients come to us after months of physiotherapy, painkillers that stopped working, and being told surgery is the only option. Our AI reads 60+ biomarkers from your blood and pinpoints what everyone else missed â€” in one session, for â‚¹. Serving Chandigarh, Zirakpur & all of Tricity.",
       stats: { value: "5,000+", label: "Tricity Patients Healed" },
       icon: Brain
     }
@@ -114,18 +114,18 @@ export default function Panchkula() {
   ];
 
   const specialtyConditions = [
-    { condition: "Chronic Back Pain", success: "97%", patients: "5,000+", icon: "🔥" },
-    { condition: "Knee Arthritis", success: "95%", patients: "4,000+", icon: "🦵" },
-    { condition: "Cervical Spondylitis", success: "94%", patients: "3,000+", icon: "🔄" },
-    { condition: "Frozen Shoulder", success: "92%", patients: "2,000+", icon: "⚡" },
-    { condition: "Slipped Disc", success: "91%", patients: "2,500+", icon: "⚡" },
-    { condition: "Sciatica", success: "93%", patients: "1,800+", icon: "🛡️" }
+    { condition: "Chronic Back Pain", success: "97%", patients: "5,000+", icon: "ðŸ”¥" },
+    { condition: "Knee Arthritis", success: "95%", patients: "4,000+", icon: "ðŸ¦µ" },
+    { condition: "Cervical Spondylitis", success: "94%", patients: "3,000+", icon: "ðŸ”„" },
+    { condition: "Frozen Shoulder", success: "92%", patients: "2,000+", icon: "âš¡" },
+    { condition: "Slipped Disc", success: "91%", patients: "2,500+", icon: "âš¡" },
+    { condition: "Sciatica", success: "93%", patients: "1,800+", icon: "ðŸ›¡ï¸" }
   ];
 
   const specializedTreatments = [
     {
       title: "AI Biomarker Diagnosis",
-      description: "Revolutionary AI-powered biomarker analysis that identifies the exact molecular source of your pain with 97% accuracy — no guesswork, no unnecessary tests.",
+      description: "Revolutionary AI-powered biomarker analysis that identifies the exact molecular source of your pain with 97% accuracy â€” no guesswork, no unnecessary tests.",
       icon: <Brain className="w-8 h-8 text-indigo-500" />,
       keywords: ["AI Diagnosis", "Biomarker Testing", "Root Cause Analysis"]
     },
@@ -137,7 +137,7 @@ export default function Panchkula() {
     },
     {
       title: "Movement RX Protocol",
-      description: "Personalised movement therapy designed to restore mobility, strengthen muscles, and prevent future pain episodes — tailored to your specific condition.",
+      description: "Personalised movement therapy designed to restore mobility, strengthen muscles, and prevent future pain episodes â€” tailored to your specific condition.",
       icon: <Activity className="w-8 h-8 text-green-500" />,
       keywords: ["Movement Therapy", "Mobility Restoration", "Strength Building"]
     },
@@ -168,7 +168,7 @@ export default function Panchkula() {
   const faqs = [
     {
       question: "What makes OPTM Panchkula different from other pain clinics in Tricity?",
-      answer: "Unlike PGI Chandigarh (which focuses on surgical interventions) or local physiotherapy clinics, OPTM uses AI-powered 60+ biomarker diagnostics paired with pharmaceutical-grade phyto-molecular therapy. We don't just treat symptoms — we identify and fix the molecular root cause of your pain. No injections, no painkillers, no surgery."
+      answer: "Unlike PGI Chandigarh (which focuses on surgical interventions) or local physiotherapy clinics, OPTM uses AI-powered 60+ biomarker diagnostics paired with pharmaceutical-grade phyto-molecular therapy. We don't just treat symptoms â€” we identify and fix the molecular root cause of your pain. No injections, no painkillers, no surgery."
     },
     {
       question: "How accurate is the AI diagnosis at your Panchkula clinic?",
@@ -176,7 +176,7 @@ export default function Panchkula() {
     },
     {
       question: "Can OPTM Panchkula help with chronic conditions like Sciatica or Fibromyalgia?",
-      answer: "Absolutely. We specialise in treating chronic and complex pain conditions that other clinics in Tricity often can't resolve — including Sciatica, Fibromyalgia, slipped disc, frozen shoulder, and severe arthritis. Our approach addresses the underlying biological issues for lasting relief."
+      answer: "Absolutely. We specialise in treating chronic and complex pain conditions that other clinics in Tricity often can't resolve â€” including Sciatica, Fibromyalgia, slipped disc, frozen shoulder, and severe arthritis. Our approach addresses the underlying biological issues for lasting relief."
     },
     {
       question: "What should I expect during my first visit to the Panchkula clinic?",
@@ -184,7 +184,7 @@ export default function Panchkula() {
     },
     {
       question: "Do you have Sunday appointments available?",
-      answer: "Yes — we are open on Sundays from 9:00 AM to 2:00 PM for your convenience. Our regular hours are Monday through Saturday, 9:00 AM to 7:00 PM. We understand that Tricity residents have busy schedules, so we offer flexible appointment times."
+      answer: "Yes â€” we are open on Sundays from 9:00 AM to 2:00 PM for your convenience. Our regular hours are Monday through Saturday, 9:00 AM to 7:00 PM. We understand that Tricity residents have busy schedules, so we offer flexible appointment times."
     }
   ];
 
@@ -233,7 +233,7 @@ export default function Panchkula() {
             }
           ],
           "url": "https://optmhealthcare.com/panchkula",
-          "priceRange": "₹₹",
+          "priceRange": "â‚¹â‚¹",
           "paymentAccepted": ["Cash", "Credit Card", "Debit Card", "UPI"]
         }}
         faqData={faqs}
@@ -311,7 +311,7 @@ export default function Panchkula() {
                       className="group inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-green-600 to-teal-600 text-white font-bold rounded-full text-sm sm:text-base hover:from-green-700 hover:to-teal-700 transform hover:scale-105 transition-all shadow-lg hover:shadow-xl"
                     >
                       <Calendar className="w-4 h-4 mr-2 group-hover:animate-bounce" />
-                      Call Consultation - ₹990
+                      Call Consultation - â‚¹
                       <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
                     </a>
                     <a
@@ -423,7 +423,7 @@ export default function Panchkula() {
                 This Isn't "Alternative Medicine." It's Biochemistry That Works.
               </h2>
               <p className="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto">
-                At our Sector 11 clinic, every treatment decision is backed by your blood data — not intuition, not generic protocols.
+                At our Sector 11 clinic, every treatment decision is backed by your blood data â€” not intuition, not generic protocols.
               </p>
             </motion.div>
 
@@ -471,10 +471,10 @@ export default function Panchkula() {
               className="text-center mb-12"
             >
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-                Conditions We Reverse — Not Just Manage — at Our Panchkula Clinic
+                Conditions We Reverse â€” Not Just Manage â€” at Our Panchkula Clinic
               </h2>
               <p className="text-center text-gray-600 mt-4 max-w-3xl mx-auto">
-                Management means living with it. Reversal means fixing it. These are the conditions our Tricity patients have walked away from — permanently, without surgery.
+                Management means living with it. Reversal means fixing it. These are the conditions our Tricity patients have walked away from â€” permanently, without surgery.
               </p>
             </motion.div>
 
@@ -583,13 +583,13 @@ export default function Panchkula() {
                   icon: <Brain className="w-8 h-8 text-white" />,
                   bg: "from-green-500 to-emerald-600",
                   title: "AI That Sees What MRIs Miss",
-                  desc: "Standard Tricity clinics rely on X-rays and MRIs that only show structural damage. Our AI analyses 60+ blood biomarkers to detect the metabolic root cause of pain — the hidden inflammation and cellular dysfunction that MRIs can't see."
+                  desc: "Standard Tricity clinics rely on X-rays and MRIs that only show structural damage. Our AI analyses 60+ blood biomarkers to detect the metabolic root cause of pain â€” the hidden inflammation and cellular dysfunction that MRIs can't see."
                 },
                 {
                   icon: <Heart className="w-8 h-8 text-white" />,
                   bg: "from-teal-500 to-green-600",
                   title: "Pharmaceutical-Grade Phytotherapy",
-                  desc: "Not your average 'herbal medicine.' We use clinically validated, phyto-molecular compounds with proven bioavailability and targeted mechanisms — the same standard of evidence as pharmaceutical drugs, without the side effects."
+                  desc: "Not your average 'herbal medicine.' We use clinically validated, phyto-molecular compounds with proven bioavailability and targeted mechanisms â€” the same standard of evidence as pharmaceutical drugs, without the side effects."
                 },
                 {
                   icon: <Shield className="w-8 h-8 text-white" />,
@@ -631,7 +631,7 @@ export default function Panchkula() {
                 Visit Our Panchkula Clinic
               </h2>
               <p className="text-lg text-gray-600">
-                Located in Sector 11 — easily accessible from Chandigarh, Zirakpur & all of Tricity
+                Located in Sector 11 â€” easily accessible from Chandigarh, Zirakpur & all of Tricity
               </p>
             </motion.div>
 
@@ -668,14 +668,14 @@ export default function Panchkula() {
 
                 <div className="text-center">
                   <div className="bg-green-100 rounded-lg p-4 mb-4">
-                    <p className="text-green-800 font-bold text-xl">Complete Assessment - ₹990</p>
+                    <p className="text-green-800 font-bold text-xl">Complete Assessment - â‚¹</p>
                     <p className="text-green-600 text-sm">AI Diagnosis + Full Consultation</p>
                   </div>
                   <a
                     href="tel:+919555955595"
                     className="w-full bg-gradient-to-r from-green-600 to-green-700 text-white font-bold py-3 px-6 rounded-full hover:from-green-700 hover:to-green-800 transition-all shadow-lg block text-center"
                   >
-                    Call to Book - ₹990
+                    Call to Book - â‚¹
                   </a>
                   <div className="mt-3">
                     <a
@@ -734,7 +734,7 @@ export default function Panchkula() {
                   className="inline-flex items-center justify-center px-8 py-4 bg-white text-green-700 font-bold rounded-full text-lg hover:bg-green-50 transition-all shadow-xl hover:shadow-2xl"
                 >
                   <Calendar className="w-5 h-5 mr-2" />
-                  Book ₹990 Assessment
+                  Book â‚¹ Assessment
                 </a>
                 <button
                   onClick={() => setIsBookingModalOpen(true)}
@@ -953,3 +953,5 @@ export default function Panchkula() {
     </>
   );
 }
+
+

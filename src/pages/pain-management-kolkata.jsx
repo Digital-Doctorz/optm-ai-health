@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+﻿import React, { useState, useEffect } from "react";
 import { motion, useScroll, useTransform, AnimatePresence } from "framer-motion";
 import {
   MapPin,
@@ -57,13 +57,13 @@ export default function PainManagementKolkataPage() {
   // Hero slides with SEO-optimized content for Kolkata
   const heroSlides = [
     {
-      badge: "🔬 Kolkata's Only AI Biomarker Pain Clinic — Gariahat",
+      badge: "ðŸ”¬ Kolkata's Only AI Biomarker Pain Clinic â€” Gariahat",
       title: {
         main: "Pain Clinic Kolkata:",
         highlight: "Root-Cause Diagnosis & Non-Surgical Treatment",
         location: "Gariahat, Kolkata.",
       },
-      description: "Most Kolkata patients come to us after 3–5 specialists, years of pain medication, and sometimes a surgery that didn't fix anything. Our AI reads 60+ biomarkers from your blood and finds what everyone else missed — in one session, for ₹990. 10,000+ Kolkata patients. 97% diagnostic accuracy.",
+      description: "Most Kolkata patients come to us after 3â€“5 specialists, years of pain medication, and sometimes a surgery that didn't fix anything. Our AI reads 60+ biomarkers from your blood and finds what everyone else missed â€” in one session, for â‚¹. 10,000+ Kolkata patients. 97% diagnostic accuracy.",
       stats: { value: "10K+", label: "Kolkata Patients Healed" },
       icon: Brain
     }
@@ -111,12 +111,12 @@ export default function PainManagementKolkataPage() {
   ];
 
   const specialtyConditions = [
-    { condition: "Chronic Back Pain", success: "97%", patients: "12,000+", icon: "🔥" },
-    { condition: "Knee Arthritis", success: "95%", patients: "10,000+", icon: "🦵" },
-    { condition: "Cervical Spondylitis", success: "94%", patients: "8,000+", icon: "🔄" },
-    { condition: "Shoulder Pain", success: "92%", patients: "6,000+", icon: "⚡" },
-    { condition: "Sciatica Treatment", success: "91%", patients: "5,000+", icon: "⚡" },
-    { condition: "Fibromyalgia", success: "89%", patients: "4,000+", icon: "🛡️" }
+    { condition: "Chronic Back Pain", success: "97%", patients: "12,000+", icon: "ðŸ”¥" },
+    { condition: "Knee Arthritis", success: "95%", patients: "10,000+", icon: "ðŸ¦µ" },
+    { condition: "Cervical Spondylitis", success: "94%", patients: "8,000+", icon: "ðŸ”„" },
+    { condition: "Shoulder Pain", success: "92%", patients: "6,000+", icon: "âš¡" },
+    { condition: "Sciatica Treatment", success: "91%", patients: "5,000+", icon: "âš¡" },
+    { condition: "Fibromyalgia", success: "89%", patients: "4,000+", icon: "ðŸ›¡ï¸" }
   ];
 
   const specializedTreatments = [
@@ -234,7 +234,7 @@ export default function PainManagementKolkataPage() {
             "closes": "20:00"
           },
           "url": "https://optmhealthcare.com/pain-management-kolkata",
-          "priceRange": "₹₹",
+          "priceRange": "â‚¹â‚¹",
           "paymentAccepted": ["Cash", "Credit Card", "Debit Card", "UPI"]
         }}
         faqData={faqs}
@@ -340,7 +340,7 @@ export default function PainManagementKolkataPage() {
                       className="group inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white font-bold rounded-full text-sm sm:text-base hover:from-purple-700 hover:to-pink-700 transform hover:scale-105 transition-all shadow-lg hover:shadow-xl"
                     >
                       <Calendar className="w-4 h-4 mr-2 group-hover:animate-bounce" />
-                      Call Consultation - ₹990
+                      Call Consultation - â‚¹
                       <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
                     </a>
                     <a
@@ -466,7 +466,7 @@ export default function PainManagementKolkataPage() {
                 This Isn't "Alternative Medicine." It's Biochemistry That Works.
               </h2>
               <p className="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto">
-                At our Gariahat clinic, every treatment decision is backed by your blood data — not intuition, not generic protocols. Here's what we actually do for you.
+                At our Gariahat clinic, every treatment decision is backed by your blood data â€” not intuition, not generic protocols. Here's what we actually do for you.
               </p>
             </motion.div>
 
@@ -518,10 +518,10 @@ export default function PainManagementKolkataPage() {
               className="text-center mb-12"
             >
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-                Conditions We Reverse — Not Just Manage — at Our Kolkata Clinic
+                Conditions We Reverse â€” Not Just Manage â€” at Our Kolkata Clinic
               </h2>
               <p className="text-center text-gray-600 mt-4 max-w-3xl mx-auto">
-                Management means living with it. Reversal means fixing it. These are the conditions our Kolkata patients have walked away from — permanently, without surgery.
+                Management means living with it. Reversal means fixing it. These are the conditions our Kolkata patients have walked away from â€” permanently, without surgery.
               </p>
             </motion.div>
 
@@ -713,14 +713,14 @@ export default function PainManagementKolkataPage() {
 
                 <div className="text-center">
                   <div className="bg-purple-100 rounded-lg p-4 mb-4">
-                    <p className="text-purple-800 font-bold text-xl">Complete Assessment - ₹990</p>
+                    <p className="text-purple-800 font-bold text-xl">Complete Assessment - â‚¹</p>
                     <p className="text-purple-600 text-sm">AI Diagnosis + Full Consultation</p>
                   </div>
                   <a
                     href="tel:+919555955595"
                     className="w-full bg-gradient-to-r from-purple-600 to-purple-700 text-white font-bold py-3 px-6 rounded-full hover:from-purple-700 hover:to-purple-800 transition-all shadow-lg block text-center"
                   >
-                    Call to Book - ₹990
+                    Call to Book - â‚¹
                   </a>
                   <div className="mt-3">
                     <a
@@ -1013,3 +1013,4 @@ export default function PainManagementKolkataPage() {
     </>
   );
 }
+

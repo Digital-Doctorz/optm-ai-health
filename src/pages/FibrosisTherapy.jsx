@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { useLanguage } from '../components/hooks/useLanguage';
 import { Phone, CheckCircle, Activity, ShieldCheck} from 'lucide-react';
 import ImageOptimizer from '../components/ImageOptimizer';
@@ -221,7 +221,7 @@ export default function FibrosisTherapy() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-center mb-8">Why Early Fibrosis Treatment Matters</h2>
             <p className="text-lg text-gray-600 leading-relaxed mb-6">
-              Fibrosis is a progressive condition. When left untreated, scar tissue continues to accumulate and contract, pulling surrounding tissues out of alignment and creating a cascade of compensatory problems. A frozen shoulder can lead to neck pain, which causes headaches, which affects sleep — all because the original fibrotic process was never addressed.
+              Fibrosis is a progressive condition. When left untreated, scar tissue continues to accumulate and contract, pulling surrounding tissues out of alignment and creating a cascade of compensatory problems. A frozen shoulder can lead to neck pain, which causes headaches, which affects sleep â€” all because the original fibrotic process was never addressed.
             </p>
             <p className="text-lg text-gray-600 leading-relaxed mb-6">
               The OPTM approach intervenes early by identifying fibrosis through AI biomarker analysis before it becomes clinically apparent. Our inflammatory markers and connective tissue turnover indicators can detect fibrotic activity months or years before stiffness and pain become severe, enabling preventive treatment that preserves mobility.
@@ -249,7 +249,7 @@ export default function FibrosisTherapy() {
               <div key={i} className="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-100 transition-colors flex justify-between items-center">
                   {faq.question}
-                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed">{faq.answer}</div>}
               </div>
@@ -279,3 +279,4 @@ export default function FibrosisTherapy() {
     </>
   );
 }
+

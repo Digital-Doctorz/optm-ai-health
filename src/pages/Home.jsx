@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+﻿import React, { useState } from "react";
 import { Shield, Brain, Heart } from 'lucide-react';
 import OptmAdvantageCard from '../components/home/OptmAdvantageCard';
 import ErrorBoundary from '../components/ErrorBoundary';
@@ -9,7 +9,7 @@ import BiologicalProblemSection from '../components/home/BiologicalProblemSectio
 import AppointmentModal from '../components/AppointmentModal';
 import { motion } from 'framer-motion';
 import AnimatedCounter from '../components/AnimatedCounter';
-// HeroSection is eagerly imported — it's above the fold and drives LCP
+// HeroSection is eagerly imported â€” it's above the fold and drives LCP
 import HeroSection from '../components/HeroSection';
 
 const WhyChooseUsSection = React.lazy(() => import("../components/WhyChooseUsSection"));
@@ -65,7 +65,7 @@ export default function Home() {
           "name": "Knee replacement surgery avoidance rate",
           "value": "89%",
           "unitText": "percent",
-          "description": "Of 1,000+ patients recommended for knee replacement surgery, 89% avoided it through OPTM's non-surgical protocol (2019–2024 cohort study)."
+          "description": "Of 1,000+ patients recommended for knee replacement surgery, 89% avoided it through OPTM's non-surgical protocol (2019â€“2024 cohort study)."
         },
         {
           "@type": "PropertyValue",
@@ -106,7 +106,7 @@ export default function Home() {
       <HighTrafficKeywords city="Panchkula" />
       <SEOOptimizer page={{ name: 'Home', url: '/' }} customSchema={homepageSchema} />
 
-      {/* Hidden SEO content for keyword targeting — h1 lives in HeroSection, using p here to avoid duplicate h1 */}
+      {/* Hidden SEO content for keyword targeting â€” h1 lives in HeroSection, using p here to avoid duplicate h1 */}
       <div className="sr-only">
         <p>Non-Surgical Knee Pain Treatment in India | Avoid Knee Replacement | OPTM Healthcare. Best non-surgical knee treatment for knee osteoarthritis, cartilage damage, and chronic knee pain. AI-powered diagnosis + phytotherapy. 89% of patients avoid knee replacement surgery (n=1,000+ cohort, 2019-2024). Clinics in Delhi, Kolkata, and Panchkula. Over 100,000 patients treated since 2011. 94-97% overall success rate. 60+ blood biomarkers analysed per patient.</p>
       </div>
@@ -210,11 +210,11 @@ export default function Home() {
 
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
               <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-4xl md:text-5xl font-extrabold text-white mb-6">Start Your Recovery Journey</motion.h2>
-              <motion.p initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }} className="text-primary-foreground text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed">Book a ₹990 biomarker assessment at any of our highly-equipped clinics and discover the true molecular root cause of your pain.</motion.p>
+              <motion.p initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }} className="text-primary-foreground text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed">Book a â‚¹ biomarker assessment at any of our highly-equipped clinics and discover the true molecular root cause of your pain.</motion.p>
 
               <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }} className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <button onClick={() => setIsBookingModalOpen(true)} className="w-full sm:w-auto bg-white text-primary px-10 py-4 rounded-[16px] font-bold text-lg hover:bg-gray-50 transition-all shadow-[0_10px_30px_rgba(0,0,0,0.15)] hover:-translate-y-1">
-                  Book ₹990 Assessment
+                  Book â‚¹ Assessment
                 </button>
                 <a href="tel:+919555955595" className="w-full sm:w-auto bg-transparent border-2 border-white/80 text-white px-10 py-4 rounded-[16px] font-bold text-lg hover:bg-white/10 transition-all backdrop-blur-sm">
                   Call +91-9555-9555-95
@@ -233,3 +233,4 @@ export default function Home() {
     </>
   );
 }
+

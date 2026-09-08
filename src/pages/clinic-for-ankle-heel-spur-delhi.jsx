@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
@@ -203,7 +203,7 @@ export default function ClinicForAnkleHeelSpurDelhi() {
               <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6, delay: 1 }} className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-green-600">
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Walk Pain-Free Again</h3>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-green-600 mb-2">₹990/-</div>
+                  <div className="text-3xl font-bold text-green-600 mb-2">â‚¹/-</div>
                   <div className="text-gray-600">Complete Foot Assessment</div>
                 </div>
                 <button onClick={() => window.location.href = 'tel:+911140595555'} className="w-full bg-gradient-to-r from-green-600 to-teal-600 text-white font-bold py-4 px-6 rounded-full hover:from-green-700 hover:to-teal-700 transition-all shadow-lg text-lg mb-4">
@@ -245,3 +245,5 @@ export default function ClinicForAnkleHeelSpurDelhi() {
     </div>
   );
 }
+
+

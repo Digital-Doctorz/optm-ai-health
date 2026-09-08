@@ -67,7 +67,7 @@ export default function GoogleBusinessGuide() {
     },
     {
       title: "Post Weekly Updates",
-      desc: "Share updates about treatments, success stories, offers (₹990 assessment). Posts keep your listing active and engaging."
+      desc: "Share updates about treatments, success stories, and offers. Posts keep your listing active and engaging."
     },
     {
       title: "Add Q&A",

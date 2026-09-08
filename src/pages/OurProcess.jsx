@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+﻿import React, { useEffect } from "react";
 import { motion } from "framer-motion";
 import { Search, FileText, Zap, Target, ArrowRight, Clock, CheckCircle, Award, MapPin } from "lucide-react";
 import { useLanguage } from '@/components/hooks/useLanguage';
@@ -6,7 +6,7 @@ import EvidenceBlock from '@/components/EvidenceBlock';
 
 const PROCESS_EVIDENCE = [
   {
-    claim: "Dr. Ganguly's phytotherapeutic diagnostic and treatment protocol demonstrates clinical efficacy for chronic musculoskeletal pain — validated in peer-reviewed research",
+    claim: "Dr. Ganguly's phytotherapeutic diagnostic and treatment protocol demonstrates clinical efficacy for chronic musculoskeletal pain â€” validated in peer-reviewed research",
     citation: "Ganguly A. Pain diagnostic protocol and topical phytotherapeutic application. International Online Medical Council (IOMC) Proceedings.",
     url: "https://www.iomcworld.org/proceedings/pain-diagnostic-protocol-and-topical-phytotherapeutic-application-for-chronic-musculoskeletal-pain.html"
   },
@@ -26,14 +26,14 @@ export default function OurProcessPage() {
   const { t } = useLanguage();
 
   useEffect(() => {
-    document.title = "Our Treatment Process — 4-Step Non-Surgical Pain Relief | OPTM Healthcare";
+    document.title = "Our Treatment Process â€” 4-Step Non-Surgical Pain Relief | OPTM Healthcare";
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Our Treatment Process — 4-Step Non-Surgical Pain Relief | OPTM Healthcare");
+      metaDescription.setAttribute("content", "Our Treatment Process â€” 4-Step Non-Surgical Pain Relief | OPTM Healthcare");
     }
     const meta = document.createElement('meta');
     meta.name = 'description';
-    meta.content = "OPTM Healthcare's 4-step non-surgical pain relief process: AI diagnosis → personalized protocol → phyto-molecular therapy → ongoing optimization. 97% success rate.";
+    meta.content = "OPTM Healthcare's 4-step non-surgical pain relief process: AI diagnosis â†’ personalized protocol â†’ phyto-molecular therapy â†’ ongoing optimization. 97% success rate.";
     document.head.appendChild(meta);
 
     const schemaScript = document.createElement('script');
@@ -44,7 +44,7 @@ export default function OurProcessPage() {
       "@type": "MedicalTherapy",
       "@id": "https://optmhealthcare.com/our-process#therapy",
       "name": "OPTM 4-Step Non-Surgical Pain Relief Protocol",
-      "description": "OPTM Healthcare's scientifically proven 4-step treatment protocol: AI-powered muscle age diagnostic → expert consultation and personalized plan → natural phyto-molecular therapy → ongoing biomarker monitoring and optimization.",
+      "description": "OPTM Healthcare's scientifically proven 4-step treatment protocol: AI-powered muscle age diagnostic â†’ expert consultation and personalized plan â†’ natural phyto-molecular therapy â†’ ongoing biomarker monitoring and optimization.",
       "recognizingAuthority": { "@id": "https://optmhealthcare.com/#organization" },
       "relevantSpecialty": "Pain Management",
       "study": {
@@ -209,11 +209,11 @@ export default function OurProcessPage() {
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight">
             Four Steps That Actually{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">
-              Fix the Problem — Not Just the Pain.
+              Fix the Problem â€” Not Just the Pain.
             </span>
           </h1>
           <p className="text-lg sm:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
-            Every step in our protocol is evidence-based, biomarker-driven, and designed around one goal: finding the exact biological reason your body is in pain — and reversing it. No guessing. No filler. Just precise, targeted healing that sticks.
+            Every step in our protocol is evidence-based, biomarker-driven, and designed around one goal: finding the exact biological reason your body is in pain â€” and reversing it. No guessing. No filler. Just precise, targeted healing that sticks.
           </p>
         </motion.div>
 
@@ -304,7 +304,7 @@ export default function OurProcessPage() {
               </div>
 
               <p className="text-green-100 text-base sm:text-lg mb-6 sm:mb-8 max-w-3xl mx-auto">
-                We don't ask you to trust us blindly. These numbers come from 35 years of treating real patients — in Delhi, Kolkata, and Panchkula — many of whom came to us after being told surgery was their only option.
+                We don't ask you to trust us blindly. These numbers come from 35 years of treating real patients â€” in Delhi, Kolkata, and Panchkula â€” many of whom came to us after being told surgery was their only option.
               </p>
 
               <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8 mb-6 sm:mb-8">
@@ -339,9 +339,9 @@ export default function OurProcessPage() {
               {/* Local SEO Keywords */}
               <div className="flex flex-wrap justify-center items-center gap-3 sm:gap-6 mt-4 sm:mt-6 text-green-200 text-xs sm:text-sm">
                 <span>{t('process.keyword1')}</span>
-                <span>•</span>
+                <span>â€¢</span>
                 <span>{t('process.keyword2')}</span>
-                <span>•</span>
+                <span>â€¢</span>
                 <span>{t('process.keyword3')}</span>
               </div>
             </div>
@@ -362,3 +362,4 @@ export default function OurProcessPage() {
     </section>
   );
 }
+

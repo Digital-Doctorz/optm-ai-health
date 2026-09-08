@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
@@ -92,7 +92,7 @@ export default function UrinaryIncontinenceClinicPanchkula() {
             <motion.section initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="bg-white rounded-xl p-8 shadow-lg">
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Urinary Incontinence</h2>
               <p className="text-gray-700 leading-relaxed">
-                Urinary incontinence — the loss of bladder control — is a common and often embarrassing problem. The severity ranges from occasionally leaking urine when you cough or sneeze to having an urge to urinate that's so sudden and strong you don't get to a toilet in time. At OPTM Healthcare Panchkula, we provide a discreet, respectful, and highly effective natural treatment program to help you regain control and confidence without surgery or medication.
+                Urinary incontinence â€” the loss of bladder control â€” is a common and often embarrassing problem. The severity ranges from occasionally leaking urine when you cough or sneeze to having an urge to urinate that's so sudden and strong you don't get to a toilet in time. At OPTM Healthcare Panchkula, we provide a discreet, respectful, and highly effective natural treatment program to help you regain control and confidence without surgery or medication.
               </p>
             </motion.section>
 
@@ -201,7 +201,7 @@ export default function UrinaryIncontinenceClinicPanchkula() {
               <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6, delay: 1 }} className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-cyan-600">
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Regain Your Confidence</h3>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-cyan-600 mb-2">₹990/-</div>
+                  <div className="text-3xl font-bold text-cyan-600 mb-2">â‚¹/-</div>
                   <div className="text-gray-600">Complete Pelvic Health Assessment</div>
                 </div>
                 <button onClick={() => window.location.href = 'tel:+919988623407'} className="w-full bg-gradient-to-r from-cyan-600 to-blue-800 text-white font-bold py-4 px-6 rounded-full hover:from-cyan-700 hover:to-blue-900 transition-all shadow-lg text-lg mb-4">
@@ -243,3 +243,5 @@ export default function UrinaryIncontinenceClinicPanchkula() {
     </div>
   );
 }
+
+

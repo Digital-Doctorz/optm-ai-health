@@ -1,4 +1,4 @@
-
+﻿
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { User } from '../entities/User';
@@ -199,7 +199,7 @@ export default function LocalSEODashboardPage() {
                         keyword.change.includes('+') ? 'text-green-600' :
                         keyword.change.includes('-') ? 'text-red-600' : 'text-gray-600'
                       }`}>
-                        {keyword.change !== '0' ? keyword.change : '—'}
+                        {keyword.change !== '0' ? keyword.change : 'â€”'}
                       </span>
                     </td>
                     <td className="text-center py-4 px-4 text-gray-600">
@@ -318,3 +318,5 @@ export default function LocalSEODashboardPage() {
     </motion.div>
   );
 }
+
+

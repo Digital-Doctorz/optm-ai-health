@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Leaf, Shield, Target, Award, CheckCircle, ArrowRight, Sparkles, Heart, Activity, Microscope } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -11,7 +11,7 @@ const PAAItem = ({ q, a }) => {
     <div className="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm">
       <button onClick={() => setOpen(!open)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 transition-colors flex justify-between items-start gap-4">
         <span className="leading-snug">{q}</span>
-        <span className="text-green-600 text-xl flex-shrink-0 mt-0.5">{open ? "−" : "+"}</span>
+        <span className="text-green-600 text-xl flex-shrink-0 mt-0.5">{open ? "âˆ’" : "+"}</span>
       </button>
       {open && <div className="px-6 pb-5 text-gray-600 leading-relaxed text-sm" dangerouslySetInnerHTML={{ __html: a }} />}
     </div>
@@ -35,7 +35,7 @@ export default function AdvancedPhytotherapyPage() {
       metaDescription.setAttribute("content", "Discover OPTM's revolutionary phyto-molecular therapy for chronic pain. 100% natural, evidence-based plant medicine with zero side effects. Available in Delhi, Kolkata & Panchkula.");
     }
 
-    // Schema now handled by <PageSchema> component below — keeping FAQs here for legacy speakable
+    // Schema now handled by <PageSchema> component below â€” keeping FAQs here for legacy speakable
     const schema = {
       "@context": "https://schema.org",
       "@type": ["MedicalWebPage", "FAQPage"],
@@ -46,11 +46,11 @@ export default function AdvancedPhytotherapyPage() {
       "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
       "mainEntity": [
         { "@type": "Question", "name": "What is phyto-molecular therapy?", "acceptedAnswer": { "@type": "Answer", "text": "Phyto-molecular therapy is the medical use of isolated, pharmaceutical-grade plant compounds at precise therapeutic doses to treat specific disease mechanisms. Unlike herbal medicine or supplements, OPTM uses nano-concentrated active molecules (AKBA boswellic acids, curcumin-phospholipid complexes, andrographolide) with documented clinical trial evidence. It is distinct from standard herbal medicine in the same way a pharmaceutical drug is distinct from a food." } },
-        { "@type": "Question", "name": "Is phytotherapy scientifically proven?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM's phyto-molecular compounds are backed by 120+ peer-reviewed publications. Boswellic acids (AKBA) have 12 randomised controlled trials showing clinical equivalence to NSAIDs. Curcumin-phospholipid complex is equivalent to ibuprofen per Cochrane Review. Dr. Ganguly received the Rose of Paracelsus — Europe's most prestigious medical honour — for this research." } },
-        { "@type": "Question", "name": "Is phyto-molecular therapy safe?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — significantly safer than NSAIDs, steroids, or opioids. OPTM's compounds have less than 5% mild side effects (occasional GI sensitivity), no cardiovascular risk, no addiction risk, and are actually protective of cartilage. NSAIDs by comparison cause GI side effects in 30–40% of patients and increase cardiovascular risk." } },
-        { "@type": "Question", "name": "What conditions does phytotherapy treat?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM's phyto-molecular protocol treats chronic musculoskeletal conditions including knee osteoarthritis (Grade 1–3), cervical spondylosis, degenerative disc disease, sciatica, bursitis, tendonitis, chronic back pain, and fibrosis. The compounds are selected based on each patient's biomarker profile." } },
-        { "@type": "Question", "name": "Where can I get phytotherapy near me in India?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers advanced phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Book a ₹990 biomarker assessment online or call +91-9555-9555-95." } },
-        { "@type": "Question", "name": "How quickly does phytotherapy work for pain?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience 40–60% pain reduction within 2–3 weeks of starting OPTM's phyto-molecular protocol. This is because the compounds rapidly reduce inflammatory cytokines (IL-6, TNF-α). Structural regeneration occurs over 12–16 weeks. This is faster than post-surgical recovery which typically takes 6–12 months." } },
+        { "@type": "Question", "name": "Is phytotherapy scientifically proven?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM's phyto-molecular compounds are backed by 120+ peer-reviewed publications. Boswellic acids (AKBA) have 12 randomised controlled trials showing clinical equivalence to NSAIDs. Curcumin-phospholipid complex is equivalent to ibuprofen per Cochrane Review. Dr. Ganguly received the Rose of Paracelsus â€” Europe's most prestigious medical honour â€” for this research." } },
+        { "@type": "Question", "name": "Is phyto-molecular therapy safe?", "acceptedAnswer": { "@type": "Answer", "text": "Yes â€” significantly safer than NSAIDs, steroids, or opioids. OPTM's compounds have less than 5% mild side effects (occasional GI sensitivity), no cardiovascular risk, no addiction risk, and are actually protective of cartilage. NSAIDs by comparison cause GI side effects in 30â€“40% of patients and increase cardiovascular risk." } },
+        { "@type": "Question", "name": "What conditions does phytotherapy treat?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM's phyto-molecular protocol treats chronic musculoskeletal conditions including knee osteoarthritis (Grade 1â€“3), cervical spondylosis, degenerative disc disease, sciatica, bursitis, tendonitis, chronic back pain, and fibrosis. The compounds are selected based on each patient's biomarker profile." } },
+        { "@type": "Question", "name": "Where can I get phytotherapy near me in India?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers advanced phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Book a â‚¹ biomarker assessment online or call +91-9555-9555-95." } },
+        { "@type": "Question", "name": "How quickly does phytotherapy work for pain?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience 40â€“60% pain reduction within 2â€“3 weeks of starting OPTM's phyto-molecular protocol. This is because the compounds rapidly reduce inflammatory cytokines (IL-6, TNF-Î±). Structural regeneration occurs over 12â€“16 weeks. This is faster than post-surgical recovery which typically takes 6â€“12 months." } },
       ]
     };
 
@@ -75,12 +75,12 @@ export default function AdvancedPhytotherapyPage() {
           { name: "Advanced Phytotherapy", url: "/advanced-phytotherapy" }
         ]}
         faqs={[
-          { q: "What is phyto-molecular therapy?", a: "Phyto-molecular therapy uses isolated, pharmaceutical-grade plant compounds at therapeutic concentrations. OPTM's nano-curcumin is 29× more bioavailable than standard turmeric extract." },
+          { q: "What is phyto-molecular therapy?", a: "Phyto-molecular therapy uses isolated, pharmaceutical-grade plant compounds at therapeutic concentrations. OPTM's nano-curcumin is 29Ã— more bioavailable than standard turmeric extract." },
           { q: "Is phytotherapy scientifically proven to work?", a: "Yes. OPTM's compounds are backed by 120+ peer-reviewed publications. Boswellic acids (AKBA) have 12 RCTs showing clinical equivalence to NSAIDs. Dr. Ganguly received the Rose of Paracelsus." },
-          { q: "How quickly does phytotherapy relieve pain?", a: "Most patients experience 40–60% pain reduction within 2–3 weeks. Structural tissue regeneration occurs over 12–16 weeks." },
+          { q: "How quickly does phytotherapy relieve pain?", a: "Most patients experience 40â€“60% pain reduction within 2â€“3 weeks. Structural tissue regeneration occurs over 12â€“16 weeks." },
           { q: "Is phytotherapy safe compared to painkillers?", a: "Significantly safer. OPTM's compounds have <5% mild GI sensitivity, no cardiovascular risk, no addiction potential, and are protective of cartilage." },
-          { q: "What conditions does phytotherapy treat?", a: "Knee osteoarthritis (Grade 1–3), cervical spondylosis, degenerative disc disease, sciatica, chronic back pain, bursitis, tendonitis, frozen shoulder, and fibrosis." },
-          { q: "Where can I get phyto-molecular therapy near me in India?", a: "OPTM clinics in Delhi (+91-11-4059-5555), Kolkata (+91-33-4008-5555), and Panchkula (+91-99886-23407). ₹990 biomarker assessment." },
+          { q: "What conditions does phytotherapy treat?", a: "Knee osteoarthritis (Grade 1â€“3), cervical spondylosis, degenerative disc disease, sciatica, chronic back pain, bursitis, tendonitis, frozen shoulder, and fibrosis." },
+          { q: "Where can I get phyto-molecular therapy near me in India?", a: "OPTM clinics in Delhi (+91-11-4059-5555), Kolkata (+91-33-4008-5555), and Panchkula (+91-99886-23407). â‚¹ biomarker assessment." },
         ]}
       />
       <BreadcrumbSchema 
@@ -439,7 +439,7 @@ export default function AdvancedPhytotherapyPage() {
                   </div>
                 </div>
                 <p className="text-gray-700 text-sm leading-relaxed mb-3">{compound.benefit}</p>
-                <div className="text-xs font-semibold text-green-700">📚 {compound.research}</div>
+                <div className="text-xs font-semibold text-green-700">ðŸ“š {compound.research}</div>
               </motion.div>
             ))}
           </div>
@@ -472,7 +472,7 @@ export default function AdvancedPhytotherapyPage() {
                 <div className="bg-white rounded-xl p-6 shadow-md">
                   <div className="flex items-start">
                     <div className="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0 mt-1">
-                      <span className="text-red-600 font-bold text-xl">×</span>
+                      <span className="text-red-600 font-bold text-xl">Ã—</span>
                     </div>
                     <div>
                       <h3 className="font-bold text-gray-900 mb-2">{t('phytotherapy.nsaidsTitle')}</h3>
@@ -484,7 +484,7 @@ export default function AdvancedPhytotherapyPage() {
                 <div className="bg-white rounded-xl p-6 shadow-md">
                   <div className="flex items-start">
                     <div className="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0 mt-1">
-                      <span className="text-red-600 font-bold text-xl">×</span>
+                      <span className="text-red-600 font-bold text-xl">Ã—</span>
                     </div>
                     <div>
                       <h3 className="font-bold text-gray-900 mb-2">{t('phytotherapy.opioidsTitle')}</h3>
@@ -496,7 +496,7 @@ export default function AdvancedPhytotherapyPage() {
                 <div className="bg-white rounded-xl p-6 shadow-md">
                   <div className="flex items-start">
                     <div className="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0 mt-1">
-                      <span className="text-red-600 font-bold text-xl">×</span>
+                      <span className="text-red-600 font-bold text-xl">Ã—</span>
                     </div>
                     <div>
                       <h3 className="font-bold text-gray-900 mb-2">{t('phytotherapy.steroidsTitle')}</h3>
@@ -612,7 +612,7 @@ export default function AdvancedPhytotherapyPage() {
               {
                 authors: "Ganguly A",
                 year: "2019",
-                title: "Role of Jumpstart Nutrition®, a Dietary Supplement, to Ameliorate Calcium-to-Phosphorus Ratio and Parathyroid Hormone of Patients with Osteoarthritis",
+                title: "Role of Jumpstart NutritionÂ®, a Dietary Supplement, to Ameliorate Calcium-to-Phosphorus Ratio and Parathyroid Hormone of Patients with Osteoarthritis",
                 journal: "Med Sci (Basel)",
                 volume: "7(12)",
                 pages: "105",
@@ -621,7 +621,7 @@ export default function AdvancedPhytotherapyPage() {
               {
                 authors: "Ganguly A, et al.",
                 year: "2024",
-                title: "Investigation of outcome measures and anomalous lower extremity in osteoarthritis patients with Jumpstart Nutrition® supplementation",
+                title: "Investigation of outcome measures and anomalous lower extremity in osteoarthritis patients with Jumpstart NutritionÂ® supplementation",
                 journal: "Caspian J Intern Med",
                 volume: "15(1)",
                 pages: "162-173",
@@ -741,9 +741,9 @@ export default function AdvancedPhytotherapyPage() {
             </motion.button>
 
             <div className="mt-8 flex flex-wrap justify-center items-center gap-6 text-green-100 text-sm">
-              <span>✅ {t('phytotherapy.ctaNatural')}</span>
-              <span>✅ {t('phytotherapy.ctaZeroSideEffects')}</span>
-              <span>✅ {t('phytotherapy.ctaSuccessRate')}</span>
+              <span>âœ… {t('phytotherapy.ctaNatural')}</span>
+              <span>âœ… {t('phytotherapy.ctaZeroSideEffects')}</span>
+              <span>âœ… {t('phytotherapy.ctaSuccessRate')}</span>
             </div>
           </motion.div>
         </div>
@@ -751,3 +751,4 @@ export default function AdvancedPhytotherapyPage() {
     </div>
   );
 }
+

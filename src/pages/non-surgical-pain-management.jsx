@@ -1,4 +1,4 @@
-
+﻿
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Shield, Heart, Activity, XCircle, Brain } from 'lucide-react';
@@ -37,10 +37,10 @@ export default function NonSurgicalPainManagementPage() {
     { question: "How long does non-surgical pain management take to work?", answer: "Most patients experience significant pain reduction within 2-4 weeks of starting treatment. Full recovery typically takes 8-12 weeks depending on the condition and severity." },
     { question: "What conditions can be treated without surgery?", answer: "We treat a wide range of conditions including knee osteoarthritis, back pain, slipped disc, sciatica, cervical spondylosis, muscle fibrosis, and other chronic pain conditions." },
     { question: "Is non-surgical pain treatment safe for everyone?", answer: "Our treatments are natural and non-invasive with minimal risk. We conduct a comprehensive AI biomarker assessment first to ensure the protocol is safe for your specific health profile." },
-    { question: "How does non-surgical treatment differ from pain medication?", answer: "Pain medications mask symptoms temporarily without addressing the underlying cause. Non-surgical treatment at OPTM targets the root biological drivers — inflammation, muscle degeneration, and metabolic dysfunction — leading to lasting relief rather than temporary suppression." },
+    { question: "How does non-surgical treatment differ from pain medication?", answer: "Pain medications mask symptoms temporarily without addressing the underlying cause. Non-surgical treatment at OPTM targets the root biological drivers â€” inflammation, muscle degeneration, and metabolic dysfunction â€” leading to lasting relief rather than temporary suppression." },
     { question: "Will I need to take time off work for treatment?", answer: "Most treatments require minimal downtime. Phyto-molecular therapy sessions are typically 45-60 minutes and can be scheduled around your work day. Some patients benefit from 1-2 days of light activity after intensive sessions, but most resume normal activities immediately." },
     { question: "What if non-surgical treatment doesn't work for me?", answer: "Our AI diagnostic system achieves 97% accuracy in identifying the root cause, so treatment failure is rare. If you do not respond to the initial protocol, we reassess your biomarkers and adjust the approach. Surgery remains an option, but we exhaust all non-surgical avenues first." },
-    { question: "Are the results of non-surgical treatment permanent?", answer: "For most patients, yes. Because we treat the underlying biological cause — not just symptoms — the results are lasting. We provide maintenance protocols and periodic monitoring to prevent recurrence and keep your biomarkers in the healthy range." },
+    { question: "Are the results of non-surgical treatment permanent?", answer: "For most patients, yes. Because we treat the underlying biological cause â€” not just symptoms â€” the results are lasting. We provide maintenance protocols and periodic monitoring to prevent recurrence and keep your biomarkers in the healthy range." },
   ];
 
   return (
@@ -61,7 +61,7 @@ export default function NonSurgicalPainManagementPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <Shield className="w-16 h-16 mx-auto mb-4 text-green-200" />
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4">Non-Surgical Pain Management – Pain Therapy & Rehabilitation</h1>
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4">Non-Surgical Pain Management â€“ Pain Therapy & Rehabilitation</h1>
             <p className="text-xl sm:text-2xl text-green-100 max-w-4xl mx-auto">
               Discover safe, drug-free alternatives to surgery for chronic back pain, knee pain, sciatica & joint conditions. 98% avoid invasive procedures.
             </p>
@@ -79,7 +79,7 @@ export default function NonSurgicalPainManagementPage() {
       <section className="py-16 sm:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">The Hidden Risks of "Quick-Fix" Surgery – Why Choose Pain Therapy & Rehabilitation</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">The Hidden Risks of "Quick-Fix" Surgery â€“ Why Choose Pain Therapy & Rehabilitation</h2>
             <p className="mt-4 text-lg text-gray-600">Surgery should be a last resort, not the first option. It often comes with risks that are overlooked. OPTM's non-surgical alternatives treat the root cause safely.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -153,7 +153,7 @@ export default function NonSurgicalPainManagementPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Your Non-Surgical Treatment Journey</h2>
-            <p className="mt-4 text-lg text-gray-600">From first assessment to lasting relief — here is what to expect.</p>
+            <p className="mt-4 text-lg text-gray-600">From first assessment to lasting relief â€” here is what to expect.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div className="text-center">
@@ -197,7 +197,7 @@ export default function NonSurgicalPainManagementPage() {
               <div key={i} className="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-100 transition-colors flex justify-between items-center">
                   {faq.question}
-                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed">{faq.answer}</div>}
               </div>
@@ -229,3 +229,5 @@ export default function NonSurgicalPainManagementPage() {
     </div>
   );
 }
+
+

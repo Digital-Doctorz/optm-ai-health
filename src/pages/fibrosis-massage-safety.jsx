@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { CheckCircle, AlertTriangle, Clock, ArrowRight, Activity } from 'lucide-react';
 import AppointmentModal from '@/components/AppointmentModal';
 import SEOOptimizer from '@/components/SEOOptimizer';
@@ -97,7 +97,7 @@ export default function FibrosisMassageSafety() {
         <div className="prose prose-lg max-w-none text-gray-700">
           <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Why Do You Need Fibrosis Massage?</h2>
           <p>
-            After any surgery—whether it's a knee replacement, C-section, or ligament repair—your body creates collagen fibers to close the wound. This is called <strong>scar tissue</strong>. 
+            After any surgeryâ€”whether it's a knee replacement, C-section, or ligament repairâ€”your body creates collagen fibers to close the wound. This is called <strong>scar tissue</strong>. 
           </p>
           <p>
             While necessary for healing, this tissue is messy and disorganized. It can glue layers of muscle and skin together (adhesions), leading to:
@@ -174,12 +174,12 @@ export default function FibrosisMassageSafety() {
             Fibrosis massage is beneficial for anyone recovering from surgery or injury who has developed adhesions, restricted movement, or chronic pulling sensations. Common scenarios include:
           </p>
           <ul className="list-disc pl-6 space-y-2 mb-8">
-            <li><strong>Knee replacement or ACL repair</strong> — scar tissue restricting full extension or flexion of the knee joint, often leading to chronic pain and limping.</li>
-            <li><strong>C-section or abdominal surgery</strong> — internal adhesions causing discomfort, bloating, or pulling sensations with movement.</li>
-            <li><strong>Rotator cuff or shoulder surgery</strong> — frozen shoulder symptoms caused by fibrotic tissue limiting range of motion.</li>
-            <li><strong>Spinal surgery (laminectomy, fusion)</strong> — epidural fibrosis and nerve root tethering causing persistent back or leg pain.</li>
-            <li><strong>Sports injuries</strong> — repetitive strain injuries where muscle fibrosis develops from chronic micro-trauma rather than a single surgical event.</li>
-            <li><strong>Burn scars</strong> — hypertrophic scarring that restricts movement and causes cosmetic concern.</li>
+            <li><strong>Knee replacement or ACL repair</strong> â€” scar tissue restricting full extension or flexion of the knee joint, often leading to chronic pain and limping.</li>
+            <li><strong>C-section or abdominal surgery</strong> â€” internal adhesions causing discomfort, bloating, or pulling sensations with movement.</li>
+            <li><strong>Rotator cuff or shoulder surgery</strong> â€” frozen shoulder symptoms caused by fibrotic tissue limiting range of motion.</li>
+            <li><strong>Spinal surgery (laminectomy, fusion)</strong> â€” epidural fibrosis and nerve root tethering causing persistent back or leg pain.</li>
+            <li><strong>Sports injuries</strong> â€” repetitive strain injuries where muscle fibrosis develops from chronic micro-trauma rather than a single surgical event.</li>
+            <li><strong>Burn scars</strong> â€” hypertrophic scarring that restricts movement and causes cosmetic concern.</li>
           </ul>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Signs of Healthy vs. Problematic Scar Healing</h2>
@@ -211,7 +211,7 @@ export default function FibrosisMassageSafety() {
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Types of Fibrosis: Superficial vs. Deep</h2>
           <p>
-            Fibrosis can affect different tissue layers, and each type requires a different approach. <strong>Superficial fibrosis</strong> involves the skin and subcutaneous layers — easily accessible but often more visible. <strong>Deep fibrosis</strong> affects muscle, fascia, and even organ surfaces, requiring specialized techniques to access safely.
+            Fibrosis can affect different tissue layers, and each type requires a different approach. <strong>Superficial fibrosis</strong> involves the skin and subcutaneous layers â€” easily accessible but often more visible. <strong>Deep fibrosis</strong> affects muscle, fascia, and even organ surfaces, requiring specialized techniques to access safely.
           </p>
           <p>
             The OPTM Phyto-Molecular protocol is uniquely effective for deep fibrosis because the plant-based active compounds penetrate through multiple tissue layers, reaching adhesions that manual massage alone cannot access. This is particularly important for conditions like frozen shoulder, where deep capsular fibrosis is the primary driver of restricted movement.
@@ -244,7 +244,7 @@ export default function FibrosisMassageSafety() {
             onClick={() => window.location.href = 'tel:+919555955595'}
             className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg inline-flex items-center"
           >
-            Check My Fibrosis Safety - ₹990
+            Check My Fibrosis Safety - â‚¹
             <ArrowRight className="ml-2 w-5 h-5" />
           </button>
         </div>
@@ -257,3 +257,4 @@ export default function FibrosisMassageSafety() {
     </div>
   );
 }
+
