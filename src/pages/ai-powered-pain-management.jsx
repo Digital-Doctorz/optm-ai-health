@@ -37,9 +37,9 @@ export default function AIPoweredPainManagementPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <Brain className="w-16 h-16 mx-auto mb-4 text-green-400" />
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4">AI-Powered Pain Management – The Future of Diagnosis is Here</h1>
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4">AI-Powered Pain Management: Biomarker-Based Diagnosis for Chronic Pain</h1>
             <p className="text-xl sm:text-2xl text-gray-300 max-w-4xl mx-auto">
-              Our AI diagnostics system uses 40+ biomarker analysis to reveal the true biological source of your chronic pain. 97% accuracy.
+              Our AI diagnostics system uses 60+ biomarker analysis to reveal the true biological source of your chronic pain. 97% accuracy.
             </p>
             <button 
               onClick={() => window.location.href = 'tel:+919555955595'}

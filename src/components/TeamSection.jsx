@@ -157,7 +157,7 @@ export default function TeamSection() {
                           backgroundImage: `url(${member.image})`
                         }}
                       >
-                         <img src={member.image} alt={`Profile of ${member.name}, ${member.title} at OPTM Healthcare`} className="w-full h-full rounded-full object-cover opacity-0" loading="lazy" onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }} />
+                         <img src={member.image} alt={`Profile of ${member.name}, ${member.title} at OPTM Healthcare`} width="96" height="96" className="w-full h-full rounded-full object-cover opacity-0" loading="lazy" onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }} />
                       </div>
                       <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-[#0077b5] rounded-[8px] flex items-center justify-center shadow-lg transform group-hover:scale-110 transition-transform">
                         <Linkedin className="w-4 h-4 text-white" />
@@ -249,7 +249,7 @@ export default function TeamSection() {
                                 backgroundImage: `url(${teamMembers[currentCard].image})`
                               }}
                             >
-                              <img src={teamMembers[currentCard].image} alt={`Profile of ${teamMembers[currentCard].name}, ${teamMembers[currentCard].title} at OPTM Healthcare`} className="w-full h-full rounded-full object-cover opacity-0" loading="lazy" onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }} />
+                              <img src={teamMembers[currentCard].image} alt={`Profile of ${teamMembers[currentCard].name}, ${teamMembers[currentCard].title} at OPTM Healthcare`} width="128" height="128" className="w-full h-full rounded-full object-cover opacity-0" loading="lazy" onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }} />
                             </div>
                             <div className="absolute -bottom-2 -right-2 w-10 h-10 bg-[#0077b5] rounded-[10px] flex items-center justify-center shadow-lg transform group-hover:scale-110 transition-transform">
                               <Linkedin className="w-5 h-5 text-white" />

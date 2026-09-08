@@ -5,6 +5,7 @@ import { Phone } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import EvidenceBlock from '../components/EvidenceBlock';
 import PageSchema from '../components/PageSchema';
 
 const PAAItem = ({ q, a, color = "green" }) => {
@@ -57,7 +58,7 @@ export default function KneeOANaturalTreatment() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Can Knee Osteoarthritis Be Reversed Naturally? | OPTM Healthcare"
-        description="Clinical evidence shows Grade 1–3 knee OA can be reversed with phyto-molecular therapy. 89% of 50,000+ patients avoided surgery. AI biomarker diagnostics available in Delhi, Kolkata, and Panchkula."
+        description="Clinical evidence shows Grade 1–3 knee OA can be reversed with phyto-molecular therapy. 89% of 10,000+ patients avoided surgery. AI biomarker diagnostics available in Delhi, Kolkata, and Panchkula."
         keywords="knee osteoarthritis natural treatment, reverse knee arthritis naturally, knee OA reversal, non-surgical osteoarthritis treatment, natural knee arthritis cure India"
         schemaData={schema}
       />
@@ -233,7 +234,7 @@ export default function KneeOANaturalTreatment() {
             {[
               {
                 q: "Can knee arthritis be cured without surgery?",
-                a: "Yes — for Grade 1, 2, and most Grade 3 knee osteoarthritis. OPTM Healthcare uses phyto-molecular therapy and AI biomarker diagnostics to reverse OA naturally. 89% of 50,000+ patients avoided surgery. Call +91-9555-9555-95 to book a ₹990 assessment."
+                a: "Yes — for Grade 1, 2, and most Grade 3 knee osteoarthritis. OPTM Healthcare uses phyto-molecular therapy and AI biomarker diagnostics to reverse OA naturally. 89% of 10,000+ patients avoided surgery. Call +91-9555-9555-95 to book a ₹990 assessment."
               },
               {
                 q: "What natural treatment works for knee osteoarthritis near me?",
@@ -304,6 +305,8 @@ export default function KneeOANaturalTreatment() {
           </div>
         </div>
       </section>
+
+      <EvidenceBlock />
 
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center">

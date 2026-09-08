@@ -78,7 +78,7 @@ const PER_ROUTE_PAGE_DATA = {
   '/': {
     video: {
       name: 'OPTM Healthcare — Non-Surgical Pain Management',
-      description: 'Learn about OPTM Healthcare\'s AI-powered non-surgical pain management approach. 100,000+ patients treated.',
+      description: 'Learn about OPTM Healthcare\'s AI-powered non-surgical pain management approach. 10,000+ patients treated.',
       contentUrl: 'https://www.youtube.com/watch?v=ppkCZRvpgvI',
       embedUrl: 'https://www.youtube.com/embed/ppkCZRvpgvI',
       uploadDate: '2020-01-01',

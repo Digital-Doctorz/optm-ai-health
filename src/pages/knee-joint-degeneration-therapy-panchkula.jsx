@@ -108,7 +108,7 @@ export default function KneeJointDegenerationPanchkula() {
     {
       step: "01",
       title: "AI Biomarker Analysis",
-      description: "Advanced blood testing analyzes 50+ biomarkers including muscle enzymes (CK, LDH), inflammatory markers (CRP, ESR), and metabolic indicators. Our AI determines your 'muscle age' and identifies the exact cause of cartilage breakdown.",
+      description: "Advanced blood testing analyzes 60+ biomarkers including muscle enzymes (CK, LDH), inflammatory markers (CRP, ESR), and metabolic indicators. Our AI determines your 'muscle age' and identifies the exact cause of cartilage breakdown.",
       duration: "Day 1",
       icon: Brain
     },

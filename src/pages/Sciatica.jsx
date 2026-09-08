@@ -254,6 +254,8 @@ export default function SciaticaPage() {
               <img
                 src="https://images.unsplash.com/photo-1584308972272-9e4e7685e80f?auto=format&fit=crop&w=800&q=80"
                 alt="Patient with sciatica experiencing severe leg pain and limited mobility"
+                width="800"
+                height="533"
                 className="rounded-2xl shadow-2xl"
                 loading="lazy"
                 onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.currentTarget); img.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
@@ -292,6 +294,8 @@ export default function SciaticaPage() {
               <img
                 src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=800&q=80"
                 alt="Diagram showing sciatic nerve compression due to muscle degeneration"
+                width="800"
+                height="533"
                 className="rounded-2xl shadow-xl"
                 loading="lazy"
                 onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.currentTarget); img.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
@@ -393,7 +397,7 @@ export default function SciaticaPage() {
             <p className="text-lg text-gray-600 mb-8 text-center">Your personalised recovery journey, broken down week by week</p>
             <div className="space-y-4">
               {[
-                { phase: "Week 1–2", title: "Initial Assessment & Diagnosis", detail: "Comprehensive AI biomarker blood panel, physical examination, gait analysis, and nerve function assessment. Your personalised treatment protocol is generated. 40+ biomarkers measured including IL-6, TNF-α, CRP, muscle age index." },
+                { phase: "Week 1–2", title: "Initial Assessment & Diagnosis", detail: "Comprehensive AI biomarker blood panel, physical examination, gait analysis, and nerve function assessment. Your personalised treatment protocol is generated. 60+ biomarkers measured including IL-6, TNF-α, CRP, muscle age index." },
                 { phase: "Week 2–4", title: "Active Inflammation Reduction", detail: "Pharmaceutical-grade phyto-molecular therapy begins. Most patients report 40–60% reduction in radiating leg pain. Sleep quality improves significantly. Night pain and morning stiffness decrease." },
                 { phase: "Week 4–8", title: "Nerve Healing & Muscle Rehabilitation", detail: "Movement RX protocol begins with gentle nerve-flossing exercises. Core strengthening and postural correction work starts. Pain-free walking distance increases. Sitting tolerance improves from minutes to hours." },
                 { phase: "Week 8–12", title: "Functional Restoration", detail: "Advanced strengthening and proprioceptive training. Return to normal activities including work, driving, and light exercise. Follow-up biomarker panel confirms reduced inflammation markers." },

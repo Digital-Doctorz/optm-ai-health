@@ -117,7 +117,7 @@ const BioMuscleIndexPage = () => {
     {
       step: '01',
       title: 'Biomarker Normalization',
-      description: 'All 24 biomarkers are standardized to z-scores using control-group means and pooled standard deviations, enabling cross-domain comparison.'
+      description: 'All 60+ biomarkers are standardized to z-scores using control-group means and pooled standard deviations, enabling cross-domain comparison.'
     },
     {
       step: '02',
@@ -188,7 +188,7 @@ const BioMuscleIndexPage = () => {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
     "name": "BioMuscle Index - Biological Aging Assessment",
-    "description": "The BioLeg Clock measures the biological age of your lower limbs using 24 circulating biomarkers across 7 domains. Developed and validated in Kolkata, India and published in Aging (2026).",
+    "description": "The BioLeg Clock measures the biological age of your lower limbs using 60+ circulating biomarkers across 7 domains. Developed and validated in Kolkata, India and published in Aging (2026).",
     "about": {
       "@type": "MedicalCondition",
       "name": "Lower Limb Biological Aging",
@@ -206,11 +206,11 @@ const BioMuscleIndexPage = () => {
   const faqData = [
     {
       question: "What is the BioLeg Clock?",
-      answer: "The BioLeg Clock is a biological aging assessment tool that measures the age of your lower limbs using 24 circulating biomarkers. It provides a biological leg age compared to your chronological age, helping identify accelerated aging in the lower extremities."
+      answer: "The BioLeg Clock is a biological aging assessment tool that measures the age of your lower limbs using 60+ circulating biomarkers. It provides a biological leg age compared to your chronological age, helping identify accelerated aging in the lower extremities."
     },
     {
       question: "How is the test performed?",
-      answer: "The test uses a simple fasting blood draw to analyze 24 biomarkers across 7 physiological domains. No special preparation is needed beyond fasting for 8-12 hours prior to the test."
+      answer: "The test uses a simple fasting blood draw to analyze 60+ biomarkers across 7 physiological domains. No special preparation is needed beyond fasting for 8-12 hours prior to the test."
     },
     {
       question: "What does a higher biological age mean?",
@@ -239,7 +239,7 @@ const BioMuscleIndexPage = () => {
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-                Beyond the Birthday Cake
+                Bio Musculo Index: AI-Powered Muscle Health Assessment
               </h1>
 
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
@@ -283,8 +283,11 @@ const BioMuscleIndexPage = () => {
                 <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-gray-200">
                   <img
                     src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200&h=800&fit=crop"
-                    alt="BioLeg Clock - biological age assessment using 24 circulating biomarkers across 7 domains"
+                    alt="BioLeg Clock - biological age assessment using 60+ circulating biomarkers across 7 domains"
+                    width="1200"
+                    height="800"
                     className="w-full h-64 object-cover rounded-3xl"
+                    loading="lazy"
                   />
                   <div className="p-6 bg-white rounded-3xl">
                     <div className="flex items-center gap-4 mb-4">
@@ -523,7 +526,7 @@ const BioMuscleIndexPage = () => {
             </div>
             <div className="flex items-center justify-center gap-2">
               <CheckCircle className="w-5 h-5" />
-              <span>40+ Biomarkers Analyzed</span>
+              <span>60+ Biomarkers Analyzed</span>
             </div>
             <div className="flex items-center justify-center gap-2">
               <CheckCircle className="w-5 h-5" />

@@ -284,11 +284,11 @@ export default function StaticGEOSchema() {
           "applicationCategory": "HealthApplication",
           "operatingSystem": "Web",
           "url": "https://optmhealthcare.com/bio-musculo-index",
-          "description": "Proprietary AI-powered blood biomarker diagnostic panel developed by Dr. Apurba Ganguly. Analyzes 40+ biomarkers including inflammatory markers (IL-6, TNF-α, CRP), oxidative stress indicators (MDA, SOD), and cartilage degradation markers (CTX-II, COMP) to calculate a composite Bio-Musculo Index score and generate personalized non-surgical treatment protocols.",
+          "description": "Proprietary AI-powered blood biomarker diagnostic panel developed by Dr. Apurba Ganguly. Analyzes 60+ biomarkers including inflammatory markers (IL-6, TNF-α, CRP), oxidative stress indicators (MDA, SOD), and cartilage degradation markers (CTX-II, COMP) to calculate a composite Bio-Musculo Index score and generate personalized non-surgical treatment protocols.",
           "creator": { "@id": "https://optmhealthcare.com/#dr-apurba-ganguly" },
           "provider": { "@id": "https://optmhealthcare.com/#organization" },
           "featureList": [
-            "40+ blood biomarker analysis",
+            "60+ blood biomarker analysis",
             "Muscle age calculation",
             "Inflammatory cascade profiling",
             "Oxidative stress assessment",

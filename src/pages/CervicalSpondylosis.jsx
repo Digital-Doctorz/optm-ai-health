@@ -220,7 +220,7 @@ export default function CervicalSpondylosisPage() {
             <p className="text-lg text-gray-600 mb-8 text-center">Our cervical spondylosis protocol targets the root cause of degeneration, not just the symptoms</p>
             <div className="space-y-4">
               {[
-                { phase: "Week 1–2", title: "AI Biomarker Diagnosis", detail: "Comprehensive blood panel measuring 40+ biomarkers including inflammatory markers (IL-6, CRP, TNF-α), muscle age index, and metabolic health indicators. Combined with physical examination and postural assessment." },
+                { phase: "Week 1–2", title: "AI Biomarker Diagnosis", detail: "Comprehensive blood panel measuring 60+ biomarkers including inflammatory markers (IL-6, CRP, TNF-α), muscle age index, and metabolic health indicators. Combined with physical examination and postural assessment." },
                 { phase: "Week 2–6", title: "Inflammation Control & Pain Relief", detail: "Pharmaceutical-grade phyto-molecular compounds including AKBA boswellic acids and curcumin-phospholipid complexes target cervical inflammation. Most patients report significant pain reduction within 2–3 weeks." },
                 { phase: "Week 6–10", title: "Disc & Tissue Regeneration", detail: "Chondrocyte-activating compounds promote disc matrix repair. Movement RX begins with gentle cervical stabilization exercises. Postural correction work starts to address forward head posture." },
                 { phase: "Week 10–14", title: "Functional Restoration", detail: "Advanced strengthening of deep neck flexors and upper back muscles. Proprioceptive retraining for long-term postural correction. Most patients achieve full pain-free neck function." },
@@ -314,6 +314,8 @@ export default function CervicalSpondylosisPage() {
               <img
                 src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80"
                 alt="Patient suffering from cervical spondylosis"
+                width="800"
+                height="533"
                 className="rounded-2xl shadow-2xl"
                 loading="lazy"
               />

@@ -190,7 +190,7 @@ export default function ChronicPainTreatmentPage() {
             <p className="text-lg text-gray-600 mb-8 text-center">Every patient receives a personalised protocol, but here's a general timeline of what to expect</p>
             <div className="space-y-4">
               {[
-                { phase: "Week 1–2", title: "Diagnosis & Protocol Design", detail: "Comprehensive AI biomarker testing including 40+ markers. Physical examination and functional assessment. Personalised phyto-molecular protocol designed specifically for your biomarker profile." },
+                { phase: "Week 1–2", title: "Diagnosis & Protocol Design", detail: "Comprehensive AI biomarker testing including 60+ markers. Physical examination and functional assessment. Personalised phyto-molecular protocol designed specifically for your biomarker profile." },
                 { phase: "Week 2–6", title: "Active Treatment — Inflammation Control", detail: "Pharmaceutical-grade plant compounds administered at therapeutic doses. Most patients experience 40–60% pain reduction. Sleep quality improves. Dependence on painkillers begins to reduce." },
                 { phase: "Week 6–12", title: "Tissue Repair & Rehabilitation", detail: "Movement RX begins — targeted exercises to restore function and strength. Biomarker re-assessment to track progress. Continued phyto-molecular therapy for deep tissue healing." },
                 { phase: "Week 12–16", title: "Functional Restoration", detail: "Return to normal activities. Final biomarker panel confirms reduced inflammation. Maintenance protocol designed for long-term prevention. Most patients fully functional with minimal or no pain." },

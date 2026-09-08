@@ -236,7 +236,7 @@ export default function FrozenShoulderTherapyDelhi() {
               <div className="space-y-5">
                 <div className="bg-indigo-50 rounded-lg p-5">
                   <h3 className="font-bold text-gray-900 mb-2">Step 1: AI Biomarker Assessment</h3>
-                  <p className="text-gray-700 text-sm leading-relaxed">Our AI-powered blood analysis measures 40+ biomarkers including inflammatory markers, muscle age, and metabolic factors. This reveals the exact inflammatory state of your shoulder capsule and guides precise treatment selection.</p>
+                  <p className="text-gray-700 text-sm leading-relaxed">Our AI-powered blood analysis measures 60+ biomarkers including inflammatory markers, muscle age, and metabolic factors. This reveals the exact inflammatory state of your shoulder capsule and guides precise treatment selection.</p>
                 </div>
                 <div className="bg-blue-50 rounded-lg p-5">
                   <h3 className="font-bold text-gray-900 mb-2">Step 2: Phyto-Molecular Therapy for Adhesion Dissolution</h3>

@@ -5,6 +5,7 @@ import { Star, Quote, Phone } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import EvidenceBlock from '../components/EvidenceBlock';
 
 const schema = {
   "@context": "https://schema.org",
@@ -40,7 +41,7 @@ export default function PatientStoriesPage() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Patient Stories — Real People, Real Results | OPTM Healthcare"
-        description="Watch real patient video testimonials from OPTM Healthcare. 50,000+ patients who avoided surgery, reversed osteoarthritis, and found lasting pain relief. Delhi, Kolkata, and Panchkula."
+        description="Watch real patient video testimonials from OPTM Healthcare. 10,000+ patients who avoided surgery, reversed osteoarthritis, and found lasting pain relief. Delhi, Kolkata, and Panchkula."
         keywords="OPTM patient stories, knee replacement avoided, back pain recovery, patient testimonials India, non-surgical recovery stories"
         schemaData={schema}
       />
@@ -54,11 +55,11 @@ export default function PatientStoriesPage() {
               <Star className="w-4 h-4 text-yellow-400 fill-current" /> Real Patients, Real Results
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
-              Real Patients, Real Results
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-400 mt-2">Non-Surgical Recovery Journeys from Our Clinics</span>
+              Patient Success Stories: Real Results
+              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-400 mt-2">from Non-Surgical Pain Treatment</span>
             </h1>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto mb-8">
-              Watch real patient video testimonials from OPTM Healthcare. 50,000+ patients who avoided surgery, reversed osteoarthritis, and found lasting pain relief across Delhi, Kolkata, and Panchkula.
+              Watch real patient video testimonials from OPTM Healthcare. 10,000+ patients who avoided surgery, reversed osteoarthritis, and found lasting pain relief across Delhi, Kolkata, and Panchkula.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               {filters.map(f => (
@@ -110,6 +111,33 @@ export default function PatientStoriesPage() {
         </div>
       </section>
 
+      {/* Outcomes */}
+      <section className="py-16 bg-white">
+        <div className="max-w-5xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-6">What These Stories Have in Common</h2>
+          <p className="text-lg text-gray-600 text-center max-w-3xl mx-auto mb-10">
+            Every patient above was told surgery was their only option. Instead, each one followed OPTM's non-surgical protocol: an AI biomarker assessment to find the root cause, phyto-molecular therapy to correct the underlying biology, and Movement RX to prevent recurrence.
+          </p>
+          <div className="grid sm:grid-cols-3 gap-6">
+            {[
+              ["10,000+", "Patients treated since 2011"],
+              ["89%", "Avoided knee replacement surgery (2019–2024 cohort)"],
+              ["94–97%", "Reported treatment success (OPTM internal audit)"],
+            ].map(([val, label]) => (
+              <div key={label} className="bg-green-50 rounded-2xl p-6 text-center border border-green-100">
+                <div className="text-3xl font-bold text-green-700 mb-2">{val}</div>
+                <p className="text-sm text-gray-600">{label}</p>
+              </div>
+            ))}
+          </div>
+          <p className="text-xs text-gray-400 text-center mt-6">
+            Outcome figures are drawn from OPTM internal cohort and audit data. Individual results vary — see our{" "}
+            <Link to="/research" className="text-green-600 underline">research</Link> and{" "}
+            <Link to="/bio-musculo-index" className="text-green-600 underline">Bio-Musculo Index</Link> pages for methodology.
+          </p>
+        </div>
+      </section>
+
       {/* Silo Links */}
       <section className="py-12 bg-white text-center">
         <div className="max-w-4xl mx-auto px-4">
@@ -121,6 +149,8 @@ export default function PatientStoriesPage() {
           </div>
         </div>
       </section>
+
+      <EvidenceBlock />
 
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-green-700 to-emerald-700 text-white text-center">

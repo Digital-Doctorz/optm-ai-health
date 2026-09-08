@@ -5,6 +5,7 @@ import { CheckCircle, Phone, Microscope, Leaf, Users, Clock } from 'lucide-react
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import EvidenceBlock from '../components/EvidenceBlock';
 
 const schema = {
   "@context": "https://schema.org",
@@ -269,6 +270,8 @@ export default function KneeCartilageRepair() {
           </div>
         </div>
       </section>
+
+      <EvidenceBlock />
 
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-teal-600 to-cyan-700 text-white text-center">

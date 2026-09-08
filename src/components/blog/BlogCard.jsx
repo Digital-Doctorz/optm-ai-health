@@ -52,7 +52,10 @@ export default function BlogCard({ post }) {
                    <img 
                      src={post.authorImage || `https://i.pravatar.cc/100?u=${authorName}`} 
                      alt={authorName} 
+                     width="40"
+                     height="40"
                      className="w-full h-full object-cover"
+                     loading="lazy"
                      onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=100&q=80'; }}
                    />
                 </div>

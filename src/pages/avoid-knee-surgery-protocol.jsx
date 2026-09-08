@@ -25,7 +25,7 @@ export default function AvoidKneeSurgeryProtocol() {
       tag.setAttribute('content', content);
     };
 
-    createMetaTag('og:title', 'Knee Surgery a Lie? Non-Surgical Protocol Proves Doctors Wrong');
+    createMetaTag('og:title', 'How to Avoid Knee Surgery: Non-Surgical Protocol for Knee Pain');
     createMetaTag('og:description', 'AI-powered diagnostics + proven phytotherapy = measurable results. See how biomarker tracking proves healing without surgery.');
     createMetaTag('og:type', 'article');
 
@@ -33,7 +33,7 @@ export default function AvoidKneeSurgeryProtocol() {
     const schema = {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "Knee Surgery a Lie? How This Non-Surgical Protocol is Proving Doctors Wrong with Hard Data",
+      "headline": "How to Avoid Knee Surgery: Non-Surgical Protocol for Knee Pain",
       "description": "Revolutionary non-surgical osteoarthritis protocol using AI diagnostics and phytotherapy, backed by biomarker proof",
       "author": {
         "@type": "Person",
@@ -92,7 +92,7 @@ export default function AvoidKneeSurgeryProtocol() {
               </div>
               
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight mb-6">
-                Knee Surgery a <span className="text-yellow-300">Lie</span>? How This Non-Surgical Protocol is Proving Doctors Wrong
+                How to Avoid Knee Surgery: Non-Surgical Protocol for Knee Pain
               </h1>
               
               <p className="text-xl sm:text-2xl mb-8 text-red-100 font-semibold">

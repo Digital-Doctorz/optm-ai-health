@@ -18,7 +18,7 @@ export default function AboutUs() {
     "name": "Dr. Apurba Ganguly",
     "jobTitle": "Founder & Chief Scientist",
     "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
-    "description": "Pioneer in biochemical pain management and AI-driven diagnostics with over 45 years of research experience.",
+    "description": "Pioneer in biochemical pain management and AI-driven diagnostics with over 35 years of research experience.",
     "affiliation": {
       "@type": "Organization",
       "name": "OPTM Healthcare"
@@ -33,7 +33,7 @@ export default function AboutUs() {
   };
 
   const stats = [
-    { icon: Users, value: "100,000+", label: t('hero.trust2'), color: "text-blue-600", bg: "bg-blue-50" },
+    { icon: Users, value: "10,000+", label: t('hero.trust2'), color: "text-blue-600", bg: "bg-blue-50" },
     { icon: Award, value: "97%", label: t('hero.trust1'), color: "text-green-600", bg: "bg-green-50" },
     { icon: TrendingUp, value: "35+", label: t('expertise.yearsOfExcellence'), color: "text-purple-600", bg: "bg-purple-50" },
     { icon: Microscope, value: "120+", label: t('scientificRevolution.highlight1Title'), color: "text-orange-600", bg: "bg-orange-50" }
@@ -91,7 +91,7 @@ export default function AboutUs() {
                 {t('aboutUs.badge')}
               </div>
               <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-                About OPTM Healthcare – Pain Management Experts Since 2011
+                About OPTM Healthcare – Non-Surgical Pain Management Since 2011
               </h1>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
                 {t('aboutUs.heroSubtitle')}
@@ -201,7 +201,7 @@ export default function AboutUs() {
                   He Was Told It Couldn't Be Done. <span className="text-purple-600">He Did It Anyway.</span>
                 </h2>
                 <p className="text-lg text-gray-600 mb-4 leading-relaxed">
-                  In the 1980s, Dr. Apurba Ganguly — a PhD biochemist with a relentless obsession with <em>why</em> — started asking a question nobody else was asking: "What if chronic joint pain isn't primarily a joint problem?" Three decades, 100,000+ patients, and a European Medical Association award later, he has his answer. And yours.
+                  In the 1980s, Dr. Apurba Ganguly — a PhD biochemist with a relentless obsession with <em>why</em> — started asking a question nobody else was asking: "What if chronic joint pain isn't primarily a joint problem?" 35+ years, 10,000+ patients, and a European Medical Association award later, he has his answer. And yours.
                 </p>
                 <p className="text-lg text-gray-600 mb-8 leading-relaxed">
                   His research uncovered that most musculoskeletal pain begins with hidden muscle degeneration — a condition he termed <strong>MD-OADs</strong> — that standard MRIs and X-rays completely miss. His response? Build an AI that doesn't miss it. And then develop the world's most targeted plant-molecular therapy to reverse it.
@@ -232,7 +232,7 @@ export default function AboutUs() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">We Started Because the System Was Failing Real People</h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">Since 1989, one question has driven everything we do: <em>what if we could give people their lives back — without surgery, without steroids, and without a lifetime of painkillers?</em></p>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">Since 2011, one question has driven everything we do: <em>what if we could give people their lives back — without surgery, without steroids, and without a lifetime of painkillers?</em></p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-12">
@@ -260,7 +260,7 @@ export default function AboutUs() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold mb-4">The Four Things We'll Never Compromise On</h2>
-            <p className="text-gray-400 max-w-2xl mx-auto mb-6">These aren't values we put on a poster. They're the reason 100,000+ patients trusted us with their health.</p>
+            <p className="text-gray-400 max-w-2xl mx-auto mb-6">These aren't values we put on a poster. They're the reason 10,000+ patients trusted us with their health.</p>
             <div className="h-1 w-20 bg-green-500 mx-auto rounded-full"></div>
           </div>
           

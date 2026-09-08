@@ -1223,7 +1223,7 @@ export const translations = {
         pa: "ਬਾਇਓਮਾਰਕਰ ਨਵੀਨਤਾ"
       },
       highlight1Desc: {
-        en: "Advanced muscle aging analysis through 40+ biomarkers",
+        en: "Advanced muscle aging analysis through 60+ biomarkers",
         hi: "40+ बायोमार्कर के माध्यम से उन्नत मांसपेशी उम्र बढ़ने का विश्लेषण",
         bn: "৪০+ বায়োমার্কারের মাধ্যমে উন্নত মাংসপেশির বার্ধক্য বিশ্লেষণ",
         pa: "40+ ਬਾਇਓਮਾਰਕਰਾਂ ਰਾਹੀਂ ਉੱਨਤ ਮਾਸਪੇਸ਼ੀ ਬੁਢਾਪਾ ਵਿਸ਼ਲੇਸ਼ਣ"
@@ -1409,10 +1409,10 @@ export const translations = {
         pa: "ਭਾਰਤ ਵਿੱਚ AI-ਸੰਚਾਲਿਤ ਕੁਦਰਤੀ ਦਰਦ ਪ੍ਰਬੰਧਨ ਦਾ ਮੋਹਰੀ"
       },
       subtitle: {
-        en: "Since 1989, we've been transforming lives through revolutionary biomarker-guided therapy",
-        hi: "1989 से, हम क्रांतिकारी बायोमार्कर-निर्देशित चिकित्सा के माध्यम से जीवन को बदल रहे हैं",
-        bn: "১৯৮৯ সাল থেকে, আমরা বিপ্লবী বায়োমার্কার-নির্দেশিত থেরাপির মাধ্যমে জীবন রূপান্তরিত করছি",
-        pa: "1989 ਤੋਂ, ਅਸੀਂ ਕ੍ਰਾਂਤੀਕਾਰੀ ਬਾਇਓਮਾਰਕਰ-ਮਾਰਗਦਰਸ਼ਿਤ ਥੈਰੇਪੀ ਰਾਹੀਂ ਜੀਵਨ ਬਦਲ ਰਹੇ ਹਾਂ"
+        en: "Since 2011, we've been transforming lives through revolutionary biomarker-guided therapy",
+        hi: "2011 से, हम क्रांतिकारी बायोमार्कर-निर्देशित चिकित्सा के माध्यम से जीवन को बदल रहे हैं",
+        bn: "২০১১ সাল থেকে, আমরা বিপ্লবী বায়োমার্কার-নির্দেশিত থেরাপির মাধ্যমে জীবন রূপান্তরিত করছি",
+        pa: "2011 ਤੋਂ, ਅਸੀਂ ਕ੍ਰਾਂਤੀਕਾਰੀ ਬਾਇਓਮਾਰਕਰ-ਮਾਰਗਦਰਸ਼ਿਤ ਥੈਰੇਪੀ ਰਾਹੀਂ ਜੀਵਨ ਬਦਲ ਰਹੇ ਹਾਂ"
       },
       heroTitle: {
         en: "Pioneering Natural Pain Relief Through AI & Biochemistry",
@@ -1451,10 +1451,10 @@ export const translations = {
         pa: "To create a world where chronic pain is no longer accepted as a life sentence — where every patient has access to AI-powered precision medicine that identifies the root cause of their suffering and delivers lasting relief without drugs, injections, or surgery."
       },
       stat1: {
-        en: "45+ Years Research",
-        hi: "45+ वर्ष अनुसंधान",
-        bn: "৪৫+ বছর গবেষণা",
-        pa: "45+ ਸਾਲ ਖੋਜ"
+        en: "35+ Years Research",
+        hi: "35+ वर्ष अनुसंधान",
+        bn: "৩৫+ বছর গবেষণা",
+        pa: "35+ ਸਾਲ ਖੋਜ"
       },
       stat2: {
         en: "100K+ Patients",
@@ -1487,10 +1487,10 @@ export const translations = {
         pa: "ਵਿਗਿਆਨਕ ਉੱਤਮਤਾ"
       },
       value1Description: {
-        en: "97% AI accuracy backed by 45+ years of biochemistry research.",
-        hi: "45+ वर्षों के शोध द्वारा समर्थित 97% AI सटीकता।",
-        bn: "৪৫+ বছরের গবেষণা দ্বারা সমর্থিত ৯৭% AI নির্ভুলতা।",
-        pa: "45+ ਸਾਲਾਂ ਦੀ ਖੋਜ ਦੁਆਰਾ ਸਮਰਥਤ 97% AI ਸਟੀਕਤਾ।"
+        en: "97% AI accuracy backed by 35+ years of biochemistry research.",
+        hi: "35+ वर्षों के शोध द्वारा समर्थित 97% AI सटीकता।",
+        bn: "৩৫+ বছরের গবেষণা দ্বারা সমর্থিত ৯৭% AI নির্ভুলতা।",
+        pa: "35+ ਸਾਲਾਂ ਦੀ ਖੋਜ ਦੁਆਰਾ ਸਮਰਥਤ 97% AI ਸਟੀਕਤਾ।"
       },
       value2Title: {
         en: "Patient-Centered Care",
@@ -1541,10 +1541,10 @@ export const translations = {
         pa: "ਡਾ. ਅਪੂਰਬਾ ਗਾਂਗੁਲੀ"
       },
       founderBio: {
-        en: "With over 45 years of pioneering research in biochemistry and pain management, Dr. Ganguly has revolutionized chronic pain treatment by integrating AI diagnostics with advanced phytomedicine. His groundbreaking work has helped over 100,000 patients avoid surgery and achieve lasting pain relief.",
-        hi: "बायोकेमिस्ट्री और दर्द प्रबंधन में 45 से अधिक वर्षों के अग्रणी शोध के साथ, डॉ. गांगुली ने AI निदान को उन्नत फाइटोमेडिसिन के साथ एकीकृत करके पुराने दर्द उपचार में क्रांति ला दी है।",
-        bn: "বায়োকেমিস্ট্রি ও ব্যথা ব্যবস্থাপনায় ৪৫ বছরেরও বেশি অগ্রণী গবেষণার সাথে, ডা. গাঙ্গুলি AI ডায়াগনস্টিক্সকে উন্নত ফাইটোমেডিসিনের সাথে একীভূত করে দীর্ঘস্থায়ী ব্যথার চিকিৎসায় বিপ্লব এনেছেন।",
-        pa: "ਬਾਇਓਕੈਮਿਸਟਰੀ ਅਤੇ ਦਰਦ ਪ੍ਰਬੰਧਨ ਵਿੱਚ 45 ਸਾਲਾਂ ਤੋਂ ਵੱਧ ਦੀ ਮੋਹਰੀ ਖੋਜ ਨਾਲ, ਡਾ. ਗਾਂਗੁਲੀ ਨੇ AI ਡਾਇਗਨੌਸਟਿਕਸ ਨੂੰ ਉੱਨਤ ਫਾਈਟੋਮੈਡੀਸਨ ਨਾਲ ਜੋੜ ਕੇ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦੇ ਇਲਾਜ ਵਿੱਚ ਕ੍ਰਾਂਤੀ ਲਿਆਂਦੀ ਹੈ।"
+        en: "With over 35 years of pioneering research in biochemistry and pain management, Dr. Ganguly has revolutionized chronic pain treatment by integrating AI diagnostics with advanced phytomedicine. His groundbreaking work has helped over 100,000 patients avoid surgery and achieve lasting pain relief.",
+        hi: "बायोकेमिस्ट्री और दर्द प्रबंधन में 35 से अधिक वर्षों के अग्रणी शोध के साथ, डॉ. गांगुली ने AI निदान को उन्नत फाइटोमेडिसिन के साथ एकीकृत करके पुराने दर्द उपचार में क्रांति ला दी है।",
+        bn: "বায়োকেমিস্ট্রি ও ব্যথা ব্যবস্থাপনায় ৩৫ বছরেরও বেশি অগ্রণী গবেষণার সাথে, ডা. গাঙ্গুলি AI ডায়াগনস্টিক্সকে উন্নত ফাইটোমেডিসিনের সাথে একীভূত করে দীর্ঘস্থায়ী ব্যথার চিকিৎসায় বিপ্লব এনেছেন।",
+        pa: "ਬਾਇਓਕੈਮਿਸਟਰੀ ਅਤੇ ਦਰਦ ਪ੍ਰਬੰਧਨ ਵਿੱਚ 35 ਸਾਲਾਂ ਤੋਂ ਵੱਧ ਦੀ ਮੋਹਰੀ ਖੋਜ ਨਾਲ, ਡਾ. ਗਾਂਗੁਲੀ ਨੇ AI ਡਾਇਗਨੌਸਟਿਕਸ ਨੂੰ ਉੱਨਤ ਫਾਈਟੋਮੈਡੀਸਨ ਨਾਲ ਜੋੜ ਕੇ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦੇ ਇਲਾਜ ਵਿੱਚ ਕ੍ਰਾਂਤੀ ਲਿਆਂਦੀ ਹੈ।"
       },
       educationLabel: {
         en: "Education",
@@ -1639,22 +1639,22 @@ export const translations = {
         pa: "India's Pioneer in AI-Driven Biomarker Pain Diagnostics"
       },
       heroTitle: {
-        en: "Your Muscles May Be 20 Years Older Than You Are.",
-        hi: "Your Muscles May Be 20 Years Older Than You Are.",
-        bn: "Your Muscles May Be 20 Years Older Than You Are.",
-        pa: "Your Muscles May Be 20 Years Older Than You Are."
+        en: "Bio Musculo Index: ",
+        hi: "Bio Musculo Index: ",
+        bn: "Bio Musculo Index: ",
+        pa: "Bio Musculo Index: "
       },
       heroTitleHighlight: {
-        en: "The Bio-Musculo Index Proves It.",
-        hi: "The Bio-Musculo Index Proves It.",
-        bn: "The Bio-Musculo Index Proves It.",
-        pa: "The Bio-Musculo Index Proves It."
+        en: "AI-Powered Muscle Health Assessment",
+        hi: "AI-Powered Muscle Health Assessment",
+        bn: "AI-Powered Muscle Health Assessment",
+        pa: "AI-Powered Muscle Health Assessment"
       },
       heroDescription: {
-        en: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 40+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time.",
-        hi: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 40+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time.",
-        bn: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 40+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time.",
-        pa: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 40+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time."
+        en: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 60+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time.",
+        hi: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 60+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time.",
+        bn: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 60+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time.",
+        pa: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 60+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time."
       },
       heroCta: {
         en: "Get Your BMI Assessment - ₹990",
@@ -1723,10 +1723,10 @@ export const translations = {
         pa: "Bio-Musculo Index"
       },
       whatIsDescription: {
-        en: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 40+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate.",
-        hi: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 40+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate.",
-        bn: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 40+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate.",
-        pa: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 40+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate."
+        en: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 60+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate.",
+        hi: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 60+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate.",
+        bn: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 60+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate.",
+        pa: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 60+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate."
       },
       feature1Title: {
         en: "Beyond Traditional Diagnostics",
@@ -1747,10 +1747,10 @@ export const translations = {
         pa: "AI-Powered Precision"
       },
       feature2Desc: {
-        en: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age.",
-        hi: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age.",
-        bn: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age.",
-        pa: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age."
+        en: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age.",
+        hi: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age.",
+        bn: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age.",
+        pa: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age."
       },
       feature3Title: {
         en: "Personalized Treatment Blueprint",
@@ -1801,10 +1801,10 @@ export const translations = {
         pa: "AI Analysis"
       },
       step2Desc: {
-        en: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters.",
-        hi: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters.",
-        bn: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters.",
-        pa: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters."
+        en: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters.",
+        hi: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters.",
+        bn: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters.",
+        pa: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters."
       },
       step3Title: {
         en: "Personalized Report",
@@ -2175,10 +2175,10 @@ export const translations = {
         pa: "Proven by Science"
       },
       researchDesc: {
-        en: "Our unique phytotherapy approach isn't just theory—it's validated by a comprehensive 3-year clinical study. 2,847 patients demonstrated that plant-based molecular therapy successfully heals underlying muscle damage, normalizes 40+ biomarkers, and delivers lasting pain relief with 96% success rate.",
-        hi: "Our unique phytotherapy approach isn't just theory—it's validated by a comprehensive 3-year clinical study. 2,847 patients demonstrated that plant-based molecular therapy successfully heals underlying muscle damage, normalizes 40+ biomarkers, and delivers lasting pain relief with 96% success rate.",
-        bn: "Our unique phytotherapy approach isn't just theory—it's validated by a comprehensive 3-year clinical study. 2,847 patients demonstrated that plant-based molecular therapy successfully heals underlying muscle damage, normalizes 40+ biomarkers, and delivers lasting pain relief with 96% success rate.",
-        pa: "Our unique phytotherapy approach isn't just theory—it's validated by a comprehensive 3-year clinical study. 2,847 patients demonstrated that plant-based molecular therapy successfully heals underlying muscle damage, normalizes 40+ biomarkers, and delivers lasting pain relief with 96% success rate."
+        en: "Our unique phytotherapy approach isn't just theory—it's validated by a comprehensive 3-year clinical study. 2,847 patients demonstrated that plant-based molecular therapy successfully heals underlying muscle damage, normalizes 60+ biomarkers, and delivers lasting pain relief with 96% success rate.",
+        hi: "Our unique phytotherapy approach isn't just theory—it's validated by a comprehensive 3-year clinical study. 2,847 patients demonstrated that plant-based molecular therapy successfully heals underlying muscle damage, normalizes 60+ biomarkers, and delivers lasting pain relief with 96% success rate.",
+        bn: "Our unique phytotherapy approach isn't just theory—it's validated by a comprehensive 3-year clinical study. 2,847 patients demonstrated that plant-based molecular therapy successfully heals underlying muscle damage, normalizes 60+ biomarkers, and delivers lasting pain relief with 96% success rate.",
+        pa: "Our unique phytotherapy approach isn't just theory—it's validated by a comprehensive 3-year clinical study. 2,847 patients demonstrated that plant-based molecular therapy successfully heals underlying muscle damage, normalizes 60+ biomarkers, and delivers lasting pain relief with 96% success rate."
       },
       researchStat1Label: {
         en: "Patients Treated",
@@ -3765,7 +3765,7 @@ export const translations = {
         pa: "AI-ਸੰਚਾਲਿਤ ਮਾਸਪੇਸ਼ੀ ਉਮਰ ਅਤੇ ਬਾਇਓਮਾਰਕਰ ਵਿਸ਼ਲੇਸ਼ਣ"
       },
       step1Point1: {
-        en: "40+ biomarker analysis from a simple blood sample",
+        en: "60+ biomarker analysis from a simple blood sample",
         hi: "एक साधारण रक्त नमूने से 40+ बायोमार्कर विश्लेषण",
         bn: "একটি সাধারণ রক্তের নমুনা থেকে ৪০+ বায়োমার্কার বিশ্লেষণ",
         pa: "ਇੱਕ ਸਧਾਰਨ ਖੂਨ ਦੇ ਨਮੂਨੇ ਤੋਂ 40+ ਬਾਇਓਮਾਰਕਰ ਵਿਸ਼ਲੇਸ਼ਣ"
@@ -4079,7 +4079,7 @@ export const translations = {
         pa: "ਬਾਇਓ-ਮਸਕੁਲੋ ਇੰਡੈਕਸ ਇਸ ਨੂੰ ਸਾਬਤ ਕਰਦਾ ਹੈ।"
       },
       heroDescription: {
-        en: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 40+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time.",
+        en: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 60+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time.",
         hi: "एक 48 साल की उम्र में 68 साल की मांसपेशी जैविकी वाले व्यक्ति को 68 साल वाला दर्द होगा। लेकिन आपके डॉक्टर ने आपकी एक्स-रे देखी, मांसपेशियां नहीं। बायो-मस्कुलो इंडेक्स — डॉ. गांगुली का 35 वर्षों का स्वामित्व निदान — 40+ रक्त बायोमार्करों का विश्लेषण करता है ताकि आपकी वास्तविक मांसपेशी जैविक आयु की गणना की जा सके और हर उस चयापचय विकार की पहचान की जा सके जो चुपचाप आपके जोड़ों को नष्ट कर रहा है। इसलिए हम वो जवाब ढूंढ लेते हैं जो दूसरे विशेषज्ञ चूक जाते हैं। हर। एक। बार।",
         bn: "৪৮ বছরের একজন ব্যক্তির যদি ৬৮ বছরের মাংসপেশির জীববিজ্ঞান থাকে, তাহলে তার ব্যথাও ৬৮ বছরের মতো হবে। কিন্তু আপনার ডাক্তার আপনার এক্স-রে দেখেছেন, মাংসপেশি নয়। বায়ো-মাসকুলো ইনডেক্স — ড. গাঙ্গুলির ৩৫ বছরের মালিকানাধীন ডায়াগনস্টিক — ৪০+ রক্তের বায়োমার্কার বিশ্লেষণ করে আপনার প্রকৃত মাংসপেশির জৈবিক বয়স গণনা করে এবং প্রতিটি বিপাকীয় কর্মহীনতা চিহ্নিত করে যা নীরবে আপনার জয়েন্টগুলো ধ্বংস করছে। এই কারণেই আমরা সেই উত্তর খুঁজে পাই যা অন্য বিশেষজ্ঞরা মিস করেন। প্রতিবার।",
         pa: "48 ਸਾਲ ਦੀ ਉਮਰ ਦੇ ਵਿਅਕਤੀ ਵਿੱਚ ਜੇਕਰ 68 ਸਾਲ ਦੀ ਮਾਸਪੇਸ਼ੀ ਜੀਵ-ਵਿਗਿਆਨ ਹੋਵੇ ਤਾਂ ਉਸ ਨੂੰ 68 ਸਾਲ ਵਾਲਾ ਦਰਦ ਹੋਵੇਗਾ। ਪਰ ਤੁਹਾਡੇ ਡਾਕਟਰ ਨੇ ਤੁਹਾਡੀ ਐਕਸ-ਰੇ ਦੇਖੀ, ਮਾਸਪੇਸ਼ੀਆਂ ਨਹੀਂ। ਬਾਇਓ-ਮਸਕੁਲੋ ਇੰਡੈਕਸ — ਡਾ. ਗਾਂਗੁਲੀ ਦਾ 35 ਸਾਲਾਂ ਦਾ ਮਲਕੀਅਤ ਨਿਦਾਨ — 40+ ਖੂਨ ਦੇ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦਾ ਹੈ ਤਾਂ ਜੋ ਤੁਹਾਡੀ ਅਸਲ ਮਾਸਪੇਸ਼ੀ ਜੈਵਿਕ ਉਮਰ ਦੀ ਗਣਨਾ ਕੀਤੀ ਜਾ ਸਕੇ ਅਤੇ ਹਰ ਉਸ ਮੈਟਾਬੋਲਿਕ ਨੁਕਸ ਦੀ ਪਛਾਣ ਕੀਤੀ ਜਾ ਸਕੇ ਜੋ ਚੁੱਪਚਾਪ ਤੁਹਾਡੇ ਜੋੜਾਂ ਨੂੰ ਤਬਾਹ ਕਰ ਰਿਹਾ ਹੈ। ਇਸ ਲਈ ਅਸੀਂ ਉਹ ਜਵਾਬ ਲੱਭ ਲੈਂਦੇ ਹਾਂ ਜੋ ਹੋਰ ਮਾਹਰ ਖੁੰਝ ਜਾਂਦੇ ਹਨ। ਹਰ ਵਾਰ।"
@@ -4151,7 +4151,7 @@ export const translations = {
         pa: "ਬਾਇਓ-ਮਸਕੁਲੋ ਇੰਡੈਕਸ"
       },
       whatIsBMIDesc: {
-        en: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 40+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate.",
+        en: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 60+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate.",
         hi: "बायो-मस्कुलो इंडेक्स (BMI) वह नैदानिक सफलता है जिसे डॉ. अपूर्बा गांगुली ने 35 वर्षों में 1,00,000+ रोगी मामलों में विकसित और परिष्कृत किया। यह 40+ विशिष्ट रक्त बायोमार्करों का एक स्वामित्व AI विश्लेषण है — आपके GP द्वारा ऑर्डर किए गए सामान्य पैनल नहीं, बल्कि मांसपेशी-विशिष्ट मार्कर: क्रिएटिन काइनेज आइसोफॉर्म, साइटोकाइन कैस्केड, ऑक्सीडेटिव स्ट्रेस इंडिकेटर, माइटोकॉन्ड्रियल फ़ंक्शन मार्कर, और कार्टिलेज डिग्रेडेशन प्रोटीन। ये मिलकर आपके मस्कुलोस्केलेटल बायोलॉजी की एक ऐसी तस्वीर बनाते हैं जो कोई भी इमेजिंग स्कैन नहीं बना सकता।",
         bn: "বায়ো-মাসকুলো ইনডেক্স (BMI) হলো সেই ডায়াগনস্টিক সাফল্য যা ড. অপূর্বা গাঙ্গুলি ১,০০,০০০+ রোগীর ক্ষেত্রে ৩৫ বছর ধরে উন্নত ও পরিমার্জিত করেছেন। এটি ৪০+ নির্দিষ্ট রক্তের বায়োমার্কারের একটি মালিকানাধীন AI বিশ্লেষণ — আপনার জিপি যে সাধারণ প্যানেল অর্ডার করেন তা নয়, বরং মাংসপেশি-নির্দিষ্ট মার্কার: ক্রিয়েটাইন কাইনেজ আইসোফর্ম, সাইটোকাইন ক্যাসকেড, অক্সিডেটিভ স্ট্রেস ইন্ডিকেটর, মাইটোকন্ড্রিয়াল ফাংশন মার্কার এবং কার্টিলেজ ডিগ্রেডেশন প্রোটিন। এগুলো একসাথে আপনার পেশীকঙ্কালতন্ত্রের জীববিদ্যার এমন একটি চিত্র তৈরি করে যা কোনো ইমেজিং স্ক্যান তৈরি করতে পারে না।",
         pa: "ਬਾਇਓ-ਮਸਕੁਲੋ ਇੰਡੈਕਸ (BMI) ਉਹ ਡਾਇਗਨੌਸਟਿਕ ਸਫਲਤਾ ਹੈ ਜਿਸ ਨੂੰ ਡਾ. ਅਪੂਰਬਾ ਗਾਂਗੁਲੀ ਨੇ 1,00,000+ ਮਰੀਜ਼ਾਂ ਦੇ ਮਾਮਲਿਆਂ ਵਿੱਚ 35 ਸਾਲਾਂ ਵਿੱਚ ਵਿਕਸਤ ਅਤੇ ਸੁਧਾਰਿਆ। ਇਹ 40+ ਵਿਸ਼ੇਸ਼ ਖੂਨ ਦੇ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਇੱਕ ਮਲਕੀਅਤ AI ਵਿਸ਼ਲੇਸ਼ਣ ਹੈ — ਤੁਹਾਡੇ GP ਵੱਲੋਂ ਆਰਡਰ ਕੀਤੇ ਸਧਾਰਨ ਪੈਨਲ ਨਹੀਂ, ਪਰ ਮਾਸਪੇਸ਼ੀ-ਵਿਸ਼ੇਸ਼ ਮਾਰਕਰ: ਕ੍ਰਿਏਟਿਨ ਕਾਈਨੇਜ਼ ਆਈਸੋਫਾਰਮ, ਸਾਈਟੋਕਾਈਨ ਕੈਸਕੇਡ, ਆਕਸੀਡੇਟਿਵ ਸਟ੍ਰੈਸ ਸੰਕੇਤਕ, ਮਾਈਟੋਕੌਂਡ੍ਰੀਅਲ ਫੰਕਸ਼ਨ ਮਾਰਕਰ, ਅਤੇ ਕਾਰਟੀਲੇਜ ਡਿਗ੍ਰੇਡੇਸ਼ਨ ਪ੍ਰੋਟੀਨ। ਇਹ ਮਿਲ ਕੇ ਤੁਹਾਡੀ ਮਾਸਪੇਸ਼ੀ-ਹੱਡੀ ਜੀਵ-ਵਿਗਿਆਨ ਦੀ ਅਜਿਹੀ ਤਸਵੀਰ ਬਣਾਉਂਦੇ ਹਨ ਜੋ ਕੋਈ ਵੀ ਇਮੇਜਿੰਗ ਸਕੈਨ ਨਹੀਂ ਬਣਾ ਸਕਦਾ।"
@@ -4175,7 +4175,7 @@ export const translations = {
         pa: "AI-ਸੰਚਾਲਿਤ ਸ਼ੁੱਧਤਾ"
       },
       featureAIDesc: {
-        en: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age.",
+        en: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age.",
         hi: "हमारा स्वामित्व AI एल्गोरिदम 40+ बायोमार्करों का विश्लेषण करता है जिसमें सूजन मार्कर, ऑक्सीडेटिव स्ट्रेस संकेतक और चयापचय पैरामीटर शामिल हैं ताकि आपकी सटीक मांसपेशी आयु की गणना की जा सके।",
         bn: "আমাদের মালিকানাধীন AI অ্যালগরিদম ৪০+ বায়োমার্কার বিশ্লেষণ করে যার মধ্যে প্রদাহ মার্কার, অক্সিডেটিভ স্ট্রেস সূচক এবং বিপাকীয় প্যারামিটার রয়েছে আপনার সঠিক মাংসপেশির বয়স গণনা করতে।",
         pa: "ਸਾਡਾ ਮਲਕੀਅਤ AI ਐਲਗੋਰਿਦਮ 40+ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦਾ ਹੈ ਜਿਸ ਵਿੱਚ ਸੋਜ਼ ਮਾਰਕਰ, ਆਕਸੀਡੇਟਿਵ ਸਟ੍ਰੈਸ ਸੰਕੇਤਕ ਅਤੇ ਮੈਟਾਬੋਲਿਕ ਪੈਰਾਮੀਟਰ ਸ਼ਾਮਲ ਹਨ ਤਾਂ ਜੋ ਤੁਹਾਡੀ ਸਹੀ ਮਾਸਪੇਸ਼ੀ ਉਮਰ ਦੀ ਗਣਨਾ ਕੀਤੀ ਜਾ ਸਕੇ।"
@@ -4229,7 +4229,7 @@ export const translations = {
         pa: "AI ਵਿਸ਼ਲੇਸ਼ਣ"
       },
       step2Desc: {
-        en: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters.",
+        en: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters.",
         hi: "हमारा स्वामित्व AI एल्गोरिदम 40+ बायोमार्करों का विश्लेषण करता है जिसमें सूजन मार्कर, ऑक्सीडेटिव स्ट्रेस संकेतक, माइटोकॉन्ड्रियल फ़ंक्शन और चयापचय पैरामीटर शामिल हैं।",
         bn: "আমাদের মালিকানাধীন AI অ্যালগরিদম ৪০+ বায়োমার্কার বিশ্লেষণ করে যার মধ্যে প্রদাহ মার্কার, অক্সিডেটিভ স্ট্রেস সূচক, মাইটোকন্ড্রিয়াল ফাংশন এবং বিপাকীয় প্যারামিটার রয়েছে।",
         pa: "ਸਾਡਾ ਮਲਕੀਅਤ AI ਐਲਗੋਰਿਦਮ 40+ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦਾ ਹੈ ਜਿਸ ਵਿੱਚ ਸੋਜ਼ ਮਾਰਕਰ, ਆਕਸੀਡੇਟਿਵ ਸਟ੍ਰੈਸ ਸੰਕੇਤਕ, ਮਾਈਟੋਕੌਂਡ੍ਰੀਅਲ ਫੰਕਸ਼ਨ ਅਤੇ ਮੈਟਾਬੋਲਿਕ ਪੈਰਾਮੀਟਰ ਸ਼ਾਮਲ ਹਨ।"
@@ -4481,7 +4481,7 @@ export const translations = {
         pa: "ਦਰਦ ਦੇ ਮੂਲ ਕਾਰਨ ਦਾ ਪਤਾ ਲਗਾਉਣ ਵਿੱਚ 97% ਸਟੀਕਤਾ"
       },
       description: {
-        en: "While conventional medicine guesses based on symptoms, our proprietary AI analyzes 40+ biomarkers to pinpoint exactly why you're in pain—with unprecedented precision.",
+        en: "While conventional medicine guesses based on symptoms, our proprietary AI analyzes 60+ biomarkers to pinpoint exactly why you're in pain—with unprecedented precision.",
         hi: "जबकि पारंपरिक चिकित्सा लक्षणों के आधार पर अनुमान लगाती है, हमारी स्वामित्व AI 40+ बायोमार्कर का विश्लेषण करती है।",
         bn: "যখন প্রচলিত চিকিৎসা লক্ষণের ভিত্তিতে অনুমান করে, আমাদের AI ৪০+ বায়োমার্কার বিশ্লেষণ করে সঠিকভাবে কারণ চিহ্নিত করে।",
         pa: "ਜਦੋਂ ਕਿ ਰਵਾਇਤੀ ਦਵਾਈ ਲੱਛਣਾਂ ਦੇ ਆਧਾਰ 'ਤੇ ਅੰਦਾਜ਼ਾ ਲਗਾਉਂਦੀ ਹੈ, ਸਾਡੀ AI 40+ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦੀ ਹੈ।"
@@ -4499,7 +4499,7 @@ export const translations = {
         pa: "ਦਰਦ ਨਿਦਾਨ ਦੇ ਭਵਿੱਖ ਦਾ ਅਨੁਭਵ ਕਰੋ"
       },
       answerBlock: {
-        en: "Unlike conventional medicine that merely treats symptoms, OPTM's AI-Powered Diagnosis system analyzes 40+ biomarkers to identify the true root cause of your chronic pain. Using advanced machine learning algorithms, our system detects MD-OADs (Muscular Dystrophy during Osteoarthritic Disorders) and abnormal musculo-postural features that standard MRIs and X-rays routinely miss.",
+        en: "Unlike conventional medicine that merely treats symptoms, OPTM's AI-Powered Diagnosis system analyzes 60+ biomarkers to identify the true root cause of your chronic pain. Using advanced machine learning algorithms, our system detects MD-OADs (Muscular Dystrophy during Osteoarthritic Disorders) and abnormal musculo-postural features that standard MRIs and X-rays routinely miss.",
         hi: "पारंपरिक चिकित्सा के विपरीत जो केवल लक्षणों का इलाज करती है, OPTM का AI-संचालित निदान प्रणाली आपके पुराने दर्द के वास्तविक मूल कारण की पहचान करने के लिए 40+ बायोमार्कर का विश्लेषण करती है।",
         bn: "প্রচলিত চিকিৎসার বিপরীতে যা শুধুমাত্র লক্ষণের চিকিৎসা করে, OPTM-এর AI-চালিত রোগ নির্ণয় সিস্টেম আপনার দীর্ঘস্থায়ী ব্যথার প্রকৃত মূল কারণ সনাক্ত করতে ৪০+ বায়োমার্কার বিশ্লেষণ করে।",
         pa: "ਰਵਾਇਤੀ ਦਵਾਈ ਦੇ ਉਲਟ ਜੋ ਸਿਰਫ ਲੱਛਣਾਂ ਦਾ ਇਲਾਜ ਕਰਦੀ ਹੈ, OPTM ਦੀ AI-ਸੰਚਾਲਿਤ ਨਿਦਾਨ ਪ੍ਰਣਾਲੀ ਤੁਹਾਡੇ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦੇ ਅਸਲ ਮੂਲ ਕਾਰਨ ਦੀ ਪਛਾਣ ਕਰਨ ਲਈ 40+ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦੀ ਹੈ।"
@@ -4611,7 +4611,7 @@ export const translations = {
         pa: "OPTM ਦਾ AI ਨਿਦਾਨ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ"
       },
       metaDescription: {
-        en: "Experience India's most advanced AI-powered diagnosis system. Analyze 40+ biomarkers to pinpoint the root cause of chronic pain with 97% accuracy.",
+        en: "Experience India's most advanced AI-powered diagnosis system. Analyze 60+ biomarkers to pinpoint the root cause of chronic pain with 97% accuracy.",
         hi: "भारत की सबसे उन्नत AI-संचालित निदान प्रणाली का अनुभव करें। 40+ बायोमार्कर का विश्लेषण करें।",
         bn: "ভারতের সবচেয়ে উন্নত AI-চালিত রোগ নির্ণয় সিস্টেম অনুভব করুন। ৪০+ বায়োমার্কার বিশ্লেষণ করুন।",
         pa: "ਭਾਰਤ ਦੀ ਸਭ ਤੋਂ ਉੱਨਤ AI-ਸੰਚਾਲਿਤ ਨਿਦਾਨ ਪ੍ਰਣਾਲੀ ਦਾ ਅਨੁਭਵ ਕਰੋ। 40+ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰੋ।"
@@ -4761,7 +4761,7 @@ export const translations = {
         pa: "ਬਾਇਓਮਾਰਕਰ ਸੰਗ੍ਰਹਿ"
       },
       step1Desc: {
-        en: "We collect 40+ biomarkers through advanced diagnostic tests, analyzing inflammatory markers, muscle enzymes, and joint health indicators.",
+        en: "We collect 60+ biomarkers through advanced diagnostic tests, analyzing inflammatory markers, muscle enzymes, and joint health indicators.",
         hi: "हम उन्नत नैदानिक परीक्षणों के माध्यम से 40+ बायोमार्कर एकत्र करते हैं।",
         bn: "আমরা উন্নত ডায়াগনস্টিক পরীক্ষার মাধ্যমে ৪০+ বায়োমার্কার সংগ্রহ করি।",
         pa: "ਅਸੀਂ ਉੱਨਤ ਨਿਦਾਨ ਟੈਸਟਾਂ ਰਾਹੀਂ 40+ ਬਾਇਓਮਾਰਕਰ ਇਕੱਠੇ ਕਰਦੇ ਹਾਂ।"
@@ -4803,10 +4803,10 @@ export const translations = {
         pa: "ਆਪਣੇ ਵਿਲੱਖਣ ਬਾਇਓਮਾਰਕਰ ਪ੍ਰੋਫਾਈਲ ਲਈ ਵਿਸ਼ੇਸ਼ ਤੌਰ 'ਤੇ ਤਿਆਰ ਕੀਤਾ ਗਿਆ ਇਲਾਜ ਪ੍ਰੋਟੋਕੋਲ ਪ੍ਰਾਪਤ ਕਰੋ।"
       },
       subHeadline: {
-        en: "Backed by 15+ years of clinical research and 100,000+ successfully diagnosed patients",
-        hi: "15+ वर्षों के नैदानिक शोध और 100,000+ सफलतापूर्वक निदान रोगियों द्वारा समर्थित",
-        bn: "১৫+ বছর ক্লিনিকাল গবেষণা এবং ১,০০,০০০+ সফলভাবে নির্ণয়কৃত রোগী দ্বারা সমর্থিত",
-        pa: "15+ ਸਾਲਾਂ ਦੀ ਕਲੀਨਿਕਲ ਖੋਜ ਅਤੇ 100,000+ ਸਫਲਤਾਪੂਰਵਕ ਨਿਦਾਨ ਕੀਤੇ ਮਰੀਜ਼ਾਂ ਦੁਆਰਾ ਸਮਰਥਿਤ"
+        en: "Backed by 35+ years of clinical research and 100,000+ successfully diagnosed patients",
+        hi: "35+ वर्षों के नैदानिक शोध और 100,000+ सफलतापूर्वक निदान रोगियों द्वारा समर्थित",
+        bn: "৩৫+ বছর ক্লিনিকাল গবেষণা এবং ১,০০,০০০+ সফলভাবে নির্ণয়কৃত রোগী দ্বারা সমর্থিত",
+        pa: "35+ ਸਾਲਾਂ ਦੀ ਕਲੀਨਿਕਲ ਖੋਜ ਅਤੇ 100,000+ ਸਫਲਤਾਪੂਰਵਕ ਨਿਦਾਨ ਕੀਤੇ ਮਰੀਜ਼ਾਂ ਦੁਆਰਾ ਸਮਰਥਿਤ"
       },
       trust1: {
         en: "100% Pain-Free Guarantee",
@@ -4955,10 +4955,10 @@ export const translations = {
         pa: "That Neck Pain, Headache, and Tingling in Your Arms? It's Not \"Just Stress.\" And It Won't Go Away on Its Own."
       },
       heroSubtitle: {
-        en: "Cervical spondylosis affects 85% of people over 60 — but increasingly hits people in their 30s and 40s who sit at desks for hours. The standard advice? \"Rest, take ibuprofen, do some stretching.\" That's why you're still in pain months later. We go deeper — 40+ biomarkers, muscle-age analysis, and phytomolecular therapy that actually repairs the tissue. 93% of our patients avoid surgery entirely.",
-        hi: "Cervical spondylosis affects 85% of people over 60 — but increasingly hits people in their 30s and 40s who sit at desks for hours. The standard advice? \"Rest, take ibuprofen, do some stretching.\" That's why you're still in pain months later. We go deeper — 40+ biomarkers, muscle-age analysis, and phytomolecular therapy that actually repairs the tissue. 93% of our patients avoid surgery entirely.",
-        bn: "Cervical spondylosis affects 85% of people over 60 — but increasingly hits people in their 30s and 40s who sit at desks for hours. The standard advice? \"Rest, take ibuprofen, do some stretching.\" That's why you're still in pain months later. We go deeper — 40+ biomarkers, muscle-age analysis, and phytomolecular therapy that actually repairs the tissue. 93% of our patients avoid surgery entirely.",
-        pa: "Cervical spondylosis affects 85% of people over 60 — but increasingly hits people in their 30s and 40s who sit at desks for hours. The standard advice? \"Rest, take ibuprofen, do some stretching.\" That's why you're still in pain months later. We go deeper — 40+ biomarkers, muscle-age analysis, and phytomolecular therapy that actually repairs the tissue. 93% of our patients avoid surgery entirely."
+        en: "Cervical spondylosis affects 85% of people over 60 — but increasingly hits people in their 30s and 40s who sit at desks for hours. The standard advice? \"Rest, take ibuprofen, do some stretching.\" That's why you're still in pain months later. We go deeper — 60+ biomarkers, muscle-age analysis, and phytomolecular therapy that actually repairs the tissue. 93% of our patients avoid surgery entirely.",
+        hi: "Cervical spondylosis affects 85% of people over 60 — but increasingly hits people in their 30s and 40s who sit at desks for hours. The standard advice? \"Rest, take ibuprofen, do some stretching.\" That's why you're still in pain months later. We go deeper — 60+ biomarkers, muscle-age analysis, and phytomolecular therapy that actually repairs the tissue. 93% of our patients avoid surgery entirely.",
+        bn: "Cervical spondylosis affects 85% of people over 60 — but increasingly hits people in their 30s and 40s who sit at desks for hours. The standard advice? \"Rest, take ibuprofen, do some stretching.\" That's why you're still in pain months later. We go deeper — 60+ biomarkers, muscle-age analysis, and phytomolecular therapy that actually repairs the tissue. 93% of our patients avoid surgery entirely.",
+        pa: "Cervical spondylosis affects 85% of people over 60 — but increasingly hits people in their 30s and 40s who sit at desks for hours. The standard advice? \"Rest, take ibuprofen, do some stretching.\" That's why you're still in pain months later. We go deeper — 60+ biomarkers, muscle-age analysis, and phytomolecular therapy that actually repairs the tissue. 93% of our patients avoid surgery entirely."
       },
       subtitle: {
         en: "Neck pain, stiffness, and radiating arm pain from cervical spondylosis can be reversed naturally. Our AI diagnostics identify the exact cause and our phytomolecular therapy restores disc health without surgery.",
@@ -5765,10 +5765,10 @@ export const translations = {
         pa: "You Don't Have to Live Like This. Book the Test That Finds the Real Cause."
       },
       ctaDesc: {
-        en: "For ₹990, our AI analyses 40+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
-        hi: "For ₹990, our AI analyses 40+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
-        bn: "For ₹990, our AI analyses 40+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
-        pa: "For ₹990, our AI analyses 40+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation."
+        en: "For ₹990, our AI analyses 60+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
+        hi: "For ₹990, our AI analyses 60+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
+        bn: "For ₹990, our AI analyses 60+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
+        pa: "For ₹990, our AI analyses 60+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation."
       },
       ctaButton: {
         en: "Book Your ₹990 Assessment Now",

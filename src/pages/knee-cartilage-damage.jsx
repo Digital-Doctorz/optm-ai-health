@@ -5,6 +5,7 @@ import { Phone } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import EvidenceBlock from '../components/EvidenceBlock';
 
 const schema = {
   "@context": "https://schema.org",
@@ -230,6 +231,8 @@ export default function KneeCartilageDamagePage() {
           </div>
         </div>
       </section>
+
+      <EvidenceBlock />
 
       <section className="py-20 bg-gradient-to-r from-red-600 to-rose-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">

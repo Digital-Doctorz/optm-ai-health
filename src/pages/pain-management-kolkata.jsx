@@ -60,10 +60,10 @@ export default function PainManagementKolkataPage() {
       badge: "🔬 Kolkata's Only AI Biomarker Pain Clinic — Gariahat",
       title: {
         main: "Pain Clinic Kolkata:",
-        highlight: "Decades of Pain, Answers in One Visit.",
+        highlight: "Root-Cause Diagnosis & Non-Surgical Treatment",
         location: "Gariahat, Kolkata.",
       },
-      description: "Most Kolkata patients come to us after 3–5 specialists, years of pain medication, and sometimes a surgery that didn't fix anything. Our AI reads 40+ biomarkers from your blood and finds what everyone else missed — in one session, for ₹990. 10,000+ Kolkata patients. 97% diagnostic accuracy.",
+      description: "Most Kolkata patients come to us after 3–5 specialists, years of pain medication, and sometimes a surgery that didn't fix anything. Our AI reads 60+ biomarkers from your blood and finds what everyone else missed — in one session, for ₹990. 10,000+ Kolkata patients. 97% diagnostic accuracy.",
       stats: { value: "10K+", label: "Kolkata Patients Healed" },
       icon: Brain
     }
@@ -364,7 +364,7 @@ export default function PainManagementKolkataPage() {
                       <div className="w-5 h-5 sm:w-6 sm:h-6 bg-blue-100 rounded-full flex items-center justify-center mr-1 sm:mr-2 group-hover:bg-blue-200 transition-colors duration-200">
                         <Users className="w-2 h-2 sm:w-3 sm:h-3 text-blue-600" />
                       </div>
-                      <span className="font-medium text-xs whitespace-nowrap">100,000+ Patients Treated</span>
+                      <span className="font-medium text-xs whitespace-nowrap">10,000+ Patients Treated</span>
                     </div>
                     <div className="flex items-center group bg-white/80 backdrop-blur-sm rounded-full px-2 sm:px-3 py-1 sm:py-2 shadow-sm border">
                       <div className="w-5 h-5 sm:w-6 sm:h-6 bg-blue-100 rounded-full flex items-center justify-center mr-1 sm:mr-2 group-hover:bg-blue-200 transition-colors duration-200">

@@ -30,7 +30,7 @@ function buildSitemapXml() {
       const loc = canonicalUrl(r.path);
       const pageData = r.pageData || {};
       const imageTag = pageData.image
-        ? `    <image:image><image:loc>${escapeXml(pageData.image.startsWith('http') ? pageData.image : SITE_BASE_URL + pageData.image)}</image:loc></image:image>`
+        ? `    <image:image><image:loc>${escapeXml(pageData.image.startsWith('http') ? pageData.image : SITE_BASE_URL + encodeURI(pageData.image))}</image:loc></image:image>`
         : '';
       const videoTag = pageData.video
         ? `    <video:video><video:content_loc>${escapeXml(pageData.video.contentUrl)}</video:content_loc><video:title>${escapeXml(pageData.video.name)}</video:title></video:video>`

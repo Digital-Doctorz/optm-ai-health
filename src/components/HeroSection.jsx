@@ -30,7 +30,7 @@ export default function HeroSection() {
   const slides = useMemo(() => [
     {
       eyebrow: "Non-Surgical Pain Management — Rose of Paracelsus Award",
-      headline: "Still In Pain After Years of Treatment?",
+      headline: "Non-Surgical Pain Management for Chronic Pain Relief",
       highlight: "There's a Reason —\nAnd a Fix.",
       subheadline: "Pills, injections, repeat visits — none fix the underlying muscle degeneration destroying your joints. We do. 100,000+ patients healed. 35 years of research. Zero surgery.",
       cta1: t('bookingButton.text'),
@@ -38,7 +38,7 @@ export default function HeroSection() {
     },
     {
       eyebrow: "AI Biomarker Testing — 60+ Markers Standard MRIs Miss",
-      headline: "Your MRI Is Normal But Your Pain Is a 9/10.",
+      headline: "Get a Non-Surgical Second Opinion First",
       highlight: "We Know Exactly Why.",
       subheadline: "MRIs show structure. They don't show muscle age, cytokine levels, or inflammatory markers — the real drivers of chronic pain. Our AI reads 60+ biomarkers to find what's actually wrong, in one visit, for ₹990.",
       cta1: t('bookingButton.text'),
@@ -46,7 +46,7 @@ export default function HeroSection() {
     },
     {
       eyebrow: "Ministry of AYUSH Recognised — NIH-Published Research",
-      headline: "89% of Our Patients Were Told Surgery Was Their Only Option.",
+      headline: "Advanced Diagnostics That Find What MRI Misses",
       highlight: "They Were Wrong.",
       subheadline: "Plant-derived compounds. Cellular-level healing. No steroids, no scalpels, no side effects. Just your body doing what it was built to do — with the precise biological support it's been missing.",
       cta1: t('bookingButton.text'),

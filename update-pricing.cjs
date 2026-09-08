@@ -53,7 +53,7 @@ files.forEach(file => {
     );
 
     content = content.replace(
-        /"The initial assessment includes: \(1\) a full 14\+ biomarker blood panel[^"]+"/g,
+        /"The initial assessment includes: \(1\) a full 60\+ biomarker blood panel[^"]+"/g,
         `"The initial assessment includes a Head to Toe Checkup, Head to Toe Diagnosis, Consultation, and Registration Fees."`
     );
     

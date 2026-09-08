@@ -28,7 +28,7 @@ export default function Kolkata() {
       <SEOOptimizer page={{ name: 'Kolkata', url: '/kolkata' }} customSchema={schema} />
 
       <div className="sr-only">
-        <h1>Pain Clinic Kolkata — Best Pain Management Clinic in Gariahat | OPTM</h1>
+        <h1>Pain Clinic Kolkata — Non-Surgical Pain Management in Gariahat | OPTM</h1>
         <p>OPTM Healthcare is the leading pain clinic in Kolkata — your trusted pain clinic Gariahat for non-surgical back pain treatment, knee pain specialist care, neck pain doctor consultation, and slipped disc treatment in Kolkata.</p>
       </div>
 
@@ -36,7 +36,7 @@ export default function Kolkata() {
         <div itemScope itemType="https://schema.org/MedicalWebPage">
           <ErrorBoundary>
             <HeroSection 
-              title="Best Pain Management Clinic in Kolkata"
+              title="Non-Surgical Pain Management Clinic in Kolkata"
               subtitle="Avoid surgery with our advanced phytotherapy and AI-based diagnostics. Get relief from knee, spine, and joint pain today."
             />
           </ErrorBoundary>
@@ -114,7 +114,7 @@ export default function Kolkata() {
           <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
             <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4"><Activity className="w-6 h-6 text-purple-600" /></div>
             <h3 className="text-xl font-bold text-gray-900 mb-2">Advanced AI Diagnostics</h3>
-            <p className="text-gray-600">India's only clinic with 40+ biomarker diagnostic panels powered by AI — identifying metabolic causes of pain that standard Kolkata clinics miss.</p>
+            <p className="text-gray-600">India's only clinic with 60+ biomarker diagnostic panels powered by AI — identifying metabolic causes of pain that standard Kolkata clinics miss.</p>
           </div>
           <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
             <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4"><Shield className="w-6 h-6 text-purple-600" /></div>

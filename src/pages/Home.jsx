@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Shield, Brain, Heart } from 'lucide-react';
+import OptmAdvantageCard from '../components/home/OptmAdvantageCard';
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
 import HighTrafficKeywords from '../components/HighTrafficKeywords';
@@ -7,6 +8,7 @@ import BiologicalProblemSection from '../components/home/BiologicalProblemSectio
 
 import AppointmentModal from '../components/AppointmentModal';
 import { motion } from 'framer-motion';
+import AnimatedCounter from '../components/AnimatedCounter';
 // HeroSection is eagerly imported — it's above the fold and drives LCP
 import HeroSection from '../components/HeroSection';
 
@@ -122,22 +124,30 @@ export default function Home() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
               <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
                 <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }}>
-                  <div className="text-4xl md:text-5xl font-bold text-white mb-2">100,000+</div>
+                  <div className="text-4xl md:text-5xl font-bold text-white mb-2">
+                    <AnimatedCounter value={100000} suffix="+" duration={1800} />
+                  </div>
                   <div className="text-primary-foreground/80 font-medium tracking-wide text-sm uppercase">Patients Treated</div>
                   <div className="text-primary-foreground/60 text-xs mt-1">Since 2011</div>
                 </motion.div>
                 <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }}>
-                  <div className="text-4xl md:text-5xl font-bold text-white mb-2">89%</div>
+                  <div className="text-4xl md:text-5xl font-bold text-white mb-2">
+                    <AnimatedCounter value={89} suffix="%" duration={1400} />
+                  </div>
                   <div className="text-primary-foreground/80 font-medium tracking-wide text-sm uppercase">Surgery Avoidance</div>
                   <div className="text-primary-foreground/60 text-xs mt-1">n=1,000+ cohort (2019-2024)</div>
                 </motion.div>
                 <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.3 }}>
-                  <div className="text-4xl md:text-5xl font-bold text-white mb-2">60+</div>
+                  <div className="text-4xl md:text-5xl font-bold text-white mb-2">
+                    <AnimatedCounter value={60} suffix="+" duration={1200} />
+                  </div>
                   <div className="text-primary-foreground/80 font-medium tracking-wide text-sm uppercase">Biomarker Tests</div>
                   <div className="text-primary-foreground/60 text-xs mt-1">AI-analysed blood panel</div>
                 </motion.div>
                 <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.4 }}>
-                  <div className="text-4xl md:text-5xl font-bold text-white mb-2">35+</div>
+                  <div className="text-4xl md:text-5xl font-bold text-white mb-2">
+                    <AnimatedCounter value={35} suffix="+" duration={1000} />
+                  </div>
                   <div className="text-primary-foreground/80 font-medium tracking-wide text-sm uppercase">Years of Research</div>
                   <div className="text-primary-foreground/60 text-xs mt-1">Dr. Apurba Ganguly</div>
                 </motion.div>
@@ -145,33 +155,40 @@ export default function Home() {
             </div>
           </section>
 
-          <section className="py-24 bg-background relative overflow-hidden">
+          <section id="optm-advantage" aria-label="The OPTM Advantage" className="py-24 bg-background relative overflow-hidden">
             <div className="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-primary/5 blur-3xl"></div>
             <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-96 h-96 rounded-full bg-secondary/5 blur-3xl"></div>
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-              <div className="text-center max-w-3xl mx-auto mb-16">
-                <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-sm font-bold tracking-widest text-primary uppercase mb-3">The OPTM Advantage</motion.h2>
-                <motion.h3 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }} className="text-4xl md:text-5xl font-extrabold text-foreground mb-6 leading-tight">Precision Diagnosis. <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Natural Healing.</span></motion.h3>
-                <motion.p initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }} className="text-lg text-muted-foreground leading-relaxed">India's most advanced non-surgical, drug-free pain treatment utilizing AI-driven biomarker diagnostics and pharmaceutical-grade phyto-molecular therapy.</motion.p>
+            <motion.div
+              initial="hidden"
+              whileInView="show"
+              viewport={{ once: true, margin: "-80px" }}
+              variants={{ hidden: {}, show: { transition: { staggerChildren: 0.12 } } }}
+              className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10"
+            >
+              <div className="text-center max-w-3xl mx-auto mb-12 md:mb-16">
+                <motion.h2 variants={{ hidden: { opacity: 0, y: 24 }, show: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 120, damping: 16 } } }} className="text-sm font-bold tracking-widest text-primary uppercase mb-3">The OPTM Advantage</motion.h2>
+                <motion.h3 variants={{ hidden: { opacity: 0, y: 28 }, show: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 120, damping: 16 } } }} className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-foreground mb-6 leading-tight">Precision Diagnosis. <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Natural Healing.</span></motion.h3>
+                <motion.p variants={{ hidden: { opacity: 0, y: 24 }, show: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 120, damping: 16 } } }} className="text-base sm:text-lg text-muted-foreground leading-relaxed">India's most advanced non-surgical, drug-free pain treatment utilizing AI-driven biomarker diagnostics and pharmaceutical-grade phyto-molecular therapy.</motion.p>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <ul
+                role="list"
+                itemScope
+                itemType="https://schema.org/ItemList"
+                className="grid grid-cols-3 gap-2 sm:gap-4 md:gap-6 list-none p-0 m-0"
+              >
                 {[
-                  { icon: Brain, title: "AI-Powered Diagnostics", desc: "60+ biomarker panels analyzed by our proprietary AI to identify the molecular root cause of your pain with unprecedented precision." },
-                  { icon: Shield, title: "Phyto-Molecular Therapy", desc: "Pharmaceutical-grade plant compounds that target specific inflammatory and degenerative pathways at the cellular level." },
-                  { icon: Heart, title: "No Surgery, No Drugs", desc: "Evidence-based non-surgical alternative for 30+ chronic pain conditions. Enjoy a 96% patient satisfaction rate across our clinics." }
+                  { Icon: Brain, tag: "Diagnosis", color: "emerald", href: "/ai-powered-diagnosis", title: "AI-Powered Diagnostics", stat: "60+ biomarker panels", desc: "60+ biomarker panels analyzed by our proprietary AI to identify the molecular root cause of your pain with unprecedented precision." },
+                  { Icon: Shield, tag: "Treatment", color: "teal", href: "/advanced-phytotherapy", title: "Phyto-Molecular Therapy", stat: "Cellular-level targeting", desc: "Pharmaceutical-grade plant compounds that target specific inflammatory and degenerative pathways at the cellular level." },
+                  { Icon: Heart, tag: "Outcome", color: "deep", href: "/non-surgical-treatments", title: "No Surgery, No Drugs", stat: "96% satisfaction", desc: "Evidence-based non-surgical alternative for 30+ chronic pain conditions. Enjoy a 96% patient satisfaction rate across our clinics." }
                 ].map((item, i) => (
-                  <motion.div key={i} initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 * i }}
-                    className="bg-card rounded-[24px] p-8 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_10px_30px_rgba(16,185,129,0.08)] transition-shadow duration-300 border border-border/50 group">
-                    <div className="w-16 h-16 bg-primary/10 rounded-[16px] flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                      <item.icon className="w-8 h-8 text-primary" />
-                    </div>
-                    <h4 className="text-xl font-bold text-foreground mb-3">{item.title}</h4>
-                    <p className="text-muted-foreground leading-relaxed">{item.desc}</p>
-                  </motion.div>
+                  <li key={item.title} itemProp="itemListElement" itemScope itemType="https://schema.org/ListItem" className="h-full">
+                    <meta itemProp="position" content={String(i + 1)} />
+                    <OptmAdvantageCard index={i + 1} {...item} />
+                  </li>
                 ))}
-              </div>
-            </div>
+              </ul>
+            </motion.div>
           </section>
 
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><WhyChooseUsSection /></ErrorBoundary></React.Suspense></div>

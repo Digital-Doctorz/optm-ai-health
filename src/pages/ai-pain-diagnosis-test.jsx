@@ -836,7 +836,7 @@ export default function AIPainDiagnosisTest() {
               </div>
               <div className="flex items-center">
                 <CheckCircle className="w-5 h-5 mr-2" />
-                <span>40+ Biomarkers Analyzed</span>
+                <span>60+ Biomarkers Analyzed</span>
               </div>
               <div className="flex items-center">
                 <CheckCircle className="w-5 h-5 mr-2" />

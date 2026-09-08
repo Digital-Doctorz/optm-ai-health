@@ -22,7 +22,7 @@ export default function DelhiFAQSection() {
     },
     {
       question: "How much does AI pain diagnosis cost in Delhi? Is it covered by insurance?",
-      answer: "OPTM's comprehensive AI biomarker assessment costs ₹990 in Delhi (South Extension clinic), including muscle age analysis, 40+ biomarker testing, consultation with pain specialists, and personalized treatment plan. Currently classified as Alternative Medicine under Ministry of AYUSH, it may not be covered by standard mediclaim policies. However, many patients find it more cost-effective than years of ineffective treatments or surgery.",
+      answer: "OPTM's comprehensive AI biomarker assessment costs ₹990 in Delhi (South Extension clinic), including muscle age analysis, 60+ biomarker testing, consultation with pain specialists, and personalized treatment plan. Currently classified as Alternative Medicine under Ministry of AYUSH, it may not be covered by standard mediclaim policies. However, many patients find it more cost-effective than years of ineffective treatments or surgery.",
       keywords: ["cost Delhi", "insurance", "₹990 assessment"]
     },
     {

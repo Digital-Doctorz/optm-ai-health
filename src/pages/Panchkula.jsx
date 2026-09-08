@@ -63,11 +63,11 @@ export default function Panchkula() {
     {
       badge: "Panchkula's AI Biomarker Pain Clinic — Sector 11",
       title: {
-        main: "Finally, a Pain Clinic",
-        highlight: "That Finds the Root Cause.",
-        location: "Panchkula, Tricity.",
+        main: "Panchkula Pain Management Clinic:",
+        highlight: "Root-Cause Diagnosis",
+        location: "& Treatment",
       },
-      description: "Most Tricity patients come to us after months of physiotherapy, painkillers that stopped working, and being told surgery is the only option. Our AI reads 40+ biomarkers from your blood and pinpoints what everyone else missed — in one session, for ₹990. Serving Chandigarh, Zirakpur & all of Tricity.",
+      description: "Most Tricity patients come to us after months of physiotherapy, painkillers that stopped working, and being told surgery is the only option. Our AI reads 60+ biomarkers from your blood and pinpoints what everyone else missed — in one session, for ₹990. Serving Chandigarh, Zirakpur & all of Tricity.",
       stats: { value: "5,000+", label: "Tricity Patients Healed" },
       icon: Brain
     }
@@ -168,7 +168,7 @@ export default function Panchkula() {
   const faqs = [
     {
       question: "What makes OPTM Panchkula different from other pain clinics in Tricity?",
-      answer: "Unlike PGI Chandigarh (which focuses on surgical interventions) or local physiotherapy clinics, OPTM uses AI-powered 40+ biomarker diagnostics paired with pharmaceutical-grade phyto-molecular therapy. We don't just treat symptoms — we identify and fix the molecular root cause of your pain. No injections, no painkillers, no surgery."
+      answer: "Unlike PGI Chandigarh (which focuses on surgical interventions) or local physiotherapy clinics, OPTM uses AI-powered 60+ biomarker diagnostics paired with pharmaceutical-grade phyto-molecular therapy. We don't just treat symptoms — we identify and fix the molecular root cause of your pain. No injections, no painkillers, no surgery."
     },
     {
       question: "How accurate is the AI diagnosis at your Panchkula clinic?",
@@ -334,7 +334,7 @@ export default function Panchkula() {
                       <div className="w-5 h-5 sm:w-6 sm:h-6 bg-green-100 rounded-full flex items-center justify-center mr-1 sm:mr-2 group-hover:bg-green-200 transition-colors">
                         <Users className="w-2 h-2 sm:w-3 sm:h-3 text-green-600" />
                       </div>
-                      <span className="font-medium text-xs whitespace-nowrap">100,000+ Patients Treated</span>
+                      <span className="font-medium text-xs whitespace-nowrap">10,000+ Patients Treated</span>
                     </div>
                     <div className="flex items-center group bg-white/80 backdrop-blur-sm rounded-full px-2 sm:px-3 py-1 sm:py-2 shadow-sm border">
                       <div className="w-5 h-5 sm:w-6 sm:h-6 bg-green-100 rounded-full flex items-center justify-center mr-1 sm:mr-2 group-hover:bg-green-200 transition-colors">
@@ -583,7 +583,7 @@ export default function Panchkula() {
                   icon: <Brain className="w-8 h-8 text-white" />,
                   bg: "from-green-500 to-emerald-600",
                   title: "AI That Sees What MRIs Miss",
-                  desc: "Standard Tricity clinics rely on X-rays and MRIs that only show structural damage. Our AI analyses 40+ blood biomarkers to detect the metabolic root cause of pain — the hidden inflammation and cellular dysfunction that MRIs can't see."
+                  desc: "Standard Tricity clinics rely on X-rays and MRIs that only show structural damage. Our AI analyses 60+ blood biomarkers to detect the metabolic root cause of pain — the hidden inflammation and cellular dysfunction that MRIs can't see."
                 },
                 {
                   icon: <Heart className="w-8 h-8 text-white" />,
@@ -595,7 +595,7 @@ export default function Panchkula() {
                   icon: <Shield className="w-8 h-8 text-white" />,
                   bg: "from-emerald-500 to-teal-600",
                   title: "89% Surgery Avoidance Rate",
-                  desc: "Across 100,000+ patients, 89% of those recommended for surgery avoided it completely through our protocol. For many Tricity patients facing knee replacement or spinal surgery, OPTM is the last stop before the operating table."
+                  desc: "Across 10,000+ patients, 89% of those recommended for surgery avoided it completely through our protocol. For many Tricity patients facing knee replacement or spinal surgery, OPTM is the last stop before the operating table."
                 }
               ].map((item, i) => (
                 <motion.div

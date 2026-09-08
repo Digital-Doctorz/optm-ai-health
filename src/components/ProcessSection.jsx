@@ -70,7 +70,7 @@ export default function ProcessSection() {
       headline: "Gain Deep Insights into Your Health",
       description: "Our AI-driven analysis and advanced biomarker testing reveals your muscle age, inflammation levels, and mobility patterns. This comprehensive assessment identifies the root cause your MRI missed.",
       keyPoints: [
-        "40+ biomarkers analyzed by AI",
+        "60+ biomarkers analyzed by AI",
         "Muscle Age determination",
         "Inflammation pattern mapping",
         "Metabolic dysfunction identification"

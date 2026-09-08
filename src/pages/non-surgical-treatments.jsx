@@ -5,6 +5,7 @@ import { Phone, CheckCircle, XCircle, ArrowRight } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import EvidenceBlock from '../components/EvidenceBlock';
 
 const schema = {
   "@context": "https://schema.org",
@@ -44,8 +45,7 @@ export default function NonSurgicalTreatmentsHub() {
               Complete Non-Surgical Care
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
-              Treat the Root Cause.{' '}<br />
-              <span className="text-green-200">Not Just the Symptom.</span>
+              Non-Surgical Knee Treatments: Long-Term Solutions for Joint Pain
             </h1>
             <p className="text-xl text-green-100 max-w-3xl mx-auto mb-8">
               Surgery treats structure. Our protocols treat biology. That's why 89% of patients who were told surgery was their only option — recovered without it.
@@ -78,13 +78,36 @@ export default function NonSurgicalTreatmentsHub() {
             </div>
             <div className="bg-green-50 border border-green-200 rounded-2xl p-7">
               <h3 className="text-xl font-bold text-green-700 mb-5 flex items-center gap-2"><CheckCircle className="w-6 h-6" /> OPTM Non-Surgical Protocol</h3>
-              {["Pain relief within 2–3 weeks in most cases", "Zero surgical risk — fully non-invasive", "Targets the biological root cause of degeneration", "89% surgery-avoidance rate across 50,000+ patients", "Cost-effective with minimal disruption to daily life"].map(p => (
+              {["Pain relief within 2–3 weeks in most cases", "Zero surgical risk — fully non-invasive", "Targets the biological root cause of degeneration", "89% surgery-avoidance rate across 10,000+ patients", "Cost-effective with minimal disruption to daily life"].map(p => (
                 <div key={p} className="flex items-start gap-3 mb-3">
                   <CheckCircle className="w-4 h-4 text-green-500 mt-0.5 flex-shrink-0" />
                   <span className="text-gray-700 text-sm">{p}</span>
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* How the Protocol Works */}
+      <section className="py-20 bg-white">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">How the OPTM Protocol Works</h2>
+          <p className="text-lg text-gray-600 text-center max-w-3xl mx-auto mb-12">
+            Every non-surgical treatment follows the same three-stage sequence: find the biological root cause, correct it at the cellular level, then rebuild the biomechanics that broke down. This is why results are long-term rather than temporary.
+          </p>
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              { step: "01", title: "Assess — Map the Root Cause", desc: "A 60+ biomarker blood panel analyses inflammation load, muscle age, metabolic markers, and joint-health signals before any treatment is prescribed. Your plan is built on data, not guesswork." },
+              { step: "02", title: "Treat — Correct the Biology", desc: "Phyto-molecular compounds, condition-specific nutrition, and fibrosis-management protocols reduce inflammatory cytokines and support tissue repair — without steroids, injections, or scalpels." },
+              { step: "03", title: "Restore — Rebuild and Prevent", desc: "Movement RX reconditions the muscles and biomechanics that caused your joint to fail, so the improvement is permanent. Most patients feel measurable relief within 2–3 weeks." },
+            ].map(({ step, title, desc }) => (
+              <div key={step} className="bg-green-50 rounded-2xl p-8 border border-green-100">
+                <div className="w-12 h-12 rounded-full bg-green-600 text-white font-bold text-lg flex items-center justify-center mb-5">{step}</div>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">{title}</h3>
+                <p className="text-gray-600 text-sm leading-relaxed">{desc}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -130,11 +153,13 @@ export default function NonSurgicalTreatmentsHub() {
         </div>
       </section>
 
+      <EvidenceBlock />
+
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-green-600 to-emerald-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Find Out if You Can Avoid Surgery</h2>
-          <p className="text-green-100 mb-8 text-lg">₹990 for 40+ biomarker tests, expert consultation, and a personalised non-surgical plan.</p>
+          <p className="text-green-100 mb-8 text-lg">₹990 for 60+ biomarker tests, expert consultation, and a personalised non-surgical plan.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
             Book My Assessment
           </button>

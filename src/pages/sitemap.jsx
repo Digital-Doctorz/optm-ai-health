@@ -216,7 +216,6 @@ export default function SitemapPage() {
         { url: "/advanced-phytotherapy", text: "Advanced Phytotherapy" },
         { url: "/ai-powered-pain-management", text: "AI Pain Management" },
         { url: "/biomarker-diagnostics", text: "Biomarker Diagnostics" },
-        { url: "/ai-pain-diagnosis-test", text: "AI Pain Diagnosis Test" },
         { url: "/plant-based-muscle-healing-study", text: "Plant-Based Muscle Healing Study" },
       ]
     },

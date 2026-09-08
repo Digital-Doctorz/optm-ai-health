@@ -12,7 +12,7 @@ export default function PlantBasedMuscleHealingStudy() {
 
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Groundbreaking clinical study reveals how phyto-molecular therapy heals muscle degeneration naturally. 96% success rate, 40+ biomarkers normalized. OPTM Healthcare's evidence-based research.");
+      metaDescription.setAttribute("content", "Groundbreaking clinical study reveals how phyto-molecular therapy heals muscle degeneration naturally. 96% success rate, 60+ biomarkers normalized. OPTM Healthcare's evidence-based research.");
     }
 
     const articleSchema = {
@@ -141,13 +141,15 @@ export default function PlantBasedMuscleHealingStudy() {
             </h1>
             
             <p className="text-xl text-gray-600 leading-relaxed max-w-3xl mx-auto mb-8">
-              How evidence-based phyto-molecular therapy reverses muscle degeneration, normalizes 40+ biomarkers, and delivers lasting pain relief without surgery or harmful drugs.
+              How evidence-based phyto-molecular therapy reverses muscle degeneration, normalizes 60+ biomarkers, and delivers lasting pain relief without surgery or harmful drugs.
             </p>
 
             <img
               src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/0036bb0e3_ChatGPTImageAug9202505_57_25PM.png"
               alt="Clinical research showing phyto-molecular therapy effectiveness in muscle regeneration and biomarker normalization for chronic pain treatment"
               className="w-full max-w-4xl mx-auto rounded-2xl shadow-2xl mb-8"
+              width="1536"
+              height="1024"
               loading="eager"
               onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
             />
@@ -318,6 +320,8 @@ export default function PlantBasedMuscleHealingStudy() {
                       src={plant.image}
                       alt={`${plant.name} - ${plant.mechanism} - medicinal plant used in phyto-molecular therapy for muscle regeneration and chronic pain treatment`}
                       className="w-full h-64 md:h-full object-cover"
+                      width="800"
+                      height="600"
                       loading="lazy"
                       onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
                     />
@@ -642,6 +646,8 @@ export default function PlantBasedMuscleHealingStudy() {
                 src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png"
                 alt="Dr. Apurba Ganguly, PhD Biochemistry - Founder of OPTM Healthcare and lead researcher in phyto-molecular therapy for chronic pain management"
                 className="w-32 h-32 rounded-full object-cover border-4 border-green-100"
+                width="128"
+                height="128"
                 loading="lazy"
                 onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
               />

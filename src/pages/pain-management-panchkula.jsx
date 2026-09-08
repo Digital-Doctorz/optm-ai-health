@@ -169,7 +169,7 @@ export default function PainManagementPanchkula() {
     {
       icon: Users,
       title: "Expert Medical Team",
-      description: "Led by Dr. Apurba Ganguly's 45+ years of biochemistry research, our Panchkula clinic features specially trained practitioners in natural pain management."
+      description: "Led by Dr. Apurba Ganguly's 35+ years of biochemistry research, our Panchkula clinic features specially trained practitioners in natural pain management."
     },
     {
       icon: Award,
@@ -264,9 +264,9 @@ export default function PainManagementPanchkula() {
               transition={{ delay: 0.1 }}
               className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight text-center"
             >
-              Panchkula & Chandigarh — You Finally Have a Clinic That{" "}
+              Pain Management Clinic in Panchkula:{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-400 via-blue-400 to-purple-400">
-                Finds the Actual Problem.
+                Non-Surgical Treatment
               </span>
             </motion.h1>
 

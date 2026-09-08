@@ -71,7 +71,7 @@ export default function SpinePainTreatment() {
                   Complete Spine Care
                 </div>
                 <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
-                  Can You Treat Spine Pain Without Surgery? <span className="text-blue-600">Yes, Here's How.</span>
+                  Non-Surgical Spine Pain Treatment: <span className="text-blue-600">Without Surgery or Injections</span>
                 </h1>
                 <p className="text-xl text-gray-600 mb-8 font-medium">
                   At OPTM Healthcare, we specialize in non-surgical spine care for Slipped Disc, Sciatica, and Spondylosis. Our AI-driven protocol identifies the precise muscle imbalances causing your back pain and corrects them using advanced phytotherapy and physiotherapy — helping 92% of patients avoid surgery.

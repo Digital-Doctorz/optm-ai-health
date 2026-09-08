@@ -151,6 +151,8 @@ export default function DegenerativeDiscDiseasePage() {
               <img
                 src="https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=800&q=80"
                 alt="Patient with back pain"
+                width="800"
+                height="533"
                 className="rounded-2xl shadow-2xl"
                 loading="lazy"
               />

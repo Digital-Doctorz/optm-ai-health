@@ -5,6 +5,7 @@ import { CheckCircle, Phone, TrendingUp, Users, Clock } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import EvidenceBlock from '../components/EvidenceBlock';
 
 const schema = {
   "@context": "https://schema.org",
@@ -21,7 +22,7 @@ const faqs = [
   { q: "What makes OPTM's treatment different from physiotherapy?", a: "Physiotherapy rebuilds muscle around a damaged joint. Our protocol simultaneously rebuilds the cartilage tissue itself using phyto-molecular compounds — physiotherapy cannot do this." },
   { q: "Is the treatment permanent?", a: "Yes, for the vast majority. Once cartilage regenerates and muscle support is restored, the underlying cause is gone. We also give you a maintenance protocol to prevent recurrence." },
   { q: "Can I avoid knee replacement surgery?", a: "Yes — 89% of OPTM patients with Grade 1–3 OA avoid surgery entirely. Our protocol addresses the biological root cause, making replacement unnecessary for most patients." },
-  { q: "How does OPTM compare to stem cell therapy for OA?", a: "Stem cell therapy for knee OA is experimental and unregulated in India, costing ₹2–5 lakhs with uncertain outcomes. OPTM's phyto-molecular protocol is evidence-based, costs significantly less, and has a proven 89% success rate across 50,000+ patients." },
+  { q: "How does OPTM compare to stem cell therapy for OA?", a: "Stem cell therapy for knee OA is experimental and unregulated in India, costing ₹2–5 lakhs with uncertain outcomes. OPTM's phyto-molecular protocol is evidence-based, costs significantly less, and has a proven 89% success rate across 10,000+ patients." },
 ];
 
 export default function KneeOAReversal() {
@@ -56,7 +57,7 @@ export default function KneeOAReversal() {
               <strong className="text-white">The short answer: Yes — for most patients.</strong> Here's the evidence, the protocol, and the results.
             </p>
             <p className="text-lg text-green-200 max-w-3xl mx-auto mb-10">
-              89% of 50,000+ patients at OPTM Healthcare reversed Grade 1–3 knee OA entirely without surgery, using our AI-guided phyto-molecular protocol.
+              89% of 10,000+ patients at OPTM Healthcare reversed Grade 1–3 knee OA entirely without surgery, using our AI-guided phyto-molecular protocol.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
@@ -109,7 +110,7 @@ export default function KneeOAReversal() {
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">The OPTM OA Reversal Protocol</h2>
           <div className="space-y-6">
             {[
-              { step: "Week 1–2", color: "blue", title: "AI Biomarker Assessment", desc: "Blood test reveals 40+ markers: inflammatory cytokines (IL-6, TNF-α), muscle age, cartilage degradation enzymes (CTX-II), and metabolic health. This map determines your exact protocol." },
+              { step: "Week 1–2", color: "blue", title: "AI Biomarker Assessment", desc: "Blood test reveals 60+ markers: inflammatory cytokines (IL-6, TNF-α), muscle age, cartilage degradation enzymes (CTX-II), and metabolic health. This map determines your exact protocol." },
               { step: "Week 1–4", color: "green", title: "Phyto-Molecular Induction Phase", desc: "High-potency plant compounds suppress synovial inflammation, begin activating chondrocyte matrix production, and start re-hydrating the cartilage matrix. Pain reduces 40–60% in this phase." },
               { step: "Week 4–12", color: "purple", title: "Cartilage Regeneration Phase", desc: "Sustained phytotherapy rebuilds cartilage thickness. Biomarker retests confirm CTX-II reduction. Movement RX begins rebuilding quad strength to protect the healing cartilage." },
               { step: "Week 12–16+", color: "orange", title: "Consolidation & Prevention", desc: "Final biomarker panel confirms reversal. Maintenance protocol (monthly doses + movement programme) prevents recurrence. Most patients remain OA symptom-free for 5+ years." },
@@ -221,7 +222,7 @@ export default function KneeOAReversal() {
           <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">Quick Answers</h2>
           <div className="grid md:grid-cols-2 gap-4">
             {[
-              { q: "Can knee osteoarthritis be reversed without surgery?", a: "Yes — Grade 1–3 knee OA can be reversed naturally using OPTM's phyto-molecular protocol. 89% of 50,000+ patients avoided surgery." },
+              { q: "Can knee osteoarthritis be reversed without surgery?", a: "Yes — Grade 1–3 knee OA can be reversed naturally using OPTM's phyto-molecular protocol. 89% of 10,000+ patients avoided surgery." },
               { q: "How long does it take to reverse knee OA?", a: "Most patients achieve full recovery in 12–16 weeks. Pain relief begins within 2–4 weeks of starting treatment." },
               { q: "What is the success rate of non-surgical knee OA treatment?", a: "OPTM reports an 89% success rate for reversing Grade 1–3 knee osteoarthritis without surgery, validated by biomarker testing and MRI." },
               { q: "Is knee replacement the only option for severe knee pain?", a: "No. 89% of patients referred for knee replacement at OPTM had reversible OA. Our protocol addresses the biological root cause." },
@@ -270,12 +271,14 @@ export default function KneeOAReversal() {
         </div>
       </section>
 
+      <EvidenceBlock />
+
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-green-600 to-emerald-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <TrendingUp className="w-12 h-12 text-green-200 mx-auto mb-4" />
           <h2 className="text-3xl font-bold mb-4">Find Out If Your OA Can Be Reversed</h2>
-          <p className="text-green-100 mb-8 text-lg">Our ₹990 assessment includes 40+ biomarker tests and a personalised reversal report.</p>
+          <p className="text-green-100 mb-8 text-lg">Our ₹990 assessment includes 60+ biomarker tests and a personalised reversal report.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
             Book My Reversal Assessment
           </button>

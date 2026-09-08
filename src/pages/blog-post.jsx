@@ -116,6 +116,18 @@ export default function BlogPostPage() {
         subtitle={post.excerpt}
       />
 
+      {/* ── AI Content Disclosure (LEGAL / Google QA requirement) ── */}
+      <div className="max-w-5xl mx-auto px-4 mt-4 relative z-20">
+        <div className="flex items-start gap-3 bg-amber-50 border-l-4 border-amber-400 rounded-r-xl px-4 py-3 text-amber-900">
+          <AlertCircle className="w-5 h-5 flex-shrink-0 mt-0.5" />
+          <p className="text-xs sm:text-sm font-medium leading-relaxed">
+            <span className="font-black uppercase tracking-wider">AI Disclosure:</span> This article was drafted
+            with AI-assisted research tools and is rigorously reviewed and medically approved by qualified
+            OPTM clinical staff before publication.
+          </p>
+        </div>
+      </div>
+
       {/* ── 2. TLDR + KEY STATS (immediately below hero) ── */}
       <div className="max-w-5xl mx-auto px-4 -mt-16 relative z-30 space-y-6">
         <TLDRBox
@@ -225,6 +237,8 @@ export default function BlogPostPage() {
                 src={post.featuredImage}
                 alt={post.title}
                 className="w-full aspect-video object-cover"
+                width="1200"
+                height="675"
                 onError={(e) => { e.target.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80'; }}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent pointer-events-none" />

@@ -45,7 +45,7 @@ if (blogs[0].id === 'ai-vs-traditional-pain-diagnosis') {
           <tr class="hover:bg-slate-50 transition-colors">
             <td class="px-6 py-5 font-bold text-slate-900">Diagnostic Accuracy</td>
             <td class="px-6 py-5 text-slate-600">~60% (imaging alone)</td>
-            <td class="px-6 py-5 font-black text-[#00C853]">97% (AI + 40+ biomarkers) <a href="#ref-1" class="text-[#004D40] hover:underline">[1]</a></td>
+            <td class="px-6 py-5 font-black text-[#00C853]">97% (AI + 60+ biomarkers) <a href="#ref-1" class="text-[#004D40] hover:underline">[1]</a></td>
           </tr>
           <tr class="hover:bg-slate-50 transition-colors">
             <td class="px-6 py-5 font-bold text-slate-900">Root Cause Detection</td>
@@ -88,7 +88,7 @@ if (blogs[0].id === 'ai-vs-traditional-pain-diagnosis') {
 
     <h2 class="text-3xl md:text-4xl font-black text-slate-900 mt-12 mb-6 tracking-tighter">What Is AI-Based Biomarker Diagnostics? (And Why It's a Game-Changer)</h2>
 
-    <p class="mb-8">AI diagnostics at OPTM go far beyond reading X-rays. The platform cross-references <strong class="text-[#00C853]">40+ protein biomarkers</strong> against a database of <strong>100,000+ documented cases</strong> to identify the precise biochemical pathways driving your pain <a href="#ref-1" class="text-[#00C853] hover:underline">[1]</a>.</p>
+    <p class="mb-8">AI diagnostics at OPTM go far beyond reading X-rays. The platform cross-references <strong class="text-[#00C853]">60+ protein biomarkers</strong> against a database of <strong>100,000+ documented cases</strong> to identify the precise biochemical pathways driving your pain <a href="#ref-1" class="text-[#00C853] hover:underline">[1]</a>.</p>
 
     <h3 class="text-2xl font-black text-slate-800 mb-6 flex items-center gap-2"><span class="text-[#00C853]">🔬</span> The Biomarker Panel Decoded:</h3>
 
@@ -166,7 +166,7 @@ if (blogs[0].id === 'ai-vs-traditional-pain-diagnosis') {
         <h3 class="text-xl font-black text-[#004D40] mb-4 flex items-center gap-2">✅ Step 1: AI Assessment</h3>
         <p class="text-sm text-slate-500 uppercase tracking-widest font-bold mb-4">45 mins</p>
         <ul class="list-disc pl-5 space-y-2 text-slate-700 text-sm">
-          <li>40+ biomarker blood analysis</li>
+          <li>60+ biomarker blood analysis</li>
           <li>Muscle Age determination via <a href="/BioMusculoIndex" class="text-[#00C853] hover:underline font-bold">Bio-Musculo Index</a></li>
           <li>Inflammation pattern mapping</li>
           <li>Metabolic dysfunction identification</li>

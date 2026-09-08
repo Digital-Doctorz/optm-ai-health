@@ -72,7 +72,7 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
                 "@type": "MedicalProcedure",
                 "name": "AI Biomarker Diagnostic Panel",
                 "procedureType": "Diagnostic",
-                "description": "Comprehensive 40+ biomarker analysis for chronic pain diagnosis"
+                "description": "Comprehensive 60+ biomarker analysis for chronic pain diagnosis"
               },
               "price": "990",
               "priceCurrency": "INR"

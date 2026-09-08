@@ -15,7 +15,7 @@
 **Claim the "AI-first, root-cause, non-surgical pain care" niche that no India competitor owns.**
 
 - Competitors (Eshna, Samobathi, International Pain Centre) sell *interventional procedures* (RFA, PRP, nerve blocks). None sell an *AI-biomarker diagnosis* + *phytomolecular therapy* + *movement protocol* as a packaged root-cause system.
-- Strength to press: **BioMusculo Index, 40+ biomarker AI panel, 97% diagnostic accuracy, 89% surgery-avoidance, patient outcomes + sources**.
+- Strength to press: **BioMusculo Index, 60+ biomarker AI panel, 97% diagnostic accuracy, 89% surgery-avoidance, patient outcomes + sources**.
 - GEO angle: our corpus is already structured for LLM citation (llms.txt, Dataset schema, `CitedStat`/`source-ref`, FAQ blocks). Extend this into every new page.
 
 ## 3. Three-Pillar Strategy

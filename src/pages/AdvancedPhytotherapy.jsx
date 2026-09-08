@@ -281,6 +281,8 @@ export default function AdvancedPhytotherapyPage() {
               <img
                 src="https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?auto=format&fit=crop&w=800&q=80"
                 alt={t('phytotherapy.whatIsImgAlt')}
+                width="800"
+                height="533"
                 className="rounded-2xl shadow-2xl"
                 loading="lazy"
                 onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}

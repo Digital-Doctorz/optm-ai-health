@@ -66,7 +66,7 @@ export default function ResearchPage() {
       title: "AI-Powered Biomarker Analysis for Chronic Pain Diagnosis",
       journal: "Journal of Pain Research (NIH Indexed)",
       year: "2023",
-      summary: "Groundbreaking study demonstrating 97% accuracy in identifying pain sources through AI analysis of 40+ biomarkers, compared to 65% accuracy with traditional MRI-based diagnosis.",
+      summary: "Groundbreaking study demonstrating 97% accuracy in identifying pain sources through AI analysis of 60+ biomarkers, compared to 65% accuracy with traditional MRI-based diagnosis.",
       keyFindings: [
         "AI diagnosis 85% more accurate than imaging alone",
         "Identified hidden inflammatory markers in 73% of cases",

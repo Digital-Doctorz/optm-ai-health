@@ -132,7 +132,7 @@ export default function PublishedJournalsSection() {
             Published Medical Journals & Research
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            Dr. Apurba Ganguly's 45+ years of clinical research is documented across 120+ peer-reviewed publications in international medical journals — indexed on NIH/PubMed, ResearchGate, IABCR, and more. Every claim OPTM makes is backed by verifiable science.
+            Dr. Apurba Ganguly's 35+ years of clinical research is documented across 120+ peer-reviewed publications in international medical journals — indexed on NIH/PubMed, ResearchGate, IABCR, and more. Every claim OPTM makes is backed by verifiable science.
           </p>
         </motion.div>
 

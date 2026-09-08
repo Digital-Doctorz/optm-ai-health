@@ -101,7 +101,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
               transition={{ duration: 0.6 }}
             >
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-                Best Slipped Disc Treatment in Delhi
+                Slipped Disc Treatment in Delhi: Non-Surgical Relief for Back Pain
               </h1>
               <p className="text-xl text-red-200 mb-6">
                 Safe, Non-Surgical Spine Recovery Without Surgery
