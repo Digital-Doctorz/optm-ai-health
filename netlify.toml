@@ -30,6 +30,69 @@
   to = "https://optmhealthcare.com/:splat"
   status = 301
   force = true
+  # Security headers — apply to all responses
+  [[headers]]
+    for = "/*"
+      [headers.values]
+          X-Frame-Options = "DENY"
+              X-Content-Type-Options = "nosniff"
+                  Referrer-Policy = "strict-origin-when-cross-origin"
+                      Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+                          X-XSS-Protection = "1; mode=block"
+
+                          # Pre-rendered HTML — short cache so updates ship quickly, but long enough
+                          # to absorb traffic spikes. Crawlers should always revalidate.
+                          [[headers]]
+                            for = "/*.html"
+                              [headers.values]
+                                  Cache-Control = "public, max-age=0, must-revalidate"
+                                      X-Robots-Tag = "all"
+
+                                      # Static assets — long cache, content-addressed by Vite hash
+                                      [[headers]]
+                                        for = "/assets/*"
+                                          [headers.values]
+                                              Cache-Control = "public, max-age=31536000, immutable"
+
+                                              # Sitemap XML — explicit Content-Type prevents Google treating it as HTML
+                                              [[headers]]
+                                                for = "/sitemap.xml"
+                                                  [headers.values]
+                                                      Content-Type = "application/xml; charset=utf-8"
+                                                          Cache-Control = "public, max-age=3600, must-revalidate"
+                                                              X-Content-Type-Options = "nosniff"
+
+                                                              [[headers]]
+                                                                for = "/sitemap-index.xml"
+                                                                  [headers.values]
+                                                                      Content-Type = "application/xml; charset=utf-8"
+                                                                          Cache-Control = "public, max-age=3600, must-revalidate"
+                                                                              X-Content-Type-Options = "nosniff"
+
+                                                                              [[headers]]
+                                                                                for = "/robots.txt"
+                                                                                  [headers.values]
+                                                                                      Content-Type = "text/plain; charset=utf-8"
+                                                                                          Cache-Control = "public, max-age=3600, must-revalidate"
+                                                                                              X-Content-Type-Options = "nosniff"
+
+                                                                                              # llms.txt — short cache for AI crawler reference
+                                                                                              [[headers]]
+                                                                                                for = "/llms.txt"
+                                                                                                  [headers.values]
+                                                                                                      Content-Type = "text/plain; charset=utf-8"
+                                                                                                          Cache-Control = "public, max-age=3600, must-revalidate"
+                                                                                                              X-Content-Type-Options = "nosniff"
+                                                                                                              
+                                                                                                              # Environment variables for Base44
+                                                                                                              [build.environment]
+                                                                                                                NODE_VERSION = "22"
+                                                                                                                  VITE_BASE44_APP_ID = "optm-healthcare"
+                                                                                                                    VITE_BASE44_APP_BASE_URL = "https://base44.app"
+                                                                                                                      PUPPETEER_CACHE_DIR = "node_modules/.cache/puppeteer"
+                                                                                                                      
+                                                                                                                      # Handle form submissions if using Netlify Forms
+                                                                                                                      
 
 # Sitemap redirects — /sitemap (HTML page) → /sitemap.xml (real XML)
 # This MUST come before the SPA fallback so Google gets XML not HTML.
@@ -44,74 +107,3 @@
   to = "/sitemap.xml"
   status = 301
   force = true
-
-# SPA fallback — MUST be last. Only kicks in for routes that don't have a
-# pre-rendered dist/{route}/index.html. Crawlers and users hitting an
-# unknown path get the same React shell, which then routes client-side.
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
-
-# Security headers — apply to all responses
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Frame-Options = "DENY"
-    X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
-    X-XSS-Protection = "1; mode=block"
-
-# Pre-rendered HTML — short cache so updates ship quickly, but long enough
-# to absorb traffic spikes. Crawlers should always revalidate.
-[[headers]]
-  for = "/*.html"
-  [headers.values]
-    Cache-Control = "public, max-age=0, must-revalidate"
-    X-Robots-Tag = "all"
-
-# Static assets — long cache, content-addressed by Vite hash
-[[headers]]
-  for = "/assets/*"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-
-# Sitemap XML — explicit Content-Type prevents Google treating it as HTML
-[[headers]]
-  for = "/sitemap.xml"
-  [headers.values]
-    Content-Type = "application/xml; charset=utf-8"
-    Cache-Control = "public, max-age=3600, must-revalidate"
-    X-Content-Type-Options = "nosniff"
-
-[[headers]]
-  for = "/sitemap-index.xml"
-  [headers.values]
-    Content-Type = "application/xml; charset=utf-8"
-    Cache-Control = "public, max-age=3600, must-revalidate"
-    X-Content-Type-Options = "nosniff"
-
-[[headers]]
-  for = "/robots.txt"
-  [headers.values]
-    Content-Type = "text/plain; charset=utf-8"
-    Cache-Control = "public, max-age=3600, must-revalidate"
-    X-Content-Type-Options = "nosniff"
-
-# llms.txt — short cache for AI crawler reference
-[[headers]]
-  for = "/llms.txt"
-  [headers.values]
-    Content-Type = "text/plain; charset=utf-8"
-    Cache-Control = "public, max-age=3600, must-revalidate"
-    X-Content-Type-Options = "nosniff"
-
-# Environment variables for Base44
-[build.environment]
-  NODE_VERSION = "22"
-  VITE_BASE44_APP_ID = "optm-healthcare"
-  VITE_BASE44_APP_BASE_URL = "https://base44.app"
-  PUPPETEER_CACHE_DIR = "node_modules/.cache/puppeteer"
-
-# Handle form submissions if using Netlify Forms
