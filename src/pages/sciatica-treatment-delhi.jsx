@@ -156,7 +156,7 @@ export default function SciaticaTreatmentDelhi() {
       sideEffects: "None",
       recurrence: "8%",
       surgery: "No",
-      cost: "â‚¹â‚¹",
+      cost: "₹₹",
       color: "from-green-600 to-emerald-600"
     },
     {
@@ -166,7 +166,7 @@ export default function SciaticaTreatmentDelhi() {
       sideEffects: "Infection risk, nerve damage, bone loss",
       recurrence: "40%",
       surgery: "Invasive procedure",
-      cost: "â‚¹â‚¹â‚¹",
+      cost: "₹₹₹",
       color: "from-yellow-600 to-orange-600"
     },
     {
@@ -176,7 +176,7 @@ export default function SciaticaTreatmentDelhi() {
       sideEffects: "Addiction, organ damage, drowsiness",
       recurrence: "70%",
       surgery: "No",
-      cost: "â‚¹",
+      cost: "₹",
       color: "from-red-600 to-rose-600"
     },
     {
@@ -186,7 +186,7 @@ export default function SciaticaTreatmentDelhi() {
       sideEffects: "Surgical risks, scar tissue, instability",
       recurrence: "15-20%",
       surgery: "Yes - irreversible",
-      cost: "â‚¹â‚¹â‚¹â‚¹â‚¹",
+      cost: "₹₹₹₹₹",
       color: "from-purple-600 to-pink-600"
     }
   ];
@@ -198,7 +198,7 @@ export default function SciaticaTreatmentDelhi() {
     },
     {
       question: "Can sciatica be cured without surgery?",
-      answer: "Yes! 95% of sciatica cases resolve with proper conservative treatment. Surgery should only be considered for cauda equina syndrome (emergency) or after 12+ weeks of failed conservative care. Our natural protocol addresses the root causeâ€”disc inflammation and nerve compressionâ€”without surgical risks."
+      answer: "Yes! 95% of sciatica cases resolve with proper conservative treatment. Surgery should only be considered for cauda equina syndrome (emergency) or after 12+ weeks of failed conservative care. Our natural protocol addresses the root cause—disc inflammation and nerve compression—without surgical risks."
     },
     {
       question: "Why is OPTM's treatment more effective than pain medications?",
@@ -206,11 +206,11 @@ export default function SciaticaTreatmentDelhi() {
     },
     {
       question: "Will the numbness and tingling go away?",
-      answer: "Yes, in most cases. As nerve compression reduces and inflammation resolves, sensory symptoms (numbness, tingling) typically improve. Nerve regeneration takes longer than pain reliefâ€”expect gradual improvement over 8-12 weeks. Our nerve healing protocols accelerate this process significantly."
+      answer: "Yes, in most cases. As nerve compression reduces and inflammation resolves, sensory symptoms (numbness, tingling) typically improve. Nerve regeneration takes longer than pain relief—expect gradual improvement over 8-12 weeks. Our nerve healing protocols accelerate this process significantly."
     },
     {
       question: "What causes sciatica to keep coming back?",
-      answer: "Recurrence happens when underlying muscle weakness, poor posture, and biomechanical dysfunction aren't addressed. Our comprehensive approach strengthens supporting muscles, corrects movement patterns, and heals disc tissueâ€”reducing recurrence rate to just 8% compared to 40% with injections."
+      answer: "Recurrence happens when underlying muscle weakness, poor posture, and biomechanical dysfunction aren't addressed. Our comprehensive approach strengthens supporting muscles, corrects movement patterns, and heals disc tissue—reducing recurrence rate to just 8% compared to 40% with injections."
     },
     {
       question: "Can I continue my normal activities during treatment?",
@@ -218,7 +218,7 @@ export default function SciaticaTreatmentDelhi() {
     },
     {
       question: "How do I know if I need emergency care?",
-      answer: "Seek immediate emergency care if you experience: loss of bowel/bladder control, saddle anesthesia (numbness in groin/buttocks), bilateral leg weakness, or rapidly progressive weakness. These indicate cauda equina syndromeâ€”a surgical emergency. For other symptoms, our assessment can determine urgency."
+      answer: "Seek immediate emergency care if you experience: loss of bowel/bladder control, saddle anesthesia (numbness in groin/buttocks), bilateral leg weakness, or rapidly progressive weakness. These indicate cauda equina syndrome—a surgical emergency. For other symptoms, our assessment can determine urgency."
     }
   ];
 
@@ -260,7 +260,7 @@ export default function SciaticaTreatmentDelhi() {
                   onClick={() => window.location.href = 'tel:+911140595555'}
                   className="bg-gradient-to-r from-cyan-500 to-pink-500 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-cyan-600 hover:to-pink-600 transition-all shadow-xl transform hover:scale-105 flex items-center"
                 >
-                  Book â‚¹ Assessment <ArrowRight className="ml-2 w-5 h-5" />
+                  Book ₹ Assessment <ArrowRight className="ml-2 w-5 h-5" />
                 </button>
                 <a
                   href="tel:+911140595555"
@@ -651,7 +651,7 @@ export default function SciaticaTreatmentDelhi() {
                 onClick={() => window.location.href = 'tel:+911140595555'}
                 className="bg-white text-indigo-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-xl transform hover:scale-105 flex items-center justify-center"
               >
-                Book â‚¹ Assessment <ArrowRight className="ml-2 w-5 h-5" />
+                Book ₹ Assessment <ArrowRight className="ml-2 w-5 h-5" />
               </button>
               <a
                 href="tel:+911140595555"

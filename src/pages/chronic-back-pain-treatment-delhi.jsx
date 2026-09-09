@@ -75,17 +75,17 @@ export default function ChronicBackPainTreatmentDelhi() {
                 Chronic Back Pain Treatment in Delhi: Find and Treat the Root Cause
               </h1>
               <p className="text-xl text-red-100 mb-4 leading-relaxed">
-                10,000+ Delhi patients came to us after years of painkillers, physio, injections, and specialists who said "live with it." Our AI found the real problem â€” weak, degenerated spinal muscles â€” in one blood test. Then we fixed it. Naturally. Permanently.
+                10,000+ Delhi patients came to us after years of painkillers, physio, injections, and specialists who said "live with it." Our AI found the real problem — weak, degenerated spinal muscles — in one blood test. Then we fixed it. Naturally. Permanently.
               </p>
               <p className="text-red-200 mb-6 text-base">
-                96% success rate. Zero surgery. For â‚¹.
+                96% success rate. Zero surgery. For ₹.
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-red-800 px-8 py-4 rounded-full font-bold text-lg hover:bg-red-50 transition-all shadow-lg flex items-center"
               >
                 <Calendar className="w-5 h-5 mr-2" />
-                Book My â‚¹ Assessment Now
+                Book My ₹ Assessment Now
               </button>
             </motion.div>
             <motion.div
@@ -97,7 +97,7 @@ export default function ChronicBackPainTreatmentDelhi() {
               {[
                 { value: "10,000+", label: "Delhi Backs Healed" },
                 { value: "96%", label: "Success Rate" },
-                { value: "â‚¹", label: "Full AI Assessment" },
+                { value: "₹", label: "Full AI Assessment" },
                 { value: "0", label: "Surgeries Needed (89%)" }
               ].map((stat, i) => (
                 <div key={i} className="bg-white/10 rounded-2xl p-5 backdrop-blur-sm text-center border border-white/20">
@@ -123,12 +123,12 @@ export default function ChronicBackPainTreatmentDelhi() {
               transition={{ duration: 0.6 }}
               className="bg-white rounded-xl p-8 shadow-lg"
             >
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">Here's Why Your Back Pain Has Lasted This Long â€” and Why It Doesn't Have To.</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">Here's Why Your Back Pain Has Lasted This Long — and Why It Doesn't Have To.</h2>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Chronic back pain affects over 540 million people globally. In India, it's the #1 reason for lost work days. And the standard medical response â€” painkillers, physiotherapy, maybe a steroid injection â€” works for about 40% of people. The other 60%? They keep hurting, keep spending, and start believing this is just who they are now.
+                Chronic back pain affects over 540 million people globally. In India, it's the #1 reason for lost work days. And the standard medical response — painkillers, physiotherapy, maybe a steroid injection — works for about 40% of people. The other 60%? They keep hurting, keep spending, and start believing this is just who they are now.
               </p>
               <p className="text-gray-700 leading-relaxed">
-                It doesn't have to be that way. The reason most treatments fail is that they treat the symptom â€” pain â€” without ever asking <em>why</em> the pain exists. At OPTM Healthcare Delhi, we ask why. Our AI analyses 60+ blood biomarkers to measure your spinal support muscle health, inflammation cascades, and tissue degeneration â€” the real drivers of chronic back pain. Once we know what's broken, we fix it. Not manage it. Fix it.
+                It doesn't have to be that way. The reason most treatments fail is that they treat the symptom — pain — without ever asking <em>why</em> the pain exists. At OPTM Healthcare Delhi, we ask why. Our AI analyses 60+ blood biomarkers to measure your spinal support muscle health, inflammation cascades, and tissue degeneration — the real drivers of chronic back pain. Once we know what's broken, we fix it. Not manage it. Fix it.
               </p>
             </motion.section>
 
@@ -139,13 +139,13 @@ export default function ChronicBackPainTreatmentDelhi() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="bg-white rounded-xl p-8 shadow-lg"
             >
-              <h2 className="text-2xl font-bold text-gray-900 mb-6">The Real Reason Your Back Hurts â€” And Why Your Doctors Keep Missing It</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-6">The Real Reason Your Back Hurts — And Why Your Doctors Keep Missing It</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  Here's the brutal truth: your MRI shows the disc. Your X-ray shows the vertebrae. Neither shows your paraspinal muscles â€” the deep stabilising muscles that literally hold your spine together. When those muscles degenerate (which happens silently, due to aging, metabolic dysfunction, or inflammation), your spine becomes unstable. The discs take the load they were never designed to take. The nerves get compressed. You hurt.
+                  Here's the brutal truth: your MRI shows the disc. Your X-ray shows the vertebrae. Neither shows your paraspinal muscles — the deep stabilising muscles that literally hold your spine together. When those muscles degenerate (which happens silently, due to aging, metabolic dysfunction, or inflammation), your spine becomes unstable. The discs take the load they were never designed to take. The nerves get compressed. You hurt.
                 </p>
                 <p className="text-gray-700 leading-relaxed font-medium text-gray-800">
-                  This is what Dr. Apurba Ganguly's 35 years of biochemistry research discovered â€” and what our AI biomarker system measures. We look at muscle enzyme panels, oxidative stress markers, inflammatory cytokines, and mitochondrial function. That's where the real answer is.
+                  This is what Dr. Apurba Ganguly's 35 years of biochemistry research discovered — and what our AI biomarker system measures. We look at muscle enzyme panels, oxidative stress markers, inflammatory cytokines, and mitochondrial function. That's where the real answer is.
                 </p>
                 
                 <div className="bg-gray-100 border-l-4 border-gray-500 p-4 rounded-r-lg">
@@ -197,11 +197,11 @@ export default function ChronicBackPainTreatmentDelhi() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">What We Actually Do â€” Step by Step</h2>
+                <h2 className="text-2xl font-bold text-gray-900">What We Actually Do — Step by Step</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  Look, we're not going to throw generic treatments at you and see what sticks. Every step of your care at OPTM Delhi is driven by your specific biomarker data â€” because your back pain isn't the same as anyone else's back pain, even if the symptoms look identical on an MRI.
+                  Look, we're not going to throw generic treatments at you and see what sticks. Every step of your care at OPTM Delhi is driven by your specific biomarker data — because your back pain isn't the same as anyone else's back pain, even if the symptoms look identical on an MRI.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -270,9 +270,9 @@ export default function ChronicBackPainTreatmentDelhi() {
                 className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-red-700"
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-2 text-center">Your Back Pain Has a Cause. Let's Find It.</h3>
-                <p className="text-gray-600 text-sm text-center mb-4">One session. 60+ biomarkers. A real answer â€” not more guesswork.</p>
+                <p className="text-gray-600 text-sm text-center mb-4">One session. 60+ biomarkers. A real answer — not more guesswork.</p>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-red-700 mb-1">â‚¹/-</div>
+                  <div className="text-3xl font-bold text-red-700 mb-1">₹/-</div>
                   <div className="text-gray-600 text-sm">AI Biomarker Assessment + Expert Consultation + Treatment Plan</div>
                 </div>
                 
@@ -305,7 +305,7 @@ export default function ChronicBackPainTreatmentDelhi() {
               >
                 <div className="flex items-center mb-4">
                   <Award className="w-6 h-6 text-green-600 mr-2" />
-                  <h3 className="text-xl font-bold text-gray-900">Why OPTM Delhi â€” Not Another Clinic</h3>
+                  <h3 className="text-xl font-bold text-gray-900">Why OPTM Delhi — Not Another Clinic</h3>
                 </div>
                 <div className="space-y-3">
                   {whyChooseUs.map((reason, index) => (
@@ -356,18 +356,18 @@ export default function ChronicBackPainTreatmentDelhi() {
       
 
       <SEOPageOptimizer
-  title="Chronic Back Pain Treatment in Delhi â€“ Non-Surgical | Dr. Apurba Ganguly | OPTM"
-  description="End chronic back pain in Delhi without surgery. OPTM's AI biomarker diagnostics identify the root cause. 100,000+ patients treated. South Extension clinic. Book â‚¹ assessment."
+  title="Chronic Back Pain Treatment in Delhi – Non-Surgical | Dr. Apurba Ganguly | OPTM"
+  description="End chronic back pain in Delhi without surgery. OPTM's AI biomarker diagnostics identify the root cause. 100,000+ patients treated. South Extension clinic. Book ₹ assessment."
   keywords="chronic back pain treatment Delhi, back pain specialist Delhi, lower back pain treatment, non-surgical back treatment Delhi, sciatica pain relief Delhi, slipped disc treatment Delhi, back pain clinic South Extension"
   schemaData={{
     "@context": "https://schema.org",
     "@type": ["MedicalWebPage", "FAQPage"],
-    "name": "Chronic Back Pain Treatment Delhi â€“ OPTM Healthcare",
+    "name": "Chronic Back Pain Treatment Delhi – OPTM Healthcare",
     "description": "Evidence-based, non-surgical chronic back pain treatment in Delhi. AI biomarker diagnostics + phyto-molecular therapy. Serving South Extension, Safdarjung, Lajpat Nagar.",
     "about": { "@type": "MedicalCondition", "name": "Chronic Back Pain", "icd10Code": "M54.5" },
     "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
     "mainEntity": [
-      { "@type": "Question", "name": "Can chronic back pain be cured without surgery in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM's AI biomarker diagnostics identify the root cause of your back pain â€” whether it's disc degeneration, muscle fibrosis, or nerve compression. Our phyto-molecular therapy addresses the cause directly, not just the symptoms. 96% of our Delhi patients experience significant relief without surgery." } },
+      { "@type": "Question", "name": "Can chronic back pain be cured without surgery in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM's AI biomarker diagnostics identify the root cause of your back pain — whether it's disc degeneration, muscle fibrosis, or nerve compression. Our phyto-molecular therapy addresses the cause directly, not just the symptoms. 96% of our Delhi patients experience significant relief without surgery." } },
       { "@type": "Question", "name": "Where is OPTM's back pain clinic located in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Delhi is located in South Extension Part 1, New Delhi 110049. We're easily accessible from Safdarjung, Lajpat Nagar, Greater Kailash, and all parts of Delhi. Same-week appointments available. Call +91-11-4059-5555." } },
       { "@type": "Question", "name": "How is OPTM different from a physiotherapy clinic for back pain?", "acceptedAnswer": { "@type": "Answer", "text": "Physiotherapy manages symptoms through exercise and massage. OPTM runs 60+ biomarker diagnostics to identify the molecular root cause of your back pain, then uses pharmaceutical-grade phyto-molecular compounds to reverse tissue damage at the cellular level. We treat the cause, not just the symptoms." } }
     ]

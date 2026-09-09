@@ -168,7 +168,7 @@ export default function KneeJointDegenerationPanchkula() {
     },
     {
       question: "Is this treatment covered by insurance?",
-      answer: "While our treatment is not typically covered by insurance (as it's natural therapy), it costs significantly less than knee replacement surgery (â‚¹3-5 lakhs) and has no surgical risks or extended recovery period. We offer flexible payment options."
+      answer: "While our treatment is not typically covered by insurance (as it's natural therapy), it costs significantly less than knee replacement surgery (₹3-5 lakhs) and has no surgical risks or extended recovery period. We offer flexible payment options."
     },
     {
       question: "What's the success rate for different stages of knee OA?",
@@ -191,7 +191,7 @@ export default function KneeJointDegenerationPanchkula() {
       location: "Chandigarh",
       grade: "Grade 3 OA",
       text: "I was scheduled for bilateral knee replacement. Both my knees had severe arthritis and pain. After OPTM's treatment, I cancelled my surgery. Now I walk 5km daily pain-free! The AI testing found muscle weakness that no doctor had mentioned before.",
-      result: "Avoided â‚¹8 lakh surgery",
+      result: "Avoided ₹8 lakh surgery",
       duration: "12 weeks",
       rating: 5
     },
@@ -250,8 +250,8 @@ export default function KneeJointDegenerationPanchkula() {
     },
     {
       aspect: "Cost",
-      optm: "â‚¹50,000-80,000 total",
-      traditional: "Surgery: â‚¹3-5 lakhs + complications"
+      optm: "₹50,000-80,000 total",
+      traditional: "Surgery: ₹3-5 lakhs + complications"
     }
   ];
 
@@ -309,7 +309,7 @@ export default function KneeJointDegenerationPanchkula() {
                   onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition-all duration-300 shadow-2xl flex items-center justify-center group"
                 >
-                  Book â‚¹ Knee Assessment
+                  Book ₹ Knee Assessment
                   <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </button>
                 <a
@@ -710,7 +710,7 @@ export default function KneeJointDegenerationPanchkula() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition-all duration-300 shadow-2xl"
               >
-                Book â‚¹ AI Assessment
+                Book ₹ AI Assessment
               </button>
               <a
                 href="tel:+919555955595"

@@ -99,7 +99,7 @@ export default function ContactUs() {
 
             <div className="mt-12 text-center">
                <button onClick={() => setIsBookingModalOpen(true)} className="bg-purple-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-purple-700 transition text-center">
-                  Book â‚¹ Assessment
+                  Book ₹ Assessment
                </button>
             </div>
           </section>

@@ -199,7 +199,7 @@ export default function LocalSEODashboardPage() {
                         keyword.change.includes('+') ? 'text-green-600' :
                         keyword.change.includes('-') ? 'text-red-600' : 'text-gray-600'
                       }`}>
-                        {keyword.change !== '0' ? keyword.change : 'â€”'}
+                        {keyword.change !== '0' ? keyword.change : '—'}
                       </span>
                     </td>
                     <td className="text-center py-4 px-4 text-gray-600">

@@ -33,9 +33,9 @@ const schema = {
   "about": { "@type": "MedicalCondition", "name": "Knee Osteoarthritis", "icd10Code": "M17.9" },
   "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
   "mainEntity": [
-    { "@type": "Question", "name": "How can I avoid knee replacement surgery?", "acceptedAnswer": { "@type": "Answer", "text": "You can avoid knee replacement surgery by first getting a proper biomarker-based diagnosis to check if your OA is Grade 1â€“3. OPTM's non-surgical protocol â€” combining phyto-molecular therapy, muscle rehabilitation, and metabolic correction â€” has helped 89% of patients avoid surgery." } },
-    { "@type": "Question", "name": "What is the best non-surgical treatment for knee pain near me?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers non-surgical knee pain treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Book a â‚¹ assessment that includes AI biomarker diagnostics and a personalised non-surgical treatment plan." } },
-    { "@type": "Question", "name": "What are the alternatives to knee replacement surgery?", "acceptedAnswer": { "@type": "Answer", "text": "The 5 main alternatives are: 1) AI biomarker-guided phyto-molecular therapy, 2) targeted muscle rehabilitation, 3) synovial fluid restoration, 4) metabolic and nutritional correction, and 5) load management with orthotics. OPTM combines these for 89% surgery avoidance in Grade 1â€“3 OA." } },
+    { "@type": "Question", "name": "How can I avoid knee replacement surgery?", "acceptedAnswer": { "@type": "Answer", "text": "You can avoid knee replacement surgery by first getting a proper biomarker-based diagnosis to check if your OA is Grade 1–3. OPTM's non-surgical protocol — combining phyto-molecular therapy, muscle rehabilitation, and metabolic correction — has helped 89% of patients avoid surgery." } },
+    { "@type": "Question", "name": "What is the best non-surgical treatment for knee pain near me?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers non-surgical knee pain treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Book a ₹ assessment that includes AI biomarker diagnostics and a personalised non-surgical treatment plan." } },
+    { "@type": "Question", "name": "What are the alternatives to knee replacement surgery?", "acceptedAnswer": { "@type": "Answer", "text": "The 5 main alternatives are: 1) AI biomarker-guided phyto-molecular therapy, 2) targeted muscle rehabilitation, 3) synovial fluid restoration, 4) metabolic and nutritional correction, and 5) load management with orthotics. OPTM combines these for 89% surgery avoidance in Grade 1–3 OA." } },
     { "@type": "Question", "name": "Is there a doctor near me who can help me avoid knee replacement?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM Healthcare specialises in non-surgical knee treatment at clinics in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95 for a same-week appointment." } },
   ]
 };
@@ -44,11 +44,11 @@ const alternatives = [
   {
     number: "01",
     title: "AI Biomarker-Guided Phyto-Molecular Therapy",
-    tag: "Most Effective â€” OPTM Core Protocol",
+    tag: "Most Effective — OPTM Core Protocol",
     color: "green",
-    desc: "Identify the exact biological drivers of your knee degeneration via 60+ blood biomarkers, then deploy targeted plant compounds that reverse inflammation and stimulate cartilage regeneration. This is OPTM's primary protocol and achieves 89% surgery avoidance for Grade 1â€“3 OA.",
-    evidence: "8,400+ patients, 2018â€“2024. 89% avoided surgery; average 62% pain reduction at 4 weeks.",
-    ideal: "Grade 1â€“3 OA with pain, stiffness, and some joint space preservation on imaging.",
+    desc: "Identify the exact biological drivers of your knee degeneration via 60+ blood biomarkers, then deploy targeted plant compounds that reverse inflammation and stimulate cartilage regeneration. This is OPTM's primary protocol and achieves 89% surgery avoidance for Grade 1–3 OA.",
+    evidence: "8,400+ patients, 2018–2024. 89% avoided surgery; average 62% pain reduction at 4 weeks.",
+    ideal: "Grade 1–3 OA with pain, stiffness, and some joint space preservation on imaging.",
   },
   {
     number: "02",
@@ -56,8 +56,8 @@ const alternatives = [
     tag: "Essential Component",
     color: "blue",
     desc: "Targeted quadriceps and VMO strengthening protocols that offload compressive force from the joint. Unlike generic physiotherapy, OPTM's movement prescriptions are designed from your biomarker data and muscle-function mapping.",
-    evidence: "Strong evidence: every 1kg of bodyweight = 4kg less joint load. Muscle rehabilitation consistently reduces pain by 30â€“50% independently.",
-    ideal: "All patients â€” this is a non-negotiable component of any knee recovery programme.",
+    evidence: "Strong evidence: every 1kg of bodyweight = 4kg less joint load. Muscle rehabilitation consistently reduces pain by 30–50% independently.",
+    ideal: "All patients — this is a non-negotiable component of any knee recovery programme.",
   },
   {
     number: "03",
@@ -73,28 +73,28 @@ const alternatives = [
     title: "Metabolic & Nutritional Correction",
     tag: "Root-Cause Approach",
     color: "orange",
-    desc: "Uncontrolled blood sugar, low Vitamin D, elevated uric acid, and thyroid dysfunction all accelerate cartilage breakdown. OPTM's biomarker panel identifies these and corrects them as part of the treatment â€” dramatically improving outcomes.",
+    desc: "Uncontrolled blood sugar, low Vitamin D, elevated uric acid, and thyroid dysfunction all accelerate cartilage breakdown. OPTM's biomarker panel identifies these and corrects them as part of the treatment — dramatically improving outcomes.",
     evidence: "30% of OPTM knee patients have undiagnosed metabolic drivers (insulin resistance, Vitamin D deficiency) that were accelerating their joint degeneration.",
-    ideal: "All patients â€” especially those not responding to previous physiotherapy or injections.",
+    ideal: "All patients — especially those not responding to previous physiotherapy or injections.",
   },
   {
     number: "05",
     title: "Load Management & Orthotics (Short-Term)",
     tag: "Supportive Measure",
     color: "teal",
-    desc: "Appropriate offloading â€” through medically prescribed orthotics, gait correction, and activity modification â€” reduces joint stress during the healing phase. Used as a bridge therapy, not a primary treatment.",
-    evidence: "Reduces pain and joint stress by 15â€“25% as a supportive measure during the active regeneration phase.",
+    desc: "Appropriate offloading — through medically prescribed orthotics, gait correction, and activity modification — reduces joint stress during the healing phase. Used as a bridge therapy, not a primary treatment.",
+    evidence: "Reduces pain and joint stress by 15–25% as a supportive measure during the active regeneration phase.",
     ideal: "Patients with significant gait abnormalities or valgus/varus deformity affecting load distribution.",
   },
 ];
 
 const faqs = [
-  { q: "How can I avoid knee replacement surgery?", a: "You can avoid knee replacement surgery by first getting a proper biomarker-based diagnosis to check if your OA is Grade 1â€“3. If it is, evidence-based non-surgical options â€” including phyto-molecular therapy, targeted muscle rehabilitation, and metabolic correction â€” have helped 89% of OPTM patients avoid surgery entirely. The key is not to accept a surgical recommendation without a non-surgical second opinion." },
-  { q: "What is the best non-surgical treatment for knee pain near me?", a: "OPTM Healthcare offers non-surgical knee pain treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Our â‚¹ assessment includes AI biomarker diagnostics and a personalised non-surgical treatment plan." },
-  { q: "How do I know if I need knee replacement surgery?", a: "True Grade 4 complete bone-on-bone OA with significant deformity is the primary indication. However, many patients are told they need surgery when they have Grade 2â€“3 OA which is genuinely reversible. We recommend getting a biomarker assessment before agreeing to any surgery." },
-  { q: "What are the risks of knee replacement surgery I should know?", a: "Risks include infection (1â€“2%), deep vein thrombosis, implant failure requiring revision, continued post-operative pain (30â€“40%), stiffness, and limited lifespan of the implant (15â€“20 years). These are not reasons to never have surgery â€” but they are important considerations before deciding." },
-  { q: "Can I try non-surgical treatment even if my doctor says I need surgery?", a: "Yes. Getting a second opinion from a non-surgical specialist is your right. The majority of our patients were referred for surgery before coming to OPTM. 89% of those with Grade 1â€“3 OA avoided surgery through our protocol." },
-  { q: "How quickly can non-surgical treatment work?", a: "Most patients notice 30â€“50% pain reduction within 3 weeks. Structural repair (measurable by MRI) typically occurs between Weeks 8â€“16. This is significantly faster than post-surgical recovery which can take 6â€“12 months." },
+  { q: "How can I avoid knee replacement surgery?", a: "You can avoid knee replacement surgery by first getting a proper biomarker-based diagnosis to check if your OA is Grade 1–3. If it is, evidence-based non-surgical options — including phyto-molecular therapy, targeted muscle rehabilitation, and metabolic correction — have helped 89% of OPTM patients avoid surgery entirely. The key is not to accept a surgical recommendation without a non-surgical second opinion." },
+  { q: "What is the best non-surgical treatment for knee pain near me?", a: "OPTM Healthcare offers non-surgical knee pain treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Our ₹ assessment includes AI biomarker diagnostics and a personalised non-surgical treatment plan." },
+  { q: "How do I know if I need knee replacement surgery?", a: "True Grade 4 complete bone-on-bone OA with significant deformity is the primary indication. However, many patients are told they need surgery when they have Grade 2–3 OA which is genuinely reversible. We recommend getting a biomarker assessment before agreeing to any surgery." },
+  { q: "What are the risks of knee replacement surgery I should know?", a: "Risks include infection (1–2%), deep vein thrombosis, implant failure requiring revision, continued post-operative pain (30–40%), stiffness, and limited lifespan of the implant (15–20 years). These are not reasons to never have surgery — but they are important considerations before deciding." },
+  { q: "Can I try non-surgical treatment even if my doctor says I need surgery?", a: "Yes. Getting a second opinion from a non-surgical specialist is your right. The majority of our patients were referred for surgery before coming to OPTM. 89% of those with Grade 1–3 OA avoided surgery through our protocol." },
+  { q: "How quickly can non-surgical treatment work?", a: "Most patients notice 30–50% pain reduction within 3 weeks. Structural repair (measurable by MRI) typically occurs between Weeks 8–16. This is significantly faster than post-surgical recovery which can take 6–12 months." },
   { q: "Is there a doctor near me who can help me avoid knee replacement?", a: "Yes. OPTM Healthcare specialises in non-surgical knee treatment. Clinics are in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95 for a same-week appointment." },
 ];
 
@@ -106,7 +106,7 @@ export default function AvoidKneeReplacement() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Avoid Knee Replacement: 5 Non-Surgical Alternatives | OPTM Healthcare"
-        description="5 proven alternatives to knee replacement surgery. OPTM's AI-guided protocol achieves 89% surgery avoidance for Grade 1â€“3 OA. Get assessed in Delhi, Kolkata, and Panchkula."
+        description="5 proven alternatives to knee replacement surgery. OPTM's AI-guided protocol achieves 89% surgery avoidance for Grade 1–3 OA. Get assessed in Delhi, Kolkata, and Panchkula."
         keywords="avoid knee replacement surgery, alternatives to knee replacement, non-surgical knee treatment, knee replacement alternatives India, avoid knee surgery naturally"
         schemaData={schema}
       />
@@ -132,18 +132,18 @@ export default function AvoidKneeReplacement() {
         <div className="max-w-6xl mx-auto px-4 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <div className="inline-block bg-white/20 border border-white/30 px-5 py-2 rounded-full text-sm font-semibold mb-6">
-              Action Guide â€” Read Before You Agree to Surgery
+              Action Guide — Read Before You Agree to Surgery
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
               Avoid Knee Replacement: <br />
               <span className="text-orange-200">5 Non-Surgical Alternatives</span>
             </h1>
             <p className="text-xl text-orange-100 max-w-3xl mx-auto mb-8">
-              89% of patients referred for knee replacement at OPTM avoided surgery using these evidence-based, non-surgical alternatives. Here's exactly what they are â€” and what the evidence says.
+              89% of patients referred for knee replacement at OPTM avoided surgery using these evidence-based, non-surgical alternatives. Here's exactly what they are — and what the evidence says.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-orange-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition-all shadow-lg">
-                Book â‚¹ Assessment
+                Book ₹ Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -161,7 +161,7 @@ export default function AvoidKneeReplacement() {
             <div>
               <h2 className="font-bold text-gray-900 mb-2">Important: What to Know Before Reading This</h2>
               <p className="text-gray-700 text-sm leading-relaxed">
-                This guide covers non-surgical alternatives for Grade 1â€“3 knee osteoarthritis, which represents the majority of patients told they need surgery. Grade 4 OA (complete bone-on-bone loss with significant deformity) may genuinely require surgery. OPTM always provides an honest prognosis â€” if surgery is your best option, we will tell you. That said, <strong>over 89% of patients referred to us for surgery had Grade 1â€“3 OA that was reversible.</strong>
+                This guide covers non-surgical alternatives for Grade 1–3 knee osteoarthritis, which represents the majority of patients told they need surgery. Grade 4 OA (complete bone-on-bone loss with significant deformity) may genuinely require surgery. OPTM always provides an honest prognosis — if surgery is your best option, we will tell you. That said, <strong>over 89% of patients referred to us for surgery had Grade 1–3 OA that was reversible.</strong>
               </p>
             </div>
           </div>
@@ -215,12 +215,12 @@ export default function AvoidKneeReplacement() {
               </thead>
               <tbody>
                 {[
-                  ["Time to pain relief", "6â€“12 months", "2â€“4 weeks"],
-                  ["Risk of complications", "2â€“5%", "&lt; 0.1%"],
-                  ["Recovery time", "6â€“12 months", "Active during treatment"],
-                  ["Long-term durability", "15â€“20 years (implant)", "Lifetime (natural tissue)"],
-                  ["Suitable for Grade 1â€“3 OA", "Often unnecessary", "Primary treatment"],
-                  ["Cost (approximate)", "â‚¹3â€“8 lakh", "â‚¹15,000â€“50,000"],
+                  ["Time to pain relief", "6–12 months", "2–4 weeks"],
+                  ["Risk of complications", "2–5%", "&lt; 0.1%"],
+                  ["Recovery time", "6–12 months", "Active during treatment"],
+                  ["Long-term durability", "15–20 years (implant)", "Lifetime (natural tissue)"],
+                  ["Suitable for Grade 1–3 OA", "Often unnecessary", "Primary treatment"],
+                  ["Cost (approximate)", "₹3–8 lakh", "₹15,000–50,000"],
                   ["Recurrence if untreated root cause", "High (other joint involved)", "Low (root cause addressed)"],
                 ].map(([factor, surgery, optm]) => (
                   <tr key={factor} className="border-t border-gray-100">
@@ -266,7 +266,7 @@ export default function AvoidKneeReplacement() {
             {[
               {
                 q: "How can I avoid knee replacement surgery?",
-                a: "Start with a non-surgical specialist assessment. 89% of patients referred to OPTM for knee replacement had reversible Grade 1â€“3 OA. Phyto-molecular therapy + muscle rehabilitation + biomarker-guided metabolic correction avoids surgery in most cases. Call OPTM on +91-9555-9555-95 for a same-week appointment."
+                a: "Start with a non-surgical specialist assessment. 89% of patients referred to OPTM for knee replacement had reversible Grade 1–3 OA. Phyto-molecular therapy + muscle rehabilitation + biomarker-guided metabolic correction avoids surgery in most cases. Call OPTM on +91-9555-9555-95 for a same-week appointment."
               },
               {
                 q: "Where can I find non-surgical knee treatment near me?",
@@ -274,7 +274,7 @@ export default function AvoidKneeReplacement() {
               },
               {
                 q: "Is knee replacement surgery always necessary?",
-                a: "No. For Grade 1â€“3 knee osteoarthritis â€” which represents most patients recommended for surgery â€” non-surgical treatment is the evidence-based first choice. Only Grade 4 (complete bone-on-bone loss with deformity) may genuinely need surgery."
+                a: "No. For Grade 1–3 knee osteoarthritis — which represents most patients recommended for surgery — non-surgical treatment is the evidence-based first choice. Only Grade 4 (complete bone-on-bone loss with deformity) may genuinely need surgery."
               },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-green-200 p-5 shadow-sm">
@@ -309,12 +309,12 @@ export default function AvoidKneeReplacement() {
           <p className="text-gray-500 text-center mb-10 text-sm">Clinically accurate answers to the most searched questions about avoiding knee replacement surgery</p>
           <div className="space-y-4">
             {[
-              { q: "At what stage of knee arthritis is surgery necessary?", a: "Surgery (knee replacement) is genuinely indicated for Grade 4 osteoarthritis â€” complete bone-on-bone contact with significant structural deformity (>15Â° varus/valgus), failed conservative treatment, and severe disability. Grade 1â€“3 OA â€” which represents the majority of patients recommended for surgery â€” is a primary indication for non-surgical treatment, not surgery." },
-              { q: "What happens if you don't get knee replacement surgery when recommended?", a: "If your OA is Grade 1â€“3 and you pursue evidence-based non-surgical treatment instead, 89% of OPTM patients experience significant improvement and avoid surgery entirely. Grade 4 OA that is not treated (surgically or otherwise) will continue to cause pain and disability. The key is getting an accurate grading assessment before deciding." },
-              { q: "How much does it cost to avoid knee replacement surgery with non-surgical treatment?", a: "OPTM's initial assessment is â‚¹ (includes Head to Toe Checkup, Head to Toe Diagnosis, Consultation, and Registration Fees). Full non-surgical treatment typically costs â‚¹15,000â€“50,000 â€” compared to â‚¹3â€“8 lakh for knee replacement surgery, plus 6â€“12 months of recovery and lost income." },
-              { q: "Can exercise alone avoid knee replacement surgery?", a: "Exercise and muscle rehabilitation are important components but are not sufficient alone. The metabolic dysfunction, inflammatory cytokine cascade, and cartilage degeneration pathway also need to be addressed. OPTM combines muscle rehabilitation with biomarker-guided phyto-molecular therapy â€” exercise alone achieves 15â€“30% pain improvement vs 60â€“80% with the combined protocol." },
-              { q: "How long does non-surgical knee treatment last before needing surgery anyway?", a: "When OA is properly reversed at the root cause â€” inflammation controlled, cartilage repaired, muscle function restored, metabolic drivers corrected â€” the results are durable. OPTM patients treated 5+ years ago have sustained results without surgery. If only symptoms are managed without addressing root causes, outcomes are temporary regardless of whether treatment is surgical or not." },
-              { q: "What should I ask my orthopaedic surgeon before agreeing to knee replacement?", a: "Ask: What is my exact OA grade (1, 2, 3, or 4)? What non-surgical options have been tried and failed? What are the risks of waiting 3 months while trying a non-surgical protocol? What is the expected outcome if I do have surgery â€” and what are the complication rates? A good orthopaedic surgeon will welcome these questions." },
+              { q: "At what stage of knee arthritis is surgery necessary?", a: "Surgery (knee replacement) is genuinely indicated for Grade 4 osteoarthritis — complete bone-on-bone contact with significant structural deformity (>15Â° varus/valgus), failed conservative treatment, and severe disability. Grade 1–3 OA — which represents the majority of patients recommended for surgery — is a primary indication for non-surgical treatment, not surgery." },
+              { q: "What happens if you don't get knee replacement surgery when recommended?", a: "If your OA is Grade 1–3 and you pursue evidence-based non-surgical treatment instead, 89% of OPTM patients experience significant improvement and avoid surgery entirely. Grade 4 OA that is not treated (surgically or otherwise) will continue to cause pain and disability. The key is getting an accurate grading assessment before deciding." },
+              { q: "How much does it cost to avoid knee replacement surgery with non-surgical treatment?", a: "OPTM's initial assessment is ₹ (includes Head to Toe Checkup, Head to Toe Diagnosis, Consultation, and Registration Fees). Full non-surgical treatment typically costs ₹15,000–50,000 — compared to ₹3–8 lakh for knee replacement surgery, plus 6–12 months of recovery and lost income." },
+              { q: "Can exercise alone avoid knee replacement surgery?", a: "Exercise and muscle rehabilitation are important components but are not sufficient alone. The metabolic dysfunction, inflammatory cytokine cascade, and cartilage degeneration pathway also need to be addressed. OPTM combines muscle rehabilitation with biomarker-guided phyto-molecular therapy — exercise alone achieves 15–30% pain improvement vs 60–80% with the combined protocol." },
+              { q: "How long does non-surgical knee treatment last before needing surgery anyway?", a: "When OA is properly reversed at the root cause — inflammation controlled, cartilage repaired, muscle function restored, metabolic drivers corrected — the results are durable. OPTM patients treated 5+ years ago have sustained results without surgery. If only symptoms are managed without addressing root causes, outcomes are temporary regardless of whether treatment is surgical or not." },
+              { q: "What should I ask my orthopaedic surgeon before agreeing to knee replacement?", a: "Ask: What is my exact OA grade (1, 2, 3, or 4)? What non-surgical options have been tried and failed? What are the risks of waiting 3 months while trying a non-surgical protocol? What is the expected outcome if I do have surgery — and what are the complication rates? A good orthopaedic surgeon will welcome these questions." },
             ].map((item, i) => <PAAItem key={i} q={item.q} a={item.a} color="orange" />)}
           </div>
         </div>
@@ -344,7 +344,7 @@ export default function AvoidKneeReplacement() {
         <div className="max-w-3xl mx-auto px-4">
           <Shield className="w-14 h-14 mx-auto mb-5 text-orange-200" />
           <h2 className="text-3xl font-bold mb-4">Get an Honest Surgical vs Non-Surgical Assessment</h2>
-          <p className="text-orange-100 mb-8">â‚¹ includes 60+ biomarker tests + AI diagnostics + a written report telling you if surgery is truly necessary.</p>
+          <p className="text-orange-100 mb-8">₹ includes 60+ biomarker tests + AI diagnostics + a written report telling you if surgery is truly necessary.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-orange-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition-all shadow-xl">
             Book My Assessment
           </button>

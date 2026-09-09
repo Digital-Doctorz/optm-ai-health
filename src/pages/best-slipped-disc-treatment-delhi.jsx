@@ -56,11 +56,11 @@ export default function BestSlippedDiscTreatmentDelhi() {
     },
     {
       question: "How long does it take to recover from a slipped disc without surgery?",
-      answer: "Most patients experience a significant reduction in radiating pain and numbness within 2â€“4 weeks. By 2â€“3 months, mobility and core strength improve substantially, and by 4â€“6 months, patients typically return to normal activities pain-free. Long-term spine stability continues to improve beyond 6 months."
+      answer: "Most patients experience a significant reduction in radiating pain and numbness within 2–4 weeks. By 2–3 months, mobility and core strength improve substantially, and by 4–6 months, patients typically return to normal activities pain-free. Long-term spine stability continues to improve beyond 6 months."
     },
     {
       question: "Is the treatment painful or invasive?",
-      answer: "No, our treatment is completely non-invasive and drug-free. We use gentle manual therapy, natural phytotherapy for nerve inflammation, and targeted Movement RX exercises. There are no injections, no needles, and no incisions involvedâ€”making it a comfortable and safe alternative to surgery."
+      answer: "No, our treatment is completely non-invasive and drug-free. We use gentle manual therapy, natural phytotherapy for nerve inflammation, and targeted Movement RX exercises. There are no injections, no needles, and no incisions involved—making it a comfortable and safe alternative to surgery."
     },
     {
       question: "What causes a slipped disc, and can it recur?",
@@ -134,7 +134,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">What Is a Slipped Disc â€” and Why Non-Surgical Treatment Works</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">What Is a Slipped Disc — and Why Non-Surgical Treatment Works</h2>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
               A slipped disc (medically termed herniated or ruptured disc) occurs when the soft, gel-like nucleus pulposus pushes through a tear in the tough outer layer of a spinal disc. This herniated material can press on nearby spinal nerves, causing pain, numbness, tingling, or weakness that radiates along the nerve pathway. It's one of the most common causes of back and leg pain in India, affecting millions of working-age adults.
             </p>
@@ -177,7 +177,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
                   The spinal discs act as shock absorbers between your vertebrae. When a disc herniates, its inner material can press on the spinal cord or nerve roots. The term "slipped disc" is slightly misleading, as the disc doesn't actually slip out of place. Rather, a part of it bulges or breaks open.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  Our approach at OPTM Healthcare Delhi focuses on why the disc herniated in the first placeâ€”often due to muscle imbalances and poor spinal mechanics. By correcting these underlying issues with personalized Movement RX and reducing inflammation with natural phytotherapy, we can help the body heal the disc naturally and prevent future occurrences.
+                  Our approach at OPTM Healthcare Delhi focuses on why the disc herniated in the first place—often due to muscle imbalances and poor spinal mechanics. By correcting these underlying issues with personalized Movement RX and reducing inflammation with natural phytotherapy, we can help the body heal the disc naturally and prevent future occurrences.
                 </p>
                 
                 <div className="bg-gray-100 border-l-4 border-gray-500 p-4 rounded-r-lg">
@@ -231,14 +231,14 @@ export default function BestSlippedDiscTreatmentDelhi() {
               <div className="space-y-6">
                 <div className="bg-red-50 rounded-lg p-5">
                   <h3 className="font-bold text-gray-900 mb-2">Step 1: AI Biomarker Diagnostics</h3>
-                  <p className="text-gray-700 text-sm leading-relaxed">We begin with a comprehensive AI-powered blood analysis measuring 60+ biomarkers â€” including inflammatory markers, muscle age index, and metabolic health indicators. This reveals the root causes of disc pressure that MRI scans alone cannot show, such as muscle imbalances and systemic inflammation.</p>
+                  <p className="text-gray-700 text-sm leading-relaxed">We begin with a comprehensive AI-powered blood analysis measuring 60+ biomarkers — including inflammatory markers, muscle age index, and metabolic health indicators. This reveals the root causes of disc pressure that MRI scans alone cannot show, such as muscle imbalances and systemic inflammation.</p>
                 </div>
                 <div className="bg-orange-50 rounded-lg p-5">
                   <h3 className="font-bold text-gray-900 mb-2">Step 2: Natural Phytotherapy for Nerve Inflammation</h3>
                   <p className="text-gray-700 text-sm leading-relaxed">Once we identify your specific inflammatory and degenerative markers, we deploy pharmaceutical-grade plant compounds precisely matched to your biomarker profile. These include AKBA boswellic acids for nerve decompression, curcumin-phospholipid complexes for inflammation, and targeted nutrients for disc matrix repair.</p>
                 </div>
                 <div className="bg-green-50 rounded-lg p-5">
-                  <h3 className="font-bold text-gray-900 mb-2">Step 3: Movement RX â€” Correcting the Root Cause</h3>
+                  <h3 className="font-bold text-gray-900 mb-2">Step 3: Movement RX — Correcting the Root Cause</h3>
                   <p className="text-gray-700 text-sm leading-relaxed">The final and most crucial step is a personalised Movement RX protocol that strengthens the specific muscles that failed, causing the disc to herniate. By correcting these underlying biomechanical dysfunctions, we prevent recurrence and restore full spinal function.</p>
                 </div>
               </div>
@@ -327,10 +327,10 @@ export default function BestSlippedDiscTreatmentDelhi() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">Treatment Protocol & Recovery Timeline</h2>
               <div className="space-y-4">
                 {[
-                  { phase: "Week 1â€“2", title: "Diagnosis & Inflammation Control", detail: "AI biomarker testing, MRI review, physical exam. Phyto-molecular therapy begins. Most patients report significant reduction in radiating pain within 2 weeks." },
-                  { phase: "Week 3â€“6", title: "Active Disc Healing", detail: "Continued phytotherapy supports disc matrix repair. Movement RX begins with gentle core stabilization. Pain-free movement starts to return. Sitting tolerance improves." },
-                  { phase: "Week 6â€“12", title: "Functional Rehabilitation", detail: "Advanced strengthening of core, back, and glute muscles. Postural retraining. Return to light daily activities. Follow-up biomarker assessment confirms reduced inflammation." },
-                  { phase: "Month 4â€“6", title: "Full Recovery & Prevention", detail: "Return to all normal activities including work and exercise. Long-term prevention strategies established. Periodic monitoring for sustained spine health." },
+                  { phase: "Week 1–2", title: "Diagnosis & Inflammation Control", detail: "AI biomarker testing, MRI review, physical exam. Phyto-molecular therapy begins. Most patients report significant reduction in radiating pain within 2 weeks." },
+                  { phase: "Week 3–6", title: "Active Disc Healing", detail: "Continued phytotherapy supports disc matrix repair. Movement RX begins with gentle core stabilization. Pain-free movement starts to return. Sitting tolerance improves." },
+                  { phase: "Week 6–12", title: "Functional Rehabilitation", detail: "Advanced strengthening of core, back, and glute muscles. Postural retraining. Return to light daily activities. Follow-up biomarker assessment confirms reduced inflammation." },
+                  { phase: "Month 4–6", title: "Full Recovery & Prevention", detail: "Return to all normal activities including work and exercise. Long-term prevention strategies established. Periodic monitoring for sustained spine health." },
                 ].map(({ phase, title, detail }) => (
                   <div key={phase} className="flex items-start gap-3">
                     <div className="bg-red-600 text-white px-3 py-1 rounded-full text-sm font-bold whitespace-nowrap mt-1">{phase}</div>
@@ -353,7 +353,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">Cost of Slipped Disc Treatment in Delhi</h2>
               <div className="grid md:grid-cols-2 gap-4">
                 <div className="bg-red-50 rounded-lg p-5 border border-red-200">
-                  <h3 className="font-bold text-gray-900 mb-2">Initial Assessment â€” â‚¹</h3>
+                  <h3 className="font-bold text-gray-900 mb-2">Initial Assessment — ₹</h3>
                   <ul className="space-y-1 text-sm text-gray-700">
                   <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Checkup</li>
                   <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
@@ -386,7 +386,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Get Relief Without Surgery</h3>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-red-600 mb-2">â‚¹/-</div>
+                  <div className="text-3xl font-bold text-red-600 mb-2">₹/-</div>
                   <div className="text-gray-600">Complete Spine & Disc Assessment</div>
                 </div>
                 
@@ -481,8 +481,8 @@ export default function BestSlippedDiscTreatmentDelhi() {
             "Failed conservative treatment after 6-8 weeks"
           ]}
           contraindications={[
-            "Active pregnancy â€” requires medical clearance",
-            "Blood thinning medications â€” full disclosure required",
+            "Active pregnancy — requires medical clearance",
+            "Blood thinning medications — full disclosure required",
             "Active infection or recent spine surgery",
             "Severe uncontrolled systemic disease"
           ]}

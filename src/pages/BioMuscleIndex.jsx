@@ -23,7 +23,7 @@ const BioMuscleIndexPage = () => {
 
   const domains = [
     {
-      name: 'Immuneâ€“Inflammatory',
+      name: 'Immune–Inflammatory',
       code: 'IRF',
       icon: 'ðŸ”¥',
       description: 'Chronic low-grade inflammation ("inflammaging") drives tissue catabolism, vascular dysfunction, and accelerated biological aging.',
@@ -34,7 +34,7 @@ const BioMuscleIndexPage = () => {
       name: 'Vascular & Angiogenic',
       code: 'VAF',
       icon: 'ðŸ›£ï¸',
-      description: 'Endothelial remodeling and extracellular matrix turnover â€” the integrity of blood highways delivering oxygen to the extremities.',
+      description: 'Endothelial remodeling and extracellular matrix turnover — the integrity of blood highways delivering oxygen to the extremities.',
       biomarkers: ['VEGF', 'MMP-9', 'TGF-Î²1'],
       strength: 'Vascular'
     },
@@ -42,7 +42,7 @@ const BioMuscleIndexPage = () => {
       name: 'Peripheral Neurotrophic',
       code: 'PNF',
       icon: 'âš¡',
-      description: 'Neural integrity and sensory signaling â€” the messengers that coordinate movement, balance, and proprioception in the lower limbs.',
+      description: 'Neural integrity and sensory signaling — the messengers that coordinate movement, balance, and proprioception in the lower limbs.',
       biomarkers: ['BDNF', 'Substance P'],
       strength: 'Neural'
     },
@@ -50,7 +50,7 @@ const BioMuscleIndexPage = () => {
       name: 'Musculoskeletal Health',
       code: 'MHF',
       icon: 'ðŸ’ª',
-      description: 'Sarcopenia, muscle injury, and cartilage degradation â€” markers that capture the structural decline driving mobility loss.',
+      description: 'Sarcopenia, muscle injury, and cartilage degradation — markers that capture the structural decline driving mobility loss.',
       biomarkers: ['COMP', 'CK-MM', 'Aldolase A', 'CTX-II'],
       strength: 'Structural'
     },
@@ -58,7 +58,7 @@ const BioMuscleIndexPage = () => {
       name: 'Bone Metabolic',
       code: 'BMF',
       icon: 'ðŸ¦´',
-      description: 'Bone turnover and mineral homeostasis â€” altered bone metabolism is an early and prominent feature of lower-limb aging.',
+      description: 'Bone turnover and mineral homeostasis — altered bone metabolism is an early and prominent feature of lower-limb aging.',
       biomarkers: ['Ca/P Ratio', 'PTH', 'Vitamin D', 'Osteocalcin'],
       strength: 'Dominant Contributor'
     },
@@ -74,7 +74,7 @@ const BioMuscleIndexPage = () => {
       name: 'Renal Filtration',
       code: 'RFF',
       icon: 'ðŸ§¹',
-      description: 'Kidney function and blood purification â€” renal decline reflects systemic vascular aging and contributes to lower-limb deterioration.',
+      description: 'Kidney function and blood purification — renal decline reflects systemic vascular aging and contributes to lower-limb deterioration.',
       biomarkers: ['Creatinine', 'BUN', 'eGFR'],
       strength: 'Filtration'
     }
@@ -142,7 +142,7 @@ const BioMuscleIndexPage = () => {
     {
       step: '06',
       title: 'Age-Equivalent Scaling',
-      description: 'Minâ€“max normalization converts domain scores into age-equivalent units (Î”-years) using domain-specific coefficients (Î±d) from control cohort regression.'
+      description: 'Min–max normalization converts domain scores into age-equivalent units (Î”-years) using domain-specific coefficients (Î±d) from control cohort regression.'
     },
     {
       step: '07',
@@ -155,22 +155,22 @@ const BioMuscleIndexPage = () => {
     {
       icon: 'ðŸŽ¯',
       title: 'Early Risk Detection',
-      description: 'Identifies accelerated biological aging before overt clinical deterioration â€” enabling preventive intervention months or years earlier than conventional methods.'
+      description: 'Identifies accelerated biological aging before overt clinical deterioration — enabling preventive intervention months or years earlier than conventional methods.'
     },
     {
       icon: 'ðŸ”',
       title: 'Domain-Specific Insight',
-      description: 'Unlike black-box aging models, the BioLeg Clock reveals which system is driving acceleration â€” inflammatory burden, vascular dysfunction, bone loss, or metabolic stress.'
+      description: 'Unlike black-box aging models, the BioLeg Clock reveals which system is driving acceleration — inflammatory burden, vascular dysfunction, bone loss, or metabolic stress.'
     },
     {
       icon: 'ðŸ“ˆ',
       title: 'Longitudinal Monitoring',
-      description: 'A modular, scalable framework designed to track therapeutic response over time â€” measuring whether interventions targeting inflammation or vascular health actually reverse biological age.'
+      description: 'A modular, scalable framework designed to track therapeutic response over time — measuring whether interventions targeting inflammation or vascular health actually reverse biological age.'
     },
     {
       icon: 'ðŸ©¸',
       title: 'Clinically Accessible',
-      description: 'Built entirely on routine fasting blood tests available in any standard clinical laboratory â€” no epigenetic sequencing, no specialized imaging, no proprietary platforms required.'
+      description: 'Built entirely on routine fasting blood tests available in any standard clinical laboratory — no epigenetic sequencing, no specialized imaging, no proprietary platforms required.'
     },
     {
       icon: 'ðŸŒ',
@@ -180,7 +180,7 @@ const BioMuscleIndexPage = () => {
     {
       icon: 'ðŸ§©',
       title: 'Modular & Extensible',
-      description: 'The framework accommodates additional biomarkers or omics-based parameters without altering its interpretive architecture â€” built for the future of precision geroscience.'
+      description: 'The framework accommodates additional biomarkers or omics-based parameters without altering its interpretive architecture — built for the future of precision geroscience.'
     }
   ];
 
@@ -243,7 +243,7 @@ const BioMuscleIndexPage = () => {
               </h1>
 
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                Chronological age counts years since birth â€” but it tells us almost nothing about how your body is actually performing. The BioLeg Clock measures something more profound: the biological age of your lower limbs.
+                Chronological age counts years since birth — but it tells us almost nothing about how your body is actually performing. The BioLeg Clock measures something more profound: the biological age of your lower limbs.
               </p>
 
               <div className="bg-white/80 backdrop-blur-sm p-6 rounded-3xl border border-gray-200 shadow-xl">
@@ -269,7 +269,7 @@ const BioMuscleIndexPage = () => {
                   onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-gradient-to-r from-green-600 to-emerald-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-700 hover:to-emerald-700 transition-all duration-300 transform hover:scale-105 shadow-xl inline-flex items-center"
                 >
-                  Get Your BioLeg Assessment - â‚¹
+                  Get Your BioLeg Assessment - ₹
                   <ArrowRight className="ml-2 w-5 h-5" />
                 </button>
                 <p className="text-sm text-gray-500 mt-3">Includes comprehensive biomarker panel + expert consultation</p>
@@ -323,7 +323,7 @@ const BioMuscleIndexPage = () => {
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-gray-900 mb-6">A 7-Step Computational Framework</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              From blood draw to biological age â€” a transparent, reproducible pipeline built on effect size and diagnostic discrimination.
+              From blood draw to biological age — a transparent, reproducible pipeline built on effect size and diagnostic discrimination.
             </p>
           </div>
 
@@ -508,7 +508,7 @@ const BioMuscleIndexPage = () => {
               className="bg-white text-green-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-2xl inline-flex items-center"
             >
               <Calendar className="mr-3 w-5 h-5" />
-              Book My â‚¹ BioLeg Assessment
+              Book My ₹ BioLeg Assessment
             </button>
             <a
               href="tel:+919555955595"

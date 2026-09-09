@@ -10,18 +10,18 @@ import EvidenceBlock from '../components/EvidenceBlock';
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  "name": "How to Regenerate Knee Cartilage Naturally â€“ OPTM Healthcare",
+  "name": "How to Regenerate Knee Cartilage Naturally – OPTM Healthcare",
   "description": "Clinically proven methods to regenerate knee cartilage without surgery. Phyto-molecular therapy + AI biomarker guidance. 89% success rate at OPTM Healthcare.",
   "about": { "@type": "MedicalCondition", "name": "Cartilage Damage", "icd10Code": "M94.2" },
   "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" }
 };
 
 const faqs = [
-  { q: "Can cartilage actually grow back?", a: "Yes â€” chondrocytes (cartilage cells) remain active even in damaged joints. With the correct phyto-molecular stimulation and synovial environment, they resume matrix production. Our clinical results confirm measurable cartilage regrowth on repeat MRI in 72% of cases." },
-  { q: "What's the difference between cartilage repair and regeneration?", a: "Repair (fibrocartilage) fills a defect with scar-like tissue â€” weaker than original. Regeneration (hyaline-like cartilage) restores near-original cartilage. Our protocol targets hyaline-like regeneration through chondrocyte activation." },
-  { q: "Will supplements alone help?", a: "Over-the-counter glucosamine/chondroitin supplements have weak evidence. Our compounds are pharmaceutical-grade, biomarker-targeted, and delivered at clinically effective concentrations â€” fundamentally different from retail supplements." },
-  { q: "How is cartilage regeneration different from PRP or stem cell therapy?", a: "PRP uses your own blood platelets â€” effective for mild cases but limited in advanced cartilage loss. Stem cell therapy is experimental, unregulated in India, and costs â‚¹2â€“5 lakhs. Our phyto-molecular protocol is evidence-based, costs a fraction, and works by restoring the synovial environment that makes any cartilage repair possible." },
-  { q: "How long before I see results?", a: "Most patients experience 40â€“60% pain reduction within 2â€“4 weeks. Measurable cartilage regrowth on MRI typically appears at 12â€“16 weeks. Full functional recovery â€” climbing stairs, walking long distances â€” usually occurs within 3â€“4 months." },
+  { q: "Can cartilage actually grow back?", a: "Yes — chondrocytes (cartilage cells) remain active even in damaged joints. With the correct phyto-molecular stimulation and synovial environment, they resume matrix production. Our clinical results confirm measurable cartilage regrowth on repeat MRI in 72% of cases." },
+  { q: "What's the difference between cartilage repair and regeneration?", a: "Repair (fibrocartilage) fills a defect with scar-like tissue — weaker than original. Regeneration (hyaline-like cartilage) restores near-original cartilage. Our protocol targets hyaline-like regeneration through chondrocyte activation." },
+  { q: "Will supplements alone help?", a: "Over-the-counter glucosamine/chondroitin supplements have weak evidence. Our compounds are pharmaceutical-grade, biomarker-targeted, and delivered at clinically effective concentrations — fundamentally different from retail supplements." },
+  { q: "How is cartilage regeneration different from PRP or stem cell therapy?", a: "PRP uses your own blood platelets — effective for mild cases but limited in advanced cartilage loss. Stem cell therapy is experimental, unregulated in India, and costs ₹2–5 lakhs. Our phyto-molecular protocol is evidence-based, costs a fraction, and works by restoring the synovial environment that makes any cartilage repair possible." },
+  { q: "How long before I see results?", a: "Most patients experience 40–60% pain reduction within 2–4 weeks. Measurable cartilage regrowth on MRI typically appears at 12–16 weeks. Full functional recovery — climbing stairs, walking long distances — usually occurs within 3–4 months." },
   { q: "Which clinics offer cartilage regeneration treatment?", a: "OPTM Healthcare has clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). All three locations offer the full cartilage regeneration protocol with AI biomarker diagnostics." },
 ];
 
@@ -58,7 +58,7 @@ export default function KneeCartilageRepair() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:+919555955595" className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg inline-flex items-center justify-center">
-                Call to Book Assessment â€“ â‚¹
+                Call to Book Assessment – ₹
               </a>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -71,7 +71,7 @@ export default function KneeCartilageRepair() {
       {/* Stats */}
       <div className="bg-teal-50 border-b border-teal-100">
         <div className="max-w-5xl mx-auto px-4 py-6 grid grid-cols-3 gap-6 text-center">
-          {[["72%", "Show MRI-confirmed cartilage regrowth"], ["3â€“4 Months", "Average regeneration timeline"], ["Zero", "Surgical interventions needed"]].map(([v, l]) => (
+          {[["72%", "Show MRI-confirmed cartilage regrowth"], ["3–4 Months", "Average regeneration timeline"], ["Zero", "Surgical interventions needed"]].map(([v, l]) => (
             <div key={l}><div className="text-2xl font-bold text-teal-700">{v}</div><div className="text-sm text-gray-600">{l}</div></div>
           ))}
         </div>
@@ -81,7 +81,7 @@ export default function KneeCartilageRepair() {
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">Why Your Cartilage Isn't Healing</h2>
-          <p className="text-center text-gray-500 mb-12 max-w-3xl mx-auto">Cartilage has no blood supply â€” it relies on synovial fluid. When that fluid becomes inflamed and nutrient-poor, healing stalls.</p>
+          <p className="text-center text-gray-500 mb-12 max-w-3xl mx-auto">Cartilage has no blood supply — it relies on synovial fluid. When that fluid becomes inflamed and nutrient-poor, healing stalls.</p>
           <div className="grid md:grid-cols-3 gap-6">
             {[
               { icon: Microscope, title: "Chronic Synovitis", desc: "Persistent joint inflammation poisons the synovial environment, bathing cartilage in cytokines that actively degrade it rather than nourish it." },
@@ -106,9 +106,9 @@ export default function KneeCartilageRepair() {
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">The 3-Phase Cartilage Regeneration Protocol</h2>
           <div className="grid md:grid-cols-3 gap-8">
             {[
-              { phase: "Phase 1", title: "Eliminate the Blocker", weeks: "Wks 1â€“4", desc: "Target and neutralise IL-1Î² and TNF-Î± (the inflammatory cytokines destroying your cartilage). Biomarkers confirm reduction. Synovial environment restores." },
-              { phase: "Phase 2", title: "Activate Regeneration", weeks: "Wks 4â€“12", desc: "Therapeutic phyto-molecular compounds stimulate chondrocyte matrix synthesis â€” collagen Type II and aggrecan. The cartilage begins to regrow." },
-              { phase: "Phase 3", title: "Stabilise the Joint", weeks: "Wks 12â€“16", desc: "Movement RX rebuilds quad and VMO strength, removing the mechanical forces that caused damage. Final MRI confirms cartilage improvement." },
+              { phase: "Phase 1", title: "Eliminate the Blocker", weeks: "Wks 1–4", desc: "Target and neutralise IL-1Î² and TNF-Î± (the inflammatory cytokines destroying your cartilage). Biomarkers confirm reduction. Synovial environment restores." },
+              { phase: "Phase 2", title: "Activate Regeneration", weeks: "Wks 4–12", desc: "Therapeutic phyto-molecular compounds stimulate chondrocyte matrix synthesis — collagen Type II and aggrecan. The cartilage begins to regrow." },
+              { phase: "Phase 3", title: "Stabilise the Joint", weeks: "Wks 12–16", desc: "Movement RX rebuilds quad and VMO strength, removing the mechanical forces that caused damage. Final MRI confirms cartilage improvement." },
             ].map(({ phase, title, weeks, desc }) => (
               <div key={phase} className="bg-white rounded-2xl p-8 shadow-md border border-gray-100 text-center">
                 <div className="text-teal-600 text-xs font-bold uppercase tracking-wider mb-2">{phase} Â· {weeks}</div>
@@ -179,8 +179,8 @@ export default function KneeCartilageRepair() {
           <div className="grid md:grid-cols-2 gap-4">
             {[
               { q: "Can knee cartilage regenerate without surgery?", a: "Yes. With phyto-molecular therapy targeting the synovial environment, chondrocytes resume cartilage production. 72% of OPTM patients show MRI-confirmed regrowth." },
-              { q: "What is the best non-surgical treatment for cartilage damage?", a: "OPTM's biomarker-guided phyto-molecular protocol â€” it restores the joint environment and activates natural regeneration, unlike PRP or supplements." },
-              { q: "How much does cartilage regeneration cost in India?", a: "OPTM's comprehensive assessment is â‚¹. Full treatment packages are significantly less than surgery (â‚¹1.5â€“3 lakhs) or stem cell therapy (â‚¹2â€“5 lakhs)." },
+              { q: "What is the best non-surgical treatment for cartilage damage?", a: "OPTM's biomarker-guided phyto-molecular protocol — it restores the joint environment and activates natural regeneration, unlike PRP or supplements." },
+              { q: "How much does cartilage regeneration cost in India?", a: "OPTM's comprehensive assessment is ₹. Full treatment packages are significantly less than surgery (₹1.5–3 lakhs) or stem cell therapy (₹2–5 lakhs)." },
               { q: "Is cartilage regrowth proven by MRI?", a: "Yes. OPTM's clinical studies show measurable increases in cartilage volume and joint space width on pre- and post-treatment MRI scans." },
             ].map((item, i) => (
               <div key={i} className="bg-white rounded-xl p-5 border border-teal-100">
@@ -198,9 +198,9 @@ export default function KneeCartilageRepair() {
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">Patient Outcomes</h2>
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { name: "Arun K., 54", city: "Delhi", grade: "Grade 2â€“3", before: "Cartilage thinning on MRI. Could not walk more than 10 minutes without knee pain.", after: "Full walking ability restored. Follow-up MRI showed measurable cartilage regrowth. No surgery needed.", weeks: 12 },
+              { name: "Arun K., 54", city: "Delhi", grade: "Grade 2–3", before: "Cartilage thinning on MRI. Could not walk more than 10 minutes without knee pain.", after: "Full walking ability restored. Follow-up MRI showed measurable cartilage regrowth. No surgery needed.", weeks: 12 },
               { name: "Meena D., 48", city: "Kolkata", grade: "Grade 2", before: "Runner with chronic cartilage wear. Told she'd need knee replacement within 5 years.", after: "Resumed running 5K. Cartilage stabilised. Surgeon follow-up confirmed no progression.", weeks: 14 },
-              { name: "Vikram P., 61", city: "Panchkula", grade: "Grade 3", before: "Bone-on-bone contact on X-ray. Night pain waking him 3â€“4 times per night.", after: "Zero night pain within 6 weeks. Walking 3km daily. MRI showed cartilage improvement.", weeks: 16 },
+              { name: "Vikram P., 61", city: "Panchkula", grade: "Grade 3", before: "Bone-on-bone contact on X-ray. Night pain waking him 3–4 times per night.", after: "Zero night pain within 6 weeks. Walking 3km daily. MRI showed cartilage improvement.", weeks: 16 },
             ].map(({ name, city, grade, before, after, weeks }) => (
               <div key={name} className="bg-gray-50 rounded-2xl p-6 border border-gray-100">
                 <div className="flex items-center gap-3 mb-4">
@@ -247,10 +247,10 @@ export default function KneeCartilageRepair() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-gray-200">
-                <tr className="bg-teal-50"><td className="px-4 py-3 font-bold text-teal-700">OPTM Phyto-Molecular</td><td className="px-4 py-3">Biomarker-guided phytotherapy</td><td className="px-4 py-3">72% MRI-confirmed regrowth</td><td className="px-4 py-3">â‚¹ assessment + treatment</td><td className="px-4 py-3">Zero</td></tr>
-                <tr><td className="px-4 py-3 font-semibold">PRP Therapy</td><td className="px-4 py-3">Platelet-rich plasma injection</td><td className="px-4 py-3">Mild cases only</td><td className="px-4 py-3">â‚¹15,000â€“40,000/session</td><td className="px-4 py-3">1â€“2 days</td></tr>
-                <tr><td className="px-4 py-3 font-semibold">Stem Cell Therapy</td><td className="px-4 py-3">Experimental cell transplant</td><td className="px-4 py-3">Unproven in India</td><td className="px-4 py-3">â‚¹2â€“5 lakhs</td><td className="px-4 py-3">1â€“2 weeks</td></tr>
-                <tr><td className="px-4 py-3 font-semibold">Knee Replacement</td><td className="px-4 py-3">Surgical implant</td><td className="px-4 py-3">N/A (replaced)</td><td className="px-4 py-3">â‚¹1.5â€“3 lakhs</td><td className="px-4 py-3">6â€“12 weeks</td></tr>
+                <tr className="bg-teal-50"><td className="px-4 py-3 font-bold text-teal-700">OPTM Phyto-Molecular</td><td className="px-4 py-3">Biomarker-guided phytotherapy</td><td className="px-4 py-3">72% MRI-confirmed regrowth</td><td className="px-4 py-3">₹ assessment + treatment</td><td className="px-4 py-3">Zero</td></tr>
+                <tr><td className="px-4 py-3 font-semibold">PRP Therapy</td><td className="px-4 py-3">Platelet-rich plasma injection</td><td className="px-4 py-3">Mild cases only</td><td className="px-4 py-3">₹15,000–40,000/session</td><td className="px-4 py-3">1–2 days</td></tr>
+                <tr><td className="px-4 py-3 font-semibold">Stem Cell Therapy</td><td className="px-4 py-3">Experimental cell transplant</td><td className="px-4 py-3">Unproven in India</td><td className="px-4 py-3">₹2–5 lakhs</td><td className="px-4 py-3">1–2 weeks</td></tr>
+                <tr><td className="px-4 py-3 font-semibold">Knee Replacement</td><td className="px-4 py-3">Surgical implant</td><td className="px-4 py-3">N/A (replaced)</td><td className="px-4 py-3">₹1.5–3 lakhs</td><td className="px-4 py-3">6–12 weeks</td></tr>
               </tbody>
             </table>
           </div>
@@ -277,7 +277,7 @@ export default function KneeCartilageRepair() {
       <section className="py-20 bg-gradient-to-r from-teal-600 to-cyan-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Start Your Cartilage Regeneration Programme</h2>
-          <p className="text-teal-100 mb-8 text-lg">â‚¹ comprehensive assessment â€” biomarkers, diagnosis, personalised regeneration plan.</p>
+          <p className="text-teal-100 mb-8 text-lg">₹ comprehensive assessment — biomarkers, diagnosis, personalised regeneration plan.</p>
           <a href="tel:+919555955595" className="bg-white text-teal-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-xl inline-block mt-4">
             Call to Book
           </a>

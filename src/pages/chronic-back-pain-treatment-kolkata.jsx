@@ -18,7 +18,7 @@ const PAGE_SCHEMA = {
       "description": "Chronic back pain lasting more than 12 weeks affecting daily life and mobility. OPTM Healthcare Kolkata provides non-surgical chronic back pain treatment using AI-powered muscle age diagnostics and advanced phytotherapy.",
       "possibleTreatment": {
         "@type": "MedicalTherapy",
-        "name": "Non-Surgical Chronic Back Pain Treatment â€” Kolkata",
+        "name": "Non-Surgical Chronic Back Pain Treatment — Kolkata",
         "description": "AI biomarker diagnostics to identify muscle age degeneration, targeted phytotherapy, and personalized Movement RX protocols to restore spine health without surgery."
       },
       "relevantSpecialty": "Pain Management",
@@ -27,7 +27,7 @@ const PAGE_SCHEMA = {
     {
       "@type": "MedicalClinic",
       "@id": "https://optmhealthcare.com/pain-management-kolkata#clinic",
-      "name": "OPTM Healthcare â€” Kolkata Chronic Back Pain Clinic",
+      "name": "OPTM Healthcare — Kolkata Chronic Back Pain Clinic",
       "telephone": "+91-33-4008-5555",
       "address": {
         "@type": "PostalAddress",
@@ -50,12 +50,12 @@ const PAGE_SCHEMA = {
         {
           "@type": "Question",
           "name": "What causes chronic back pain?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Chronic back pain is most commonly caused by muscle age degeneration â€” where spinal supporting muscles become weaker than the patient's chronological age. OPTM's biomarker test identifies this root cause with 97% diagnostic accuracy." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Chronic back pain is most commonly caused by muscle age degeneration — where spinal supporting muscles become weaker than the patient's chronological age. OPTM's biomarker test identifies this root cause with 97% diagnostic accuracy." }
         },
         {
           "@type": "Question",
           "name": "How long does it take to recover from chronic back pain at OPTM Kolkata?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience initial pain reduction within 1â€“2 weeks. Significant muscle strength improvement occurs by months 1â€“2, with reversal of muscle age degeneration by months 3â€“4, and long-term spine health established at 6+ months." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience initial pain reduction within 1–2 weeks. Significant muscle strength improvement occurs by months 1–2, with reversal of muscle age degeneration by months 3–4, and long-term spine health established at 6+ months." }
         }
       ]
     }
@@ -65,13 +65,13 @@ const PAGE_SCHEMA = {
 const EVIDENCE_CITATIONS = [
   {
     claim: "Muscle degeneration (sarcopenia) drives 80% of chronic back pain cases",
-    citation: "Hoy D et al. (2014). The global burden of low back pain. Annals of the Rheumatic Diseases, 73(6), 968â€“974.",
+    citation: "Hoy D et al. (2014). The global burden of low back pain. Annals of the Rheumatic Diseases, 73(6), 968–974.",
     pmid: "24665116",
     url: "https://pubmed.ncbi.nlm.nih.gov/24665116/"
   },
   {
     claim: "Inflammatory biomarkers (IL-6, TNF-Î±, CRP) are elevated in chronic low back pain and correlate with severity",
-    citation: "Teodorczyk-Injeyan JA et al. (2019). Inflammatory cytokines and the inflammatory back pain. European Journal of Pain, 23(5), 874â€“882.",
+    citation: "Teodorczyk-Injeyan JA et al. (2019). Inflammatory cytokines and the inflammatory back pain. European Journal of Pain, 23(5), 874–882.",
     pmid: "30597726",
     url: "https://pubmed.ncbi.nlm.nih.gov/30597726/"
   },
@@ -88,10 +88,10 @@ export default function ChronicBackPainTreatmentKolkata() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   useEffect(() => {
-    document.title = "Chronic Back Pain Treatment Kolkata â€” Non-Surgical | OPTM Healthcare";
+    document.title = "Chronic Back Pain Treatment Kolkata — Non-Surgical | OPTM Healthcare";
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Chronic Back Pain Treatment Kolkata â€” Non-Surgical | OPTM Healthcare");
+      metaDescription.setAttribute("content", "Chronic Back Pain Treatment Kolkata — Non-Surgical | OPTM Healthcare");
     }
     const meta = document.createElement('meta');
     meta.name = 'description';
@@ -383,7 +383,7 @@ export default function ChronicBackPainTreatmentKolkata() {
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">End Back Pain Forever</h3>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-orange-600 mb-2">â‚¹/-</div>
+                  <div className="text-3xl font-bold text-orange-600 mb-2">₹/-</div>
                   <div className="text-gray-600">Complete Spine Assessment</div>
                 </div>
                 

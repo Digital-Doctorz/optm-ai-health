@@ -445,7 +445,7 @@ export default function AvoidKneeSurgeryProtocol() {
               Step 2: Plant Power Backed by Science
             </h2>
             <p className="text-xl text-gray-700">
-              Not Just <em>Nani's Nuskhe</em> â€” Clinically Validated Phytotherapy
+              Not Just <em>Nani's Nuskhe</em> — Clinically Validated Phytotherapy
             </p>
           </div>
 
@@ -608,7 +608,7 @@ export default function AvoidKneeSurgeryProtocol() {
           
           <div className="bg-red-50 rounded-2xl p-8 mb-8 border-2 border-red-200">
             <p className="text-lg text-gray-900 leading-relaxed">
-              A private knee replacement surgery in India can cost anywhere from <strong className="text-red-600">â‚¹2 lakh to â‚¹5 lakh, or even more</strong>. And that's before you factor in the costs of recovery, time off work, and potential complications.
+              A private knee replacement surgery in India can cost anywhere from <strong className="text-red-600">₹2 lakh to ₹5 lakh, or even more</strong>. And that's before you factor in the costs of recovery, time off work, and potential complications.
             </p>
           </div>
 
@@ -657,7 +657,7 @@ export default function AvoidKneeSurgeryProtocol() {
                     <td className="px-6 py-4 font-bold text-green-900">Total Savings</td>
                     <td className="px-6 py-4">
                       <span className="inline-flex items-center px-4 py-2 rounded-full text-lg font-black bg-green-300 text-green-900">
-                        â‚¹1 Lakh+ on average
+                        ₹1 Lakh+ on average
                       </span>
                     </td>
                     <td className="px-6 py-4 font-semibold text-green-900">A smarter financial and physical investment</td>
@@ -670,7 +670,7 @@ export default function AvoidKneeSurgeryProtocol() {
           <div className="mt-8 text-center">
             <div className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-yellow-400 to-orange-400 rounded-full text-gray-900 font-black text-xl shadow-xl">
               <DollarSign className="w-6 h-6 mr-2" />
-              Save â‚¹1+ Lakh While Getting Better Results
+              Save ₹1+ Lakh While Getting Better Results
             </div>
           </div>
         </motion.section>

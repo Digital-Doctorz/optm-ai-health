@@ -48,9 +48,9 @@ export default function SitemapPage() {
       icon: MapPin,
       title: "Clinic Locations",
       links: [
-        { url: "/pain-management-delhi", text: "Delhi Clinic â€“ South Extension" },
-        { url: "/pain-management-kolkata", text: "Kolkata Clinic â€“ Gariahat" },
-        { url: "/pain-management-panchkula", text: "Panchkula Clinic â€“ Sector 11" },
+        { url: "/pain-management-delhi", text: "Delhi Clinic – South Extension" },
+        { url: "/pain-management-kolkata", text: "Kolkata Clinic – Gariahat" },
+        { url: "/pain-management-panchkula", text: "Panchkula Clinic – Sector 11" },
       ]
     },
     {

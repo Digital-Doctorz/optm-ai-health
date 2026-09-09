@@ -20,11 +20,11 @@ export default function SciaticaPage() {
     },
     {
       question: "How long does it take to recover from sciatica without surgery?",
-      answer: "Most patients experience significant reduction in radiating leg pain within 2â€“3 weeks. By 6â€“8 weeks, mobility and strength improve substantially, and by 12 weeks, most patients return to normal activities pain-free. Recovery time varies based on the severity of nerve compression and duration of symptoms."
+      answer: "Most patients experience significant reduction in radiating leg pain within 2–3 weeks. By 6–8 weeks, mobility and strength improve substantially, and by 12 weeks, most patients return to normal activities pain-free. Recovery time varies based on the severity of nerve compression and duration of symptoms."
     },
     {
       question: "What causes sciatica, and can it recur?",
-      answer: "Sciatica is most commonly caused by a herniated disc, spinal stenosis, or piriformis syndrome that compresses the sciatic nerve. Our treatment addresses the root causeâ€”often muscle imbalances and poor spinal mechanicsâ€”which significantly reduces the risk of recurrence."
+      answer: "Sciatica is most commonly caused by a herniated disc, spinal stenosis, or piriformis syndrome that compresses the sciatic nerve. Our treatment addresses the root cause—often muscle imbalances and poor spinal mechanics—which significantly reduces the risk of recurrence."
     },
     {
       question: "Is the treatment painful or invasive?",
@@ -49,7 +49,7 @@ export default function SciaticaPage() {
   useEffect(() => {
     document.title = "Sciatica Treatment Without Surgery | OPTM Healthcare India";const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Non-surgical sciatica treatment in Delhi, Kolkata & Panchkula. 95% success rate with AI diagnostics. Natural relief from sciatic nerve pain without surgery. Book â‚¹ assessment.");
+      metaDescription.setAttribute("content", "Non-surgical sciatica treatment in Delhi, Kolkata & Panchkula. 95% success rate with AI diagnostics. Natural relief from sciatic nerve pain without surgery. Book ₹ assessment.");
     }
 
     const schema = {
@@ -127,7 +127,7 @@ export default function SciaticaPage() {
             </div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              Sciatica Treatment Without Surgery â€“ Nerve & Back Pain Relief
+              Sciatica Treatment Without Surgery – Nerve & Back Pain Relief
             </h1>
             
             <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed mb-8">
@@ -136,7 +136,7 @@ export default function SciaticaPage() {
 
             <div className="bg-orange-50 border-2 border-orange-200 rounded-xl p-6 max-w-4xl mx-auto mb-8">
               <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
-                <strong className="text-orange-700">95% of sciatica patients avoid surgery with OPTM's non-surgical protocol.</strong> Sciatica â€” radiating nerve pain from lower back through hip and leg â€” is caused by herniated discs, spinal stenosis, or muscle degeneration compressing the sciatic nerve. OPTM's AI biomarker diagnostics pinpoint the exact compression source, then phyto-molecular therapy reduces nerve inflammation while Movement RX corrects spinal mechanics. Most patients see significant relief within 2â€“3 weeks.
+                <strong className="text-orange-700">95% of sciatica patients avoid surgery with OPTM's non-surgical protocol.</strong> Sciatica — radiating nerve pain from lower back through hip and leg — is caused by herniated discs, spinal stenosis, or muscle degeneration compressing the sciatic nerve. OPTM's AI biomarker diagnostics pinpoint the exact compression source, then phyto-molecular therapy reduces nerve inflammation while Movement RX corrects spinal mechanics. Most patients see significant relief within 2–3 weeks.
               </p>
             </div>
 
@@ -190,10 +190,10 @@ export default function SciaticaPage() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">What Is Sciatica?</h2>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              Sciatica is not a condition itself but a symptom of an underlying problem â€” typically compression or irritation of the sciatic nerve, the largest nerve in the human body. This nerve runs from your lower back through your hips and buttocks and down each leg. When something presses on or irritates this nerve, the result is pain, tingling, numbness, or weakness that can radiate from your lower back all the way to your foot.
+              Sciatica is not a condition itself but a symptom of an underlying problem — typically compression or irritation of the sciatic nerve, the largest nerve in the human body. This nerve runs from your lower back through your hips and buttocks and down each leg. When something presses on or irritates this nerve, the result is pain, tingling, numbness, or weakness that can radiate from your lower back all the way to your foot.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              At OPTM Healthcare, we've treated over 12,000 sciatica patients with a 95% success rate in avoiding surgery. Our approach is fundamentally different: we don't just mask the pain with medications or recommend invasive procedures. Instead, we use advanced AI biomarker diagnostics to identify exactly why your sciatic nerve is being compressed â€” whether from muscle imbalances, disc degeneration, or postural dysfunction â€” and then target the root cause with natural, non-invasive therapies.
+              At OPTM Healthcare, we've treated over 12,000 sciatica patients with a 95% success rate in avoiding surgery. Our approach is fundamentally different: we don't just mask the pain with medications or recommend invasive procedures. Instead, we use advanced AI biomarker diagnostics to identify exactly why your sciatic nerve is being compressed — whether from muscle imbalances, disc degeneration, or postural dysfunction — and then target the root cause with natural, non-invasive therapies.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed">
               The conventional medical approach often recommends painkillers, muscle relaxants, physical therapy, and eventually epidural steroid injections or surgery. While these may provide temporary relief, they fail to address the underlying muscular and biomechanical issues that caused the nerve compression in the first place. This is why symptoms so often return. Our protocol is designed to correct these root causes permanently.
@@ -374,15 +374,15 @@ export default function SciaticaPage() {
             <div className="space-y-8">
               <div className="bg-white rounded-xl p-6 shadow-md">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">1. AI-Powered Precision Diagnosis</h3>
-                <p className="text-gray-700 leading-relaxed">Unlike conventional diagnosis that relies primarily on MRI imaging, our approach begins with a comprehensive AI biomarker analysis. A simple blood test measures 60+ biomarkers including inflammatory markers (IL-6, TNF-Î±, CRP), muscle age index, metabolic health indicators, and nerve function markers. This gives us a complete picture of why your sciatic nerve is under pressure â€” not just where.</p>
+                <p className="text-gray-700 leading-relaxed">Unlike conventional diagnosis that relies primarily on MRI imaging, our approach begins with a comprehensive AI biomarker analysis. A simple blood test measures 60+ biomarkers including inflammatory markers (IL-6, TNF-Î±, CRP), muscle age index, metabolic health indicators, and nerve function markers. This gives us a complete picture of why your sciatic nerve is under pressure — not just where.</p>
               </div>
               <div className="bg-white rounded-xl p-6 shadow-md">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">2. Natural Phytotherapy for Nerve Healing</h3>
                 <p className="text-gray-700 leading-relaxed">Once we identify the root cause, we deploy pharmaceutical-grade plant compounds precisely selected for your biomarker profile. These include AKBA boswellic acids for nerve inflammation, curcumin-phospholipid complexes for pain signaling, and targeted nutrients for nerve sheath repair. Unlike NSAIDs that mask pain while causing GI damage, these compounds actively support tissue healing with zero side effects.</p>
               </div>
               <div className="bg-white rounded-xl p-6 shadow-md">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">3. Movement RX â€” Permanent Correction</h3>
-                <p className="text-gray-700 leading-relaxed">The final and most crucial step is correcting the biomechanical dysfunction that caused nerve compression in the first place. Our personalized Movement RX protocol identifies specific muscle weaknesses and imbalances â€” often in the glutes, core, and lower back â€” and prescribes targeted exercises to restore proper spinal alignment and nerve function.</p>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">3. Movement RX — Permanent Correction</h3>
+                <p className="text-gray-700 leading-relaxed">The final and most crucial step is correcting the biomechanical dysfunction that caused nerve compression in the first place. Our personalized Movement RX protocol identifies specific muscle weaknesses and imbalances — often in the glutes, core, and lower back — and prescribes targeted exercises to restore proper spinal alignment and nerve function.</p>
               </div>
             </div>
           </div>
@@ -397,10 +397,10 @@ export default function SciaticaPage() {
             <p className="text-lg text-gray-600 mb-8 text-center">Your personalised recovery journey, broken down week by week</p>
             <div className="space-y-4">
               {[
-                { phase: "Week 1â€“2", title: "Initial Assessment & Diagnosis", detail: "Comprehensive AI biomarker blood panel, physical examination, gait analysis, and nerve function assessment. Your personalised treatment protocol is generated. 60+ biomarkers measured including IL-6, TNF-Î±, CRP, muscle age index." },
-                { phase: "Week 2â€“4", title: "Active Inflammation Reduction", detail: "Pharmaceutical-grade phyto-molecular therapy begins. Most patients report 40â€“60% reduction in radiating leg pain. Sleep quality improves significantly. Night pain and morning stiffness decrease." },
-                { phase: "Week 4â€“8", title: "Nerve Healing & Muscle Rehabilitation", detail: "Movement RX protocol begins with gentle nerve-flossing exercises. Core strengthening and postural correction work starts. Pain-free walking distance increases. Sitting tolerance improves from minutes to hours." },
-                { phase: "Week 8â€“12", title: "Functional Restoration", detail: "Advanced strengthening and proprioceptive training. Return to normal activities including work, driving, and light exercise. Follow-up biomarker panel confirms reduced inflammation markers." },
+                { phase: "Week 1–2", title: "Initial Assessment & Diagnosis", detail: "Comprehensive AI biomarker blood panel, physical examination, gait analysis, and nerve function assessment. Your personalised treatment protocol is generated. 60+ biomarkers measured including IL-6, TNF-Î±, CRP, muscle age index." },
+                { phase: "Week 2–4", title: "Active Inflammation Reduction", detail: "Pharmaceutical-grade phyto-molecular therapy begins. Most patients report 40–60% reduction in radiating leg pain. Sleep quality improves significantly. Night pain and morning stiffness decrease." },
+                { phase: "Week 4–8", title: "Nerve Healing & Muscle Rehabilitation", detail: "Movement RX protocol begins with gentle nerve-flossing exercises. Core strengthening and postural correction work starts. Pain-free walking distance increases. Sitting tolerance improves from minutes to hours." },
+                { phase: "Week 8–12", title: "Functional Restoration", detail: "Advanced strengthening and proprioceptive training. Return to normal activities including work, driving, and light exercise. Follow-up biomarker panel confirms reduced inflammation markers." },
                 { phase: "Week 12+", title: "Long-Term Prevention & Maintenance", detail: "Transition to maintenance protocol. Education on ergonomics, lifting mechanics, and lifestyle modifications. Periodic check-ins to monitor nerve function and prevent recurrence." }
               ].map(({ phase, title, detail }) => (
                 <div key={phase} className="bg-orange-50 rounded-xl p-6 border-l-4 border-orange-500">
@@ -426,7 +426,7 @@ export default function SciaticaPage() {
             <p className="text-lg text-gray-700 leading-relaxed mb-6 text-center">Transparent pricing with no hidden costs. Start with a comprehensive assessment.</p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 shadow-md border border-gray-100">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment â€” â‚¹</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹</h3>
                 <ul className="space-y-2 text-gray-700">
                   <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Checkup</li>
                   <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>

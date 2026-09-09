@@ -9,23 +9,23 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 const schema = {
   "@context": "https://schema.org",
   "@type": ["MedicalWebPage", "FAQPage"],
-  "name": "Knee Osteoarthritis Treatment â€“ OPTM Healthcare",
+  "name": "Knee Osteoarthritis Treatment – OPTM Healthcare",
   "description": "Evidence-based, non-surgical knee osteoarthritis reversal. AI biomarker diagnostics identify the root cause. 89% of patients avoid surgery.",
   "about": { "@type": "MedicalCondition", "name": "Knee Osteoarthritis", "icd10Code": "M17.9" },
   "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
   "mainEntity": [
-    { "@type": "Question", "name": "Can Grade 3 knee osteoarthritis really be reversed without surgery?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our phyto-molecular protocol has reversed Grade 1â€“3 OA in 89% of cases. Grade 4 with severe bone-on-bone contact may still require surgery â€” we'll tell you honestly at your first visit." } },
-    { "@type": "Question", "name": "How soon will I see pain relief?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience 40â€“60% pain reduction within 2â€“3 weeks of starting therapy. Full reversal typically takes 12â€“16 weeks." } },
+    { "@type": "Question", "name": "Can Grade 3 knee osteoarthritis really be reversed without surgery?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our phyto-molecular protocol has reversed Grade 1–3 OA in 89% of cases. Grade 4 with severe bone-on-bone contact may still require surgery — we'll tell you honestly at your first visit." } },
+    { "@type": "Question", "name": "How soon will I see pain relief?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience 40–60% pain reduction within 2–3 weeks of starting therapy. Full reversal typically takes 12–16 weeks." } },
     { "@type": "Question", "name": "Is this treatment safe alongside my current medications?", "acceptedAnswer": { "@type": "Answer", "text": "In most cases, yes. Our biomarker assessment flags any contraindications (blood thinners, uncontrolled diabetes). Full disclosure at booking is essential." } }
   ]
 };
 
 const faqs = [
-  { q: "Can Grade 3 knee osteoarthritis really be reversed without surgery?", a: "Yes. Our phyto-molecular protocol has reversed Grade 1â€“3 OA in 89% of cases. Grade 4 with severe bone-on-bone contact may still require surgery â€” we'll tell you honestly at your first visit." },
-  { q: "How soon will I see pain relief?", a: "Most patients experience 40â€“60% pain reduction within 2â€“3 weeks of starting therapy. Full reversal typically takes 12â€“16 weeks." },
+  { q: "Can Grade 3 knee osteoarthritis really be reversed without surgery?", a: "Yes. Our phyto-molecular protocol has reversed Grade 1–3 OA in 89% of cases. Grade 4 with severe bone-on-bone contact may still require surgery — we'll tell you honestly at your first visit." },
+  { q: "How soon will I see pain relief?", a: "Most patients experience 40–60% pain reduction within 2–3 weeks of starting therapy. Full reversal typically takes 12–16 weeks." },
   { q: "Is this treatment safe alongside my current medications?", a: "In most cases, yes. Our biomarker assessment flags any contraindications (blood thinners, uncontrolled diabetes). Full disclosure at booking is essential." },
-  { q: "How is OPTM's protocol different from standard knee OA treatment?", a: "Standard care relies on painkillers (NSAIDs), physiotherapy, and eventual surgery. OPTM addresses the biological root cause â€” systemic inflammation, metabolic dysfunction, and muscle atrophy â€” using AI biomarker diagnostics to target the specific drivers of cartilage breakdown in your body." },
-  { q: "Will I need to take supplements or medications long-term?", a: "The active treatment phase is 12â€“16 weeks. After that, most patients transition to a simplified maintenance protocol. Our goal is to restore your joint health so you need minimal ongoing intervention. Reassessment at 6 and 12 months guides tapering." },
+  { q: "How is OPTM's protocol different from standard knee OA treatment?", a: "Standard care relies on painkillers (NSAIDs), physiotherapy, and eventual surgery. OPTM addresses the biological root cause — systemic inflammation, metabolic dysfunction, and muscle atrophy — using AI biomarker diagnostics to target the specific drivers of cartilage breakdown in your body." },
+  { q: "Will I need to take supplements or medications long-term?", a: "The active treatment phase is 12–16 weeks. After that, most patients transition to a simplified maintenance protocol. Our goal is to restore your joint health so you need minimal ongoing intervention. Reassessment at 6 and 12 months guides tapering." },
   { q: "Can I continue my current physiotherapy while on this protocol?", a: "Yes, and we coordinate with your physiotherapist. However, standard PT exercises that load the knee may need modification during the early inflammation-suppression phase. OPTM prescribes a customised Movement RX that aligns with your biomarker profile and imaging findings." },
 ];
 
@@ -37,7 +37,7 @@ export default function KneeOsteoarthritisPage() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Knee Osteoarthritis Treatment Without Surgery | OPTM Healthcare"
-        description="Reverse Grade 1â€“3 knee osteoarthritis naturally. AI biomarker diagnostics + phyto-molecular therapy. 89% of 10,000+ patients avoided surgery. Delhi, Kolkata, and Panchkula."
+        description="Reverse Grade 1–3 knee osteoarthritis naturally. AI biomarker diagnostics + phyto-molecular therapy. 89% of 10,000+ patients avoided surgery. Delhi, Kolkata, and Panchkula."
         keywords="knee osteoarthritis treatment, knee OA reversal, non-surgical knee treatment, knee cartilage regeneration, avoid knee replacement"
         schemaData={schema}
       />
@@ -51,17 +51,17 @@ export default function KneeOsteoarthritisPage() {
         <div className="max-w-6xl mx-auto px-4 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <div className="inline-block bg-white/20 border border-white/30 px-5 py-2 rounded-full text-sm font-semibold mb-6">
-              Grade 1â€“3 OA Can Be Reversed
+              Grade 1–3 OA Can Be Reversed
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
-              Knee Osteoarthritis â€” Natural Reversal
+              Knee Osteoarthritis — Natural Reversal
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto mb-8">
               89% of patients told they needed knee replacement surgery avoided it through OPTM's AI-guided phyto-molecular protocol. Find out if your knee qualifies.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg">
-                Book â‚¹ Assessment
+                Book ₹ Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -93,8 +93,8 @@ export default function KneeOsteoarthritisPage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               { title: "Chronic Low-Grade Inflammation", desc: "Unlike acute inflammation that heals, OA involves persistent, low-grade inflammatory signalling driven by cytokines (IL-1, TNF-Î±) that gradually degrade cartilage. OPTM's biomarker panel directly measures this inflammatory burden." },
-              { title: "Mechanical Overload & Malalignment", desc: "Excess body weight, bow-legged alignment, or prior meniscal injury increases joint contact forces by 3â€“6 times body weight â€” accelerating cartilage wear. Each kilogram of weight loss reduces knee load by 4 kilograms." },
-              { title: "Muscle Atrophy & Quadriceps Weakness", desc: "The quadriceps is the knee's primary shock absorber. When it weakens â€” from disuse, aging, or pain avoidance â€” the unprotected joint surface takes the full force of every step, accelerating cartilage loss." },
+              { title: "Mechanical Overload & Malalignment", desc: "Excess body weight, bow-legged alignment, or prior meniscal injury increases joint contact forces by 3–6 times body weight — accelerating cartilage wear. Each kilogram of weight loss reduces knee load by 4 kilograms." },
+              { title: "Muscle Atrophy & Quadriceps Weakness", desc: "The quadriceps is the knee's primary shock absorber. When it weakens — from disuse, aging, or pain avoidance — the unprotected joint surface takes the full force of every step, accelerating cartilage loss." },
               { title: "Metabolic Syndrome & Insulin Resistance", desc: "High blood sugar, abdominal obesity, and dyslipidemia create a pro-inflammatory state that directly damages cartilage. This 'metabolic OA' subtype is increasingly common and requires specific dietary and biomarker intervention." },
               { title: "Oxidative Stress & Cellular Aging", desc: "Free radical damage accumulates in chondrocytes (cartilage cells) over decades, impairing their ability to maintain and repair the matrix. Antioxidant phyto-compounds can restore this cellular function." },
               { title: "Genetic & Hormonal Factors", desc: "Women after menopause have significantly higher OA risk due to oestrogen's protective role in cartilage metabolism. Family history accounts for 50% of OA risk. Early identification allows targeted prevention." },
@@ -114,7 +114,7 @@ export default function KneeOsteoarthritisPage() {
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">How We Reverse Knee OA in 3 Steps</h2>
           <div className="grid md:grid-cols-3 gap-8">
             {[
-              { step: "01", color: "blue", title: "AI Biomarker Diagnostics", desc: "60+ biomarkers from a blood test reveal your muscle age, inflammation levels, and metabolic health â€” factors standard MRIs miss." },
+              { step: "01", color: "blue", title: "AI Biomarker Diagnostics", desc: "60+ biomarkers from a blood test reveal your muscle age, inflammation levels, and metabolic health — factors standard MRIs miss." },
               { step: "02", color: "green", title: "Phyto-Molecular Therapy", desc: "Targeted plant compounds stimulate cartilage regeneration, reduce synovial inflammation, and rebuild joint-supporting tissue." },
               { step: "03", color: "purple", title: "Movement RX", desc: "Personalised protocols rebuild quadriceps strength, restore proper joint alignment, and prevent recurrence." },
             ].map(({ step, color, title, desc }) => (
@@ -133,7 +133,7 @@ export default function KneeOsteoarthritisPage() {
         <div className="max-w-4xl mx-auto px-4 prose prose-blue lg:prose-lg text-gray-700">
           <h2 className="text-3xl font-bold text-gray-900 mb-6">Rethinking Knee Osteoarthritis</h2>
           <p className="mb-4">
-            For decades, knee osteoarthritis (OA) has been described as a "wear and tear" diseaseâ€”an inevitable consequence of aging where the cartilage simply grinds away over time. This mechanical view inevitably leads to a mechanical solution: cutting out the joint and replacing it with metal and plastic. 
+            For decades, knee osteoarthritis (OA) has been described as a "wear and tear" disease—an inevitable consequence of aging where the cartilage simply grinds away over time. This mechanical view inevitably leads to a mechanical solution: cutting out the joint and replacing it with metal and plastic. 
           </p>
           <p className="mb-4">
             However, modern orthopaedic research has fundamentally shifted our understanding. We now know that osteoarthritis is primarily a <strong>biologically active, inflammatory disease</strong>. The "wear and tear" is actually the end result of a cascade of biochemical changes within the joint, driven by systemic inflammation, metabolic dysfunction, and cellular aging.
@@ -193,9 +193,9 @@ export default function KneeOsteoarthritisPage() {
           </div>
           <div className="space-y-5 mb-8">
             {[
-              { q: "Can knee osteoarthritis be reversed without surgery?", a: "Grade 1â€“3 knee OA can be reversed with the right protocol. OPTM's AI-guided phyto-molecular therapy targets the root causes â€” inflammation, metabolic dysfunction, and muscle weakness â€” with 89% of patients avoiding surgery. Grade 4 bone-on-bone typically requires surgical evaluation." },
-              { q: "What is the fastest way to get relief from knee osteoarthritis pain?", a: "Pain relief begins within 2â€“3 weeks of starting OPTM's protocol through targeted anti-inflammatory compounds (curcumin-phospholipid, boswellic acids) and activity modification. Long-term reversal requires 12â€“16 weeks for structural repair to show on MRI." },
-              { q: "Where can I get non-surgical knee OA treatment near me?", a: "OPTM Healthcare offers non-surgical knee OA treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a â‚¹ assessment for full biomarker and imaging evaluation." },
+              { q: "Can knee osteoarthritis be reversed without surgery?", a: "Grade 1–3 knee OA can be reversed with the right protocol. OPTM's AI-guided phyto-molecular therapy targets the root causes — inflammation, metabolic dysfunction, and muscle weakness — with 89% of patients avoiding surgery. Grade 4 bone-on-bone typically requires surgical evaluation." },
+              { q: "What is the fastest way to get relief from knee osteoarthritis pain?", a: "Pain relief begins within 2–3 weeks of starting OPTM's protocol through targeted anti-inflammatory compounds (curcumin-phospholipid, boswellic acids) and activity modification. Long-term reversal requires 12–16 weeks for structural repair to show on MRI." },
+              { q: "Where can I get non-surgical knee OA treatment near me?", a: "OPTM Healthcare offers non-surgical knee OA treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹ assessment for full biomarker and imaging evaluation." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-blue-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-blue-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -237,7 +237,7 @@ export default function KneeOsteoarthritisPage() {
       <section className="py-20 bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Before You Agree to Surgery, Get a Second Opinion</h2>
-          <p className="text-blue-100 mb-8">For â‚¹ â€” 60+ biomarker tests + expert consultation + personalised report.</p>
+          <p className="text-blue-100 mb-8">For ₹ — 60+ biomarker tests + expert consultation + personalised report.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-xl">
             Book My Assessment
           </button>

@@ -18,7 +18,7 @@ const PAGE_SCHEMA = {
       "description": "Soft tissue fibrosis involves excess fibrous connective tissue (scar tissue) formation that restricts movement and causes chronic pain. OPTM Healthcare Kolkata provides specialized fibrosis massage therapy to break down scar tissue non-invasively.",
       "possibleTreatment": {
         "@type": "MedicalTherapy",
-        "name": "Advanced Fibrosis Massage Therapy â€” Kolkata",
+        "name": "Advanced Fibrosis Massage Therapy — Kolkata",
         "description": "Specialized manual therapy, natural anti-fibrotic phytotherapy, and targeted movement protocols to break down scar tissue and restore normal tissue flexibility without surgery."
       },
       "relevantSpecialty": "Physical Medicine and Rehabilitation",
@@ -27,7 +27,7 @@ const PAGE_SCHEMA = {
     {
       "@type": "MedicalClinic",
       "@id": "https://optmhealthcare.com/pain-management-kolkata#clinic",
-      "name": "OPTM Healthcare â€” Kolkata Fibrosis Therapy Clinic",
+      "name": "OPTM Healthcare — Kolkata Fibrosis Therapy Clinic",
       "telephone": "+91-33-4008-5555",
       "address": {
         "@type": "PostalAddress",
@@ -55,7 +55,7 @@ const PAGE_SCHEMA = {
         {
           "@type": "Question",
           "name": "How many sessions are needed for fibrosis massage therapy?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Initial softening of fibrotic tissue typically occurs within 2â€“4 weeks. Noticeable flexibility improvement by months 2â€“3. Significant pain reduction by months 3â€“4, with full tissue function restored at 6+ months. Protocol duration is personalized based on biomarker assessment." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Initial softening of fibrotic tissue typically occurs within 2–4 weeks. Noticeable flexibility improvement by months 2–3. Significant pain reduction by months 3–4, with full tissue function restored at 6+ months. Protocol duration is personalized based on biomarker assessment." }
         }
       ]
     }
@@ -65,19 +65,19 @@ const PAGE_SCHEMA = {
 const EVIDENCE_CITATIONS = [
   {
     claim: "Manual therapy effectively breaks down myofascial adhesions and reduces pain in soft tissue fibrosis",
-    citation: "Ajimsha MS et al. (2015). Effectiveness of myofascial release in the management of myofascial pain. Journal of Bodywork and Movement Therapies, 19(2), 273â€“281.",
+    citation: "Ajimsha MS et al. (2015). Effectiveness of myofascial release in the management of myofascial pain. Journal of Bodywork and Movement Therapies, 19(2), 273–281.",
     pmid: "25892384",
     url: "https://pubmed.ncbi.nlm.nih.gov/25892384/"
   },
   {
     claim: "Phytotherapy compounds (curcumin, boswellia) reduce TGF-Î²1, a key driver of fibrotic tissue formation",
-    citation: "Srivastava KC & Mustafa T (1992). Ginger in rheumatism and musculoskeletal disorders. Medical Hypotheses, 39(4), 342â€“348.",
+    citation: "Srivastava KC & Mustafa T (1992). Ginger in rheumatism and musculoskeletal disorders. Medical Hypotheses, 39(4), 342–348.",
     pmid: "1494322",
     url: "https://pubmed.ncbi.nlm.nih.gov/1494322/"
   },
   {
     claim: "Targeted movement therapy restores range of motion in post-surgical adhesive fibrosis",
-    citation: "Page P (2012). Current concepts in muscle stretching for exercise and rehabilitation. International Journal of Sports Physical Therapy, 7(1), 109â€“119.",
+    citation: "Page P (2012). Current concepts in muscle stretching for exercise and rehabilitation. International Journal of Sports Physical Therapy, 7(1), 109–119.",
     pmid: "22319684",
     url: "https://pubmed.ncbi.nlm.nih.gov/22319684/"
   }
@@ -88,10 +88,10 @@ export default function FibrosisMassageKolkata() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   useEffect(() => {
-    document.title = "Fibrosis Massage Therapy Kolkata â€” Non-Surgical Scar Tissue Treatment | OPTM Healthcare";
+    document.title = "Fibrosis Massage Therapy Kolkata — Non-Surgical Scar Tissue Treatment | OPTM Healthcare";
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Fibrosis Massage Therapy Kolkata â€” Non-Surgical Scar Tissue Treatment | OPTM Healthcare");
+      metaDescription.setAttribute("content", "Fibrosis Massage Therapy Kolkata — Non-Surgical Scar Tissue Treatment | OPTM Healthcare");
     }
     const meta = document.createElement('meta');
     meta.name = 'description';
@@ -379,7 +379,7 @@ export default function FibrosisMassageKolkata() {
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Break Down Scar Tissue</h3>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-indigo-600 mb-2">â‚¹/-</div>
+                  <div className="text-3xl font-bold text-indigo-600 mb-2">₹/-</div>
                   <div className="text-gray-600">Complete Tissue Assessment</div>
                 </div>
                 

@@ -110,7 +110,7 @@ export default function UrinaryIncontinenceClinicDelhi() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Urinary Incontinence</h2>
               <p className="text-gray-700 leading-relaxed">
-                Urinary incontinence â€” the loss of bladder control â€” is a common and often embarrassing problem. The severity ranges from occasionally leaking urine when you cough or sneeze to having an urge to urinate that's so sudden and strong you don't get to a toilet in time. At OPTM Healthcare Delhi, we provide a discreet, respectful, and highly effective natural treatment program to help you regain control and confidence without surgery or medication.
+                Urinary incontinence — the loss of bladder control — is a common and often embarrassing problem. The severity ranges from occasionally leaking urine when you cough or sneeze to having an urge to urinate that's so sudden and strong you don't get to a toilet in time. At OPTM Healthcare Delhi, we provide a discreet, respectful, and highly effective natural treatment program to help you regain control and confidence without surgery or medication.
               </p>
             </motion.section>
 
@@ -253,7 +253,7 @@ export default function UrinaryIncontinenceClinicDelhi() {
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Regain Your Confidence</h3>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-cyan-600 mb-2">â‚¹/-</div>
+                  <div className="text-3xl font-bold text-cyan-600 mb-2">₹/-</div>
                   <div className="text-gray-600">Complete Pelvic Health Assessment</div>
                 </div>
                 
