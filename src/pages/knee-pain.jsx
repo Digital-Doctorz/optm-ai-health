@@ -301,12 +301,3 @@ const faqs = [
   { q: "What makes OPTM's non-surgical approach unique?", a: "Our three-pillared system combines AI biomarker analysis for precise diagnosis, targeted phyto-molecular therapy for inflammation control, and Bio-Mechanical Restoration to rebuild joint stability permanently — achieving 89% surgery avoidance rates." },
 ];
 
-// Add FAQ constant for knee-pain.jsx
-const faqs = [
-  { q: "What is the most common cause of knee pain?", a: "Knee osteoarthritis is the most common cause, affecting 22.7% of adults over 40. Other common causes include bursitis, tendonitis, cartilage damage, and meniscal tears. OPTM's AI biomarker analysis can identify the specific cause in a single assessment." },
-  { q: "When should I worry about knee pain?", a: "Worry if your pain persists beyond 2 weeks despite rest, occurs at night or while resting, causes knee locking or giving way, or requires daily painkillers. These signs suggest the problem won't resolve on its own and needs professional evaluation." },
-  { q: "Can knee pain go away without treatment?", a: "Mild knee pain from temporary overuse can resolve with rest and ice within 1-2 weeks. However, if the pain is caused by an underlying structural problem — cartilage damage, bursitis, or tendonitis — it typically recurs and worsens without targeted treatment." },
-  { q: "How does OPTM diagnosis differ from traditional methods?", a: "Traditional diagnosis relies on X-rays and patient description. OPTM uses AI-powered biomarker analysis with over 40 inflammatory and structural markers to pinpoint the exact biological or mechanical cause of your knee pain." },
-  { q: "What makes OPTM's non-surgical approach unique?", a: "Our three-pillared system combines AI biomarker analysis for precise diagnosis, targeted phyto-molecular therapy for inflammation control, and Bio-Mechanical Restoration to rebuild joint stability permanently — achieving 89% surgery avoidance rates." },
-];
-
