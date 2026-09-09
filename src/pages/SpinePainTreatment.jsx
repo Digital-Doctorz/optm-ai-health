@@ -41,7 +41,7 @@ export default function SpinePainTreatment() {
     },
     {
       question: "How is non-surgical spine treatment different from chiropractic care?",
-      answer: "Chiropractic care focuses on spinal adjustments and joint manipulation. OPTM's approach combines AI biomarker diagnostics, phyto-molecular therapy to reduce inflammation, and targeted muscle strengthening to correct the root cause of spinal dysfunction â€” providing longer-lasting results."
+      answer: "Chiropractic care focuses on spinal adjustments and joint manipulation. OPTM's approach combines AI biomarker diagnostics, phyto-molecular therapy to reduce inflammation, and targeted muscle strengthening to correct the root cause of spinal dysfunction — providing longer-lasting results."
     },
     {
       question: "Can spinal stenosis be treated without surgery?",
@@ -74,7 +74,7 @@ export default function SpinePainTreatment() {
                   Non-Surgical Spine Pain Treatment: <span className="text-blue-600">Without Surgery or Injections</span>
                 </h1>
                 <p className="text-xl text-gray-600 mb-8 font-medium">
-                  At OPTM Healthcare, we specialize in non-surgical spine care for Slipped Disc, Sciatica, and Spondylosis. Our AI-driven protocol identifies the precise muscle imbalances causing your back pain and corrects them using advanced phytotherapy and physiotherapy â€” helping 92% of patients avoid surgery.
+                  At OPTM Healthcare, we specialize in non-surgical spine care for Slipped Disc, Sciatica, and Spondylosis. Our AI-driven protocol identifies the precise muscle imbalances causing your back pain and corrects them using advanced phytotherapy and physiotherapy — helping 92% of patients avoid surgery.
                 </p>
                 
                 <div className="flex flex-wrap gap-4 mt-6">
@@ -101,7 +101,7 @@ export default function SpinePainTreatment() {
         <section className="py-16">
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
-              <h2 className="text-3xl font-bold text-center mb-12">Spine Conditions We Treat â€“ Back Pain, Sciatica & Neck Pain</h2>
+              <h2 className="text-3xl font-bold text-center mb-12">Spine Conditions We Treat – Back Pain, Sciatica & Neck Pain</h2>
               <div className="grid md:grid-cols-3 gap-8">
                 {[
                   { title: "Slipped Disc / Herniation", desc: "Natural healing of disc bulges without surgery." },
@@ -173,7 +173,7 @@ export default function SpinePainTreatment() {
             <h2 className="text-3xl font-bold text-center mb-12">Our Non-Surgical Spine Treatment Protocol</h2>
             <div className="grid md:grid-cols-3 gap-8 mb-12">
               {[
-                { step: "01", title: "AI-Powered Diagnosis", desc: "We use biomarker analysis and AI-driven muscle symmetry assessment to identify exactly which spinal muscles are weak, tight, or imbalanced â€” something MRI alone cannot detect." },
+                { step: "01", title: "AI-Powered Diagnosis", desc: "We use biomarker analysis and AI-driven muscle symmetry assessment to identify exactly which spinal muscles are weak, tight, or imbalanced — something MRI alone cannot detect." },
                 { step: "02", title: "Phyto-Molecular Therapy", desc: "Concentrated plant-based compounds are applied to reduce inflammation around affected nerves and discs, creating the optimal environment for natural healing without drugs or injections." },
                 { step: "03", title: "Targeted Muscle Rehabilitation", desc: "A personalized movement protocol strengthens the specific muscles that support your spine, correcting postural imbalances and preventing recurrence of pain." }
               ].map((item, i) => (
@@ -218,7 +218,7 @@ export default function SpinePainTreatment() {
                 <ul className="space-y-3">
                   {[
                     "Progressive muscle weakness or wasting in arms or legs",
-                    "Loss of bladder or bowel control (cauda equina syndrome â€” emergency)",
+                    "Loss of bladder or bowel control (cauda equina syndrome — emergency)",
                     "Severe spinal instability visible on flexion/extension X-rays",
                     "Symptoms that do not improve after 8-12 weeks of non-surgical care",
                     "Large disc sequestrations causing significant nerve compression"

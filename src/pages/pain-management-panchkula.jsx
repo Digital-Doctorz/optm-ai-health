@@ -37,7 +37,7 @@ export default function PainManagementPanchkula() {
       "longitude": "76.8534"
     },
     "telephone": "+919988623407",
-    "priceRange": "â‚¹â‚¹",
+    "priceRange": "₹₹",
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
@@ -276,7 +276,7 @@ export default function PainManagementPanchkula() {
               transition={{ delay: 0.2 }}
               className="text-xl lg:text-2xl text-gray-200 mb-4 text-center max-w-4xl mx-auto leading-relaxed"
             >
-              For too long, Tricity patients had to travel to Delhi or Mumbai for real answers about their chronic pain. Not anymore. Our Sector 11 Panchkula clinic brings 35 years of Dr. Ganguly's research and AI biomarker diagnostics right to your neighbourhood â€” with 97% accuracy and zero surgery in 89% of cases.
+              For too long, Tricity patients had to travel to Delhi or Mumbai for real answers about their chronic pain. Not anymore. Our Sector 11 Panchkula clinic brings 35 years of Dr. Ganguly's research and AI biomarker diagnostics right to your neighbourhood — with 97% accuracy and zero surgery in 89% of cases.
             </motion.p>
 
             <motion.p
@@ -301,7 +301,7 @@ export default function PainManagementPanchkula() {
                 className="group bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 shadow-2xl flex items-center justify-center"
               >
                 <Calendar className="mr-2 w-5 h-5" />
-                Book â‚¹ Assessment
+                Book ₹ Assessment
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </button>
               <a
@@ -349,7 +349,7 @@ export default function PainManagementPanchkula() {
                 </span>
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Because we're not selling you treatments. We're finding your diagnosis â€” specifically, biologically, accurately â€” and then treating that. Here's what makes us different.
+                Because we're not selling you treatments. We're finding your diagnosis — specifically, biologically, accurately — and then treating that. Here's what makes us different.
               </p>
             </div>
 
@@ -406,10 +406,10 @@ export default function PainManagementPanchkula() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-3xl lg:text-5xl font-bold mb-4">
-                Here's Exactly What Happens When You Book Your â‚¹ Assessment
+                Here's Exactly What Happens When You Book Your ₹ Assessment
               </h2>
               <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-                No mystery. No overwhelm. Four clear steps â€” and by the end of step two, you'll understand your pain better than you ever have. That's a promise.
+                No mystery. No overwhelm. Four clear steps — and by the end of step two, you'll understand your pain better than you ever have. That's a promise.
               </p>
             </div>
 
@@ -692,7 +692,7 @@ export default function PainManagementPanchkula() {
               The Tricity Region Deserves Better Than "Just Manage It."
             </h2>
             <p className="text-xl lg:text-2xl mb-8 text-gray-100">
-              500+ Panchkula and Chandigarh patients chose to find out the truth about their pain â€” and reversed it naturally. For â‚¹, you get the most comprehensive pain diagnosis available anywhere in North India. Come find out what's actually wrong.
+              500+ Panchkula and Chandigarh patients chose to find out the truth about their pain — and reversed it naturally. For ₹, you get the most comprehensive pain diagnosis available anywhere in North India. Come find out what's actually wrong.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center mb-10">
@@ -701,7 +701,7 @@ export default function PainManagementPanchkula() {
                 className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 shadow-2xl flex items-center justify-center"
               >
                 <Calendar className="mr-2 w-5 h-5" />
-                Book â‚¹ Comprehensive Assessment
+                Book ₹ Comprehensive Assessment
               </button>
               <a
                 href="tel:+919555955595"
@@ -766,20 +766,20 @@ export default function PainManagementPanchkula() {
       />
 
       <SEOPageOptimizer
-        title="Pain Management Panchkula â€“ Non-Surgical, Drug-Free Clinic | Dr. Apurba Ganguly"
-        description="OPTM Panchkula offers non-surgical pain management in Tricity. AI biomarker diagnostics + phyto-molecular therapy. Avoid surgery. 100,000+ patients. Book â‚¹ assessment."
+        title="Pain Management Panchkula – Non-Surgical, Drug-Free Clinic | Dr. Apurba Ganguly"
+        description="OPTM Panchkula offers non-surgical pain management in Tricity. AI biomarker diagnostics + phyto-molecular therapy. Avoid surgery. 100,000+ patients. Book ₹ assessment."
         keywords="pain management Panchkula, pain specialist Panchkula, non-surgical pain clinic Panchkula, chronic pain treatment Panchkula, back pain treatment Panchkula, knee pain treatment Panchkula, Tricity pain management"
         schemaData={{
           "@context": "https://schema.org",
           "@type": ["MedicalWebPage", "FAQPage"],
-          "name": "Pain Management Panchkula â€“ OPTM Healthcare",
+          "name": "Pain Management Panchkula – OPTM Healthcare",
           "description": "Non-surgical pain management clinic in Panchkula. AI biomarker diagnostics + phyto-molecular therapy for back pain, knee pain, arthritis, and 30+ conditions. Serving Tricity area.",
           "about": { "@type": "MedicalCondition", "name": "Chronic Pain", "icd10Code": "G89.4" },
           "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
           "mainEntity": [
             { "@type": "Question", "name": "Where is OPTM's Panchkula pain clinic located?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Panchkula is located in Sector 8, Panchkula, easily accessible from Chandigarh, Zirakpur, and all Tricity areas. Same-week appointments available." } },
             { "@type": "Question", "name": "What pain conditions does OPTM Panchkula treat?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Panchkula treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, neck pain, arthritis, and more. Each patient receives personalized treatment based on their unique biomarker profile." } },
-            { "@type": "Question", "name": "Is the Panchkula treatment different from Delhi or Kolkata?", "acceptedAnswer": { "@type": "Answer", "text": "No â€” all OPTM clinics follow the same evidence-based, standardized protocol: AI biomarker diagnostics + pharmaceutical-grade phyto-molecular therapy. You receive identical quality care at any OPTM location." } }
+            { "@type": "Question", "name": "Is the Panchkula treatment different from Delhi or Kolkata?", "acceptedAnswer": { "@type": "Answer", "text": "No — all OPTM clinics follow the same evidence-based, standardized protocol: AI biomarker diagnostics + pharmaceutical-grade phyto-molecular therapy. You receive identical quality care at any OPTM location." } }
           ]
         }}
       />

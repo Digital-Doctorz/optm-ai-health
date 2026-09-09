@@ -16,22 +16,22 @@ export default function ChronicPainTreatmentPage() {
     { q: "How long does chronic pain treatment take?", a: "Most patients see 40-60% improvement within 2-3 weeks of starting treatment. Full results typically develop over 12-16 weeks as the phyto-molecular compounds work at the cellular level to repair tissue damage." },
     { q: "Is chronic pain treatment covered by insurance?", a: "Many insurance providers cover chronic pain consultations and diagnostics in India. OPTM provides detailed invoices and medical reports to support insurance claims. Check with your provider for specific coverage." },
     { q: "Can chronic pain return after treatment?", a: "OPTM's treatment addresses the molecular root cause, not just symptoms, so results are long-lasting. We provide maintenance protocols and lifestyle guidance to prevent recurrence. Our 96% patient satisfaction rate reflects sustained outcomes." },
-    { q: "What is the cost of chronic pain treatment at OPTM?", a: "OPTM offers transparent pricing. Start with a â‚¹ biomarker assessment that includes consultation and diagnostic tests. Treatment costs vary by condition and protocol. Contact us for a personalized quote." },
+    { q: "What is the cost of chronic pain treatment at OPTM?", a: "OPTM offers transparent pricing. Start with a ₹ biomarker assessment that includes consultation and diagnostic tests. Treatment costs vary by condition and protocol. Contact us for a personalized quote." },
     { q: "What types of chronic pain does OPTM treat?", a: "OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, fibromyalgia, neuropathy, migraines, tendonitis, and plantar fasciitis. Each patient receives a personalised protocol based on their biomarker profile." },
-    { q: "How is OPTM's chronic pain treatment different from painkillers?", a: "Painkillers only mask symptoms temporarily and can cause side effects like GI bleeding, liver damage, and addiction. OPTM's phyto-molecular therapy targets the root molecular cause of painâ€”inflammation, nerve damage, or tissue degenerationâ€”for lasting relief without side effects or dependency." },
+    { q: "How is OPTM's chronic pain treatment different from painkillers?", a: "Painkillers only mask symptoms temporarily and can cause side effects like GI bleeding, liver damage, and addiction. OPTM's phyto-molecular therapy targets the root molecular cause of pain—inflammation, nerve damage, or tissue degeneration—for lasting relief without side effects or dependency." },
     { q: "Does OPTM treat chronic pain at all clinic locations?", a: "Yes, OPTM provides chronic pain treatment at all our clinics: Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). All locations use the same advanced AI diagnostics and phyto-molecular protocol." }
   ];
 
   return (
     <div className="bg-gray-50 min-h-screen">
       <SEOPageOptimizer
-        title="Chronic Pain Treatment India â€“ Non-Surgical, Drug-Free | OPTM Healthcare"
-        description="India's most trusted chronic pain treatment. AI biomarker diagnostics + phyto-molecular therapy for lasting relief. 89% reduce surgery need. 100,000+ patients. 3 clinics. Book â‚¹ assessment."
+        title="Chronic Pain Treatment India – Non-Surgical, Drug-Free | OPTM Healthcare"
+        description="India's most trusted chronic pain treatment. AI biomarker diagnostics + phyto-molecular therapy for lasting relief. 89% reduce surgery need. 100,000+ patients. 3 clinics. Book ₹ assessment."
         keywords="chronic pain treatment India, chronic pain specialist, pain management clinic India, chronic pain relief without surgery, fibromyalgia treatment, neuropathy treatment, chronic pain clinic Delhi Kolkata Panchkula"
         schemaData={{
           "@context": "https://schema.org",
           "@type": "MedicalWebPage",
-          "name": "Chronic Pain Treatment India â€“ OPTM Healthcare",
+          "name": "Chronic Pain Treatment India – OPTM Healthcare",
           "description": "India's leading chronic pain treatment with AI biomarker diagnostics and phyto-molecular therapy. 100,000+ patients treated across Delhi, Kolkata, and Panchkula.",
           "about": { "@type": "MedicalCondition", "name": "Chronic Pain", "icd10Code": "G89.4" },
           "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" }
@@ -42,7 +42,7 @@ export default function ChronicPainTreatmentPage() {
       <section className="bg-gradient-to-br from-blue-700 via-teal-600 to-green-600 text-white py-20 sm:py-32">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4">Chronic Pain Treatment Without Surgery â€“ Root Cause Relief</h1>
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4">Chronic Pain Treatment Without Surgery – Root Cause Relief</h1>
             <p className="text-xl sm:text-2xl text-blue-100 max-w-4xl mx-auto">
               Break free from the cycle of chronic pain with our scientifically-proven root cause protocol. AI diagnostics, natural phytotherapy & stress management for lasting relief.
             </p>
@@ -63,13 +63,13 @@ export default function ChronicPainTreatmentPage() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">Understanding Chronic Pain & Its Root Causes</h2>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              Chronic pain is defined as pain that persists for 12 weeks or longer, often continuing long after the initial injury or condition has healed. Unlike acute pain which serves as a warning signal, chronic pain becomes a disease in itself â€” rewiring the nervous system, increasing stress, and affecting mental wellness. It affects approximately 20% of Indians, making it one of the most prevalent yet undertreated health conditions in the country. Understanding the connection between chronic pain and mental health is essential for lasting recovery.
+              Chronic pain is defined as pain that persists for 12 weeks or longer, often continuing long after the initial injury or condition has healed. Unlike acute pain which serves as a warning signal, chronic pain becomes a disease in itself — rewiring the nervous system, increasing stress, and affecting mental wellness. It affects approximately 20% of Indians, making it one of the most prevalent yet undertreated health conditions in the country. Understanding the connection between chronic pain and mental health is essential for lasting recovery.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
               At OPTM Healthcare, we've treated over 100,000 chronic pain patients across our three clinics. Our approach is built on a fundamental insight: chronic pain cannot be effectively treated by masking symptoms. Painkillers, steroid injections, and nerve blocks provide temporary relief at best while often causing significant side effects including GI bleeding, liver damage, hormone disruption, and addiction.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed">
-              Instead, we use advanced AI biomarker diagnostics to identify the molecular root cause of your pain â€” whether it's chronic inflammation, nerve dysfunction, tissue degeneration, or metabolic imbalance. Once identified, we target these root causes with pharmaceutical-grade natural compounds and personalised rehabilitation, achieving lasting relief without drugs or surgery.
+              Instead, we use advanced AI biomarker diagnostics to identify the molecular root cause of your pain — whether it's chronic inflammation, nerve dysfunction, tissue degeneration, or metabolic imbalance. Once identified, we target these root causes with pharmaceutical-grade natural compounds and personalised rehabilitation, achieving lasting relief without drugs or surgery.
             </p>
           </div>
         </div>
@@ -84,7 +84,7 @@ export default function ChronicPainTreatmentPage() {
       <section className="py-16 sm:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }} className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Why Most Pain Treatments Fail â€“ The Conventional Approach</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Why Most Pain Treatments Fail – The Conventional Approach</h2>
             <p className="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">The conventional approach often masks symptoms instead of addressing the true biological root cause.</p>
           </motion.div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -190,10 +190,10 @@ export default function ChronicPainTreatmentPage() {
             <p className="text-lg text-gray-600 mb-8 text-center">Every patient receives a personalised protocol, but here's a general timeline of what to expect</p>
             <div className="space-y-4">
               {[
-                { phase: "Week 1â€“2", title: "Diagnosis & Protocol Design", detail: "Comprehensive AI biomarker testing including 60+ markers. Physical examination and functional assessment. Personalised phyto-molecular protocol designed specifically for your biomarker profile." },
-                { phase: "Week 2â€“6", title: "Active Treatment â€” Inflammation Control", detail: "Pharmaceutical-grade plant compounds administered at therapeutic doses. Most patients experience 40â€“60% pain reduction. Sleep quality improves. Dependence on painkillers begins to reduce." },
-                { phase: "Week 6â€“12", title: "Tissue Repair & Rehabilitation", detail: "Movement RX begins â€” targeted exercises to restore function and strength. Biomarker re-assessment to track progress. Continued phyto-molecular therapy for deep tissue healing." },
-                { phase: "Week 12â€“16", title: "Functional Restoration", detail: "Return to normal activities. Final biomarker panel confirms reduced inflammation. Maintenance protocol designed for long-term prevention. Most patients fully functional with minimal or no pain." },
+                { phase: "Week 1–2", title: "Diagnosis & Protocol Design", detail: "Comprehensive AI biomarker testing including 60+ markers. Physical examination and functional assessment. Personalised phyto-molecular protocol designed specifically for your biomarker profile." },
+                { phase: "Week 2–6", title: "Active Treatment — Inflammation Control", detail: "Pharmaceutical-grade plant compounds administered at therapeutic doses. Most patients experience 40–60% pain reduction. Sleep quality improves. Dependence on painkillers begins to reduce." },
+                { phase: "Week 6–12", title: "Tissue Repair & Rehabilitation", detail: "Movement RX begins — targeted exercises to restore function and strength. Biomarker re-assessment to track progress. Continued phyto-molecular therapy for deep tissue healing." },
+                { phase: "Week 12–16", title: "Functional Restoration", detail: "Return to normal activities. Final biomarker panel confirms reduced inflammation. Maintenance protocol designed for long-term prevention. Most patients fully functional with minimal or no pain." },
               ].map(({ phase, title, detail }) => (
                 <div key={phase} className="bg-white rounded-xl p-6 shadow-md border-l-4 border-purple-500">
                   <div className="flex items-start gap-4">
@@ -215,10 +215,10 @@ export default function ChronicPainTreatmentPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6 text-center">Cost of Chronic Pain Treatment at OPTM</h2>
-            <p className="text-lg text-gray-600 text-center mb-8">Transparent pricing â€” know exactly what you're paying for</p>
+            <p className="text-lg text-gray-600 text-center mb-8">Transparent pricing — know exactly what you're paying for</p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-purple-50 rounded-xl p-6 border border-purple-200">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment â€” â‚¹</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹</h3>
                 <ul className="space-y-2 text-gray-700">
                   <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Head to Toe Checkup</li>
                   <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
@@ -258,8 +258,8 @@ export default function ChronicPainTreatmentPage() {
             "Spinal cord compression with motor deficits"
           ]}
           contraindications={[
-            "Active pregnancy â€” requires medical clearance",
-            "Blood thinning medications â€” full disclosure required",
+            "Active pregnancy — requires medical clearance",
+            "Blood thinning medications — full disclosure required",
             "Severe uncontrolled diabetes (HbA1c > 9%)",
             "Active infection or recent surgery (within 6 weeks)"
           ]}

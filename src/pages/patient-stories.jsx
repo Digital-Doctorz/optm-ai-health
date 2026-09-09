@@ -10,7 +10,7 @@ import EvidenceBlock from '../components/EvidenceBlock';
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  "name": "Patient Stories â€“ OPTM Healthcare",
+  "name": "Patient Stories – OPTM Healthcare",
   "description": "Real patient testimonials from OPTM Healthcare. Watch video stories of patients who avoided surgery and found lasting relief through our non-surgical protocols.",
   "about": { "@type": "MedicalOrganization", "name": "OPTM Healthcare" }
 };
@@ -40,7 +40,7 @@ export default function PatientStoriesPage() {
   return (
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
-        title="Patient Stories â€” Real People, Real Results | OPTM Healthcare"
+        title="Patient Stories — Real People, Real Results | OPTM Healthcare"
         description="Watch real patient video testimonials from OPTM Healthcare. 10,000+ patients who avoided surgery, reversed osteoarthritis, and found lasting pain relief. Delhi, Kolkata, and Panchkula."
         keywords="OPTM patient stories, knee replacement avoided, back pain recovery, patient testimonials India, non-surgical recovery stories"
         schemaData={schema}
@@ -121,8 +121,8 @@ export default function PatientStoriesPage() {
           <div className="grid sm:grid-cols-3 gap-6">
             {[
               ["10,000+", "Patients treated since 2011"],
-              ["89%", "Avoided knee replacement surgery (2019â€“2024 cohort)"],
-              ["94â€“97%", "Reported treatment success (OPTM internal audit)"],
+              ["89%", "Avoided knee replacement surgery (2019–2024 cohort)"],
+              ["94–97%", "Reported treatment success (OPTM internal audit)"],
             ].map(([val, label]) => (
               <div key={label} className="bg-green-50 rounded-2xl p-6 text-center border border-green-100">
                 <div className="text-3xl font-bold text-green-700 mb-2">{val}</div>
@@ -131,7 +131,7 @@ export default function PatientStoriesPage() {
             ))}
           </div>
           <p className="text-xs text-gray-400 text-center mt-6">
-            Outcome figures are drawn from OPTM internal cohort and audit data. Individual results vary â€” see our{" "}
+            Outcome figures are drawn from OPTM internal cohort and audit data. Individual results vary — see our{" "}
             <Link to="/research" className="text-green-600 underline">research</Link> and{" "}
             <Link to="/bio-musculo-index" className="text-green-600 underline">Bio-Musculo Index</Link> pages for methodology.
           </p>
@@ -156,10 +156,10 @@ export default function PatientStoriesPage() {
       <section className="py-20 bg-gradient-to-r from-green-700 to-emerald-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Your Story Could Be Next</h2>
-          <p className="text-green-100 mb-8 text-lg">Start your non-surgical recovery journey today â€” â‚¹ assessment includes full AI biomarker diagnostics.</p>
+          <p className="text-green-100 mb-8 text-lg">Start your non-surgical recovery journey today — ₹ assessment includes full AI biomarker diagnostics.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
-              Book â‚¹ Assessment
+              Book ₹ Assessment
             </button>
             <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
               <Phone className="w-5 h-5" /> Call Now

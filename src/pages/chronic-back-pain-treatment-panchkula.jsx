@@ -185,8 +185,8 @@ export default function ChronicBackPainPanchkula() {
     },
     {
       aspect: "Cost",
-      optm: "â‚¹60,000-90,000 total",
-      traditional: "Surgery: â‚¹4-7 lakhs + complications"
+      optm: "₹60,000-90,000 total",
+      traditional: "Surgery: ₹4-7 lakhs + complications"
     }
   ];
 
@@ -207,7 +207,7 @@ export default function ChronicBackPainPanchkula() {
       location: "Panchkula",
       duration: "Chronic mechanical pain",
       text: "I was scheduled for spinal fusion surgery. The Panchkula clinic's biomarker testing showed metabolic issues causing muscle weakness. Their phytotherapy and exercises worked - surgery cancelled! I can work and exercise pain-free now.",
-      result: "Avoided â‚¹6 lakh surgery",
+      result: "Avoided ₹6 lakh surgery",
       treatment: "12 weeks",
       rating: 5
     },
@@ -250,7 +250,7 @@ export default function ChronicBackPainPanchkula() {
     },
     {
       question: "Is the treatment covered by insurance?",
-      answer: "As a natural therapy protocol, insurance coverage varies. However, our treatment costs â‚¹60,000-90,000 total - significantly less than back surgery (â‚¹4-7 lakhs) with no surgical risks, complications, or lost work time. Many patients find it more economical even without insurance coverage."
+      answer: "As a natural therapy protocol, insurance coverage varies. However, our treatment costs ₹60,000-90,000 total - significantly less than back surgery (₹4-7 lakhs) with no surgical risks, complications, or lost work time. Many patients find it more economical even without insurance coverage."
     },
     {
       question: "Can I continue working during treatment?",
@@ -312,7 +312,7 @@ export default function ChronicBackPainPanchkula() {
                   onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-white text-red-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition-all duration-300 shadow-2xl flex items-center justify-center group"
                 >
-                  Book â‚¹ Back Pain Assessment
+                  Book ₹ Back Pain Assessment
                   <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </button>
                 <a
@@ -787,7 +787,7 @@ export default function ChronicBackPainPanchkula() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-red-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition-all duration-300 shadow-2xl"
               >
-                Book â‚¹ Comprehensive Assessment
+                Book ₹ Comprehensive Assessment
               </button>
               <a
                 href="tel:+919555955595"

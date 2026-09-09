@@ -7,9 +7,9 @@ import PageSchema from '../components/PageSchema';
 
 const faqs = [
   { q: "How is OPTM different from Jiva Ayurveda?", a: "Jiva Ayurveda follows traditional Ayurvedic principles using whole-herb preparations, pulse diagnosis, and Panchakarma detox. OPTM uses modern AI biomarker diagnostics and standardised pharmaceutical-grade phyto-molecular compounds. While Jiva offers general wellness Ayurveda, OPTM specialises in evidence-based pain management with measurable clinical outcomes." },
-  { q: "Which is better for chronic pain â€” Jiva or OPTM?", a: "For chronic pain specifically, OPTM's approach is more targeted. Jiva treats pain as part of a general Ayurvedic imbalance. OPTM uses AI diagnostics to identify the exact biological drivers of pain â€” inflammation markers, muscle age, metabolic factors â€” and deploys specific phyto-molecular compounds at therapeutic concentrations to address them." },
+  { q: "Which is better for chronic pain — Jiva or OPTM?", a: "For chronic pain specifically, OPTM's approach is more targeted. Jiva treats pain as part of a general Ayurvedic imbalance. OPTM uses AI diagnostics to identify the exact biological drivers of pain — inflammation markers, muscle age, metabolic factors — and deploys specific phyto-molecular compounds at therapeutic concentrations to address them." },
   { q: "Does Jiva Ayurveda use AI or biomarker testing?", a: "No. Jiva uses traditional Ayurvedic pulse diagnosis (Nadi Pariksha) and clinical examination. OPTM is the only pain management clinic in India using AI-powered blood biomarker analysis with 60+ markers and 97% diagnostic accuracy." },
-  { q: "Is OPTM cheaper than Jiva Ayurveda?", a: "Jiva's consultation fee is â‚¹299 (valid 3 months), which is highly affordable. OPTM's assessment is â‚¹ but includes comprehensive AI biomarker testing. Full treatment costs differ: Jiva prescribes herbal medicines and Panchakarma; OPTM uses standardised phyto-molecular compounds with established clinical dosages." },
+  { q: "Is OPTM cheaper than Jiva Ayurveda?", a: "Jiva's consultation fee is ₹299 (valid 3 months), which is highly affordable. OPTM's assessment is ₹ but includes comprehensive AI biomarker testing. Full treatment costs differ: Jiva prescribes herbal medicines and Panchakarma; OPTM uses standardised phyto-molecular compounds with established clinical dosages." },
   { q: "Does Jiva Ayurveda have clinics near me in Delhi or Kolkata?", a: "Jiva has 120+ clinics across India including locations in Delhi NCR and a clinic in Kolkata (Sarat Bose Road). OPTM has clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Both have a presence in these cities." },
   { q: "Which approach has more scientific evidence?", a: "OPTM uses standardised pharmaceutical-grade compounds with published clinical research in peer-reviewed journals, including RCTs on curcumin-phospholipid complex (equivalent to ibuprofen for OA pain, per Cochrane Review) and standardised AKBA boswellic acids. Jiva's evidence is based on traditional Ayurvedic knowledge with some modern published research on their products." },
 ];
@@ -21,13 +21,13 @@ export default function JivaAyurvedaVsOptm() {
   return (
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
-        title="Jiva Ayurveda vs OPTM Healthcare â€” Non-Surgical Pain Treatment Comparison"
+        title="Jiva Ayurveda vs OPTM Healthcare — Non-Surgical Pain Treatment Comparison"
         description="Compare Jiva Ayurveda vs OPTM Healthcare: approach, diagnostics, treatment methods, and costs. Jiva offers traditional Ayurveda; OPTM provides AI biomarker diagnostics and standardised phyto-molecular therapy for pain relief."
         keywords="Jiva Ayurveda vs OPTM, Jiva Ayurveda alternative, Jiva Ayurveda comparison, Ayurveda vs modern pain treatment, best non-surgical pain clinic, Jiva vs OPTM"
         schemaData={{
           "@context": "https://schema.org",
           "@type": "WebPage",
-          "name": "Jiva Ayurveda vs OPTM Healthcare â€” Non-Surgical Pain Treatment Comparison",
+          "name": "Jiva Ayurveda vs OPTM Healthcare — Non-Surgical Pain Treatment Comparison",
           "description": "Detailed comparison between Jiva Ayurveda and OPTM Healthcare for pain management.",
           "about": { "@type": "MedicalBusiness", "name": "OPTM Healthcare" },
         }}
@@ -48,7 +48,7 @@ export default function JivaAyurvedaVsOptm() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",
         "@type": "ItemList",
-        "name": "Jiva Ayurveda vs OPTM Healthcare â€” Pain Treatment Comparison",
+        "name": "Jiva Ayurveda vs OPTM Healthcare — Pain Treatment Comparison",
         "description": "Side-by-side comparison of Jiva Ayurveda and OPTM Healthcare for non-surgical pain management.",
         "numberOfItems": 2,
         "itemListElement": [
@@ -83,18 +83,18 @@ export default function JivaAyurvedaVsOptm() {
         <div className="max-w-6xl mx-auto px-4 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <div className="inline-block bg-white/20 border border-white/30 px-5 py-2 rounded-full text-sm font-semibold mb-6">
-              Comparison Guide â€” Traditional vs Modern Plant-Based Medicine
+              Comparison Guide — Traditional vs Modern Plant-Based Medicine
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
               Jiva Ayurveda vs OPTM:{" "}
               <span className="text-amber-200">Traditional Wisdom Meets Modern Science</span>
             </h1>
             <p className="text-xl text-amber-100 max-w-3xl mx-auto mb-8">
-              Both Jiva and OPTM use plants for healing â€” but their philosophies, methods, and clinical evidence differ. Here's an honest comparison to help you choose.
+              Both Jiva and OPTM use plants for healing — but their philosophies, methods, and clinical evidence differ. Here's an honest comparison to help you choose.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-amber-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-amber-50 transition-all shadow-lg">
-                Book â‚¹ Assessment
+                Book ₹ Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -119,7 +119,7 @@ export default function JivaAyurvedaVsOptm() {
                 <p><strong>Focus:</strong> General wellness and disease treatment through Ayurveda</p>
                 <p><strong>Clinics:</strong> 120+ across India</p>
                 <p><strong>Approach:</strong> Ayurvedic pulse diagnosis, Panchakarma detox, herbal medicines</p>
-                <p><strong>Consultation:</strong> â‚¹299 (valid 3 months)</p>
+                <p><strong>Consultation:</strong> ₹299 (valid 3 months)</p>
                 <p><strong>Products:</strong> Wellness product line (herbal supplements, skincare)</p>
               </div>
             </div>
@@ -133,7 +133,7 @@ export default function JivaAyurvedaVsOptm() {
                 <p><strong>Focus:</strong> Evidence-based non-surgical pain management</p>
                 <p><strong>Clinics:</strong> Delhi, Kolkata, Panchkula</p>
                 <p><strong>Approach:</strong> AI biomarker diagnostics + standardised phyto-molecular therapy + Movement RX</p>
-                <p><strong>Assessment:</strong> â‚¹ (includes AI biomarker test + consultation)</p>
+                <p><strong>Assessment:</strong> ₹ (includes AI biomarker test + consultation)</p>
                 <p><strong>Research:</strong> Published clinical research, AI-validated outcomes</p>
               </div>
             </div>
@@ -158,15 +158,15 @@ export default function JivaAyurvedaVsOptm() {
               </thead>
               <tbody>
                 {[
-                  { dim: "Diagnostics", jiva: "Pulse diagnosis (Nadi Pariksha) + Ayurvedic constitutional assessment", optm: "AI-powered blood biomarker analysis â€” 60+ markers including cytokines, muscle age, metabolic indicators", adv: "OPTM" },
+                  { dim: "Diagnostics", jiva: "Pulse diagnosis (Nadi Pariksha) + Ayurvedic constitutional assessment", optm: "AI-powered blood biomarker analysis — 60+ markers including cytokines, muscle age, metabolic indicators", adv: "OPTM" },
                   { dim: "Treatment Philosophy", jiva: "Traditional Ayurveda: balance doshas, detox, whole-herb remedies", optm: "Evidence-based: identify biological root cause, deploy targeted phyto-molecular compounds at therapeutic doses", adv: "Differ" },
                   { dim: "Plant Medicine", jiva: "Whole-herb preparations, traditional formulations", optm: "Standardised pharmaceutical-grade extracts: 29x bioavailable curcumin, â‰¥30% AKBA boswellic acids, therapeutic concentrations", adv: "OPTM" },
-                  { dim: "Pain Management Focus", jiva: "General wellness â€” pain treated as part of dosha imbalance", optm: "Specialised pain management â€” dedicated protocols for knee, back, spine, shoulder, sciatica, chronic pain", adv: "OPTM" },
+                  { dim: "Pain Management Focus", jiva: "General wellness — pain treated as part of dosha imbalance", optm: "Specialised pain management — dedicated protocols for knee, back, spine, shoulder, sciatica, chronic pain", adv: "OPTM" },
                   { dim: "Clinical Evidence", jiva: "Traditional knowledge base; some published research on products", optm: "Published RCTs, AI-validated outcomes, 94-97% success rates, biomarker-verified results", adv: "OPTM" },
-                  { dim: "Objective Measurement", jiva: "Subjective â€” pulse reading, symptom reporting", optm: "Quantitative â€” biomarker blood tests track inflammation, muscle age, metabolic improvement objectively", adv: "OPTM" },
-                  { dim: "Clinic Network", jiva: "120+ clinics across India â€” largest Ayurvedic network", optm: "3 clinics â€” Delhi, Kolkata, Panchkula", adv: "Jiva" },
-                  { dim: "Consultation Cost", jiva: "â‚¹299 (valid 3 months, multiple visits)", optm: "â‚¹ (single assessment with full biomarker panel)", adv: "Jiva" },
-                  { dim: "Specialisation", jiva: "General wellness â€” treats 100+ diseases Ayurvedically", optm: "Specialised pain management â€” musculoskeletal and chronic pain only", adv: "Differ" },
+                  { dim: "Objective Measurement", jiva: "Subjective — pulse reading, symptom reporting", optm: "Quantitative — biomarker blood tests track inflammation, muscle age, metabolic improvement objectively", adv: "OPTM" },
+                  { dim: "Clinic Network", jiva: "120+ clinics across India — largest Ayurvedic network", optm: "3 clinics — Delhi, Kolkata, Panchkula", adv: "Jiva" },
+                  { dim: "Consultation Cost", jiva: "₹299 (valid 3 months, multiple visits)", optm: "₹ (single assessment with full biomarker panel)", adv: "Jiva" },
+                  { dim: "Specialisation", jiva: "General wellness — treats 100+ diseases Ayurvedically", optm: "Specialised pain management — musculoskeletal and chronic pain only", adv: "Differ" },
                 ].map((row, i) => (
                   <tr key={i} className="border-t border-gray-100">
                     <td className="p-4 font-semibold text-gray-900">{row.dim}</td>
@@ -175,7 +175,7 @@ export default function JivaAyurvedaVsOptm() {
                     <td className="p-4 text-center">
                       {row.adv === "OPTM" ? <span className="inline-flex items-center gap-1 text-green-600 font-semibold text-xs"><CheckCircle className="w-4 h-4" /> OPTM</span> :
                        row.adv === "Jiva" ? <span className="inline-flex items-center gap-1 text-amber-600 font-semibold text-xs"><CheckCircle className="w-4 h-4" /> Jiva</span> :
-                       <span className="inline-flex items-center gap-1 text-gray-400 text-xs"><Minus className="w-4 h-4" /> â€”</span>}
+                       <span className="inline-flex items-center gap-1 text-gray-400 text-xs"><Minus className="w-4 h-4" /> —</span>}
                     </td>
                   </tr>
                 ))}
@@ -195,7 +195,7 @@ export default function JivaAyurvedaVsOptm() {
               <ul className="space-y-3 text-sm text-gray-600">
                 <li>â€¢ Uses whole-herb powders and traditional formulations</li>
                 <li>â€¢ Active compound concentration: 3-5% (varies by batch)</li>
-                <li>â€¢ Bioavailability: Low â€” limited absorption in bloodstream</li>
+                <li>â€¢ Bioavailability: Low — limited absorption in bloodstream</li>
                 <li>â€¢ Dosage: Based on tradition and pulse diagnosis</li>
                 <li>â€¢ Quality: Depends on raw herb sourcing and preparation</li>
               </ul>
@@ -227,7 +227,7 @@ export default function JivaAyurvedaVsOptm() {
               <ul className="space-y-3">
                 {[
                   "You prefer traditional Ayurvedic medicine and holistic wellness",
-                  "You want very affordable consultations (â‚¹299 for 3 months)",
+                  "You want very affordable consultations (₹299 for 3 months)",
                   "You are looking for general wellness, not specialised pain treatment",
                   "You want access to a large network of 120+ clinics",
                   "You are interested in Panchakarma detox and lifestyle Ayurveda",
@@ -243,7 +243,7 @@ export default function JivaAyurvedaVsOptm() {
               <h3 className="text-xl font-bold text-green-800 mb-4">Choose OPTM Ifâ€¦</h3>
               <ul className="space-y-3">
                 {[
-                  "You want targeted, evidence-based pain treatment â€” not general wellness",
+                  "You want targeted, evidence-based pain treatment — not general wellness",
                   "You want AI biomarker diagnostics to find the exact biological cause",
                   "You want standardised pharmaceutical-grade plant compounds, not whole herbs",
                   "You want objective progress tracking through biomarker re-testing",
@@ -284,7 +284,7 @@ export default function JivaAyurvedaVsOptm() {
         <div className="max-w-3xl mx-auto px-4">
           <Shield className="w-14 h-14 mx-auto mb-5 text-amber-200" />
           <h2 className="text-3xl font-bold mb-4">Experience Modern Phyto-Molecular Pain Relief</h2>
-          <p className="text-amber-100 mb-8">â‚¹ includes AI biomarker diagnostics + consultation. Evidence-based, drug-free, non-surgical.</p>
+          <p className="text-amber-100 mb-8">₹ includes AI biomarker diagnostics + consultation. Evidence-based, drug-free, non-surgical.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-amber-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-amber-50 transition-all shadow-xl">
             Book My Assessment
           </button>

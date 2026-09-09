@@ -388,7 +388,7 @@ export default function ResearchPage() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-xl flex items-center justify-center"
               >
-                Book Your Assessment - â‚¹
+                Book Your Assessment - ₹
                 <ArrowRight className="ml-2 w-5 h-5" />
               </button>
               

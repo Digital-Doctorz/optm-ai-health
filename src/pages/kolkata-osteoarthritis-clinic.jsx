@@ -10,11 +10,11 @@ export default function KolkataOsteoarthritisClinic() {
       "@context": "https://schema.org",
       "@type": "MedicalWebPage",
       "name": "Knee Osteoarthritis Treatment in Kolkata | Avoid Surgery | OPTM Healthcare",
-      "description": "Get patented non-surgical knee osteoarthritis treatment in Kolkata. AI diagnostics + phytotherapy at Gariahat clinic. 89% surgery avoidance. Book for â‚¹."
+      "description": "Get patented non-surgical knee osteoarthritis treatment in Kolkata. AI diagnostics + phytotherapy at Gariahat clinic. 89% surgery avoidance. Book for ₹."
     },
     hero: {
       breadcrumb: "Specialized Non-Surgical Joint Care",
-      title: "Knee Pain Specialist Kolkata â€“ Osteoarthritis Treatment That Avoids Surgery",
+      title: "Knee Pain Specialist Kolkata – Osteoarthritis Treatment That Avoids Surgery",
       subtitle: "Avoid surgery with our advanced phytotherapy and AI-based diagnostics. Get relief from chronic knee joint degeneration and restore mobility naturally.",
       buttonText: "Book Your Assessment in Kolkata",
       stats: {
@@ -72,7 +72,7 @@ export default function KolkataOsteoarthritisClinic() {
         },
         { 
           q: "What is the cost of the initial diagnostic assessment?", 
-          a: "The complete initial diagnostic assessment packageâ€”which includes physical checkups, medical consultation, and the BioMusculo Index muscle age mappingâ€”is priced at a flat rate of â‚¹." 
+          a: "The complete initial diagnostic assessment package—which includes physical checkups, medical consultation, and the BioMusculo Index muscle age mapping—is priced at a flat rate of ₹." 
         },
         { 
           q: "Is it really possible to avoid knee replacement surgery?", 
@@ -102,20 +102,20 @@ export default function KolkataOsteoarthritisClinic() {
       ]} />
       <ConditionPageLayout pageData={pageData} />
       <SEOPageOptimizer
-        title="Knee Osteoarthritis Clinic Kolkata â€“ Non-Surgical | Dr. Apurba Ganguly | OPTM"
-        description="OPTM Kolkata's osteoarthritis clinic in Gariahat. AI biomarker diagnostics + natural phyto-molecular therapy. 89% avoid knee surgery. 100,000+ patients. Book â‚¹ assessment."
+        title="Knee Osteoarthritis Clinic Kolkata – Non-Surgical | Dr. Apurba Ganguly | OPTM"
+        description="OPTM Kolkata's osteoarthritis clinic in Gariahat. AI biomarker diagnostics + natural phyto-molecular therapy. 89% avoid knee surgery. 100,000+ patients. Book ₹ assessment."
         keywords="osteoarthritis clinic Kolkata, knee osteoarthritis treatment Kolkata, OA treatment Kolkata, arthritis clinic Gariahat Kolkata, non-surgical arthritis treatment Kolkata, joint pain treatment Ballygunge Kolkata"
         schemaData={{
           "@context": "https://schema.org",
           "@type": ["MedicalWebPage", "FAQPage"],
-          "name": "Osteoarthritis Clinic Kolkata â€“ OPTM Healthcare",
+          "name": "Osteoarthritis Clinic Kolkata – OPTM Healthcare",
           "description": "Non-surgical osteoarthritis clinic in Gariahat, Kolkata. AI biomarker diagnostics + phyto-molecular therapy for knee, hip & joint OA. Serving Ballygunge, Tollygunge, Jadavpur.",
           "about": { "@type": "MedicalCondition", "name": "Osteoarthritis", "icd10Code": "M19.90" },
           "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
           "mainEntity": [
             { "@type": "Question", "name": "Where is OPTM Kolkata located?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Kolkata is located at 145, Rash Behari Avenue, Gariahat, easily accessible from Ballygunge, Tollygunge, Jadavpur, Lake Gardens, Southern Avenue, and all Kolkata areas. We serve patients from across West Bengal and neighboring states." } },
             { "@type": "Question", "name": "Does OPTM Kolkata treat all osteoarthritis types?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We treat knee, hip, spine, and other joint osteoarthritis conditions. Our AI biomarker diagnostics identify exactly which inflammatory pathways are affecting your joints, allowing precise, personalized treatment." } },
-            { "@type": "Question", "name": "How is OPTM different from Daradia Pain Clinic in Kolkata?", "acceptedAnswer": { "@type": "Answer", "text": "Daradia focuses on interventional pain management (injections, nerve blocks). OPTM uses AI biomarker diagnostics with phyto-molecular therapy â€” no injections, no drugs, no surgery. We treat the molecular root cause rather than blocking pain signals. Dr. Apurba Ganguly brings 35+ years of research and the prestigious Rose of Paracelsus Award." } }
+            { "@type": "Question", "name": "How is OPTM different from Daradia Pain Clinic in Kolkata?", "acceptedAnswer": { "@type": "Answer", "text": "Daradia focuses on interventional pain management (injections, nerve blocks). OPTM uses AI biomarker diagnostics with phyto-molecular therapy — no injections, no drugs, no surgery. We treat the molecular root cause rather than blocking pain signals. Dr. Apurba Ganguly brings 35+ years of research and the prestigious Rose of Paracelsus Award." } }
           ]
         }}
       />

@@ -244,7 +244,7 @@ export default function FrozenShoulderTherapyPanchkula() {
       approach: "Natural adhesion dissolution + metabolic optimization",
       sideEffects: "None",
       recurrence: "3%",
-      cost: "â‚¹â‚¹",
+      cost: "₹₹",
       color: "from-green-600 to-emerald-600"
     },
     {
@@ -255,7 +255,7 @@ export default function FrozenShoulderTherapyPanchkula() {
       approach: "Steroids reduce inflammation temporarily",
       sideEffects: "Tendon weakening, cartilage damage, infection risk",
       recurrence: "High",
-      cost: "â‚¹â‚¹",
+      cost: "₹₹",
       color: "from-yellow-600 to-orange-600"
     },
     {
@@ -266,7 +266,7 @@ export default function FrozenShoulderTherapyPanchkula() {
       approach: "Passive stretching, exercises",
       sideEffects: "Can worsen if too aggressive",
       recurrence: "Moderate",
-      cost: "â‚¹",
+      cost: "₹",
       color: "from-blue-600 to-cyan-600"
     },
     {
@@ -277,7 +277,7 @@ export default function FrozenShoulderTherapyPanchkula() {
       approach: "Forceful breaking of adhesions while unconscious",
       sideEffects: "Fractures, nerve injury, rotator cuff tears",
       recurrence: "15-20%",
-      cost: "â‚¹â‚¹â‚¹â‚¹",
+      cost: "₹₹₹₹",
       color: "from-red-600 to-rose-600"
     },
     {
@@ -288,7 +288,7 @@ export default function FrozenShoulderTherapyPanchkula() {
       approach: "Surgical cutting of joint capsule",
       sideEffects: "Surgical risks, nerve damage, infection",
       recurrence: "10-15%",
-      cost: "â‚¹â‚¹â‚¹â‚¹â‚¹",
+      cost: "₹₹₹₹₹",
       color: "from-purple-600 to-pink-600"
     }
   ];
@@ -304,7 +304,7 @@ export default function FrozenShoulderTherapyPanchkula() {
     },
     {
       question: "Why do diabetics get frozen shoulder more often?",
-      answer: "Elevated blood sugar causes glycationâ€”glucose molecules attach to collagen proteins, making capsule tissue stiff and prone to adhesions. Diabetics are 5x more likely to develop frozen shoulder. Our metabolic optimization protocol addresses glycation markers (HbA1c, AGEs) alongside shoulder-specific treatment."
+      answer: "Elevated blood sugar causes glycation—glucose molecules attach to collagen proteins, making capsule tissue stiff and prone to adhesions. Diabetics are 5x more likely to develop frozen shoulder. Our metabolic optimization protocol addresses glycation markers (HbA1c, AGEs) alongside shoulder-specific treatment."
     },
     {
       question: "Can frozen shoulder come back after treatment?",
@@ -389,7 +389,7 @@ export default function FrozenShoulderTherapyPanchkula() {
                   onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-gradient-to-r from-orange-500 to-pink-500 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-orange-600 hover:to-pink-600 transition-all shadow-xl transform hover:scale-105 flex items-center"
                 >
-                  Book â‚¹ Assessment <ArrowRight className="ml-2 w-5 h-5" />
+                  Book ₹ Assessment <ArrowRight className="ml-2 w-5 h-5" />
                 </button>
                 <a
                   href="tel:+919555955595"
@@ -835,7 +835,7 @@ export default function FrozenShoulderTherapyPanchkula() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-orange-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-xl transform hover:scale-105 flex items-center justify-center"
               >
-                Book â‚¹ Assessment <ArrowRight className="ml-2 w-5 h-5" />
+                Book ₹ Assessment <ArrowRight className="ml-2 w-5 h-5" />
               </button>
               <a
                 href="tel:+919555955595"

@@ -6,12 +6,12 @@ import { SEOPageOptimizer } from '../components/SEOHelpers';
 import PageSchema from '../components/PageSchema';
 
 const faqs = [
-  { q: "How is OPTM different from Delhi Pain Management Centre?", a: "DPMC offers a broad range of treatments including medications, injections, nerve blocks, and even surgical options like knee replacement. OPTM is 100% non-surgical and drug-free â€” using AI biomarker diagnostics and phyto-molecular therapy to treat the root biological cause of pain rather than managing symptoms with procedures." },
-  { q: "Which is better for chronic pain â€” DPMC or OPTM?", a: "DPMC is excellent if you need interventional procedures like nerve blocks or PRP injections. OPTM is better if you want drug-free, non-invasive treatment that addresses the root biological cause. OPTM's AI biomarker testing reveals cellular-level dysfunction that DPMC's approach doesn't diagnose." },
-  { q: "Does Delhi Pain Management Centre use AI diagnostics?", a: "No. DPMC uses standard medical diagnostics â€” physical examination, imaging (X-ray, MRI), and clinical assessment. OPTM is the only clinic using AI-powered blood biomarker analysis with 97% diagnostic accuracy." },
-  { q: "Does DPMC offer drug-free treatment?", a: "DPMC offers a mix of treatments including medications, interventional procedures (nerve blocks, epidurals), and physical therapy â€” many of which involve drugs or injections. OPTM is completely drug-free, using only phyto-molecular compounds and Movement RX therapy." },
+  { q: "How is OPTM different from Delhi Pain Management Centre?", a: "DPMC offers a broad range of treatments including medications, injections, nerve blocks, and even surgical options like knee replacement. OPTM is 100% non-surgical and drug-free — using AI biomarker diagnostics and phyto-molecular therapy to treat the root biological cause of pain rather than managing symptoms with procedures." },
+  { q: "Which is better for chronic pain — DPMC or OPTM?", a: "DPMC is excellent if you need interventional procedures like nerve blocks or PRP injections. OPTM is better if you want drug-free, non-invasive treatment that addresses the root biological cause. OPTM's AI biomarker testing reveals cellular-level dysfunction that DPMC's approach doesn't diagnose." },
+  { q: "Does Delhi Pain Management Centre use AI diagnostics?", a: "No. DPMC uses standard medical diagnostics — physical examination, imaging (X-ray, MRI), and clinical assessment. OPTM is the only clinic using AI-powered blood biomarker analysis with 97% diagnostic accuracy." },
+  { q: "Does DPMC offer drug-free treatment?", a: "DPMC offers a mix of treatments including medications, interventional procedures (nerve blocks, epidurals), and physical therapy — many of which involve drugs or injections. OPTM is completely drug-free, using only phyto-molecular compounds and Movement RX therapy." },
   { q: "Does Delhi Pain Management Centre recommend surgery?", a: "Yes. DPMC offers surgical options including partial and total knee replacement. OPTM is 100% non-surgical and never recommends surgery, making it the better choice for patients seeking to avoid invasive procedures." },
-  { q: "Which is more affordable â€” DPMC or OPTM?", a: "DPMC accepts insurance and offers a wide range of treatment options at different price points. OPTM's â‚¹ initial assessment includes comprehensive biomarker testing. Treatment costs for phyto-molecular therapy typically range from â‚¹15,000-50,000, which is often lower than multiple interventional procedures." },
+  { q: "Which is more affordable — DPMC or OPTM?", a: "DPMC accepts insurance and offers a wide range of treatment options at different price points. OPTM's ₹ initial assessment includes comprehensive biomarker testing. Treatment costs for phyto-molecular therapy typically range from ₹15,000-50,000, which is often lower than multiple interventional procedures." },
 ];
 
 export default function DpmcVsOptm() {
@@ -21,13 +21,13 @@ export default function DpmcVsOptm() {
   return (
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
-        title="Delhi Pain Management Centre vs OPTM â€” Non-Surgical Pain Treatment Comparison"
+        title="Delhi Pain Management Centre vs OPTM — Non-Surgical Pain Treatment Comparison"
         description="Compare Delhi Pain Management Centre (DPMC) vs OPTM Healthcare: treatment approach, technology, conditions, and costs. DPMC offers interventional procedures; OPTM provides AI biomarker diagnostics and drug-free phyto-molecular therapy."
         keywords="Delhi Pain Management Centre vs OPTM, DPMC alternative, pain hospital Delhi comparison, non-surgical pain treatment Delhi, best pain clinic Delhi, DPMC vs OPTM"
         schemaData={{
           "@context": "https://schema.org",
           "@type": "WebPage",
-          "name": "Delhi Pain Management Centre vs OPTM â€” Non-Surgical Pain Treatment Comparison",
+          "name": "Delhi Pain Management Centre vs OPTM — Non-Surgical Pain Treatment Comparison",
           "description": "Detailed comparison between Delhi Pain Management Centre and OPTM Healthcare.",
           "about": { "@type": "MedicalBusiness", "name": "OPTM Healthcare" },
         }}
@@ -48,7 +48,7 @@ export default function DpmcVsOptm() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",
         "@type": "ItemList",
-        "name": "DPMC vs OPTM Healthcare â€” Pain Treatment Comparison",
+        "name": "DPMC vs OPTM Healthcare — Pain Treatment Comparison",
         "description": "Side-by-side comparison of Delhi Pain Management Centre and OPTM Healthcare for non-surgical pain treatment in Delhi.",
         "numberOfItems": 2,
         "itemListElement": [
@@ -84,18 +84,18 @@ export default function DpmcVsOptm() {
         <div className="max-w-6xl mx-auto px-4 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <div className="inline-block bg-white/20 border border-white/30 px-5 py-2 rounded-full text-sm font-semibold mb-6">
-              Comparison Guide â€” Delhi's Pain Treatment Options
+              Comparison Guide — Delhi's Pain Treatment Options
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
               Delhi Pain Management Centre vs OPTM:{" "}
               <span className="text-orange-200">Two Approaches to Pain Relief</span>
             </h1>
             <p className="text-xl text-orange-100 max-w-3xl mx-auto mb-8">
-              Both DPMC and OPTM serve Delhi patients with non-surgical pain treatment â€” but their methods differ fundamentally. Here's an honest, transparent comparison.
+              Both DPMC and OPTM serve Delhi patients with non-surgical pain treatment — but their methods differ fundamentally. Here's an honest, transparent comparison.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-orange-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition-all shadow-lg">
-                Book â‚¹ Assessment
+                Book ₹ Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -117,11 +117,11 @@ export default function DpmcVsOptm() {
               </div>
               <div className="space-y-3 text-sm text-gray-600">
                 <p><strong>Founded:</strong> 2005</p>
-                <p><strong>Focus:</strong> Comprehensive pain management â€” 30+ conditions</p>
+                <p><strong>Focus:</strong> Comprehensive pain management — 30+ conditions</p>
                 <p><strong>Clinics:</strong> 5 in Delhi NCR (South Delhi, West Delhi, Gurgaon, Ghaziabad, Noida)</p>
                 <p><strong>Approach:</strong> Interventional procedures, medications, PRP, nerve blocks, physical therapy</p>
                 <p><strong>Patients:</strong> 2,50,000+</p>
-                <p><strong>Offers Surgery:</strong> Yes â€” knee replacement and other surgical options</p>
+                <p><strong>Offers Surgery:</strong> Yes — knee replacement and other surgical options</p>
               </div>
             </div>
             <div className="bg-white rounded-2xl p-8 border border-green-200 shadow-sm ring-1 ring-green-300">
@@ -131,11 +131,11 @@ export default function DpmcVsOptm() {
               </div>
               <div className="space-y-3 text-sm text-gray-600">
                 <p><strong>Founded:</strong> 2011</p>
-                <p><strong>Focus:</strong> Full musculoskeletal â€” spine, knee, shoulder, joints, chronic pain</p>
+                <p><strong>Focus:</strong> Full musculoskeletal — spine, knee, shoulder, joints, chronic pain</p>
                 <p><strong>Clinics:</strong> Delhi (South Extension), Kolkata (Gariahat), Panchkula (Sector 11)</p>
                 <p><strong>Approach:</strong> AI biomarker diagnostics + phyto-molecular therapy + Movement RX</p>
                 <p><strong>Patients:</strong> 1,00,000+</p>
-                <p><strong>Offers Surgery:</strong> No â€” 100% non-surgical, drug-free</p>
+                <p><strong>Offers Surgery:</strong> No — 100% non-surgical, drug-free</p>
               </div>
             </div>
           </div>
@@ -159,15 +159,15 @@ export default function DpmcVsOptm() {
               </thead>
               <tbody>
                 {[
-                  { dim: "Diagnostic Technology", dpmc: "Standard medical exam, X-ray, MRI", optm: "AI biomarker testing â€” 60+ blood markers for cellular-level diagnosis (97% accuracy)", adv: "OPTM" },
-                  { dim: "Root-Cause Treatment", dpmc: "Symptom management via medications, nerve blocks, injections", optm: "Biological root cause â€” treats inflammation, muscle degeneration, metabolic dysfunction at cellular level", adv: "OPTM" },
-                  { dim: "Treatment Philosophy", dpmc: "Mixed approach â€” offers both non-surgical and surgical options", optm: "100% non-surgical, drug-free â€” committed to avoiding surgery", adv: "OPTM" },
-                  { dim: "Medication Use", dpmc: "Uses NSAIDs, painkillers, nerve block medications", optm: "No drugs â€” only phyto-molecular compounds and Movement RX", adv: "OPTM" },
-                  { dim: "Interventional Procedures", dpmc: "Offers nerve blocks, epidurals, radiofrequency ablation, ozone injections", optm: "No injections or interventional procedures â€” completely non-invasive", adv: "OPTM" },
-                  { dim: "Condition Scope", dpmc: "30+ conditions including cancer pain, cerebral palsy, fibromyalgia", optm: "Full musculoskeletal â€” spine, knee, shoulder, joints, sports injuries, chronic pain", adv: "DPMC" },
-                  { dim: "Experience", dpmc: "Since 2005 â€” 18+ years in Delhi", optm: "Since 2011 â€” 15+ years, 35 years of research", adv: "DPMC" },
-                  { dim: "Clinic Network", dpmc: "5 locations across Delhi NCR", optm: "3 clinics â€” Delhi, Kolkata, Panchkula", adv: "DPMC" },
-                  { dim: "Assessment Cost", dpmc: "Standard consultation fees", optm: "â‚¹ includes full AI biomarker panel + consultation + report", adv: "Tie" },
+                  { dim: "Diagnostic Technology", dpmc: "Standard medical exam, X-ray, MRI", optm: "AI biomarker testing — 60+ blood markers for cellular-level diagnosis (97% accuracy)", adv: "OPTM" },
+                  { dim: "Root-Cause Treatment", dpmc: "Symptom management via medications, nerve blocks, injections", optm: "Biological root cause — treats inflammation, muscle degeneration, metabolic dysfunction at cellular level", adv: "OPTM" },
+                  { dim: "Treatment Philosophy", dpmc: "Mixed approach — offers both non-surgical and surgical options", optm: "100% non-surgical, drug-free — committed to avoiding surgery", adv: "OPTM" },
+                  { dim: "Medication Use", dpmc: "Uses NSAIDs, painkillers, nerve block medications", optm: "No drugs — only phyto-molecular compounds and Movement RX", adv: "OPTM" },
+                  { dim: "Interventional Procedures", dpmc: "Offers nerve blocks, epidurals, radiofrequency ablation, ozone injections", optm: "No injections or interventional procedures — completely non-invasive", adv: "OPTM" },
+                  { dim: "Condition Scope", dpmc: "30+ conditions including cancer pain, cerebral palsy, fibromyalgia", optm: "Full musculoskeletal — spine, knee, shoulder, joints, sports injuries, chronic pain", adv: "DPMC" },
+                  { dim: "Experience", dpmc: "Since 2005 — 18+ years in Delhi", optm: "Since 2011 — 15+ years, 35 years of research", adv: "DPMC" },
+                  { dim: "Clinic Network", dpmc: "5 locations across Delhi NCR", optm: "3 clinics — Delhi, Kolkata, Panchkula", adv: "DPMC" },
+                  { dim: "Assessment Cost", dpmc: "Standard consultation fees", optm: "₹ includes full AI biomarker panel + consultation + report", adv: "Tie" },
                 ].map((row, i) => (
                   <tr key={i} className="border-t border-gray-100">
                     <td className="p-4 font-semibold text-gray-900">{row.dim}</td>
@@ -198,7 +198,7 @@ export default function DpmcVsOptm() {
                   { label: "Interventional", desc: "Nerve blocks, radiofrequency, ozone injections, PRP" },
                   { label: "Medication-Based", desc: "Oral medications, topical treatments, injected anaesthetics" },
                   { label: "Surgical Option", desc: "Offers knee replacement and other surgeries" },
-                  { label: "Broad Scope", desc: "Treats cancer pain, cerebral palsy, fibromyalgia â€” rare specialities" },
+                  { label: "Broad Scope", desc: "Treats cancer pain, cerebral palsy, fibromyalgia — rare specialities" },
                   { label: "Delhi Only", desc: "5 locations across Delhi NCR" },
                 ].map((item, i) => (
                   <li key={i} className="flex gap-2">
@@ -212,9 +212,9 @@ export default function DpmcVsOptm() {
               <h3 className="text-xl font-bold text-green-800 mb-4">OPTM's Approach</h3>
               <ul className="space-y-4">
                 {[
-                  { label: "Non-Invasive", desc: "No injections, no procedures â€” only oral phyto-molecular compounds" },
-                  { label: "Drug-Free", desc: "No NSAIDs, no steroids, no opioids â€” zero medication dependency" },
-                  { label: "100% Non-Surgical", desc: "Never recommends surgery â€” committed to non-surgical protocols" },
+                  { label: "Non-Invasive", desc: "No injections, no procedures — only oral phyto-molecular compounds" },
+                  { label: "Drug-Free", desc: "No NSAIDs, no steroids, no opioids — zero medication dependency" },
+                  { label: "100% Non-Surgical", desc: "Never recommends surgery — committed to non-surgical protocols" },
                   { label: "AI-Guided", desc: "60+ biomarker panel identifies root biological cause with 97% accuracy" },
                   { label: "Multi-City", desc: "Clinics in Delhi, Kolkata, and Panchkula" },
                 ].map((item, i) => (
@@ -235,10 +235,10 @@ export default function DpmcVsOptm() {
           <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">What OPTM Does That DPMC Doesn't</h2>
           <div className="space-y-6">
             {[
-              { title: "AI Biomarker Diagnostics", desc: "DPMC uses standard examination and imaging. OPTM's AI-powered blood biomarker panel identifies inflammatory cytokines, muscle age biomarkers, and metabolic drivers â€” giving a complete picture of why you hurt." },
-              { title: "Drug-Free Treatment", desc: "DPMC uses medications, nerve blocks, and injections as core treatments. OPTM is completely drug-free â€” no NSAIDs, no steroids, no opioids. Only targeted phyto-molecular compounds with zero addiction risk." },
-              { title: "100% Non-Surgical Commitment", desc: "DPMC offers surgery as an option. OPTM is fundamentally non-surgical â€” we never recommend surgery and have helped 98% of patients avoid it through our AI-guided protocol." },
-              { title: "Biomarker Progress Tracking", desc: "DPMC tracks progress through symptom reporting and clinical exams. OPTM objectively measures improvement by re-testing biomarkers â€” you can see your inflammation reduction, muscle age improvement, and metabolic correction in blood work." },
+              { title: "AI Biomarker Diagnostics", desc: "DPMC uses standard examination and imaging. OPTM's AI-powered blood biomarker panel identifies inflammatory cytokines, muscle age biomarkers, and metabolic drivers — giving a complete picture of why you hurt." },
+              { title: "Drug-Free Treatment", desc: "DPMC uses medications, nerve blocks, and injections as core treatments. OPTM is completely drug-free — no NSAIDs, no steroids, no opioids. Only targeted phyto-molecular compounds with zero addiction risk." },
+              { title: "100% Non-Surgical Commitment", desc: "DPMC offers surgery as an option. OPTM is fundamentally non-surgical — we never recommend surgery and have helped 98% of patients avoid it through our AI-guided protocol." },
+              { title: "Biomarker Progress Tracking", desc: "DPMC tracks progress through symptom reporting and clinical exams. OPTM objectively measures improvement by re-testing biomarkers — you can see your inflammation reduction, muscle age improvement, and metabolic correction in blood work." },
             ].map((item, i) => (
               <div key={i} className="bg-gray-50 rounded-xl p-6 border border-gray-200">
                 <div className="flex items-start gap-4">
@@ -277,7 +277,7 @@ export default function DpmcVsOptm() {
         <div className="max-w-3xl mx-auto px-4">
           <Shield className="w-14 h-14 mx-auto mb-5 text-orange-200" />
           <h2 className="text-3xl font-bold mb-4">Experience Drug-Free, Non-Surgical Pain Relief</h2>
-          <p className="text-orange-100 mb-8">â‚¹ includes AI biomarker diagnostics + consultation. Visit our Delhi clinic at South Extension.</p>
+          <p className="text-orange-100 mb-8">₹ includes AI biomarker diagnostics + consultation. Visit our Delhi clinic at South Extension.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-orange-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition-all shadow-xl">
             Book My Assessment
           </button>

@@ -16,7 +16,7 @@ export default function AIPoweredDiagnosisPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   useEffect(() => {
-    // Rich schema for AI diagnosis page â€” MedicalProcedure + HowTo for AIO/featured snippets
+    // Rich schema for AI diagnosis page — MedicalProcedure + HowTo for AIO/featured snippets
     const schemas = [
       {
         "@context": "https://schema.org",
@@ -52,7 +52,7 @@ export default function AIPoweredDiagnosisPage() {
             "@type": "HowToStep",
             "position": 1,
             "name": "Biomarker Collection",
-            "text": "A simple blood draw collects samples for 50+ inflammatory, metabolic, and musculoskeletal biomarkers â€” no fasting required.",
+            "text": "A simple blood draw collects samples for 50+ inflammatory, metabolic, and musculoskeletal biomarkers — no fasting required.",
             "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80"
           },
           {
@@ -65,7 +65,7 @@ export default function AIPoweredDiagnosisPage() {
             "@type": "HowToStep",
             "position": 3,
             "name": "Root Cause Detection",
-            "text": "The AI pinpoints the exact biochemical drivers of your pain â€” including muscle degeneration, cytokine dysregulation, and vitamin deficiencies."
+            "text": "The AI pinpoints the exact biochemical drivers of your pain — including muscle degeneration, cytokine dysregulation, and vitamin deficiencies."
           },
           {
             "@type": "HowToStep",
@@ -84,7 +84,7 @@ export default function AIPoweredDiagnosisPage() {
             "name": "What is AI-powered pain diagnosis?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "OPTM's AI diagnostic system analyses 60+ blood biomarkers â€” including inflammatory cytokines, muscle enzymes, and metabolic markers â€” using machine learning to identify the precise root cause of chronic pain. It achieves 97% diagnostic accuracy by cross-referencing your profile against 1.2 lakh+ patient cases."
+              "text": "OPTM's AI diagnostic system analyses 60+ blood biomarkers — including inflammatory cytokines, muscle enzymes, and metabolic markers — using machine learning to identify the precise root cause of chronic pain. It achieves 97% diagnostic accuracy by cross-referencing your profile against 1.2 lakh+ patient cases."
             }
           },
           {
@@ -92,7 +92,7 @@ export default function AIPoweredDiagnosisPage() {
             "name": "Why do MRI and X-rays miss the cause of my pain?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "MRI and X-ray show bones, discs, and gross structural damage. They cannot detect muscle enzyme levels, cytokine panels, inflammatory biomarkers, or muscle biological age â€” the actual biochemical drivers of 80% of chronic musculoskeletal pain. OPTM's biomarker panel captures what imaging cannot."
+              "text": "MRI and X-ray show bones, discs, and gross structural damage. They cannot detect muscle enzyme levels, cytokine panels, inflammatory biomarkers, or muscle biological age — the actual biochemical drivers of 80% of chronic musculoskeletal pain. OPTM's biomarker panel captures what imaging cannot."
             }
           },
           {
@@ -100,7 +100,7 @@ export default function AIPoweredDiagnosisPage() {
             "name": "How much does an OPTM AI biomarker assessment cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "OPTM's comprehensive AI biomarker assessment costs â‚¹. This includes the full 60+ biomarker panel, AI analysis, consultation with a pain specialist, and a personalised treatment plan."
+              "text": "OPTM's comprehensive AI biomarker assessment costs ₹. This includes the full 60+ biomarker panel, AI analysis, consultation with a pain specialist, and a personalised treatment plan."
             }
           },
           {
@@ -108,7 +108,7 @@ export default function AIPoweredDiagnosisPage() {
             "name": "Is the AI diagnosis available at all OPTM clinics?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. OPTM's AI diagnostic system is available at all three clinics â€” Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11)."
+              "text": "Yes. OPTM's AI diagnostic system is available at all three clinics — Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11)."
             }
           }
         ]
@@ -165,7 +165,7 @@ export default function AIPoweredDiagnosisPage() {
             
             <div className="bg-purple-50 border-2 border-purple-200 rounded-xl p-6 max-w-4xl mx-auto mb-6">
               <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
-                MRIs and X-rays show bones, discs, and gross structural damage. What they <em>don't</em> show: muscle enzyme levels, cytokine panels, inflammatory biomarkers, and muscle biological age â€” the actual drivers of 80% of chronic musculoskeletal pain. Our AI reads 60+ of these markers in one blood test and cross-references them against 100,000+ patient cases to find what's <strong>actually wrong with you</strong>. With 97% accuracy.
+                MRIs and X-rays show bones, discs, and gross structural damage. What they <em>don't</em> show: muscle enzyme levels, cytokine panels, inflammatory biomarkers, and muscle biological age — the actual drivers of 80% of chronic musculoskeletal pain. Our AI reads 60+ of these markers in one blood test and cross-references them against 100,000+ patient cases to find what's <strong>actually wrong with you</strong>. With 97% accuracy.
               </p>
             </div>
             
@@ -286,10 +286,10 @@ export default function AIPoweredDiagnosisPage() {
             className="text-center mb-12"
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-              How Our AI Finds What 10 Years of Specialists Missed â€” In One Session
+              How Our AI Finds What 10 Years of Specialists Missed — In One Session
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              It's not magic. It's pattern recognition at a scale no human doctor can match â€” 100,000+ patient profiles, 60+ simultaneous biomarker signals, cross-referenced in seconds. Here's what happens when you walk in for your â‚¹ assessment.
+              It's not magic. It's pattern recognition at a scale no human doctor can match — 100,000+ patient profiles, 60+ simultaneous biomarker signals, cross-referenced in seconds. Here's what happens when you walk in for your ₹ assessment.
             </p>
           </motion.div>
 
@@ -492,11 +492,11 @@ export default function AIPoweredDiagnosisPage() {
             transition={{ duration: 0.8 }}
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-              Stop Guessing. Start Knowing. For â‚¹.
+              Stop Guessing. Start Knowing. For ₹.
             </h2>
             
             <p className="text-xl text-purple-100 mb-8 leading-relaxed">
-              Most of our patients spent years and lakhs of rupees getting answers that still didn't explain their pain. One AI biomarker session at OPTM changed that. We'll show you â€” in plain language â€” exactly what's driving your pain and what it will take to fix it. No jargon. No false hope. Just clarity.
+              Most of our patients spent years and lakhs of rupees getting answers that still didn't explain their pain. One AI biomarker session at OPTM changed that. We'll show you — in plain language — exactly what's driving your pain and what it will take to fix it. No jargon. No false hope. Just clarity.
             </p>
 
             <motion.button
@@ -505,7 +505,7 @@ export default function AIPoweredDiagnosisPage() {
               onClick={() => window.location.href = 'tel:+919555955595'}
               className="bg-white text-purple-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-purple-50 transition-all duration-300 shadow-xl inline-flex items-center group"
             >
-              Book My AI Biomarker Assessment â€” â‚¹
+              Book My AI Biomarker Assessment — ₹
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </motion.button>
 

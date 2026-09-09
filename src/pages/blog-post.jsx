@@ -165,7 +165,7 @@ export default function BlogPostPage() {
                 <div className="space-y-3 mb-6 text-left">
                   <div className="flex justify-between items-center text-[10px] border-b border-white/10 pb-3">
                     <span className="text-white/60 font-bold uppercase tracking-widest">Reading Time</span>
-                    <span className="font-black">8â€“10 Mins</span>
+                    <span className="font-black">8–10 Mins</span>
                   </div>
                   <div className="flex justify-between items-center text-[10px] border-b border-white/10 pb-3">
                     <span className="text-white/60 font-bold uppercase tracking-widest">Last Verified</span>
@@ -311,7 +311,7 @@ export default function BlogPostPage() {
 
       <StickyCTA />
 
-      {/* Hidden SEO content â€” h1 lives in BlogHero above, using p to avoid duplicate h1 */}
+      {/* Hidden SEO content — h1 lives in BlogHero above, using p to avoid duplicate h1 */}
       <div className="sr-only" aria-hidden="true">
         <p>{post.title}</p>
         <p>{post.excerpt}</p>

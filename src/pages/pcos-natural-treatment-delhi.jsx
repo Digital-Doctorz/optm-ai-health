@@ -254,7 +254,7 @@ export default function PCOSNaturalTreatmentDelhi() {
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Regain Your Hormonal Health</h3>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-pink-600 mb-2">â‚¹/-</div>
+                  <div className="text-3xl font-bold text-pink-600 mb-2">₹/-</div>
                   <div className="text-gray-600">Complete Hormonal Assessment</div>
                 </div>
                 

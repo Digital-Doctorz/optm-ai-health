@@ -65,7 +65,7 @@ export default function AIPainDiagnosisTest() {
     },
     {
       question: "How does artificial intelligence diagnose chronic pain?",
-      answer: "AI processes thousands of biomarker data points simultaneously, recognizing patterns that are invisible to the human eye. It connects these patterns to specific pain pathwaysâ€”like inflammation, nerve damage, or autoimmune responsesâ€”to deliver a highly accurate diagnosis."
+      answer: "AI processes thousands of biomarker data points simultaneously, recognizing patterns that are invisible to the human eye. It connects these patterns to specific pain pathways—like inflammation, nerve damage, or autoimmune responses—to deliver a highly accurate diagnosis."
     },
     {
       question: "What are the benefits of biomarker testing over an MRI?",
@@ -152,7 +152,7 @@ export default function AIPainDiagnosisTest() {
             className="prose prose-lg max-w-none"
           >
             <p className="text-xl text-slate-700 leading-relaxed mb-6">
-              Look, let's be honest. You're tired. Tired of the pain, tired of the appointments, and tired of hearing <em>"let's just try this..."</em> from another doctor who doesn't have a real answer. You've been poked, prodded, scanned, and medicated, but the pain is still thereâ€”a constant, unwelcome guest in your life.
+              Look, let's be honest. You're tired. Tired of the pain, tired of the appointments, and tired of hearing <em>"let's just try this..."</em> from another doctor who doesn't have a real answer. You've been poked, prodded, scanned, and medicated, but the pain is still there—a constant, unwelcome guest in your life.
             </p>
             
             <p className="text-xl text-slate-700 leading-relaxed mb-6">
@@ -200,7 +200,7 @@ export default function AIPainDiagnosisTest() {
                 </p>
                 
                 <p className="text-xl text-slate-700 leading-relaxed">
-                  Here's the thing: For years, you've been the test subject in a painful experiment. <em>Try this pill. Get this injection. See this specialist.</em> Each one is a shot in the dark, and you're the one paying the priceâ€”in time, money, and continued suffering.
+                  Here's the thing: For years, you've been the test subject in a painful experiment. <em>Try this pill. Get this injection. See this specialist.</em> Each one is a shot in the dark, and you're the one paying the price—in time, money, and continued suffering.
                 </p>
 
                 <div className="bg-white rounded-xl p-6 shadow-lg border-2 border-blue-200">
@@ -236,7 +236,7 @@ export default function AIPainDiagnosisTest() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-gradient-to-r from-green-600 to-green-700 text-white px-10 py-5 rounded-full font-bold text-xl hover:from-green-700 hover:to-green-800 transition-all duration-300 transform hover:scale-105 shadow-2xl inline-flex items-center"
               >
-                Book Your Biomarker Test Now - â‚¹
+                Book Your Biomarker Test Now - ₹
                 <ArrowRight className="ml-3 w-6 h-6" />
               </button>
             </div>
@@ -352,11 +352,11 @@ export default function AIPainDiagnosisTest() {
                   </div>
                   <ul className="space-y-3">
                     {[
-                      { item: "Endless doctor visits", cost: "â‚¹5,000 - â‚¹10,000/month" },
-                      { item: "Ineffective medications", cost: "â‚¹3,000 - â‚¹8,000/month" },
-                      { item: "Failed physio sessions", cost: "â‚¹2,000 - â‚¹5,000/session" },
-                      { item: "Lost income (sick days)", cost: "â‚¹20,000 - â‚¹50,000/month" },
-                      { item: "Unnecessary procedures", cost: "â‚¹50,000 - â‚¹2,00,000+" }
+                      { item: "Endless doctor visits", cost: "₹5,000 - ₹10,000/month" },
+                      { item: "Ineffective medications", cost: "₹3,000 - ₹8,000/month" },
+                      { item: "Failed physio sessions", cost: "₹2,000 - ₹5,000/session" },
+                      { item: "Lost income (sick days)", cost: "₹20,000 - ₹50,000/month" },
+                      { item: "Unnecessary procedures", cost: "₹50,000 - ₹2,00,000+" }
                     ].map((cost, index) => (
                       <li key={index} className="text-slate-700">
                         <div className="font-semibold">{cost.item}</div>
@@ -366,7 +366,7 @@ export default function AIPainDiagnosisTest() {
                   </ul>
                   <div className="mt-6 pt-6 border-t-2 border-red-200">
                     <div className="text-3xl font-black text-red-600">
-                      â‚¹3-5 Lakhs+
+                      ₹3-5 Lakhs+
                     </div>
                     <div className="text-sm text-slate-600">Over 2-3 years of failed treatments</div>
                   </div>
@@ -380,11 +380,11 @@ export default function AIPainDiagnosisTest() {
                   </div>
                   <ul className="space-y-3">
                     {[
-                      { item: "ONE comprehensive test", cost: "â‚¹ assessment" },
+                      { item: "ONE comprehensive test", cost: "₹ assessment" },
                       { item: "Precise diagnosis", cost: "Included" },
                       { item: "Targeted treatment plan", cost: "Personalized" },
                       { item: "Faster recovery time", cost: "Weeks, not years" },
-                      { item: "No unnecessary procedures", cost: "â‚¹0" }
+                      { item: "No unnecessary procedures", cost: "₹0" }
                     ].map((cost, index) => (
                       <li key={index} className="text-slate-700">
                         <div className="font-semibold">{cost.item}</div>
@@ -394,7 +394,7 @@ export default function AIPainDiagnosisTest() {
                   </ul>
                   <div className="mt-6 pt-6 border-t-2 border-green-300">
                     <div className="text-3xl font-black text-green-600">
-                      Save â‚¹2-4 Lakhs+
+                      Save ₹2-4 Lakhs+
                     </div>
                     <div className="text-sm text-slate-600">By getting it right the first time</div>
                   </div>
@@ -417,7 +417,7 @@ export default function AIPainDiagnosisTest() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-gradient-to-r from-green-600 to-green-700 text-white px-10 py-5 rounded-full font-bold text-xl hover:from-green-700 hover:to-green-800 transition-all duration-300 transform hover:scale-105 shadow-2xl inline-flex items-center"
               >
-                Invest in Your Diagnosis Today - â‚¹
+                Invest in Your Diagnosis Today - ₹
                 <ArrowRight className="ml-3 w-6 h-6" />
               </button>
             </div>
@@ -817,7 +817,7 @@ export default function AIPainDiagnosisTest() {
                 className="bg-white text-green-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-2xl inline-flex items-center justify-center"
               >
                 <Calendar className="mr-3 w-6 h-6" />
-                Book Complete Assessment - â‚¹
+                Book Complete Assessment - ₹
               </button>
               <a
                 href="tel:+919555955595"

@@ -221,7 +221,7 @@ export default function FibrosisTherapy() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-center mb-8">Why Early Fibrosis Treatment Matters</h2>
             <p className="text-lg text-gray-600 leading-relaxed mb-6">
-              Fibrosis is a progressive condition. When left untreated, scar tissue continues to accumulate and contract, pulling surrounding tissues out of alignment and creating a cascade of compensatory problems. A frozen shoulder can lead to neck pain, which causes headaches, which affects sleep â€” all because the original fibrotic process was never addressed.
+              Fibrosis is a progressive condition. When left untreated, scar tissue continues to accumulate and contract, pulling surrounding tissues out of alignment and creating a cascade of compensatory problems. A frozen shoulder can lead to neck pain, which causes headaches, which affects sleep — all because the original fibrotic process was never addressed.
             </p>
             <p className="text-lg text-gray-600 leading-relaxed mb-6">
               The OPTM approach intervenes early by identifying fibrosis through AI biomarker analysis before it becomes clinically apparent. Our inflammatory markers and connective tissue turnover indicators can detect fibrotic activity months or years before stiffness and pain become severe, enabling preventive treatment that preserves mobility.

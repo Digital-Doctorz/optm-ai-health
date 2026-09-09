@@ -50,7 +50,7 @@ export default function KneeOsteoarthritis() {
   const faqData = [
     {
       question: "Can knee osteoarthritis be reversed without surgery?",
-      answer: "Yes. OPTM Healthcare has reversed Grade 1â€“3 knee osteoarthritis in 89% of 10,000+ patients using AI biomarker diagnostics and phyto-molecular therapy. Only Grade 4 bone-on-bone OA may require surgery."
+      answer: "Yes. OPTM Healthcare has reversed Grade 1–3 knee osteoarthritis in 89% of 10,000+ patients using AI biomarker diagnostics and phyto-molecular therapy. Only Grade 4 bone-on-bone OA may require surgery."
     },
     {
       question: "How long does it take to see results with OPTM's knee OA treatment?",
@@ -58,19 +58,19 @@ export default function KneeOsteoarthritis() {
     },
     {
       question: "Where can I get knee osteoarthritis treatment near me?",
-      answer: "OPTM Healthcare has specialist knee OA clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Book a â‚¹ assessment with AI biomarker testing."
+      answer: "OPTM Healthcare has specialist knee OA clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Book a ₹ assessment with AI biomarker testing."
     },
     {
       question: "What is the best non-surgical treatment for knee osteoarthritis?",
-      answer: "OPTM's phyto-molecular protocol â€” combining pharmaceutical-grade boswellic acids, curcumin-phospholipid complexes, and AI-guided biomarker targeting â€” is the most clinically proven non-surgical approach for knee OA, achieving 89% surgery avoidance."
+      answer: "OPTM's phyto-molecular protocol — combining pharmaceutical-grade boswellic acids, curcumin-phospholipid complexes, and AI-guided biomarker targeting — is the most clinically proven non-surgical approach for knee OA, achieving 89% surgery avoidance."
     },
     {
       question: "Can OPTM's treatment work for Grade 3-4 osteoarthritis?",
-      answer: "Grade 3 OA reverses in 89% of our patients. Grade 4 (complete bone-on-bone) may require surgery â€” we always give an honest prognosis at the first visit."
+      answer: "Grade 3 OA reverses in 89% of our patients. Grade 4 (complete bone-on-bone) may require surgery — we always give an honest prognosis at the first visit."
     },
     {
       question: "What makes OPTM's approach different?",
-      answer: "We focus on the root causeâ€”muscle degeneration and metabolic dysfunctionâ€”using AI biomarker testing to reverse the condition naturally, rather than just masking symptoms."
+      answer: "We focus on the root cause—muscle degeneration and metabolic dysfunction—using AI biomarker testing to reverse the condition naturally, rather than just masking symptoms."
     },
     {
       question: "Does OPTM treat knee osteoarthritis at all its clinics?",
@@ -128,7 +128,7 @@ export default function KneeOsteoarthritis() {
       />
       <ServiceSchema
         name="Knee Osteoarthritis Treatment"
-        description="Non-surgical reversal of Grade 1â€“3 knee osteoarthritis using AI biomarker diagnostics and phyto-molecular therapy. 89% of patients avoid surgery."
+        description="Non-surgical reversal of Grade 1–3 knee osteoarthritis using AI biomarker diagnostics and phyto-molecular therapy. 89% of patients avoid surgery."
         url="/knee-osteoarthritis"
         serviceType="MedicalTherapy"
         conditions={["Knee Osteoarthritis","Knee Pain","Cartilage Damage","Joint Degeneration"]}
@@ -162,12 +162,12 @@ export default function KneeOsteoarthritis() {
                 
                 {/* Answer-First H1 (Patient Anxiety Relief Protocol) */}
                 <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6">
-                  Knee Osteoarthritis â€” Natural Arthritis Relief & Joint Reversal
+                  Knee Osteoarthritis — Natural Arthritis Relief & Joint Reversal
                 </h1>
                 
                 <div className="bg-green-50 border-2 border-green-200 rounded-xl p-6 max-w-4xl mx-auto mb-6">
                   <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
-                    <strong className="text-green-700">89% of patients told surgery was their only option avoided it completely</strong> with OPTM's protocol. Grade 1â€“3 knee osteoarthritis can be reversed â€” not managed â€” through AI-guided phytomolecular therapy that rebuilds the muscles your knee needs to heal. Standard MRIs miss this. We don't.
+                    <strong className="text-green-700">89% of patients told surgery was their only option avoided it completely</strong> with OPTM's protocol. Grade 1–3 knee osteoarthritis can be reversed — not managed — through AI-guided phytomolecular therapy that rebuilds the muscles your knee needs to heal. Standard MRIs miss this. We don't.
                   </p>
                 </div>
                 
@@ -215,7 +215,7 @@ export default function KneeOsteoarthritis() {
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
               <h2 className="text-3xl lg:text-4xl font-bold text-center mb-12 text-gray-900">
-                Sound Familiar? You're Not Imagining It â€” And You're Not Stuck With It.
+                Sound Familiar? You're Not Imagining It — And You're Not Stuck With It.
               </h2>
               
               <div className="grid md:grid-cols-2 gap-6">
@@ -386,7 +386,7 @@ export default function KneeOsteoarthritis() {
                         </p>
                         <p className="text-lg text-gray-700 mb-6 leading-relaxed">
                           {step === 1 ? 
-                            (language === 'en' ? "Our AI analyzes 60+ biomarkers from a simple blood test to assess muscle age, metabolic health, and inflammation â€“ revealing factors that MRI scans miss." :
+                            (language === 'en' ? "Our AI analyzes 60+ biomarkers from a simple blood test to assess muscle age, metabolic health, and inflammation – revealing factors that MRI scans miss." :
                              language === 'hi' ? "à¤¹à¤®à¤¾à¤°à¤¾ AI à¤à¤• à¤¸à¤¾à¤§à¤¾à¤°à¤£ à¤°à¤•à¥à¤¤ à¤ªà¤°à¥€à¤•à¥à¤·à¤£ à¤¸à¥‡ 60+ à¤¬à¤¾à¤¯à¥‹à¤®à¤¾à¤°à¥à¤•à¤°à¥‹à¤‚ à¤•à¤¾ à¤µà¤¿à¤¶à¥à¤²à¥‡à¤·à¤£ à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆ à¤¤à¤¾à¤•à¤¿ à¤®à¤¾à¤‚à¤¸à¤ªà¥‡à¤¶à¥€ à¤•à¥€ à¤‰à¤®à¥à¤°, à¤šà¤¯à¤¾à¤ªà¤šà¤¯ à¤¸à¥à¤µà¤¾à¤¸à¥à¤¥à¥à¤¯ à¤”à¤° à¤¸à¥‚à¤œà¤¨ à¤•à¤¾ à¤†à¤•à¤²à¤¨ à¤•à¤¿à¤¯à¤¾ à¤œà¤¾ à¤¸à¤•à¥‡ - MRI à¤¸à¥à¤•à¥ˆà¤¨ à¤¦à¥à¤µà¤¾à¤°à¤¾ à¤šà¥‚à¤•à¥‡ à¤•à¤¾à¤°à¤•à¥‹à¤‚ à¤•à¥‹ à¤ªà¥à¤°à¤•à¤Ÿ à¤•à¤°à¤¤à¤¾ à¤¹à¥ˆà¥¤" :
                              language === 'bn' ? "à¦†à¦®à¦¾à¦¦à§‡à¦° à¦à¦†à¦‡ à¦à¦•à¦Ÿà¦¿ à¦¸à¦¾à¦§à¦¾à¦°à¦£ à¦°à¦•à§à¦¤ à¦ªà¦°à§€à¦•à§à¦·à¦¾ à¦¥à§‡à¦•à§‡ à§¬à§¦+ à¦¬à¦¾à¦¯à¦¼à§‹à¦®à¦¾à¦°à§à¦•à¦¾à¦° à¦¬à¦¿à¦¶à§à¦²à§‡à¦·à¦£ à¦•à¦°à§‡ à¦ªà§‡à¦¶à§€à¦° à¦¬à¦¯à¦¼à¦¸, à¦¬à¦¿à¦ªà¦¾à¦•à§€à¦¯à¦¼ à¦¸à§à¦¬à¦¾à¦¸à§à¦¥à§à¦¯ à¦à¦¬à¦‚ à¦ªà§à¦°à¦¦à¦¾à¦¹ à¦®à§‚à¦²à§à¦¯à¦¾à¦¯à¦¼à¦¨ à¦•à¦°à¦¤à§‡ - à¦à¦®à¦†à¦°à¦†à¦‡ à¦¸à§à¦•à§à¦¯à¦¾à¦¨ à¦®à¦¿à¦¸ à¦•à¦°à¦¾ à¦«à§à¦¯à¦¾à¦•à§à¦Ÿà¦°à¦—à§à¦²à¦¿ à¦ªà§à¦°à¦•à¦¾à¦¶ à¦•à¦°à§‡à¥¤" :
                              "à¨¸à¨¾à¨¡à©€ AI à¨‡à©±à¨• à¨¸à¨§à¨¾à¨°à¨¨ à¨–à©‚à¨¨ à¨¦à©€ à¨œà¨¾à¨‚à¨š à¨¤à©‹à¨‚ 60+ à¨¬à¨¾à¨‡à¨“à¨®à¨¾à¨°à¨•à¨°à¨¾à¨‚ à¨¦à¨¾ à¨µà¨¿à¨¸à¨¼à¨²à©‡à¨¸à¨¼à¨£ à¨•à¨°à¨¦à©€ à¨¹à©ˆ à¨¤à¨¾à¨‚ à¨œà©‹ à¨®à¨¾à¨¸à¨ªà©‡à¨¸à¨¼à©€ à¨¦à©€ à¨‰à¨®à¨°, à¨®à©ˆà¨Ÿà¨¾à¨¬à©‹à¨²à¨¿à¨• à¨¸à¨¿à¨¹à¨¤ à¨…à¨¤à©‡ à¨¸à©‹à¨œà¨¸à¨¼ à¨¦à¨¾ à¨®à©à¨²à¨¾à¨‚à¨•à¨£ à¨•à©€à¨¤à¨¾ à¨œà¨¾ à¨¸à¨•à©‡ - MRI à¨¸à¨•à©ˆà¨¨à¨¾à¨‚ à¨¦à©à¨†à¨°à¨¾ à¨›à©à¨Ÿà©‡ à¨•à¨¾à¨°à¨•à¨¾à¨‚ à¨¨à©‚à©° à¨ªà©à¨°à¨—à¨Ÿ à¨•à¨°à¨¦à©€ à¨¹à©ˆà¥¤") :
@@ -395,7 +395,7 @@ export default function KneeOsteoarthritis() {
                              language === 'hi' ? "à¤ªà¥Œà¤§à¥‡ à¤•à¥‡ à¤¯à¥Œà¤—à¤¿à¤• à¤‰à¤ªà¤¾à¤¸à¥à¤¥à¤¿ à¤ªà¥à¤¨à¤°à¥à¤œà¤¨à¤¨ à¤•à¥‹ à¤ªà¥à¤°à¥‹à¤¤à¥à¤¸à¤¾à¤¹à¤¿à¤¤ à¤•à¤°à¤¨à¥‡, à¤¸à¥‚à¤œà¤¨ à¤•à¥‹ à¤•à¤® à¤•à¤°à¤¨à¥‡ à¤”à¤° à¤¸à¤°à¥à¤œà¤°à¥€ à¤¯à¤¾ à¤¸à¥à¤Ÿà¥‡à¤°à¥‰à¤¯à¤¡ à¤•à¥‡ à¤¬à¤¿à¤¨à¤¾ à¤¸à¤‚à¤¯à¥à¤•à¥à¤¤ à¤•à¤¾à¤°à¥à¤¯ à¤•à¥‹ à¤¬à¤¹à¤¾à¤² à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤¸à¤¿à¤¦à¥à¤§ à¤¹à¥à¤ à¤¹à¥ˆà¤‚à¥¤" :
                              language === 'bn' ? "à¦‰à¦¦à§à¦­à¦¿à¦¦ à¦¯à§Œà¦—à¦—à§à¦²à¦¿ à¦•à¦¾à¦°à§à¦Ÿà¦¿à¦²à§‡à¦œ à¦ªà§à¦¨à¦°à§à¦œà¦¨à§à¦® à¦‰à¦¦à§à¦¦à§€à¦ªà¦¿à¦¤ à¦•à¦°à¦¤à§‡, à¦ªà§à¦°à¦¦à¦¾à¦¹ à¦•à¦®à¦¾à¦¤à§‡ à¦à¦¬à¦‚ à¦¸à¦¾à¦°à§à¦œà¦¾à¦°à¦¿ à¦¬à¦¾ à¦¸à§à¦Ÿà§‡à¦°à¦¯à¦¼à§‡à¦¡ à¦›à¦¾à¦¡à¦¼à¦¾à¦‡ à¦œà¦¯à¦¼à§‡à¦¨à§à¦Ÿ à¦«à¦¾à¦‚à¦¶à¦¨ à¦ªà§à¦¨à¦°à§à¦¦à§à¦§à¦¾à¦° à¦•à¦°à¦¤à§‡ à¦ªà§à¦°à¦®à¦¾à¦£à¦¿à¦¤à¥¤" :
                              "à¨ªà©Œà¨¦à¨¿à¨†à¨‚ à¨¦à©‡ à¨¯à©‹à¨—à¨¿à¨• à¨•à¨¾à¨°à¨Ÿà©€à¨²à©‡à¨œ à¨ªà©à¨¨à¨°à¨œà©€à¨µà¨¨ à¨¨à©‚à©° à¨‰à¨¤à©‡à¨œà¨¿à¨¤ à¨•à¨°à¨¨, à¨¸à©‹à¨œ à¨˜à¨Ÿà¨¾à¨‰à¨£ à¨…à¨¤à©‡ à¨¸à¨°à¨œà¨°à©€ à¨œà¨¾à¨‚ à¨¸à¨Ÿà©€à¨°à©Œà¨‡à¨¡ à¨¤à©‹à¨‚ à¨¬à¨¿à¨¨à¨¾à¨‚ à¨œà©‹à©œà¨¾à¨‚ à¨¦à©‡ à¨•à©°à¨® à¨¨à©‚à©° à¨¬à¨¹à¨¾à¨² à¨•à¨°à¨¨ à¨²à¨ˆ à¨¸à¨¾à¨¬à¨¤ à¨¹à©‹à¨ à¨¹à¨¨à¥¤") :
-                            (language === 'en' ? "Personalized exercises to rebuild quadriceps strength, improve joint alignment, and restore biomechanics â€“ preventing future problems." :
+                            (language === 'en' ? "Personalized exercises to rebuild quadriceps strength, improve joint alignment, and restore biomechanics – preventing future problems." :
                              language === 'hi' ? "à¤•à¥à¤µà¤¾à¤¡à¥à¤°à¤¿à¤¸à¥‡à¤ªà¥à¤¸ à¤¤à¤¾à¤•à¤¤ à¤•à¤¾ à¤ªà¥à¤¨à¤°à¥à¤¨à¤¿à¤°à¥à¤®à¤¾à¤£ à¤•à¤°à¤¨à¥‡, à¤¸à¤‚à¤¯à¥à¤•à¥à¤¤ à¤¸à¤‚à¤°à¥‡à¤–à¤£ à¤®à¥‡à¤‚ à¤¸à¥à¤§à¤¾à¤° à¤•à¤°à¤¨à¥‡ à¤”à¤° à¤¬à¤¾à¤¯à¥‹à¤®à¥ˆà¤•à¥‡à¤¨à¤¿à¤•à¥à¤¸ à¤•à¥‹ à¤¬à¤¹à¤¾à¤² à¤•à¤°à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ à¤µà¥à¤¯à¤•à¥à¤¤à¤¿à¤—à¤¤ à¤µà¥à¤¯à¤¾à¤¯à¤¾à¤® - à¤­à¤µà¤¿à¤·à¥à¤¯ à¤•à¥€ à¤¸à¤®à¤¸à¥à¤¯à¤¾à¤“à¤‚ à¤•à¥‹ à¤°à¥‹à¤•à¤¨à¤¾à¥¤" :
                              language === 'bn' ? "à¦•à§‹à¦¯à¦¼à¦¾à¦¡à§à¦°à¦¿à¦¸à§‡à¦ªà¦¸ à¦¶à¦•à§à¦¤à¦¿ à¦ªà§à¦¨à¦°à§à¦¨à¦¿à¦°à§à¦®à¦¾à¦£, à¦œà¦¯à¦¼à§‡à¦¨à§à¦Ÿ à¦¸à¦¾à¦°à¦¿à¦¬à¦¦à§à¦§à¦¤à¦¾ à¦‰à¦¨à§à¦¨à¦¤ à¦à¦¬à¦‚ à¦¬à¦¾à¦¯à¦¼à§‹à¦®à§‡à¦•à¦¾à¦¨à¦¿à¦•à§à¦¸ à¦ªà§à¦¨à¦°à§à¦¦à§à¦§à¦¾à¦° à¦•à¦°à¦¤à§‡ à¦¬à§à¦¯à¦•à§à¦¤à¦¿à¦—à¦¤à¦•à§ƒà¦¤ à¦¬à§à¦¯à¦¾à¦¯à¦¼à¦¾à¦® - à¦­à¦¬à¦¿à¦·à§à¦¯à¦¤à§‡à¦° à¦¸à¦®à¦¸à§à¦¯à¦¾ à¦ªà§à¦°à¦¤à¦¿à¦°à§‹à¦§ à¦•à¦°à¦¾à¥¤" :
                              "à¨•à©à¨†à¨¡à©à¨°à¨¿à¨¸à©ˆà¨ªà¨¸ à¨¤à¨¾à¨•à¨¤ à¨¦à¨¾ à¨ªà©à¨¨à¨°à¨¨à¨¿à¨°à¨®à¨¾à¨£ à¨•à¨°à¨¨, à¨œà©‹à©œà¨¾à¨‚ à¨¦à©€ à¨¸à©°à¨°à©‡à¨–à¨£ à¨¨à©‚à©° à¨¬à¨¿à¨¹à¨¤à¨° à¨¬à¨£à¨¾à¨‰à¨£ à¨…à¨¤à©‡ à¨¬à¨¾à¨‡à¨“à¨®à©ˆà¨•à©ˆà¨¨à¨¿à¨•à¨¸ à¨¨à©‚à©° à¨¬à¨¹à¨¾à¨² à¨•à¨°à¨¨ à¨²à¨ˆ à¨µà¨¿à¨…à¨•à¨¤à©€à¨—à¨¤ à¨…à¨­à¨¿à¨†à¨¸ - à¨­à¨µà¨¿à©±à¨– à¨¦à©€à¨†à¨‚ à¨¸à¨®à©±à¨¸à¨¿à¨†à¨µà¨¾à¨‚ à¨¨à©‚à©° à¨°à©‹à¨•à¨£à¨¾à¥¤")}
@@ -523,10 +523,10 @@ export default function KneeOsteoarthritis() {
               <p className="text-center text-gray-500 mb-12 max-w-2xl mx-auto">What happens at each phase of your OA reversal journey.</p>
               <div className="space-y-5">
                 {[
-                  { range: "Week 1â€“2", badge: "Diagnostics", color: "blue", title: "Biomarker Baseline & Pain Mapping", detail: "Blood panel: CTX-II (cartilage degradation marker), IL-6, CRP, TNF-Î±, muscle age index, metabolic panel. X-ray or MRI review. Quad strength and gait analysis. Personalised protocol generated." },
-                  { range: "Week 2â€“6", badge: "Induction", color: "green", title: "Anti-Inflammatory Induction Phase", detail: "Pharmaceutical-grade Boswellic acids (AKBA) + BCM-95 curcumin at therapeutic doses. Pain reduces 40â€“60%. Synovial inflammation markers drop. Sleep and mobility improve." },
-                  { range: "Week 6â€“12", badge: "Regeneration", color: "purple", title: "Cartilage Regeneration Phase", detail: "Chondrocyte-activating compounds added. Movement RX begins quad/VMO rebuilding under biomarker guidance. Weekly progress checks. CTX-II reduction confirms cartilage repair is underway." },
-                  { range: "Week 12â€“16", badge: "Consolidation", color: "orange", title: "Functional Restoration & Maintenance", detail: "Final biomarker panel. Repeat imaging in Grade 3 cases to document cartilage change. Maintenance programme designed. Most patients fully functional â€” stair climbing, walking 5km+ â€” by end of this phase." },
+                  { range: "Week 1–2", badge: "Diagnostics", color: "blue", title: "Biomarker Baseline & Pain Mapping", detail: "Blood panel: CTX-II (cartilage degradation marker), IL-6, CRP, TNF-Î±, muscle age index, metabolic panel. X-ray or MRI review. Quad strength and gait analysis. Personalised protocol generated." },
+                  { range: "Week 2–6", badge: "Induction", color: "green", title: "Anti-Inflammatory Induction Phase", detail: "Pharmaceutical-grade Boswellic acids (AKBA) + BCM-95 curcumin at therapeutic doses. Pain reduces 40–60%. Synovial inflammation markers drop. Sleep and mobility improve." },
+                  { range: "Week 6–12", badge: "Regeneration", color: "purple", title: "Cartilage Regeneration Phase", detail: "Chondrocyte-activating compounds added. Movement RX begins quad/VMO rebuilding under biomarker guidance. Weekly progress checks. CTX-II reduction confirms cartilage repair is underway." },
+                  { range: "Week 12–16", badge: "Consolidation", color: "orange", title: "Functional Restoration & Maintenance", detail: "Final biomarker panel. Repeat imaging in Grade 3 cases to document cartilage change. Maintenance programme designed. Most patients fully functional — stair climbing, walking 5km+ — by end of this phase." },
                 ].map(({ range, badge, color, title, detail }) => (
                   <div key={range} className="flex gap-5 bg-gray-50 rounded-2xl p-6 shadow-sm border border-gray-100">
                     <div className="flex flex-col items-center gap-1 flex-shrink-0 min-w-[90px] text-center">
@@ -590,9 +590,9 @@ export default function KneeOsteoarthritis() {
               </div>
               <div className="space-y-5 mb-8">
                 {[
-                  { q: "Can knee osteoarthritis be cured without surgery?", a: "Yes â€” for Grade 1, 2, and most Grade 3 OA. OPTM Healthcare has helped 89% of 10,000+ patients reverse knee osteoarthritis without surgery using AI biomarker diagnostics and phyto-molecular therapy. Call +91-9555-9555-95 for a â‚¹ assessment." },
+                  { q: "Can knee osteoarthritis be cured without surgery?", a: "Yes — for Grade 1, 2, and most Grade 3 OA. OPTM Healthcare has helped 89% of 10,000+ patients reverse knee osteoarthritis without surgery using AI biomarker diagnostics and phyto-molecular therapy. Call +91-9555-9555-95 for a ₹ assessment." },
                   { q: "What is the best knee osteoarthritis treatment near me?", a: "OPTM Healthcare specialises in non-surgical knee OA treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Same-week appointments available." },
-                  { q: "How quickly does knee osteoarthritis treatment work?", a: "Most patients feel significant pain reduction within 2â€“3 weeks of starting OPTM's protocol. Full reversal of Grade 1â€“2 OA typically takes 10â€“14 weeks; Grade 3 takes 12â€“16 weeks." },
+                  { q: "How quickly does knee osteoarthritis treatment work?", a: "Most patients feel significant pain reduction within 2–3 weeks of starting OPTM's protocol. Full reversal of Grade 1–2 OA typically takes 10–14 weeks; Grade 3 takes 12–16 weeks." },
                 ].map(({ q, a }) => (
                   <div key={q} className="bg-white rounded-xl border border-blue-200 p-5 shadow-sm">
                     <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-blue-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -662,7 +662,7 @@ export default function KneeOsteoarthritis() {
               <p className="text-lg text-gray-600 text-center mb-8 max-w-2xl mx-auto">Transparent, affordable pricing designed to make non-surgical knee OA reversal accessible to all.</p>
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="bg-blue-50 rounded-xl p-6 border border-blue-200">
-                  <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment â€” â‚¹</h3>
+                  <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹</h3>
                   <ul className="space-y-2 text-gray-700">
                   <li className="flex items-start"><span className="text-blue-600 mr-2">âœ“</span> Head to Toe Checkup</li>
                   <li className="flex items-start"><span className="text-blue-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
@@ -696,7 +696,7 @@ export default function KneeOsteoarthritis() {
                 Before You Say Yes to Surgery, Give Us One Visit.
               </h2>
               <p className="text-xl mb-8 opacity-90">
-                For â‚¹ we'll run 60+ biomarker tests and tell you honestly whether your knee can heal without surgery. If it can't, we'll tell you that too. No false hope. No upselling. Just the truth â€” backed by 35 years of research and 10,000+ treated knee patients.
+                For ₹ we'll run 60+ biomarker tests and tell you honestly whether your knee can heal without surgery. If it can't, we'll tell you that too. No false hope. No upselling. Just the truth — backed by 35 years of research and 10,000+ treated knee patients.
               </p>
               <a 
                 href="tel:+919555955595"
