@@ -261,7 +261,6 @@ export default function DelhiOsteoarthritisClinic() {
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Start Your Journey to Pain-Free Joints</h3>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-blue-600 mb-2">₹/-</div>
                   <div className="text-gray-600">Complete AI Joint Assessment</div>
                 </div>
                 
@@ -352,7 +351,7 @@ export default function DelhiOsteoarthritisClinic() {
 
       <SEOPageOptimizer
         title="Osteoarthritis Clinic in Delhi – Non-Surgical Knee & Joint Treatment | OPTM"
-        description="Delhi's trusted osteoarthritis clinic in South Extension. AI biomarker diagnostics + natural phytotherapy for knee, hip & joint OA. 97% success rate. Avoid surgery. Book ₹ assessment."
+        description="Delhi's trusted osteoarthritis clinic in South Extension. AI biomarker diagnostics + natural phytotherapy for knee, hip & joint OA. 97% success rate. Avoid surgery. Book an assessment."
         keywords="osteoarthritis clinic Delhi, knee osteoarthritis treatment Delhi, OA treatment Delhi, joint arthritis clinic South Extension, non-surgical OA treatment Delhi, osteoarthritis specialist Delhi"
         schemaData={{
           "@context": "https://schema.org",

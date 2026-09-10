@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
@@ -156,19 +156,19 @@ export default function FrozenShoulderPage() {
                   <p className="text-gray-700 leading-relaxed mb-4">{t('frozenShoulder.surgicalProceduresDesc')}</p>
                   <ul className="space-y-2 text-gray-700">
                     <li className="flex items-start">
-                      <span className="text-red-500 mr-2">â€¢</span>
+                      <span className="text-red-500 mr-2">•</span>
                       <span>{t('frozenShoulder.steroidInjections')}</span>
                     </li>
                     <li className="flex items-start">
-                      <span className="text-red-500 mr-2">â€¢</span>
+                      <span className="text-red-500 mr-2">•</span>
                       <span>{t('frozenShoulder.hydrodilatation')}</span>
                     </li>
                     <li className="flex items-start">
-                      <span className="text-red-500 mr-2">â€¢</span>
+                      <span className="text-red-500 mr-2">•</span>
                       <span>{t('frozenShoulder.shoulderManipulation')}</span>
                     </li>
                     <li className="flex items-start">
-                      <span className="text-red-500 mr-2">â€¢</span>
+                      <span className="text-red-500 mr-2">•</span>
                       <span>{t('frozenShoulder.arthroscopy')}</span>
                     </li>
                   </ul>
@@ -249,8 +249,6 @@ export default function FrozenShoulderPage() {
                 <Calendar className="w-5 h-5 mr-2" />
                 {t('pageContent.bookAssessment')}
               </button>
-              <p className="text-center text-gray-600 font-bold text-2xl my-4">₹/-</p>
-
               <div className="border-t pt-4 mt-4 space-y-3">
                 <a href="tel:+919555955595" className="flex items-center text-gray-700 hover:text-purple-600">
                   <Phone className="w-5 h-5 mr-3 text-purple-500"/>

@@ -10,7 +10,7 @@ export default function KolkataOsteoarthritisClinic() {
       "@context": "https://schema.org",
       "@type": "MedicalWebPage",
       "name": "Knee Osteoarthritis Treatment in Kolkata | Avoid Surgery | OPTM Healthcare",
-      "description": "Get patented non-surgical knee osteoarthritis treatment in Kolkata. AI diagnostics + phytotherapy at Gariahat clinic. 89% surgery avoidance. Book for ₹."
+      "description": "Get patented non-surgical knee osteoarthritis treatment in Kolkata. AI diagnostics + phytotherapy at Gariahat clinic. 89% surgery avoidance. Book now."
     },
     hero: {
       breadcrumb: "Specialized Non-Surgical Joint Care",
@@ -72,7 +72,7 @@ export default function KolkataOsteoarthritisClinic() {
         },
         { 
           q: "What is the cost of the initial diagnostic assessment?", 
-          a: "The complete initial diagnostic assessment package—which includes physical checkups, medical consultation, and the BioMusculo Index muscle age mapping—is priced at a flat rate of ₹." 
+          a: "The complete initial diagnostic assessment package—which includes physical checkups, medical consultation, and the BioMusculo Index muscle age mapping—is priced at a flat rate." 
         },
         { 
           q: "Is it really possible to avoid knee replacement surgery?", 
@@ -103,7 +103,7 @@ export default function KolkataOsteoarthritisClinic() {
       <ConditionPageLayout pageData={pageData} />
       <SEOPageOptimizer
         title="Knee Osteoarthritis Clinic Kolkata – Non-Surgical | Dr. Apurba Ganguly | OPTM"
-        description="OPTM Kolkata's osteoarthritis clinic in Gariahat. AI biomarker diagnostics + natural phyto-molecular therapy. 89% avoid knee surgery. 100,000+ patients. Book ₹ assessment."
+        description="OPTM Kolkata's osteoarthritis clinic in Gariahat. AI biomarker diagnostics + natural phyto-molecular therapy. 89% avoid knee surgery. 100,000+ patients. Book an assessment."
         keywords="osteoarthritis clinic Kolkata, knee osteoarthritis treatment Kolkata, OA treatment Kolkata, arthritis clinic Gariahat Kolkata, non-surgical arthritis treatment Kolkata, joint pain treatment Ballygunge Kolkata"
         schemaData={{
           "@context": "https://schema.org",

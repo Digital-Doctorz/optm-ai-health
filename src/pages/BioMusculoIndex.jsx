@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Brain, Target, TrendingUp, Award, CheckCircle, ArrowRight, Activity, Shield, Zap } from 'lucide-react';
 import AppointmentModal from '@/components/AppointmentModal';
@@ -349,7 +349,7 @@ export default function BioMusculoIndexPage() {
                 <div className="bg-white rounded-xl p-6 shadow-md">
                   <div className="flex items-start">
                     <div className="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0 mt-1">
-                      <span className="text-red-600 font-bold text-xl">Ã—</span>
+                      <span className="text-red-600 font-bold text-xl">×</span>
                     </div>
                     <div>
                       <h3 className="font-bold text-gray-900 mb-2">{t('bioMusculo.limitation1Title')}</h3>
@@ -361,7 +361,7 @@ export default function BioMusculoIndexPage() {
                 <div className="bg-white rounded-xl p-6 shadow-md">
                   <div className="flex items-start">
                     <div className="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0 mt-1">
-                      <span className="text-red-600 font-bold text-xl">Ã—</span>
+                      <span className="text-red-600 font-bold text-xl">×</span>
                     </div>
                     <div>
                       <h3 className="font-bold text-gray-900 mb-2">{t('bioMusculo.limitation2Title')}</h3>
@@ -373,7 +373,7 @@ export default function BioMusculoIndexPage() {
                 <div className="bg-white rounded-xl p-6 shadow-md">
                   <div className="flex items-start">
                     <div className="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0 mt-1">
-                      <span className="text-red-600 font-bold text-xl">Ã—</span>
+                      <span className="text-red-600 font-bold text-xl">×</span>
                     </div>
                     <div>
                       <h3 className="font-bold text-gray-900 mb-2">{t('bioMusculo.limitation3Title')}</h3>
@@ -443,9 +443,9 @@ export default function BioMusculoIndexPage() {
             </motion.button>
 
             <div className="mt-8 flex flex-wrap justify-center items-center gap-6 text-blue-100 text-sm">
-              <span>âœ… {t('bioMusculo.trust1')}</span>
-              <span>âœ… {t('bioMusculo.trust2')}</span>
-              <span>âœ… {t('bioMusculo.trust3')}</span>
+              <span>✅ {t('bioMusculo.trust1')}</span>
+              <span>✅ {t('bioMusculo.trust2')}</span>
+              <span>✅ {t('bioMusculo.trust3')}</span>
             </div>
           </motion.div>
         </div>

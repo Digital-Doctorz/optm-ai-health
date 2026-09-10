@@ -1,4 +1,4 @@
-﻿import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { FileText, MapPin, Stethoscope, BookOpen, Building2, FlaskConical, Leaf } from 'lucide-react';
 
@@ -193,7 +193,7 @@ export default function SitemapPage() {
       title: "Knee Pain Hub & Cluster",
       links: [
         { url: "/knee-pain", text: "Knee Pain Hub (Overview)" },
-        { url: "/non-surgical-knee-guide", text: "Ultimate Non-Surgical Knee Guide â˜…" },
+        { url: "/non-surgical-knee-guide", text: "Ultimate Non-Surgical Knee Guide ★" },
         { url: "/knee-osteoarthritis", text: "Knee Osteoarthritis" },
         { url: "/knee-oa-natural-treatment", text: "OA Natural Treatment" },
         { url: "/cartilage-regeneration-knee", text: "Cartilage Regeneration" },

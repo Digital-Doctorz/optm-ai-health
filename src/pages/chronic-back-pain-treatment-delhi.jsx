@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
@@ -69,7 +69,7 @@ export default function ChronicBackPainTreatmentDelhi() {
               transition={{ duration: 0.6 }}
             >
               <div className="inline-flex items-center px-4 py-2 bg-white/10 rounded-full text-sm font-semibold mb-4 border border-white/20">
-                ðŸ† Delhi's Most Trusted Non-Surgical Back Pain Clinic
+                🏆 Delhi's Most Trusted Non-Surgical Back Pain Clinic
               </div>
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">
                 Chronic Back Pain Treatment in Delhi: Find and Treat the Root Cause
@@ -78,14 +78,14 @@ export default function ChronicBackPainTreatmentDelhi() {
                 10,000+ Delhi patients came to us after years of painkillers, physio, injections, and specialists who said "live with it." Our AI found the real problem — weak, degenerated spinal muscles — in one blood test. Then we fixed it. Naturally. Permanently.
               </p>
               <p className="text-red-200 mb-6 text-base">
-                96% success rate. Zero surgery. For ₹.
+                96% success rate. Zero surgery.
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-red-800 px-8 py-4 rounded-full font-bold text-lg hover:bg-red-50 transition-all shadow-lg flex items-center"
               >
                 <Calendar className="w-5 h-5 mr-2" />
-                Book My ₹ Assessment Now
+                Book My Assessment Now
               </button>
             </motion.div>
             <motion.div
@@ -97,7 +97,6 @@ export default function ChronicBackPainTreatmentDelhi() {
               {[
                 { value: "10,000+", label: "Delhi Backs Healed" },
                 { value: "96%", label: "Success Rate" },
-                { value: "₹", label: "Full AI Assessment" },
                 { value: "0", label: "Surgeries Needed (89%)" }
               ].map((stat, i) => (
                 <div key={i} className="bg-white/10 rounded-2xl p-5 backdrop-blur-sm text-center border border-white/20">
@@ -272,7 +271,6 @@ export default function ChronicBackPainTreatmentDelhi() {
                 <h3 className="text-2xl font-bold text-gray-900 mb-2 text-center">Your Back Pain Has a Cause. Let's Find It.</h3>
                 <p className="text-gray-600 text-sm text-center mb-4">One session. 60+ biomarkers. A real answer — not more guesswork.</p>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-red-700 mb-1">₹/-</div>
                   <div className="text-gray-600 text-sm">AI Biomarker Assessment + Expert Consultation + Treatment Plan</div>
                 </div>
                 
@@ -357,7 +355,7 @@ export default function ChronicBackPainTreatmentDelhi() {
 
       <SEOPageOptimizer
   title="Chronic Back Pain Treatment in Delhi – Non-Surgical | Dr. Apurba Ganguly | OPTM"
-  description="End chronic back pain in Delhi without surgery. OPTM's AI biomarker diagnostics identify the root cause. 100,000+ patients treated. South Extension clinic. Book ₹ assessment."
+  description="End chronic back pain in Delhi without surgery. OPTM's AI biomarker diagnostics identify the root cause. 100,000+ patients treated. South Extension clinic. Book an assessment."
   keywords="chronic back pain treatment Delhi, back pain specialist Delhi, lower back pain treatment, non-surgical back treatment Delhi, sciatica pain relief Delhi, slipped disc treatment Delhi, back pain clinic South Extension"
   schemaData={{
     "@context": "https://schema.org",

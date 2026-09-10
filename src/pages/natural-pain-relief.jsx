@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Leaf, Shield, Heart, Award, CheckCircle, ArrowRight, Star, Phone, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -83,12 +83,12 @@ export default function NaturalPainReliefPage() {
             {/* Breadcrumb */}
             <div className="flex items-center justify-center text-sm text-gray-600 mb-6">
               <Link to="/" className="hover:text-green-600">Home</Link>
-              <span className="mx-2">â†’</span>
+              <span className="mx-2">→</span>
               <span className="text-green-700 font-medium">Natural Pain Relief</span>
             </div>
 
             <div className="inline-flex items-center px-6 py-3 bg-green-100 rounded-full text-green-800 text-sm font-bold mb-8">
-              ðŸŒ¿ 100% Natural â€¢ Zero Side Effects â€¢ Scientifically Proven
+              🌿 100% Natural • Zero Side Effects • Scientifically Proven
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
@@ -104,7 +104,7 @@ export default function NaturalPainReliefPage() {
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
               <button onClick={() => setIsBookingModalOpen(true)} className="bg-gradient-to-r from-green-700 to-emerald-700 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-800 hover:to-emerald-800 transition-all duration-300 transform hover:scale-105 shadow-xl flex items-center">
-                Start Natural Treatment - ₹
+                Start Natural Treatment
                 <ArrowRight className="ml-2 w-5 h-5" />
               </button>
               <div className="flex items-center text-gray-600">
@@ -243,10 +243,10 @@ export default function NaturalPainReliefPage() {
                   ))}
                 </div>
                 <h3 className="text-lg font-bold text-gray-900 mb-2">{patient.name}</h3>
-                <p className="text-green-700 font-medium mb-2">{patient.age} â€¢ {patient.condition}</p>
+                <p className="text-green-700 font-medium mb-2">{patient.age} • {patient.condition}</p>
                 <p className="text-gray-700 mb-4 italic">"{patient.result}"</p>
                 <div className="bg-green-600 text-white px-3 py-1 rounded-full text-sm font-medium inline-block">
-                  âœ… {patient.duration}
+                  ✅ {patient.duration}
                 </div>
               </motion.div>
             ))}
@@ -272,7 +272,6 @@ export default function NaturalPainReliefPage() {
 
             <div className="bg-white rounded-2xl p-8 mb-8">
               <div className="text-center">
-                <div className="text-4xl font-bold text-green-700 mb-2">₹/-</div>
                 <div className="text-gray-600 mb-4">Complete Natural Pain Assessment</div>
                 <ul className="text-left text-gray-700 mb-6 max-w-md mx-auto">
                   <li className="flex items-center mb-2">
@@ -334,7 +333,7 @@ export default function NaturalPainReliefPage() {
 
       <SEOPageOptimizer
         title="Natural Pain Relief India – Plant-Based, Drug-Free | OPTM Healthcare"
-        description="Discover OPTM's evidence-based natural pain relief. AI-guided plant-based phyto-molecular therapy for back pain, arthritis, migraines & more. No drugs, no side effects. Book ₹ assessment."
+        description="Discover OPTM's evidence-based natural pain relief. AI-guided plant-based phyto-molecular therapy for back pain, arthritis, migraines & more. No drugs, no side effects. Book an assessment."
         keywords="natural pain relief India, plant-based pain treatment, natural pain management, drug-free pain relief, phytotherapy India, alternative pain treatment, herbal pain relief"
         schemaData={{
           "@context": "https://schema.org",
@@ -346,7 +345,7 @@ export default function NaturalPainReliefPage() {
           "mainEntity": [
             { "@type": "Question", "name": "Is natural pain relief as effective as medication?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, when based on clinical evidence. OPTM's pharmaceutical-grade phyto-molecular compounds target specific inflammatory pathways with precision. Our patients report 94%+ success rates across 30+ conditions, without the side effects of NSAIDs or opioids." } },
             { "@type": "Question", "name": "How quickly does natural pain relief work at OPTM?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience 40-60% pain reduction within 2-3 weeks of starting phyto-molecular therapy. Full results typically develop over 12-16 weeks as tissue repair and regeneration occur at the cellular level." } },
-            { "@type": "Question", "name": "What conditions can OPTM treat naturally?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, migraines, fibromyalgia, tendonitis, bursitis, and more. Book a ₹ assessment to find out if your condition is treatable." } }
+            { "@type": "Question", "name": "What conditions can OPTM treat naturally?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, migraines, fibromyalgia, tendonitis, bursitis, and more. Book a assessment to find out if your condition is treatable." } }
           ]
         }}
       />

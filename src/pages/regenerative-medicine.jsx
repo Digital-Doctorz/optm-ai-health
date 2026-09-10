@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, Leaf, Dna, Activity, Brain, ArrowRight, ChevronDown } from 'lucide-react';
@@ -52,7 +52,7 @@ export default function RegenerativeMedicinePage() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Regenerative Medicine India – Phyto-Molecular Therapy | OPTM Healthcare"
-        description="India's advanced regenerative medicine with AI diagnostics + phyto-molecular therapy. Natural tissue repair without injections or stem cells. Treats arthritis, disc issues, cartilage damage. Book ₹ assessment."
+        description="India's advanced regenerative medicine with AI diagnostics + phyto-molecular therapy. Natural tissue repair without injections or stem cells. Treats arthritis, disc issues, cartilage damage. Book an assessment."
         keywords="regenerative medicine India, phyto-molecular therapy, natural tissue regeneration, joint regeneration treatment, cartilage repair naturally, non-surgical regenerative medicine"
         schemaData={schema}
       />
@@ -73,7 +73,7 @@ export default function RegenerativeMedicinePage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg">
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -167,22 +167,22 @@ export default function RegenerativeMedicinePage() {
             <p className="text-center text-gray-600 mb-8">Invest in regeneration — not temporary relief</p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-teal-50 rounded-xl p-6 border border-teal-200">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-teal-600 mr-2">âœ“</span> Head to Toe Checkup</li>
-                  <li className="flex items-start"><span className="text-teal-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
-                  <li className="flex items-start"><span className="text-teal-600 mr-2">âœ“</span> Consultation</li>
-                  <li className="flex items-start"><span className="text-teal-600 mr-2">âœ“</span> Registration Fees</li>
+                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-green-50 rounded-xl p-6 border border-green-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Regenerative Program</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Custom-priced by condition and extent</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> All pharmaceutical-grade compounds included</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Movement RX sessions included</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Biomarker monitoring throughout</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> EMI options available</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Custom-priced by condition and extent</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> All pharmaceutical-grade compounds included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Movement RX sessions included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Biomarker monitoring throughout</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> EMI options available</li>
                 </ul>
               </div>
             </div>
@@ -197,14 +197,14 @@ export default function RegenerativeMedicinePage() {
           <div className="space-y-4">
             {[
               { title: "Management of muscular dystrophy during osteoarthritis disorder", journal: "Caspian J Intern Med, 2019", pmid: "31363397" },
-              { title: "Role of Jumpstart NutritionÂ® in Ca:P ratio and PTH in OA patients", journal: "Med Sci (Basel), 2019", pmid: "31766751" },
-              { title: "Outcome measures in OA patients with Jumpstart NutritionÂ® supplementation", journal: "Caspian J Intern Med, 2024", pmid: "38440199" },
+              { title: "Role of Jumpstart Nutrition® in Ca:P ratio and PTH in OA patients", journal: "Med Sci (Basel), 2019", pmid: "31766751" },
+              { title: "Outcome measures in OA patients with Jumpstart Nutrition® supplementation", journal: "Caspian J Intern Med, 2024", pmid: "38440199" },
             ].map(({ title, journal, pmid }) => (
               <div key={pmid} className="bg-white rounded-xl p-5 border border-gray-200 shadow-sm">
                 <p className="font-semibold text-gray-900 text-sm mb-1">{title}</p>
                 <p className="text-gray-500 text-xs">{journal}</p>
                 <a href={`https://pubmed.ncbi.nlm.nih.gov/${pmid}/`} target="_blank" rel="noopener noreferrer" className="text-teal-600 text-xs font-medium mt-1 inline-block hover:underline">
-                  PubMed ID: {pmid} â†’
+                  PubMed ID: {pmid} →
                 </a>
               </div>
             ))}
@@ -272,7 +272,7 @@ export default function RegenerativeMedicinePage() {
       <section className="py-20 bg-gradient-to-r from-teal-600 to-cyan-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Start Your Regenerative Journey</h2>
-          <p className="text-teal-100 mb-8 text-lg">₹ assessment — full biomarker mapping + personalised regenerative plan.</p>
+          <p className="text-teal-100 mb-8 text-lg">Assessment — full biomarker mapping + personalised regenerative plan.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-teal-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-xl">
             Book My Assessment
           </button>

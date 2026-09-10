@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, ArrowRight, Phone, MapPin, Award, Target, Shield } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
@@ -52,7 +52,7 @@ export default function SlippedDiscTreatmentPanchkula() {
               animate={{ opacity: 1, y: 0 }}
               className="inline-block bg-white/10 backdrop-blur-sm px-6 py-2 rounded-full text-sm font-bold mb-6"
             >
-              ðŸŽ¯ Panchkula's Non-Surgical Slipped Disc Treatment Center
+              🎯 Panchkula's Non-Surgical Slipped Disc Treatment Center
             </motion.div>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
@@ -68,7 +68,7 @@ export default function SlippedDiscTreatmentPanchkula() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-full font-bold text-lg transition-all shadow-xl flex items-center justify-center group"
               >
-                Book ₹ Assessment
+                Book Assessment
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </button>
               <a

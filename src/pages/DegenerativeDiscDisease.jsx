@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Award, Activity, Shield, Users, TrendingUp, ChevronDown } from 'lucide-react';
 import AppointmentModal from '@/components/AppointmentModal';
@@ -246,21 +246,21 @@ export default function DegenerativeDiscDiseasePage() {
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6 text-center">Cost of DDD Treatment</h2>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 shadow-md border border-gray-200">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-blue-600 mr-2">âœ“</span> Head to Toe Checkup</li>
-                  <li className="flex items-start"><span className="text-blue-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
-                  <li className="flex items-start"><span className="text-blue-600 mr-2">âœ“</span> Consultation</li>
-                  <li className="flex items-start"><span className="text-blue-600 mr-2">âœ“</span> Registration Fees</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-green-50 rounded-xl p-6 shadow-md border border-green-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Treatment Packages</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Custom-priced by condition severity</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> All compounds and sessions included</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Biomarker monitoring throughout</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> EMI options available</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Custom-priced by condition severity</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> All compounds and sessions included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Biomarker monitoring throughout</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> EMI options available</li>
                 </ul>
               </div>
             </div>

@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { MapPin, Phone, Clock, Award, Star, CheckCircle, ArrowRight, Target, Shield, Zap, Users, TrendingUp, Heart, Brain, Activity, Calendar } from 'lucide-react';
 import { useLanguage } from '@/components/hooks/useLanguage';
@@ -143,7 +143,7 @@ export default function PainManagementPanchkula() {
       condition: "Knee Osteoarthritis",
       text: "I was scheduled for knee replacement surgery when I found OPTM. Their AI diagnosis revealed muscle degeneration that my orthopedic surgeon never mentioned. After 3 months of natural treatment, I'm completely pain-free and cancelled my surgery. The Panchkula clinic team is exceptional!",
       rating: 5,
-      beforeAfter: "Grade 3 OA â†’ Pain-free in 12 weeks"
+      beforeAfter: "Grade 3 OA → Pain-free in 12 weeks"
     },
     {
       name: "Meena Sharma",
@@ -152,7 +152,7 @@ export default function PainManagementPanchkula() {
       condition: "Chronic Back Pain",
       text: "15 years of back pain tried everything - physiotherapy, painkillers, even considered surgery. OPTM's biomarker testing found metabolic issues causing muscle weakness. Their phytotherapy worked like magic. I can't believe I'm pain-free after so many years!",
       rating: 5,
-      beforeAfter: "15 years pain â†’ Relief in 8 weeks"
+      beforeAfter: "15 years pain → Relief in 8 weeks"
     },
     {
       name: "Harpreet Kaur",
@@ -161,7 +161,7 @@ export default function PainManagementPanchkula() {
       condition: "Frozen Shoulder",
       text: "My frozen shoulder was so severe I couldn't even comb my hair. Doctors said it would take 2-3 years to heal naturally or I could get surgery. OPTM's treatment restored my full range of motion in just 10 weeks! Truly revolutionary approach.",
       rating: 5,
-      beforeAfter: "Severe adhesions â†’ Full mobility in 10 weeks"
+      beforeAfter: "Severe adhesions → Full mobility in 10 weeks"
     }
   ];
 
@@ -253,7 +253,7 @@ export default function PainManagementPanchkula() {
             >
               <div className="inline-flex items-center px-6 py-3 bg-white/10 backdrop-blur-md rounded-full border border-white/20">
                 <MapPin className="w-5 h-5 mr-2 text-green-400" />
-                <span className="font-bold text-sm">ðŸ† Tricity's Premier AI Pain Management Clinic</span>
+                <span className="font-bold text-sm">🏆 Tricity's Premier AI Pain Management Clinic</span>
               </div>
             </motion.div>
 
@@ -301,7 +301,7 @@ export default function PainManagementPanchkula() {
                 className="group bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 shadow-2xl flex items-center justify-center"
               >
                 <Calendar className="mr-2 w-5 h-5" />
-                Book ₹ Assessment
+                Book Assessment
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </button>
               <a
@@ -406,7 +406,7 @@ export default function PainManagementPanchkula() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-3xl lg:text-5xl font-bold mb-4">
-                Here's Exactly What Happens When You Book Your ₹ Assessment
+                Here's Exactly What Happens When You Book Your Assessment
               </h2>
               <p className="text-xl text-gray-300 max-w-3xl mx-auto">
                 No mystery. No overwhelm. Four clear steps — and by the end of step two, you'll understand your pain better than you ever have. That's a promise.
@@ -692,7 +692,7 @@ export default function PainManagementPanchkula() {
               The Tricity Region Deserves Better Than "Just Manage It."
             </h2>
             <p className="text-xl lg:text-2xl mb-8 text-gray-100">
-              500+ Panchkula and Chandigarh patients chose to find out the truth about their pain — and reversed it naturally. For ₹, you get the most comprehensive pain diagnosis available anywhere in North India. Come find out what's actually wrong.
+              500+ Panchkula and Chandigarh patients chose to find out the truth about their pain — and reversed it naturally. you get the most comprehensive pain diagnosis available anywhere in North India. Come find out what's actually wrong.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center mb-10">
@@ -701,7 +701,7 @@ export default function PainManagementPanchkula() {
                 className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 shadow-2xl flex items-center justify-center"
               >
                 <Calendar className="mr-2 w-5 h-5" />
-                Book ₹ Comprehensive Assessment
+                Book Comprehensive Assessment
               </button>
               <a
                 href="tel:+919555955595"
@@ -767,7 +767,7 @@ export default function PainManagementPanchkula() {
 
       <SEOPageOptimizer
         title="Pain Management Panchkula – Non-Surgical, Drug-Free Clinic | Dr. Apurba Ganguly"
-        description="OPTM Panchkula offers non-surgical pain management in Tricity. AI biomarker diagnostics + phyto-molecular therapy. Avoid surgery. 100,000+ patients. Book ₹ assessment."
+        description="OPTM Panchkula offers non-surgical pain management in Tricity. AI biomarker diagnostics + phyto-molecular therapy. Avoid surgery. 100,000+ patients. Book an assessment."
         keywords="pain management Panchkula, pain specialist Panchkula, non-surgical pain clinic Panchkula, chronic pain treatment Panchkula, back pain treatment Panchkula, knee pain treatment Panchkula, Tricity pain management"
         schemaData={{
           "@context": "https://schema.org",

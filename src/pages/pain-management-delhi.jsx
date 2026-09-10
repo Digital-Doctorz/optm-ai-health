@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   Phone,
@@ -49,18 +49,18 @@ export default function PainManagementDelhiPage() {
 
   const heroSlides = [
     {
-      badge: "ðŸ† Delhi's First AI-Powered Pain Clinic — South Extension",
+      badge: "🏆 Delhi's First AI-Powered Pain Clinic — South Extension",
       title: {
         main: "Comprehensive Pain Management",
         highlight: "Clinic in Delhi,",
         location: "India"
       },
-      description: "Most Delhi pain clinics treat your symptoms. We find out what's actually causing them — using 60+ biomarker tests your previous doctors never ran. One visit. Real answers. For ₹.",
+      description: "Most Delhi pain clinics treat your symptoms. We find out what's actually causing them — using 60+ biomarker tests your previous doctors never ran. One visit. Real answers.",
       stats: { value: "5,000+", label: "Delhi Patients Healed" },
       icon: Award
     },
     {
-      badge: "ðŸ”¬ 97% Diagnostic Accuracy — Beats Standard MRI",
+      badge: "🔬 97% Diagnostic Accuracy — Beats Standard MRI",
       title: {
         main: "Advanced Diagnostics Show",
         highlight: "What Standard MRI",
@@ -71,7 +71,7 @@ export default function PainManagementDelhiPage() {
       icon: Brain
     },
     {
-      badge: "ðŸŒ¿ Zero Surgery. Zero Steroids. 100% Natural.",
+      badge: "🌿 Zero Surgery. Zero Steroids. 100% Natural.",
       title: {
         main: "Non-Surgical Pain Management:",
         highlight: "Get a Second Opinion",
@@ -84,12 +84,12 @@ export default function PainManagementDelhiPage() {
   ];
 
   const specialtyConditions = [
-    { condition: "Chronic Back Pain", success: "97%", patients: "12,000+", icon: "ðŸ”¥" },
-    { condition: "Knee Arthritis", success: "95%", patients: "10,000+", icon: "ðŸ¦µ" },
-    { condition: "Cervical Spondylitis", success: "94%", patients: "8,000+", icon: "ðŸ”„" },
-    { condition: "Shoulder Pain", success: "92%", patients: "6,000+", icon: "âš¡" },
-    { condition: "Sciatica Treatment", success: "91%", patients: "5,000+", icon: "âš¡" },
-    { condition: "Fibromyalgia", success: "89%", patients: "4,000+", icon: "ðŸ›¡ï¸" }
+    { condition: "Chronic Back Pain", success: "97%", patients: "12,000+", icon: "🔥" },
+    { condition: "Knee Arthritis", success: "95%", patients: "10,000+", icon: "🦵" },
+    { condition: "Cervical Spondylitis", success: "94%", patients: "8,000+", icon: "🔄" },
+    { condition: "Shoulder Pain", success: "92%", patients: "6,000+", icon: "⚡" },
+    { condition: "Sciatica Treatment", success: "91%", patients: "5,000+", icon: "⚡" },
+    { condition: "Fibromyalgia", success: "89%", patients: "4,000+", icon: "🛡️" }
   ];
 
   const specializedTreatments = [
@@ -275,7 +275,7 @@ export default function PainManagementDelhiPage() {
                       className="group inline-flex items-center justify-center px-4 sm:px-6 py-3 sm:py-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold rounded-full text-sm sm:text-base hover:from-blue-700 hover:to-indigo-700 transform hover:scale-105 transition-all shadow-lg hover:shadow-xl w-full sm:w-auto"
                     >
                       <Calendar className="w-4 h-4 mr-2 group-hover:animate-bounce" />
-                      Book Consultation - ₹
+                      Book Consultation
                       <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
                     </button>
                     <a

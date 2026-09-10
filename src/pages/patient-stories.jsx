@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Star, Quote, Phone } from 'lucide-react';
@@ -100,7 +100,7 @@ export default function PatientStoriesPage() {
                   <div className="border-t border-gray-100 pt-4 mt-auto">
                     <p className="font-bold text-gray-900">{story.name}</p>
                     <div className="flex flex-wrap gap-2 mt-2 text-xs">
-                      <span className="bg-gray-100 px-2.5 py-1 rounded-full text-gray-600">Age {story.age} Â· {story.location}</span>
+                      <span className="bg-gray-100 px-2.5 py-1 rounded-full text-gray-600">Age {story.age} · {story.location}</span>
                       <span className="bg-green-100 text-green-700 px-2.5 py-1 rounded-full">{story.condition}</span>
                     </div>
                   </div>
@@ -156,10 +156,10 @@ export default function PatientStoriesPage() {
       <section className="py-20 bg-gradient-to-r from-green-700 to-emerald-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Your Story Could Be Next</h2>
-          <p className="text-green-100 mb-8 text-lg">Start your non-surgical recovery journey today — ₹ assessment includes full AI biomarker diagnostics.</p>
+          <p className="text-green-100 mb-8 text-lg">Start your non-surgical recovery journey today — assessment includes full AI biomarker diagnostics.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
-              Book ₹ Assessment
+              Book Assessment
             </button>
             <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
               <Phone className="w-5 h-5" /> Call Now

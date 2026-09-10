@@ -254,7 +254,6 @@ export default function FibrosisMassageDelhi() {
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Restore Your Mobility</h3>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-indigo-600 mb-2">₹/-</div>
                   <div className="text-gray-600">Complete Tissue Health Assessment</div>
                 </div>
                 

@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Award, Users, TrendingUp, Heart, Shield, Activity, Microscope, ChevronDown } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -49,7 +49,7 @@ export default function SciaticaPage() {
   useEffect(() => {
     document.title = "Sciatica Treatment Without Surgery | OPTM Healthcare India";const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Non-surgical sciatica treatment in Delhi, Kolkata & Panchkula. 95% success rate with AI diagnostics. Natural relief from sciatic nerve pain without surgery. Book ₹ assessment.");
+      metaDescription.setAttribute("content", "Non-surgical sciatica treatment in Delhi, Kolkata & Panchkula. 95% success rate with AI diagnostics. Natural relief from sciatic nerve pain without surgery. Book an assessment.");
     }
 
     const schema = {
@@ -374,7 +374,7 @@ export default function SciaticaPage() {
             <div className="space-y-8">
               <div className="bg-white rounded-xl p-6 shadow-md">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">1. AI-Powered Precision Diagnosis</h3>
-                <p className="text-gray-700 leading-relaxed">Unlike conventional diagnosis that relies primarily on MRI imaging, our approach begins with a comprehensive AI biomarker analysis. A simple blood test measures 60+ biomarkers including inflammatory markers (IL-6, TNF-Î±, CRP), muscle age index, metabolic health indicators, and nerve function markers. This gives us a complete picture of why your sciatic nerve is under pressure — not just where.</p>
+                <p className="text-gray-700 leading-relaxed">Unlike conventional diagnosis that relies primarily on MRI imaging, our approach begins with a comprehensive AI biomarker analysis. A simple blood test measures 60+ biomarkers including inflammatory markers (IL-6, TNF-α, CRP), muscle age index, metabolic health indicators, and nerve function markers. This gives us a complete picture of why your sciatic nerve is under pressure — not just where.</p>
               </div>
               <div className="bg-white rounded-xl p-6 shadow-md">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">2. Natural Phytotherapy for Nerve Healing</h3>
@@ -397,7 +397,7 @@ export default function SciaticaPage() {
             <p className="text-lg text-gray-600 mb-8 text-center">Your personalised recovery journey, broken down week by week</p>
             <div className="space-y-4">
               {[
-                { phase: "Week 1–2", title: "Initial Assessment & Diagnosis", detail: "Comprehensive AI biomarker blood panel, physical examination, gait analysis, and nerve function assessment. Your personalised treatment protocol is generated. 60+ biomarkers measured including IL-6, TNF-Î±, CRP, muscle age index." },
+                { phase: "Week 1–2", title: "Initial Assessment & Diagnosis", detail: "Comprehensive AI biomarker blood panel, physical examination, gait analysis, and nerve function assessment. Your personalised treatment protocol is generated. 60+ biomarkers measured including IL-6, TNF-α, CRP, muscle age index." },
                 { phase: "Week 2–4", title: "Active Inflammation Reduction", detail: "Pharmaceutical-grade phyto-molecular therapy begins. Most patients report 40–60% reduction in radiating leg pain. Sleep quality improves significantly. Night pain and morning stiffness decrease." },
                 { phase: "Week 4–8", title: "Nerve Healing & Muscle Rehabilitation", detail: "Movement RX protocol begins with gentle nerve-flossing exercises. Core strengthening and postural correction work starts. Pain-free walking distance increases. Sitting tolerance improves from minutes to hours." },
                 { phase: "Week 8–12", title: "Functional Restoration", detail: "Advanced strengthening and proprioceptive training. Return to normal activities including work, driving, and light exercise. Follow-up biomarker panel confirms reduced inflammation markers." },
@@ -426,22 +426,22 @@ export default function SciaticaPage() {
             <p className="text-lg text-gray-700 leading-relaxed mb-6 text-center">Transparent pricing with no hidden costs. Start with a comprehensive assessment.</p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 shadow-md border border-gray-100">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Checkup</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Consultation</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Registration Fees</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-white rounded-xl p-6 shadow-md border border-gray-100">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Treatment Packages</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Custom-priced based on condition severity</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Includes all phyto-molecular compounds</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> All Movement RX sessions included</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Follow-up biomarker monitoring</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> EMI options available</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Custom-priced based on condition severity</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Includes all phyto-molecular compounds</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> All Movement RX sessions included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Follow-up biomarker monitoring</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> EMI options available</li>
                 </ul>
               </div>
             </div>
@@ -542,9 +542,9 @@ export default function SciaticaPage() {
             </motion.button>
 
             <div className="mt-8 flex flex-wrap justify-center items-center gap-6 text-orange-100 text-sm">
-              <span>âœ… {t('sciatica.badge1')}</span>
-              <span>âœ… {t('sciatica.badge2')}</span>
-              <span>âœ… {t('sciatica.badge3')}</span>
+              <span>✅ {t('sciatica.badge1')}</span>
+              <span>✅ {t('sciatica.badge2')}</span>
+              <span>✅ {t('sciatica.badge3')}</span>
             </div>
           </motion.div>
         </div>

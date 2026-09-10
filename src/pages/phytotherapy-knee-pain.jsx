@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle, Leaf } from 'lucide-react';
@@ -18,7 +18,7 @@ const schema = {
     { "@type": "Question", "name": "What is phytotherapy for knee pain?", "acceptedAnswer": { "@type": "Answer", "text": "Phytotherapy for knee pain uses isolated, medicinal-grade plant compounds — like boswellic acids (AKBA) from Boswellia serrata and curcumin-phospholipid complexes from turmeric — to reduce inflammation and stimulate cartilage repair. This is distinct from herbal supplements: OPTM uses pharmaceutical-grade doses with documented clinical mechanisms." } },
     { "@type": "Question", "name": "Does plant-based treatment actually work for knee pain?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Boswellic acids (AKBA) have 12 randomised controlled trials showing clinical equivalence to NSAIDs for OA pain. Curcumin-phospholipid complexes are equivalent to ibuprofen per Cochrane Review. OPTM's combined protocol achieves 89% surgery avoidance in Grade 1–3 knee OA." } },
     { "@type": "Question", "name": "Is phytotherapy safer than painkillers for knee pain?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. NSAIDs cause GI side effects in 30–40% of patients and may accelerate cartilage damage. OPTM's phyto-molecular compounds have less than 5% mild GI sensitivity, no cardiovascular risk, and are actually protective of cartilage rather than damaging to it." } },
-    { "@type": "Question", "name": "Where can I get phytotherapy for knee pain near me?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers phyto-molecular knee treatment at clinics in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95 for a ₹ biomarker assessment and personalised treatment plan." } },
+    { "@type": "Question", "name": "Where can I get phytotherapy for knee pain near me?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers phyto-molecular knee treatment at clinics in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95 for a biomarker assessment and personalised treatment plan." } },
   ]
 };
 
@@ -29,21 +29,21 @@ const compounds = [
     color: "amber",
     actions: ["5-LOX enzyme inhibition — blocks leukotriene B4", "MMP-3 inhibition — protects cartilage matrix", "Reduces synovial inflammation by 60–70%"],
     evidence: "12 randomised controlled trials. Clinical equivalence to NSAIDs for OA pain without gastrointestinal side effects.",
-    optmDose: "AKBA-enriched extract, standardised to â‰¥30% boswellic acids. 3–4Ã— standard supplement dosing.",
+    optmDose: "AKBA-enriched extract, standardised to ≥30% boswellic acids. 3–4× standard supplement dosing.",
   },
   {
     name: "Curcumin Phytosome Complex",
     plant: "Curcuma longa (Turmeric)",
     color: "yellow",
-    actions: ["NF-ÎºB pathway blockade — reduces TNF-Î± and IL-1Î² gene expression", "COX-2 inhibition — reduces prostaglandin E2", "Antioxidant protection of chondrocytes"],
-    evidence: "Cochrane Review: equivalent to ibuprofen for OA pain. Phospholipid complex increases bioavailability 29Ã— vs standard curcumin extract.",
+    actions: ["NF-κB pathway blockade — reduces TNF-α and IL-1β gene expression", "COX-2 inhibition — reduces prostaglandin E2", "Antioxidant protection of chondrocytes"],
+    evidence: "Cochrane Review: equivalent to ibuprofen for OA pain. Phospholipid complex increases bioavailability 29× vs standard curcumin extract.",
     optmDose: "Phytosome-complexed curcumin for superior absorption. Standardised to 95% curcuminoids.",
   },
   {
     name: "Andrographolide",
     plant: "Andrographis paniculata (King of Bitters)",
     color: "green",
-    actions: ["Wnt/Î²-catenin pathway activation — stimulates chondrocyte matrix synthesis", "NF-ÎºB inhibition — anti-inflammatory", "Unique dual action: anti-inflammatory AND pro-regenerative"],
+    actions: ["Wnt/β-catenin pathway activation — stimulates chondrocyte matrix synthesis", "NF-κB inhibition — anti-inflammatory", "Unique dual action: anti-inflammatory AND pro-regenerative"],
     evidence: "Phase 2 data from OPTM clinical research programme. Only compound with documented dual action for OA reversal.",
     optmDose: "Proprietary OPTM formulation. Standardised andrographolide extract with bioavailability enhancement.",
   },
@@ -108,7 +108,7 @@ export default function PhytotherapyKneePain() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg">
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -132,7 +132,7 @@ export default function PhytotherapyKneePain() {
               { label: "Phyto-Molecular Therapy", desc: "Isolated, standardised active compounds at therapeutic concentrations. Documented mechanisms. Clinical trial evidence.", notOptm: false },
             ].map(item => (
               <div key={item.label} className={`rounded-xl p-5 border-2 ${item.notOptm ? 'border-gray-200 bg-gray-50' : 'border-teal-300 bg-teal-50'}`}>
-                <div className={`text-xs font-bold mb-2 ${item.notOptm ? 'text-gray-500' : 'text-teal-700'}`}>{item.notOptm ? 'NOT OPTM' : 'âœ“ OPTM APPROACH'}</div>
+                <div className={`text-xs font-bold mb-2 ${item.notOptm ? 'text-gray-500' : 'text-teal-700'}`}>{item.notOptm ? 'NOT OPTM' : '✓ OPTM APPROACH'}</div>
                 <h3 className="font-bold text-gray-900 mb-2 text-sm">{item.label}</h3>
                 <p className="text-xs text-gray-600">{item.desc}</p>
               </div>
@@ -232,7 +232,7 @@ export default function PhytotherapyKneePain() {
               <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 transition-colors flex justify-between items-center">
                   {faq.q}
-                  <span className="text-teal-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
+                  <span className="text-teal-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed text-sm">{faq.a}</div>}
               </div>
@@ -254,7 +254,7 @@ export default function PhytotherapyKneePain() {
             {[
               { q: "Does phytotherapy work for knee pain?", a: "Yes. OPTM's phyto-molecular protocol uses clinically proven plant compounds — boswellic acids (12 RCTs, equivalent to NSAIDs), curcumin-phospholipid complexes (equivalent to ibuprofen, Cochrane Review), and proprietary formulations. Combined, they achieve 89% surgery avoidance in Grade 1–3 knee OA." },
               { q: "What plant-based treatment is best for knee arthritis?", a: "AKBA boswellic acids from Boswellia serrata are the most evidence-based plant compound for knee osteoarthritis. Combined with curcumin-phospholipid complex and andrographolide — as in OPTM's protocol — they address inflammation, synovial fluid quality, and cartilage matrix synthesis simultaneously." },
-              { q: "Where can I get plant-based knee pain treatment near me in India?", a: "OPTM Healthcare offers phyto-molecular knee treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹ biomarker assessment online or by phone." },
+              { q: "Where can I get plant-based knee pain treatment near me in India?", a: "OPTM Healthcare offers phyto-molecular knee treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a biomarker assessment online or by phone." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-teal-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-teal-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -271,7 +271,7 @@ export default function PhytotherapyKneePain() {
               <Link key={city} to={href} className="bg-white rounded-xl border border-teal-200 p-4 hover:border-teal-400 hover:shadow-md transition-all">
                 <div className="font-bold text-teal-700 mb-1">{city}</div>
                 <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-teal-600 mt-2 font-medium">Phytotherapy Clinic â†’</div>
+                <div className="text-xs text-teal-600 mt-2 font-medium">Phytotherapy Clinic →</div>
               </Link>
             ))}
           </div>
@@ -284,7 +284,7 @@ export default function PhytotherapyKneePain() {
           <p className="text-gray-500 text-sm mb-4">Continue in this series</p>
           <div className="flex flex-wrap justify-center gap-3">
             {[
-              ["/non-surgical-knee-guide", "â† Pillar Guide"],
+              ["/non-surgical-knee-guide", "← Pillar Guide"],
               ["/knee-oa-natural-treatment", "OA Natural Treatment"],
               ["/cartilage-regeneration-knee", "Cartilage Regeneration"],
               ["/avoid-knee-replacement", "Avoid Knee Replacement"],
@@ -302,7 +302,7 @@ export default function PhytotherapyKneePain() {
         <div className="max-w-3xl mx-auto px-4">
           <Leaf className="w-14 h-14 mx-auto mb-5 text-teal-200" />
           <h2 className="text-3xl font-bold mb-4">Get Your Personalised Phyto-Molecular Protocol</h2>
-          <p className="text-teal-100 mb-8">₹ biomarker assessment identifies which inflammatory pathways are active in your knee — so we can target them precisely.</p>
+          <p className="text-teal-100 mb-8">Biomarker assessment identifies which inflammatory pathways are active in your knee — so we can target them precisely.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-teal-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-xl">
             Book My Assessment
           </button>

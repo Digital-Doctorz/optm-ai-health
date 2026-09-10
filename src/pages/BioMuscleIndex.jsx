@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { ArrowRight, TrendingUp, CheckCircle, Calendar, Sparkles, Phone } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '@/components/hooks/useLanguage';
@@ -25,7 +25,7 @@ const BioMuscleIndexPage = () => {
     {
       name: 'Immune–Inflammatory',
       code: 'IRF',
-      icon: 'ðŸ”¥',
+      icon: '🔥',
       description: 'Chronic low-grade inflammation ("inflammaging") drives tissue catabolism, vascular dysfunction, and accelerated biological aging.',
       biomarkers: ['hs-CRP', 'IL-6', 'MDA'],
       strength: 'Strongest Domain'
@@ -33,15 +33,15 @@ const BioMuscleIndexPage = () => {
     {
       name: 'Vascular & Angiogenic',
       code: 'VAF',
-      icon: 'ðŸ›£ï¸',
+      icon: '🛣️',
       description: 'Endothelial remodeling and extracellular matrix turnover — the integrity of blood highways delivering oxygen to the extremities.',
-      biomarkers: ['VEGF', 'MMP-9', 'TGF-Î²1'],
+      biomarkers: ['VEGF', 'MMP-9', 'TGF-β1'],
       strength: 'Vascular'
     },
     {
       name: 'Peripheral Neurotrophic',
       code: 'PNF',
-      icon: 'âš¡',
+      icon: '⚡',
       description: 'Neural integrity and sensory signaling — the messengers that coordinate movement, balance, and proprioception in the lower limbs.',
       biomarkers: ['BDNF', 'Substance P'],
       strength: 'Neural'
@@ -49,7 +49,7 @@ const BioMuscleIndexPage = () => {
     {
       name: 'Musculoskeletal Health',
       code: 'MHF',
-      icon: 'ðŸ’ª',
+      icon: '💪',
       description: 'Sarcopenia, muscle injury, and cartilage degradation — markers that capture the structural decline driving mobility loss.',
       biomarkers: ['COMP', 'CK-MM', 'Aldolase A', 'CTX-II'],
       strength: 'Structural'
@@ -57,7 +57,7 @@ const BioMuscleIndexPage = () => {
     {
       name: 'Bone Metabolic',
       code: 'BMF',
-      icon: 'ðŸ¦´',
+      icon: '🦴',
       description: 'Bone turnover and mineral homeostasis — altered bone metabolism is an early and prominent feature of lower-limb aging.',
       biomarkers: ['Ca/P Ratio', 'PTH', 'Vitamin D', 'Osteocalcin'],
       strength: 'Dominant Contributor'
@@ -65,7 +65,7 @@ const BioMuscleIndexPage = () => {
     {
       name: 'Cardiometabolic',
       code: 'CMF',
-      icon: 'ðŸ”‹',
+      icon: '🔋',
       description: 'Glycemic control, lipid metabolism, and systemic metabolic stress that contribute to cumulative physiological decline.',
       biomarkers: ['HbA1c', 'Total Cholesterol', 'LDL-C', 'HDL-C', 'TG'],
       strength: 'Metabolic'
@@ -73,7 +73,7 @@ const BioMuscleIndexPage = () => {
     {
       name: 'Renal Filtration',
       code: 'RFF',
-      icon: 'ðŸ§¹',
+      icon: '🧹',
       description: 'Kidney function and blood purification — renal decline reflects systemic vascular aging and contributes to lower-limb deterioration.',
       biomarkers: ['Creatinine', 'BUN', 'eGFR'],
       strength: 'Filtration'
@@ -83,18 +83,18 @@ const BioMuscleIndexPage = () => {
   const keyResults = [
     {
       title: 'IL-6 & hs-CRP: Highest Discrimination',
-      value: 'AUC 0.98 Â· p < 0.0001',
+      value: 'AUC 0.98 · p < 0.0001',
       description: 'Inflammatory markers demonstrated the strongest separation between symptomatic and control groups, confirming the central role of "inflammaging".'
     },
     {
       title: 'Osteocalcin: Top Bone Marker',
-      value: 'AUC 0.97 Â· p < 0.0001',
-      description: 'Bone metabolic biomarkers showed a significant negative pooled effect (REM SMD âˆ’3.11), with osteocalcin as the lead discriminator.'
+      value: 'AUC 0.97 · p < 0.0001',
+      description: 'Bone metabolic biomarkers showed a significant negative pooled effect (REM SMD −3.11), with osteocalcin as the lead discriminator.'
     },
     {
       title: 'Renal Filtration Significantly Different',
-      value: 'REM SMD 2.87 Â· p = 0.0014',
-      description: 'Creatinine, BUN, and eGFR all showed excellent accuracy (AUC â‰¥0.94), linking kidney function to lower-limb biological aging.'
+      value: 'REM SMD 2.87 · p = 0.0014',
+      description: 'Creatinine, BUN, and eGFR all showed excellent accuracy (AUC ≥0.94), linking kidney function to lower-limb biological aging.'
     },
     {
       title: 'Peripheral Nerve: No Group Difference',
@@ -142,43 +142,43 @@ const BioMuscleIndexPage = () => {
     {
       step: '06',
       title: 'Age-Equivalent Scaling',
-      description: 'Min–max normalization converts domain scores into age-equivalent units (Î”-years) using domain-specific coefficients (Î±d) from control cohort regression.'
+      description: 'Min–max normalization converts domain scores into age-equivalent units (Δ-years) using domain-specific coefficients (αd) from control cohort regression.'
     },
     {
       step: '07',
       title: 'Biological Age Output',
-      description: 'Final biological leg age = Chronological Age + Î”Age. The difference represents lower-limb age acceleration, visualized on the BioLeg Clock dial.'
+      description: 'Final biological leg age = Chronological Age + ΔAge. The difference represents lower-limb age acceleration, visualized on the BioLeg Clock dial.'
     }
   ];
 
   const clinicalImpacts = [
     {
-      icon: 'ðŸŽ¯',
+      icon: '🎯',
       title: 'Early Risk Detection',
       description: 'Identifies accelerated biological aging before overt clinical deterioration — enabling preventive intervention months or years earlier than conventional methods.'
     },
     {
-      icon: 'ðŸ”',
+      icon: '🔍',
       title: 'Domain-Specific Insight',
       description: 'Unlike black-box aging models, the BioLeg Clock reveals which system is driving acceleration — inflammatory burden, vascular dysfunction, bone loss, or metabolic stress.'
     },
     {
-      icon: 'ðŸ“ˆ',
+      icon: '📈',
       title: 'Longitudinal Monitoring',
       description: 'A modular, scalable framework designed to track therapeutic response over time — measuring whether interventions targeting inflammation or vascular health actually reverse biological age.'
     },
     {
-      icon: 'ðŸ©¸',
+      icon: '🩸',
       title: 'Clinically Accessible',
       description: 'Built entirely on routine fasting blood tests available in any standard clinical laboratory — no epigenetic sequencing, no specialized imaging, no proprietary platforms required.'
     },
     {
-      icon: 'ðŸŒ',
+      icon: '🌐',
       title: 'Whole-Body Proxy',
       description: 'Lower-limb biological aging mirrors systemic decline. Gait speed, neuromuscular integrity, and vascular perfusion predict all-cause mortality, cognitive impairment, and cardiovascular events.'
     },
     {
-      icon: 'ðŸ§©',
+      icon: '🧩',
       title: 'Modular & Extensible',
       description: 'The framework accommodates additional biomarkers or omics-based parameters without altering its interpretive architecture — built for the future of precision geroscience.'
     }
@@ -250,7 +250,7 @@ const BioMuscleIndexPage = () => {
                 <div className="flex flex-col items-center">
                   <div className="text-6xl font-bold text-gray-900 mb-2">72</div>
                   <div className="text-lg text-gray-500 mb-1">Biological Leg Age</div>
-                  <div className="text-2xl font-semibold text-green-600 mb-4">â†‘ +7.18 yrs</div>
+                  <div className="text-2xl font-semibold text-green-600 mb-4">↑ +7.18 yrs</div>
                   <div className="text-sm text-gray-600">Chronological Age: 65 years</div>
                 </div>
               </div>
@@ -258,7 +258,7 @@ const BioMuscleIndexPage = () => {
               <div className="flex flex-wrap justify-center gap-4 mt-8">
                 {patientReport.dominantDrivers.map((driver, i) => (
                   <div key={i} className="flex items-center gap-2 text-sm font-semibold text-gray-700">
-                    <span className={`text-xl ${i === 0 ? 'text-red-500' : i === 1 ? 'text-orange-500' : 'text-green-500'}`}>{driver.icon || (i === 0 ? 'ðŸ”¥' : i === 1 ? 'ðŸ›£ï¸' : 'ðŸ”‹')}</span>
+                    <span className={`text-xl ${i === 0 ? 'text-red-500' : i === 1 ? 'text-orange-500' : 'text-green-500'}`}>{driver.icon || (i === 0 ? '🔥' : i === 1 ? '🛣️' : '🔋')}</span>
                     {driver}
                   </div>
                 ))}
@@ -269,7 +269,7 @@ const BioMuscleIndexPage = () => {
                   onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-gradient-to-r from-green-600 to-emerald-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-700 hover:to-emerald-700 transition-all duration-300 transform hover:scale-105 shadow-xl inline-flex items-center"
                 >
-                  Get Your BioLeg Assessment - ₹
+                  Get Your BioLeg Assessment
                   <ArrowRight className="ml-2 w-5 h-5" />
                 </button>
                 <p className="text-sm text-gray-500 mt-3">Includes comprehensive biomarker panel + expert consultation</p>
@@ -407,7 +407,7 @@ const BioMuscleIndexPage = () => {
                       <tr className="border-b border-gray-200">
                         <th className="text-gray-500 font-semibold py-3 px-4">Domain</th>
                         <th className="text-gray-500 font-semibold py-3 px-4 text-center">Contribution (years)</th>
-                        <th className="text-gray-500 font-semibold py-3 px-4 text-center">Î± (Alpha)</th>
+                        <th className="text-gray-500 font-semibold py-3 px-4 text-center">α (Alpha)</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-gray-200">
@@ -508,7 +508,7 @@ const BioMuscleIndexPage = () => {
               className="bg-white text-green-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-2xl inline-flex items-center"
             >
               <Calendar className="mr-3 w-5 h-5" />
-              Book My ₹ BioLeg Assessment
+              Book My BioLeg Assessment
             </button>
             <a
               href="tel:+919555955595"

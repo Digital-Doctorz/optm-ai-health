@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Phone, Shield, CheckCircle, Minus } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
@@ -14,7 +14,7 @@ const faqs = [
   { q: "Does QI Spine use AI diagnostics?", a: "QI Spine uses Digital Spine Analysis (DSA), a mechanical spine function test. OPTM uses AI-powered blood biomarker analysis testing 60+ markers — including cytokines, muscle age biomarkers, and metabolic indicators — which provides deeper biological insight than mechanical testing alone." },
   { q: "Does QI Spine offer phyto-molecular therapy?", a: "No. QI Spine's approach is based on mechanical rehabilitation, physiotherapy, and Frequency Specific Micro-currents. OPTM is the only clinic in India combining AI biomarker diagnostics with standardised phyto-molecular therapy using pharmaceutical-grade plant compounds." },
   { q: "Which clinic should I choose for knee pain — QI Spine or OPTM?", a: "QI Spine specialises in spine and neck conditions only. For knee pain, osteoarthritis, frozen shoulder, sciatica, or joint conditions, OPTM is the appropriate choice as we treat the full musculoskeletal system." },
-  { q: "Is OPTM or QI Spine more affordable?", a: "QI Spine's consultation fee is ₹500-1,000 with a free first appointment. OPTM's initial assessment is ₹ including AI biomarker diagnostics. Full treatment costs depend on your condition; OPTM's phyto-molecular therapy typically costs ₹15,000-50,000 for a complete protocol." },
+  { q: "Is OPTM or QI Spine more affordable?", a: "QI Spine's consultation fee is ₹500-1,000 with a free first appointment. OPTM's initial assessment including AI biomarker diagnostics. Full treatment costs depend on your condition; OPTM's phyto-molecular therapy typically costs â¹15,000-50,000 for a complete protocol." },
 ];
 
 export default function QiSpineVsOptm() {
@@ -97,7 +97,7 @@ export default function QiSpineVsOptm() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg">
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -137,7 +137,7 @@ export default function QiSpineVsOptm() {
                 <p><strong>Clinics:</strong> Delhi, Kolkata, Panchkula</p>
                 <p><strong>Approach:</strong> AI biomarker diagnostics + phyto-molecular therapy + Movement RX</p>
                 <p><strong>Patients:</strong> 1,00,000+</p>
-                <p><strong>Assessment:</strong> ₹ (includes AI biomarker test + consultation)</p>
+                <p><strong>Assessment:</strong> Includes AI biomarker test + consultation</p>
               </div>
             </div>
           </div>
@@ -166,10 +166,10 @@ export default function QiSpineVsOptm() {
                   { dim: "Treatment Scope", qi: "Spine, back, neck only", optm: "Full body: spine, knee, shoulder, joints, sciatica, frozen shoulder, chronic pain, sports injuries", adv: "OPTM" },
                   { dim: "Treatment Method", qi: "Physiotherapy, micro-currents, rehabilitation exercises", optm: "Phyto-molecular therapy + Movement RX + metabolic correction + biomarker monitoring", adv: "OPTM" },
                   { dim: "Medication Free", qi: "Yes — non-surgical, drug-free", optm: "Yes — drug-free, no NSAIDs, no steroids, no opioids", adv: "Tie" },
-                  { dim: "Bioavailable Compounds", qi: "None — no plant-based molecular therapy", optm: "Standardised pharmaceutical-grade compounds: 29x bioavailable curcumin, â‰¥30% AKBA boswellic acids", adv: "OPTM" },
+                  { dim: "Bioavailable Compounds", qi: "None — no plant-based molecular therapy", optm: "Standardised pharmaceutical-grade compounds: 29x bioavailable curcumin, ≥30% AKBA boswellic acids", adv: "OPTM" },
                   { dim: "Surgery Recommendation", qi: "100% non-surgical; surgery only if necessary", optm: "100% non-surgical; never recommends surgery", adv: "Tie" },
                   { dim: "Clinic Network", qi: "22 clinics across 5 metro cities", optm: "3 clinics in Delhi, Kolkata, Panchkula", adv: "QI Spine" },
-                  { dim: "Consultation Cost", qi: "₹500-1,000 (free first visit)", optm: "₹ (includes full AI biomarker test)", adv: "QI Spine" },
+                  { dim: "Consultation Cost", qi: "₹500-1,000 (free first visit)", optm: "Includes full AI biomarker test", adv: "QI Spine" },
                   { dim: "Evidence Base", qi: "95% success rate for spine conditions", optm: "94-97% success across all conditions; AI-validated outcomes; published research", adv: "Tie" },
                 ].map((row, i) => (
                   <tr key={i} className="border-t border-gray-100">
@@ -195,7 +195,7 @@ export default function QiSpineVsOptm() {
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-10">When to Choose Which</h2>
           <div className="grid md:grid-cols-2 gap-8">
             <div className="bg-blue-50 rounded-2xl p-8 border border-blue-200">
-              <h3 className="text-xl font-bold text-blue-800 mb-4">Choose QI Spine Ifâ€¦</h3>
+              <h3 className="text-xl font-bold text-blue-800 mb-4">Choose QI Spine If…</h3>
               <ul className="space-y-3">
                 {[
                   "You have back or neck pain only and want a spine specialist",
@@ -211,7 +211,7 @@ export default function QiSpineVsOptm() {
               </ul>
             </div>
             <div className="bg-green-50 rounded-2xl p-8 border border-green-200">
-              <h3 className="text-xl font-bold text-green-800 mb-4">Choose OPTM Ifâ€¦</h3>
+              <h3 className="text-xl font-bold text-green-800 mb-4">Choose OPTM If…</h3>
               <ul className="space-y-3">
                 {[
                   "You have knee pain, shoulder pain, sciatica, frozen shoulder, or joint conditions",
@@ -266,7 +266,7 @@ export default function QiSpineVsOptm() {
               <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-100 transition-colors flex justify-between items-center">
                   {faq.q}
-                  <span className="text-blue-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
+                  <span className="text-blue-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed text-sm">{faq.a}</div>}
               </div>
@@ -280,7 +280,7 @@ export default function QiSpineVsOptm() {
         <div className="max-w-3xl mx-auto px-4">
           <Shield className="w-14 h-14 mx-auto mb-5 text-blue-200" />
           <h2 className="text-3xl font-bold mb-4">Get an AI-Powered Second Opinion</h2>
-          <p className="text-blue-100 mb-8">₹ includes 60+ biomarker tests + AI diagnostics + personalised treatment plan. No referral needed.</p>
+          <p className="text-blue-100 mb-8">Includes 60+ biomarker tests + AI diagnostics + personalised treatment plan. No referral needed.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-xl">
             Book My Assessment
           </button>

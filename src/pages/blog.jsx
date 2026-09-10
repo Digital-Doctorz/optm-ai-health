@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { BlogPost } from '../entities/BlogPost';
 import { Input } from '@/components/ui/input';
@@ -230,7 +230,7 @@ export default function BlogPage() {
               ))
             ) : (
               <div className="md:col-span-2 lg:col-span-3 text-center py-40 bg-white rounded-[64px] border-4 border-dashed border-slate-100 shadow-inner">
-                <div className="text-8xl mb-8 grayscale opacity-30">ðŸ§¬</div>
+                <div className="text-8xl mb-8 grayscale opacity-30">🧬</div>
                 <h3 className="text-3xl font-black text-slate-900 mb-4">No Medical Resources Found</h3>
                 <p className="text-slate-400 text-xl font-medium">Try searching for generic symptoms or clear your filters.</p>
                 <Button onClick={() => {setSearchTerm(''); setCategoryFilter('All');}} variant="outline" className="mt-12 h-16 px-12 rounded-2xl font-black uppercase tracking-widest border-2 hover:bg-[#00C853] hover:text-white hover:border-[#00C853] transition-all">Clear All Filters</Button>

@@ -244,7 +244,7 @@ export default function FibrosisMassageSafety() {
             onClick={() => window.location.href = 'tel:+919555955595'}
             className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg inline-flex items-center"
           >
-            Check My Fibrosis Safety - ₹
+            Check My Fibrosis Safety
             <ArrowRight className="ml-2 w-5 h-5" />
           </button>
         </div>

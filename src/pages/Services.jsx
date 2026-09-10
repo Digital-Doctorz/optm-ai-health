@@ -1,4 +1,4 @@
-﻿import React, { useState } from "react";
+import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Leaf, Brain, Activity, Snowflake, CheckCircle, ArrowRight } from "lucide-react";
 import { useLanguage } from '@/components/hooks/useLanguage';
@@ -219,7 +219,7 @@ export default function ServicesPage() {
             <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-6">Typical Treatment Timeline</h2>
             <div className="space-y-4">
               {[
-                { phase: "Day 1", title: "AI Assessment & Diagnosis", detail: "Book your ₹ assessment. Comprehensive blood test and physical examination. Personalised protocol designed within 24 hours." },
+                { phase: "Day 1", title: "AI Assessment & Diagnosis", detail: "Book your assessment. Comprehensive blood test and physical examination. Personalised protocol designed within 24 hours." },
                 { phase: "Week 1–4", title: "Active Treatment Phase", detail: "Phytotherapy begins. Most patients experience 30-50% pain reduction in the first 2 weeks. Cryotherapy sessions for acute pain if needed." },
                 { phase: "Week 4–12", title: "Rehabilitation & Strengthening", detail: "Movement RX sessions begin. Continued phytotherapy for deep healing. Function and mobility progressively improve." },
                 { phase: "Week 12+", title: "Maintenance & Prevention", detail: "Transition to maintenance protocol. Lifestyle and ergonomic guidance. Periodic monitoring to prevent recurrence." },
@@ -245,21 +245,21 @@ export default function ServicesPage() {
             <p className="text-lg text-gray-600 text-center mb-8">Transparent pricing — no hidden fees, no upselling</p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-green-50 rounded-xl p-6 border border-green-200">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">AI Diagnosis — ₹</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">AI Diagnosis</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Checkup</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Consultation</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Registration Fees</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-purple-50 rounded-xl p-6 border border-purple-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Treatment Packages</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Custom-priced by condition</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> All therapies included</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Follow-up monitoring</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> EMI options available</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Custom-priced by condition</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> All therapies included</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Follow-up monitoring</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> EMI options available</li>
                 </ul>
               </div>
             </div>
@@ -300,7 +300,7 @@ export default function ServicesPage() {
               <div key={i} className="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-100 transition-colors flex justify-between items-center">
                   {faq.question}
-                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
+                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed">{faq.answer}</div>}
               </div>

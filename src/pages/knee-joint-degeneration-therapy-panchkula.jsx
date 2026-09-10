@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, ArrowRight, Phone, AlertTriangle, Target, Award, Activity, TrendingUp, Heart, Brain, Clock, Star, ChevronDown, ChevronUp } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
@@ -275,7 +275,7 @@ export default function KneeJointDegenerationPanchkula() {
             >
               <div className="inline-flex items-center px-6 py-3 bg-white/10 backdrop-blur-md rounded-full border border-white/20 mb-6">
                 <Activity className="w-5 h-5 mr-2 text-green-400" />
-                <span className="font-bold text-sm">ðŸ† 96% Success Rate - Avoid Knee Replacement Surgery</span>
+                <span className="font-bold text-sm">🏆 96% Success Rate - Avoid Knee Replacement Surgery</span>
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
@@ -309,7 +309,7 @@ export default function KneeJointDegenerationPanchkula() {
                   onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition-all duration-300 shadow-2xl flex items-center justify-center group"
                 >
-                  Book ₹ Knee Assessment
+                  Book Knee Assessment
                   <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </button>
                 <a
@@ -617,7 +617,7 @@ export default function KneeJointDegenerationPanchkula() {
 
                   <div className="space-y-2 mb-4">
                     <div className="bg-green-50 rounded-lg p-3">
-                      <p className="text-sm font-bold text-green-800">âœ“ {testimonial.result}</p>
+                      <p className="text-sm font-bold text-green-800">✓ {testimonial.result}</p>
                     </div>
                     <div className="bg-blue-50 rounded-lg p-3">
                       <p className="text-sm font-bold text-blue-800">
@@ -710,7 +710,7 @@ export default function KneeJointDegenerationPanchkula() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition-all duration-300 shadow-2xl"
               >
-                Book ₹ AI Assessment
+                Book AI Assessment
               </button>
               <a
                 href="tel:+919555955595"
@@ -741,7 +741,7 @@ export default function KneeJointDegenerationPanchkula() {
             </div>
 
             <p className="mt-8 text-sm text-gray-300">
-              ðŸ“ Located at 1003 Sector 11, Panchkula | Serving Chandigarh & Zirakpur & Beyond
+              📍 Located at 1003 Sector 11, Panchkula | Serving Chandigarh & Zirakpur & Beyond
             </p>
           </div>
         </div>

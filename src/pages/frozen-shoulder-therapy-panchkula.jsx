@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, ArrowRight, Phone, AlertTriangle, Target, Shield, Award, Activity, Heart, Brain, Clock, ChevronDown, ChevronUp, TrendingUp } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
@@ -59,56 +59,56 @@ export default function FrozenShoulderTherapyPanchkula() {
     { 
       symptom: "Severe pain in shoulder and upper arm", 
       stage: "Stage 1-2", 
-      icon: "ðŸ”´",
+      icon: "🔴",
       timing: "Especially at night",
       impact: "Sleep disruption"
     },
     { 
       symptom: "Progressive stiffness in all directions", 
       stage: "All Stages", 
-      icon: "ðŸ”’",
+      icon: "🔒",
       timing: "Worsens gradually",
       impact: "Functional limitation"
     },
     { 
       symptom: "Inability to reach overhead", 
       stage: "Stage 2-3", 
-      icon: "â¬†ï¸",
+      icon: "⬆️",
       timing: "Constant",
       impact: "Cannot retrieve high objects"
     },
     { 
       symptom: "Cannot reach behind back", 
       stage: "Stage 2-3", 
-      icon: "ðŸ¤š",
+      icon: "🤚",
       timing: "Constant",
       impact: "Dressing, personal care affected"
     },
     { 
       symptom: "Difficulty combing hair or brushing teeth", 
       stage: "Stage 2-3", 
-      icon: "ðŸ’‡",
+      icon: "💇",
       timing: "Daily activities",
       impact: "Loss of independence"
     },
     { 
       symptom: "Night pain disrupting sleep", 
       stage: "Stage 1", 
-      icon: "ðŸŒ™",
+      icon: "🌙",
       timing: "Nighttime",
       impact: "Fatigue, poor sleep quality"
     },
     { 
       symptom: "Muscle atrophy in shoulder", 
       stage: "Stage 2-3", 
-      icon: "ðŸ’ª",
+      icon: "💪",
       timing: "Chronic disuse",
       impact: "Weakness persists after stiffness resolves"
     },
     { 
       symptom: "Compensatory neck and back pain", 
       stage: "All Stages", 
-      icon: "ðŸ”—",
+      icon: "🔗",
       timing: "Secondary to altered mechanics",
       impact: "Widespread musculoskeletal dysfunction"
     }
@@ -370,7 +370,7 @@ export default function FrozenShoulderTherapyPanchkula() {
               className="text-center mb-8"
             >
               <div className="inline-block bg-white/10 backdrop-blur-sm px-6 py-2 rounded-full text-sm font-bold mb-4">
-                ðŸ¦´ Frozen Shoulder Treatment
+                🦴 Frozen Shoulder Treatment
               </div>
               
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
@@ -381,7 +381,7 @@ export default function FrozenShoulderTherapyPanchkula() {
               </h1>
 
               <p className="text-xl md:text-2xl text-orange-100 mb-8 leading-relaxed">
-                97% success rate with natural adhesion dissolution therapy â€¢ Full recovery in 8-12 weeks â€¢ Serving Panchkula & Chandigarh
+                97% success rate with natural adhesion dissolution therapy • Full recovery in 8-12 weeks • Serving Panchkula & Chandigarh
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
@@ -389,7 +389,7 @@ export default function FrozenShoulderTherapyPanchkula() {
                   onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-gradient-to-r from-orange-500 to-pink-500 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-orange-600 hover:to-pink-600 transition-all shadow-xl transform hover:scale-105 flex items-center"
                 >
-                  Book ₹ Assessment <ArrowRight className="ml-2 w-5 h-5" />
+                  Book Assessment <ArrowRight className="ml-2 w-5 h-5" />
                 </button>
                 <a
                   href="tel:+919555955595"
@@ -835,7 +835,7 @@ export default function FrozenShoulderTherapyPanchkula() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-orange-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-xl transform hover:scale-105 flex items-center justify-center"
               >
-                Book ₹ Assessment <ArrowRight className="ml-2 w-5 h-5" />
+                Book Assessment <ArrowRight className="ml-2 w-5 h-5" />
               </button>
               <a
                 href="tel:+919555955595"

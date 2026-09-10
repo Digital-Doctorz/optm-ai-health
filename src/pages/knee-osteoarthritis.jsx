@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle } from 'lucide-react';
@@ -61,7 +61,7 @@ export default function KneeOsteoarthritisPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg">
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -92,7 +92,7 @@ export default function KneeOsteoarthritisPage() {
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-10">Why Knee Osteoarthritis Develops</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { title: "Chronic Low-Grade Inflammation", desc: "Unlike acute inflammation that heals, OA involves persistent, low-grade inflammatory signalling driven by cytokines (IL-1, TNF-Î±) that gradually degrade cartilage. OPTM's biomarker panel directly measures this inflammatory burden." },
+              { title: "Chronic Low-Grade Inflammation", desc: "Unlike acute inflammation that heals, OA involves persistent, low-grade inflammatory signalling driven by cytokines (IL-1, TNF-α) that gradually degrade cartilage. OPTM's biomarker panel directly measures this inflammatory burden." },
               { title: "Mechanical Overload & Malalignment", desc: "Excess body weight, bow-legged alignment, or prior meniscal injury increases joint contact forces by 3–6 times body weight — accelerating cartilage wear. Each kilogram of weight loss reduces knee load by 4 kilograms." },
               { title: "Muscle Atrophy & Quadriceps Weakness", desc: "The quadriceps is the knee's primary shock absorber. When it weakens — from disuse, aging, or pain avoidance — the unprotected joint surface takes the full force of every step, accelerating cartilage loss." },
               { title: "Metabolic Syndrome & Insulin Resistance", desc: "High blood sugar, abdominal obesity, and dyslipidemia create a pro-inflammatory state that directly damages cartilage. This 'metabolic OA' subtype is increasingly common and requires specific dietary and biomarker intervention." },
@@ -173,7 +173,7 @@ export default function KneeOsteoarthritisPage() {
               <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 transition-colors flex justify-between items-center">
                   {faq.q}
-                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
+                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed text-sm">{faq.a}</div>}
               </div>
@@ -195,7 +195,7 @@ export default function KneeOsteoarthritisPage() {
             {[
               { q: "Can knee osteoarthritis be reversed without surgery?", a: "Grade 1–3 knee OA can be reversed with the right protocol. OPTM's AI-guided phyto-molecular therapy targets the root causes — inflammation, metabolic dysfunction, and muscle weakness — with 89% of patients avoiding surgery. Grade 4 bone-on-bone typically requires surgical evaluation." },
               { q: "What is the fastest way to get relief from knee osteoarthritis pain?", a: "Pain relief begins within 2–3 weeks of starting OPTM's protocol through targeted anti-inflammatory compounds (curcumin-phospholipid, boswellic acids) and activity modification. Long-term reversal requires 12–16 weeks for structural repair to show on MRI." },
-              { q: "Where can I get non-surgical knee OA treatment near me?", a: "OPTM Healthcare offers non-surgical knee OA treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹ assessment for full biomarker and imaging evaluation." },
+              { q: "Where can I get non-surgical knee OA treatment near me?", a: "OPTM Healthcare offers non-surgical knee OA treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a assessment for full biomarker and imaging evaluation." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-blue-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-blue-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -212,7 +212,7 @@ export default function KneeOsteoarthritisPage() {
               <Link key={city} to={href} className="bg-white rounded-xl border border-blue-200 p-4 hover:border-blue-400 hover:shadow-md transition-all">
                 <div className="font-bold text-blue-700 mb-1">{city}</div>
                 <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-blue-600 mt-2 font-medium">Knee OA Clinic â†’</div>
+                <div className="text-xs text-blue-600 mt-2 font-medium">Knee OA Clinic →</div>
               </Link>
             ))}
           </div>
@@ -224,7 +224,7 @@ export default function KneeOsteoarthritisPage() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <p className="text-gray-500 text-sm mb-4">Explore related knee conditions</p>
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/knee-pain", "â† All Knee Pain"], ["/knee-bursitis", "Knee Bursitis"], ["/knee-tendonitis", "Knee Tendonitis"], ["/knee-cartilage-damage", "Cartilage Damage"], ["/non-surgical-treatments", "Non-Surgical Treatments"]].map(([href, label]) => (
+            {[["/knee-pain", "← All Knee Pain"], ["/knee-bursitis", "Knee Bursitis"], ["/knee-tendonitis", "Knee Tendonitis"], ["/knee-cartilage-damage", "Cartilage Damage"], ["/non-surgical-treatments", "Non-Surgical Treatments"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-100 border border-blue-200 transition-colors">
                 {label}
               </Link>
@@ -237,7 +237,7 @@ export default function KneeOsteoarthritisPage() {
       <section className="py-20 bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Before You Agree to Surgery, Get a Second Opinion</h2>
-          <p className="text-blue-100 mb-8">For ₹ — 60+ biomarker tests + expert consultation + personalised report.</p>
+          <p className="text-blue-100 mb-8">For 60+ biomarker tests + expert consultation + personalised report.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-xl">
             Book My Assessment
           </button>

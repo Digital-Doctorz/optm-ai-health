@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
@@ -70,7 +70,7 @@ const EVIDENCE_CITATIONS = [
     url: "https://pubmed.ncbi.nlm.nih.gov/25892384/"
   },
   {
-    claim: "Phytotherapy compounds (curcumin, boswellia) reduce TGF-Î²1, a key driver of fibrotic tissue formation",
+    claim: "Phytotherapy compounds (curcumin, boswellia) reduce TGF-β1, a key driver of fibrotic tissue formation",
     citation: "Srivastava KC & Mustafa T (1992). Ginger in rheumatism and musculoskeletal disorders. Medical Hypotheses, 39(4), 342–348.",
     pmid: "1494322",
     url: "https://pubmed.ncbi.nlm.nih.gov/1494322/"
@@ -379,7 +379,6 @@ export default function FibrosisMassageKolkata() {
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Break Down Scar Tissue</h3>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-indigo-600 mb-2">₹/-</div>
                   <div className="text-gray-600">Complete Tissue Assessment</div>
                 </div>
                 

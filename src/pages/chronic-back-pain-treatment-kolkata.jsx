@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
@@ -70,7 +70,7 @@ const EVIDENCE_CITATIONS = [
     url: "https://pubmed.ncbi.nlm.nih.gov/24665116/"
   },
   {
-    claim: "Inflammatory biomarkers (IL-6, TNF-Î±, CRP) are elevated in chronic low back pain and correlate with severity",
+    claim: "Inflammatory biomarkers (IL-6, TNF-α, CRP) are elevated in chronic low back pain and correlate with severity",
     citation: "Teodorczyk-Injeyan JA et al. (2019). Inflammatory cytokines and the inflammatory back pain. European Journal of Pain, 23(5), 874–882.",
     pmid: "30597726",
     url: "https://pubmed.ncbi.nlm.nih.gov/30597726/"
@@ -383,7 +383,6 @@ export default function ChronicBackPainTreatmentKolkata() {
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">End Back Pain Forever</h3>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-orange-600 mb-2">₹/-</div>
                   <div className="text-gray-600">Complete Spine Assessment</div>
                 </div>
                 

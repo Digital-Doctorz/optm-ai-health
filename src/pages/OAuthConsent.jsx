@@ -1,4 +1,4 @@
-﻿import React, { useEffect, useState } from "react";
+import React, { useEffect, useState } from "react";
 import { appParams } from "@/lib/app-params";
 import { Button } from "@/components/ui/button";
 import { ShieldCheck, Loader2 } from "lucide-react";
@@ -59,7 +59,7 @@ export default function OAuthConsent() {
           // which honors from_url rather than returnTo. Rebuild the query from
           // `ctx` alone — never forward window.location.search raw: the platform
           // resume returns from_url verbatim, so crafted extras on the consent
-          // link (app_base_url, access_token, â€¦) would ride through the login
+          // link (app_base_url, access_token, …) would ride through the login
           // round-trip and app-params.js would persist them into the freshly
           // authenticated session.
           const returnTo =
@@ -139,7 +139,7 @@ export default function OAuthConsent() {
       <AuthLayout icon={ShieldCheck} title="Authorize access">
         <div className="flex items-center justify-center py-6 text-muted-foreground">
           <Loader2 className="w-5 h-5 mr-2 animate-spin" aria-hidden="true" />
-          Loadingâ€¦
+          Loading…
         </div>
       </AuthLayout>
     );

@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { CheckCircle, Phone, TrendingUp, Users, Clock } from 'lucide-react';
@@ -61,7 +61,7 @@ export default function KneeOAReversal() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
-                Check If My Knee Qualifies — ₹
+                Check If My Knee Qualifies
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Speak to a Specialist
@@ -110,7 +110,7 @@ export default function KneeOAReversal() {
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">The OPTM OA Reversal Protocol</h2>
           <div className="space-y-6">
             {[
-              { step: "Week 1–2", color: "blue", title: "AI Biomarker Assessment", desc: "Blood test reveals 60+ markers: inflammatory cytokines (IL-6, TNF-Î±), muscle age, cartilage degradation enzymes (CTX-II), and metabolic health. This map determines your exact protocol." },
+              { step: "Week 1–2", color: "blue", title: "AI Biomarker Assessment", desc: "Blood test reveals 60+ markers: inflammatory cytokines (IL-6, TNF-α), muscle age, cartilage degradation enzymes (CTX-II), and metabolic health. This map determines your exact protocol." },
               { step: "Week 1–4", color: "green", title: "Phyto-Molecular Induction Phase", desc: "High-potency plant compounds suppress synovial inflammation, begin activating chondrocyte matrix production, and start re-hydrating the cartilage matrix. Pain reduces 40–60% in this phase." },
               { step: "Week 4–12", color: "purple", title: "Cartilage Regeneration Phase", desc: "Sustained phytotherapy rebuilds cartilage thickness. Biomarker retests confirm CTX-II reduction. Movement RX begins rebuilding quad strength to protect the healing cartilage." },
               { step: "Week 12–16+", color: "orange", title: "Consolidation & Prevention", desc: "Final biomarker panel confirms reversal. Maintenance protocol (monthly doses + movement programme) prevents recurrence. Most patients remain OA symptom-free for 5+ years." },
@@ -144,7 +144,7 @@ export default function KneeOAReversal() {
                   </div>
                   <div>
                     <p className="font-bold text-gray-900 text-sm">{name}</p>
-                    <p className="text-xs text-gray-500">{city} Â· {grade}</p>
+                    <p className="text-xs text-gray-500">{city} · {grade}</p>
                   </div>
                   <div className="ml-auto flex items-center gap-1 text-xs text-green-700 bg-green-50 border border-green-200 rounded-full px-3 py-1">
                     <Clock className="w-3 h-3" /> {weeks} wks
@@ -176,7 +176,7 @@ export default function KneeOAReversal() {
 
           <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Why Cartilage Breaks Down</h3>
           <p className="mb-4">
-            Cartilage degradation in OA is driven by an imbalance in the synovial fluid. When the joint capsule becomes chronically inflamed (synovitis), the synovial fluid becomes saturated with pro-inflammatory cytokines, specifically Interleukin-1 beta (IL-1Î²) and Tumor Necrosis Factor-alpha (TNF-Î±). These cytokines actively signal the body to produce enzymes (like MMPs) that dismantle the collagen matrix of your cartilage. 
+            Cartilage degradation in OA is driven by an imbalance in the synovial fluid. When the joint capsule becomes chronically inflamed (synovitis), the synovial fluid becomes saturated with pro-inflammatory cytokines, specifically Interleukin-1 beta (IL-1β) and Tumor Necrosis Factor-alpha (TNF-α). These cytokines actively signal the body to produce enzymes (like MMPs) that dismantle the collagen matrix of your cartilage. 
           </p>
           <p className="mb-6">
             Simultaneously, this toxic environment forces the chondrocytes (cartilage-producing cells) into a state of metabolic suppression. They stop producing new cartilage to replace what is being lost. The result is the progressive thinning of cartilage, leading to bone-on-bone friction.
@@ -187,7 +187,7 @@ export default function KneeOAReversal() {
             Reversing Knee OA is entirely possible when you address the biochemical root cause rather than just masking the symptoms. The OPTM protocol achieves reversal through a targeted, sequential approach:
           </p>
           <ul className="list-disc pl-6 mb-6 space-y-3">
-            <li><strong>Biochemical Intervention:</strong> We utilise highly concentrated, pharmaceutical-grade phyto-molecular compounds. These plant-derived molecules are specifically selected for their proven ability to inhibit IL-1Î² and TNF-Î±. By clearing the synovial fluid of these destructive signals, the breakdown of cartilage is immediately halted.</li>
+            <li><strong>Biochemical Intervention:</strong> We utilise highly concentrated, pharmaceutical-grade phyto-molecular compounds. These plant-derived molecules are specifically selected for their proven ability to inhibit IL-1β and TNF-α. By clearing the synovial fluid of these destructive signals, the breakdown of cartilage is immediately halted.</li>
             <li><strong>Cellular Reactivation:</strong> Once the toxic inflammatory environment is neutralised, specific phyto-signals in our protocol stimulate the dormant chondrocytes. These cells "wake up" and resume the synthesis of Type II collagen and aggrecans—the vital components that give cartilage its thickness and shock-absorbing properties.</li>
             <li><strong>Objective Measurement:</strong> We do not guess. We track the reversal process using advanced biomarker testing. By measuring levels of CTX-II (a marker of cartilage degradation) in the blood, we can objectively prove that the breakdown has stopped and regeneration has begun, long before changes are visible on an X-ray.</li>
           </ul>
@@ -207,7 +207,7 @@ export default function KneeOAReversal() {
               <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 flex justify-between items-center hover:bg-gray-50">
                   {faq.q}
-                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
+                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>}
               </div>
@@ -262,7 +262,7 @@ export default function KneeOAReversal() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <p className="text-gray-500 text-sm mb-4">Continue exploring</p>
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/knee-pain", "â† All Knee Pain"], ["/knee-cartilage-repair", "Cartilage Regeneration Guide"], ["/avoid-knee-replacement", "Avoid Knee Replacement"], ["/phytotherapy-knee-pain", "Phytotherapy for Knee Pain"], ["/knee-pain-treatment-delhi", "Knee Pain Delhi"]].map(([href, label]) => (
+            {[["/knee-pain", "← All Knee Pain"], ["/knee-cartilage-repair", "Cartilage Regeneration Guide"], ["/avoid-knee-replacement", "Avoid Knee Replacement"], ["/phytotherapy-knee-pain", "Phytotherapy for Knee Pain"], ["/knee-pain-treatment-delhi", "Knee Pain Delhi"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-green-50 text-green-700 rounded-full text-sm font-medium hover:bg-green-100 border border-green-200 transition-colors">
                 {label}
               </Link>
@@ -278,7 +278,7 @@ export default function KneeOAReversal() {
         <div className="max-w-3xl mx-auto px-4">
           <TrendingUp className="w-12 h-12 text-green-200 mx-auto mb-4" />
           <h2 className="text-3xl font-bold mb-4">Find Out If Your OA Can Be Reversed</h2>
-          <p className="text-green-100 mb-8 text-lg">Our ₹ assessment includes 60+ biomarker tests and a personalised reversal report.</p>
+          <p className="text-green-100 mb-8 text-lg">Our assessment includes 60+ biomarker tests and a personalised reversal report.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
             Book My Reversal Assessment
           </button>

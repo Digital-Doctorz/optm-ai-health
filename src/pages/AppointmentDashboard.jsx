@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { 
   MapPin,
@@ -519,7 +519,7 @@ export default function AppointmentDashboard() {
                                   <div className="text-sm font-medium text-gray-900">{appointment.name}</div>
                                   <div className="text-sm text-gray-500">
                                     {appointment.age && `Age: ${appointment.age}`}
-                                    {appointment.age && appointment.sex && ' â€¢ '}
+                                    {appointment.age && appointment.sex && ' • '}
                                     {appointment.sex}
                                   </div>
                                 </div>

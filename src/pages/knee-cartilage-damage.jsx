@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone } from 'lucide-react';
@@ -57,7 +57,7 @@ export default function KneeCartilageDamagePage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-red-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-red-50 transition-all shadow-lg">
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -82,7 +82,7 @@ export default function KneeCartilageDamagePage() {
                 <div className={`text-lg font-bold mb-2 text-${color}-600`}>{grade}</div>
                 <p className="text-gray-600 text-sm mb-3">{desc}</p>
                 <div className={`text-xs font-semibold ${candidate ? 'text-green-600' : 'text-red-500'}`}>
-                  {candidate ? "âœ“ OPTM Protocol Applicable" : "âš  Surgery May Be Needed"}
+                  {candidate ? "✓ OPTM Protocol Applicable" : "⚠ Surgery May Be Needed"}
                 </div>
               </div>
             ))}
@@ -175,7 +175,7 @@ export default function KneeCartilageDamagePage() {
             {faqs.map((faq, i) => (
               <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 flex justify-between items-center">
-                  {faq.q} <span className="text-red-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
+                  {faq.q} <span className="text-red-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>}
               </div>
@@ -197,7 +197,7 @@ export default function KneeCartilageDamagePage() {
             {[
               { q: "Can knee cartilage grow back naturally?", a: "Cartilage has limited natural regenerative capacity, but Grade 1–3 damage can be repaired with the right biological environment. OPTM's phyto-molecular protocol provides Type II collagen precursors, proteoglycan modulators, and anti-inflammatory compounds that stimulate chondrocyte activity for measurable regrowth." },
               { q: "What happens if you leave cartilage damage untreated?", a: "Untreated cartilage damage progresses through worsening grades — from softening (Grade 1) to full-thickness defects (Grade 4). Each stage compounds joint deterioration, eventually leading to bone-on-bone osteoarthritis and the need for knee replacement. Early intervention preserves more joint surface." },
-              { q: "Where can I get non-surgical cartilage repair near me?", a: "OPTM Healthcare offers non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹ assessment for biomarker-guided cartilage analysis." },
+              { q: "Where can I get non-surgical cartilage repair near me?", a: "OPTM Healthcare offers non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a assessment for biomarker-guided cartilage analysis." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-rose-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-rose-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -214,7 +214,7 @@ export default function KneeCartilageDamagePage() {
               <Link key={city} to={href} className="bg-white rounded-xl border border-rose-200 p-4 hover:border-rose-400 hover:shadow-md transition-all">
                 <div className="font-bold text-rose-700 mb-1">{city}</div>
                 <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-rose-600 mt-2 font-medium">Cartilage Repair Clinic â†’</div>
+                <div className="text-xs text-rose-600 mt-2 font-medium">Cartilage Repair Clinic →</div>
               </Link>
             ))}
           </div>
@@ -225,7 +225,7 @@ export default function KneeCartilageDamagePage() {
       <section className="py-12 bg-white text-center">
         <div className="max-w-4xl mx-auto px-4">
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/knee-pain", "â† All Knee Pain"], ["/knee-osteoarthritis", "Osteoarthritis"], ["/knee-bursitis", "Bursitis"], ["/knee-tendonitis", "Tendonitis"], ["/regenerative-medicine", "Regenerative Medicine"]].map(([href, label]) => (
+            {[["/knee-pain", "← All Knee Pain"], ["/knee-osteoarthritis", "Osteoarthritis"], ["/knee-bursitis", "Bursitis"], ["/knee-tendonitis", "Tendonitis"], ["/regenerative-medicine", "Regenerative Medicine"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-red-50 text-red-700 rounded-full text-sm font-medium hover:bg-red-100 border border-red-200 transition-colors">{label}</Link>
             ))}
           </div>
@@ -237,7 +237,7 @@ export default function KneeCartilageDamagePage() {
       <section className="py-20 bg-gradient-to-r from-red-600 to-rose-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Don't Let Cartilage Damage Progress to Surgery</h2>
-          <p className="text-red-100 mb-8">Early treatment achieves the best results. Book now for your ₹ cartilage assessment.</p>
+          <p className="text-red-100 mb-8">Early treatment achieves the best results. Book now for your cartilage assessment.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-red-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-red-50 transition-all shadow-xl">Book My Assessment</button>
         </div>
       </section>

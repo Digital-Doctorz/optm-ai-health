@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Phone, Shield, Activity, Brain, Leaf } from 'lucide-react';
@@ -79,7 +79,7 @@ export default function NonSurgicalKneeGuide() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call +91-9555-9555-95
@@ -219,7 +219,7 @@ export default function NonSurgicalKneeGuide() {
               <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 transition-colors flex justify-between items-center">
                   {faq.q}
-                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
+                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed text-sm">{faq.a}</div>}
               </div>
@@ -258,7 +258,7 @@ export default function NonSurgicalKneeGuide() {
               <Link key={city} to={href} className="bg-white rounded-xl border border-green-200 p-4 hover:border-green-400 hover:shadow-md transition-all">
                 <div className="font-bold text-green-700 mb-1">{city}</div>
                 <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-green-600 mt-2 font-medium">Non-Surgical Clinic â†’</div>
+                <div className="text-xs text-green-600 mt-2 font-medium">Non-Surgical Clinic →</div>
               </Link>
             ))}
           </div>
@@ -270,7 +270,7 @@ export default function NonSurgicalKneeGuide() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <p className="text-gray-500 text-sm mb-4">Explore related resources</p>
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/knee-pain", "â† Knee Pain Hub"], ["/knee-osteoarthritis", "Knee OA (Detailed)"], ["/avoid-knee-surgery-protocol", "Avoid Surgery Protocol"], ["/ai-powered-diagnosis", "AI Diagnostics"], ["/advanced-phytotherapy", "Phytotherapy Science"], ["/non-surgical-treatments", "All Non-Surgical Options"]].map(([href, label]) => (
+            {[["/knee-pain", "← Knee Pain Hub"], ["/knee-osteoarthritis", "Knee OA (Detailed)"], ["/avoid-knee-surgery-protocol", "Avoid Surgery Protocol"], ["/ai-powered-diagnosis", "AI Diagnostics"], ["/advanced-phytotherapy", "Phytotherapy Science"], ["/non-surgical-treatments", "All Non-Surgical Options"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-green-50 text-green-700 rounded-full text-sm font-medium hover:bg-green-100 border border-green-200 transition-colors">{label}</Link>
             ))}
           </div>
@@ -282,7 +282,7 @@ export default function NonSurgicalKneeGuide() {
         <div className="max-w-3xl mx-auto px-4">
           <Shield className="w-14 h-14 mx-auto mb-5 text-green-200" />
           <h2 className="text-3xl font-bold mb-4">Get Your Personalised Non-Surgical Knee Plan</h2>
-          <p className="text-green-100 mb-8 text-lg">₹ includes 60+ biomarker tests, expert consultation, and a written treatment roadmap. Available at all 4 clinics.</p>
+          <p className="text-green-100 mb-8 text-lg">Includes 60+ biomarker tests, expert consultation, and a written treatment roadmap. Available at all 4 clinics.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
             Book My Assessment
           </button>

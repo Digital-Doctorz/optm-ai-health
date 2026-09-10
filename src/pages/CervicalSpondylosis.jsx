@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Award, Users, TrendingUp, Shield, Activity } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -220,7 +220,7 @@ export default function CervicalSpondylosisPage() {
             <p className="text-lg text-gray-600 mb-8 text-center">Our cervical spondylosis protocol targets the root cause of degeneration, not just the symptoms</p>
             <div className="space-y-4">
               {[
-                { phase: "Week 1–2", title: "AI Biomarker Diagnosis", detail: "Comprehensive blood panel measuring 60+ biomarkers including inflammatory markers (IL-6, CRP, TNF-Î±), muscle age index, and metabolic health indicators. Combined with physical examination and postural assessment." },
+                { phase: "Week 1–2", title: "AI Biomarker Diagnosis", detail: "Comprehensive blood panel measuring 60+ biomarkers including inflammatory markers (IL-6, CRP, TNF-α), muscle age index, and metabolic health indicators. Combined with physical examination and postural assessment." },
                 { phase: "Week 2–6", title: "Inflammation Control & Pain Relief", detail: "Pharmaceutical-grade phyto-molecular compounds including AKBA boswellic acids and curcumin-phospholipid complexes target cervical inflammation. Most patients report significant pain reduction within 2–3 weeks." },
                 { phase: "Week 6–10", title: "Disc & Tissue Regeneration", detail: "Chondrocyte-activating compounds promote disc matrix repair. Movement RX begins with gentle cervical stabilization exercises. Postural correction work starts to address forward head posture." },
                 { phase: "Week 10–14", title: "Functional Restoration", detail: "Advanced strengthening of deep neck flexors and upper back muscles. Proprioceptive retraining for long-term postural correction. Most patients achieve full pain-free neck function." },
@@ -245,24 +245,24 @@ export default function CervicalSpondylosisPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6 text-center">Cost of Cervical Spondylosis Treatment</h2>
-            <p className="text-lg text-gray-600 text-center mb-8">Start with a ₹ assessment — no obligation, honest prognosis</p>
+            <p className="text-lg text-gray-600 text-center mb-8">Start with a assessment — no obligation, honest prognosis</p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-purple-50 rounded-xl p-6 border border-purple-200">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Head to Toe Checkup</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Consultation</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Registration Fees</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-green-50 rounded-xl p-6 border border-green-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Treatment Packages</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Based on condition severity</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> All compounds and sessions included</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Follow-up monitoring included</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> EMI options available</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Based on condition severity</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> All compounds and sessions included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Follow-up monitoring included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> EMI options available</li>
                 </ul>
               </div>
             </div>
@@ -366,7 +366,7 @@ export default function CervicalSpondylosisPage() {
               <div key={i} className="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-100 transition-colors flex justify-between items-center">
                   {faq.question}
-                  <span className="text-purple-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
+                  <span className="text-purple-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed">{faq.answer}</div>}
               </div>

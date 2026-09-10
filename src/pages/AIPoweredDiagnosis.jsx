@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Brain, Target, TrendingUp, Award, CheckCircle, ArrowRight, Sparkles, Database, GitBranch } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -100,7 +100,7 @@ export default function AIPoweredDiagnosisPage() {
             "name": "How much does an OPTM AI biomarker assessment cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "OPTM's comprehensive AI biomarker assessment costs ₹. This includes the full 60+ biomarker panel, AI analysis, consultation with a pain specialist, and a personalised treatment plan."
+              "text": "OPTM's comprehensive AI biomarker assessment is transparent. This includes the full 60+ biomarker panel, AI analysis, consultation with a pain specialist, and a personalised treatment plan."
             }
           },
           {
@@ -264,7 +264,7 @@ export default function AIPoweredDiagnosisPage() {
                 className="bg-red-50 rounded-xl p-6 border-2 border-red-200"
               >
                 <div className="w-12 h-12 bg-red-200 rounded-lg flex items-center justify-center mb-4">
-                  <span className="text-red-700 font-bold text-2xl">Ã—</span>
+                  <span className="text-red-700 font-bold text-2xl">×</span>
                 </div>
                 <h3 className="font-bold text-gray-900 text-lg mb-3">{problem.title}</h3>
                 <p className="text-gray-600 mb-4 leading-relaxed">{problem.description}</p>
@@ -289,7 +289,7 @@ export default function AIPoweredDiagnosisPage() {
               How Our AI Finds What 10 Years of Specialists Missed — In One Session
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              It's not magic. It's pattern recognition at a scale no human doctor can match — 100,000+ patient profiles, 60+ simultaneous biomarker signals, cross-referenced in seconds. Here's what happens when you walk in for your ₹ assessment.
+              It's not magic. It's pattern recognition at a scale no human doctor can match — 100,000+ patient profiles, 60+ simultaneous biomarker signals, cross-referenced in seconds. Here's what happens when you walk in for your assessment.
             </p>
           </motion.div>
 
@@ -412,7 +412,7 @@ export default function AIPoweredDiagnosisPage() {
               {
                 title: t('aiDiagnosis.validation2Title'),
                 description: t('aiDiagnosis.validation2Desc'),
-                stat: "3Ã—"
+                stat: "3×"
               },
               {
                 title: t('aiDiagnosis.validation3Title'),
@@ -492,7 +492,7 @@ export default function AIPoweredDiagnosisPage() {
             transition={{ duration: 0.8 }}
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-              Stop Guessing. Start Knowing. For ₹.
+              Stop Guessing. Start Knowing.
             </h2>
             
             <p className="text-xl text-purple-100 mb-8 leading-relaxed">
@@ -505,14 +505,14 @@ export default function AIPoweredDiagnosisPage() {
               onClick={() => window.location.href = 'tel:+919555955595'}
               className="bg-white text-purple-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-purple-50 transition-all duration-300 shadow-xl inline-flex items-center group"
             >
-              Book My AI Biomarker Assessment — ₹
+              Book My AI Biomarker Assessment
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </motion.button>
 
             <div className="mt-8 flex flex-wrap justify-center items-center gap-6 text-purple-100 text-sm">
-              <span>âœ… {t('aiDiagnosis.trust1')}</span>
-              <span>âœ… {t('aiDiagnosis.trust2')}</span>
-              <span>âœ… {t('aiDiagnosis.trust3')}</span>
+              <span>✅ {t('aiDiagnosis.trust1')}</span>
+              <span>✅ {t('aiDiagnosis.trust2')}</span>
+              <span>✅ {t('aiDiagnosis.trust3')}</span>
             </div>
           </motion.div>
         </div>

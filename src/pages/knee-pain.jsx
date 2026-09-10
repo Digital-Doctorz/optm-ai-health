@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Phone, CheckCircle } from 'lucide-react';
@@ -79,7 +79,7 @@ export default function KneePainHub() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg"
               >
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -151,12 +151,12 @@ export default function KneePainHub() {
           <p className="text-gray-600 text-center max-w-3xl mx-auto mb-10 text-lg">Not all knee pain requires professional care, but these signs indicate it's time for a thorough assessment.</p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {[
-              { icon: "âš ", title: "Pain Lasting Over 2 Weeks", desc: "If rest, ice, and activity modification haven't resolved your pain within two weeks, the underlying cause likely needs professional diagnosis." },
-              { icon: "ðŸ›Œ", title: "Night Pain or Rest Pain", desc: "Pain that wakes you at night or hurts when you're not bearing weight suggests more than simple overuse — often cartilage damage or inflammatory arthritis." },
-              { icon: "ðŸ”’", title: "Knee Locking or Giving Way", desc: "Your knee buckling unexpectedly or catching/locking during movement indicates a mechanical problem — torn meniscus, loose body, or ligament instability." },
-              { icon: "ðŸ“‰", title: "Sudden Swelling After Injury", desc: "Rapid swelling (within hours) after a twist or fall often signals ligament damage, meniscal tear, or fracture and requires prompt imaging." },
-              { icon: "ðŸš¶", title: "Difficulty Walking Normally", desc: "Changing your gait to avoid pain creates secondary problems in your hips, back, and opposite knee. Early treatment prevents compensation patterns." },
-              { icon: "ðŸ’Š", title: "Relying on Painkillers Daily", desc: "Daily NSAID or paracetamol use for knee pain masks the underlying problem while it continues to progress. Biomarker testing identifies the true cause." },
+              { icon: "⚠", title: "Pain Lasting Over 2 Weeks", desc: "If rest, ice, and activity modification haven't resolved your pain within two weeks, the underlying cause likely needs professional diagnosis." },
+              { icon: "🛌", title: "Night Pain or Rest Pain", desc: "Pain that wakes you at night or hurts when you're not bearing weight suggests more than simple overuse — often cartilage damage or inflammatory arthritis." },
+              { icon: "🔒", title: "Knee Locking or Giving Way", desc: "Your knee buckling unexpectedly or catching/locking during movement indicates a mechanical problem — torn meniscus, loose body, or ligament instability." },
+              { icon: "📉", title: "Sudden Swelling After Injury", desc: "Rapid swelling (within hours) after a twist or fall often signals ligament damage, meniscal tear, or fracture and requires prompt imaging." },
+              { icon: "🚶", title: "Difficulty Walking Normally", desc: "Changing your gait to avoid pain creates secondary problems in your hips, back, and opposite knee. Early treatment prevents compensation patterns." },
+              { icon: "💊", title: "Relying on Painkillers Daily", desc: "Daily NSAID or paracetamol use for knee pain masks the underlying problem while it continues to progress. Biomarker testing identifies the true cause." },
             ].map(({ icon, title, desc }) => (
               <div key={title} className="bg-gray-50 rounded-xl p-5 border border-gray-200">
                 <div className="text-2xl mb-3">{icon}</div>
@@ -193,7 +193,7 @@ export default function KneePainHub() {
           </p>
           <ul className="list-disc pl-6 mb-6 space-y-3">
             <li><strong>AI-Powered Biomarker Analysis:</strong> Before prescribing any treatment, we conduct a comprehensive assessment measuring over 40 distinct inflammatory and structural biomarkers. This allows us to pinpoint precisely whether your pain is driven by cartilage degradation, tendon inflammation, synovial toxicity, or mechanical overload.</li>
-            <li><strong>Targeted Phyto-Molecular Therapy:</strong> Based on your specific biomarker profile, we administer proprietary plant-derived compounds. These compounds are clinically proven to neutralise inflammatory cytokines (like IL-1Î²) within the joint capsule and stimulate the cellular repair processes for cartilage and soft tissue.</li>
+            <li><strong>Targeted Phyto-Molecular Therapy:</strong> Based on your specific biomarker profile, we administer proprietary plant-derived compounds. These compounds are clinically proven to neutralise inflammatory cytokines (like IL-1β) within the joint capsule and stimulate the cellular repair processes for cartilage and soft tissue.</li>
             <li><strong>Bio-Mechanical Restoration:</strong> Pain leads to altered movement patterns, which inevitably cause muscular atrophy (particularly in the quadriceps and VMO). Our targeted rehabilitation protocols rebuild joint stability, ensuring that once the tissue heals, the mechanical forces that caused the original injury are permanently corrected.</li>
           </ul>
           
@@ -279,7 +279,7 @@ export default function KneePainHub() {
 
       <section className="py-20 bg-gradient-to-r from-blue-600 to-blue-800 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-4">Get a ₹ AI Knee Assessment</h2>
+          <h2 className="text-3xl font-bold mb-4">Get an AI Knee Assessment</h2>
           <p className="text-blue-100 mb-8 text-lg">Find out if your knee can heal without surgery — in a single visit.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-xl">
             Book My Assessment
