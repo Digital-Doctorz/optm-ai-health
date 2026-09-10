@@ -90,7 +90,7 @@ export function getCanonical(path) {
  */
 export function getOgImage(path, pageData = {}) {
   return {
-    url: pageData.ogImage || DEFAULT_OG_IMAGE,
+    url: pageData.ogImage || pageData.image || DEFAULT_OG_IMAGE,
     alt: pageData.ogImageAlt || DEFAULT_OG_IMAGE_ALT,
     width: 1200,
     height: 630,

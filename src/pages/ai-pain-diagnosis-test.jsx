@@ -189,7 +189,9 @@ export default function AIPainDiagnosisTest() {
                 <img
                   src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&h=600&fit=crop"
                   alt="Patient discussing AI biomarker test results with a doctor at OPTM Healthcare"
-                  className="rounded-2xl shadow-2xl"
+                  width="800"
+                  height="600"
+                  className="w-full h-auto max-w-full rounded-2xl shadow-2xl"
                   loading="lazy"
                   onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
                 />
@@ -290,7 +292,9 @@ export default function AIPainDiagnosisTest() {
                 <img
                   src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=600&fit=crop"
                   alt="Infographic comparing a blurry MRI scan to a precise AI biomarker analysis for chronic pain diagnosis"
-                  className="rounded-2xl shadow-2xl"
+                  width="800"
+                  height="600"
+                  className="w-full h-auto max-w-full rounded-2xl shadow-2xl"
                   loading="lazy"
                   onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
                 />
@@ -588,8 +592,11 @@ export default function AIPainDiagnosisTest() {
                 <img
                   src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&h=600&fit=crop"
                   alt="Scientist at an OPTM biomarker analysis lab using advanced equipment to process samples"
-                  className="rounded-2xl shadow-2xl"
+                  width="800"
+                  height="600"
+                  className="w-full h-auto max-w-full rounded-2xl shadow-2xl"
                   loading="lazy"
+                  onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
                 />
               </div>
 
