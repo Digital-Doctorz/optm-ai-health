@@ -79,7 +79,7 @@ export default function NonSurgicalKneeGuide() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call +91-9555-9555-95
@@ -282,7 +282,7 @@ export default function NonSurgicalKneeGuide() {
         <div className="max-w-3xl mx-auto px-4">
           <Shield className="w-14 h-14 mx-auto mb-5 text-green-200" />
           <h2 className="text-3xl font-bold mb-4">Get Your Personalised Non-Surgical Knee Plan</h2>
-          <p className="text-green-100 mb-8 text-lg">₹ includes 60+ biomarker tests, expert consultation, and a written treatment roadmap. Available at all 4 clinics.</p>
+          <p className="text-green-100 mb-8 text-lg">Assessment includes 60+ biomarker tests, expert consultation, and a written treatment roadmap. Available at all 4 clinics.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
             Book My Assessment
           </button>

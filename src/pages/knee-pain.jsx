@@ -79,7 +79,7 @@ export default function KneePainHub() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg"
               >
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -279,7 +279,7 @@ export default function KneePainHub() {
 
       <section className="py-20 bg-gradient-to-r from-blue-600 to-blue-800 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-4">Get a ₹ AI Knee Assessment</h2>
+          <h2 className="text-3xl font-bold mb-4">Get an AI Knee Assessment</h2>
           <p className="text-blue-100 mb-8 text-lg">Find out if your knee can heal without surgery — in a single visit.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-xl">
             Book My Assessment

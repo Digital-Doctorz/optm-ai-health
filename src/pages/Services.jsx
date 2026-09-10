@@ -219,7 +219,7 @@ export default function ServicesPage() {
             <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-6">Typical Treatment Timeline</h2>
             <div className="space-y-4">
               {[
-                { phase: "Day 1", title: "AI Assessment & Diagnosis", detail: "Book your ₹ assessment. Comprehensive blood test and physical examination. Personalised protocol designed within 24 hours." },
+                { phase: "Day 1", title: "AI Assessment & Diagnosis", detail: "Book your assessment. Comprehensive blood test and physical examination. Personalised protocol designed within 24 hours." },
                 { phase: "Week 1–4", title: "Active Treatment Phase", detail: "Phytotherapy begins. Most patients experience 30-50% pain reduction in the first 2 weeks. Cryotherapy sessions for acute pain if needed." },
                 { phase: "Week 4–12", title: "Rehabilitation & Strengthening", detail: "Movement RX sessions begin. Continued phytotherapy for deep healing. Function and mobility progressively improve." },
                 { phase: "Week 12+", title: "Maintenance & Prevention", detail: "Transition to maintenance protocol. Lifestyle and ergonomic guidance. Periodic monitoring to prevent recurrence." },
@@ -245,7 +245,7 @@ export default function ServicesPage() {
             <p className="text-lg text-gray-600 text-center mb-8">Transparent pricing — no hidden fees, no upselling</p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-green-50 rounded-xl p-6 border border-green-200">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">AI Diagnosis — ₹</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">AI Diagnosis</h3>
                 <ul className="space-y-2 text-gray-700">
                   <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Checkup</li>
                   <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>

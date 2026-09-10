@@ -245,10 +245,10 @@ export default function CervicalSpondylosisPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6 text-center">Cost of Cervical Spondylosis Treatment</h2>
-            <p className="text-lg text-gray-600 text-center mb-8">Start with a ₹ assessment — no obligation, honest prognosis</p>
+            <p className="text-lg text-gray-600 text-center mb-8">Start with an assessment — no obligation, honest prognosis</p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-purple-50 rounded-xl p-6 border border-purple-200">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment</h3>
                 <ul className="space-y-2 text-gray-700">
                   <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Head to Toe Checkup</li>
                   <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>

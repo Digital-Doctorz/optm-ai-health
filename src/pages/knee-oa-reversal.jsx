@@ -61,7 +61,7 @@ export default function KneeOAReversal() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
-                Check If My Knee Qualifies — ₹
+                Check If My Knee Qualifies
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Speak to a Specialist
@@ -278,7 +278,7 @@ export default function KneeOAReversal() {
         <div className="max-w-3xl mx-auto px-4">
           <TrendingUp className="w-12 h-12 text-green-200 mx-auto mb-4" />
           <h2 className="text-3xl font-bold mb-4">Find Out If Your OA Can Be Reversed</h2>
-          <p className="text-green-100 mb-8 text-lg">Our ₹ assessment includes 60+ biomarker tests and a personalised reversal report.</p>
+          <p className="text-green-100 mb-8 text-lg">Our assessment includes 60+ biomarker tests and a personalised reversal report.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
             Book My Reversal Assessment
           </button>

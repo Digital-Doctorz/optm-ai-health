@@ -55,7 +55,7 @@ export default function PainManagementDelhiPage() {
         highlight: "Clinic in Delhi,",
         location: "India"
       },
-      description: "Most Delhi pain clinics treat your symptoms. We find out what's actually causing them — using 60+ biomarker tests your previous doctors never ran. One visit. Real answers. For ₹.",
+      description: "Most Delhi pain clinics treat your symptoms. We find out what's actually causing them — using 60+ biomarker tests your previous doctors never ran. One visit. Real answers.",
       stats: { value: "5,000+", label: "Delhi Patients Healed" },
       icon: Award
     },
@@ -275,7 +275,7 @@ export default function PainManagementDelhiPage() {
                       className="group inline-flex items-center justify-center px-4 sm:px-6 py-3 sm:py-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold rounded-full text-sm sm:text-base hover:from-blue-700 hover:to-indigo-700 transform hover:scale-105 transition-all shadow-lg hover:shadow-xl w-full sm:w-auto"
                     >
                       <Calendar className="w-4 h-4 mr-2 group-hover:animate-bounce" />
-                      Book Consultation - ₹
+                      Book Consultation
                       <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
                     </button>
                     <a

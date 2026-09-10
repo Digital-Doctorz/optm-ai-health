@@ -260,7 +260,7 @@ export default function SciaticaTreatmentDelhi() {
                   onClick={() => window.location.href = 'tel:+911140595555'}
                   className="bg-gradient-to-r from-cyan-500 to-pink-500 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-cyan-600 hover:to-pink-600 transition-all shadow-xl transform hover:scale-105 flex items-center"
                 >
-                  Book ₹ Assessment <ArrowRight className="ml-2 w-5 h-5" />
+                  Book Assessment <ArrowRight className="ml-2 w-5 h-5" />
                 </button>
                 <a
                   href="tel:+911140595555"
@@ -651,7 +651,7 @@ export default function SciaticaTreatmentDelhi() {
                 onClick={() => window.location.href = 'tel:+911140595555'}
                 className="bg-white text-indigo-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-xl transform hover:scale-105 flex items-center justify-center"
               >
-                Book ₹ Assessment <ArrowRight className="ml-2 w-5 h-5" />
+                Book Assessment <ArrowRight className="ml-2 w-5 h-5" />
               </button>
               <a
                 href="tel:+911140595555"

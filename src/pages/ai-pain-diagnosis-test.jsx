@@ -238,7 +238,7 @@ export default function AIPainDiagnosisTest() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-gradient-to-r from-green-600 to-green-700 text-white px-10 py-5 rounded-full font-bold text-xl hover:from-green-700 hover:to-green-800 transition-all duration-300 transform hover:scale-105 shadow-2xl inline-flex items-center"
               >
-                Book Your Biomarker Test Now - ₹
+                Book Your Biomarker Test Now
                 <ArrowRight className="ml-3 w-6 h-6" />
               </button>
             </div>
@@ -421,7 +421,7 @@ export default function AIPainDiagnosisTest() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-gradient-to-r from-green-600 to-green-700 text-white px-10 py-5 rounded-full font-bold text-xl hover:from-green-700 hover:to-green-800 transition-all duration-300 transform hover:scale-105 shadow-2xl inline-flex items-center"
               >
-                Invest in Your Diagnosis Today - ₹
+                Invest in Your Diagnosis Today
                 <ArrowRight className="ml-3 w-6 h-6" />
               </button>
             </div>
@@ -824,7 +824,7 @@ export default function AIPainDiagnosisTest() {
                 className="bg-white text-green-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-2xl inline-flex items-center justify-center"
               >
                 <Calendar className="mr-3 w-6 h-6" />
-                Book Complete Assessment - ₹
+                Book Complete Assessment
               </button>
               <a
                 href="tel:+919555955595"

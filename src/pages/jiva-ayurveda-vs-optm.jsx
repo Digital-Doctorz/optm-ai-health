@@ -9,7 +9,7 @@ const faqs = [
   { q: "How is OPTM different from Jiva Ayurveda?", a: "Jiva Ayurveda follows traditional Ayurvedic principles using whole-herb preparations, pulse diagnosis, and Panchakarma detox. OPTM uses modern AI biomarker diagnostics and standardised pharmaceutical-grade phyto-molecular compounds. While Jiva offers general wellness Ayurveda, OPTM specialises in evidence-based pain management with measurable clinical outcomes." },
   { q: "Which is better for chronic pain — Jiva or OPTM?", a: "For chronic pain specifically, OPTM's approach is more targeted. Jiva treats pain as part of a general Ayurvedic imbalance. OPTM uses AI diagnostics to identify the exact biological drivers of pain — inflammation markers, muscle age, metabolic factors — and deploys specific phyto-molecular compounds at therapeutic concentrations to address them." },
   { q: "Does Jiva Ayurveda use AI or biomarker testing?", a: "No. Jiva uses traditional Ayurvedic pulse diagnosis (Nadi Pariksha) and clinical examination. OPTM is the only pain management clinic in India using AI-powered blood biomarker analysis with 60+ markers and 97% diagnostic accuracy." },
-  { q: "Is OPTM cheaper than Jiva Ayurveda?", a: "Jiva's consultation fee is ₹299 (valid 3 months), which is highly affordable. OPTM's assessment is ₹ but includes comprehensive AI biomarker testing. Full treatment costs differ: Jiva prescribes herbal medicines and Panchakarma; OPTM uses standardised phyto-molecular compounds with established clinical dosages." },
+  { q: "Is OPTM cheaper than Jiva Ayurveda?", a: "Jiva's consultation fee is ₹299 (valid 3 months), which is highly affordable. OPTM's assessment includes comprehensive AI biomarker testing. Full treatment costs differ: Jiva prescribes herbal medicines and Panchakarma; OPTM uses standardised phyto-molecular compounds with established clinical dosages." },
   { q: "Does Jiva Ayurveda have clinics near me in Delhi or Kolkata?", a: "Jiva has 120+ clinics across India including locations in Delhi NCR and a clinic in Kolkata (Sarat Bose Road). OPTM has clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Both have a presence in these cities." },
   { q: "Which approach has more scientific evidence?", a: "OPTM uses standardised pharmaceutical-grade compounds with published clinical research in peer-reviewed journals, including RCTs on curcumin-phospholipid complex (equivalent to ibuprofen for OA pain, per Cochrane Review) and standardised AKBA boswellic acids. Jiva's evidence is based on traditional Ayurvedic knowledge with some modern published research on their products." },
 ];
@@ -94,7 +94,7 @@ export default function JivaAyurvedaVsOptm() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-amber-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-amber-50 transition-all shadow-lg">
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -284,7 +284,7 @@ export default function JivaAyurvedaVsOptm() {
         <div className="max-w-3xl mx-auto px-4">
           <Shield className="w-14 h-14 mx-auto mb-5 text-amber-200" />
           <h2 className="text-3xl font-bold mb-4">Experience Modern Phyto-Molecular Pain Relief</h2>
-          <p className="text-amber-100 mb-8">₹ includes AI biomarker diagnostics + consultation. Evidence-based, drug-free, non-surgical.</p>
+          <p className="text-amber-100 mb-8">Includes AI biomarker diagnostics + consultation. Evidence-based, drug-free, non-surgical.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-amber-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-amber-50 transition-all shadow-xl">
             Book My Assessment
           </button>

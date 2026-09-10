@@ -354,7 +354,7 @@ export default function FrozenShoulderTherapyDelhi() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">Cost of Frozen Shoulder Treatment in Delhi</h2>
               <div className="grid md:grid-cols-2 gap-4">
                 <div className="bg-indigo-50 rounded-lg p-5 border border-indigo-200">
-                  <h3 className="font-bold text-gray-900 mb-2">Initial Assessment — ₹</h3>
+                  <h3 className="font-bold text-gray-900 mb-2">Initial Assessment</h3>
                   <ul className="space-y-1 text-sm text-gray-700">
                   <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Checkup</li>
                   <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
@@ -388,7 +388,6 @@ export default function FrozenShoulderTherapyDelhi() {
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Unfreeze Your Shoulder</h3>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-indigo-600 mb-2">₹/-</div>
                   <div className="text-gray-600">Complete Shoulder Mobility Assessment</div>
                 </div>
                 

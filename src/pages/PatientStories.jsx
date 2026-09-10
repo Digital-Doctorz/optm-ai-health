@@ -202,14 +202,14 @@ export default function PatientStories() {
                   Their Story Could Be Yours Next.
                 </h2>
                 <p className="text-green-100 mb-8 text-lg max-w-2xl mx-auto">
-                  Every person in these stories came to us frustrated, exhausted, and out of options. Most had tried physio, injections, and multiple consultations. For ₹, they finally got their answer. You can too.
+                  Every person in these stories came to us frustrated, exhausted, and out of options. Most had tried physio, injections, and multiple consultations. They finally got their answer. You can too.
                 </p>
 
                 <button
                   onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-xl"
                 >
-                  Book My ₹ Assessment — Start My Story
+                  Book My Assessment — Start My Story
                 </button>
                 <p className="text-green-200 text-sm mt-3">AI Diagnosis + Expert Consult + Personalised Report</p>
               </div>

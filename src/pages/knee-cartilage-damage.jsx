@@ -57,7 +57,7 @@ export default function KneeCartilageDamagePage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-red-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-red-50 transition-all shadow-lg">
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -197,7 +197,7 @@ export default function KneeCartilageDamagePage() {
             {[
               { q: "Can knee cartilage grow back naturally?", a: "Cartilage has limited natural regenerative capacity, but Grade 1–3 damage can be repaired with the right biological environment. OPTM's phyto-molecular protocol provides Type II collagen precursors, proteoglycan modulators, and anti-inflammatory compounds that stimulate chondrocyte activity for measurable regrowth." },
               { q: "What happens if you leave cartilage damage untreated?", a: "Untreated cartilage damage progresses through worsening grades — from softening (Grade 1) to full-thickness defects (Grade 4). Each stage compounds joint deterioration, eventually leading to bone-on-bone osteoarthritis and the need for knee replacement. Early intervention preserves more joint surface." },
-              { q: "Where can I get non-surgical cartilage repair near me?", a: "OPTM Healthcare offers non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹ assessment for biomarker-guided cartilage analysis." },
+              { q: "Where can I get non-surgical cartilage repair near me?", a: "OPTM Healthcare offers non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book an assessment for biomarker-guided cartilage analysis." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-rose-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-rose-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -237,7 +237,7 @@ export default function KneeCartilageDamagePage() {
       <section className="py-20 bg-gradient-to-r from-red-600 to-rose-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Don't Let Cartilage Damage Progress to Surgery</h2>
-          <p className="text-red-100 mb-8">Early treatment achieves the best results. Book now for your ₹ cartilage assessment.</p>
+          <p className="text-red-100 mb-8">Early treatment achieves the best results. Book now for your cartilage assessment.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-red-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-red-50 transition-all shadow-xl">Book My Assessment</button>
         </div>
       </section>

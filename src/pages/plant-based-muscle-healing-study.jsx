@@ -614,7 +614,7 @@ export default function PlantBasedMuscleHealingStudy() {
                 className="bg-white text-green-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-green-50 transition-all duration-300 shadow-2xl inline-flex items-center"
               >
                 <Award className="w-6 h-6 mr-3" />
-                Book Your Assessment - ₹
+                Book Your Assessment
                 <ArrowRight className="ml-3 w-6 h-6" />
               </motion.button>
 

@@ -36,14 +36,14 @@ const schema = {
   "mainEntity": [
     { "@type": "Question", "name": "Can knee osteoarthritis be reversed naturally?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Grade 1 and Grade 2 knee osteoarthritis is highly reversible (96–99% at OPTM). Grade 3 OA reverses in 89% of cases using phyto-molecular therapy, AI biomarker diagnostics, and targeted rehabilitation. Only Grade 4 bone-on-bone OA may require surgical intervention." } },
     { "@type": "Question", "name": "What is the best natural treatment for knee arthritis?", "acceptedAnswer": { "@type": "Answer", "text": "The most effective natural treatment for knee arthritis is phyto-molecular therapy — pharmaceutical-grade plant compounds that reduce inflammatory cytokines and stimulate cartilage regeneration. Combined with biomarker diagnostics and muscle rehabilitation at OPTM, this achieves 89% surgery avoidance." } },
-    { "@type": "Question", "name": "Where can I get natural knee arthritis treatment near me in India?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers natural knee arthritis treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Book a ₹ assessment at +91-9555-9555-95." } },
+    { "@type": "Question", "name": "Where can I get natural knee arthritis treatment near me in India?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers natural knee arthritis treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Book an assessment at +91-9555-9555-95." } },
   ]
 };
 
 const faqs = [
   { q: "Can knee osteoarthritis be reversed naturally?", a: "Yes. Grade 1 and 2 OA are highly reversible (96–99% at OPTM). Grade 3 reverses in 89% of cases. OPTM uses phyto-molecular therapy, AI biomarker diagnostics, and targeted muscle rehabilitation to achieve this." },
   { q: "What is the best natural treatment for knee arthritis?", a: "Pharmaceutical-grade phyto-molecular therapy — specifically boswellic acid fractions and curcumin phospholipid complexes — combined with biomarker-guided metabolic correction. This is not herbal supplementation; these are clinically validated plant compounds at therapeutic doses." },
-  { q: "Where can I get natural knee arthritis treatment near me?", a: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Call +91-9555-9555-95 or book a ₹ assessment online." },
+  { q: "Where can I get natural knee arthritis treatment near me?", a: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Call +91-9555-9555-95 or book an assessment online." },
   { q: "Is it scientifically proven that knee osteoarthritis can reverse?", a: "Yes. Multiple peer-reviewed studies confirm cartilage has regenerative capacity when inflammation is controlled and the right biological environment is restored. OPTM's phyto-molecular protocol creates that environment." },
   { q: "What does 'natural treatment' mean at OPTM?", a: "We use highly concentrated, clinically tested plant-based compounds — not herbal teas or supplements. These are medicinal-grade phyto-molecular formulations targeting specific inflammatory and regenerative pathways." },
   { q: "How do I know if my OA grade qualifies for natural reversal?", a: "Grade 1 and 2 are highly reversible. Grade 3 reverses in 89% of our patients. Grade 4 (complete bone-on-bone contact on imaging) may require surgery — we assess this at the first visit." },
@@ -95,7 +95,7 @@ export default function KneeOANaturalTreatment() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg">
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -234,7 +234,7 @@ export default function KneeOANaturalTreatment() {
             {[
               {
                 q: "Can knee arthritis be cured without surgery?",
-                a: "Yes — for Grade 1, 2, and most Grade 3 knee osteoarthritis. OPTM Healthcare uses phyto-molecular therapy and AI biomarker diagnostics to reverse OA naturally. 89% of 10,000+ patients avoided surgery. Call +91-9555-9555-95 to book a ₹ assessment."
+                a: "Yes — for Grade 1, 2, and most Grade 3 knee osteoarthritis. OPTM Healthcare uses phyto-molecular therapy and AI biomarker diagnostics to reverse OA naturally. 89% of 10,000+ patients avoided surgery. Call +91-9555-9555-95 to book an assessment."
               },
               {
                 q: "What natural treatment works for knee osteoarthritis near me?",
@@ -279,7 +279,7 @@ export default function KneeOANaturalTreatment() {
             {[
               { q: "What is the best natural remedy for knee arthritis?", a: "The most clinically proven natural approach is pharmaceutical-grade phyto-molecular therapy — specifically AKBA boswellic acids (Boswellia serrata) and curcumin-phospholipid complexes. These are not supplements; they are medicinal-grade, standardised compounds with 12+ RCTs behind them. Combined with biomarker diagnostics and muscle rehabilitation at OPTM, this achieves 89% surgery avoidance in Grade 1–3 OA." },
               { q: "Can knee osteoarthritis go away on its own?", a: "No — OA will not resolve spontaneously without active intervention. However, it CAN be reversed with the right biological protocol. The key is eliminating inflammatory cytokines, restoring synovial fluid, and activating chondrocyte matrix synthesis. This requires targeted medical treatment, not simply rest or time." },
-              { q: "How do I know if my knee osteoarthritis can be reversed?", a: "Grade 1 and 2 OA reverses in 96–99% of OPTM cases. Grade 3 reverses in 89%. Grade 4 (complete bone-on-bone contact on X-ray/MRI) may need surgery. A ₹ biomarker assessment at OPTM will give you an honest grading and prognosis within your first visit." },
+              { q: "How do I know if my knee osteoarthritis can be reversed?", a: "Grade 1 and 2 OA reverses in 96–99% of OPTM cases. Grade 3 reverses in 89%. Grade 4 (complete bone-on-bone contact on X-ray/MRI) may need surgery. A biomarker assessment at OPTM will give you an honest grading and prognosis within your first visit." },
               { q: "What foods and supplements help reverse knee osteoarthritis?", a: "Standard glucosamine and chondroitin supplements have inconsistent clinical evidence. The most effective compounds are medicinal-grade: AKBA boswellic acids, curcumin-phospholipid complexes, and andrographolide — not available over the counter at therapeutic doses. Dietary changes alone are insufficient to reverse established OA. OPTM's protocol combines medicinal phytochemicals with biomarker-guided metabolic correction including Vitamin D optimisation, uric acid control, and blood sugar management." },
               { q: "How long does it take for natural knee treatment to show results?", a: "Pain reduction: 2–3 weeks. Structural improvement (measurable by biomarkers): 4–8 weeks. MRI-visible cartilage changes: 12–16 weeks. This is significantly faster than post-surgical recovery (6–12 months) and the pain relief is from actual healing, not masking." },
               { q: "Is physiotherapy enough to treat knee osteoarthritis?", a: "Physiotherapy addresses muscular weakness and joint mechanics, which is important, but it does not address the metabolic dysfunction, inflammatory cytokine levels, or cartilage degeneration pathways driving OA. Most OPTM patients have already tried physiotherapy. OPTM's biomarker panel finds what physio missed." },
@@ -312,7 +312,7 @@ export default function KneeOANaturalTreatment() {
       <section className="py-20 bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Find Out If Your OA Can Be Reversed</h2>
-          <p className="text-blue-100 mb-8">₹ assessment includes biomarker testing, AI diagnostics, and an honest prognosis.</p>
+          <p className="text-blue-100 mb-8">Assessment includes biomarker testing, AI diagnostics, and an honest prognosis.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-xl">
             Book My Assessment
           </button>

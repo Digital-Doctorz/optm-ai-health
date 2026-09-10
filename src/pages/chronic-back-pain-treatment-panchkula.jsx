@@ -312,7 +312,7 @@ export default function ChronicBackPainPanchkula() {
                   onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-white text-red-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition-all duration-300 shadow-2xl flex items-center justify-center group"
                 >
-                  Book ₹ Back Pain Assessment
+                  Book Back Pain Assessment
                   <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </button>
                 <a
@@ -787,7 +787,7 @@ export default function ChronicBackPainPanchkula() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-red-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition-all duration-300 shadow-2xl"
               >
-                Book ₹ Comprehensive Assessment
+                Book Comprehensive Assessment
               </button>
               <a
                 href="tel:+919555955595"

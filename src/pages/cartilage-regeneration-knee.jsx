@@ -64,7 +64,7 @@ export default function CartilageRegenerationKnee() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-emerald-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-emerald-50 transition-all shadow-lg">
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -204,7 +204,7 @@ export default function CartilageRegenerationKnee() {
             {[
               { q: "Can knee cartilage be repaired without surgery?", a: "Yes, for Grade 1–3 cartilage damage. OPTM Healthcare's phyto-molecular protocol uses clinically tested plant compounds (AKBA boswellic acids, curcumin-phospholipid complexes) to reduce inflammation and activate cartilage cell repair. MRI-visible results at 12–16 weeks. Call +91-9555-9555-95." },
               { q: "What is the fastest way to repair knee cartilage naturally?", a: "The fastest evidence-based approach is pharmaceutical-grade phyto-molecular therapy combined with biomarker-guided metabolic correction and targeted muscle rehabilitation. Pain relief begins in 2–3 weeks. Structural repair is MRI-visible by Week 12. OPTM offers this at clinics in Delhi, Kolkata, and Panchkula." },
-              { q: "Where can I get knee cartilage treatment near me?", a: "OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹ assessment for full biomarker testing." },
+              { q: "Where can I get knee cartilage treatment near me?", a: "OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book an assessment for full biomarker testing." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-emerald-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-emerald-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -251,7 +251,7 @@ export default function CartilageRegenerationKnee() {
       <section className="py-20 bg-gradient-to-r from-emerald-600 to-teal-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Start Your Cartilage Repair Journey</h2>
-          <p className="text-emerald-100 mb-8">₹ includes 60+ biomarker tests, expert assessment, and a personalised phyto-molecular repair protocol.</p>
+          <p className="text-emerald-100 mb-8">Includes 60+ biomarker tests, expert assessment, and a personalised phyto-molecular repair protocol.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-emerald-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-emerald-50 transition-all shadow-xl">
             Book My Assessment
           </button>

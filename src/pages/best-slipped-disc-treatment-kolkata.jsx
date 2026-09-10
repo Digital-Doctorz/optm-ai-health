@@ -259,7 +259,6 @@ export default function BestSlippedDiscTreatmentKolkata() {
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Avoid Spine Surgery</h3>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-red-600 mb-2">₹/-</div>
                   <div className="text-gray-600">Complete Spine Assessment</div>
                 </div>
                 

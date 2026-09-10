@@ -57,7 +57,7 @@ export default function KneeTendonitisPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-orange-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition-all shadow-lg">
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -177,7 +177,7 @@ export default function KneeTendonitisPage() {
             {[
               { q: "What is the fastest way to heal knee tendonitis?", a: "Healing patellar or quadriceps tendonitis requires combining anti-inflammatory therapy with targeted loading. OPTM's phyto-molecular compounds (collagen precursors, silica, proteolytic enzymes) accelerate tendon matrix repair while Movement RX prescribes the precise load to stimulate — not irritate — the tendon." },
               { q: "How is tendonitis different from tendonosis?", a: "Tendonitis is acute inflammation of the tendon, often from overuse. Tendonosis is chronic degeneration without significant inflammation — the tendon has begun to break down at a cellular level. Our biomarker panel distinguishes them because they require different treatment approaches." },
-              { q: "Where can I get non-surgical knee tendonitis treatment near me?", a: "OPTM Healthcare treats knee tendonitis at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹ assessment for biomarker-guided tendon recovery planning." },
+              { q: "Where can I get non-surgical knee tendonitis treatment near me?", a: "OPTM Healthcare treats knee tendonitis at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book an assessment for biomarker-guided tendon recovery planning." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-orange-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-orange-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -217,7 +217,7 @@ export default function KneeTendonitisPage() {
       <section className="py-20 bg-gradient-to-r from-orange-500 to-amber-600 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Tired of Tendon Pain Ruining Your Training?</h2>
-          <p className="text-orange-100 mb-8">Book your ₹ assessment and get a personalised tendon recovery plan.</p>
+          <p className="text-orange-100 mb-8">Book your assessment and get a personalised tendon recovery plan.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-orange-600 px-10 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition-all shadow-xl">Book My Assessment</button>
         </div>
       </section>

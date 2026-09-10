@@ -301,7 +301,7 @@ export default function PainManagementPanchkula() {
                 className="group bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 shadow-2xl flex items-center justify-center"
               >
                 <Calendar className="mr-2 w-5 h-5" />
-                Book ₹ Assessment
+                Book Assessment
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </button>
               <a
@@ -406,7 +406,7 @@ export default function PainManagementPanchkula() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-3xl lg:text-5xl font-bold mb-4">
-                Here's Exactly What Happens When You Book Your ₹ Assessment
+                Here's Exactly What Happens When You Book Your Assessment
               </h2>
               <p className="text-xl text-gray-300 max-w-3xl mx-auto">
                 No mystery. No overwhelm. Four clear steps — and by the end of step two, you'll understand your pain better than you ever have. That's a promise.
@@ -692,7 +692,7 @@ export default function PainManagementPanchkula() {
               The Tricity Region Deserves Better Than "Just Manage It."
             </h2>
             <p className="text-xl lg:text-2xl mb-8 text-gray-100">
-              500+ Panchkula and Chandigarh patients chose to find out the truth about their pain — and reversed it naturally. For ₹, you get the most comprehensive pain diagnosis available anywhere in North India. Come find out what's actually wrong.
+              500+ Panchkula and Chandigarh patients chose to find out the truth about their pain — and reversed it naturally. You get the most comprehensive pain diagnosis available anywhere in North India. Come find out what's actually wrong.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center mb-10">
@@ -701,7 +701,7 @@ export default function PainManagementPanchkula() {
                 className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 shadow-2xl flex items-center justify-center"
               >
                 <Calendar className="mr-2 w-5 h-5" />
-                Book ₹ Comprehensive Assessment
+                Book Comprehensive Assessment
               </button>
               <a
                 href="tel:+919555955595"
@@ -767,7 +767,7 @@ export default function PainManagementPanchkula() {
 
       <SEOPageOptimizer
         title="Pain Management Panchkula – Non-Surgical, Drug-Free Clinic | Dr. Apurba Ganguly"
-        description="OPTM Panchkula offers non-surgical pain management in Tricity. AI biomarker diagnostics + phyto-molecular therapy. Avoid surgery. 100,000+ patients. Book ₹ assessment."
+        description="OPTM Panchkula offers non-surgical pain management in Tricity. AI biomarker diagnostics + phyto-molecular therapy. Avoid surgery. 100,000+ patients. Book assessment."
         keywords="pain management Panchkula, pain specialist Panchkula, non-surgical pain clinic Panchkula, chronic pain treatment Panchkula, back pain treatment Panchkula, knee pain treatment Panchkula, Tricity pain management"
         schemaData={{
           "@context": "https://schema.org",
