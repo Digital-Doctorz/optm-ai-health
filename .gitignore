@@ -44,3 +44,6 @@ coverage/
 # Scratch directory
 scratch/
 base44/.app.jsonc
+
+# Diagnostic run output (regenerated on each prerender-diag run)
+scripts/diag-results.json

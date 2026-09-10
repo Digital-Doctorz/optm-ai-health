@@ -142,7 +142,7 @@ export function getBlogRoutes() {
       authorBio: p.authorBio || '',
       authorTitle: p.authorTitle || '',
       authorImage: p.authorImage || '',
-      datePublished: p.date || p.publishedAt,
+      datePublished: p.publicationDate || (p.date ? new Date(p.date).toISOString().split('T')[0] : '2020-01-01'),
       image: p.image || p.featuredImage,
       slug: p.id,
     };

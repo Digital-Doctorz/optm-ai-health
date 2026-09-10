@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { SITE_BASE_URL, getPageTitle, getPageDescription, normalizePath } from '@/utils/seoConfig';
+import { SITE_BASE_URL, normalizePath } from '@/seo/constants';
+import { STATIC_TITLES, STATIC_DESCRIPTIONS } from '@/seo/constants';
 
 /**
  * PageSchema — Injects per-page structured data (MedicalWebPage, FAQPage, BreadcrumbList)
@@ -25,8 +26,8 @@ export default function PageSchema({
   const location = useLocation();
   const path = normalizePath(location.pathname);
   const canonicalUrl = `${SITE_BASE_URL}${path === '/' ? '' : path}`;
-  const title = getPageTitle(path);
-  const description = getPageDescription(path);
+  const title = STATIC_TITLES[path] || document.title || 'OPTM Healthcare';
+  const description = STATIC_DESCRIPTIONS[path] || '';
 
   useEffect(() => {
     const tag = 'page-schema';

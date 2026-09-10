@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useMemo } from "react";
 import { Phone, Menu, ChevronDown, X } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { LanguageProvider, useLanguage } from './components/hooks/useLanguage';
@@ -6,12 +6,12 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const LanguageSelector = React.lazy(() => import('./components/LanguageSelector'));
 const ApolloTracker = React.lazy(() => import('./components/ApolloTracker'));
-import AppointmentModal from './components/AppointmentModal';
-import FloatingReviews from './components/FloatingReviews';
-import MetaTagsManager from './components/MetaTagsManager';
-import StaticGEOSchema from './components/StaticGEOSchema';
-import NoScriptSEO from './components/NoScriptSEO';
-import MedicalBusinessSchema from './components/MedicalBusinessSchema';
+const AppointmentModal = React.lazy(() => import('./components/AppointmentModal'));
+const FloatingReviews = React.lazy(() => import('./components/FloatingReviews'));
+const MetaTagsManager = React.lazy(() => import('./components/MetaTagsManager'));
+const StaticGEOSchema = React.lazy(() => import('./components/StaticGEOSchema'));
+const NoScriptSEO = React.lazy(() => import('./components/NoScriptSEO'));
+const MedicalBusinessSchema = React.lazy(() => import('./components/MedicalBusinessSchema'));
 const FloatingWhatsAppButton = React.lazy(() => import('./components/FloatingWhatsAppButton'));
 const ResourceHints = React.lazy(() => import('./components/ResourceHints'));
 const StickyMobileCTA = React.lazy(() => import('./components/StickyMobileCTA'));
@@ -71,7 +71,7 @@ const LayoutContent = ({ children, currentPageName }) => {
   }
 
   // Get active route dynamically to match active location context
-  const getActiveRoute = (basePath) => {
+  const getActiveRoute = useMemo(() => (basePath) => {
     if (activeCity === "kolkata") {
       if (basePath === "slipped-disc") return "/best-slipped-disc-treatment-kolkata";
       if (basePath === "back-pain") return "/chronic-back-pain-treatment-kolkata";
@@ -108,7 +108,7 @@ const LayoutContent = ({ children, currentPageName }) => {
     if (basePath === "sciatica") return "/sciatica";
     
     return "/";
-  };
+  }, [activeCity]);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -126,7 +126,7 @@ const LayoutContent = ({ children, currentPageName }) => {
     { name: t('nav.panchkula'), href: "/panchkula" },
   ];
 
-  const navCategories = [
+  const navCategories = useMemo(() => [
     {
       title: t('footer.spineBackTitle'),
       items: [
@@ -178,7 +178,7 @@ const LayoutContent = ({ children, currentPageName }) => {
         { name: "Knee OA Reversal", href: "/knee-oa-reversal" }
       ]
     }
-  ];
+  ], [t, getActiveRoute]);
 
   const sciencePages = [
     { name: t('conditions.bioMusculoIndex'), href: "/bio-musculo-index" },
@@ -188,10 +188,18 @@ const LayoutContent = ({ children, currentPageName }) => {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <StaticGEOSchema />
-      <NoScriptSEO />
-      <MedicalBusinessSchema location="all" />
-      <MetaTagsManager />
+      <React.Suspense fallback={null}>
+        <StaticGEOSchema />
+      </React.Suspense>
+      <React.Suspense fallback={null}>
+        <NoScriptSEO />
+      </React.Suspense>
+      <React.Suspense fallback={null}>
+        <MedicalBusinessSchema location="all" />
+      </React.Suspense>
+      <React.Suspense fallback={null}>
+        <MetaTagsManager />
+      </React.Suspense>
       <React.Suspense fallback={null}>
         <ApolloTracker />
       </React.Suspense>
@@ -717,7 +725,9 @@ const LayoutContent = ({ children, currentPageName }) => {
           onClose={() => setIsBookingModalOpen(false)}
         />
       </React.Suspense>
-      <FloatingReviews />
+      <React.Suspense fallback={null}>
+        <FloatingReviews />
+      </React.Suspense>
     </div>
   );
 };

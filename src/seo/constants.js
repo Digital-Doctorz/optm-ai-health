@@ -296,7 +296,8 @@ export const STATIC_TITLES = {
   '/kolkata-osteoarthritis-clinic': 'Knee Pain Clinic Kolkata | OA Specialist | OPTM',
 
   '/sciatica-treatment-delhi': 'Sciatica Treatment Delhi | Nerve Pain Relief | OPTM',
-  '/sciatica-treatment-kolkata': 'Sciatica Treatment Kolkata | Non-Surgical Nerve Relief',  '/sciatica-treatment-panchkula': 'Sciatica Treatment Panchkula | Non-Surgical Pain Relief',
+  '/sciatica-treatment-kolkata': 'Sciatica Treatment Kolkata | Non-Surgical Nerve Relief',
+  '/sciatica-treatment-panchkula': 'Sciatica Treatment Panchkula | Non-Surgical Pain Relief',
 
   '/fibrosis-massage-delhi': 'Fibrosis Massage Delhi | Scar Tissue Relief | OPTM',
   '/fibrosis-massage-kolkata': 'Fibrosis Massage Kolkata | Scar Tissue Relief',

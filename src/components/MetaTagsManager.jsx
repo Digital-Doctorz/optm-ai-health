@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { getPageTitle, getPageDescription, shouldIndexPage, normalizePath, SITE_BASE_URL } from '@/utils/seoConfig';
+import { getTitle as getPageTitle, getDescription as getPageDescription } from '@/seo/metadata';
+import { shouldIndexPage, normalizePath, SITE_BASE_URL } from '@/seo/constants';
 
 // Keywords lookup — titles & descriptions come from seoConfig.js
 const pageKeywords = {
