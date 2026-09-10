@@ -1,9 +1,12 @@
+const LOGO_URL =
+  'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png';
+
 export const generateMedicalBusinessSchema = (location = null) => {
   const baseSchema = {
     "@context": "https://schema.org",
     "@type": "MedicalBusiness",
     "name": "OPTM Healthcare",
-    "image": "https://optmhealthcare.com/logo.png",
+    "image": LOGO_URL,
     "@id": "https://optmhealthcare.com",
     "url": "https://optmhealthcare.com",
     "telephone": "+91-9876543210", // Placeholder
@@ -60,7 +63,7 @@ export const generateArticleSchema = ({ title, description, image, datePublished
     "@type": "Article",
     "headline": title,
     "description": description,
-    "image": image || "https://optmhealthcare.com/logo.png",
+    "image": image || LOGO_URL,
     "author": {
       "@type": "Person",
       "name": author || "OPTM Healthcare"
@@ -70,7 +73,7 @@ export const generateArticleSchema = ({ title, description, image, datePublished
       "name": "OPTM Healthcare",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://optmhealthcare.com/logo.png"
+        "url": LOGO_URL
       }
     },
     "datePublished": datePublished || new Date().toISOString().split('T')[0]

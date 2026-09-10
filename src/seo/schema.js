@@ -488,7 +488,7 @@ export function getArticleSchema({ title, description, image, datePublished, aut
     author: {
       '@type': 'Person',
       name: author || 'OPTM Healthcare Editorial Team',
-      ...(authorImage ? { image: authorImage } : {}),
+      ...(authorImage ? { image: /^https?:\/\//.test(authorImage) ? authorImage : `${SITE_BASE_URL}${authorImage.startsWith('/') ? '' : '/'}${authorImage}` } : {}),
       ...(profile.url ? { url: profile.url } : {}),
       ...(profile.sameAs && profile.sameAs.length ? { sameAs: profile.sameAs } : {}),
     },

@@ -24,6 +24,8 @@ export default function BlogCard({ post }) {
               <img 
                 src={post.featuredImage}
                 alt={post.title} 
+                width="800"
+                height="500"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 loading="lazy"
                 onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}

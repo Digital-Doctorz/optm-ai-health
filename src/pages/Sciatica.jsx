@@ -291,12 +291,12 @@ export default function SciaticaPage() {
               transition={{ duration: 0.8 }}
               viewport={{ once: true }}
             >
-              <img
-                src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=800&q=80"
-                alt="Diagram showing sciatic nerve compression due to muscle degeneration"
+<img
+                src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80"
+                alt="Sciatica patient receiving non-surgical nerve pain treatment at OPTM Healthcare"
                 width="800"
                 height="533"
-                className="rounded-2xl shadow-xl"
+                className="w-full h-auto max-w-full rounded-2xl shadow-2xl"
                 loading="lazy"
                 onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.currentTarget); img.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
               />
