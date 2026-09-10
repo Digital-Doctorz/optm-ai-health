@@ -165,7 +165,7 @@ export default function Kolkata() {
               <p className="mt-4 text-gray-600">Conveniently located at Rash Behari Avenue in Gariahat, serving patients from Ballygunge, Tollygunge, Jadavpur, Lake Gardens, and all areas of Kolkata and West Bengal.</p>
             </div>
             <button onClick={() => setIsBookingModalOpen(true)} className="bg-purple-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-purple-700 transition text-center whitespace-nowrap">
-              Book ₹ Assessment
+              Book Assessment
             </button>
           </div>
         </div>

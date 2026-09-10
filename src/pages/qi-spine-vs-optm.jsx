@@ -14,7 +14,7 @@ const faqs = [
   { q: "Does QI Spine use AI diagnostics?", a: "QI Spine uses Digital Spine Analysis (DSA), a mechanical spine function test. OPTM uses AI-powered blood biomarker analysis testing 60+ markers — including cytokines, muscle age biomarkers, and metabolic indicators — which provides deeper biological insight than mechanical testing alone." },
   { q: "Does QI Spine offer phyto-molecular therapy?", a: "No. QI Spine's approach is based on mechanical rehabilitation, physiotherapy, and Frequency Specific Micro-currents. OPTM is the only clinic in India combining AI biomarker diagnostics with standardised phyto-molecular therapy using pharmaceutical-grade plant compounds." },
   { q: "Which clinic should I choose for knee pain — QI Spine or OPTM?", a: "QI Spine specialises in spine and neck conditions only. For knee pain, osteoarthritis, frozen shoulder, sciatica, or joint conditions, OPTM is the appropriate choice as we treat the full musculoskeletal system." },
-  { q: "Is OPTM or QI Spine more affordable?", a: "QI Spine's consultation fee is ₹500-1,000 with a free first appointment. OPTM's initial assessment is ₹ including AI biomarker diagnostics. Full treatment costs depend on your condition; OPTM's phyto-molecular therapy typically costs ₹15,000-50,000 for a complete protocol." },
+  { q: "Is OPTM or QI Spine more affordable?", a: "QI Spine's consultation fee is ₹500-1,000 with a free first appointment. OPTM's initial assessment includes AI biomarker diagnostics. Full treatment costs depend on your condition; OPTM's phyto-molecular therapy typically costs ₹15,000-50,000 for a complete protocol." },
 ];
 
 export default function QiSpineVsOptm() {
@@ -97,7 +97,7 @@ export default function QiSpineVsOptm() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg">
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -280,7 +280,7 @@ export default function QiSpineVsOptm() {
         <div className="max-w-3xl mx-auto px-4">
           <Shield className="w-14 h-14 mx-auto mb-5 text-blue-200" />
           <h2 className="text-3xl font-bold mb-4">Get an AI-Powered Second Opinion</h2>
-          <p className="text-blue-100 mb-8">₹ includes 60+ biomarker tests + AI diagnostics + personalised treatment plan. No referral needed.</p>
+          <p className="text-blue-100 mb-8">Includes 60+ biomarker tests + AI diagnostics + personalised treatment plan. No referral needed.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-xl">
             Book My Assessment
           </button>

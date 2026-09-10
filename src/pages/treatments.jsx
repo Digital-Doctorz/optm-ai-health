@@ -180,7 +180,7 @@ export default function TreatmentsPage() {
   ];
 
   const faqData = [
-    { q: "How do I know which treatment is right for my condition?", a: "Start with our AI biomarker assessment (₹). This comprehensive blood analysis identifies the exact root cause of your pain with 97% accuracy. Based on the results, our clinicians will recommend the most effective treatment protocol for your specific condition." },
+    { q: "How do I know which treatment is right for my condition?", a: "Start with our AI biomarker assessment. This comprehensive blood analysis identifies the exact root cause of your pain with 97% accuracy. Based on the results, our clinicians will recommend the most effective treatment protocol for your specific condition." },
     { q: "How long does it take to see results?", a: "Most patients experience significant improvement within 2-4 weeks of starting treatment. Complete recovery typically takes 8-16 weeks depending on the condition's severity and duration. We monitor progress with regular biomarker assessments." },
     { q: "Are all treatments available at all clinics?", a: "Yes. Our full range of treatments is available at all three OPTM Healthcare clinics: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). All clinics follow the same evidence-based protocols." },
     { q: "What if I've already tried physiotherapy or other treatments?", a: "Many of our patients have tried multiple treatments before coming to us. Our approach is fundamentally different because we start with AI biomarker diagnostics to identify the root cause — something no other treatment approach does. This allows us to treat conditions that haven't responded to conventional care." },
@@ -247,7 +247,7 @@ export default function TreatmentsPage() {
                 to="/#locations"
                 className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-xl"
               >
-                Book Complete Assessment - ₹/-
+                Book Complete Assessment
               </Link>
               <button className="border-2 border-white/40 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/10 transition-all duration-300 backdrop-blur-sm">
                 Download Treatment Guide
@@ -466,7 +466,7 @@ export default function TreatmentsPage() {
                 href="tel:+919555955595"
                 className="bg-white text-green-700 px-4 sm:px-6 lg:px-8 py-2 sm:py-3 lg:py-4 rounded-full font-bold text-sm sm:text-base lg:text-lg hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-xl inline-block"
               >
-                Call to Book Assessment - ₹/-
+                Call to Book Assessment
               </a>
               <button className="border-2 border-white text-white px-4 sm:px-6 lg:px-8 py-2 sm:py-3 lg:py-4 rounded-full font-bold text-sm sm:text-base lg:text-lg hover:bg-white hover:text-green-700 transition-all duration-300">
                 Download Free Treatment Guide
@@ -525,7 +525,7 @@ export default function TreatmentsPage() {
             <p className="text-lg text-gray-600 text-center mb-8">Affordable, transparent pricing with no hidden costs</p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 shadow-md border border-gray-200">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment</h3>
                 <ul className="space-y-2 text-gray-700">
                   <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Checkup</li>
                   <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>

@@ -53,7 +53,7 @@ export default function BiomarkerDiagnosticsPage() {
               onClick={() => window.location.href = 'tel:+919555955595'}
               className="bg-white text-indigo-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-indigo-50 transition-all duration-300 transform hover:scale-105 shadow-xl"
             >
-              Book Your Biomarker Test - ₹
+              Book Your Biomarker Test
             </button>
           </motion.div>
         </div>

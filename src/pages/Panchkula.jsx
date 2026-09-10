@@ -67,7 +67,7 @@ export default function Panchkula() {
         highlight: "Root-Cause Diagnosis",
         location: "& Treatment",
       },
-      description: "Most Tricity patients come to us after months of physiotherapy, painkillers that stopped working, and being told surgery is the only option. Our AI reads 60+ biomarkers from your blood and pinpoints what everyone else missed — in one session, for ₹. Serving Chandigarh, Zirakpur & all of Tricity.",
+      description: "Most Tricity patients come to us after months of physiotherapy, painkillers that stopped working, and being told surgery is the only option. Our AI reads 60+ biomarkers from your blood and pinpoints what everyone else missed — in one session. Serving Chandigarh, Zirakpur & all of Tricity.",
       stats: { value: "5,000+", label: "Tricity Patients Healed" },
       icon: Brain
     }
@@ -311,7 +311,7 @@ export default function Panchkula() {
                       className="group inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-green-600 to-teal-600 text-white font-bold rounded-full text-sm sm:text-base hover:from-green-700 hover:to-teal-700 transform hover:scale-105 transition-all shadow-lg hover:shadow-xl"
                     >
                       <Calendar className="w-4 h-4 mr-2 group-hover:animate-bounce" />
-                      Call Consultation - ₹
+                      Call Consultation
                       <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
                     </a>
                     <a
@@ -668,14 +668,14 @@ export default function Panchkula() {
 
                 <div className="text-center">
                   <div className="bg-green-100 rounded-lg p-4 mb-4">
-                    <p className="text-green-800 font-bold text-xl">Complete Assessment - ₹</p>
+                    <p className="text-green-800 font-bold text-xl">Complete Assessment</p>
                     <p className="text-green-600 text-sm">AI Diagnosis + Full Consultation</p>
                   </div>
                   <a
                     href="tel:+919555955595"
                     className="w-full bg-gradient-to-r from-green-600 to-green-700 text-white font-bold py-3 px-6 rounded-full hover:from-green-700 hover:to-green-800 transition-all shadow-lg block text-center"
                   >
-                    Call to Book - ₹
+                    Call to Book
                   </a>
                   <div className="mt-3">
                     <a
@@ -734,7 +734,7 @@ export default function Panchkula() {
                   className="inline-flex items-center justify-center px-8 py-4 bg-white text-green-700 font-bold rounded-full text-lg hover:bg-green-50 transition-all shadow-xl hover:shadow-2xl"
                 >
                   <Calendar className="w-5 h-5 mr-2" />
-                  Book ₹ Assessment
+                  Book Assessment
                 </a>
                 <button
                   onClick={() => setIsBookingModalOpen(true)}

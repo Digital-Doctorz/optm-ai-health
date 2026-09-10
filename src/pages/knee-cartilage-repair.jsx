@@ -58,7 +58,7 @@ export default function KneeCartilageRepair() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:+919555955595" className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg inline-flex items-center justify-center">
-                Call to Book Assessment – ₹
+                Call to Book Assessment
               </a>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -180,7 +180,7 @@ export default function KneeCartilageRepair() {
             {[
               { q: "Can knee cartilage regenerate without surgery?", a: "Yes. With phyto-molecular therapy targeting the synovial environment, chondrocytes resume cartilage production. 72% of OPTM patients show MRI-confirmed regrowth." },
               { q: "What is the best non-surgical treatment for cartilage damage?", a: "OPTM's biomarker-guided phyto-molecular protocol — it restores the joint environment and activates natural regeneration, unlike PRP or supplements." },
-              { q: "How much does cartilage regeneration cost in India?", a: "OPTM's comprehensive assessment is ₹. Full treatment packages are significantly less than surgery (₹1.5–3 lakhs) or stem cell therapy (₹2–5 lakhs)." },
+              { q: "How much does cartilage regeneration cost in India?", a: "OPTM's comprehensive assessment includes biomarker-guided analysis and a personalised regeneration plan. Full treatment packages are significantly less than surgery (₹1.5–3 lakhs) or stem cell therapy (₹2–5 lakhs)." },
               { q: "Is cartilage regrowth proven by MRI?", a: "Yes. OPTM's clinical studies show measurable increases in cartilage volume and joint space width on pre- and post-treatment MRI scans." },
             ].map((item, i) => (
               <div key={i} className="bg-white rounded-xl p-5 border border-teal-100">
@@ -277,7 +277,7 @@ export default function KneeCartilageRepair() {
       <section className="py-20 bg-gradient-to-r from-teal-600 to-cyan-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Start Your Cartilage Regeneration Programme</h2>
-          <p className="text-teal-100 mb-8 text-lg">₹ comprehensive assessment — biomarkers, diagnosis, personalised regeneration plan.</p>
+          <p className="text-teal-100 mb-8 text-lg">Comprehensive assessment — biomarkers, diagnosis, personalised regeneration plan.</p>
           <a href="tel:+919555955595" className="bg-white text-teal-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-xl inline-block mt-4">
             Call to Book
           </a>

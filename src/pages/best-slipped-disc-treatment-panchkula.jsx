@@ -68,7 +68,7 @@ export default function SlippedDiscTreatmentPanchkula() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-full font-bold text-lg transition-all shadow-xl flex items-center justify-center group"
               >
-                Book ₹ Assessment
+                Book Assessment
                 <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </button>
               <a

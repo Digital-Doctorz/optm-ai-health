@@ -61,7 +61,7 @@ export default function KneeBursitisPage() {
             </div>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-purple-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-purple-50 transition-all shadow-lg">
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -198,7 +198,7 @@ export default function KneeBursitisPage() {
             {[
               { q: "What is the fastest way to get rid of knee bursitis?", a: "The fastest evidence-based approach is targeted anti-inflammatory therapy combined with activity modification. OPTM's phyto-molecular compounds (curcumin-phospholipid, boswellic acids) reduce bursal inflammation within 2-3 weeks, often without need for aspiration or cortisone. Call +91-9555-9555-95." },
               { q: "Can knee bursitis heal on its own?", a: "Mild acute bursitis may resolve with rest and ice within 1-2 weeks. However, chronic or recurrent bursitis requires addressing the underlying cause — muscle imbalance, overuse patterns, or biomechanical issues — which OPTM's Bio-Musculo Index identifies through AI-guided assessment." },
-              { q: "Where can I get non-surgical knee bursitis treatment near me?", a: "OPTM Healthcare specialises in non-surgical bursitis treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹ assessment for full inflammation biomarker profiling." },
+              { q: "Where can I get non-surgical knee bursitis treatment near me?", a: "OPTM Healthcare specialises in non-surgical bursitis treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book an assessment for full inflammation biomarker profiling." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-purple-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-purple-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -239,7 +239,7 @@ export default function KneeBursitisPage() {
       <section className="py-20 bg-gradient-to-r from-purple-600 to-purple-800 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Stop Living Around Knee Pain</h2>
-          <p className="text-purple-100 mb-8">Book your ₹ assessment — biomarker profiling + expert consultation in one visit.</p>
+          <p className="text-purple-100 mb-8">Book your assessment — biomarker profiling + expert consultation in one visit.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-purple-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-purple-50 transition-all shadow-xl">
             Book My Assessment
           </button>

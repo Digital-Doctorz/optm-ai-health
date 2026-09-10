@@ -269,7 +269,7 @@ const BioMuscleIndexPage = () => {
                   onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-gradient-to-r from-green-600 to-emerald-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-700 hover:to-emerald-700 transition-all duration-300 transform hover:scale-105 shadow-xl inline-flex items-center"
                 >
-                  Get Your BioLeg Assessment - ₹
+                  Get Your BioLeg Assessment
                   <ArrowRight className="ml-2 w-5 h-5" />
                 </button>
                 <p className="text-sm text-gray-500 mt-3">Includes comprehensive biomarker panel + expert consultation</p>
@@ -508,7 +508,7 @@ const BioMuscleIndexPage = () => {
               className="bg-white text-green-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-2xl inline-flex items-center"
             >
               <Calendar className="mr-3 w-5 h-5" />
-              Book My ₹ BioLeg Assessment
+              Book My BioLeg Assessment
             </button>
             <a
               href="tel:+919555955595"

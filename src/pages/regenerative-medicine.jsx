@@ -52,7 +52,7 @@ export default function RegenerativeMedicinePage() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Regenerative Medicine India – Phyto-Molecular Therapy | OPTM Healthcare"
-        description="India's advanced regenerative medicine with AI diagnostics + phyto-molecular therapy. Natural tissue repair without injections or stem cells. Treats arthritis, disc issues, cartilage damage. Book ₹ assessment."
+        description="India's advanced regenerative medicine with AI diagnostics + phyto-molecular therapy. Natural tissue repair without injections or stem cells. Treats arthritis, disc issues, cartilage damage. Book assessment."
         keywords="regenerative medicine India, phyto-molecular therapy, natural tissue regeneration, joint regeneration treatment, cartilage repair naturally, non-surgical regenerative medicine"
         schemaData={schema}
       />
@@ -73,7 +73,7 @@ export default function RegenerativeMedicinePage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg">
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -167,7 +167,7 @@ export default function RegenerativeMedicinePage() {
             <p className="text-center text-gray-600 mb-8">Invest in regeneration — not temporary relief</p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-teal-50 rounded-xl p-6 border border-teal-200">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment</h3>
                 <ul className="space-y-2 text-gray-700">
                   <li className="flex items-start"><span className="text-teal-600 mr-2">âœ“</span> Head to Toe Checkup</li>
                   <li className="flex items-start"><span className="text-teal-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
@@ -272,7 +272,7 @@ export default function RegenerativeMedicinePage() {
       <section className="py-20 bg-gradient-to-r from-teal-600 to-cyan-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Start Your Regenerative Journey</h2>
-          <p className="text-teal-100 mb-8 text-lg">₹ assessment — full biomarker mapping + personalised regenerative plan.</p>
+          <p className="text-teal-100 mb-8 text-lg">Assessment — full biomarker mapping + personalised regenerative plan.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-teal-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-xl">
             Book My Assessment
           </button>

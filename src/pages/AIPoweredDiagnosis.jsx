@@ -100,7 +100,7 @@ export default function AIPoweredDiagnosisPage() {
             "name": "How much does an OPTM AI biomarker assessment cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "OPTM's comprehensive AI biomarker assessment costs ₹. This includes the full 60+ biomarker panel, AI analysis, consultation with a pain specialist, and a personalised treatment plan."
+              "text": "OPTM's comprehensive AI biomarker assessment includes the full 60+ biomarker panel, AI analysis, consultation with a pain specialist, and a personalised treatment plan."
             }
           },
           {
@@ -289,7 +289,7 @@ export default function AIPoweredDiagnosisPage() {
               How Our AI Finds What 10 Years of Specialists Missed — In One Session
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              It's not magic. It's pattern recognition at a scale no human doctor can match — 100,000+ patient profiles, 60+ simultaneous biomarker signals, cross-referenced in seconds. Here's what happens when you walk in for your ₹ assessment.
+              It's not magic. It's pattern recognition at a scale no human doctor can match — 100,000+ patient profiles, 60+ simultaneous biomarker signals, cross-referenced in seconds. Here's what happens when you walk in for your assessment.
             </p>
           </motion.div>
 
@@ -492,7 +492,7 @@ export default function AIPoweredDiagnosisPage() {
             transition={{ duration: 0.8 }}
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-              Stop Guessing. Start Knowing. For ₹.
+              Stop Guessing. Start Knowing.
             </h2>
             
             <p className="text-xl text-purple-100 mb-8 leading-relaxed">
@@ -505,7 +505,7 @@ export default function AIPoweredDiagnosisPage() {
               onClick={() => window.location.href = 'tel:+919555955595'}
               className="bg-white text-purple-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-purple-50 transition-all duration-300 shadow-xl inline-flex items-center group"
             >
-              Book My AI Biomarker Assessment — ₹
+              Book My AI Biomarker Assessment
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </motion.button>
 

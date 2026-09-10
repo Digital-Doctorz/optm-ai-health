@@ -201,7 +201,6 @@ export default function UrinaryIncontinenceClinicPanchkula() {
               <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6, delay: 1 }} className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-cyan-600">
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Regain Your Confidence</h3>
                 <div className="text-center mb-6">
-                  <div className="text-3xl font-bold text-cyan-600 mb-2">₹/-</div>
                   <div className="text-gray-600">Complete Pelvic Health Assessment</div>
                 </div>
                 <button onClick={() => window.location.href = 'tel:+919988623407'} className="w-full bg-gradient-to-r from-cyan-600 to-blue-800 text-white font-bold py-4 px-6 rounded-full hover:from-cyan-700 hover:to-blue-900 transition-all shadow-lg text-lg mb-4">

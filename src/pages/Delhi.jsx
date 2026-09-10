@@ -154,7 +154,7 @@ export default function Delhi() {
                   <p className="mt-4 text-gray-600">Conveniently located near Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and accessible from all Delhi areas.</p>
                 </div>
                 <button onClick={() => setIsBookingModalOpen(true)} className="bg-purple-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-purple-700 transition text-center whitespace-nowrap">
-                  Book ₹ Assessment
+                  Book Assessment
                 </button>
               </div>
             </div>

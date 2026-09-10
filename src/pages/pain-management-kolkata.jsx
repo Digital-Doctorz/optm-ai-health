@@ -63,7 +63,7 @@ export default function PainManagementKolkataPage() {
         highlight: "Root-Cause Diagnosis & Non-Surgical Treatment",
         location: "Gariahat, Kolkata.",
       },
-      description: "Most Kolkata patients come to us after 3–5 specialists, years of pain medication, and sometimes a surgery that didn't fix anything. Our AI reads 60+ biomarkers from your blood and finds what everyone else missed — in one session, for ₹. 10,000+ Kolkata patients. 97% diagnostic accuracy.",
+      description: "Most Kolkata patients come to us after 3–5 specialists, years of pain medication, and sometimes a surgery that didn't fix anything. Our AI reads 60+ biomarkers from your blood and finds what everyone else missed — in one session. 10,000+ Kolkata patients. 97% diagnostic accuracy.",
       stats: { value: "10K+", label: "Kolkata Patients Healed" },
       icon: Brain
     }
@@ -340,7 +340,7 @@ export default function PainManagementKolkataPage() {
                       className="group inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white font-bold rounded-full text-sm sm:text-base hover:from-purple-700 hover:to-pink-700 transform hover:scale-105 transition-all shadow-lg hover:shadow-xl"
                     >
                       <Calendar className="w-4 h-4 mr-2 group-hover:animate-bounce" />
-                      Call Consultation - ₹
+                      Call Consultation
                       <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
                     </a>
                     <a
@@ -713,14 +713,14 @@ export default function PainManagementKolkataPage() {
 
                 <div className="text-center">
                   <div className="bg-purple-100 rounded-lg p-4 mb-4">
-                    <p className="text-purple-800 font-bold text-xl">Complete Assessment - ₹</p>
+                    <p className="text-purple-800 font-bold text-xl">Complete Assessment</p>
                     <p className="text-purple-600 text-sm">AI Diagnosis + Full Consultation</p>
                   </div>
                   <a
                     href="tel:+919555955595"
                     className="w-full bg-gradient-to-r from-purple-600 to-purple-700 text-white font-bold py-3 px-6 rounded-full hover:from-purple-700 hover:to-purple-800 transition-all shadow-lg block text-center"
                   >
-                    Call to Book - ₹
+                    Call to Book
                   </a>
                   <div className="mt-3">
                     <a

@@ -61,7 +61,7 @@ export default function KneeOsteoarthritisPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg">
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -195,7 +195,7 @@ export default function KneeOsteoarthritisPage() {
             {[
               { q: "Can knee osteoarthritis be reversed without surgery?", a: "Grade 1–3 knee OA can be reversed with the right protocol. OPTM's AI-guided phyto-molecular therapy targets the root causes — inflammation, metabolic dysfunction, and muscle weakness — with 89% of patients avoiding surgery. Grade 4 bone-on-bone typically requires surgical evaluation." },
               { q: "What is the fastest way to get relief from knee osteoarthritis pain?", a: "Pain relief begins within 2–3 weeks of starting OPTM's protocol through targeted anti-inflammatory compounds (curcumin-phospholipid, boswellic acids) and activity modification. Long-term reversal requires 12–16 weeks for structural repair to show on MRI." },
-              { q: "Where can I get non-surgical knee OA treatment near me?", a: "OPTM Healthcare offers non-surgical knee OA treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹ assessment for full biomarker and imaging evaluation." },
+              { q: "Where can I get non-surgical knee OA treatment near me?", a: "OPTM Healthcare offers non-surgical knee OA treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book an assessment for full biomarker and imaging evaluation." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-blue-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-blue-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -237,7 +237,7 @@ export default function KneeOsteoarthritisPage() {
       <section className="py-20 bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Before You Agree to Surgery, Get a Second Opinion</h2>
-          <p className="text-blue-100 mb-8">For ₹ — 60+ biomarker tests + expert consultation + personalised report.</p>
+          <p className="text-blue-100 mb-8">60+ biomarker tests + expert consultation + personalised report.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-xl">
             Book My Assessment
           </button>

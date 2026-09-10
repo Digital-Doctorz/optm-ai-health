@@ -249,7 +249,6 @@ export default function FrozenShoulderPage() {
                 <Calendar className="w-5 h-5 mr-2" />
                 {t('pageContent.bookAssessment')}
               </button>
-              <p className="text-center text-gray-600 font-bold text-2xl my-4">₹/-</p>
 
               <div className="border-t pt-4 mt-4 space-y-3">
                 <a href="tel:+919555955595" className="flex items-center text-gray-700 hover:text-purple-600">

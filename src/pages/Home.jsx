@@ -197,11 +197,11 @@ export default function Home() {
 
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
               <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-4xl md:text-5xl font-extrabold text-white mb-6">Start Your Recovery Journey</motion.h2>
-              <motion.p initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }} className="text-primary-foreground text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed">Book a ₹ biomarker assessment at any of our highly-equipped clinics and discover the true molecular root cause of your pain.</motion.p>
+              <motion.p initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }} className="text-primary-foreground text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed">Book a biomarker assessment at any of our highly-equipped clinics and discover the true molecular root cause of your pain.</motion.p>
 
               <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }} className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <button onClick={() => setIsBookingModalOpen(true)} className="w-full sm:w-auto bg-white text-primary px-10 py-4 rounded-[16px] font-bold text-lg hover:bg-gray-50 transition-all shadow-[0_10px_30px_rgba(0,0,0,0.15)] hover:-translate-y-1">
-                  Book ₹ Assessment
+                  Book Assessment
                 </button>
                 <a href="tel:+919555955595" className="w-full sm:w-auto bg-transparent border-2 border-white/80 text-white px-10 py-4 rounded-[16px] font-bold text-lg hover:bg-white/10 transition-all backdrop-blur-sm">
                   Call +91-9555-9555-95

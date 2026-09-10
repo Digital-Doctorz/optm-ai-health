@@ -11,7 +11,7 @@ const faqs = [
   { q: "Does Delhi Pain Management Centre use AI diagnostics?", a: "No. DPMC uses standard medical diagnostics — physical examination, imaging (X-ray, MRI), and clinical assessment. OPTM is the only clinic using AI-powered blood biomarker analysis with 97% diagnostic accuracy." },
   { q: "Does DPMC offer drug-free treatment?", a: "DPMC offers a mix of treatments including medications, interventional procedures (nerve blocks, epidurals), and physical therapy — many of which involve drugs or injections. OPTM is completely drug-free, using only phyto-molecular compounds and Movement RX therapy." },
   { q: "Does Delhi Pain Management Centre recommend surgery?", a: "Yes. DPMC offers surgical options including partial and total knee replacement. OPTM is 100% non-surgical and never recommends surgery, making it the better choice for patients seeking to avoid invasive procedures." },
-  { q: "Which is more affordable — DPMC or OPTM?", a: "DPMC accepts insurance and offers a wide range of treatment options at different price points. OPTM's ₹ initial assessment includes comprehensive biomarker testing. Treatment costs for phyto-molecular therapy typically range from ₹15,000-50,000, which is often lower than multiple interventional procedures." },
+  { q: "Which is more affordable — DPMC or OPTM?", a: "DPMC accepts insurance and offers a wide range of treatment options at different price points. OPTM's initial assessment includes comprehensive biomarker testing. Treatment costs for phyto-molecular therapy typically range from ₹15,000-50,000, which is often lower than multiple interventional procedures." },
 ];
 
 export default function DpmcVsOptm() {
@@ -95,7 +95,7 @@ export default function DpmcVsOptm() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-orange-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition-all shadow-lg">
-                Book ₹ Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -277,7 +277,7 @@ export default function DpmcVsOptm() {
         <div className="max-w-3xl mx-auto px-4">
           <Shield className="w-14 h-14 mx-auto mb-5 text-orange-200" />
           <h2 className="text-3xl font-bold mb-4">Experience Drug-Free, Non-Surgical Pain Relief</h2>
-          <p className="text-orange-100 mb-8">₹ includes AI biomarker diagnostics + consultation. Visit our Delhi clinic at South Extension.</p>
+          <p className="text-orange-100 mb-8">Includes AI biomarker diagnostics + consultation. Visit our Delhi clinic at South Extension.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-orange-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition-all shadow-xl">
             Book My Assessment
           </button>

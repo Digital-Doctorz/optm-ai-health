@@ -58,7 +58,7 @@ export default function KneeOsteoarthritis() {
     },
     {
       question: "Where can I get knee osteoarthritis treatment near me?",
-      answer: "OPTM Healthcare has specialist knee OA clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Book a ₹ assessment with AI biomarker testing."
+      answer: "OPTM Healthcare has specialist knee OA clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Book an assessment with AI biomarker testing."
     },
     {
       question: "What is the best non-surgical treatment for knee osteoarthritis?",
@@ -590,7 +590,7 @@ export default function KneeOsteoarthritis() {
               </div>
               <div className="space-y-5 mb-8">
                 {[
-                  { q: "Can knee osteoarthritis be cured without surgery?", a: "Yes — for Grade 1, 2, and most Grade 3 OA. OPTM Healthcare has helped 89% of 10,000+ patients reverse knee osteoarthritis without surgery using AI biomarker diagnostics and phyto-molecular therapy. Call +91-9555-9555-95 for a ₹ assessment." },
+                  { q: "Can knee osteoarthritis be cured without surgery?", a: "Yes — for Grade 1, 2, and most Grade 3 OA. OPTM Healthcare has helped 89% of 10,000+ patients reverse knee osteoarthritis without surgery using AI biomarker diagnostics and phyto-molecular therapy. Call +91-9555-9555-95 for an assessment." },
                   { q: "What is the best knee osteoarthritis treatment near me?", a: "OPTM Healthcare specialises in non-surgical knee OA treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Same-week appointments available." },
                   { q: "How quickly does knee osteoarthritis treatment work?", a: "Most patients feel significant pain reduction within 2–3 weeks of starting OPTM's protocol. Full reversal of Grade 1–2 OA typically takes 10–14 weeks; Grade 3 takes 12–16 weeks." },
                 ].map(({ q, a }) => (
@@ -662,7 +662,7 @@ export default function KneeOsteoarthritis() {
               <p className="text-lg text-gray-600 text-center mb-8 max-w-2xl mx-auto">Transparent, affordable pricing designed to make non-surgical knee OA reversal accessible to all.</p>
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="bg-blue-50 rounded-xl p-6 border border-blue-200">
-                  <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹</h3>
+                  <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment</h3>
                   <ul className="space-y-2 text-gray-700">
                   <li className="flex items-start"><span className="text-blue-600 mr-2">âœ“</span> Head to Toe Checkup</li>
                   <li className="flex items-start"><span className="text-blue-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
@@ -696,7 +696,7 @@ export default function KneeOsteoarthritis() {
                 Before You Say Yes to Surgery, Give Us One Visit.
               </h2>
               <p className="text-xl mb-8 opacity-90">
-                For ₹ we'll run 60+ biomarker tests and tell you honestly whether your knee can heal without surgery. If it can't, we'll tell you that too. No false hope. No upselling. Just the truth — backed by 35 years of research and 10,000+ treated knee patients.
+                We'll run 60+ biomarker tests and tell you honestly whether your knee can heal without surgery. If it can't, we'll tell you that too. No false hope. No upselling. Just the truth — backed by 35 years of research and 10,000+ treated knee patients.
               </p>
               <a 
                 href="tel:+919555955595"

@@ -49,7 +49,7 @@ export default function SciaticaPage() {
   useEffect(() => {
     document.title = "Sciatica Treatment Without Surgery | OPTM Healthcare India";const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Non-surgical sciatica treatment in Delhi, Kolkata & Panchkula. 95% success rate with AI diagnostics. Natural relief from sciatic nerve pain without surgery. Book ₹ assessment.");
+      metaDescription.setAttribute("content", "Non-surgical sciatica treatment in Delhi, Kolkata & Panchkula. 95% success rate with AI diagnostics. Natural relief from sciatic nerve pain without surgery. Book assessment.");
     }
 
     const schema = {
@@ -426,7 +426,7 @@ export default function SciaticaPage() {
             <p className="text-lg text-gray-700 leading-relaxed mb-6 text-center">Transparent pricing with no hidden costs. Start with a comprehensive assessment.</p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 shadow-md border border-gray-100">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment</h3>
                 <ul className="space-y-2 text-gray-700">
                   <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Checkup</li>
                   <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>

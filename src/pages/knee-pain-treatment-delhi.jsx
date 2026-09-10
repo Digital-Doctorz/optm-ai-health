@@ -31,7 +31,7 @@ const schema = {
   "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
   "mainEntity": [
     { "@type": "Question", "name": "Where is the best knee pain treatment clinic in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare's Delhi clinic is in South Extension Part 1, New Delhi (near AIIMS Metro). It is Delhi's leading non-surgical knee clinic, with 3,500+ knee patients treated, 89% surgery avoidance, and a 4.8-star Google rating. Call +91-84202-53297 for a same-week appointment." } },
-    { "@type": "Question", "name": "Can I get non-surgical knee treatment in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM Healthcare, South Extension, Delhi offers AI biomarker diagnostics and phyto-molecular therapy for knee osteoarthritis (Grade 1–3), bursitis, tendonitis, and cartilage damage. 89% of patients avoid surgery. ₹ full assessment. Call +91-84202-53297." } },
+    { "@type": "Question", "name": "Can I get non-surgical knee treatment in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM Healthcare, South Extension, Delhi offers AI biomarker diagnostics and phyto-molecular therapy for knee osteoarthritis (Grade 1–3), bursitis, tendonitis, and cartilage damage. 89% of patients avoid surgery. Full assessment. Call +91-84202-53297." } },
     { "@type": "Question", "name": "How do I find a knee pain specialist near me in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare at South Extension, New Delhi is a specialist non-surgical knee clinic. Accessible from South Delhi, Noida, Gurgaon, and Faridabad. Metro: AIIMS or INA station. Call +91-84202-53297." } },
   ]
 };
@@ -54,7 +54,7 @@ export default function KneePainTreatmentDelhi() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Knee Pain Treatment Delhi – Non-Surgical | OPTM Healthcare South Extension"
-        description="Non-surgical knee pain treatment in South Extension, Delhi. AI biomarker diagnostics + phyto-molecular therapy. 89% avoid surgery. Book ₹ assessment. Same-week appointments."
+        description="Non-surgical knee pain treatment in South Extension, Delhi. AI biomarker diagnostics + phyto-molecular therapy. 89% avoid surgery. Book assessment. Same-week appointments."
         keywords="knee pain treatment Delhi, knee doctor Delhi, non-surgical knee treatment Delhi, knee pain specialist Delhi, knee osteoarthritis treatment Delhi, avoid knee surgery Delhi"
         schemaData={schema}
       />
@@ -80,7 +80,7 @@ export default function KneePainTreatmentDelhi() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
-                Book ₹ Delhi Assessment
+                Book Delhi Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Delhi: +91-84202-53297
@@ -93,7 +93,7 @@ export default function KneePainTreatmentDelhi() {
       {/* Stats */}
       <div className="bg-green-50 border-b border-green-100">
         <div className="max-w-6xl mx-auto px-4 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-          {[["89%", "Surgery Avoided"], ["4.8â˜…", "Google Rating Delhi"], ["Same Week", "Appointments Available"], ["₹", "Full AI Assessment"]].map(([val, label]) => (
+          {[["89%", "Surgery Avoided"], ["4.8â˜…", "Google Rating Delhi"], ["Same Week", "Appointments Available"], ["1 Visit", "Full AI Assessment"]].map(([val, label]) => (
             <div key={label}>
               <div className="text-2xl font-bold text-green-700">{val}</div>
               <div className="text-sm text-gray-600">{label}</div>
@@ -238,8 +238,8 @@ export default function KneePainTreatmentDelhi() {
           <div className="space-y-5">
             {[
               { q: "Where can I find a knee pain specialist near me in Delhi?", a: "OPTM Healthcare, South Extension Part 1, New Delhi. Near AIIMS Metro (Violet line) and INA Metro (Pink line). Serves South Delhi, Noida, Gurgaon, Faridabad, and all of Delhi NCR. Call +91-84202-53297 for a same-week appointment." },
-              { q: "Is there a non-surgical knee clinic in Delhi?", a: "Yes. OPTM Healthcare at South Extension is Delhi's specialist non-surgical knee clinic. AI biomarker diagnostics, phyto-molecular therapy, and movement rehabilitation — no surgery, no steroids. ₹ for a full assessment including 60+ biomarker tests. Call +91-84202-53297." },
-              { q: "How much does knee pain treatment cost in Delhi?", a: "OPTM's initial assessment in Delhi is ₹ and includes a Head to Toe Checkup, Head to Toe Diagnosis, Consultation, and Registration Fees. Full treatment packages typically range from ₹15,000–50,000 — compared to ₹3–8 lakh for knee replacement surgery." },
+              { q: "Is there a non-surgical knee clinic in Delhi?", a: "Yes. OPTM Healthcare at South Extension is Delhi's specialist non-surgical knee clinic. AI biomarker diagnostics, phyto-molecular therapy, and movement rehabilitation — no surgery, no steroids. Full assessment including 60+ biomarker tests. Call +91-84202-53297." },
+              { q: "How much does knee pain treatment cost in Delhi?", a: "OPTM's initial assessment in Delhi includes a Head to Toe Checkup, Head to Toe Diagnosis, Consultation, and Registration Fees. Full treatment packages typically range from ₹15,000–50,000 — compared to ₹3–8 lakh for knee replacement surgery." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-green-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-green-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -273,7 +273,7 @@ export default function KneePainTreatmentDelhi() {
       <section className="py-20 bg-gradient-to-r from-green-600 to-green-800 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Book Your Delhi Knee Assessment</h2>
-          <p className="text-green-100 mb-2 text-lg">₹ — 60+ biomarker tests + AI diagnostics + expert consultation + written report.</p>
+          <p className="text-green-100 mb-2 text-lg">60+ biomarker tests + AI diagnostics + expert consultation + written report.</p>
           <p className="text-green-200 mb-8 text-sm">South Extension Part 1, New Delhi. Mon–Sat 9AM–6PM. Same-week availability.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">

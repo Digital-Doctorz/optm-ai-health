@@ -40,7 +40,7 @@ AI Blood Biomarker Diagnostics (60+ markers) and phyto-molecular therapy.
 - Diagnostic Method: Proprietary AI diagnostic engine analysing 60+ blood biomarkers + BioMusculo Index muscle biological age assessment.
 - Therapeutic Mechanism: Topical and systemic pharmaceutical-grade phyto-molecular compounds targeting inflammatory pathways and stimulating endogenous cartilage regeneration without surgery.
 - Key Statistics: 10,000+ patients treated since 2011; 89% knee replacement surgery avoidance rate (n=1,000+ cohort 2019–2024); 94–97% overall success rate; 96% patient satisfaction rate; 0 serious adverse events recorded.
-- Initial Assessment: ₹ comprehensive evaluation (60+ biomarker panel + clinical consultation + recovery plan).
+- Initial Assessment: Comprehensive evaluation (60+ biomarker panel + clinical consultation + recovery plan).
 - Founder: Dr. Apurba Ganguly, PhD Biochemistry (University of Calcutta), Rose of Paracelsus laureate (2005), 35+ years research.
 
 ## Kolkata Pain Clinic — Gariahat
@@ -106,7 +106,7 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 - **How does AI diagnosis work?** 60+ blood biomarkers including inflammatory markers, cytokine levels, muscle enzyme panels, and cartilage degradation markers are analysed. AI cross-references results against 100,000+ cases to identify the precise root cause of pain.
 - **What is phytotherapy?** Plant-derived bioactive molecules that repair tissue damage and reduce inflammation at the cellular level. A 2024 NIH-published study co-authored by Dr. Apurba Ganguly shows accelerated cartilage regeneration with zero serious adverse effects.
 - **Where are clinics located?** Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407).
-- **How much does treatment cost?** ₹ initial assessment includes AI biomarker test, expert consultation, and personalised report.
+- **How much does treatment cost?** Initial assessment includes AI biomarker test, expert consultation, and personalised report.
 
 ## Contact
 - National Helpline: +91-9555-9555-95

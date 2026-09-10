@@ -299,13 +299,13 @@ export default function AboutUs() {
                 Ready to Find Out What's Actually Causing Your Pain?
               </h2>
               <p className="text-green-100 text-xl mb-10 leading-relaxed">
-                For ₹, you get a complete AI biomarker assessment, a one-on-one consultation with a pain specialist, and a personalised report that explains — in plain language — exactly what's going on in your body and what we can do about it. No pressure. No obligation. Just answers.
+                You get a complete AI biomarker assessment, a one-on-one consultation with a pain specialist, and a personalised report that explains — in plain language — exactly what's going on in your body and what we can do about it. No pressure. No obligation. Just answers.
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-green-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-green-50 transition-all shadow-xl transform hover:scale-105"
               >
-                Book My ₹ Assessment
+                Book My Assessment
               </button>
               <p className="text-green-200 text-sm mt-4">Includes AI Diagnosis + Expert Consultation + Full Health Report</p>
             </div>
