@@ -20,8 +20,6 @@
 /Kolkata    /kolkata    301!
 /Panchkula    /panchkula    301!
 /Delhi    /delhi    301!
-/AppointmentDashboard    /appointment-dashboard    301!
-/LanguageTest    /language-test    301!
 /LlmsTxt    /llms.txt    301!
 /Homepage    /    301!
 /HomePage    /    301!
@@ -29,6 +27,7 @@
 /SuccessStories    /patient-stories    301!
 /BioMuscleIndex    /bio-musculo-index    301!
 /Home    /    301!
+
 
 # Soft-404 gaps (GSC)
 /home    /    301!
@@ -42,7 +41,8 @@
 /kneeosteoarthritis    /knee-osteoarthritis    301!
 /kneeosteoarthritis/    /knee-osteoarthritis    301!
 /ServiceDetail  id=cryotherapy    /services    301!
-/ServiceDetail    /services    301!
+/ServiceDetail    /services
+
 
 # Mohali → Panchkula / treatments (keep)
 /adhesive-capsulitis-treatment-mohali    /frozen-shoulder-therapy-panchkula    301!
@@ -70,10 +70,13 @@
 /urinary-incontinence-clinic-mohali    /urinary-incontinence-clinic-panchkula    301!
 /varicose-vein-relief-mohali    /varicose-vein-relief-panchkula    301!
 
+
 # Trailing slash → noslash (match sitemap + canonicals)
+
 
 # Missing assets → real 404 (not SPA shell)
 /pdf/*    /404.html    404!
+
 
 # CRITICAL: replace SPA soft-404 catch-all (was /* /index.html 200)
 /*    /404.html    404
