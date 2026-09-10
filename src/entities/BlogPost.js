@@ -1,5 +1,13 @@
 import { base44 } from '@/api/base44Client';
-import blogData from '@/data/blog-posts.json';
+
+// Lazy-load blog data — only fetched when BlogPost methods are actually called
+let _blogDataPromise = null;
+function getBlogData() {
+  if (!_blogDataPromise) {
+    _blogDataPromise = import('@/data/blog-posts.json').then(m => m.default);
+  }
+  return _blogDataPromise;
+}
 
 // Unique content map keyed by post slug
 const CONTENT_MAP = {
@@ -697,6 +705,7 @@ function normalizePost(post) {
 const BlogPost = {
   list: async (sortBy = '-publicationDate') => {
     try {
+      const blogData = await getBlogData();
       // Build local data immediately (avoids hanging on API timeout during prerender)
       // Only posts defined in blog-posts.json have prerendered HTML pages, so we
       // exclude legacy fallback slugs here to avoid broken links on the /blog index.
@@ -731,7 +740,8 @@ const BlogPost = {
       return localPosts;
     } catch (error) {
       console.error('[BlogPost] Error in list:', error);
-      return blogData.map(post => normalizePost(post));
+      const fallbackData = await getBlogData();
+      return fallbackData.map(post => normalizePost(post));
     }
   },
 

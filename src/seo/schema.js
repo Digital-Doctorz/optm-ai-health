@@ -846,12 +846,14 @@ export function buildSchemaGraph(path, pageData = {}) {
   // Per-clinic schema for location pages
   const locationMatch = p.match(/^\/pain-management-(delhi|kolkata|panchkula)$/);
   if (locationMatch) {
-    graph.push(getClinicSchema(locationMatch[1]));
+    const clinic = getClinicSchema(locationMatch[1]);
+    if (clinic) graph.push(clinic);
   }
   // Also for short location pages /delhi, /kolkata etc
   const shortLocMatch = p.match(/^\/(delhi|kolkata|panchkula)$/);
   if (shortLocMatch && CLINICS[shortLocMatch[1]]) {
-    graph.push(getClinicSchema(shortLocMatch[1]));
+    const clinic = getClinicSchema(shortLocMatch[1]);
+    if (clinic) graph.push(clinic);
   }
 
   // FAQPage
@@ -917,10 +919,12 @@ export function buildSchemaGraph(path, pageData = {}) {
  * (or multiple <script> tags, one per entity).
  */
 export function graphToHtml(graph) {
-  // Wrap as a single @graph
+  // Filter out any null/undefined entries to prevent invalid JSON-LD
+  const cleanGraph = graph.filter(Boolean);
+  if (cleanGraph.length === 0) return '';
   const combined = {
     '@context': 'https://schema.org',
-    '@graph': graph,
+    '@graph': cleanGraph,
   };
   return `<script type="application/ld+json">${JSON.stringify(combined, null, 0)}</script>`;
 }
