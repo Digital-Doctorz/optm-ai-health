@@ -262,12 +262,6 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "MedicalCondition",
-          "name": "Migraine",
-          "description": "Chronic migraine headaches treated by OPTM specialists in Delhi, Kolkata, and Panchkula.",
-          "possibleTreatment": { "@type": "MedicalTherapy", "name": "Migraine Specialist Treatment" }
-        },
-        {
-          "@type": "MedicalCondition",
           "name": "PCOS",
           "alternateName": ["Polycystic Ovary Syndrome", "Polycystic Ovarian Disease"],
           "description": "PCOS treated naturally without hormonal drugs at OPTM Healthcare clinics in Delhi, Kolkata, and Panchkula.",

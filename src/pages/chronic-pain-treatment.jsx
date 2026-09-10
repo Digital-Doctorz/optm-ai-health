@@ -17,7 +17,7 @@ export default function ChronicPainTreatmentPage() {
     { q: "Is chronic pain treatment covered by insurance?", a: "Many insurance providers cover chronic pain consultations and diagnostics in India. OPTM provides detailed invoices and medical reports to support insurance claims. Check with your provider for specific coverage." },
     { q: "Can chronic pain return after treatment?", a: "OPTM's treatment addresses the molecular root cause, not just symptoms, so results are long-lasting. We provide maintenance protocols and lifestyle guidance to prevent recurrence. Our 96% patient satisfaction rate reflects sustained outcomes." },
     { q: "What is the cost of chronic pain treatment at OPTM?", a: "OPTM offers transparent pricing. Start with a biomarker assessment that includes consultation and diagnostic tests. Treatment costs vary by condition and protocol. Contact us for a personalized quote." },
-    { q: "What types of chronic pain does OPTM treat?", a: "OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, fibromyalgia, neuropathy, migraines, tendonitis, and plantar fasciitis. Each patient receives a personalised protocol based on their biomarker profile." },
+    { q: "What types of chronic pain does OPTM treat?", a: "OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, fibromyalgia, neuropathy, tendonitis, and plantar fasciitis. Each patient receives a personalised protocol based on their biomarker profile." },
     { q: "How is OPTM's chronic pain treatment different from painkillers?", a: "Painkillers only mask symptoms temporarily and can cause side effects like GI bleeding, liver damage, and addiction. OPTM's phyto-molecular therapy targets the root molecular cause of pain—inflammation, nerve damage, or tissue degeneration—for lasting relief without side effects or dependency." },
     { q: "Does OPTM treat chronic pain at all clinic locations?", a: "Yes, OPTM provides chronic pain treatment at all our clinics: Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). All locations use the same advanced AI diagnostics and phyto-molecular protocol." }
   ];
@@ -127,7 +127,7 @@ export default function ChronicPainTreatmentPage() {
             {[
               "Knee Osteoarthritis", "Chronic Back Pain", "Slipped Disc", "Frozen Shoulder",
               "Sciatica", "Cervical Spondylosis", "Ankylosing Spondylitis", "Fibromyalgia",
-              "Neuropathy", "Migraines", "Tendonitis", "Plantar Fasciitis",
+              "Neuropathy", "Tendonitis", "Plantar Fasciitis",
               "TMJ Pain", "Bursitis", "Chronic Neck Pain", "Post-Surgical Pain"
             ].map(condition => (
               <div key={condition} className="bg-gray-50 rounded-lg p-4 border border-gray-200 text-center">

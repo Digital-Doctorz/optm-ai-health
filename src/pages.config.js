@@ -104,9 +104,6 @@ const kneeJointDegenerationTherapyKolkata = React.lazy(() => import('./pages/kne
 const kneeJointDegenerationTherapyPanchkula = React.lazy(() => import('./pages/knee-joint-degeneration-therapy-panchkula'));
 const kolkataOsteoarthritisClinic = React.lazy(() => import('./pages/kolkata-osteoarthritis-clinic'));
 const localSeoDashboard = React.lazy(() => import('./pages/local-seo-dashboard'));
-const migraineSpecialistDelhi = React.lazy(() => import('./pages/migraine-specialist-delhi'));
-const migraineSpecialistKolkata = React.lazy(() => import('./pages/migraine-specialist-kolkata'));
-const migraineSpecialistPanchkula = React.lazy(() => import('./pages/migraine-specialist-panchkula'));
 const naturalPainRelief = React.lazy(() => import('./pages/natural-pain-relief'));
 const nonSurgicalPainManagement = React.lazy(() => import('./pages/non-surgical-pain-management'));
 const painManagementDelhi = React.lazy(() => import('./pages/pain-management-delhi'));
@@ -222,9 +219,6 @@ export const PAGES = {
     "knee-joint-degeneration-therapy-panchkula": kneeJointDegenerationTherapyPanchkula,
     "kolkata-osteoarthritis-clinic": kolkataOsteoarthritisClinic,
     "local-seo-dashboard": localSeoDashboard,
-    "migraine-specialist-delhi": migraineSpecialistDelhi,
-    "migraine-specialist-kolkata": migraineSpecialistKolkata,
-    "migraine-specialist-panchkula": migraineSpecialistPanchkula,
     "natural-pain-relief": naturalPainRelief,
     "non-surgical-pain-management": nonSurgicalPainManagement,
     "pain-management-delhi": painManagementDelhi,

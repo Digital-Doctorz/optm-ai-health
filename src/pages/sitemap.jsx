@@ -126,12 +126,6 @@ export default function SitemapPage() {
             </Link>
           </li>
           <li>
-            <Link to="/migraine-specialist-delhi" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
-              <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
-              Migraine Specialist
-            </Link>
-          </li>
-          <li>
             <Link to="/pcos-natural-treatment-delhi" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
               PCOS Natural Treatment

@@ -75,7 +75,6 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 - [Sciatica Treatment Delhi](https://optmhealthcare.com/sciatica-treatment-delhi): Non-surgical sciatica at Delhi
 - [Frozen Shoulder Delhi](https://optmhealthcare.com/frozen-shoulder-therapy-delhi): Adhesive capsulitis at Delhi
 - [Rheumatoid Arthritis Delhi](https://optmhealthcare.com/rheumatoid-arthritis-relief-delhi): RA treatment at Delhi
-- [Migraine Treatment Delhi](https://optmhealthcare.com/migraine-treatment-delhi): Non-surgical migraine at Delhi
 - [Pain Management Delhi](https://optmhealthcare.com/pain-management-delhi): Delhi clinic hub
 
 ## Clinic Locations

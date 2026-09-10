@@ -3148,12 +3148,6 @@ export const translations = {
         bn: "ফাইব্রোসিস ম্যাসেজ",
         pa: "ਫਾਈਬਰੋਸਿਸ ਮਾਲਸ਼"
       },
-      migraineSpecialist: {
-        en: "Migraine Specialist",
-        hi: "माइग्रेन विशेषज्ञ",
-        bn: "মাইগ্রেন বিশেষজ্ঞ",
-        pa: "ਮਾਈਗਰੇਨ ਮਾਹਰ"
-      },
       pcosNaturalTreatment: {
         en: "PCOS Natural Treatment",
         hi: "PCOS प्राकृतिक उपचार",

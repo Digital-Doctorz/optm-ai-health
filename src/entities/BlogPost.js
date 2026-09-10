@@ -536,29 +536,6 @@ Our phytomedicine protocol includes compounds with documented xanthine oxidase i
       { question: "How quickly does an acute gout attack resolve with OPTM treatment?", answer: "Acute attacks typically resolve within 5–7 days with appropriate anti-inflammatory intervention. OPTM's acute management uses targeted phytomedicine for rapid crystal-induced inflammation reduction. Preventing future attacks requires the longer-term metabolic correction protocol." },
       { question: "Can kidneys be damaged by chronic gout?", answer: "Yes. Chronic urate crystal deposition occurs not only in joints but also in the kidneys (urate nephropathy) and can cause progressive kidney damage. This is why long-term uric acid control — not just managing acute attacks — is medically important." }
     ]
-  },
-  'migraine-spinal-connection': {
-    body: `The International Headache Society classifies over 150 types of headache. But clinical practice suggests a significant proportion of patients diagnosed with migraine — particularly those with predominantly unilateral (one-sided) head pain, neck stiffness preceding headache onset, and pain that worsens with specific neck movements — are actually suffering from cervicogenic headache: headache originating from the cervical spine, not from intracranial vascular changes.
-
-This distinction matters enormously for treatment. Standard migraine medications (triptans, beta-blockers, topiramate) target vascular and neurochemical mechanisms in the brain. They do nothing for the cervical dysfunction driving the headache in cervicogenic cases. This explains why a substantial minority of "migraine" patients get only partial or inconsistent relief from standard migraine therapies — they are being treated for the wrong condition.
-
-The cervical connection to headache operates through the trigemino-cervical nucleus — a region in the upper cervical spinal cord where pain fibres from the trigeminal nerve (which supplies the face and head) converge with pain fibres from the upper three cervical nerve roots (C1, C2, C3). Inflammation or compression at these upper cervical levels can trigger referred pain in the head that is clinically indistinguishable from migraine to the casual clinician.
-
-The upper cervical spine is particularly vulnerable in the era of tech neck. C1-C2-C3 are the most mobile segments of the spine and are disproportionately stressed by sustained forward head posture. MRI often shows facet joint changes, disc dehydration, and periarticular inflammation at these levels in chronic "migraine" patients.
-
-At OPTM Healthcare, our cervical headache protocol begins with a comprehensive assessment to differentiate true migraine from cervicogenic headache — including cervical range-of-motion analysis, upper cervical joint provocation testing, and a biomarker panel that includes inflammatory markers specific to cervical facet inflammation. Where cervicogenic contribution is confirmed, targeted phytomedicine for cervical disc and facet inflammation, deep cervical flexor strengthening, and postural correction are prescribed — with the majority of patients experiencing dramatic reduction in headache frequency within 4–6 weeks.`,
-    tldr: [
-      "Many 'migraines' are actually cervicogenic headache driven by C1-C2-C3 inflammation.",
-      "The trigemino-cervical nucleus makes cervical pain clinically indistinguishable from migraine.",
-      "Tech neck selectively stresses C1-C2-C3 — the exact levels implicated in cervicogenic headache.",
-      "OPTM's cervical protocol reduces headache frequency in 4–6 weeks for confirmed cervicogenic cases."
-    ],
-    faqs: [
-      { question: "How do I know if my migraines are actually cervicogenic?", answer: "Key indicators include: headache that starts in the neck before moving to the head, pain that worsens with specific neck positions or movements, associated neck stiffness, one-sided head pain that corresponds to the side of neck pain, and suboptimal response to standard migraine medications. An OPTM cervical assessment can clarify this." },
-      { question: "Can treating my neck genuinely cure my headaches?", answer: "In confirmed cervicogenic cases, yes — treating the underlying cervical dysfunction dramatically reduces or eliminates headache. Some patients who have been on daily migraine medication for years become headache-free after effective cervical treatment. It is not a universal cure, but it is a profoundly undertreated cause." },
-      { question: "What is the trigemino-cervical nucleus?", answer: "A region of the upper cervical spinal cord where pain pathways from the trigeminal nerve (face/head) and upper cervical nerve roots (neck) converge. Inflammation in the upper cervical spine can activate this convergence zone, producing referred pain in the head that mimics migraine." },
-      { question: "Should I stop my migraine medication during OPTM cervical treatment?", answer: "No — never stop prescribed medication without specialist approval. Our protocol runs alongside existing medication. As cervical inflammation reduces and headache frequency drops, medication de-escalation is discussed in collaboration with your neurologist or GP." }
-    ]
   }
 };
 
@@ -1043,17 +1020,6 @@ function getFallbackPosts() {
       "date": "February 1, 2024",
       "readTime": "10 min read",
       "authorName": "Dr. Apurba Ganguly"
-    },
-    {
-      "id": "24",
-      "slug": "migraine-spinal-connection",
-      "title": "Migraines and the Spine: The Cervical Connection You're Missing",
-      "excerpt": "How neck alignment and spinal inflammation trigger chronic headaches.",
-      "featuredImage": "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80",
-      "category": "Clinical Insights",
-      "date": "January 28, 2024",
-      "readTime": "7 min read",
-      "authorName": "Dr. A. Ghosh"
     }
 
   ];

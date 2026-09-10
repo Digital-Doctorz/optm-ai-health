@@ -123,7 +123,6 @@ export default function Delhi() {
                   { name: "Slipped Disc", url: "/best-slipped-disc-treatment-delhi" },
                   { name: "Frozen Shoulder", url: "/frozen-shoulder-therapy-delhi" },
                   { name: "Knee Joint Degeneration", url: "/knee-joint-degeneration-therapy-delhi" },
-                  { name: "Migraine", url: "/migraine-specialist-delhi" },
                   { name: "Sciatica", url: "/sciatica-treatment-delhi" },
                   { name: "Fibrosis & Massage Therapy", url: "/fibrosis-massage-delhi" },
                   { name: "Varicose Veins", url: "/varicose-vein-relief-delhi" },

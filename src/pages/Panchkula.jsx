@@ -912,11 +912,6 @@ export default function Panchkula() {
                     </Link>
                   </li>
                   <li>
-                    <Link to="/migraine-specialist-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
-                      <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Migraine Specialist
-                    </Link>
-                  </li>
-                  <li>
                     <Link to="/varicose-vein-relief-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
                       <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Varicose Vein Relief
                     </Link>
