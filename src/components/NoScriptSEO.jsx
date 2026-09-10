@@ -18,7 +18,7 @@ export default function NoScriptSEO() {
             OPTM Healthcare is India's most advanced non-surgical pain management and musculoskeletal treatment center.
             Using proprietary AI-powered diagnosis, the BioMusculo Index, and advanced phytotherapy, OPTM successfully
             treats knee osteoarthritis (all grades), slipped disc, sciatica, frozen shoulder, cervical spondylosis,
-            degenerative disc disease, chronic back pain, PCOS, migraine, varicose veins,
+            degenerative disc disease, chronic back pain, PCOS, varicose veins,
             and 20+ other conditions — all without surgery. Over 100,000 patients treated with 94%+ success rate.
           </p>
 
@@ -55,7 +55,7 @@ export default function NoScriptSEO() {
               <div itemProp="aggregateRating" itemScope itemType="https://schema.org/AggregateRating">
                 Rating: <span itemProp="ratingValue">4.9</span>/5 based on <span itemProp="reviewCount">2000</span> patient reviews
               </div>
-              <p>Conditions treated at Delhi clinic: Knee osteoarthritis, slipped disc, sciatica, frozen shoulder, cervical spondylosis, chronic back pain, PCOS, migraine, varicose veins, urinary incontinence.</p>
+              <p>Conditions treated at Delhi clinic: Knee osteoarthritis, slipped disc, sciatica, frozen shoulder, cervical spondylosis, chronic back pain, PCOS, varicose veins, urinary incontinence.</p>
             </div>
 
             <div itemScope itemType="https://schema.org/MedicalClinic">
@@ -136,11 +136,6 @@ export default function NoScriptSEO() {
             <div itemScope itemType="https://schema.org/MedicalCondition">
               <h3 itemProp="name">PCOS (Polycystic Ovary Syndrome)</h3>
               <p itemProp="description">Natural PCOS treatment without hormonal medications at OPTM Healthcare Delhi, Kolkata, and Panchkula.</p>
-            </div>
-
-            <div itemScope itemType="https://schema.org/MedicalCondition">
-              <h3 itemProp="name">Migraine</h3>
-              <p itemProp="description">Specialist migraine treatment at OPTM Healthcare in Delhi, Kolkata, and Panchkula.</p>
             </div>
 
             <div itemScope itemType="https://schema.org/MedicalCondition">

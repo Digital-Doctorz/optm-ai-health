@@ -79,7 +79,6 @@ const LayoutContent = ({ children, currentPageName }) => {
       if (basePath === "knee-joint") return "/knee-joint-degeneration-therapy-kolkata";
       if (basePath === "frozen-shoulder") return "/frozen-shoulder-therapy-kolkata";
       if (basePath === "fibrosis") return "/fibrosis-massage-kolkata";
-      if (basePath === "migraine") return "/migraine-specialist-kolkata";
       if (basePath === "pcos") return "/pcos-natural-treatment-kolkata";
       if (basePath === "incontinence") return "/urinary-incontinence-clinic-kolkata";
       if (basePath === "varicose") return "/varicose-vein-relief-kolkata";
@@ -101,7 +100,7 @@ const LayoutContent = ({ children, currentPageName }) => {
     if (basePath === "knee-joint") return "/knee-joint-degeneration-therapy-delhi";
     if (basePath === "frozen-shoulder") return "/frozen-shoulder-therapy-delhi";
     if (basePath === "fibrosis") return "/fibrosis-massage-delhi";
-    if (basePath === "migraine") return "/migraine-specialist-delhi";
+    if (basePath === "ankle-heel-spur") return "/clinic-for-ankle-heel-spur-delhi";
     if (basePath === "pcos") return "/pcos-natural-treatment-delhi";
     if (basePath === "incontinence") return "/urinary-incontinence-clinic-delhi";
     if (basePath === "varicose") return "/varicose-vein-relief-delhi";
@@ -151,7 +150,6 @@ const LayoutContent = ({ children, currentPageName }) => {
       title: t('footer.specializedCareTitle'),
       items: [
         { name: t('footer.fibrosisMassage'), href: getActiveRoute("fibrosis") },
-        { name: t('footer.migraineSpecialist'), href: getActiveRoute("migraine") },
         { name: t('footer.pcosNaturalTreatment'), href: getActiveRoute("pcos") },
         { name: t('footer.urinaryIncontinence'), href: getActiveRoute("incontinence") },
         { name: t('footer.varicoseVeinRelief'), href: getActiveRoute("varicose") },
@@ -616,7 +614,6 @@ const LayoutContent = ({ children, currentPageName }) => {
                 <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-6 flex items-center gap-1.5"><span className="w-1.5 h-1.5 rounded-full bg-green-500"></span>{t('footer.specializedCareTitle')}</h3>
                 <ul className="space-y-2 text-gray-400 text-sm font-medium">
                   <li><Link to={getActiveRoute("fibrosis")} className="hover:text-white transition-colors block">{t('footer.fibrosisMassage')}</Link></li>
-                  <li><Link to={getActiveRoute("migraine")} className="hover:text-white transition-colors block">{t('footer.migraineSpecialist')}</Link></li>
                   <li><Link to={getActiveRoute("pcos")} className="hover:text-white transition-colors block">{t('footer.pcosNaturalTreatment')}</Link></li>
                   <li><Link to={getActiveRoute("incontinence")} className="hover:text-white transition-colors block">{t('footer.urinaryIncontinence')}</Link></li>
                   <li><Link to={getActiveRoute("varicose")} className="hover:text-white transition-colors block">{t('footer.varicoseVeinRelief')}</Link></li>

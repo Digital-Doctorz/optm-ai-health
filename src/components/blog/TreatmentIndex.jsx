@@ -41,7 +41,6 @@ const TreatmentIndex = () => {
       title: "Specialized Care",
       icon: <Brain className="w-5 h-5 text-purple-600" />,
       links: [
-        { name: "Migraine Specialist", href: "/migraine-specialist-delhi" },
         { name: "PCOS Natural Treatment", href: "/pcos-natural-treatment-delhi" },
         { name: "Urinary Incontinence", href: "/urinary-incontinence-clinic-delhi" },
         { name: "Fibrosis Therapy", href: "/fibrosis-therapy" },

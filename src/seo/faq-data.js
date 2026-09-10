@@ -274,7 +274,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What types of chronic pain does OPTM treat?',
-      answer: 'OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, fibromyalgia, neuropathy, migraines, tendonitis, and plantar fasciitis.',
+      answer: 'OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, fibromyalgia, neuropathy, tendonitis, and plantar fasciitis.',
     },
     {
       question: 'How is OPTM\'s chronic pain treatment different from painkillers?',

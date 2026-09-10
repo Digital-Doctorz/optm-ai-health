@@ -155,10 +155,6 @@ export const KEYWORDS_BY_PATH = {
   '/fibrosis-massage-kolkata': 'fibrosis massage therapy Kolkata, scar tissue treatment Gariahat, internal scar tissue breakdown Kolkata, post surgical fibrosis treatment Kolkata, myofascial release therapy Kolkata, fibrosis massage benefits Kolkata, physiotherapy Kolkata, pain rehabilitation therapy',
   '/fibrosis-massage-safety': 'fibrosis massage safety guide, scar tissue massage risks, fibrosis therapy precautions, is fibrosis massage safe, contraindications fibrosis massage, fibrosis massage side effects, who should avoid fibrosis massage, physiotherapy safety',
 
-  '/migraine-specialist-delhi': 'migraine specialist Delhi, chronic migraine treatment South Extension, non drug migraine relief Delhi, root cause migraine treatment Delhi, biomarker testing migraines Delhi, hormonal migraine treatment Delhi, best migraine doctor Delhi, chronic pain relief, stress management migraines, OPTM Healthcare migraine',
-  '/migraine-specialist-kolkata': 'migraine specialist Kolkata, chronic migraine treatment Gariahat, non drug migraine relief Kolkata, root cause migraine treatment Kolkata, biomarker testing migraines Kolkata, hormonal migraine treatment Kolkata, best migraine doctor Kolkata, chronic pain relief, stress management migraines',
-  '/migraine-specialist-panchkula': 'migraine specialist Panchkula, chronic migraine treatment sector 11, non drug migraine relief Panchkula, root cause migraine treatment Panchkula, biomarker testing migraines Tricity, best migraine doctor Chandigarh Panchkula, chronic pain relief, stress management',
-
   '/varicose-vein-relief-delhi': 'varicose vein treatment Delhi, non surgical varicose vein relief South Extension, natural varicose vein treatment Delhi, spider vein treatment Delhi, chronic venous insufficiency treatment Delhi, best vein specialist Delhi, pain management Delhi, OPTM Healthcare varicose veins',
   '/varicose-vein-relief-kolkata': 'varicose vein treatment Kolkata, non surgical varicose vein relief Gariahat, natural varicose vein treatment Kolkata, spider vein treatment Kolkata, chronic venous insufficiency treatment Kolkata, best vein specialist Kolkata, pain management Kolkata',
 
@@ -303,10 +299,6 @@ export const STATIC_TITLES = {
   '/fibrosis-massage-kolkata': 'Fibrosis Massage Kolkata | Scar Tissue Relief',
   '/fibrosis-massage-panchkula': 'Fibrosis Massage Panchkula | Scar Tissue Therapy',
 
-  '/migraine-specialist-delhi': 'Migraine Specialist Delhi | Chronic Migraine Treatment',
-  '/migraine-specialist-kolkata': 'Migraine Specialist Kolkata | Trigger-Based Relief',
-  '/migraine-specialist-panchkula': 'Migraine Specialist Panchkula | Find Your Trigger',
-
   '/varicose-vein-relief-delhi': 'Varicose Vein Relief Delhi | Natural Treatment | OPTM',
   '/varicose-vein-relief-kolkata': 'Varicose Vein Treatment Kolkata | Natural Care',
   '/varicose-vein-relief-panchkula': 'Varicose Vein Treatment Panchkula | Natural Care',
@@ -417,10 +409,6 @@ export const STATIC_DESCRIPTIONS = {
   '/fibrosis-massage-delhi': "Professional fibrosis massage in Delhi at OPTM. Break down scar tissue, restore movement & reduce pain naturally. Safe physiotherapy approach. Book today.",
   '/fibrosis-massage-kolkata': "Break down internal scar tissue in Kolkata at OPTM. Professional fibrosis massage restores movement & relieves chronic pain naturally. Book your session.",
   '/fibrosis-massage-panchkula': "Fibrosis massage therapy in Panchkula at OPTM. Professional scar tissue treatment restores mobility & reduces pain naturally. Book now.",
-
-  '/migraine-specialist-delhi': "Delhi's leading migraine specialist – Dr. Ganguly's team. OPTM identifies triggers via 60-biomarker analysis for root-cause migraine treatment. No heavy drugs.",
-  '/migraine-specialist-kolkata': "Kolkata's migraine specialist at OPTM. Biomarker analysis finds root triggers of chronic migraines. Natural stress management & drug-free treatment. Book today.",
-  '/migraine-specialist-panchkula': "Panchkula's migraine specialist at OPTM. 60-biomarker analysis identifies migraine triggers. Natural, drug-free chronic pain relief. Book consultation.",
 
   '/varicose-vein-relief-delhi': "Natural varicose vein treatment in Delhi at OPTM without surgery. Phytotherapy strengthens veins & improves circulation. Safe, drug-free protocol. Book now.",
   '/varicose-vein-relief-kolkata': "Non-surgical varicose vein treatment in Kolkata at OPTM. Phytotherapy strengthens vein walls naturally without surgery or injections. Book consultation.",
