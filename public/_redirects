@@ -71,14 +71,7 @@
 /varicose-vein-relief-mohali    /varicose-vein-relief-panchkula    301!
 
 
-# Trailing slash → noslash (match sitemap + canonicals)
-
-
 # Missing assets → real 404 (not SPA shell)
-# Trailing slash → noslash (segment rules; avoid /*/ which caused redirect loops)
-/:a/:b/:c/    /:a/:b/:c    301!
-/:a/:b/    /:a/:b    301!
-/:a/    /:a    301!
 /pdf/*    /404.html    404!
 
 
