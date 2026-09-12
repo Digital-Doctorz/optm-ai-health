@@ -10,7 +10,7 @@
  *        c. Pull document.documentElement.outerHTML
  *        d. Replace replaceable <head> tags (title, meta, link) with route-specific
  *           values and inject the per-route JSON-LD schema
- *        e. Save to dist/{route}/index.html (or dist/index.html for '/')
+ *        e. Save to dist/{route}.html (or dist/index.html for '/')
  *   4. After all routes are saved, dist/ is ready to ship.
  *
  * Why replace in the head and not just before Puppeteer?
@@ -54,7 +54,7 @@ const NETWORKIDLE_TIMEOUT_MS = 15000;
  */
 function createServer(distDir) {
   const app = express();
-  // Static files first — pre-rendered dist/{route}/index.html is served here
+  // Static files first — pre-rendered dist/{route}.html is served here
   app.use(express.static(distDir, { index: 'index.html', extensions: ['html'] }));
   // SPA fallback for any GET that didn't match a static file.
   // Express 5 requires {*splat} or regex, not bare '*'.
@@ -307,7 +307,7 @@ async function prerender() {
           filePath = path.resolve(distDir, 'index.html');
         } else {
           const canonicalPath = toCanonicalPath(routePath);
-          filePath = path.resolve(distDir, canonicalPath.replace(/^\//, ''), 'index.html');
+          filePath = path.resolve(distDir, `${canonicalPath.replace(/^\//, '')}.html`);
         }
 
         const dir = path.dirname(filePath);
