@@ -42,7 +42,7 @@ export default function BiomarkerDiagnosticsPage() {
             transition={{ delay: 0.2, duration: 0.8 }}
             className="text-xl sm:text-2xl text-indigo-200 max-w-4xl mx-auto leading-relaxed mb-8"
           >
-            See what MRIs and X-rays miss. Our AI-powered analysis of 60+ key biomarkers reveals the precise biological root cause of your chronic pain.
+            MRI and X-ray show structure. A 60+ marker blood panel shows the chemistry — inflammation, muscle breakdown, metabolic drift — that often explains chronic pain when the scan is 'normal'.
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -68,10 +68,10 @@ export default function BiomarkerDiagnosticsPage() {
                 What Are Biomarkers and Why Do They Matter?
               </h2>
               <p className="text-lg text-gray-600 mb-4">
-                Biomarkers are measurable indicators in your blood that provide a clear picture of your body's biological processes. For chronic pain, they tell us exactly what's going wrong at a cellular level.
+                Biomarkers are measurable signals in blood. For chronic pain, the useful ones are inflammatory cytokines, muscle enzymes, oxidative-stress markers, and cartilage-turnover proteins. They describe what is happening in tissue this week, not what a photograph of bone looked like last month.
               </p>
               <p className="text-lg text-gray-600">
-                While an MRI shows structural problems, biomarkers reveal the functional problems — inflammation, degeneration, and metabolic imbalances that are often the true drivers of persistent pain.
+                An MRI can show a disc bulge. It cannot tell you whether IL-6 is high, whether muscle is breaking down, or whether cartilage is actively degrading. Those are often the reasons the same bulge hurts in one person and not in another.
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -100,17 +100,17 @@ export default function BiomarkerDiagnosticsPage() {
             <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: 0.1, duration: 0.6 }} viewport={{ once: true }} className="bg-white p-8 rounded-xl border border-gray-100">
               <TestTube2 className="w-12 h-12 text-indigo-600 mx-auto mb-4" />
               <h3 className="text-xl font-bold text-gray-900 mb-3">1. Simple Blood Test</h3>
-              <p className="text-gray-600">A quick and easy blood draw is all that's needed to gather comprehensive data about your body's internal state.</p>
+              <p className="text-gray-600">A blood draw. No fasting for most of the panel. Ten minutes. That sample is what the rest of the visit is built on.</p>
             </motion.div>
             <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: 0.2, duration: 0.6 }} viewport={{ once: true }} className="bg-white p-8 rounded-xl border border-gray-100">
               <BrainCircuit className="w-12 h-12 text-indigo-600 mx-auto mb-4" />
               <h3 className="text-xl font-bold text-gray-900 mb-3">2. AI-Powered Analysis</h3>
-              <p className="text-gray-600">Our platform analyzes 60+ biomarkers, comparing your data against a massive database to find hidden patterns of dysfunction.</p>
+              <p className="text-gray-600">Software compares 60+ markers against a large prior-case set. It is looking for combinations a single clinician cannot hold at once. A doctor still reads the report.</p>
             </motion.div>
             <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: 0.3, duration: 0.6 }} viewport={{ once: true }} className="bg-white p-8 rounded-xl border border-gray-100">
               <FileText className="w-12 h-12 text-indigo-600 mx-auto mb-4" />
               <h3 className="text-xl font-bold text-gray-900 mb-3">3. Detailed Report</h3>
-              <p className="text-gray-600">You receive a clear, understandable report explaining your results, your "Muscle Age," and a precise healing plan.</p>
+              <p className="text-gray-600">You get a written report: which markers are off, a muscle-age estimate, and a plan aimed at those findings. If the numbers do not support a non-surgical path, that is in the report too.</p>
             </motion.div>
           </div>
         </div>
@@ -121,7 +121,7 @@ export default function BiomarkerDiagnosticsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
                 <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">Key Biomarkers We Analyze</h2>
-                <p className="text-lg text-gray-600 max-w-3xl mx-auto">Our comprehensive panel provides a 360-degree view of your body's health.</p>
+                <p className="text-lg text-gray-600 max-w-3xl mx-auto">The panel is built for musculoskeletal pain, not a general executive checkup. These are the marker families we actually use.</p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                 {keyBiomarkers.map((marker, index) => (
@@ -139,7 +139,7 @@ export default function BiomarkerDiagnosticsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">Conditions Diagnosed Through Biomarker Analysis</h2>
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">Our comprehensive panel reveals the biological drivers behind a wide range of chronic pain conditions.</p>
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto">Same panel, different patterns. Knee osteoarthritis does not look like sciatica on the lab sheet, even when both hurt.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
@@ -206,7 +206,7 @@ export default function BiomarkerDiagnosticsPage() {
           <div className="space-y-4">
             {[
               { q: "Is biomarker testing the same as genetic testing?", a: "No. Biomarker testing measures current biological activity in your body — inflammation levels, muscle health, metabolic function. Genetic testing looks at your DNA predisposition. Biomarkers tell us what is happening right now; genetics tell us what might happen in the future." },
-              { q: "Do I need a doctor's referral for biomarker testing?", a: "No referral is needed. You can book directly with OPTM Healthcare. Our AI-powered analysis and specialist consultation provide everything you need to understand your results and begin treatment." },
+              { q: "Do I need a doctor's referral for biomarker testing?", a: "No. You can book directly. The visit includes the blood panel, software analysis, and a specialist consult to walk through the report." },
               { q: "How often should I repeat biomarker testing?", a: "We recommend a follow-up test every 3-6 months during active treatment to track progress, and annually for maintenance monitoring. This allows us to adjust your protocol based on objective data rather than subjective feedback alone." },
               { q: "Can biomarker testing detect early-stage osteoarthritis?", a: "Yes. Biomarkers like COMP (cartilage oligomeric matrix protein), MMPs, and inflammatory cytokines can indicate early cartilage breakdown years before X-ray shows joint space narrowing. This enables preventive intervention before significant damage occurs." },
               { q: "Is fasting required before the blood test?", a: "A 10-12 hour fast is recommended for accurate metabolic and inflammatory marker readings. Water is permitted. Our team will provide full preparation instructions when you book." }
@@ -227,10 +227,10 @@ export default function BiomarkerDiagnosticsPage() {
       <section className="py-16 sm:py-24 bg-gradient-to-br from-indigo-700 via-purple-800 to-indigo-700">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
           <h2 className="text-3xl sm:text-4xl font-bold mb-6">
-            Ready for a Diagnosis That Makes a Difference?
+            If the scan was normal, measure the blood.
           </h2>
           <p className="text-xl text-indigo-100 mb-8 max-w-3xl mx-auto">
-            Move beyond symptom management. Get the precise data you need to heal for good.
+            Symptom management is what happens when nobody measured the chemistry. This visit is that measurement, then a plan.
           </p>
           <button
             onClick={() => window.location.href = 'tel:+919555955595'}

@@ -27,12 +27,12 @@ export default function DegenerativeDiscDiseasePage() {
   ];
 
   const faqData = [
-    { question: "Can degenerative disc disease be reversed without surgery?", answer: "While the disc tissue itself cannot be fully regenerated, our treatment can restore disc height, reduce inflammation, strengthen supporting muscles, and eliminate pain in 91% of cases. The goal is a pain-free, fully functional spine without surgery." },
-    { question: "How long does DDD treatment take?", answer: "Most patients experience significant pain reduction within 3-4 weeks. Tissue regeneration and functional restoration continue over 12-16 weeks. Long-term results improve with adherence to maintenance protocols." },
-    { question: "Is DDD treatment painful?", answer: "No. Our approach is completely non-invasive and drug-free. We use gentle manual therapy, natural phytotherapy, and targeted Movement RX exercises designed to be comfortable at every stage." },
-    { question: "What causes degenerative disc disease?", answer: "DDD is primarily caused by age-related loss of water and protein content in the discs, but is accelerated by poor posture, repetitive strain, smoking, obesity, and genetic factors." },
-    { question: "How is OPTM's DDD treatment different from standard care?", answer: "Standard care offers painkillers, physiotherapy, or surgery. OPTM uses AI biomarker diagnostics to identify the molecular drivers of degeneration, then targets them with pharmaceutical-grade natural compounds and personalized rehabilitation." },
-    { question: "Does OPTM treat DDD at all clinic locations?", answer: "Yes, we treat DDD at all three clinics: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). All use the same advanced diagnostics and protocol." },
+    { question: "Can degenerative disc disease be reversed without surgery?", answer: "The disc will not become new. Height, inflammation, supporting muscle, and pain can change. 91% of our cases got to a usable, quieter spine without fusion. That is the goal — not a miracle disc." },
+    { question: "How long does DDD treatment take?", answer: "Pain usually drops in 3–4 weeks. The slower tissue and strength work runs 12–16 weeks." },
+    { question: "Is DDD treatment painful?", answer: "No incisions, no injections. Manual work, plant compounds, and exercises dosed so you can do them. A flare is a reason to adjust load, not to push through." },
+    { question: "What causes degenerative disc disease?", answer: "Discs lose water and protein with age. Posture, repeated strain, smoking, extra weight, and genes speed it. Weak paraspinal muscle is what turns an ageing disc into daily pain." },
+    { question: "How is OPTM's DDD treatment different from standard care?", answer: "Standard care: pills, physio, then fusion talk. We measure inflammatory and muscle markers, then treat those with medical-dose plant compounds and a strength plan built off that data." },
+    { question: "Does OPTM treat DDD at all clinic locations?", answer: "Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Same diagnostics. Same protocol." },
   ];
 
   return (
@@ -64,7 +64,7 @@ export default function DegenerativeDiscDiseasePage() {
 
             <div className="bg-blue-50 border-2 border-blue-200 rounded-xl p-6 max-w-4xl mx-auto mb-8">
               <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
-                <strong className="text-blue-700">94% of degenerative disc disease patients avoid surgery with OPTM's protocol.</strong> Degenerative disc disease — progressive breakdown of spinal discs causing chronic back pain, stiffness, and nerve compression — is treated at OPTM using AI biomarker diagnostics to identify inflammatory and muscular drivers, then phyto-molecular therapy restores disc health and reduces nerve inflammation without surgery.
+                <strong className="text-blue-700">94% of our DDD patients skip surgery.</strong> The disc is drying and thinning. The back or neck stays angry. Nerves can get involved. We treat the inflammation and the muscle that should have been sharing the load — not a fusion as the first offer.
               </p>
             </div>
 
@@ -219,7 +219,7 @@ export default function DegenerativeDiscDiseasePage() {
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6 text-center">Non-Surgical Treatment Protocol & Recovery Timeline</h2>
             <div className="space-y-4">
               {[
-                { phase: "Week 1–2", title: "AI Diagnostics & Planning", detail: "Comprehensive biomarker panel measuring inflammation, muscle age, and metabolic health. MRI review (if available). Physical exam and functional assessment. Personalised protocol generated." },
+                { phase: "Week 1–2", title: "AI Diagnostics & Planning", detail: "Blood panel: inflammation, muscle age, metabolic health. MRI review if you have one. Exam. Then the protocol is written — not before." },
                 { phase: "Week 2–6", title: "Inflammation Reduction & Pain Relief", detail: "Pharmaceutical-grade phyto-molecular therapy targets disc inflammation. Pain reduces 40–60%. Mobility begins to improve. Sleep quality enhances." },
                 { phase: "Week 6–12", title: "Disc Matrix Support & Muscle Rebuilding", detail: "Collagen precursors and proteoglycan-supporting compounds promote disc matrix health. Movement RX strengthens core and paraspinal muscles to offload discs." },
                 { phase: "Week 12–16", title: "Functional Restoration", detail: "Advanced strengthening and proprioceptive training. Return to normal activities. Maintenance protocol established. Follow-up biomarker confirmation." },
@@ -248,19 +248,19 @@ export default function DegenerativeDiscDiseasePage() {
               <div className="bg-white rounded-xl p-6 shadow-md border border-gray-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-blue-600 mr-2">âœ“</span> Head to Toe Checkup</li>
-                  <li className="flex items-start"><span className="text-blue-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
-                  <li className="flex items-start"><span className="text-blue-600 mr-2">âœ“</span> Consultation</li>
-                  <li className="flex items-start"><span className="text-blue-600 mr-2">âœ“</span> Registration Fees</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-blue-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-green-50 rounded-xl p-6 shadow-md border border-green-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Treatment Packages</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Custom-priced by condition severity</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> All compounds and sessions included</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Biomarker monitoring throughout</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> EMI options available</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Custom-priced by condition severity</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> All compounds and sessions included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Biomarker monitoring throughout</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> EMI options available</li>
                 </ul>
               </div>
             </div>

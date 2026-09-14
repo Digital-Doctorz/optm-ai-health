@@ -145,6 +145,7 @@ const termsAndConditions = React.lazy(() => import('./pages/terms-and-conditions
 const qiSpineVsOptm = React.lazy(() => import('./pages/qi-spine-vs-optm'));
 const dpmcVsOptm = React.lazy(() => import('./pages/dpmc-vs-optm'));
 const jivaAyurvedaVsOptm = React.lazy(() => import('./pages/jiva-ayurveda-vs-optm'));
+const muscleJointConnectionOsteoarthritis = React.lazy(() => import('./pages/muscle-joint-connection-osteoarthritis'));
 import __Layout from './Layout.jsx';
 
 
@@ -260,6 +261,7 @@ export const PAGES = {
     "qi-spine-vs-optm": qiSpineVsOptm,
     "dpmc-vs-optm": dpmcVsOptm,
     "jiva-ayurveda-vs-optm": jivaAyurvedaVsOptm,
+    "muscle-joint-connection-osteoarthritis": muscleJointConnectionOsteoarthritis,
 }
 
 export const pagesConfig = {

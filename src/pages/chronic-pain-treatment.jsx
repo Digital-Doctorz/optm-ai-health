@@ -44,7 +44,7 @@ export default function ChronicPainTreatmentPage() {
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4">Chronic Pain Treatment Without Surgery – Root Cause Relief</h1>
             <p className="text-xl sm:text-2xl text-blue-100 max-w-4xl mx-auto">
-              Break free from the cycle of chronic pain with our scientifically-proven root cause protocol. AI diagnostics, natural phytotherapy & stress management for lasting relief.
+              Pain that has lasted 12 weeks is no longer a warning. It is a system that has rewired. We find the biology driving it — inflammation, nerve, tissue, metabolism — then treat that. 89% of our patients reduced their need for surgery.
             </p>
             <button 
               onClick={() => window.location.href = 'tel:+919555955595'}
@@ -63,13 +63,13 @@ export default function ChronicPainTreatmentPage() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">Understanding Chronic Pain & Its Root Causes</h2>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              Chronic pain is defined as pain that persists for 12 weeks or longer, often continuing long after the initial injury or condition has healed. Unlike acute pain which serves as a warning signal, chronic pain becomes a disease in itself — rewiring the nervous system, increasing stress, and affecting mental wellness. It affects approximately 20% of Indians, making it one of the most prevalent yet undertreated health conditions in the country. Understanding the connection between chronic pain and mental health is essential for lasting recovery.
+              If it has lasted 12 weeks, it is chronic. The original sprain may be gone. The nervous system has not forgotten. Sleep is wrecked. Mood follows. About 20% of Indians live with this. Most are handed another NSAID.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              At OPTM Healthcare, we've treated over 100,000 chronic pain patients across our three clinics. Our approach is built on a fundamental insight: chronic pain cannot be effectively treated by masking symptoms. Painkillers, steroid injections, and nerve blocks provide temporary relief at best while often causing significant side effects including GI bleeding, liver damage, hormone disruption, and addiction.
+              We have treated over 100,000 chronic pain patients across three clinics. Painkillers, steroid shots, and nerve blocks buy hours or weeks. They also cost the gut, the liver, hormones, and, for some drugs, dependence.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed">
-              Instead, we use advanced AI biomarker diagnostics to identify the molecular root cause of your pain — whether it's chronic inflammation, nerve dysfunction, tissue degeneration, or metabolic imbalance. Once identified, we target these root causes with pharmaceutical-grade natural compounds and personalised rehabilitation, achieving lasting relief without drugs or surgery.
+              Blood work first: inflammation, nerve, tissue breakdown, metabolic imbalance. Then plant compounds at medical doses and a rehab plan built off that profile. Not another "pain management" script.
             </p>
           </div>
         </div>
@@ -84,8 +84,8 @@ export default function ChronicPainTreatmentPage() {
       <section className="py-16 sm:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }} className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Why Most Pain Treatments Fail – The Conventional Approach</h2>
-            <p className="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">The conventional approach often masks symptoms instead of addressing the true biological root cause.</p>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Why Most Pain Treatments Fail</h2>
+            <p className="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">They treat the signal. The biology sending it keeps running.</p>
           </motion.div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="bg-red-50 border-l-4 border-red-500 p-6 rounded-lg">
@@ -146,10 +146,10 @@ export default function ChronicPainTreatmentPage() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {[
-                { icon: Brain, title: "AI Diagnosis", desc: "Pinpoint the true source of pain with our advanced biomarker testing." },
-                { icon: Heart, title: "Personalized Plan", desc: "Receive a custom treatment protocol based on your unique biological data." },
-                { icon: Activity, title: "Natural Therapy", desc: "Heal with non-surgical phyto-therapy and guided Movement RX." },
-                { icon: Shield, title: "Lasting Wellness", desc: "Achieve sustainable health with continuous monitoring and optimization." }
+                { icon: Brain, title: "AI Diagnosis", desc: "Blood markers. What is actually inflamed, degenerating, or metabolically off." },
+                { icon: Heart, title: "A Plan From That Data", desc: "Not a template. The protocol follows the panel." },
+                { icon: Activity, title: "Natural Therapy", desc: "Medical-dose plant compounds plus Movement RX. No OT." },
+                { icon: Shield, title: "Keep It From Coming Back", desc: "Repeat markers. Adjust. Do not disappear after week four." },
               ].map((step, index) => (
                 <motion.div key={index} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.1, duration: 0.5 }} className="text-center p-6 bg-white rounded-xl shadow-lg">
                     <div className="flex justify-center items-center mb-4 bg-blue-100 rounded-full w-16 h-16 mx-auto">
@@ -190,7 +190,7 @@ export default function ChronicPainTreatmentPage() {
             <p className="text-lg text-gray-600 mb-8 text-center">Every patient receives a personalised protocol, but here's a general timeline of what to expect</p>
             <div className="space-y-4">
               {[
-                { phase: "Week 1–2", title: "Diagnosis & Protocol Design", detail: "Comprehensive AI biomarker testing including 60+ markers. Physical examination and functional assessment. Personalised phyto-molecular protocol designed specifically for your biomarker profile." },
+                { phase: "Week 1–2", title: "Diagnosis & Protocol Design", detail: "60+ blood markers, exam, function tests. Then a phyto-molecular protocol written from that profile, not from a template." },
                 { phase: "Week 2–6", title: "Active Treatment — Inflammation Control", detail: "Pharmaceutical-grade plant compounds administered at therapeutic doses. Most patients experience 40–60% pain reduction. Sleep quality improves. Dependence on painkillers begins to reduce." },
                 { phase: "Week 6–12", title: "Tissue Repair & Rehabilitation", detail: "Movement RX begins — targeted exercises to restore function and strength. Biomarker re-assessment to track progress. Continued phyto-molecular therapy for deep tissue healing." },
                 { phase: "Week 12–16", title: "Functional Restoration", detail: "Return to normal activities. Final biomarker panel confirms reduced inflammation. Maintenance protocol designed for long-term prevention. Most patients fully functional with minimal or no pain." },
@@ -220,20 +220,20 @@ export default function ChronicPainTreatmentPage() {
               <div className="bg-purple-50 rounded-xl p-6 border border-purple-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Head to Toe Checkup</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Consultation</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Registration Fees</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-green-50 rounded-xl p-6 border border-green-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Treatment Packages</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Custom-priced by condition and severity</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Phyto-molecular compounds included</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> All Movement RX sessions</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Biomarker monitoring throughout</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> EMI options available</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Custom-priced by condition and severity</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Phyto-molecular compounds included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> All Movement RX sessions</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Biomarker monitoring throughout</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> EMI options available</li>
                 </ul>
               </div>
             </div>

@@ -28,21 +28,21 @@ export default function ClinicForAnkleHeelSpurDelhi() {
   ];
 
   const optmApproach = [
-    "Advanced imaging and biomechanical analysis",
-    "Natural anti-inflammatory protocols to reduce spur formation",
-    "Specialized manual therapy for foot and ankle mobility",
-    "Custom Movement RX for gait correction",
-    "Phytotherapy for bone and joint health",
-    "Nutritional support for calcium metabolism regulation"
+    "Imaging and a walk/gait look — why that heel is overloaded",
+    "Anti-inflammatory care so the fascia stops laying down more calcium",
+    "Hands-on work for foot and ankle motion",
+    "Movement RX to correct how you walk, not another gel pad as the whole plan",
+    "Phytotherapy for bone and the soft tissue around the spur",
+    "Food guidance around calcium handling — not a random supplement stack"
   ];
 
   const whyChooseUs = [
     "92% success rate in heel spur pain relief",
-    "Non-surgical approach avoiding procedure risks",
-    "Comprehensive foot biomechanics assessment",
-    "Personalized treatment addressing root causes",
-    "Over 1,200 patients walking pain-free",
-    "Long-term foot health maintenance protocols"
+    "No spur-removal surgery as the first answer",
+    "A proper look at how the foot loads, not only the X-ray hook",
+    "Treat why the fascia is strained, not only the morning stab",
+    "Over 1,200 patients walking without that first-step pain",
+    "A plan so the heel does not flare every time you stand in a queue"
   ];
 
   const preventionTips = [
@@ -62,10 +62,10 @@ export default function ClinicForAnkleHeelSpurDelhi() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.6 }}>
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-                Ankle Heel Spur Clinic Delhi
+                Ankle & Heel Spur Clinic in South Extension, Delhi
               </h1>
               <p className="text-xl text-green-200 mb-6">
-                Step Without Pain Through Natural Care
+                That first-step morning stab — treated without rushing to a needle or an operation
               </p>
               <button onClick={() => window.location.href = 'tel:+911140595555'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg flex items-center">
                 <Calendar className="w-5 h-5 mr-2" />
@@ -88,9 +88,9 @@ export default function ClinicForAnkleHeelSpurDelhi() {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           <div className="lg:col-span-2 space-y-12">
             <motion.section initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="bg-white rounded-xl p-8 shadow-lg">
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Heel Spurs</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">That stab when your foot hits the floor</h2>
               <p className="text-gray-700 leading-relaxed">
-                Heel spurs are bony outgrowths that develop on the heel bone (calcaneus) or around the ankle joint, often causing significant pain and mobility limitations. While the spur itself may not always cause pain, the associated inflammation and tissue damage can make walking and standing extremely uncomfortable. At OPTM Healthcare Delhi, we understand that heel spurs are often a symptom of underlying biomechanical issues and chronic inflammation that require comprehensive, natural treatment approaches.
+                A heel spur is extra bone on the calcaneus, or around the ankle. The hook on the X-ray is not always what hurts. The plantar fascia and the inflamed tissue around it usually are. First steps in the morning, standing in a South Delhi kitchen, a day of walking the market — that is when it bites. Painkillers and a cortisone shot quiet it. They do not change how the foot loads. At OPTM, F-38, Block-F, South Extension-1, we treat the fascia strain and the walk pattern, so you are not booking the next injection. Call +91-11-4059-5555.
               </p>
             </motion.section>
 
@@ -98,10 +98,10 @@ export default function ClinicForAnkleHeelSpurDelhi() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What are Heel Spurs?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  Heel spurs are calcium deposits that form pointed, hook-like projections on the bottom of the heel bone or around the ankle joint. They develop when the plantar fascia (the ligament connecting heel to toes) or other soft tissues are repeatedly strained, causing the body to deposit calcium in an attempt to provide extra support to the stressed area.
+                  Calcium lays down a hook on the heel when the plantar fascia — the band from heel to toes — is strained again and again. The body is trying to brace a tissue that will not rest. That is why a spur and plantar fasciitis so often travel together.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  The condition often develops gradually over months or years and is closely associated with plantar fasciitis. While heel spurs can occur in anyone, they're more common in people over 40, athletes, and those who spend long hours on their feet. The pain typically occurs when the spur irritates surrounding soft tissues during weight-bearing activities.
+                  It builds over months. More common after 40, in people who run, and in anyone who stands all day — shop floors, kitchens, hospital shifts. Pain hits when the irritated tissue takes weight, not because the bone hook "pokes" with every step.
                 </p>
                 <div className="bg-green-50 border-l-4 border-green-500 p-4 rounded-r-lg">
                   <h3 className="font-semibold text-green-800 mb-2">Common Contributing Factors:</h3>
@@ -132,7 +132,7 @@ export default function ClinicForAnkleHeelSpurDelhi() {
               </div>
               <div className="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
                 <p className="text-red-800 font-semibold">
-                  Early Treatment Benefits: Addressing heel spur pain early prevents compensation patterns that can lead to ankle, knee, or hip problems. Our natural approach reduces inflammation and corrects biomechanical issues before permanent gait changes occur.
+                  Treat the heel before you start limping onto the other leg. That limp loads the ankle, knee, and hip. Early care is cheaper than a chain of joint problems.
                 </p>
               </div>
             </motion.section>
@@ -140,11 +140,11 @@ export default function ClinicForAnkleHeelSpurDelhi() {
             <motion.section initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.6 }} className="bg-white rounded-xl p-8 shadow-lg">
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Specialized Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How we treat heel spurs in Delhi</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  At OPTM Healthcare Delhi, we treat heel spurs by addressing both the symptoms and underlying causes. Our comprehensive approach focuses on reducing inflammation, correcting biomechanical imbalances, and promoting natural healing without the need for surgery or steroid injections that can weaken tissues.
+                  Calm the fascia, fix how the foot loads, skip the steroid that can thin tissue. Surgery to shave a spur is a last resort here, not a starting point.
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {optmApproach.map((approach, index) => (
@@ -184,7 +184,7 @@ export default function ClinicForAnkleHeelSpurDelhi() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                Preventing heel spurs involves maintaining proper foot mechanics, supporting the plantar fascia, and avoiding activities that place excessive stress on the heel. Our comprehensive approach emphasizes sustainable foot health practices that prevent recurrence.
+                Support the arch, do not stand still on hard floors for hours, stretch the calf. Recurrence is usually the same overload coming back.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (
@@ -201,9 +201,9 @@ export default function ClinicForAnkleHeelSpurDelhi() {
           <div className="lg:col-span-1">
             <div className="sticky top-8 space-y-6">
               <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6, delay: 1 }} className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-green-600">
-                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Walk Pain-Free Again</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Get the heel assessed</h3>
                 <div className="text-center mb-6">
-                  <div className="text-gray-600">Complete Foot Assessment</div>
+                  <div className="text-gray-600">Foot assessment at F-38, South Extension-1</div>
                 </div>
                 <button onClick={() => window.location.href = 'tel:+911140595555'} className="w-full bg-gradient-to-r from-green-600 to-teal-600 text-white font-bold py-4 px-6 rounded-full hover:from-green-700 hover:to-teal-700 transition-all shadow-lg text-lg mb-4">
                   <Calendar className="w-5 h-5 mr-2 inline" />

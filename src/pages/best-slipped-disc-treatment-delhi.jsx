@@ -30,21 +30,21 @@ export default function BestSlippedDiscTreatmentDelhi() {
   ];
 
   const optmApproach = [
-    "Advanced AI-biomarker testing to identify muscle imbalances",
-    "Natural phytotherapy to reduce nerve inflammation",
-    "Targeted Movement RX to strengthen core and back muscles",
-    "Gentle, non-invasive spinal decompression techniques",
-    "Pain-free manual therapy to restore alignment",
-    "Postural education to prevent recurrence"
+    "AI biomarker testing to find the muscle imbalances loading the disc",
+    "Natural phytotherapy to calm nerve inflammation — not another epidural",
+    "Movement RX that rebuilds core and back muscles that failed the disc",
+    "Gentle spinal decompression, no traction machine marathon",
+    "Hands-on work to get the segment moving without forcing it",
+    "How you sit, lift, and drive in Delhi traffic — corrected so it does not come back"
   ];
 
   const whyChooseUs = [
     "95% success rate in avoiding surgery for slipped disc",
-    "Focus on treating the root cause of disc pressure",
-    "Drug-free and non-invasive treatment methods",
-    "Personalized plans based on precise diagnostic data",
-    "Over 8,000 disc-related problems successfully resolved",
-    "Comprehensive rehabilitation for long-term spine health"
+    "We treat the pressure on the disc, not only the leg pain",
+    "Drug-free, no needles, no incision",
+    "Plans built from diagnostic data, not a standard physio sheet",
+    "Over 8,000 disc-related problems resolved",
+    "Rehab that keeps the spine stable after the pain settles"
   ];
 
   const [openFaq, setOpenFaq] = useState(null);
@@ -52,31 +52,31 @@ export default function BestSlippedDiscTreatmentDelhi() {
   const faqData = [
     {
       question: "What is the success rate of non-surgical slipped disc treatment at OPTM Delhi?",
-      answer: "We achieve over a 95% success rate in helping patients avoid surgery for slipped disc. Our advanced AI-biomarker diagnostics identify the root cause of disc pressure, allowing us to create personalized treatment plans that effectively address the underlying muscle imbalances and inflammation."
+      answer: "Over 95% of our slipped-disc patients avoid surgery. AI biomarker tests show why the disc is under pressure — usually muscle imbalance and inflammation — and we treat that, not just the shooting pain."
     },
     {
       question: "How long does it take to recover from a slipped disc without surgery?",
-      answer: "Most patients experience a significant reduction in radiating pain and numbness within 2–4 weeks. By 2–3 months, mobility and core strength improve substantially, and by 4–6 months, patients typically return to normal activities pain-free. Long-term spine stability continues to improve beyond 6 months."
+      answer: "Radiating pain and numbness usually ease in 2–4 weeks. By 2–3 months, walking and sitting get easier as the core comes back. Most people return to normal work and home life by 4–6 months. The spine keeps getting more stable after that."
     },
     {
       question: "Is the treatment painful or invasive?",
-      answer: "No, our treatment is completely non-invasive and drug-free. We use gentle manual therapy, natural phytotherapy for nerve inflammation, and targeted Movement RX exercises. There are no injections, no needles, and no incisions involved—making it a comfortable and safe alternative to surgery."
+      answer: "No. No injections, no needles, no incision. Hands-on therapy, phytotherapy for the inflamed nerve, and Movement RX. You walk out and go home — this is not a theatre procedure."
     },
     {
       question: "What causes a slipped disc, and can it recur?",
-      answer: "Slipped discs are most often caused by age-related disc degeneration, improper lifting techniques, repetitive strain, obesity, or sudden trauma. Our treatment focuses on correcting the underlying muscle imbalances and postural issues that contributed to the herniation, significantly reducing the risk of recurrence."
+      answer: "Age, a bad lift, years of sitting, extra weight, or a sudden jolt. If you only rest the pain, the same muscles fail again. We correct those imbalances so the disc is less likely to go a second time."
     },
     {
       question: "Do I need an MRI before starting treatment?",
-      answer: "While we can perform an initial physical and functional assessment at our clinic, having a recent MRI report helps us precisely understand the location and severity of the disc herniation. We recommend bringing any existing reports to your first consultation."
+      answer: "We can assess you at F-38, South Extension-1 without one. A recent MRI still helps us see which level and how large the herniation is. Bring whatever reports you already have."
     },
     {
       question: "What makes OPTM's slipped disc treatment different from physiotherapy?",
-      answer: "Unlike standard physiotherapy, OPTM combines three proprietary elements: (1) AI-powered biomarker testing that pinpoints the exact muscle imbalances causing nerve pressure, (2) natural phytotherapy to reduce deep nerve inflammation, and (3) personalised Movement RX that retrains your spine's movement patterns to prevent recurrence."
+      answer: "Physio in Delhi is usually a heat pack and a sheet of exercises. We add three things: AI biomarker tests that show which muscles are failing, phytotherapy for deep nerve inflammation, and Movement RX that retrains how your spine moves so this does not repeat."
     },
     {
       question: "What types of slipped discs do you treat?",
-      answer: "We treat all types of slipped discs including lumbar disc herniation, cervical disc herniation, thoracic disc herniation, disc prolapse, and degenerative disc disease. Our non-surgical approach is effective for single-level and multi-level disc involvement."
+      answer: "Lumbar, cervical, thoracic, disc prolapse, and degenerative disc disease. Single-level and multi-level. Call +91-11-4059-5555 if you are unsure whether your MRI belongs here."
     }
   ];
 
@@ -101,10 +101,10 @@ export default function BestSlippedDiscTreatmentDelhi() {
               transition={{ duration: 0.6 }}
             >
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-                Slipped Disc Treatment in Delhi: Non-Surgical Relief for Back Pain
+                Slipped Disc Treatment in South Extension, Delhi
               </h1>
               <p className="text-xl text-red-200 mb-6">
-                Safe, Non-Surgical Spine Recovery Without Surgery
+                Leg pain, numbness, a disc on MRI — treated without rushing to surgery
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
@@ -134,12 +134,12 @@ export default function BestSlippedDiscTreatmentDelhi() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">What Is a Slipped Disc — and Why Non-Surgical Treatment Works</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">What a slipped disc is — and why pills and injections stall</h2>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              A slipped disc (medically termed herniated or ruptured disc) occurs when the soft, gel-like nucleus pulposus pushes through a tear in the tough outer layer of a spinal disc. This herniated material can press on nearby spinal nerves, causing pain, numbness, tingling, or weakness that radiates along the nerve pathway. It's one of the most common causes of back and leg pain in India, affecting millions of working-age adults.
+              A slipped disc (herniated or ruptured disc) is when the soft centre of a spinal disc pushes through a tear in the outer ring. That material can press on a nerve. Pain, numbness, tingling, or weakness then travel down the leg — or the arm, if it is a neck disc. It is one of the most common reasons working-age people in Delhi miss work.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              At OPTM Healthcare Delhi, we've successfully resolved over 8,000 disc-related problems with a 95% success rate in avoiding surgery. Our approach is fundamentally different from conventional treatment, which typically progresses from painkillers to physiotherapy to epidural injections and ultimately surgery. Instead of managing symptoms, we identify and correct the underlying muscle imbalances and spinal mechanics that caused the disc to herniate.
+              The usual path is painkillers, then physio, then an epidural, then "we should operate." None of those steps fix the muscle failure that loaded the disc in the first place. At OPTM, F-38, Block-F, South Extension-1, we have resolved over 8,000 disc problems, with 95% of patients avoiding surgery. We correct the mechanics. The disc can then settle.
             </p>
           </div>
         </div>
@@ -158,9 +158,9 @@ export default function BestSlippedDiscTreatmentDelhi() {
               transition={{ duration: 0.6 }}
               className="bg-white rounded-xl p-8 shadow-lg"
             >
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding a Slipped Disc</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">If sitting, coughing, or a long drive sets your leg on fire</h2>
               <p className="text-gray-700 leading-relaxed">
-                A "slipped" or herniated disc occurs when the soft, gel-like center of a spinal disc pushes out through a tear in its tougher exterior. This can irritate nearby nerves, resulting in pain, numbness, or weakness in an arm or leg. The condition can be debilitating, affecting your work, daily activities, and overall quality of life. At OPTM Healthcare Delhi, we offer an advanced, non-surgical treatment that addresses the root cause of disc herniation, providing lasting relief and helping you avoid risky surgery.
+                That shooting pain is often a nerve being crowded by disc material. People from GK, Defence Colony, Noida, and Gurgaon arrive here after months of rest, belts, and pain strips. Surgery is a real option for a small group — sudden bowel or bladder loss, rapidly worsening weakness. For most herniations, the disc can calm if you take pressure off it and treat the inflammation. That is the work we do at South Extension-1. Call +91-11-4059-5555.
               </p>
             </motion.section>
 
@@ -174,10 +174,10 @@ export default function BestSlippedDiscTreatmentDelhi() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What is a Slipped Disc?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  The spinal discs act as shock absorbers between your vertebrae. When a disc herniates, its inner material can press on the spinal cord or nerve roots. The term "slipped disc" is slightly misleading, as the disc doesn't actually slip out of place. Rather, a part of it bulges or breaks open.
+                  Discs are shock absorbers between the vertebrae. They do not really "slip." A piece bulges or tears open. The inner gel can then press on a nerve root. The name is sloppy. The MRI is not.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  Our approach at OPTM Healthcare Delhi focuses on why the disc herniated in the first place—often due to muscle imbalances and poor spinal mechanics. By correcting these underlying issues with personalized Movement RX and reducing inflammation with natural phytotherapy, we can help the body heal the disc naturally and prevent future occurrences.
+                  We ask why that level failed. Weak core, tight hip, hours at a desk, a lift with a twist — the disc took a load it was not built for. Movement RX rebuilds the muscles that should have shared that load. Phytotherapy settles the nerve. The body can then heal the disc. That is slower than a pain jab. It lasts.
                 </p>
                 
                 <div className="bg-gray-100 border-l-4 border-gray-500 p-4 rounded-r-lg">
@@ -215,7 +215,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
               </div>
               <div className="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
                 <p className="text-red-800 font-semibold">
-                  Early Treatment Benefits: Addressing a slipped disc early with our non-invasive methods can prevent the need for surgery and lead to a faster, more complete recovery.
+                  Treat a disc while the nerve is irritated, not after the foot has gone weak. Early care is how most people here stay out of an operating theatre.
                 </p>
               </div>
             </motion.section>
@@ -231,15 +231,15 @@ export default function BestSlippedDiscTreatmentDelhi() {
               <div className="space-y-6">
                 <div className="bg-red-50 rounded-lg p-5">
                   <h3 className="font-bold text-gray-900 mb-2">Step 1: AI Biomarker Diagnostics</h3>
-                  <p className="text-gray-700 text-sm leading-relaxed">We begin with a comprehensive AI-powered blood analysis measuring 60+ biomarkers — including inflammatory markers, muscle age index, and metabolic health indicators. This reveals the root causes of disc pressure that MRI scans alone cannot show, such as muscle imbalances and systemic inflammation.</p>
+                  <p className="text-gray-700 text-sm leading-relaxed">Day one: AI blood analysis of 60+ biomarkers — inflammation, muscle age, metabolic health. An MRI shows the bulge. These tests show why the disc is under pressure: muscle imbalance, body-wide inflammation. That is what we treat.</p>
                 </div>
                 <div className="bg-orange-50 rounded-lg p-5">
                   <h3 className="font-bold text-gray-900 mb-2">Step 2: Natural Phytotherapy for Nerve Inflammation</h3>
-                  <p className="text-gray-700 text-sm leading-relaxed">Once we identify your specific inflammatory and degenerative markers, we deploy pharmaceutical-grade plant compounds precisely matched to your biomarker profile. These include AKBA boswellic acids for nerve decompression, curcumin-phospholipid complexes for inflammation, and targeted nutrients for disc matrix repair.</p>
+                  <p className="text-gray-700 text-sm leading-relaxed">Plant compounds matched to your markers — AKBA boswellic acids for the crowded nerve, curcumin-phospholipid complexes for inflammation, nutrients for disc matrix repair. Not a steroid shot that fades in weeks.</p>
                 </div>
                 <div className="bg-green-50 rounded-lg p-5">
                   <h3 className="font-bold text-gray-900 mb-2">Step 3: Movement RX — Correcting the Root Cause</h3>
-                  <p className="text-gray-700 text-sm leading-relaxed">The final and most crucial step is a personalised Movement RX protocol that strengthens the specific muscles that failed, causing the disc to herniate. By correcting these underlying biomechanical dysfunctions, we prevent recurrence and restore full spinal function.</p>
+                  <p className="text-gray-700 text-sm leading-relaxed">Then Movement RX. We strengthen the muscles that failed and let the disc herniate. Fix those patterns and the same level is far less likely to go again. You get a spine you can sit, drive, and work with.</p>
                 </div>
               </div>
             </motion.section>
@@ -253,11 +253,11 @@ export default function BestSlippedDiscTreatmentDelhi() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Holistic Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How we treat a slipped disc in Delhi</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  Our Delhi clinic offers a pioneering treatment for slipped discs that avoids surgery and medication. We empower your body's natural healing capabilities.
+                  South Extension clinic, no theatre, no long-term painkillers. We take pressure off the nerve, settle inflammation, and rebuild the muscles that should have protected the disc.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -305,7 +305,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                Protecting your spine is crucial for preventing future disc problems. We teach our patients how to maintain a healthy back for life.
+                Once the pain drops, keep the disc out of trouble. How you lift, sit, and drive matters more than another belt.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (
@@ -355,18 +355,18 @@ export default function BestSlippedDiscTreatmentDelhi() {
                 <div className="bg-red-50 rounded-lg p-5 border border-red-200">
                   <h3 className="font-bold text-gray-900 mb-2">Initial Assessment</h3>
                   <ul className="space-y-1 text-sm text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Checkup</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Consultation</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Registration Fees</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
                 </div>
                 <div className="bg-green-50 rounded-lg p-5 border border-green-200">
                   <h3 className="font-bold text-gray-900 mb-2">Treatment Packages</h3>
                   <ul className="space-y-1 text-sm text-gray-700">
-                    <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Priced by condition severity</li>
-                    <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> All compounds & sessions included</li>
-                    <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Follow-up monitoring included</li>
+                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Priced by condition severity</li>
+                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> All compounds & sessions included</li>
+                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Follow-up monitoring included</li>
                   </ul>
                 </div>
               </div>
@@ -384,9 +384,9 @@ export default function BestSlippedDiscTreatmentDelhi() {
                 transition={{ duration: 0.6, delay: 1 }}
                 className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-red-600"
               >
-                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Get Relief Without Surgery</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Get the disc assessed — not another MRI lecture</h3>
                 <div className="text-center mb-6">
-                  <div className="text-gray-600">Complete Spine & Disc Assessment</div>
+                  <div className="text-gray-600">Spine and disc assessment at F-38, South Extension-1</div>
                 </div>
                 
                 <button

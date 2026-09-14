@@ -1,0 +1,218 @@
+# Auto-snapshot after command — current viewport.
+# Use `browser4-cli snapshot grep <pattern>` to search the tree.
+
+# Viewport State
+# - processingViewport: 0
+# - viewportHeight: 1080px
+# - viewportsTotal: 10
+# - hiddenTopHeight: 0px
+# - hiddenBottomHeight: 9592px
+#
+- generic [ref=e7] [box=0,0,1920,10672]:
+  - generic [ref=e11] [box=0,0,1920,10672]:
+    - navigation "Main Navigation" [ref=e29] [box=0,0,1920,103]:
+      - link "Go to homepage" [ref=e30] [cursor=pointer] [box=352,6,203,44]:
+        - /url: /
+        - image "OPTM Healthcare Logo" [ref=e31] [box=352,10,35,36]
+        - generic "AI-Driven Natural Pain Relief" [ref=e1207] [box=399,31,155,16]
+      - button "Change language" [ref=e34] [cursor=pointer] [box=1133,15,90,26]:
+        - /has_popup: menu
+        - image [ref=e35] [box=1143,21,14,14]
+      - link "+91-9555-9555-95" [ref=e37] [cursor=pointer] [box=1235,11,147,34]:
+        - /url: tel:+919555955595
+        - image [ref=e38] [box=1248,21,14,14]
+        - text: +91-9555-9555-95
+      - button "Call for a Consultation" [ref=e40] [cursor=pointer] [box=1394,10,173,36]
+      - "generic \"button radix-:r2: Change language false closed English Call to Book Open menu false\" [ref=e1213]":
+        - button "Change language" [ref=e1214]
+        - button "Call to Book" [ref=e1220]
+        - button "Open menu" [ref=e1221]
+      - generic "Conditions false Conditions" [ref=e1229] [box=352,57,110,44]:
+        - button "Conditions" [ref=e42] [cursor=pointer] [box=352,61,110,36]:
+          - text: Conditions
+          - image [ref=e44] [box=436,72,14,14]
+      - generic "Our Science false Our Science" [ref=e1231] [box=466,57,117,44]:
+        - button "Our Science" [ref=e45] [cursor=pointer] [box=466,61,117,36]:
+          - text: Our Science
+          - image [ref=e47] [box=557,72,14,14]
+      - link "All Treatments" [ref=e48] [cursor=pointer] [box=587,61,115,36]:
+        - /url: /treatments
+      - link "Our Process" [ref=e50] [cursor=pointer] [box=707,61,99,36]:
+        - /url: /our-process
+      - link "Success Stories" [ref=e52] [cursor=pointer] [box=810,61,119,36]:
+        - /url: /patient-stories
+      - link "About Us" [ref=e54] [cursor=pointer] [box=933,61,83,36]:
+        - /url: /about-us
+      - link "Blog" [ref=e56] [cursor=pointer] [box=1020,61,52,36]:
+        - /url: /blog
+      - generic "Our Clinics false Our Clinics" [ref=e1234] [box=1447,57,120,44]:
+        - button "Our Clinics" [ref=e58] [cursor=pointer] [box=1447,61,120,36]:
+          - text: Our Clinics
+          - image [ref=e60] [box=1538,72,14,14]
+    - link "Chat with us on WhatsApp" [ref=e61] [cursor=pointer] [box=1824,984,64,64]:
+      - /url: https://wa.me/919555955595?text=Hi%20OPTM%20Healthcare%2C%20I%20would%20like%20to%20know%20more%20about%20your%20non-surgical%20pain%20treatments.
+      - image [ref=e62] [box=1840,1000,32,32]
+    - main [ref=e63] [box=0,0,1920,9594]:
+      - generic [ref=e64] [box=0,100,1920,1080]:
+        - generic "gold-grad" [ref=e1247] [box=0,100,1920,1080]:
+          - generic "gold-grad" [ref=e65] [box=1664,100,256,256]
+        - generic [ref=e28] [box=320,200,1280,836]:
+          - generic "Non-Surgical Pain Management — Rose of Paracelsus Award" [ref=e1263] [box=352,248,460,38]:
+            - image [ref=e66] [box=369,260,14,14]
+          - heading "Non-Surgical Pain Management & Knee, Spine Relief India — Non-Surgical Pain Management for Chronic Pain Relief" [level=1] [ref=e68] [box=352,314,576,148]: Non-Surgical Pain Management for Chronic Pain Relief
+          - heading "There's a Reason — And a Fix." [level=2] [ref=e72] [box=352,470,576,100]
+          - paragraph "Pills, injections, repeat visits — none fix the underlying muscle degeneration destroying your joints. We do. 100,000+ patients healed. 35 years of research. Zero surgery." [ref=e74] [box=352,632,576,84]
+          - button "Book an Assessment" [ref=e76] [cursor=pointer] [box=352,749,233,52]:
+            - image [ref=e78] [box=541,767,16,16]
+          - link "Watch How It Works" [ref=e79] [cursor=pointer] [box=597,748,230,54]:
+            - /url: /treatments
+            - image [ref=e80] [box=626,767,16,16]
+          - image [ref=e82] [box=372,858,14,14]
+          - image [ref=e85] [box=525,858,14,14]
+          - image [ref=e88] [box=678,858,14,14]
+          - generic "Dr. Apurba Ganguly, Founder of OPTM Healthcare Dr. Apurba Ganguly, Founder of OPTM Healthcare https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png 35 Years of Clinical Research NIH Published Peer-reviewed research Rose of Paracelsus Europe's highest honour" [ref=e1302] [box=992,304,576,580]:
+            - generic "Dr. Apurba Ganguly, Founder of OPTM Healthcare Dr. Apurba Ganguly, Founder of OPTM Healthcare https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png" [ref=e1307] [box=992,304,576,580]:
+              - image "Dr. Apurba Ganguly, Founder of OPTM Healthcare" [ref=e91] [box=992,304,576,580]
+            - generic "35 Years of Clinical Research" [ref=e1308] [box=976,368,161,58]:
+              - image [ref=e92] [box=1001,389,16,16]
+              - paragraph "35 Years" [ref=e93] [box=1035,381,85,16]
+              - paragraph "of Clinical Research" [ref=e95] [box=1035,397,85,15]
+            - generic "NIH Published Peer-reviewed research" [ref=e1313] [box=1405,496,178,58]:
+              - image [ref=e97] [box=1430,517,16,16]
+              - paragraph "NIH Published" [ref=e98] [box=1464,509,102,16]
+              - paragraph "Peer-reviewed research" [ref=e100] [box=1464,525,102,15]
+            - generic "Rose of Paracelsus Europe's highest honour" [ref=e1318] [box=968,746,183,58]:
+              - image [ref=e102] [box=993,767,16,16]
+              - paragraph "Rose of Paracelsus" [ref=e103] [box=1027,759,107,16]
+              - paragraph "Europe's highest honour" [ref=e105] [box=1027,775,107,15]
+        - generic "Go to slide 1 Go to slide 1 Go to slide 2 Go to slide 2 Go to slide 3 Go to slide 3" [ref=e1324] [box=0,1036,1920,44]:
+          - button "Go to slide 1" [ref=e107] [cursor=pointer] [box=916,1036,40,4]
+          - button "Go to slide 2" [ref=e108] [cursor=pointer] [box=964,1036,16,4]
+          - button "Go to slide 3" [ref=e109] [cursor=pointer] [box=988,1036,16,4]
+      - generic "100,000 + Patients Treated Since 2011 89 % Surgery Avoidance n=1,000+ cohort (2019-2024) 60 + Biomarker Tests AI-analysed blood panel 35 + Years of Research Dr. Apurba Ganguly" [ref=e110] [box=0,1180,1920,192]:
+        - generic "100,000 + Patients Treated Since 2011 89 % Surgery Avoidance n=1,000+ cohort (2019-2024) 60 + Biomarker Tests AI-analysed blood panel 35 + Years of Research Dr. Apurba Ganguly" [ref=e1327] [box=320,1228,1280,96]:
+          - generic "100,000 +" [ref=e1330] [box=352,1248,280,48]:
+            - generic "100,000 +" [ref=e1331] [box=385,1240,212,64]: 100,000
+          - generic "Patients Treated" [ref=e1332] [box=352,1304,280,20]
+          - generic "Since 2011" [ref=e1333] [box=352,1328,280,16]
+          - generic "89 %" [ref=e1335] [box=664,1248,280,48]:
+            - generic "89 %" [ref=e1336] [box=755,1240,96,64]: 89
+          - generic "Surgery Avoidance" [ref=e1337] [box=664,1304,280,20]
+          - generic "n=1,000+ cohort (2019-2024)" [ref=e1338] [box=664,1328,280,16]
+          - generic "60 +" [ref=e1340] [box=976,1248,280,48]:
+            - generic "60 +" [ref=e1341] [box=1071,1240,89,64]: 60
+          - generic "Biomarker Tests" [ref=e1342] [box=976,1304,280,20]
+          - generic "AI-analysed blood panel" [ref=e1343] [box=976,1328,280,16]
+          - generic "35 +" [ref=e1345] [box=1288,1248,280,48]:
+            - generic "35 +" [ref=e1346] [box=1383,1240,89,64]: 35
+          - generic "Years of Research" [ref=e1347] [box=1288,1304,280,20]
+          - generic "Dr. Apurba Ganguly" [ref=e1348] [box=1288,1328,280,16]
+      - region "The OPTM Advantage" [ref=e127] [box=0,1372,1920,791]:
+        - generic [ref=e1351] [box=320,1468,1280,599]:
+          - heading "THE OPTM ADVANTAGE" [level=2] [ref=e128] [box=576,1492,768,20]: The OPTM Advantage
+          - heading "Precision Diagnosis. Natural Healing." [level=3] [ref=e130] [box=576,1528,768,96]:
+            - text: Precision Diagnosis.
+            - generic "Natural Healing." [ref=e1353] [box=860,1520,432,112]
+          - paragraph "India's most advanced non-surgical, drug-free pain treatment utilizing AI-driven biomarker diagnostics and pharmaceutical-grade phyto-molecular therapy." [ref=e133] [box=576,1644,768,56]
+          - list [ref=e135] [box=352,1740,1216,327]:
+            - "listitem \"AI-Powered Diagnostics: 60+ biomarker panels analyzed by our proprietary AI to identify the molecular root cause of your pain with unprecedented precision. AI-Powered Diagnostics: 60+ biomarker panels analyzed by our proprietary AI to identify the molecular root cause of your pain with unprecedented precision. /ai-powered-diagnosis 01 Diagnosis AI-Powered Diagnostics AI-Powered Diagnostics 60+ biomarker panels analyzed by our proprietary AI to identify the molecular root cause of your pain with unprecedented precision. 60+ biomarker panels Learn more\" [level=1] [ref=e136] [box=352,1740,389,327]":
+              - "link \"AI-Powered Diagnostics: 60+ biomarker panels analyzed by our proprietary AI to identify the molecular root cause of your pain with unprecedented precision.\" [ref=e137] [cursor=pointer] [box=359,1798,373,313]":
+                - /url: /ai-powered-diagnosis
+                - generic "01 Diagnosis AI-Powered Diagnostics AI-Powered Diagnostics 60+ biomarker panels analyzed by our proprietary AI to identify the molecular root cause of your pain with unprecedented precision. 60+ biomarker panels Learn more" [ref=e1356] [box=359,1798,373,313]:
+                  - generic "01" [ref=e1360] [box=710,1816,5,7]
+                  - image [ref=e139] [box=527,1853,38,38]
+                  - generic "Diagnosis AI-Powered Diagnostics AI-Powered Diagnostics 60+ biomarker panels analyzed by our proprietary AI to identify the molecular root cause of your pain with unprecedented precision. 60+ biomarker panels Learn more" [ref=e1374] [box=379,1930,333,162]:
+                    - generic "Diagnosis" [ref=e1375] [box=379,1931,91,23]
+                    - heading "AI-Powered Diagnostics" [level=4] [ref=e141] [box=379,1961,333,26]
+                    - paragraph "60+ biomarker panels analyzed by our proprietary AI to identify the molecular root cause of your pain with unprecedented precision." [ref=e143] [box=379,2000,333,57]
+                    - generic "60+ biomarker panels" [ref=e1378] [box=379,2078,137,23]
+                    - text: Learn more
+                    - image [ref=e147] [box=588,2074,13,13]
+            - "listitem \"Phyto-Molecular Therapy: Pharmaceutical-grade plant compounds that target specific inflammatory and degenerative pathways at the cellular level. Phyto-Molecular Therapy: Pharmaceutical-grade plant compounds that target specific inflammatory and degenerative pathways at the cellular level. /advanced-phytotherapy 02 Treatment Phyto-Molecular Therapy Phyto-Molecular Therapy Pharmaceutical-grade plant compounds that target specific inflammatory and degenerative pathways at the cellular level. Cellular-level targeting Learn more\" [level=1] [ref=e148] [box=765,1740,389,327]":
+              - "link \"Phyto-Molecular Therapy: Pharmaceutical-grade plant compounds that target specific inflammatory and degenerative pathways at the cellular level.\" [ref=e149] [cursor=pointer] [box=773,1798,373,313]":
+                - /url: /advanced-phytotherapy
+                - generic "02 Treatment Phyto-Molecular Therapy Phyto-Molecular Therapy Pharmaceutical-grade plant compounds that target specific inflammatory and degenerative pathways at the cellular level. Cellular-level targeting Learn more" [ref=e1384] [box=773,1798,373,313]:
+                  - generic "02" [ref=e1388] [box=1124,1816,5,7]
+                  - image [ref=e151] [box=940,1853,38,38]
+                  - generic "Treatment Phyto-Molecular Therapy Phyto-Molecular Therapy Pharmaceutical-grade plant compounds that target specific inflammatory and degenerative pathways at the cellular level. Cellular-level targeting Learn more" [ref=e1394] [box=793,1930,333,162]:
+                    - generic "Treatment" [ref=e1395] [box=793,1931,95,23]
+                    - heading "Phyto-Molecular Therapy" [level=4] [ref=e153] [box=793,1961,333,26]
+                    - paragraph "Pharmaceutical-grade plant compounds that target specific inflammatory and degenerative pathways at the cellular level." [ref=e155] [box=793,2000,333,57]
+                    - generic "Cellular-level targeting" [ref=e1398] [box=793,2078,141,23]
+                    - text: Learn more
+                    - image [ref=e159] [box=1005,2074,13,13]
+            - "listitem \"No Surgery, No Drugs: Evidence-based non-surgical alternative for 30+ chronic pain conditions. Enjoy a 96% patient satisfaction rate across our clinics. No Surgery, No Drugs: Evidence-based non-surgical alternative for 30+ chronic pain conditions. Enjoy a 96% patient satisfaction rate across our clinics. /non-surgical-treatments 03 Outcome No Surgery, No Drugs No Surgery, No Drugs Evidence-based non-surgical alternative for 30+ chronic pain conditions. Enjoy a 96% patient satisfaction rate across our clinics. 96% satisfaction Learn more\" [level=1] [ref=e160] [box=1178,1740,389,327]":
+              - "link \"No Surgery, No Drugs: Evidence-based non-surgical alternative for 30+ chronic pain conditions. Enjoy a 96% patient satisfaction rate across our clinics.\" [ref=e161] [cursor=pointer] [box=1186,1798,373,313]":
+                - /url: /non-surgical-treatments
+                - generic "03 Outcome No Surgery, No Drugs No Surgery, No Drugs Evidence-based non-surgical alternative for 30+ chronic pain conditions. Enjoy a 96% patient satisfaction rate across our clinics. 96% satisfaction Learn more" [ref=e1404] [box=1186,1798,373,313]:
+                  - generic "03" [ref=e1408] [box=1537,1816,5,7]
+                  - image [ref=e163] [box=1354,1853,38,38]
+                  - generic "Outcome No Surgery, No Drugs No Surgery, No Drugs Evidence-based non-surgical alternative for 30+ chronic pain conditions. Enjoy a 96% patient satisfaction rate across our clinics. 96% satisfaction Learn more" [ref=e1414] [box=1206,1930,333,162]:
+                    - generic "Outcome" [ref=e1415] [box=1206,1931,83,23]
+                    - heading "No Surgery, No Drugs" [level=4] [ref=e165] [box=1206,1961,333,26]
+                    - paragraph "Evidence-based non-surgical alternative for 30+ chronic pain conditions. Enjoy a 96% patient satisfaction rate across our clinics." [ref=e167] [box=1206,2000,333,57]
+                    - generic "96% satisfaction" [ref=e1418] [box=1206,2078,108,23]
+                    - text: Learn more
+                    - image [ref=e171] [box=1385,2074,13,13]
+      - generic [ref=e172] [box=0,2163,1920,1211]:
+        - generic [ref=e1426] [box=320,2259,1280,1019]:
+          - button "Book Your Assessment - Stop Guessing, Start Healing" [ref=e270] [cursor=pointer] [box=679,3166,560,68]
+      - generic [ref=e476] [box=0,6770,1920,1510]:
+        - generic [ref=e1781] [box=320,6770,1280,1414]:
+          - generic "Skeptical? Good. We'd Rather Prove It Than Pitch It. We don't ask you to believe us. We ask you to come in for an assessment, let our AI run 60+ biomarker tests on your blood, and see with your own eyes what's actually driving your pain. Then we'll talk. Most patients walk out of that first session understanding their body better than they have in years — and finally feeling hope. Book an Assessment /research Read Research Papers ✅ NIH Listed Studies ✅ EMA Recognized ✅ Ministry of AYUSH Approved" [ref=e1802] [box=352,7682,1216,532]:
+            - generic "Skeptical? Good. We'd Rather Prove It Than Pitch It. We don't ask you to believe us. We ask you to come in for an assessment, let our AI run 60+ biomarker tests on your blood, and see with your own eyes what's actually driving your pain. Then we'll talk. Most patients walk out of that first session understanding their body better than they have in years — and finally feeling hope. Book an Assessment /research Read Research Papers ✅ NIH Listed Studies ✅ EMA Recognized ✅ Ministry of AYUSH Approved" [ref=e512] [box=352,7682,1216,532]:
+              - generic "Skeptical? Good. We'd Rather Prove It Than Pitch It. We don't ask you to believe us. We ask you to come in for an assessment, let our AI run 60+ biomarker tests on your blood, and see with your own eyes what's actually driving your pain. Then we'll talk. Most patients walk out of that first session understanding their body better than they have in years — and finally feeling hope. Book an Assessment /research Read Research Papers ✅ NIH Listed Studies ✅ EMA Recognized ✅ Ministry of AYUSH Approved" [ref=e1805] [box=416,7746,1088,404]:
+                - generic "Book an Assessment /research Read Research Papers" [ref=e1806] [box=416,8018,1088,72]:
+                  - button "Book an Assessment" [ref=e517] [cursor=pointer] [box=692,8020,252,68]
+      - generic "Start Your Recovery Journey Start Your Recovery Journey Book a biomarker assessment at any of our highly-equipped clinics and discover the true molecular root cause of your pain. Book Assessment Book Assessment Call +91-9555-9555-95 tel:+919555955595 Call +91-9555-9555-95" [ref=e551] [box=0,7370,1920,424]:
+        - generic "Start Your Recovery Journey Start Your Recovery Journey Book a biomarker assessment at any of our highly-equipped clinics and discover the true molecular root cause of your pain. Book Assessment Book Assessment Call +91-9555-9555-95 tel:+919555955595 Call +91-9555-9555-95" [ref=e1814] [box=512,7466,896,232]:
+          - button "Book Assessment" [ref=e556] [cursor=pointer] [box=699,7656,226,60]
+      - generic [ref=e560] [box=0,7794,1920,1045]:
+        - generic [ref=e1820] [box=320,7858,1280,917]:
+          - generic "Join India's Leaders in Choosing OPTM Experience the same revolutionary pain management trusted by industry titans, political leaders, and global dignitaries. Book an Assessment ✅ Trusted by 50+ Industry Leaders ✅ 35+ Years of Elite Healthcare ✅ 100% Confidential Treatment" [ref=e2053] [box=352,8527,1216,268]:
+            - generic "Join India's Leaders in Choosing OPTM Experience the same revolutionary pain management trusted by industry titans, political leaders, and global dignitaries. Book an Assessment ✅ Trusted by 50+ Industry Leaders ✅ 35+ Years of Elite Healthcare ✅ 100% Confidential Treatment" [ref=e737] [box=352,8527,1216,268]:
+              - generic "Join India's Leaders in Choosing OPTM Experience the same revolutionary pain management trusted by industry titans, political leaders, and global dignitaries. Book an Assessment ✅ Trusted by 50+ Industry Leaders ✅ 35+ Years of Elite Healthcare ✅ 100% Confidential Treatment" [ref=e2057] [box=384,8559,1152,204]:
+                - generic "Book an Assessment" [ref=e2058] [box=384,8675,1152,48]:
+                  - button "Book an Assessment" [ref=e742] [cursor=pointer] [box=859,8675,201,48]
+      - generic [ref=e747] [box=0,8394,1920,882]:
+        - generic [ref=e2067] [box=320,8490,1280,722]:
+          - generic [ref=e2068] [box=352,8520,1216,722]:
+            - generic "View previous team member View next team member https://www.linkedin.com/in/dr-chirag-dilal/ _blank noopener noreferrer Profile of Dr. Chirag Dilal, CHIEF MEDICAL OFFICER at OPTM Healthcare https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/user_685d94daf00b48a9d02d5661/307820609_GeneratedImageSeptember022025-12_28PM.jpg Dr. Chirag Dilal CHIEF MEDICAL OFFICER MS ORTHO IIT Bombay | Terna Medical College View team member 1 View team member 2 ← Swipe or tap arrows to flip pages →" [ref=e2093]:
+              - generic "View previous team member View next team member https://www.linkedin.com/in/dr-chirag-dilal/ _blank noopener noreferrer Profile of Dr. Chirag Dilal, CHIEF MEDICAL OFFICER at OPTM Healthcare https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/user_685d94daf00b48a9d02d5661/307820609_GeneratedImageSeptember022025-12_28PM.jpg Dr. Chirag Dilal CHIEF MEDICAL OFFICER MS ORTHO IIT Bombay | Terna Medical College View team member 1 View team member 2" [ref=e2094]:
+                - button "View previous team member" [ref=e2095]
+                - button "View next team member" [ref=e2098]
+                - generic "View team member 1 View team member 2" [ref=e2120]:
+                  - button "View team member 1" [ref=e2121]
+                  - button "View team member 2" [ref=e2122]
+      - generic "Questions You Actually Want Answered We get it — you've been through a lot. You deserve straight answers, not corporate-speak. So here they are. false Honestly — how is this different from physiotherapy or other clinics I've tried? false Is the treatment completely non-surgical? Even for severe cases? false How soon will I actually feel something? Be straight with me. false Does insurance cover this? I've already spent so much. false Are there any side effects? I'm already on multiple medications. false I was recommended a knee replacement. Is it too late for me?" [ref=e776] [box=0,8994,1920,856]:
+        - generic "Questions You Actually Want Answered We get it — you've been through a lot. You deserve straight answers, not corporate-speak. So here they are. false Honestly — how is this different from physiotherapy or other clinics I've tried? false Is the treatment completely non-surgical? Even for severe cases? false How soon will I actually feel something? Be straight with me. false Does insurance cover this? I've already spent so much. false Are there any side effects? I'm already on multiple medications. false I was recommended a knee replacement. Is it too late for me?" [ref=e2126] [box=512,9074,896,696]:
+          - generic "false Honestly — how is this different from physiotherapy or other clinics I've tried? false Is the treatment completely non-surgical? Even for severe cases? false How soon will I actually feel something? Be straight with me. false Does insurance cover this? I've already spent so much. false Are there any side effects? I'm already on multiple medications. false I was recommended a knee replacement. Is it too late for me?" [ref=e2132] [box=528,9270,864,500]:
+            - generic "false Honestly — how is this different from physiotherapy or other clinics I've tried?" [ref=e2133] [box=528,9270,864,70]:
+              - button "false Honestly — how is this different from physiotherapy or other clinics I've tried?" [ref=e782] [cursor=pointer] [box=529,9271,862,68]
+            - generic "false Is the treatment completely non-surgical? Even for severe cases?" [ref=e2137] [box=528,9356,864,70]:
+              - button "false Is the treatment completely non-surgical? Even for severe cases?" [ref=e785] [cursor=pointer] [box=529,9357,862,68]
+            - generic "false How soon will I actually feel something? Be straight with me." [ref=e2141] [box=528,9442,864,70]:
+              - button "false How soon will I actually feel something? Be straight with me." [ref=e788] [cursor=pointer] [box=529,9443,862,68]
+            - generic "false Does insurance cover this? I've already spent so much." [ref=e2145] [box=528,9528,864,70]:
+              - button "false Does insurance cover this? I've already spent so much." [ref=e791] [cursor=pointer] [box=529,9529,862,68]
+            - generic "false Are there any side effects? I'm already on multiple medications." [ref=e2149] [box=528,9614,864,70]:
+              - button "false Are there any side effects? I'm already on multiple medications." [ref=e794] [cursor=pointer] [box=529,9615,862,68]
+            - generic "false I was recommended a knee replacement. Is it too late for me?" [ref=e2153] [box=528,9700,864,70]:
+              - button "false I was recommended a knee replacement. Is it too late for me?" [ref=e797] [cursor=pointer] [box=529,9701,862,68]
+    - "generic \"Close testimonials notification Close testimonials notification RK Rajesh Kumar Delhi Rating: 5 out of 5 stars Rating: 5 out of 5 stars \\\" OPTM Healthcare changed my life! Dr. Ganguly's treatment eliminated my chronic back pain completely. \\\" Verified Patient\" [ref=e1039] [box=16,907,320,156]":
+      - "generic \"Close testimonials notification Close testimonials notification RK Rajesh Kumar Delhi Rating: 5 out of 5 stars Rating: 5 out of 5 stars \\\" OPTM Healthcare changed my life! Dr. Ganguly's treatment eliminated my chronic back pain completely. \\\" Verified Patient\" [ref=e2191] [box=16,907,320,156]":
+        - button "Close testimonials notification" [ref=e1040] [cursor=pointer] [box=309,914,20,20]:
+          - image [ref=e1041] [box=313,918,12,12]
+        - generic "Rajesh Kumar" [ref=e2197] [box=69,921,234,15]
+        - generic "Delhi" [ref=e2198] [box=69,936,234,15]
+        - "generic \"Rating: 5 out of 5 stars\" [ref=e2199] [box=29,960,294,12]"
+        - paragraph "\" OPTM Healthcare changed my life! Dr. Ganguly's treatment eliminated my chronic back pain completely. \"" [ref=e1050] [box=29,978,294,49]: OPTM Healthcare changed my life! Dr. Ganguly's treatment eliminated my chronic back pain completely.
+        - image [ref=e1054] [box=29,1037,12,12]
+        - text: Verified Patient# ---
+# This page has 10 viewports (page chunks split by viewport height). You are currently viewing viewport 0 (absolute).
+# To read the page viewport by viewport (like a human scrolling):
+#   snapshot -v 0          # current visible area
+#   snapshot -v 1          # scroll down one viewport
+#   snapshot -v 0-9    # capture all viewports at once
+#   snapshot -v all       # capture all viewports (same as above)
+#

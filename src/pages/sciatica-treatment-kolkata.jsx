@@ -56,14 +56,14 @@ export default function SciaticaTreatmentKolkata() {
   ];
 
   const symptoms = [
-    { symptom: "Sharp, shooting pain from lower back down the leg", severity: "Very Common", icon: "âš¡", location: "Buttock to foot" },
-    { symptom: "Burning or tingling sensation (pins and needles)", severity: "Very Common", icon: "ðŸ”¥", location: "Leg and foot" },
-    { symptom: "Numbness in leg or foot", severity: "Common", icon: "ðŸ¦µ", location: "Specific dermatomes" },
-    { symptom: "Muscle weakness in affected leg", severity: "Concerning", icon: "ðŸ’ª", location: "Calf, foot, toes" },
-    { symptom: "Pain worse with sitting, standing, or walking", severity: "Very Common", icon: "ðŸ’º", location: "Entire pathway" },
-    { symptom: "Difficulty lifting foot (foot drop)", severity: "Advanced", icon: "âš ï¸", location: "Ankle/foot" },
-    { symptom: "Loss of reflexes in leg", severity: "Advanced", icon: "ðŸ”´", location: "Knee or ankle" },
-    { symptom: "Bowel or bladder dysfunction", severity: "EMERGENCY", icon: "ðŸš¨", location: "Cauda equina syndrome" }
+    { symptom: "Sharp, shooting pain from lower back down the leg", severity: "Very Common", icon: "⚡", location: "Buttock to foot" },
+    { symptom: "Burning or tingling sensation (pins and needles)", severity: "Very Common", icon: "🔥", location: "Leg and foot" },
+    { symptom: "Numbness in leg or foot", severity: "Common", icon: "🦵", location: "Specific dermatomes" },
+    { symptom: "Muscle weakness in affected leg", severity: "Concerning", icon: "💪", location: "Calf, foot, toes" },
+    { symptom: "Pain worse with sitting, standing, or walking", severity: "Very Common", icon: "💺", location: "Entire pathway" },
+    { symptom: "Difficulty lifting foot (foot drop)", severity: "Advanced", icon: "⚠️", location: "Ankle/foot" },
+    { symptom: "Loss of reflexes in leg", severity: "Advanced", icon: "🔴", location: "Knee or ankle" },
+    { symptom: "Bowel or bladder dysfunction", severity: "EMERGENCY", icon: "🚨", location: "Cauda equina syndrome" }
   ];
 
   const rootCauses = [
@@ -111,7 +111,7 @@ export default function SciaticaTreatmentKolkata() {
     {
       step: "01",
       title: "AI Nerve Function & Biomarker Analysis",
-      description: "Comprehensive assessment including nerve conduction evaluation, reflex testing, and blood biomarker analysis (CRP, ESR, inflammatory cytokines, muscle enzymes). AI algorithms determine exact nerve compression level and inflammation severity.",
+      description: "Nerve conduction, reflex testing, and blood biomarkers (CRP, ESR, inflammatory cytokines, muscle enzymes). AI algorithms then name the compression level and how inflamed the nerve is.",
       duration: "Day 1",
       icon: Brain,
       outcomes: ["Identifies precise nerve root involvement", "Quantifies inflammation levels", "Predicts recovery timeline"]
@@ -194,31 +194,31 @@ export default function SciaticaTreatmentKolkata() {
   const faqs = [
     {
       question: "How quickly can I expect relief from sciatica pain?",
-      answer: "Most patients experience significant pain reduction within 2-3 weeks of starting treatment. Complete resolution typically occurs in 8-12 weeks depending on severity. Acute sciatica (less than 6 weeks duration) responds faster than chronic cases, but even long-standing sciatica shows excellent improvement with our protocol."
+      answer: "Most patients feel a clear drop in pain within 2-3 weeks. Full resolution is typically 8-12 weeks, depending on how long it has been running down the leg. Acute sciatica (under 6 weeks) settles faster. Long-standing cases still respond. Come to Gariahat and we will set the timeline against your markers."
     },
     {
       question: "Can sciatica be cured without surgery?",
-      answer: "Yes! 95% of sciatica cases resolve with proper conservative treatment. Surgery should only be considered for cauda equina syndrome (emergency) or after 12+ weeks of failed conservative care. Our natural protocol addresses the root cause—disc inflammation and nerve compression—without surgical risks."
+      answer: "Yes. 95% of sciatica cases settle with conservative care. Surgery is for cauda equina (an emergency) or after 12+ weeks of failed non-surgical treatment. At Gariahat we treat disc inflammation and nerve compression — the cause — without putting you on a table."
     },
     {
       question: "Why is OPTM's treatment more effective than pain medications?",
-      answer: "Pain medications (NSAIDs, opioids, gabapentin) only mask symptoms without healing the underlying nerve damage. They carry significant side effects and addiction risks. Our biomarker-guided therapy actually heals inflamed discs and compressed nerves, providing lasting relief without harmful drugs."
+      answer: "NSAIDs, opioids, and gabapentin hide the pain. The disc stays inflamed. The nerve stays compressed. Tablets also have side effects and, with opioids, dependence. Biomarker-guided therapy is aimed at the inflamed disc and the nerve itself."
     },
     {
       question: "Will the numbness and tingling go away?",
-      answer: "Yes, in most cases. As nerve compression reduces and inflammation resolves, sensory symptoms (numbness, tingling) typically improve. Nerve regeneration takes longer than pain relief—expect gradual improvement over 8-12 weeks. Our nerve healing protocols accelerate this process significantly."
+      answer: "In most cases, yes. As compression and inflammation drop, numbness and tingling fade. Nerves heal slower than pain does — plan on 8-12 weeks, not days. That is the timeline we set at the first Gariahat visit."
     },
     {
       question: "What causes sciatica to keep coming back?",
-      answer: "Recurrence happens when underlying muscle weakness, poor posture, and biomechanical dysfunction aren't addressed. Our comprehensive approach strengthens supporting muscles, corrects movement patterns, and heals disc tissue—reducing recurrence rate to just 8% compared to 40% with injections."
+      answer: "It comes back when weak muscles, poor posture, and a still-inflamed disc are left alone. We strengthen the supporting muscles, correct how you move, and treat the disc tissue. Recurrence drops to 8%, versus 40% after injections."
     },
     {
       question: "Can I continue my normal activities during treatment?",
-      answer: "Yes, with modifications. We provide specific activity guidelines based on your symptoms. Generally, avoid prolonged sitting, heavy lifting, and twisting. Walking and gentle movement actually help healing. Most patients return to full activities within 8-12 weeks."
+      answer: "Yes, with limits. Long sitting, heavy lifting, and twisting are the usual restrictions. Walking helps. Most people are back to a normal Kolkata day within 8-12 weeks. We write the limits down so you are not guessing."
     },
     {
       question: "How do I know if I need emergency care?",
-      answer: "Seek immediate emergency care if you experience: loss of bowel/bladder control, saddle anesthesia (numbness in groin/buttocks), bilateral leg weakness, or rapidly progressive weakness. These indicate cauda equina syndrome—a surgical emergency. For other symptoms, our assessment can determine urgency."
+      answer: "Go to emergency care now if you lose bowel or bladder control, feel numbness in the groin or buttocks (saddle anesthesia), or both legs weaken quickly. That is cauda equina syndrome — a surgical emergency. For the rest, call +91-33-4008-5555 and we will tell you if it can wait for a Gariahat assessment."
     }
   ];
 
@@ -241,7 +241,7 @@ export default function SciaticaTreatmentKolkata() {
               className="text-center mb-8"
             >
               <div className="inline-block bg-white/10 backdrop-blur-sm px-6 py-2 rounded-full text-sm font-bold mb-4">
-                âš¡ Sciatica & Nerve Pain Treatment
+                ⚡ Sciatica & Nerve Pain Treatment
               </div>
               
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
@@ -252,7 +252,7 @@ export default function SciaticaTreatmentKolkata() {
               </h1>
 
               <p className="text-xl md:text-2xl text-purple-100 mb-8 leading-relaxed">
-                95% success rate with natural nerve healing therapy â€¢ Relief in 8-12 weeks â€¢ Serving Gariahat, Kolkata, Howrah, Ballygunge & Tollygunge
+                95% success rate with natural nerve healing therapy • Relief in 8-12 weeks • Gariahat clinic, serving Ballygunge, Tollygunge, Howrah & South Kolkata
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
@@ -322,8 +322,10 @@ export default function SciaticaTreatmentKolkata() {
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
                 Understanding Different Types of Sciatica
               </h2>
-              <p className="text-xl text-gray-600">
-                Accurate diagnosis determines the most effective treatment approach
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+                Sciatica is pain along the sciatic nerve — usually from the lower back into the buttock and down the leg. The US National Institute of Neurological Disorders and Stroke explains the condition at{' '}
+                <a href="https://www.ninds.nih.gov/health-information/disorders/sciatica" className="text-indigo-700 underline" target="_blank" rel="noopener noreferrer">ninds.nih.gov</a>.
+                {' '}The type you have decides how we treat it at Gariahat.
               </p>
             </div>
 
@@ -383,7 +385,7 @@ export default function SciaticaTreatmentKolkata() {
                 Sciatica Symptoms & Nerve Pathways
               </h2>
               <p className="text-xl text-gray-600">
-                Understanding where pain travels helps identify the affected nerve root
+                Pain from the buttock into the leg is not one diagnosis. Where it travels tells us which nerve root is involved.
               </p>
             </div>
 
@@ -444,7 +446,7 @@ export default function SciaticaTreatmentKolkata() {
                 Root Causes of Sciatica
               </h2>
               <p className="text-xl text-gray-600">
-                Identifying the underlying cause enables targeted, effective treatment
+                A disc, a tight piriformis, or stenosis can all feel the same down the leg. We test which one it is before we treat.
               </p>
             </div>
 
@@ -490,7 +492,7 @@ export default function SciaticaTreatmentKolkata() {
                 OPTM's 4-Step Sciatica Recovery Protocol
               </h2>
               <p className="text-xl text-gray-600">
-                Comprehensive nerve healing approach for lasting relief
+                Four steps at our Gariahat clinic: find the nerve, decompress it, let it heal, then strengthen the core so it does not return
               </p>
             </div>
 
@@ -551,7 +553,7 @@ export default function SciaticaTreatmentKolkata() {
                 Compare Treatment Options
               </h2>
               <p className="text-xl text-gray-600">
-                Why natural nerve healing outperforms conventional treatments
+                Why we treat the nerve in Gariahat instead of repeating injections
               </p>
             </div>
 
@@ -643,7 +645,7 @@ export default function SciaticaTreatmentKolkata() {
               Ready to End Your Sciatica Pain?
             </h2>
             <p className="text-xl mb-8">
-              Join hundreds who've achieved lasting nerve pain relief with our natural, AI-powered protocol
+              Come to 145 Rash Behari Avenue, Gariahat. Hundreds of Kolkata patients have settled this nerve pain without surgery. Call +91-33-4008-5555.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
@@ -712,7 +714,7 @@ export default function SciaticaTreatmentKolkata() {
               
               <div className="mt-6 pt-6 border-t">
                 <p className="text-sm text-gray-600">
-                  Serving patients from Gariahat, Kolkata, Howrah, Ballygunge, and Tollygunge
+                  Serving patients from Gariahat, Ballygunge, Tollygunge, Howrah, and the rest of South Kolkata
                 </p>
               </div>
             </div>

@@ -30,19 +30,19 @@ export default function VaricoseVeinReliefPanchkula() {
   const optmApproach = [
     "AI-powered assessment of circulatory health and inflammation",
     "Natural phytotherapy to strengthen vein walls and improve circulation",
-    "Targeted manual therapy to enhance blood flow",
+    "Manual therapy to move blood out of a heavy calf",
     "Personalized Movement RX with non-strenuous exercises",
     "Nutritional guidance to reduce inflammation and support vascular health",
     "Lifestyle adjustments to reduce pressure on leg veins"
   ];
 
   const whyChooseUs = [
-    "92% success in reducing pain and swelling from varicose veins",
-    "Completely non-invasive and surgery-free approach",
-    "Focus on improving underlying vascular health",
-    "Addresses cosmetic concerns and physical discomfort",
-    "Prevents progression to more serious conditions like ulcers",
-    "Personalized care for safe and effective results"
+    "92% success at reducing pain and swelling from varicose veins",
+    "No stripping, no laser as the first step",
+    "We treat the circulation, not only the look",
+    "Ache, itch, and heaviness first — appearance follows",
+    "The point is to stop this becoming an ulcer",
+    "A plan for your standing hours, your weight, and your veins"
   ];
 
   const preventionTips = [
@@ -69,14 +69,14 @@ export default function VaricoseVeinReliefPanchkula() {
                 Varicose Vein Relief in Panchkula
               </h1>
               <p className="text-xl text-blue-200 mb-6">
-                Reduce Pain, Swelling, and Discomfort Naturally
+                Heavy, aching legs — treated in Sector 11 without stripping the vein
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919988623407'}
                 className="bg-white text-blue-800 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg flex items-center"
               >
                 <Calendar className="w-5 h-5 mr-2" />
-                Book Your Consultation Today
+                Book Consultation
               </button>
             </motion.div>
             <motion.div
@@ -110,7 +110,7 @@ export default function VaricoseVeinReliefPanchkula() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Varicose Veins</h2>
               <p className="text-gray-700 leading-relaxed">
-                Varicose veins are more than just a cosmetic issue; they can cause significant pain, discomfort, and lead to more serious health problems if left untreated. These enlarged, twisted veins occur when faulty valves allow blood to flow backward or pool. At OPTM Healthcare Panchkula, we offer a safe, effective, and non-surgical treatment that focuses on improving your overall vascular health to provide lasting relief from varicose veins.
+                Varicose veins are not only a look. They ache, they swell, they itch, and if you ignore them they can ulcerate. The valves in the leg veins fail, blood pools, the vein stretches. Surgery and laser close the vein. We work on the wall of the vein, the swelling, and the circulation so the legs feel lighter — without stripping anything.
               </p>
             </motion.section>
 
@@ -124,10 +124,10 @@ export default function VaricoseVeinReliefPanchkula() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What are Varicose Veins?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  Arteries carry blood from your heart to the rest of your tissues, and veins return blood from the rest of your body to your heart. To return blood to your heart, the veins in your legs must work against gravity. Weak or damaged valves can lead to blood pooling in the veins, causing them to stretch or twist.
+                  Arteries send blood down. Veins have to send it back up, against gravity, with one-way valves. When those valves leak, blood sits in the calf. The vein balloons and twists. Standing all day at a shop or a desk makes it worse. Pregnancy and family history load the risk.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  Instead of invasive procedures like surgery or laser treatment, our approach uses natural phytotherapy to strengthen the walls of your veins and improve valve function. Combined with personalized exercises and therapies, we help your body restore healthy circulation naturally.
+                  We do not start with laser or stripping. Phytotherapy is aimed at the vein wall and the swelling. Movement and elevation do the rest. The goal is a lighter leg and a vein that is not getting worse — not a cosmetic promise overnight.
                 </p>
                 
                 <div className="bg-gray-100 border-l-4 border-gray-500 p-4 rounded-r-lg">
@@ -165,7 +165,7 @@ export default function VaricoseVeinReliefPanchkula() {
               </div>
               <div className="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
                 <p className="text-red-800 font-semibold">
-                  Early Treatment Benefits: Seeking treatment early can prevent complications like skin ulcers, bleeding, and blood clots. Our natural approach can improve symptoms and stop the condition from worsening.
+                  Treat the ache before the skin darkens. Ulcers, bleeds, and clots are the late story. Call +91-99886-23407 if the legs are heavy by evening or the veins are starting to itch.
                 </p>
               </div>
             </motion.section>
@@ -179,11 +179,11 @@ export default function VaricoseVeinReliefPanchkula() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Holistic Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How We Treat Vein Pain Here</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  Our treatment program at the OPTM Healthcare clinic in Panchkula is designed to provide comprehensive relief from varicose veins by addressing the underlying issues of poor circulation and vein health.
+                  In Sector 11 we treat the circulation problem, not only the rope you can see. Pain, swelling, and heaviness usually move first. The look of the vein takes longer.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -208,7 +208,7 @@ export default function VaricoseVeinReliefPanchkula() {
                     </div>
                     <div className="flex items-center">
                       <div className="w-3 h-3 bg-green-500 rounded-full mr-3"></div>
-                      <span className="text-sm"><strong>6+ Months:</strong> Enhanced circulation and long-term vein health</span>
+                      <span className="text-sm"><strong>6+ Months:</strong> Better circulation and a vein that is not marching toward an ulcer</span>
                     </div>
                   </div>
                 </div>
@@ -227,7 +227,7 @@ export default function VaricoseVeinReliefPanchkula() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                Simple lifestyle changes can help prevent varicose veins from forming or getting worse.
+                Walk. Do not stand still for an hour. Elevate the legs in the evening. Skip the high heel if the calf is already heavy. These are not extras — they are how veins survive gravity.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (
@@ -251,9 +251,9 @@ export default function VaricoseVeinReliefPanchkula() {
                 transition={{ duration: 0.6, delay: 1 }}
                 className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-blue-700"
               >
-                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Find Relief from Varicose Veins</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Heavy Legs, Straight Answer</h3>
                 <div className="text-center mb-6">
-                  <div className="text-gray-600">Complete Vascular Health Assessment</div>
+                  <div className="text-gray-600">Vein assessment — Sector 11, Panchkula</div>
                 </div>
                 
                 <button
@@ -261,7 +261,7 @@ export default function VaricoseVeinReliefPanchkula() {
                   className="w-full bg-gradient-to-r from-blue-700 to-sky-800 text-white font-bold py-4 px-6 rounded-full hover:from-blue-800 hover:to-sky-900 transition-all shadow-lg text-lg mb-4"
                 >
                   <Calendar className="w-5 h-5 mr-2 inline" />
-                  Book Your Consultation
+                  Book Consultation
                 </button>
 
                 <div className="space-y-3 text-sm">

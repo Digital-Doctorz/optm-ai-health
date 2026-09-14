@@ -77,10 +77,10 @@ export default function BlogPage() {
               Clinical Knowledge Hub
             </Badge>
             <h1 className="text-4xl md:text-6xl font-black text-white mb-8 tracking-tighter leading-tight">
-              Medical Intelligence & Research for Non-Surgical Pain Management
+              Clinic notes, papers, and patient stories on non-surgical pain care
             </h1>
             <p className="text-lg md:text-xl text-green-50/70 max-w-2xl mx-auto mb-12 font-medium leading-relaxed italic">
-              "Access 35 years of peer-reviewed clinical research on non-surgical joint restoration and AI-driven biomarker diagnostics."
+              "35 years of work on joint pain without an operation — biomarker panels, plant compounds, and what actually changed in clinic."
             </p>
             
             <div className="flex flex-wrap justify-center gap-6">
@@ -95,7 +95,7 @@ export default function BlogPage() {
         </div>
       </section>
 
-      {/* 2. Enhanced Trust Metrics Bar */}
+      {/* 2. Trust metrics bar */}
       <div className="max-w-7xl mx-auto px-4 -mt-16 relative z-20">
         <div className="bg-white/80 backdrop-blur-2xl rounded-[40px] shadow-[0_20px_60px_rgba(0,0,0,0.08)] border border-white/50 p-6 md:p-10 grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
           <div className="flex items-center gap-5 md:gap-8 group">
@@ -104,7 +104,7 @@ export default function BlogPage() {
             </div>
             <div>
               <p className="text-2xl md:text-4xl font-black text-slate-900 leading-none mb-1">1.2 Lakh+</p>
-              <p className="text-[10px] md:text-xs font-black uppercase tracking-[0.2em] text-slate-400">Patients Restored</p>
+              <p className="text-[10px] md:text-xs font-black uppercase tracking-[0.2em] text-slate-400">Patients Treated</p>
             </div>
           </div>
           <div className="flex items-center gap-5 md:gap-8 group border-y md:border-y-0 md:border-x border-slate-100 py-6 md:py-0 md:px-8">
@@ -143,7 +143,7 @@ export default function BlogPage() {
               />
               <div className="absolute inset-0 bg-gradient-to-r from-black/20 to-transparent"></div>
               <div className="absolute top-10 left-10">
-                <Badge className="bg-[#00C853] text-white px-6 py-2 text-sm font-black tracking-wider uppercase">LATEST AUTHORITY PIECE</Badge>
+                <Badge className="bg-[#00C853] text-white px-6 py-2 text-sm font-black tracking-wider uppercase">LATEST ARTICLE</Badge>
               </div>
             </div>
             <div className="lg:col-span-5 p-12 lg:p-20 flex flex-col justify-center">
@@ -169,7 +169,7 @@ export default function BlogPage() {
 
               <Button asChild className="bg-slate-900 hover:bg-black text-white px-10 py-8 rounded-[20px] font-black uppercase tracking-[0.2em] w-fit shadow-xl hover:-translate-y-1 transition-all">
                 <Link to={`/blog/${featuredPost.slug}`} className="flex items-center gap-4">
-                  READ SCIENTIFIC BREAKDOWN <ChevronRight className="w-5 h-5 text-[#00C853]" />
+                  READ THE ARTICLE <ChevronRight className="w-5 h-5 text-[#00C853]" />
                 </Link>
               </Button>
             </div>
@@ -183,7 +183,7 @@ export default function BlogPage() {
           <div className="relative w-full md:flex-1">
             <Search className="absolute left-6 top-1/2 -translate-y-1/2 w-6 h-6 text-[#00C853]" />
             <Input
-              placeholder="Search medical resources, treatments, or symptoms..."
+              placeholder="Search articles, treatments, or symptoms..."
               className="pl-16 h-16 text-xl border-none focus:ring-0 bg-slate-100/50 rounded-2xl placeholder:text-slate-400 font-medium"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
@@ -212,7 +212,7 @@ export default function BlogPage() {
         {loading ? (
           <div className="text-center py-40">
             <div className="w-20 h-20 border-8 border-[#00C853] border-t-transparent rounded-full animate-spin mx-auto shadow-2xl"></div>
-            <p className="mt-10 text-slate-400 font-black uppercase tracking-[0.3em] text-sm animate-pulse">Synchronizing Medical Database...</p>
+            <p className="mt-10 text-slate-400 font-black uppercase tracking-[0.3em] text-sm animate-pulse">Loading articles...</p>
           </div>
         ) : (
           <motion.div 
@@ -230,9 +230,9 @@ export default function BlogPage() {
               ))
             ) : (
               <div className="md:col-span-2 lg:col-span-3 text-center py-40 bg-white rounded-[64px] border-4 border-dashed border-slate-100 shadow-inner">
-                <div className="text-8xl mb-8 grayscale opacity-30">ðŸ§¬</div>
-                <h3 className="text-3xl font-black text-slate-900 mb-4">No Medical Resources Found</h3>
-                <p className="text-slate-400 text-xl font-medium">Try searching for generic symptoms or clear your filters.</p>
+                <div className="text-8xl mb-8 grayscale opacity-30">🧬</div>
+                <h3 className="text-3xl font-black text-slate-900 mb-4">No articles match that search</h3>
+                <p className="text-slate-400 text-xl font-medium">Try a simpler term, or clear the filters.</p>
                 <Button onClick={() => {setSearchTerm(''); setCategoryFilter('All');}} variant="outline" className="mt-12 h-16 px-12 rounded-2xl font-black uppercase tracking-widest border-2 hover:bg-[#00C853] hover:text-white hover:border-[#00C853] transition-all">Clear All Filters</Button>
               </div>
             )}
@@ -252,10 +252,10 @@ export default function BlogPage() {
             viewport={{ once: true }}
           >
             <h2 className="text-5xl md:text-7xl font-black mb-10 leading-[0.9] tracking-tighter">
-              Join Our Global <span className="text-[#00C853]">Medical Intelligence</span> Network
+              Clinic writing on <span className="text-[#00C853]">pain without surgery</span>
             </h2>
             <p className="text-xl md:text-2xl text-green-50/60 mb-16 max-w-3xl mx-auto font-medium leading-relaxed">
-              Get peer-reviewed insights on cellular regeneration and non-surgical recovery delivered straight to your inbox.
+              Occasional notes on biomarker work, plant-compound protocols, and recovery without an operation. No weekly hype list.
             </p>
             <div className="flex flex-col sm:flex-row gap-5 max-w-2xl mx-auto bg-white/10 p-4 rounded-[32px] backdrop-blur-xl border border-white/10 shadow-2xl">
               <Input 

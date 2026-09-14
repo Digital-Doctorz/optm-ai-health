@@ -11,7 +11,7 @@ export default function AvoidKneeSurgeryProtocol() {
   useEffect(() => {
     document.title = "Avoid Knee Surgery: AI-Powered Non-Surgical Protocol Proves Doctors Wrong | OPTM Healthcare";const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Discover the revolutionary non-surgical knee protocol that uses AI diagnostics and phytotherapy to heal osteoarthritis with 85% accuracy. Avoid costly surgery with proven biomarker results.");
+      metaDescription.setAttribute("content", "Non-surgical knee protocol using AI diagnostics and phytotherapy. 85% diagnostic accuracy on structural findings. Biomarker tracking (CRP, CK-MM, AldoA) to show whether the joint is actually healing.");
     }
 
     // Add Open Graph tags
@@ -34,7 +34,7 @@ export default function AvoidKneeSurgeryProtocol() {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "How to Avoid Knee Surgery: Non-Surgical Protocol for Knee Pain",
-      "description": "Revolutionary non-surgical osteoarthritis protocol using AI diagnostics and phytotherapy, backed by biomarker proof",
+      "description": "Non-surgical osteoarthritis protocol using AI diagnostics and phytotherapy, tracked with blood biomarkers",
       "author": {
         "@type": "Person",
         "name": "Dr. Apurba Ganguly"
@@ -162,7 +162,7 @@ export default function AvoidKneeSurgeryProtocol() {
               </form>
 
               <p className="text-xs text-gray-500 mt-4 text-center">
-                ðŸ”’ Your information is 100% secure. We never share your data.
+                🔒 Your information is 100% secure. We never share your data.
               </p>
             </motion.div>
           </div>
@@ -257,7 +257,7 @@ export default function AvoidKneeSurgeryProtocol() {
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-3">Generic Treatments</h3>
               <p className="text-gray-700">
-                Based on this guess, you get standard NSAIDs. Like putting a bucket under a leak instead of <strong>fixing the broken pipe</strong>.
+                Based on this guess, you get standard NSAIDs. The pain quiets. The joint keeps breaking down. You have bought time, not a repair.
               </p>
             </div>
 
@@ -274,7 +274,7 @@ export default function AvoidKneeSurgeryProtocol() {
 
           <div className="bg-yellow-100 border-l-4 border-yellow-500 rounded-lg p-6">
             <p className="text-lg font-bold text-gray-900">
-              ðŸ’¡ This isn't your fault. You're playing a game that's rigged against you. To win, you have to change the game.
+              💡 This isn't your fault. You're playing a game that's rigged against you. To win, you have to change the game.
             </p>
           </div>
         </motion.section>
@@ -373,7 +373,7 @@ export default function AvoidKneeSurgeryProtocol() {
 
               <div className="mt-8 bg-gradient-to-r from-blue-50 to-purple-50 rounded-xl p-6 border-2 border-blue-200">
                 <p className="text-lg font-bold text-gray-900">
-                  ðŸŽ¯ We stop asking "Where does it hurt?" and start answering "<span className="text-blue-600">Why does it hurt?</span>"
+                  🎯 We stop asking "Where does it hurt?" and start answering "<span className="text-blue-600">Why does it hurt?</span>"
                 </p>
               </div>
             </div>
@@ -571,7 +571,7 @@ export default function AvoidKneeSurgeryProtocol() {
                   <span className="font-semibold">Aldolase A (AldoA)</span>
                   <div className="text-sm">
                     <span className="text-red-600 font-bold">Before: 8.09 U/L</span>
-                    <span className="mx-2">â†’</span>
+                    <span className="mx-2">→</span>
                     <span className="text-green-600 font-bold">After: 6.8 U/L</span>
                   </div>
                 </div>
@@ -750,7 +750,7 @@ export default function AvoidKneeSurgeryProtocol() {
               <ArrowRight className="ml-3 w-6 h-6" />
             </a>
             <p className="mt-6 text-red-100 text-sm">
-              ðŸ”’ 100% Free. No Credit Card Required. Instant Download.
+              🔒 100% Free. No Credit Card Required. Instant Download.
             </p>
           </div>
         </motion.section>

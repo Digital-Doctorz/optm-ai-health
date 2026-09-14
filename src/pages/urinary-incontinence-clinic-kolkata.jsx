@@ -29,7 +29,7 @@ export default function UrinaryIncontinenceClinicKolkata() {
   ];
 
   const optmApproach = [
-    "Comprehensive pelvic floor assessment",
+    "Pelvic floor assessment that maps which muscles have failed",
     "Targeted pelvic muscle strengthening programs",
     "Natural bladder training protocols",
     "Hormonal balance restoration through phytotherapy",
@@ -39,11 +39,11 @@ export default function UrinaryIncontinenceClinicKolkata() {
 
   const whyChooseUs = [
     "91% success rate in restoring bladder control",
-    "Non-invasive treatment without surgical risks",
-    "Personalized therapy programs for each patient",
-    "Experienced specialists in pelvic health",
+    "Non-invasive treatment — no mesh, no surgery as a first step",
+    "A plan written for your type of leak, not a generic Kegel handout",
+    "Clinicians who treat pelvic floor problems every week in Gariahat",
     "Over 1,500 patients regained confidence",
-    "Comprehensive approach addressing all causes"
+    "Pelvic floor, hormones, and bladder habits treated together"
   ];
 
   const preventionTips = [
@@ -70,7 +70,7 @@ export default function UrinaryIncontinenceClinicKolkata() {
                 Urinary Incontinence Clinic Kolkata
               </h1>
               <p className="text-xl text-teal-200 mb-6">
-                Rebuild Bladder Control & Confidence Naturally
+                Leaks you plan around — treated privately in Gariahat, without surgery
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
@@ -111,11 +111,7 @@ export default function UrinaryIncontinenceClinicKolkata() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Urinary Incontinence</h2>
               <p className="text-gray-700 leading-relaxed">
-                Urinary incontinence is the involuntary loss of urine that affects millions of people, particularly women. 
-                It's not just a normal part of aging - it's a treatable medical condition that can significantly impact 
-                quality of life, confidence, and daily activities. At OPTM Healthcare Kolkata, we understand the emotional 
-                and physical challenges of incontinence and offer comprehensive, natural treatment solutions that restore 
-                bladder control and confidence.
+                Urinary incontinence is leaking urine when you do not mean to. It is common, especially after childbirth or menopause. It is not “just age.” You skip long walks in Rabindra Sarobar. You map toilets before leaving home. At OPTM Healthcare, 145 Rash Behari Avenue, Gariahat, we treat this privately and without surgery. Bladder control often starts to improve in weeks 2–4. Leak episodes drop by months 2–3. Confidence in daily activity is the 3–4 month mark. Call +91-33-4008-5555.
               </p>
             </motion.section>
 
@@ -129,15 +125,10 @@ export default function UrinaryIncontinenceClinicKolkata() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What is Urinary Incontinence?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  Urinary incontinence occurs when the muscles that control the release of urine from the bladder are 
-                  weakened or damaged. There are several types: stress incontinence (leaking during physical activity), 
-                  urge incontinence (sudden strong urge followed by leakage), mixed incontinence (combination of both), 
-                  and overflow incontinence (inability to completely empty the bladder).
+                  Incontinence happens when the muscles that hold the bladder shut are weak or the nerve signal is noisy. Types: stress (leak on a cough, sneeze, or laugh), urge (a sudden need you cannot hold), mixed, and overflow (the bladder never fully empties).
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  The condition affects up to 35% of the population, with women being twice as likely to experience it 
-                  due to pregnancy, childbirth, and menopause. Many people suffer in silence due to embarrassment, but 
-                  effective natural treatments are available that can restore normal bladder function.
+                  It affects up to 35% of people. Women see it twice as often because of pregnancy, childbirth, and menopause. Plenty of patients in South Kolkata wait years because they are embarrassed. You do not have to. Treatment here is a closed room and a clear plan.
                 </p>
                 
                 <div className="bg-teal-50 border-l-4 border-teal-500 p-4 rounded-r-lg">
@@ -191,13 +182,12 @@ export default function UrinaryIncontinenceClinicKolkata() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Holistic Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How We Treat Incontinence in Gariahat</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  At OPTM Healthcare Kolkata, we address urinary incontinence through a comprehensive approach that 
-                  strengthens pelvic floor muscles, improves bladder function, and addresses underlying hormonal or 
-                  neurological factors. Our natural treatment methods restore confidence and quality of life.
+                  At Gariahat we strengthen the pelvic floor, retrain the bladder, and treat the hormonal or nerve 
+                  factors underneath. No mesh. No surgery as a first step. The work is slow, specific, and private.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -245,8 +235,7 @@ export default function UrinaryIncontinenceClinicKolkata() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                Preventing urinary incontinence involves maintaining pelvic floor strength and bladder health throughout 
-                life. Our natural approach emphasizes proactive measures that support long-term urinary tract health.
+                Kegels done properly, weight that does not load the pelvis, and fewer bladder irritants keep control once you have it back. These are the habits we give patients:
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (

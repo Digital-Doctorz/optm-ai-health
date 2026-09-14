@@ -1,0 +1,18 @@
+{
+  "validRouteCount": 197,
+  "unregistered": [
+    "AppointmentDashboard",
+    "BioMuscleIndex",
+    "muscle-joint-connection-osteoarthritis",
+    "OAuthConsent"
+  ],
+  "brokenLinks": {
+    "/blog/${post.slug}": [
+      "src\\components\\blog\\BlogCard.jsx [href/to]"
+    ],
+    "/blog/${featuredPost.slug}": [
+      "src\\pages\\blog.jsx [href/to]"
+    ]
+  },
+  "brokenImages": {}
+}

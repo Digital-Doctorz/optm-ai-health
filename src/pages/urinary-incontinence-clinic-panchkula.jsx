@@ -27,21 +27,21 @@ export default function UrinaryIncontinenceClinicPanchkula() {
   ];
 
   const optmApproach = [
-    "AI-powered assessment of pelvic floor muscle health and function",
-    "Personalized pelvic floor muscle training (Kegel exercises)",
-    "Advanced biofeedback therapy to improve muscle control",
-    "Bladder training techniques to manage urgency",
-    "Natural phytotherapy to support bladder health",
-    "Lifestyle and dietary modifications"
+    "Assessment of how the pelvic floor actually contracts",
+    "Pelvic-floor training you can feel, not guess",
+    "Biofeedback so you stop squeezing the wrong muscle",
+    "Bladder timing for urgency",
+    "Phytotherapy where the tissue needs support",
+    "Caffeine, fluid, and bowel habits that are feeding the leak"
   ];
 
   const whyChooseUs = [
     "91% success rate in improving bladder control and reducing leakage",
-    "A private, respectful, and supportive clinical environment",
-    "Non-surgical, drug-free treatment programs",
-    "Personalized therapy tailored to your specific type of incontinence",
-    "Experienced therapists specializing in pelvic floor health",
-    "Focus on empowering you with long-term control"
+    "A private room. No audience.",
+    "No surgery and no tablet as the opening plan",
+    "The protocol matches stress, urge, or mixed leak — not a generic Kegel sheet",
+    "Therapists whose job is pelvic floor, not a bit of everything",
+    "You leave knowing how to keep control after the visits stop"
   ];
 
   const preventionTips = [
@@ -64,14 +64,14 @@ export default function UrinaryIncontinenceClinicPanchkula() {
                 Urinary Incontinence Clinic in Panchkula
               </h1>
               <p className="text-xl text-cyan-200 mb-6">
-                Rebuild Bladder Control & Confidence Naturally
+                Leakage is common. It is not something you have to live with.
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919988623407'}
                 className="bg-white text-cyan-800 px-8 py-4 rounded-full font-bold text-lg hover:bg-cyan-50 transition-all shadow-lg flex items-center"
               >
                 <Calendar className="w-5 h-5 mr-2" />
-                Book Your Confidential Consultation
+                Book a Private Consult
               </button>
             </motion.div>
             <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.6, delay: 0.2 }} className="text-center">
@@ -92,7 +92,7 @@ export default function UrinaryIncontinenceClinicPanchkula() {
             <motion.section initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="bg-white rounded-xl p-8 shadow-lg">
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Urinary Incontinence</h2>
               <p className="text-gray-700 leading-relaxed">
-                Urinary incontinence — the loss of bladder control — is a common and often embarrassing problem. The severity ranges from occasionally leaking urine when you cough or sneeze to having an urge to urinate that's so sudden and strong you don't get to a toilet in time. At OPTM Healthcare Panchkula, we provide a discreet, respectful, and highly effective natural treatment program to help you regain control and confidence without surgery or medication.
+                Incontinence is leaking when you do not mean to. A cough, a laugh, a jump, or a sudden urge that does not wait for the toilet. It is common after childbirth, after menopause, and in men after prostate trouble. It is also treatable. In Sector 11 the consult is private. We strengthen the pelvic floor and retrain the bladder — no mesh, no tablet as the first answer.
               </p>
             </motion.section>
 
@@ -100,10 +100,10 @@ export default function UrinaryIncontinenceClinicPanchkula() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What Causes Urinary Incontinence?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  Incontinence isn't a disease; it's a symptom. It can be caused by everyday habits, underlying medical conditions, or physical problems. The most common types are Stress Incontinence (leakage from pressure like coughing) and Urge Incontinence (a sudden, intense urge).
+                  Incontinence is a symptom, not a diagnosis. Stress leak: cough, sneeze, lift. Urge leak: the bladder shouts and you do not make it. Mixed is both. The muscle, the nerve, and the bladder wall can each be the problem. Treating the wrong one is why Kegels from a YouTube video so often fail.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  Our unique approach begins with an AI-powered assessment to understand the health and strength of your pelvic floor muscles. Based on this data, we create a personalized therapy plan that strengthens these crucial muscles and retrains your bladder, addressing the root cause of the issue.
+                  We start by measuring how the pelvic floor actually works — not by handing you a leaflet. Then we train the muscle you have, and we train the bladder’s timing. The leak is usually a weak floor, an overactive bladder, or both. The plan names which.
                 </p>
                 <div className="bg-gray-100 border-l-4 border-gray-500 p-4 rounded-r-lg">
                   <h3 className="font-semibold text-gray-800 mb-2">Common Contributing Factors:</h3>
@@ -134,7 +134,7 @@ export default function UrinaryIncontinenceClinicPanchkula() {
               </div>
               <div className="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
                 <p className="text-red-800 font-semibold">
-                  Early Treatment Benefits: You don't have to live with incontinence. Seeking treatment early can dramatically improve your quality of life and prevent the problem from worsening. Our natural methods are safe and highly effective.
+                  You do not have to “just wear a pad.” Treated early, the muscle responds faster. Wait years and the bladder has learned a bad habit. Call +91-99886-23407 for a private slot.
                 </p>
               </div>
             </motion.section>
@@ -142,11 +142,11 @@ export default function UrinaryIncontinenceClinicPanchkula() {
             <motion.section initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.6 }} className="bg-white rounded-xl p-8 shadow-lg">
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Holistic Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How We Treat Incontinence Here</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  Our clinic in Panchkula offers a comprehensive program that goes far beyond simple exercises. We provide a multi-faceted approach to restore your body's natural control.
+                  Kegels alone are not a clinic. In Panchkula we combine pelvic-floor training, biofeedback so you know you are using the right muscle, bladder timing, and plant support where the tissue needs it.
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {optmApproach.map((approach, index) => (
@@ -182,7 +182,7 @@ export default function UrinaryIncontinenceClinicPanchkula() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                These lifestyle adjustments can support your therapy and help maintain long-term bladder control.
+                Small daily changes help the therapy hold: caffeine down, constipation treated, timed voids. We will tell you which ones matter for your type of leak.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (
@@ -199,13 +199,13 @@ export default function UrinaryIncontinenceClinicPanchkula() {
           <div className="lg:col-span-1">
             <div className="sticky top-8 space-y-6">
               <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6, delay: 1 }} className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-cyan-600">
-                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Regain Your Confidence</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">A Private First Visit</h3>
                 <div className="text-center mb-6">
-                  <div className="text-gray-600">Complete Pelvic Health Assessment</div>
+                  <div className="text-gray-600">Pelvic-floor assessment — Sector 11</div>
                 </div>
                 <button onClick={() => window.location.href = 'tel:+919988623407'} className="w-full bg-gradient-to-r from-cyan-600 to-blue-800 text-white font-bold py-4 px-6 rounded-full hover:from-cyan-700 hover:to-blue-900 transition-all shadow-lg text-lg mb-4">
                   <Calendar className="w-5 h-5 mr-2 inline" />
-                  Book Your Consultation
+                  Book Consultation
                 </button>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-center text-gray-700">

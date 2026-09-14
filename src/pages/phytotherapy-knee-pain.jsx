@@ -29,14 +29,14 @@ const compounds = [
     color: "amber",
     actions: ["5-LOX enzyme inhibition — blocks leukotriene B4", "MMP-3 inhibition — protects cartilage matrix", "Reduces synovial inflammation by 60–70%"],
     evidence: "12 randomised controlled trials. Clinical equivalence to NSAIDs for OA pain without gastrointestinal side effects.",
-    optmDose: "AKBA-enriched extract, standardised to â‰¥30% boswellic acids. 3–4Ã— standard supplement dosing.",
+    optmDose: "AKBA-enriched extract, standardised to ≥30% boswellic acids. 3–4× standard supplement dosing.",
   },
   {
     name: "Curcumin Phytosome Complex",
     plant: "Curcuma longa (Turmeric)",
     color: "yellow",
     actions: ["NF-ÎºB pathway blockade — reduces TNF-Î± and IL-1Î² gene expression", "COX-2 inhibition — reduces prostaglandin E2", "Antioxidant protection of chondrocytes"],
-    evidence: "Cochrane Review: equivalent to ibuprofen for OA pain. Phospholipid complex increases bioavailability 29Ã— vs standard curcumin extract.",
+    evidence: "Cochrane Review: equivalent to ibuprofen for OA pain. Phospholipid complex increases bioavailability 29× vs standard curcumin extract.",
     optmDose: "Phytosome-complexed curcumin for superior absorption. Standardised to 95% curcuminoids.",
   },
   {
@@ -104,7 +104,7 @@ export default function PhytotherapyKneePain() {
               <span className="text-teal-200">Natural Healing, Clinical Evidence</span>
             </h1>
             <p className="text-xl text-teal-100 max-w-3xl mx-auto mb-8">
-              How OPTM's phyto-molecular protocol uses clinically tested plant compounds — not supplements — to reverse knee inflammation and regenerate cartilage at the molecular level.
+              This is not a turmeric capsule from a chemist. Isolated plant molecules at medical doses, matched to your blood markers. Boswellia, curcumin-phospholipid, andrographolide — compounds with trial data, not folklore.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg">
@@ -123,7 +123,7 @@ export default function PhytotherapyKneePain() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-gray-900 mb-6">What Is Phyto-Molecular Therapy?</h2>
           <p className="text-gray-700 leading-relaxed mb-5 text-lg">
-            Phyto-molecular therapy is the medical use of isolated, standardised, and clinically dosed plant compounds to treat specific disease mechanisms. It is distinct from:
+            Isolated plant molecules, standardised, dosed like a drug. Aimed at a specific pathway — 5-LOX, NF-κB, MMP-3 — not "joint health" in general. It is not:
           </p>
           <div className="grid sm:grid-cols-3 gap-5 mb-8">
             {[
@@ -132,14 +132,14 @@ export default function PhytotherapyKneePain() {
               { label: "Phyto-Molecular Therapy", desc: "Isolated, standardised active compounds at therapeutic concentrations. Documented mechanisms. Clinical trial evidence.", notOptm: false },
             ].map(item => (
               <div key={item.label} className={`rounded-xl p-5 border-2 ${item.notOptm ? 'border-gray-200 bg-gray-50' : 'border-teal-300 bg-teal-50'}`}>
-                <div className={`text-xs font-bold mb-2 ${item.notOptm ? 'text-gray-500' : 'text-teal-700'}`}>{item.notOptm ? 'NOT OPTM' : 'âœ“ OPTM APPROACH'}</div>
+                <div className={`text-xs font-bold mb-2 ${item.notOptm ? 'text-gray-500' : 'text-teal-700'}`}>{item.notOptm ? 'NOT OPTM' : '✓ OPTM APPROACH'}</div>
                 <h3 className="font-bold text-gray-900 mb-2 text-sm">{item.label}</h3>
                 <p className="text-xs text-gray-600">{item.desc}</p>
               </div>
             ))}
           </div>
           <p className="text-gray-700 leading-relaxed">
-            OPTM's 35-year research programme identified specific phytochemicals with <strong>documented anti-inflammatory mechanisms</strong> (validated by cytokine biomarker testing before and after treatment) and <strong>documented pro-regenerative effects</strong> on chondrocyte biology. The compounds are selected based on each patient's individual biomarker profile.
+            Thirty-five years of clinic work narrowed the list to phytochemicals that drop cytokine markers in blood and that actually change chondrocyte behaviour. We pick from that list using your panel, not a one-size bottle.
           </p>
         </div>
       </section>
@@ -271,7 +271,7 @@ export default function PhytotherapyKneePain() {
               <Link key={city} to={href} className="bg-white rounded-xl border border-teal-200 p-4 hover:border-teal-400 hover:shadow-md transition-all">
                 <div className="font-bold text-teal-700 mb-1">{city}</div>
                 <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-teal-600 mt-2 font-medium">Phytotherapy Clinic â†’</div>
+                <div className="text-xs text-teal-600 mt-2 font-medium">Phytotherapy Clinic →</div>
               </Link>
             ))}
           </div>
@@ -284,7 +284,7 @@ export default function PhytotherapyKneePain() {
           <p className="text-gray-500 text-sm mb-4">Continue in this series</p>
           <div className="flex flex-wrap justify-center gap-3">
             {[
-              ["/non-surgical-knee-guide", "â† Pillar Guide"],
+              ["/non-surgical-knee-guide", "← Pillar Guide"],
               ["/knee-oa-natural-treatment", "OA Natural Treatment"],
               ["/cartilage-regeneration-knee", "Cartilage Regeneration"],
               ["/avoid-knee-replacement", "Avoid Knee Replacement"],
@@ -301,8 +301,8 @@ export default function PhytotherapyKneePain() {
       <section className="py-20 bg-gradient-to-r from-teal-600 to-emerald-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <Leaf className="w-14 h-14 mx-auto mb-5 text-teal-200" />
-          <h2 className="text-3xl font-bold mb-4">Get Your Personalised Phyto-Molecular Protocol</h2>
-          <p className="text-teal-100 mb-8">Biomarker assessment identifies which inflammatory pathways are active in your knee — so we can target them precisely.</p>
+          <h2 className="text-3xl font-bold mb-4">Get a Protocol Matched to Your Blood Work, Not a Shelf</h2>
+          <p className="text-teal-100 mb-8">The first visit shows which inflammatory pathways are actually on in your knee. Then we dose those — not all of them.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-teal-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-xl">
             Book My Assessment
           </button>

@@ -54,10 +54,10 @@ export default function KneeOAReversal() {
               <span className="text-green-200">Clinical Protocol That Restores Cartilage</span>
             </h1>
             <p className="text-xl text-green-100 max-w-3xl mx-auto mb-4">
-              <strong className="text-white">The short answer: Yes — for most patients.</strong> Here's the evidence, the protocol, and the results.
+              <strong className="text-white">Short answer: yes — for Grade 1–3.</strong> Grade 4 is a different conversation. Here is the biology and the 16-week schedule.
             </p>
             <p className="text-lg text-green-200 max-w-3xl mx-auto mb-10">
-              89% of 10,000+ patients at OPTM Healthcare reversed Grade 1–3 knee OA entirely without surgery, using our AI-guided phyto-molecular protocol.
+              89% of 10,000+ patients with Grade 1–3 knee OA avoided surgery on this protocol.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
@@ -144,7 +144,7 @@ export default function KneeOAReversal() {
                   </div>
                   <div>
                     <p className="font-bold text-gray-900 text-sm">{name}</p>
-                    <p className="text-xs text-gray-500">{city} Â· {grade}</p>
+                    <p className="text-xs text-gray-500">{city} · {grade}</p>
                   </div>
                   <div className="ml-auto flex items-center gap-1 text-xs text-green-700 bg-green-50 border border-green-200 rounded-full px-3 py-1">
                     <Clock className="w-3 h-3" /> {weeks} wks
@@ -169,31 +169,31 @@ export default function KneeOAReversal() {
       {/* Extended Content Section */}
       <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4 prose prose-green lg:prose-lg text-gray-700">
-          <h2 className="text-3xl font-bold text-gray-900 mb-6">The Medical Reality of Reversing Knee Osteoarthritis</h2>
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">What "Reversal" Actually Means</h2>
           <p className="mb-4">
-            For generations, patients diagnosed with knee osteoarthritis (OA) were told that it was simply a "wear and tear" disease. The prevailing medical advice was to manage the pain with medications until the joint became so degraded that a total knee replacement was the only remaining option. Today, advanced clinical biology shows us a very different picture: OA is primarily a biochemically driven disease, not merely a mechanical one.
+            Patients are still told OA is "wear and tear" — take pills until the joint is wrecked, then replace it. That is a timeline, not a treatment. OA is biochemistry first. The grind is the last chapter. See <a href="https://www.niams.nih.gov/health-topics/osteoarthritis" target="_blank" rel="noopener noreferrer" className="text-green-700 underline">NIAMS on osteoarthritis</a> for the clinical picture.
           </p>
 
           <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Why Cartilage Breaks Down</h3>
           <p className="mb-4">
-            Cartilage degradation in OA is driven by an imbalance in the synovial fluid. When the joint capsule becomes chronically inflamed (synovitis), the synovial fluid becomes saturated with pro-inflammatory cytokines, specifically Interleukin-1 beta (IL-1Î²) and Tumor Necrosis Factor-alpha (TNF-Î±). These cytokines actively signal the body to produce enzymes (like MMPs) that dismantle the collagen matrix of your cartilage. 
+            When the joint lining stays inflamed (synovitis), the fluid fills with IL-1β and TNF-α. Those cytokines tell the body to make MMPs — enzymes that take the collagen matrix apart.
           </p>
           <p className="mb-6">
-            Simultaneously, this toxic environment forces the chondrocytes (cartilage-producing cells) into a state of metabolic suppression. They stop producing new cartilage to replace what is being lost. The result is the progressive thinning of cartilage, leading to bone-on-bone friction.
+            Chondrocytes in that soup stop building. Thinning continues until bone hits bone. That is Grade 4. We do not reverse Grade 4. We reverse the chemistry that gets you there, if you still have cartilage left.
           </p>
 
-          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">How the Reversal Process Works</h3>
+          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">The Sequence</h3>
           <p className="mb-4">
-            Reversing Knee OA is entirely possible when you address the biochemical root cause rather than just masking the symptoms. The OPTM protocol achieves reversal through a targeted, sequential approach:
+            Masking pain does not reverse OA. This sequence does:
           </p>
           <ul className="list-disc pl-6 mb-6 space-y-3">
-            <li><strong>Biochemical Intervention:</strong> We utilise highly concentrated, pharmaceutical-grade phyto-molecular compounds. These plant-derived molecules are specifically selected for their proven ability to inhibit IL-1Î² and TNF-Î±. By clearing the synovial fluid of these destructive signals, the breakdown of cartilage is immediately halted.</li>
-            <li><strong>Cellular Reactivation:</strong> Once the toxic inflammatory environment is neutralised, specific phyto-signals in our protocol stimulate the dormant chondrocytes. These cells "wake up" and resume the synthesis of Type II collagen and aggrecans—the vital components that give cartilage its thickness and shock-absorbing properties.</li>
-            <li><strong>Objective Measurement:</strong> We do not guess. We track the reversal process using advanced biomarker testing. By measuring levels of CTX-II (a marker of cartilage degradation) in the blood, we can objectively prove that the breakdown has stopped and regeneration has begun, long before changes are visible on an X-ray.</li>
+            <li><strong>Clear the fluid.</strong> Pharmaceutical-grade plant molecules chosen to inhibit IL-1β and TNF-α. Once those signals drop, the matrix stops being dismantled.</li>
+            <li><strong>Wake the cells.</strong> Phyto-signals that get dormant chondrocytes laying Type II collagen and aggrecan again — the stuff that gives cartilage thickness and shock absorption.</li>
+            <li><strong>Prove it in blood.</strong> CTX-II is a cartilage-breakdown marker. When it falls, breakdown has stopped, often before an X-ray looks different.</li>
           </ul>
           
           <p className="mb-8">
-            This isn't a temporary fix. By completely altering the biological environment of the knee joint and stimulating natural cellular repair, the OPTM protocol offers a genuine reversal of the osteoarthritic process, helping patients avoid surgery permanently.
+            This is a 12–16 week protocol, not a pill you take forever. Grade 4 bone-on-bone, a locked knee, or an infected joint is not a candidate. We will say so.
           </p>
         </div>
       </section>
@@ -262,7 +262,7 @@ export default function KneeOAReversal() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <p className="text-gray-500 text-sm mb-4">Continue exploring</p>
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/knee-pain", "â† All Knee Pain"], ["/knee-cartilage-repair", "Cartilage Regeneration Guide"], ["/avoid-knee-replacement", "Avoid Knee Replacement"], ["/phytotherapy-knee-pain", "Phytotherapy for Knee Pain"], ["/knee-pain-treatment-delhi", "Knee Pain Delhi"]].map(([href, label]) => (
+            {[["/knee-pain", "← All Knee Pain"], ["/knee-cartilage-repair", "Cartilage Regeneration Guide"], ["/avoid-knee-replacement", "Avoid Knee Replacement"], ["/phytotherapy-knee-pain", "Phytotherapy for Knee Pain"], ["/knee-pain-treatment-delhi", "Knee Pain Delhi"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-green-50 text-green-700 rounded-full text-sm font-medium hover:bg-green-100 border border-green-200 transition-colors">
                 {label}
               </Link>

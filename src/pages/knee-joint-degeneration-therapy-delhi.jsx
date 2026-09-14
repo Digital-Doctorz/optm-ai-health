@@ -28,22 +28,21 @@ export default function KneeJointDegenerationTherapyDelhi() {
   ];
 
   const optmApproach = [
-    "AI-powered muscle age analysis of leg muscles supporting the knee",
-    "Natural phytotherapy to reduce inflammation and promote cartilage health",
-    "Personalized Movement RX to strengthen quadriceps and hamstrings",
-
-    "Advanced manual therapy to improve joint alignment and function",
-    "Nutritional protocols to support tissue regeneration",
-    "Lifestyle coaching to reduce strain on the knees"
+    "AI muscle-age analysis of the leg muscles that should be sharing the load",
+    "Phytotherapy to calm inflammation and support remaining cartilage",
+    "Movement RX for quadriceps and hamstrings — the muscles that spare the joint",
+    "Hands-on work to improve how the knee tracks, without grinding it",
+    "Food and supplement guidance for tissue repair",
+    "Daily-life changes so stairs and South Delhi walking do less damage"
   ];
 
   const whyChooseUs = [
     "96% success rate in improving knee function without surgery",
-    "Focus on regenerating joint health, not just masking pain",
-    "Avoids side effects of long-term pain medication use",
-    "Comprehensive diagnostics for a highly personalized treatment",
-    "Over 12,000 knee degeneration cases successfully treated",
-    "Empowers patients with tools for long-term knee health"
+    "We work on joint health, not another pain strip",
+    "No long-term NSAID habit as the plan",
+    "Diagnostics first, then a plan for your knee — not a template",
+    "Over 12,000 knee degeneration cases treated",
+    "You leave knowing how to keep the joint working"
   ];
 
   const preventionTips = [
@@ -67,10 +66,10 @@ export default function KneeJointDegenerationTherapyDelhi() {
               transition={{ duration: 0.6 }}
             >
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-                Knee Joint Degeneration Treatment in Delhi: Non-Surgical Therapy
+                Knee Joint Degeneration Therapy in South Extension, Delhi
               </h1>
               <p className="text-xl text-teal-200 mb-6">
-                Strengthen and Restore Knee Function Naturally
+                Cartilage wear, grinding, a knee that gives way — treated without jumping to replacement
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
@@ -109,9 +108,9 @@ export default function KneeJointDegenerationTherapyDelhi() {
               transition={{ duration: 0.6 }}
               className="bg-white rounded-xl p-8 shadow-lg"
             >
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Knee Joint Degeneration</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">When the knee starts to wear — and replacement is not the first answer</h2>
               <p className="text-gray-700 leading-relaxed">
-                Knee joint degeneration is a progressive condition where the cartilage in the knee wears down, leading to pain, stiffness, and loss of function. This process can be accelerated by injury, obesity, and age. It often prevents people from enjoying simple activities like walking or playing with grandchildren. At OPTM Healthcare Delhi, we offer a groundbreaking therapy that focuses on halting the degenerative process and restoring your knee's natural strength and mobility, helping you avoid knee replacement surgery.
+                Knee joint degeneration is cartilage wearing thinner. Pain, stiffness, a grind, a knee that gives way on stairs. Injury, extra weight, and years of use speed it up. People from Defence Colony, GK, and Noida come in after being told "Grade 3 — start thinking replacement." Pills and gel injections buy time. They do not load-share the joint. At OPTM, F-38, Block-F, South Extension-1, we slow the wear, rebuild the muscles around the knee, and keep as many people as we can off the replacement list. Call +91-11-4059-5555.
               </p>
             </motion.section>
 
@@ -122,13 +121,13 @@ export default function KneeJointDegenerationTherapyDelhi() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="bg-white rounded-xl p-8 shadow-lg"
             >
-              <h2 className="text-2xl font-bold text-gray-900 mb-6">What is Knee Joint Degeneration?</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-6">What is wearing inside the knee</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  This condition, often a precursor to severe osteoarthritis, involves the slow breakdown of the articular cartilage that allows your knee to move smoothly. As the cartilage thins, the bones can rub together, causing pain and inflammation. The muscles supporting the knee also weaken, creating a vicious cycle of more instability and further degeneration.
+                  Articular cartilage is the smooth lining that lets the knee glide. As it thins, bone can rub. That hurts and inflames. The quads and hamstrings then quit, so the joint takes even more load. Wear speeds up. That cycle is why a "bit of OA" on an X-ray becomes a daily limp through South Ex.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  Our unique approach analyzes the biological age and health of the muscles around your knee. By strengthening these crucial support structures and using natural anti-inflammatory treatments, we can reduce the load on the damaged cartilage, allowing it to heal and preventing further wear and tear.
+                  We measure the biological age of the muscles around your knee. Strengthen those, calm the inflammation with phytotherapy, and the remaining cartilage is no longer doing all the work. That is how degeneration slows without a prosthesis.
                 </p>
                 
                 <div className="bg-gray-100 border-l-4 border-gray-500 p-4 rounded-r-lg">
@@ -166,7 +165,7 @@ export default function KneeJointDegenerationTherapyDelhi() {
               </div>
               <div className="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
                 <p className="text-red-800 font-semibold">
-                  Early Treatment Benefits: Early intervention can significantly slow the degenerative process, preserve your natural knee joint, and help you maintain an active lifestyle for years to come.
+                  Come in while there is still cartilage to protect. Early treatment is how people here keep their own knee. Waiting for bone-on-bone makes every option harder.
                 </p>
               </div>
             </motion.section>
@@ -180,11 +179,11 @@ export default function KneeJointDegenerationTherapyDelhi() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Holistic Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">What we do for a wearing knee in Delhi</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  We don't just treat the pain; we treat the entire knee ecosystem. Our therapy at the Delhi clinic is designed to rebuild the foundations of a healthy knee joint.
+                  Pain is the alarm. The work is the joint: muscle, lining, load. We rebuild the supports so the cartilage is not taking every step alone.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -232,7 +231,7 @@ export default function KneeJointDegenerationTherapyDelhi() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                Protecting your knees is key to long-term mobility. These simple lifestyle changes can make a big difference.
+                After the pain drops, keep load off the joint. Weight, footwear, and what you do on stairs matter more than another brace.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (
@@ -256,9 +255,9 @@ export default function KneeJointDegenerationTherapyDelhi() {
                 transition={{ duration: 0.6, delay: 1 }}
                 className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-teal-600"
               >
-                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Restore Your Knees, Restore Your Life</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Get the knee assessed before replacement talk</h3>
                 <div className="text-center mb-6">
-                  <div className="text-gray-600">Complete Knee Health Assessment</div>
+                  <div className="text-gray-600">Knee assessment at F-38, South Extension-1</div>
                 </div>
                 
                 <button

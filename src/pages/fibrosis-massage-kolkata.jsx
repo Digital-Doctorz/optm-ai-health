@@ -45,7 +45,7 @@ const PAGE_SCHEMA = {
         {
           "@type": "Question",
           "name": "What is fibrosis massage therapy?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Fibrosis massage therapy uses specialized manual techniques to break down excess scar tissue (fibrotic adhesions) that restrict movement and cause chronic pain. OPTM Healthcare Kolkata combines this with natural anti-fibrotic phytotherapy for comprehensive tissue remodeling." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Fibrosis massage works the scar tissue that glues muscle fibres together after injury or surgery. At OPTM Kolkata we pair that hands-on work with anti-fibrotic plant compounds so the tissue stays mobile instead of tightening up again." }
         },
         {
           "@type": "Question",
@@ -141,11 +141,11 @@ export default function FibrosisMassageKolkata() {
 
   const whyChooseUs = [
     "93% success rate in reducing fibrotic tissue",
-    "Non-invasive treatment without surgical risks",
-    "Specialized techniques for scar tissue breakdown",
-    "Comprehensive approach addressing root causes",
+    "Non-invasive treatment — no further surgery to cut scar",
+    "Manual techniques aimed at scar tissue, not a general massage",
+    "We treat the scar and the inflammation that built it",
     "Over 1,800 patients with improved mobility",
-    "Long-term tissue health maintenance protocols"
+    "Follow-up so the tissue does not thicken again"
   ];
 
   const preventionTips = [
@@ -172,7 +172,7 @@ export default function FibrosisMassageKolkata() {
                 Fibrosis Massage Therapy Kolkata
               </h1>
               <p className="text-xl text-indigo-200 mb-6">
-                Break Down Scar Tissue for Better Movement
+                Scar tissue that locks a joint — treated in Gariahat, without another surgery
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
@@ -216,11 +216,7 @@ export default function FibrosisMassageKolkata() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Fibrosis</h2>
               <p className="text-gray-700 leading-relaxed">
-                Fibrosis is the formation of excess fibrous connective tissue in response to injury, inflammation, or disease. 
-                This scar tissue can restrict movement, cause pain, and limit function in affected areas. Whether from surgery, 
-                injury, or chronic conditions, fibrotic tissue requires specialized treatment to restore normal mobility and 
-                function. At OPTM Healthcare Kolkata, our advanced fibrosis massage therapy breaks down scar tissue naturally 
-                and safely restores tissue flexibility.
+                Fibrosis is extra scar tissue laid down after injury, surgery, or long inflammation. It is thick. It does not stretch. A shoulder will not lift. A knee will not bend the way it did. At OPTM Healthcare, 145 Rash Behari Avenue, Gariahat, we use fibrosis massage and anti-fibrotic phytotherapy to soften that tissue. First softening is often weeks 2–4. Flexibility is clearer by months 2–3. Function is the 6-month mark. Call +91-33-4008-5555.
               </p>
             </motion.section>
 
@@ -234,14 +230,10 @@ export default function FibrosisMassageKolkata() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What is Fibrosis?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  Fibrosis occurs when the body's normal healing process becomes excessive, producing too much collagen and 
-                  creating thick, inflexible scar tissue. Unlike normal tissue, fibrotic tissue lacks elasticity and can 
-                  bind to surrounding structures, creating adhesions that restrict movement and cause chronic pain.
+                  Healing is supposed to lay down collagen, then remodel it. Fibrosis is that process overshooting. Too much collagen, too little elasticity. The scar binds to nearby muscle or tendon. You feel a tug, a dead patch, or pain when you try to move.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  This condition can affect any part of the body, including muscles, tendons, ligaments, and organs. Common 
-                  locations include post-surgical sites, areas of previous injury, and regions affected by chronic inflammation. 
-                  Without proper treatment, fibrotic tissue continues to thicken and can lead to permanent functional limitations.
+                  It shows up after a surgery, an old injury, or months of inflammation. Left alone it thickens. Range of motion does not come back on its own. That is why we treat it early at the Gariahat clinic rather than waiting for the joint to freeze.
                 </p>
                 
                 <div className="bg-indigo-50 border-l-4 border-indigo-500 p-4 rounded-r-lg">
@@ -295,13 +287,11 @@ export default function FibrosisMassageKolkata() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Specialized Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How We Treat Fibrosis in Gariahat</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  At OPTM Healthcare Kolkata, our fibrosis massage therapy combines advanced manual techniques with natural 
-                  healing methods to break down scar tissue and restore normal tissue function. Our approach is both gentle 
-                  and effective, promoting tissue remodeling without causing additional trauma.
+                  In Gariahat we combine manual fibrosis massage with anti-fibrotic phytotherapy and movement. The work is firm enough to remodel scar, careful enough not to create a new injury. You should feel the tissue give before we ask you to load it.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -349,8 +339,7 @@ export default function FibrosisMassageKolkata() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                Preventing excessive fibrosis formation requires proper care during healing and maintaining tissue health 
-                through appropriate movement and nutrition. Our natural approach emphasizes proactive scar tissue management.
+                After an injury or surgery, gentle movement, hydration, and not overloading the healing tissue keep extra scar from forming. These are the habits we give patients in South Kolkata:
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (

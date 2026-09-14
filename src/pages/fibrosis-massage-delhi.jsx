@@ -29,21 +29,21 @@ export default function FibrosisMassageDelhi() {
   ];
 
   const optmApproach = [
-    "Advanced biomarker assessment for fibrosis extent",
-    "Specialized manual therapy techniques for tissue breakdown",
-    "Natural anti-fibrotic phytotherapy protocols",
-    "Targeted movement therapy to restore flexibility",
-    "Ultrasonic therapy for deep tissue penetration",
-    "Nutritional support for healthy tissue regeneration"
+    "Biomarker assessment of how much fibrotic tissue is there",
+    "Hands-on work to break down scar that is binding muscle and joint",
+    "Anti-fibrotic phytotherapy — not another steroid into the scar",
+    "Movement work so the area can bend again",
+    "Ultrasound for deeper tissue that fingers cannot reach well",
+    "Food support so new tissue heals cleaner"
   ];
 
   const whyChooseUs = [
     "93% success rate in reducing fibrotic tissue",
-    "Non-invasive treatment without surgical risks",
-    "Specialized techniques for scar tissue breakdown",
-    "Comprehensive approach addressing root causes",
-    "Over 1,800 patients with improved mobility",
-    "Long-term tissue health maintenance protocols"
+    "No surgery to cut the scar out",
+    "Hands-on methods built for scar, not a relaxation massage",
+    "We treat the inflammation that keeps laying down fibre",
+    "Over 1,800 patients with better movement",
+    "A plan so the tissue does not stiffen again after you leave"
   ];
 
   const preventionTips = [
@@ -67,10 +67,10 @@ export default function FibrosisMassageDelhi() {
               transition={{ duration: 0.6 }}
             >
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-                Fibrosis Massage Therapy in Delhi
+                Fibrosis Massage Therapy in South Extension, Delhi
               </h1>
               <p className="text-xl text-indigo-200 mb-6">
-                Break Down Scar Tissue for Better Movement
+                Scar that binds muscle and joint — treated without another operation
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
@@ -109,9 +109,9 @@ export default function FibrosisMassageDelhi() {
               transition={{ duration: 0.6 }}
               className="bg-white rounded-xl p-8 shadow-lg"
             >
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Fibrosis</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">When scar tissue keeps hurting long after the wound has closed</h2>
               <p className="text-gray-700 leading-relaxed">
-                Fibrosis is the formation of excess fibrous connective tissue in response to injury, inflammation, or damage. This can lead to stiff, painful scar tissue that restricts movement and causes chronic discomfort. At OPTM Healthcare Delhi, we offer specialized, non-invasive fibrosis therapy designed to break down this restrictive tissue, restore flexibility, and relieve associated pain, helping you regain your quality of life.
+                Fibrosis is extra fibre laid down after injury, surgery, or months of inflammation. Useful scar is thin and mobile. Fibrosis is thick, pulls, and stops a joint or muscle from moving. People from GK, Lajpat Nagar, and Noida come in after a knee operation, a shoulder injury, or years of "massage" that never changed the tissue. At OPTM, F-38, Block-F, South Extension-1, we break that restriction down without cutting it out. Call +91-11-4059-5555.
               </p>
             </motion.section>
 
@@ -125,10 +125,10 @@ export default function FibrosisMassageDelhi() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What is Fibrosis?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  While scar tissue is a natural part of healing, fibrosis occurs when this process becomes excessive or uncontrolled. The resulting tissue is less flexible than normal tissue and can bind muscles, nerves, and joints, leading to a host of problems. It's common after surgery, significant injuries, or in conditions with chronic inflammation.
+                  Healing needs some scar. Fibrosis is when that process does not know when to stop. The tissue is stiffer than what it replaced. It can glue muscle to nerve to joint. Common after surgery, a bad injury, or any inflammation that never fully switched off.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  Our advanced approach at the Delhi clinic uses a combination of targeted manual therapies and natural anti-fibrotic agents. This helps to remodel the scar tissue, making it more pliable and functional, while our AI-diagnostics identify the underlying inflammation driving the fibrosis.
+                  Creams and painkillers do not remodel fibre. We combine hands-on work with anti-fibrotic phytotherapy. AI tests show the inflammation still driving new scar. Treat that, and the tissue can become pliable again instead of a rope under the skin.
                 </p>
                 
                 <div className="bg-gray-100 border-l-4 border-gray-500 p-4 rounded-r-lg">
@@ -166,7 +166,7 @@ export default function FibrosisMassageDelhi() {
               </div>
               <div className="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
                 <p className="text-red-800 font-semibold">
-                  Early Treatment Benefits: Addressing fibrosis early can prevent the formation of dense, hard-to-treat scar tissue and can significantly improve long-term mobility and comfort.
+                  Treat fibrosis while it is still soft. Dense, old scar is slower work. Do not wait until you cannot straighten the joint.
                 </p>
               </div>
             </motion.section>
@@ -180,11 +180,11 @@ export default function FibrosisMassageDelhi() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Holistic Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How we treat fibrosis in Delhi</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  Our fibrosis therapy in Delhi is a specialized program designed to gently but effectively remodel restrictive scar tissue and restore healthy function.
+                  This is not a spa massage. We remodel restrictive scar so the area can move, without going back to theatre.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -228,7 +228,7 @@ export default function FibrosisMassageDelhi() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                While some fibrosis is unavoidable after injury, these steps can help promote healthy healing.
+                Some scar after injury is normal. These habits help it heal as mobile tissue, not a tight band.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (
@@ -252,9 +252,9 @@ export default function FibrosisMassageDelhi() {
                 transition={{ duration: 0.6, delay: 1 }}
                 className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-indigo-600"
               >
-                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Restore Your Mobility</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Get the scar assessed</h3>
                 <div className="text-center mb-6">
-                  <div className="text-gray-600">Complete Tissue Health Assessment</div>
+                  <div className="text-gray-600">Tissue assessment at F-38, South Extension-1</div>
                 </div>
                 
                 <button

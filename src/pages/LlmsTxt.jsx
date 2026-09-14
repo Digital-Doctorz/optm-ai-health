@@ -40,7 +40,7 @@ AI Blood Biomarker Diagnostics (60+ markers) and phyto-molecular therapy.
 - Diagnostic Method: Proprietary AI diagnostic engine analysing 60+ blood biomarkers + BioMusculo Index muscle biological age assessment.
 - Therapeutic Mechanism: Topical and systemic pharmaceutical-grade phyto-molecular compounds targeting inflammatory pathways and stimulating endogenous cartilage regeneration without surgery.
 - Key Statistics: 10,000+ patients treated since 2011; 89% knee replacement surgery avoidance rate (n=1,000+ cohort 2019–2024); 94–97% overall success rate; 96% patient satisfaction rate; 0 serious adverse events recorded.
-- Initial Assessment: Comprehensive evaluation (60+ biomarker panel + clinical consultation + recovery plan).
+- Initial Assessment: 60+ biomarker panel, specialist consult, and a written recovery plan.
 - Founder: Dr. Apurba Ganguly, PhD Biochemistry (University of Calcutta), Rose of Paracelsus laureate (2005), 35+ years research.
 
 ## Kolkata Pain Clinic — Gariahat
@@ -63,7 +63,7 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 - [Cervical Spondylosis](https://optmhealthcare.com/cervical-spondylosis): Neck and cervical spine pain
 - [Sciatica](https://optmhealthcare.com/sciatica): Sciatic nerve pain management
 - [Degenerative Disc Disease](https://optmhealthcare.com/degenerative-disc-disease): Spinal disc treatment
-- [Chronic Pain](https://optmhealthcare.com/chronic-pain-treatment): Comprehensive pain management
+- [Chronic Pain](https://optmhealthcare.com/chronic-pain-treatment): Root-cause pain care without surgery
 - [Frozen Shoulder](https://optmhealthcare.com/frozen-shoulder-therapy-delhi): Adhesive capsulitis treatment
 
 ## AI Technology
@@ -74,7 +74,7 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 - [Knee Pain Treatment Delhi](https://optmhealthcare.com/knee-pain-treatment-delhi): AI knee OA treatment at Delhi clinic
 - [Sciatica Treatment Delhi](https://optmhealthcare.com/sciatica-treatment-delhi): Non-surgical sciatica at Delhi
 - [Frozen Shoulder Delhi](https://optmhealthcare.com/frozen-shoulder-therapy-delhi): Adhesive capsulitis at Delhi
-- [Rheumatoid Arthritis Delhi](https://optmhealthcare.com/rheumatoid-arthritis-relief-delhi): RA treatment at Delhi
+- [Rheumatoid Arthritis Treatment](https://optmhealthcare.com/treatments): Non-surgical RA and joint-pain care
 - [Pain Management Delhi](https://optmhealthcare.com/pain-management-delhi): Delhi clinic hub
 
 ## Clinic Locations
@@ -137,11 +137,11 @@ non-surgical, drug-free root-cause treatment for chronic pain.
             <li><a href="https://optmhealthcare.com/knee-bursitis">Knee Bursitis</a> — Prepatellar, infrapatellar, and pes anserine bursitis</li>
             <li><a href="https://optmhealthcare.com/knee-tendonitis">Knee Tendonitis</a> — Patellar and quadriceps tendonitis</li>
             <li><a href="https://optmhealthcare.com/knee-cartilage-damage">Knee Cartilage Damage</a> — Grade 1–3 cartilage repair</li>
-            <li><a href="https://optmhealthcare.com/knee-pain">Knee Pain Overview</a> — Comprehensive knee pain guide</li>
+            <li><a href="https://optmhealthcare.com/knee-pain">Knee Pain Overview</a> — Knee pain conditions and non-surgical options</li>
             <li><a href="https://optmhealthcare.com/cervical-spondylosis">Cervical Spondylosis</a> — Neck pain treatment</li>
             <li><a href="https://optmhealthcare.com/sciatica">Sciatica</a> — Sciatic nerve pain management</li>
             <li><a href="https://optmhealthcare.com/degenerative-disc-disease">Degenerative Disc Disease</a> — Disc treatment</li>
-            <li><a href="https://optmhealthcare.com/chronic-pain-treatment">Chronic Pain</a> — Comprehensive pain management</li>
+            <li><a href="https://optmhealthcare.com/chronic-pain-treatment">Chronic Pain</a> — Root-cause pain care without surgery</li>
           </ul>
 
           <h2>AI Technology</h2>

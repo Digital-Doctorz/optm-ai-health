@@ -4,6 +4,7 @@ import { QueryClientProvider } from '@tanstack/react-query'
 import { queryClientInstance } from '@/lib/query-client'
 import NavigationTracker from '@/lib/NavigationTracker'
 import { pagesConfig } from './pages.config'
+import { keyToPath } from './seo/constants'
 import { BrowserRouter as Router, Route, Routes, Navigate } from 'react-router-dom';
 import PageNotFound from './lib/PageNotFound';
 import { AuthProvider, useAuth } from '@/lib/AuthContext';
@@ -74,6 +75,26 @@ const AuthenticatedApp = () => {
     }
   }
 
+  // Dedupe: pages.config holds both PascalCase + kebab-case keys for the
+  // same page (e.g. "AIPoweredDiagnosis" + "ai-powered-diagnosis").
+  // Register each canonical path once so React Router has no duplicates.
+  const canonicalRoutes = (() => {
+    const seen = new Map();
+    // Prefer kebab-case keys so duplicate PascalCase + kebab pairs
+    // (KneeOsteoarthritis vs knee-osteoarthritis) serve the canonical page.
+    const entries = Object.entries(Pages).sort(([a], [b]) => {
+      const aScore = a.includes('-') ? 0 : 1;
+      const bScore = b.includes('-') ? 0 : 1;
+      return aScore - bScore;
+    });
+    for (const [key, Page] of entries) {
+      const canonical = keyToPath(key);
+      if (canonical === '/') continue; // main page handled above
+      if (!seen.has(canonical)) seen.set(canonical, { key, Page });
+    }
+    return [...seen.entries()];
+  })();
+
   // Render the main app
   return (
     <Routes>
@@ -82,12 +103,12 @@ const AuthenticatedApp = () => {
           <MainPage />
         </LayoutWrapper>
       } />
-      {Object.entries(Pages).map(([path, Page]) => (
+      {canonicalRoutes.map(([canonical, { key, Page }]) => (
         <Route
-          key={path}
-          path={`/${path}`}
+          key={canonical}
+          path={canonical}
           element={
-            <LayoutWrapper currentPageName={path}>
+            <LayoutWrapper currentPageName={key}>
               <Page />
             </LayoutWrapper>
           }
@@ -98,6 +119,24 @@ const AuthenticatedApp = () => {
           {(() => { const BlogPostPage = Pages["blog-post"]; return BlogPostPage ? <BlogPostPage /> : <PageNotFound />; })()}
         </LayoutWrapper>
       } />
+      {[
+        ['/rheumatoid-arthritis-relief-delhi', '/treatments'],
+        ['/rheumatoid-arthritis-relief-kolkata', '/treatments'],
+        ['/rheumatoid-arthritis-relief-panchkula', '/treatments'],
+        ['/migraine-specialist-delhi', '/pain-management-delhi'],
+        ['/migraine-specialist-kolkata', '/pain-management-kolkata'],
+        ['/migraine-specialist-panchkula', '/pain-management-panchkula'],
+        ['/migraine-treatment-delhi', '/pain-management-delhi'],
+        ['/migraine-treatment-kolkata', '/pain-management-kolkata'],
+        ['/migraine-treatment-panchkula', '/pain-management-panchkula'],
+        ['/knee-pain-treatment-kolkata', '/knee-joint-degeneration-therapy-kolkata'],
+        ['/knee-pain-treatment-panchkula', '/knee-joint-degeneration-therapy-panchkula'],
+        ['/knee-joint-degeneration', '/knee-joint-degeneration-therapy-delhi'],
+        ['/dr-apurba-ganguly', '/about-us'],
+        ['/Dr-Apurba-Ganguly', '/about-us'],
+      ].map(([from, to]) => (
+        <Route key={from} path={from} element={<Navigate to={to} replace />} />
+      ))}
       <Route path="*" element={<PageNotFound />} />
     </Routes>
   );

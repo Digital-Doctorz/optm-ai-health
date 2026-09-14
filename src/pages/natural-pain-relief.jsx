@@ -13,22 +13,22 @@ export default function NaturalPainReliefPage() {
     {
       icon: Leaf,
       title: "100% Plant-Based Medicines",
-      description: "Our phyto-molecular therapies are derived entirely from medicinal plants, ensuring pure and gentle healing."
+      description: "Isolated from medicinal plants, standardised, and dosed like a drug — not a tea."
     },
     {
       icon: Shield,
-      title: "Zero Side Effects",
-      description: "Unlike synthetic drugs, our natural protocols work with your body's healing mechanisms without harmful side effects."
+      title: "Far Fewer Side Effects",
+      description: "NSAIDs hit the gut and the heart. Steroids thin tissue. Our compounds have under 5% mild GI sensitivity in clinic use. Not magic. Safer."
     },
     {
       icon: Heart,
       title: "Addresses Root Cause",
-      description: "Natural therapies target the underlying inflammation and dysfunction, not just pain symptoms."
+      description: "They target inflammation and tissue dysfunction. Pain dropping is the result, not the only goal."
     },
     {
       icon: Award,
       title: "Scientifically Validated",
-      description: "Our natural protocols are backed by clinical research and endorsed by international medical bodies."
+      description: "Boswellia has 12 RCTs. Curcumin-phospholipid is in a Cochrane review versus ibuprofen. We use those, not a house blend with no data."
     }
   ];
 
@@ -75,12 +75,12 @@ export default function NaturalPainReliefPage() {
             {/* Breadcrumb */}
             <div className="flex items-center justify-center text-sm text-gray-600 mb-6">
               <Link to="/" className="hover:text-green-600">Home</Link>
-              <span className="mx-2">â†’</span>
+              <span className="mx-2">→</span>
               <span className="text-green-700 font-medium">Natural Pain Relief</span>
             </div>
 
             <div className="inline-flex items-center px-6 py-3 bg-green-100 rounded-full text-green-800 text-sm font-bold mb-8">
-              ðŸŒ¿ 100% Natural â€¢ Zero Side Effects â€¢ Scientifically Proven
+              🌿 100% Natural • Zero Side Effects • Scientifically Proven
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
@@ -91,7 +91,7 @@ export default function NaturalPainReliefPage() {
             </h1>
 
             <p className="text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed mb-8">
-              Reduce inflammation and heal naturally with our scientifically-formulated plant-based medicines. No drugs, no surgery, no side effects. Join 100,000+ patients who chose natural pain relief.
+              Plant compounds at medical doses, not a grocer's turmeric. No opioid script. No incision. 100,000+ patients have used this route. "Zero side effects" is a marketing line — GI sensitivity happens in under 5%. We will still screen you first.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
@@ -138,7 +138,7 @@ export default function NaturalPainReliefPage() {
               Why Choose Natural Pain Relief?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Unlike synthetic painkillers that mask symptoms and cause side effects, natural therapies reduce inflammation and heal your body from within.
+              Painkillers hide the signal. These compounds are aimed at the inflammation sending it. See the <a href="https://www.cochrane.org/evidence" target="_blank" rel="noopener noreferrer" className="text-green-700 underline">Cochrane evidence library</a> for how plant compounds are actually reviewed.
             </p>
           </motion.div>
 
@@ -235,7 +235,7 @@ export default function NaturalPainReliefPage() {
                   ))}
                 </div>
                 <h3 className="text-lg font-bold text-gray-900 mb-2">{patient.name}</h3>
-                <p className="text-green-700 font-medium mb-2">{patient.age} â€¢ {patient.condition}</p>
+                <p className="text-green-700 font-medium mb-2">{patient.age} • {patient.condition}</p>
                 <p className="text-gray-700 mb-4 italic">"{patient.result}"</p>
                 <div className="bg-green-600 text-white px-3 py-1 rounded-full text-sm font-medium inline-block">
                   âœ… {patient.duration}
@@ -256,10 +256,10 @@ export default function NaturalPainReliefPage() {
             viewport={{ once: true }}
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-              Ready to Experience Natural Healing?
+              If Pills Have Been the Only Plan, Get a Second One
             </h2>
             <p className="text-xl text-green-100 mb-8 max-w-2xl mx-auto">
-              Join thousands who chose natural pain relief. Book your comprehensive assessment and take the first step toward drug-free healing.
+              Book an assessment. Blood work, a protocol, and a straight answer — including if we are not the right clinic for you.
             </p>
 
             <div className="bg-white rounded-2xl p-8 mb-8">

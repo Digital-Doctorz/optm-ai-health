@@ -29,21 +29,21 @@ export default function PCOSNaturalTreatmentDelhi() {
   ];
 
   const optmApproach = [
-    "Comprehensive hormonal biomarker assessment",
-    "Natural phytotherapy to balance reproductive hormones",
-    "Insulin sensitivity improvement through targeted nutrition",
-    "Stress management and cortisol regulation protocols",
-    "Customized lifestyle modification programs",
-    "Anti-inflammatory natural treatments"
+    "Hormonal biomarker panel — not only an ultrasound of the ovaries",
+    "Phytotherapy aimed at reproductive hormone balance",
+    "Nutrition that improves insulin sensitivity",
+    "Stress and cortisol work — Delhi workdays are part of this picture",
+    "Lifestyle changes you can keep, not a two-week crash diet",
+    "Anti-inflammatory plant compounds, not another OC pill as the whole plan"
   ];
 
   const whyChooseUs = [
     "89% success rate in restoring regular cycles",
-    "Drug-free approach without side effects",
-    "Holistic treatment addressing root causes",
-    "Personalized protocols based on individual biomarkers",
-    "Over 3,000 women successfully treated",
-    "Long-term hormonal balance maintenance"
+    "No birth-control pill as the only answer",
+    "We treat insulin and inflammation, not only the missing period",
+    "Protocols built from your biomarkers",
+    "Over 3,000 women treated",
+    "A way to keep hormones steadier after cycles return"
   ];
 
   const preventionTips = [
@@ -67,10 +67,10 @@ export default function PCOSNaturalTreatmentDelhi() {
               transition={{ duration: 0.6 }}
             >
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-                PCOS Natural Treatment in Delhi
+                PCOS Natural Treatment in South Extension, Delhi
               </h1>
               <p className="text-xl text-pink-200 mb-6">
-                Hormonal Balance & Symptom Relief Naturally
+                Irregular cycles, acne, weight that will not shift — treated without masking it with a pill
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
@@ -109,9 +109,9 @@ export default function PCOSNaturalTreatmentDelhi() {
               transition={{ duration: 0.6 }}
               className="bg-white rounded-xl p-8 shadow-lg"
             >
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding PCOS</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">PCOS is not “just irregular periods”</h2>
               <p className="text-gray-700 leading-relaxed">
-                Polycystic Ovary Syndrome (PCOS) is a common hormonal disorder among women of reproductive age. It can cause irregular periods, excess hair growth, acne, and weight gain, and is a leading cause of infertility. At OPTM Healthcare Delhi, we offer a natural, holistic treatment for PCOS that focuses on addressing the root hormonal and metabolic imbalances, helping you manage symptoms and improve your overall health without harsh medications.
+                Polycystic ovary syndrome is a hormonal and metabolic condition. Cycles skip. Hair grows where you do not want it. Acne stays. Weight sticks. For many women it is also why conceiving is hard. The usual Delhi gynaecology visit ends with an oral contraceptive to force a bleed. That hides the cycle. It does not fix insulin resistance. At OPTM, F-38, Block-F, South Extension-1, we treat the metabolic problem underneath. Call +91-11-4059-5555.
               </p>
             </motion.section>
 
@@ -125,10 +125,10 @@ export default function PCOSNaturalTreatmentDelhi() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What is Polycystic Ovary Syndrome (PCOS)?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  PCOS is a complex condition characterized by an imbalance of reproductive hormones. This hormonal imbalance creates problems in the ovaries, which can fail to release eggs regularly or develop numerous small collections of fluid (follicles). The exact cause is unknown, but it often involves a combination of genetic and environmental factors.
+                  Hormones that should run the ovary are off. Eggs may not release on time. Small follicles collect. Genes play a part. So do food, sleep, and stress — and a South Delhi workday does not help insulin.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  Our treatment approach recognizes that PCOS is primarily a metabolic condition. We use advanced biomarker testing to understand your specific hormonal profile and insulin resistance levels. This allows us to create a personalized plan with natural therapies and lifestyle changes to restore balance from within.
+                  We treat PCOS as a metabolic condition first. Biomarker tests map your hormones and insulin resistance. Phytotherapy, food, and daily habits are matched to that map. The aim is a cycle your body runs, not one a pill imposes.
                 </p>
                 
                 <div className="bg-gray-100 border-l-4 border-gray-500 p-4 rounded-r-lg">
@@ -166,7 +166,7 @@ export default function PCOSNaturalTreatmentDelhi() {
               </div>
               <div className="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
                 <p className="text-red-800 font-semibold">
-                  Early Treatment Benefits: Early diagnosis and management of PCOS can help reduce the risk of long-term complications such as type 2 diabetes and heart disease. Our natural approach empowers you to take control of your health.
+                  Treat PCOS while you still have time on the metabolic clock. Left alone, insulin resistance drifts toward type 2 diabetes and heart risk. Early is easier.
                 </p>
               </div>
             </motion.section>
@@ -180,11 +180,11 @@ export default function PCOSNaturalTreatmentDelhi() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Holistic Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">What we do for PCOS in Delhi</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  Conventional PCOS treatment often relies on birth control pills to regulate periods, which only masks the underlying problem. Our Delhi clinic focuses on restoring your body's natural hormonal rhythm.
+                  The pill can give you a bleed. It does not restore the rhythm. We work on insulin, inflammation, and the hormone pattern so the cycle can run on its own.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -228,7 +228,7 @@ export default function PCOSNaturalTreatmentDelhi() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                Lifestyle plays a crucial role in managing PCOS. We guide our patients toward sustainable habits for long-term health.
+                Food, sleep, and walking matter as much as the clinic visit. We pick habits you can keep in this city, not a list you abandon in a fortnight.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (
@@ -252,9 +252,9 @@ export default function PCOSNaturalTreatmentDelhi() {
                 transition={{ duration: 0.6, delay: 1 }}
                 className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-pink-600"
               >
-                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Regain Your Hormonal Health</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Get the hormones assessed properly</h3>
                 <div className="text-center mb-6">
-                  <div className="text-gray-600">Complete Hormonal Assessment</div>
+                  <div className="text-gray-600">Hormonal assessment at F-38, South Extension-1</div>
                 </div>
                 
                 <button

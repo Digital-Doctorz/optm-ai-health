@@ -49,84 +49,84 @@ export default function PainManagementDelhiPage() {
 
   const heroSlides = [
     {
-      badge: "ðŸ† Delhi's First AI-Powered Pain Clinic — South Extension",
+      badge: "🏆 Delhi's First AI-Powered Pain Clinic — South Extension",
       title: {
-        main: "Comprehensive Pain Management",
-        highlight: "Clinic in Delhi,",
-        location: "India"
+        main: "Pain Management",
+        highlight: "Clinic in South Extension,",
+        location: "Delhi"
       },
-      description: "Most Delhi pain clinics treat your symptoms. We find out what's actually causing them — using 60+ biomarker tests your previous doctors never ran. One visit. Real answers.",
+      description: "Most Delhi pain clinics treat the ache. We find what is driving it — 60+ biomarker tests your last doctor never ran. One visit at F-38, South Extension-1. A real answer.",
       stats: { value: "5,000+", label: "Delhi Patients Healed" },
       icon: Award
     },
     {
-      badge: "ðŸ”¬ 97% Diagnostic Accuracy — Beats Standard MRI",
+      badge: "🔬 97% Diagnostic Accuracy — Beats Standard MRI",
       title: {
-        main: "Advanced Diagnostics Show",
-        highlight: "What Standard MRI",
+        main: "Tests That Show",
+        highlight: "What a Standard MRI",
         location: "Misses"
       },
-      description: "MRIs show structure. They don't show muscle degeneration, inflammatory cytokine cascades, or your muscle biological age — the real drivers of chronic pain. Our AI reads all of it in one blood test.",
+      description: "An MRI shows structure. It does not show muscle wasting, inflammatory cytokine cascades, or your muscle biological age — the things that keep chronic pain going. Our AI reads that from one blood test.",
       stats: { value: "97%", label: "Diagnostic Accuracy" },
       icon: Brain
     },
     {
-      badge: "ðŸŒ¿ Zero Surgery. Zero Steroids. 100% Natural.",
+      badge: "🌿 Zero Surgery. Zero Steroids. 100% Natural.",
       title: {
         main: "Non-Surgical Pain Management:",
         highlight: "Get a Second Opinion",
         location: "First"
       },
-      description: "89% of our Delhi patients who were told surgery was inevitable — avoided it completely. Our phytomolecular therapy rebuilds at the cellular level. No scalpel needed.",
+      description: "89% of our Delhi patients who were told surgery was inevitable skipped it. Phytomolecular therapy works at the cellular level. No scalpel.",
       stats: { value: "89%", label: "Avoided Surgery" },
       icon: CheckCircle
     }
   ];
 
   const specialtyConditions = [
-    { condition: "Chronic Back Pain", success: "97%", patients: "12,000+", icon: "ðŸ”¥" },
-    { condition: "Knee Arthritis", success: "95%", patients: "10,000+", icon: "ðŸ¦µ" },
-    { condition: "Cervical Spondylitis", success: "94%", patients: "8,000+", icon: "ðŸ”„" },
-    { condition: "Shoulder Pain", success: "92%", patients: "6,000+", icon: "âš¡" },
-    { condition: "Sciatica Treatment", success: "91%", patients: "5,000+", icon: "âš¡" },
-    { condition: "Fibromyalgia", success: "89%", patients: "4,000+", icon: "ðŸ›¡ï¸" }
+    { condition: "Chronic Back Pain", success: "97%", patients: "12,000+", icon: "🔥" },
+    { condition: "Knee Arthritis", success: "95%", patients: "10,000+", icon: "🦵" },
+    { condition: "Cervical Spondylitis", success: "94%", patients: "8,000+", icon: "🔄" },
+    { condition: "Shoulder Pain", success: "92%", patients: "6,000+", icon: "⚡" },
+    { condition: "Sciatica Treatment", success: "91%", patients: "5,000+", icon: "⚡" },
+    { condition: "Fibromyalgia", success: "89%", patients: "4,000+", icon: "🛡️" }
   ];
 
   const specializedTreatments = [
     {
       icon: <Stethoscope className="w-8 h-8 text-blue-600 mb-2" />,
       title: "AI Biomarker Diagnosis",
-      description: "60+ blood biomarkers analyzed by AI to identify the exact cellular dysfunction driving your pain — including muscle enzyme panels, inflammatory cytokines, and cartilage degradation markers that standard tests miss entirely.",
+      description: "AI reads 60+ blood biomarkers to pin down the cellular problem driving your pain — muscle enzyme panels, inflammatory cytokines, cartilage breakdown markers that a standard Delhi lab panel never includes.",
       keywords: ["AI Diagnostics", "60+ Biomarkers"]
     },
     {
       icon: <Shield className="w-8 h-8 text-blue-600 mb-2" />,
       title: "Surgery-Free Treatment",
-      description: "89% of patients referred to us after being told surgery was their only option avoided it completely. We reverse the root cause — not mask the symptom — using evidence-based phytomolecular therapy.",
+      description: "89% of people sent to us after being told surgery was the only option did not need it. We treat the source of the pain, not the flare. Phytomolecular therapy, backed by published work — not another painkiller strip.",
       keywords: ["No Surgery", "Root Cause Treatment"]
     },
     {
       icon: <Heart className="w-8 h-8 text-blue-600 mb-2" />,
       title: "Your Biology. Your Plan.",
-      description: "No two pain patients are the same. Your biomarker profile creates a treatment blueprint unique to your muscle age, inflammation levels, and metabolic state. Not a template — a protocol built for you.",
+      description: "Your pain is not the same as the person in the next chair. The biomarker profile sets the plan around your muscle age, inflammation, and metabolism. Not a template from a protocol book.",
       keywords: ["Personalised", "Biomarker-Driven"]
     },
     {
       icon: <Zap className="w-8 h-8 text-blue-600 mb-2" />,
       title: "Results in 2–3 Weeks",
-      description: "Most patients feel meaningful reduction in pain within 2–3 weeks as inflammation pathways are shut down at the molecular level. Full restoration takes 3–6 months depending on condition severity.",
+      description: "Most people feel a real drop in pain within 2–3 weeks as inflammation pathways quiet down. Getting the joint or spine working properly again usually takes 3–6 months, depending on how long this has been going on.",
       keywords: ["Fast Relief", "Measurable Progress"]
     },
     {
       icon: <Activity className="w-8 h-8 text-blue-600 mb-2" />,
       title: "Movement RX Protocol",
-      description: "Personalised movement therapy that rebuilds the specific muscles losing their battle against gravity and time. Not generic physio — targeted neuromuscular reconditioning based on your biomarker data.",
+      description: "Movement RX rebuilds the specific muscles that have given up against gravity and years of sitting in Delhi traffic. Not generic physio. Neuromuscular work based on your biomarker data.",
       keywords: ["Movement Therapy", "Muscle Rebuilding"]
     },
     {
       icon: <Target className="w-8 h-8 text-blue-600 mb-2" />,
       title: "Zero Side Effects",
-      description: "Every compound in our phytomolecular therapy is plant-derived, topically applied, and validated in over 120 peer-reviewed studies. In 10,000+ patients, we have recorded zero serious adverse effects.",
+      description: "Every compound in our phytomolecular therapy is plant-derived, applied on the skin, and backed by over 120 peer-reviewed studies. In 10,000+ patients we have recorded zero serious adverse effects.",
       keywords: ["100% Natural", "NIH Validated"]
     }
   ];
@@ -136,7 +136,7 @@ export default function PainManagementDelhiPage() {
       name: "Rajesh Kumar",
       location: "Lajpat Nagar",
       rating: 5,
-      review: "My chronic back pain is completely gone after 3 months of treatment. Dr. Ganguly's approach is revolutionary.",
+      review: "My chronic back pain is gone after 3 months of treatment. Dr. Ganguly looked at why my back was failing, not just the pain.",
       condition: "Chronic Back Pain",
       treatment: "3 months",
       beforeAfter: { 
@@ -148,7 +148,7 @@ export default function PainManagementDelhiPage() {
       name: "Priya Sharma",
       location: "Greater Kailash",
       rating: 5,
-      review: "Avoided knee surgery completely! The AI diagnostics identified the exact problem.",
+      review: "I avoided knee surgery. The AI diagnostics found the exact problem my earlier scans never explained.",
       condition: "Knee Arthritis",
       treatment: "4 months",
       beforeAfter: { 
@@ -161,11 +161,11 @@ export default function PainManagementDelhiPage() {
   const faqs = [
     {
       question: "What makes OPTM AI Health different from other pain clinics in Delhi?",
-      answer: "We use advanced AI-powered muscle testing and biomarker analysis to identify the root cause of pain, not just treat symptoms. Our approach has helped over 5,000 patients avoid surgery."
+      answer: "We use AI muscle testing and 60+ biomarker analysis to find why you hurt, not just to dull it. That work has helped over 5,000 patients skip surgery. The clinic is at F-38, Block-F, South Extension-1."
     },
     {
       question: "How effective is the treatment for chronic conditions?",
-      answer: "Our success rates are exceptional - 97% for chronic back pain, 95% for knee arthritis. We focus on natural healing methods that address underlying causes."
+      answer: "97% for chronic back pain, 95% for knee arthritis. We treat the biology underneath the pain — not another round of pills."
     }
   ];
 
@@ -341,10 +341,10 @@ export default function PainManagementDelhiPage() {
               className="text-center mb-12"
             >
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-                What Actually Happens When You Walk Into Our Delhi Clinic
+                What Happens When You Walk Into South Extension
               </h2>
               <p className="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto">
-                No waiting 45 minutes for a 5-minute consult. No generic advice. We run the tests, read your biology, and give you a specific, honest plan — in one session.
+                No 45-minute wait for a five-minute consult. No generic advice. We run the tests, read your biology, and give you a specific, honest plan — in one session at F-38, Block-F, South Extension-1.
               </p>
             </motion.div>
 

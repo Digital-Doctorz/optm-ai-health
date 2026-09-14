@@ -343,6 +343,7 @@ export const STATIC_TITLES = {
   '/qi-spine-vs-optm': 'QI Spine vs OPTM | Pain Treatment Comparison',
   '/dpmc-vs-optm': 'DPMC vs OPTM | Pain Clinic Comparison',
   '/jiva-ayurveda-vs-optm': 'Jiva Ayurveda vs OPTM | Two Pain Approaches',
+  '/muscle-joint-connection-osteoarthritis': 'Muscle-Joint Connection in OA | Why Joint-Only Care Fails',
 };
 
 export const STATIC_DESCRIPTIONS = {
@@ -462,6 +463,7 @@ export const STATIC_DESCRIPTIONS = {
   '/qi-spine-vs-optm': "Compare QI Spine vs OPTM Healthcare. QI Spine focuses on spine rehab; OPTM adds AI biomarker diagnostics & phytotherapy for full-body pain relief.",
   '/dpmc-vs-optm': "Compare DPMC vs OPTM Healthcare. DPMC uses interventional procedures; OPTM uses AI biomarker diagnostics & phytotherapy for non-surgical pain relief.",
   '/jiva-ayurveda-vs-optm': "Compare Jiva Ayurveda vs OPTM Healthcare. Jiva offers traditional Ayurveda; OPTM uses AI biomarker diagnostics & standardised phytotherapy for pain relief.",
+  '/muscle-joint-connection-osteoarthritis': "Muscle degeneration precedes joint damage in osteoarthritis. OPTM treats the muscle-joint connection so cartilage repair lasts. Evidence-based, non-surgical.",
 };
 
 export const INTERNAL_PATHS = new Set([
@@ -482,7 +484,6 @@ export const INTERNAL_PATHS = new Set([
   '/Settings',
   '/ContactUs',
   '/contactus',
-  '/ai-pain-diagnosis-test',
 ]);
 
 /**
@@ -497,13 +498,9 @@ export const CANONICAL_PATHS = {
   '/aboutus': '/about-us',
   '/ourprocess': '/our-process',
   '/patientstories': '/patient-stories',
-  '/research': '/research',
-  '/services': '/services',
-  '/expertise': '/expertise',
   '/kneeosteoarthritis': '/knee-osteoarthritis',
   '/degenerativediscdisease': '/degenerative-disc-disease',
   '/cervicalspondylosis': '/cervical-spondylosis',
-  '/sciatica': '/sciatica',
   '/spinepaintreatment': '/spine-pain-treatment',
   '/fibrosistherapy': '/fibrosis-therapy',
   '/aipowereddiagnosis': '/ai-powered-diagnosis',
@@ -511,17 +508,38 @@ export const CANONICAL_PATHS = {
   '/biomusculoindex': '/bio-musculo-index',
   '/appointmentdashboard': '/appointment-dashboard',
   '/languagetest': '/language-test',
-  '/language-test': '/language-test',
   '/llmstxt': '/llms-txt',
-  '/llms-txt': '/llms-txt',
-  '/dr-apurba-ganguly': '/dr-apurba-ganguly',
-  '/Dr-Apurba-Ganguly': '/dr-apurba-ganguly',
   '/contactus': '/contact-us',
-  '/contact-us': '/contact-us',
+  '/kneebursitis': '/knee-bursitis',
+  '/kneetendonitis': '/knee-tendonitis',
+  '/kneecartilagedamage': '/knee-cartilage-damage',
+  '/kneecartilagerepair': '/knee-cartilage-repair',
+  '/kneeoa-natural-treatment': '/knee-oa-natural-treatment',
+  '/kneeoa-reversal': '/knee-oa-reversal',
+  '/cartilageregenerationknee': '/cartilage-regeneration-knee',
+  '/kneejoint-degeneration': '/knee-joint-degeneration-therapy-delhi',
+  '/kneejoint-degeneration-therapy-delhi': '/knee-joint-degeneration-therapy-delhi',
+  '/kneejoint-degeneration-therapy-kolkata': '/knee-joint-degeneration-therapy-kolkata',
+  '/kneejoint-degeneration-therapy-panchkula': '/knee-joint-degeneration-therapy-panchkula',
+  '/kneepain': '/knee-pain',
+  '/kneepain-treatment-delhi': '/knee-pain-treatment-delhi',
+  '/kneepain-treatment-kolkata': '/knee-joint-degeneration-therapy-kolkata',
+  '/kneepain-treatment-panchkula': '/knee-joint-degeneration-therapy-panchkula',
 };
 
 export function shouldIndexPage(pathname) {
   return !INTERNAL_PATHS.has(pathname);
+}
+
+/**
+ * Normalize a PAGES config key (e.g. "AIPoweredDiagnosis", "about-us")
+ * to its canonical kebab-case URL path (e.g. "/ai-powered-diagnosis").
+ * Accepts keys with or without a leading slash.
+ */
+export function keyToPath(key) {
+  if (key === 'Home') return '/';
+  const withSlash = key.startsWith('/') ? key : `/${key}`;
+  return toCanonicalPath(withSlash);
 }
 
 export function normalizePath(pathname) {

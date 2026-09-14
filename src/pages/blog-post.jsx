@@ -66,7 +66,7 @@ export default function BlogPostPage() {
       <div className="min-h-screen flex items-center justify-center bg-white">
         <div className="flex flex-col items-center gap-6">
           <div className="w-14 h-14 border-4 border-[#00C853] border-t-transparent rounded-full animate-spin" />
-          <p className="text-slate-400 font-black uppercase tracking-[0.3em] text-xs animate-pulse">Consulting Medical Databaseâ€¦</p>
+          <p className="text-slate-400 font-black uppercase tracking-[0.3em] text-xs animate-pulse">Consulting Medical Database…</p>
         </div>
       </div>
     );

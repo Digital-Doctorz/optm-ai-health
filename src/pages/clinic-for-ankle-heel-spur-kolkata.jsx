@@ -39,11 +39,11 @@ export default function ClinicForAnkleHeelSpurKolkata() {
 
   const whyChooseUs = [
     "92% success rate in heel spur pain relief",
-    "Non-surgical approach avoiding procedure risks",
-    "Comprehensive foot biomechanics assessment",
-    "Personalized treatment addressing root causes",
+    "Non-surgical care — no heel operation as the first plan",
+    "Foot biomechanics assessment that looks at gait, not only the X-ray",
+    "Treatment aimed at the gait and inflammation, not only the bone spur",
     "Over 1,200 patients walking pain-free",
-    "Long-term foot health maintenance protocols"
+    "Habits that keep morning heel pain from returning"
   ];
 
   const preventionTips = [
@@ -70,7 +70,7 @@ export default function ClinicForAnkleHeelSpurKolkata() {
                 Ankle Heel Spur Clinic Kolkata
               </h1>
               <p className="text-xl text-green-200 mb-6">
-                Step Without Pain Through Natural Care
+                First-step morning pain, treated in Gariahat — without heel surgery
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
@@ -111,11 +111,7 @@ export default function ClinicForAnkleHeelSpurKolkata() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Heel Spurs</h2>
               <p className="text-gray-700 leading-relaxed">
-                Heel spurs are bony outgrowths that develop on the heel bone (calcaneus) or around the ankle joint, 
-                often causing significant pain and mobility limitations. While the spur itself may not always cause pain, 
-                the associated inflammation and tissue damage can make walking and standing extremely uncomfortable. 
-                At OPTM Healthcare Kolkata, we understand that heel spurs are often a symptom of underlying biomechanical 
-                issues and chronic inflammation that require comprehensive, natural treatment approaches.
+                A heel spur is a bony hook on the calcaneus, or around the ankle. The bone itself is not always the pain. The inflamed plantar fascia around it is. First steps out of bed hurt. A walk through Gariahat market becomes a limp. At OPTM Healthcare, 145 Rash Behari Avenue, we treat the inflammation and the way you load the foot — not only the X-ray spur. Morning pain often eases in weeks 2–4. Walking tolerance is months 1–2. Normal activity is around 4 months. Call +91-33-4008-5555.
               </p>
             </motion.section>
 
@@ -129,16 +125,12 @@ export default function ClinicForAnkleHeelSpurKolkata() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What are Heel Spurs?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  Heel spurs are calcium deposits that form pointed, hook-like projections on the bottom of the heel bone 
-                  or around the ankle joint. They develop when the plantar fascia (the ligament connecting heel to toes) 
-                  or other soft tissues are repeatedly strained, causing the body to deposit calcium in an attempt to 
-                  provide extra support to the stressed area.
+                  Heel spurs are calcium deposits that form a pointed hook on the bottom of the heel, or around the ankle. 
+                  They grow when the plantar fascia — the band from heel to toes — is strained again and again. The body 
+                  lays down extra calcium as if that would brace the tissue. It does not. It irritates it.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  The condition often develops gradually over months or years and is closely associated with plantar fasciitis. 
-                  While heel spurs can occur in anyone, they're more common in people over 40, athletes, and those who spend 
-                  long hours on their feet. The pain typically occurs when the spur irritates surrounding soft tissues during 
-                  weight-bearing activities.
+                  This builds over months, often with plantar fasciitis. It is more common after 40, in people who walk a lot on hard Kolkata pavements, and in anyone on their feet all day. Pain hits when the spur and the fascia load together — first steps in the morning, standing in a queue, getting off a bus.
                 </p>
                 
                 <div className="bg-green-50 border-l-4 border-green-500 p-4 rounded-r-lg">
@@ -192,13 +184,12 @@ export default function ClinicForAnkleHeelSpurKolkata() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Specialized Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How We Treat Heel Spurs in Gariahat</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  At OPTM Healthcare Kolkata, we treat heel spurs by addressing both the symptoms and underlying causes. 
-                  Our comprehensive approach focuses on reducing inflammation, correcting biomechanical imbalances, and 
-                  promoting natural healing without the need for surgery or steroid injections that can weaken tissues.
+                  At Gariahat we treat the inflamed fascia and the way the foot loads, not only the bone on the X-ray. 
+                  Manual therapy, phytotherapy, gait correction. No surgery. No steroid shot that thins the tissue further.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -246,9 +237,8 @@ export default function ClinicForAnkleHeelSpurKolkata() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                Preventing heel spurs involves maintaining proper foot mechanics, supporting the plantar fascia, and 
-                avoiding activities that place excessive stress on the heel. Our comprehensive approach emphasizes 
-                sustainable foot health practices that prevent recurrence.
+                Supportive shoes, calf stretches, and not standing still on hard floors for hours keep the spur from 
+                lighting up again. These are the habits we ask South Kolkata patients to keep:
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (

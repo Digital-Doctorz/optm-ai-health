@@ -16,7 +16,7 @@ export default function SciaticaPage() {
   const faqData = [
     {
       question: "What is the success rate of non-surgical sciatica treatment at OPTM?",
-      answer: "We achieve a 95% success rate in helping patients avoid surgery. Our AI biomarker diagnostics identify the exact cause of sciatic nerve compression, and our natural phytotherapy reduces nerve inflammation while Movement RX corrects the underlying spinal mechanics causing the pain."
+      answer: "95% of our sciatica patients avoided surgery. We find what is compressing the nerve, calm the inflammation, then correct the mechanics. Cauda equina symptoms are not treated here — that is emergency care."
     },
     {
       question: "How long does it take to recover from sciatica without surgery?",
@@ -136,7 +136,7 @@ export default function SciaticaPage() {
 
             <div className="bg-orange-50 border-2 border-orange-200 rounded-xl p-6 max-w-4xl mx-auto mb-8">
               <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
-                <strong className="text-orange-700">95% of sciatica patients avoid surgery with OPTM's non-surgical protocol.</strong> Sciatica — radiating nerve pain from lower back through hip and leg — is caused by herniated discs, spinal stenosis, or muscle degeneration compressing the sciatic nerve. OPTM's AI biomarker diagnostics pinpoint the exact compression source, then phyto-molecular therapy reduces nerve inflammation while Movement RX corrects spinal mechanics. Most patients see significant relief within 2–3 weeks.
+                <strong className="text-orange-700">95% of our sciatica patients skip surgery.</strong> That lightning bolt from lower back through hip and down the leg is the sciatic nerve being compressed — disc, stenosis, or muscle. We find which, calm the nerve inflammation, then fix the mechanics that were pinching it. Most people feel a real drop in 2–3 weeks.
               </p>
             </div>
 
@@ -190,13 +190,13 @@ export default function SciaticaPage() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">What Is Sciatica?</h2>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              Sciatica is not a condition itself but a symptom of an underlying problem — typically compression or irritation of the sciatic nerve, the largest nerve in the human body. This nerve runs from your lower back through your hips and buttocks and down each leg. When something presses on or irritates this nerve, the result is pain, tingling, numbness, or weakness that can radiate from your lower back all the way to your foot.
+              Sciatica is not a disease. It is a nerve being squeezed. The sciatic nerve is the largest in the body — lower back, through the buttock, down the leg. Press it, and you get pain, tingling, numbness, or a leg that will not hold you. Sometimes as far as the foot. NINDS has a clear clinical overview: <a href="https://www.ninds.nih.gov/health-information/disorders/sciatica" target="_blank" rel="noopener noreferrer" className="text-orange-700 underline">sciatica</a>.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              At OPTM Healthcare, we've treated over 12,000 sciatica patients with a 95% success rate in avoiding surgery. Our approach is fundamentally different: we don't just mask the pain with medications or recommend invasive procedures. Instead, we use advanced AI biomarker diagnostics to identify exactly why your sciatic nerve is being compressed — whether from muscle imbalances, disc degeneration, or postural dysfunction — and then target the root cause with natural, non-invasive therapies.
+              We have treated over 12,000 sciatica patients. 95% avoided surgery. Painkillers and epidurals quiet the nerve. They do not move whatever is sitting on it.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed">
-              The conventional medical approach often recommends painkillers, muscle relaxants, physical therapy, and eventually epidural steroid injections or surgery. While these may provide temporary relief, they fail to address the underlying muscular and biomechanical issues that caused the nerve compression in the first place. This is why symptoms so often return. Our protocol is designed to correct these root causes permanently.
+              The usual path is pills, relaxants, physio, then an epidural, then a surgeon. Symptoms return because the muscle and mechanics that pinched the nerve were never fixed. That is the part we treat. Cauda equina — bowel or bladder loss, saddle numbness — is an emergency, not this clinic.
             </p>
           </div>
         </div>
@@ -369,20 +369,20 @@ export default function SciaticaPage() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6 text-center">How Non-Surgical Sciatica Treatment Works</h2>
             <p className="text-lg text-gray-700 leading-relaxed mb-8 text-center max-w-3xl mx-auto">
-              OPTM's non-surgical sciatica protocol operates on three interconnected principles: precise diagnosis, targeted natural therapy, and permanent biomechanical correction.
+              Find the pinch. Calm the nerve. Fix the mechanics so it does not pinch again.
             </p>
             <div className="space-y-8">
               <div className="bg-white rounded-xl p-6 shadow-md">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">1. AI-Powered Precision Diagnosis</h3>
-                <p className="text-gray-700 leading-relaxed">Unlike conventional diagnosis that relies primarily on MRI imaging, our approach begins with a comprehensive AI biomarker analysis. A simple blood test measures 60+ biomarkers including inflammatory markers (IL-6, TNF-Î±, CRP), muscle age index, metabolic health indicators, and nerve function markers. This gives us a complete picture of why your sciatic nerve is under pressure — not just where.</p>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">1. Why the Nerve Is Under Pressure</h3>
+                <p className="text-gray-700 leading-relaxed">MRI shows where. Blood work shows why. 60+ markers: IL-6, TNF-α, CRP, muscle age, metabolic health, nerve-function markers. A "mild disc bulge" on a scan does not explain why you cannot sit through dinner. The muscle and inflammation around that bulge often does.</p>
               </div>
               <div className="bg-white rounded-xl p-6 shadow-md">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">2. Natural Phytotherapy for Nerve Healing</h3>
-                <p className="text-gray-700 leading-relaxed">Once we identify the root cause, we deploy pharmaceutical-grade plant compounds precisely selected for your biomarker profile. These include AKBA boswellic acids for nerve inflammation, curcumin-phospholipid complexes for pain signaling, and targeted nutrients for nerve sheath repair. Unlike NSAIDs that mask pain while causing GI damage, these compounds actively support tissue healing with zero side effects.</p>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">2. Calm the Nerve Without an Epidural</h3>
+                <p className="text-gray-700 leading-relaxed">AKBA boswellic acids for nerve inflammation, curcumin-phospholipid for pain signalling, nutrients for the nerve sheath. Matched to your markers. NSAIDs mask pain and hit the gut. These compounds are there to let the tissue settle, not to hide it.</p>
               </div>
               <div className="bg-white rounded-xl p-6 shadow-md">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">3. Movement RX — Permanent Correction</h3>
-                <p className="text-gray-700 leading-relaxed">The final and most crucial step is correcting the biomechanical dysfunction that caused nerve compression in the first place. Our personalized Movement RX protocol identifies specific muscle weaknesses and imbalances — often in the glutes, core, and lower back — and prescribes targeted exercises to restore proper spinal alignment and nerve function.</p>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">3. Movement RX — So It Does Not Come Back</h3>
+                <p className="text-gray-700 leading-relaxed">Glutes, core, lower back. Those are the usual culprits. Weak ones let the disc or piriformis sit on the nerve. The exercises are specific to the imbalance we measured, not a generic "core workout" printout.</p>
               </div>
             </div>
           </div>
@@ -397,7 +397,7 @@ export default function SciaticaPage() {
             <p className="text-lg text-gray-600 mb-8 text-center">Your personalised recovery journey, broken down week by week</p>
             <div className="space-y-4">
               {[
-                { phase: "Week 1–2", title: "Initial Assessment & Diagnosis", detail: "Comprehensive AI biomarker blood panel, physical examination, gait analysis, and nerve function assessment. Your personalised treatment protocol is generated. 60+ biomarkers measured including IL-6, TNF-Î±, CRP, muscle age index." },
+                { phase: "Week 1–2", title: "Initial Assessment & Diagnosis", detail: "Blood panel of 60+ markers (IL-6, TNF-α, CRP, muscle age), exam, gait, nerve function. Then the protocol is written." },
                 { phase: "Week 2–4", title: "Active Inflammation Reduction", detail: "Pharmaceutical-grade phyto-molecular therapy begins. Most patients report 40–60% reduction in radiating leg pain. Sleep quality improves significantly. Night pain and morning stiffness decrease." },
                 { phase: "Week 4–8", title: "Nerve Healing & Muscle Rehabilitation", detail: "Movement RX protocol begins with gentle nerve-flossing exercises. Core strengthening and postural correction work starts. Pain-free walking distance increases. Sitting tolerance improves from minutes to hours." },
                 { phase: "Week 8–12", title: "Functional Restoration", detail: "Advanced strengthening and proprioceptive training. Return to normal activities including work, driving, and light exercise. Follow-up biomarker panel confirms reduced inflammation markers." },
@@ -423,25 +423,25 @@ export default function SciaticaPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6 text-center">Cost of Sciatica Treatment at OPTM</h2>
-            <p className="text-lg text-gray-700 leading-relaxed mb-6 text-center">Transparent pricing with no hidden costs. Start with a comprehensive assessment.</p>
+            <p className="text-lg text-gray-700 leading-relaxed mb-6 text-center">You will know the fee before you start. First visit is exam plus blood work.</p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 shadow-md border border-gray-100">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Checkup</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Consultation</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Registration Fees</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-white rounded-xl p-6 shadow-md border border-gray-100">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Treatment Packages</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Custom-priced based on condition severity</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Includes all phyto-molecular compounds</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> All Movement RX sessions included</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Follow-up biomarker monitoring</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> EMI options available</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Custom-priced based on condition severity</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Includes all phyto-molecular compounds</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> All Movement RX sessions included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Follow-up biomarker monitoring</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> EMI options available</li>
                 </ul>
               </div>
             </div>

@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useMemo } from "react";
 import { Phone, Menu, ChevronDown, X } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
+import { toCanonicalPath } from './seo/constants';
 import { LanguageProvider, useLanguage } from './components/hooks/useLanguage';
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -87,10 +88,15 @@ const LayoutContent = ({ children, currentPageName }) => {
     } else if (activeCity === "panchkula") {
       if (basePath === "slipped-disc") return "/best-slipped-disc-treatment-panchkula";
       if (basePath === "back-pain") return "/chronic-back-pain-treatment-panchkula";
+      if (basePath === "osteoarthritis") return "/knee-joint-degeneration-therapy-panchkula";
       if (basePath === "knee-joint") return "/knee-joint-degeneration-therapy-panchkula";
       if (basePath === "frozen-shoulder") return "/frozen-shoulder-therapy-panchkula";
       if (basePath === "sciatica") return "/sciatica-treatment-panchkula";
       if (basePath === "ankle-heel-spur") return "/clinic-for-ankle-heel-spur-panchkula";
+      if (basePath === "fibrosis") return "/fibrosis-massage-panchkula";
+      if (basePath === "pcos") return "/pcos-natural-treatment-panchkula";
+      if (basePath === "incontinence") return "/urinary-incontinence-clinic-panchkula";
+      if (basePath === "varicose") return "/varicose-vein-relief-panchkula";
     }
     
     // Default to Delhi
@@ -301,7 +307,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                           <ul className="space-y-1">
                             {category.items.map((c) => (
                               <li key={c.href}>
-                                <Link to={c.href} onClick={() => setActiveMenu(null)}
+                                <Link to={toCanonicalPath(c.href)} onClick={() => setActiveMenu(null)}
                                   className="block px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-700 rounded-lg transition-colors font-medium">
                                   {c.name}
                                 </Link>
@@ -332,7 +338,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                     <ul className="space-y-1">
                       {sciencePages.map((p) => (
                         <li key={p.href}>
-                          <Link to={p.href} onClick={() => setActiveMenu(null)}
+                          <Link to={toCanonicalPath(p.href)} onClick={() => setActiveMenu(null)}
                             className="block px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-700 rounded-lg transition-colors font-medium">
                             {p.name}
                           </Link>
@@ -343,11 +349,11 @@ const LayoutContent = ({ children, currentPageName }) => {
                 )}
               </div>
 
-              <Link to="/treatments" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.allTreatments')}</Link>
-              <Link to="/our-process" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.process')}</Link>
-              <Link to="/patient-stories" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.successStories')}</Link>
-              <Link to="/about-us" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.aboutUs')}</Link>
-              <Link to="/blog" onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.blog')}</Link>
+              <Link to={toCanonicalPath("/treatments")} onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.allTreatments')}</Link>
+              <Link to={toCanonicalPath("/our-process")} onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.process')}</Link>
+              <Link to={toCanonicalPath("/patient-stories")} onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.successStories')}</Link>
+              <Link to={toCanonicalPath("/about-us")} onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.aboutUs')}</Link>
+              <Link to={toCanonicalPath("/blog")} onClick={() => setActiveMenu(null)} className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-white rounded-md transition-colors whitespace-nowrap">{t('nav.blog')}</Link>
 
               {/* Spacer */}
               <div className="flex-1" />
@@ -369,7 +375,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                     <ul className="space-y-1">
                       {locations.map((loc) => (
                         <li key={loc.href}>
-                          <Link to={loc.href} onClick={() => setActiveMenu(null)}
+                          <Link to={toCanonicalPath(loc.href)} onClick={() => setActiveMenu(null)}
                             className="block px-3 py-2 text-sm text-gray-700 hover:bg-green-50 hover:text-green-700 rounded-lg transition-colors font-medium">
                             {loc.name}
                           </Link>
@@ -383,7 +389,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                     <ul className="space-y-1">
                       {cityHubs.map((hub) => (
                         <li key={hub.href}>
-                          <Link to={hub.href} onClick={() => setActiveMenu(null)}
+                          <Link to={toCanonicalPath(hub.href)} onClick={() => setActiveMenu(null)}
                             className="block px-3 py-2 text-sm text-gray-500 hover:bg-gray-50 hover:text-gray-700 rounded-lg transition-colors">
                             {hub.name}
                           </Link>
@@ -435,7 +441,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <h3 className="px-1 pb-2 text-xs font-bold text-green-700 uppercase tracking-wider">{t('nav.ourClinics')}</h3>
                   <div className="grid grid-cols-2 gap-1">
                     {locations.map((loc) => (
-                      <Link key={loc.href} to={loc.href} onClick={() => setIsMenuOpen(false)}
+                      <Link key={loc.href} to={toCanonicalPath(loc.href)} onClick={() => setIsMenuOpen(false)}
                         className="flex items-center gap-2 px-3 py-2.5 text-sm font-semibold text-green-800 hover:bg-green-100 rounded-lg transition-colors">
                         <span className="w-2 h-2 rounded-full bg-green-500 flex-shrink-0" />
                         {loc.name}
@@ -445,7 +451,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <h4 className="text-xs font-bold uppercase tracking-widest text-gray-400 mt-3 mb-1">City Hubs</h4>
                   <div className="grid grid-cols-2 gap-1">
                     {cityHubs.map((hub) => (
-                      <Link key={hub.href} to={hub.href} onClick={() => setIsMenuOpen(false)}
+                      <Link key={hub.href} to={toCanonicalPath(hub.href)} onClick={() => setIsMenuOpen(false)}
                         className="flex items-center gap-2 px-3 py-2 text-xs font-medium text-gray-500 hover:bg-green-100 rounded-lg transition-colors">
                         <span className="w-2 h-2 rounded-full bg-gray-300 flex-shrink-0" />
                         {hub.name}
@@ -462,7 +468,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                       <div key={idx}>
                         <h4 className="px-3 text-xs font-semibold text-green-600 mb-1">{category.title}</h4>
                         {category.items.map((c) => (
-                          <Link key={c.href} to={c.href} onClick={() => setIsMenuOpen(false)}
+                          <Link key={c.href} to={toCanonicalPath(c.href)} onClick={() => setIsMenuOpen(false)}
                             className="block px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg transition-colors">
                             {c.name}
                           </Link>
@@ -477,7 +483,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <h3 className="px-3 py-2 text-xs font-bold text-gray-400 uppercase tracking-wider">{t('nav.ourScience')}</h3>
                   <div className="space-y-1 px-2 mt-1">
                     {sciencePages.map((p) => (
-                      <Link key={p.href} to={p.href} onClick={() => setIsMenuOpen(false)}
+                      <Link key={p.href} to={toCanonicalPath(p.href)} onClick={() => setIsMenuOpen(false)}
                         className="block px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg transition-colors">
                         {p.name}
                       </Link>
@@ -487,12 +493,12 @@ const LayoutContent = ({ children, currentPageName }) => {
 
                 {/* Other links */}
                 <div className="border-t pt-2 grid grid-cols-2 gap-1">
-                  <Link to="/treatments" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.allTreatments')}</Link>
-                  <Link to="/our-process" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.process')}</Link>
-                  <Link to="/patient-stories" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.successStories')}</Link>
-                  <Link to="/about-us" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.aboutUs')}</Link>
-                  <Link to="/blog" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.blog')}</Link>
-                  <Link to="/sitemap" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.siteMap')}</Link>
+                  <Link to={toCanonicalPath("/treatments")} onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.allTreatments')}</Link>
+                  <Link to={toCanonicalPath("/our-process")} onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.process')}</Link>
+                  <Link to={toCanonicalPath("/patient-stories")} onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.successStories')}</Link>
+                  <Link to={toCanonicalPath("/about-us")} onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.aboutUs')}</Link>
+                  <Link to={toCanonicalPath("/blog")} onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.blog')}</Link>
+                  <Link to={toCanonicalPath("/sitemap")} onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.siteMap')}</Link>
                 </div>
 
                 {/* Book CTA */}
@@ -564,22 +570,22 @@ const LayoutContent = ({ children, currentPageName }) => {
               <div>
                 <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-6">{t('footer.companyTitle')}</h3>
                 <ul className="space-y-2 text-gray-400 text-sm font-medium">
-                  <li><Link to="/about-us" className="hover:text-white transition-colors">{t('footer.aboutUs')}</Link></li>
-                  <li><Link to="/our-process" className="hover:text-white transition-colors">{t('footer.ourProcess')}</Link></li>
-                  <li><Link to="/expertise" className="hover:text-white transition-colors">{t('footer.ourExpertise')}</Link></li>
-                  <li><Link to="/patient-stories" className="hover:text-white transition-colors">{t('footer.successStories')}</Link></li>
-                  <li><Link to="/research" className="hover:text-white transition-colors">{t('footer.research')}</Link></li>
-                  <li><Link to="/services" className="hover:text-white transition-colors">{t('footer.services')}</Link></li>
-                  <li><Link to="/treatments" className="hover:text-white transition-colors">{t('footer.allTreatments')}</Link></li>
-                  <li><Link to="/contact-us" className="hover:text-white transition-colors">Contact Us</Link></li>
-                  <li><Link to="/blog" className="hover:text-white transition-colors">{t('footer.blog')}</Link></li>
-                  <li><Link to="/sitemap" className="hover:text-white transition-colors">{t('footer.siteMap')}</Link></li>
+                  <li><Link to={toCanonicalPath("/about-us")} className="hover:text-white transition-colors">{t('footer.aboutUs')}</Link></li>
+                  <li><Link to={toCanonicalPath("/our-process")} className="hover:text-white transition-colors">{t('footer.ourProcess')}</Link></li>
+                  <li><Link to={toCanonicalPath("/expertise")} className="hover:text-white transition-colors">{t('footer.ourExpertise')}</Link></li>
+                  <li><Link to={toCanonicalPath("/patient-stories")} className="hover:text-white transition-colors">{t('footer.successStories')}</Link></li>
+                  <li><Link to={toCanonicalPath("/research")} className="hover:text-white transition-colors">{t('footer.research')}</Link></li>
+                  <li><Link to={toCanonicalPath("/services")} className="hover:text-white transition-colors">{t('footer.services')}</Link></li>
+                  <li><Link to={toCanonicalPath("/treatments")} className="hover:text-white transition-colors">{t('footer.allTreatments')}</Link></li>
+                  <li><Link to={toCanonicalPath("/contact-us")} className="hover:text-white transition-colors">Contact Us</Link></li>
+                  <li><Link to={toCanonicalPath("/blog")} className="hover:text-white transition-colors">{t('footer.blog')}</Link></li>
+                  <li><Link to={toCanonicalPath("/sitemap")} className="hover:text-white transition-colors">{t('footer.siteMap')}</Link></li>
                   <li className="pt-2 mt-2 border-t border-gray-700/50">
                     <h4 className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">City Hubs</h4>
                     <ul className="space-y-1">
-                      <li><Link to="/delhi" className="hover:text-white transition-colors">Delhi</Link></li>
-                      <li><Link to="/kolkata" className="hover:text-white transition-colors">Kolkata</Link></li>
-                      <li><Link to="/panchkula" className="hover:text-white transition-colors">Panchkula</Link></li>
+                      <li><Link to={toCanonicalPath("/delhi")} className="hover:text-white transition-colors">Delhi</Link></li>
+                      <li><Link to={toCanonicalPath("/kolkata")} className="hover:text-white transition-colors">Kolkata</Link></li>
+                      <li><Link to={toCanonicalPath("/panchkula")} className="hover:text-white transition-colors">Panchkula</Link></li>
                     </ul>
                   </li>
                 </ul>
@@ -700,7 +706,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <div>
                     <Link to="/pain-management-panchkula" className="text-white font-semibold text-sm hover:text-green-400 transition-colors">Panchkula – Sector 11</Link>
                     <p className="text-gray-400 text-xs mt-0.5 leading-relaxed">1003, Sector 11, Near Golf Club, Panchkula</p>
-                    <a href="tel:+919555955595" className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">+91-99886-23407</a>
+                    <a href="tel:+919988623407" className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">+91-99886-23407</a>
                   </div>
                 </div>
               </div>

@@ -32,21 +32,21 @@ export default function DelhiOsteoarthritisClinic() {
   ];
 
   const optmApproach = [
-    "AI-powered biomarker analysis to identify inflammation patterns",
-    "Natural phytotherapy to reduce joint inflammation",
-    "Personalized movement therapy to improve joint mobility",
-    "Nutritional guidance for cartilage regeneration",
-    "Pain-free manual therapy techniques",
-    "Lifestyle modifications for long-term joint health"
+    "AI biomarker analysis to map which inflammation pathways are active in your joints",
+    "Natural phytotherapy to calm joint inflammation without long-term NSAIDs",
+    "Movement therapy matched to how far your knee, hip, or spine can actually go",
+    "Food guidance that supports cartilage, not another generic diet sheet",
+    "Hands-on therapy that does not grind an already sore joint",
+    "Daily-life changes so stairs, sitting, and South Delhi walking do less damage"
   ];
 
   const whyChooseUs = [
     "97% success rate in reducing osteoarthritis symptoms",
-    "Drug-free, non-surgical treatment approach",
-    "Experienced specialists with 35+ years expertise",
-    "Personalized treatment plans based on AI diagnostics",
-    "Proven results with over 15,000 patients treated",
-    "Comprehensive care addressing root causes"
+    "Drug-free, non-surgical treatment — no replacement as the first answer",
+    "Specialists with 35+ years in this work",
+    "Plans built from AI diagnostics, not a one-size protocol",
+    "Over 15,000 patients treated",
+    "We treat the biology of the joint, not only the ache"
   ];
 
   const preventionTips = [
@@ -70,10 +70,10 @@ export default function DelhiOsteoarthritisClinic() {
               transition={{ duration: 0.6 }}
             >
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-                Osteoarthritis Treatment in Delhi
+                Osteoarthritis Clinic in South Extension, Delhi
               </h1>
               <p className="text-xl text-blue-200 mb-6">
-                Natural Joint Care for Pain-Free Movement
+                Knee, hip, and joint OA — treated without jumping to replacement
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
@@ -112,9 +112,9 @@ export default function DelhiOsteoarthritisClinic() {
               transition={{ duration: 0.6 }}
               className="bg-white rounded-xl p-8 shadow-lg"
             >
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Osteoarthritis</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">What osteoarthritis actually is</h2>
               <p className="text-gray-700 leading-relaxed">
-                Osteoarthritis (OA) is the most common form of arthritis, often referred to as "wear-and-tear" arthritis. It occurs when the protective cartilage that cushions the ends of your bones wears down over time. This can lead to pain, stiffness, and reduced mobility, significantly impacting daily life. At OPTM Healthcare Delhi, we provide a holistic, non-surgical approach to not only manage OA symptoms but also to address the underlying causes and promote long-term joint health.
+                Osteoarthritis is the common "wear-and-tear" arthritis. Cartilage that should cushion the ends of the bone thins. Bone starts to rub. Stairs in a South Extension building, a walk through the market, getting out of a car — all start to hurt. Stiffness after sitting is typical. Pills take the edge off for a few hours. Injections do the same for a few weeks. Neither rebuilds the joint. At OPTM, F-38, Block-F, South Extension-1, we treat the inflammation and muscle failure underneath the wear, so you are not stuck choosing between painkillers and a replacement. The <a href="https://www.niams.nih.gov/health-topics/osteoarthritis" target="_blank" rel="noopener noreferrer" className="text-blue-700 underline">NIH osteoarthritis overview</a> is a clear public summary of the condition.
               </p>
             </motion.section>
 
@@ -125,13 +125,13 @@ export default function DelhiOsteoarthritisClinic() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="bg-white rounded-xl p-8 shadow-lg"
             >
-              <h2 className="text-2xl font-bold text-gray-900 mb-6">What is Osteoarthritis?</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-6">Why X-rays and painkillers are not enough</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  Osteoarthritis involves the entire joint, including cartilage, joint lining, ligaments, and bone. As the cartilage breaks down, bone may rub against bone, causing pain and damage. It commonly affects joints in the hands, knees, hips, and spine.
+                  OA is not only cartilage. The lining, ligaments, bone, and the muscles that hold the joint all change. Knees, hips, hands, and the spine are the usual sites. An X-ray shows narrowing. It does not show which inflammatory markers are high, or how old the supporting muscle has become.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  Our advanced AI-biomarker diagnosis goes beyond standard X-rays to assess the biological health of your joint, identifying specific inflammatory markers and the extent of muscle age degeneration. This allows us to create a precise, personalized treatment plan to halt disease progression and restore function.
+                  That is why people bounce from one Delhi orthopaedic to the next: "Grade 3, think about replacement." We run AI biomarker tests on the biology of the joint, then match phyto-molecular therapy and movement work to that profile. The aim is to slow the wear and get function back — not to manage the pain until surgery day.
                 </p>
                 
                 <div className="bg-gray-100 border-l-4 border-gray-500 p-4 rounded-r-lg">
@@ -169,7 +169,7 @@ export default function DelhiOsteoarthritisClinic() {
               </div>
               <div className="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
                 <p className="text-red-800 font-semibold">
-                  Early Treatment Benefits: Addressing osteoarthritis early can slow its progression and preserve joint function, helping you avoid surgery. Our natural approach focuses on reducing inflammation and strengthening the joint.
+                  Come in while the joint still has cartilage to work with. Early treatment slows the slide and keeps you off the replacement list. Waiting until Grade 4 makes everything harder.
                 </p>
               </div>
             </motion.section>
@@ -183,11 +183,11 @@ export default function DelhiOsteoarthritisClinic() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Holistic Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">What we do at the South Extension clinic</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  Our treatment for osteoarthritis in Delhi is a comprehensive program designed to provide lasting relief without drugs or surgery. We focus on healing the joint from within.
+                  No long-term NSAIDs. No steroid calendar. We calm inflammation inside the joint, strengthen the muscles that should have been sharing the load, and give you a timeline you can plan around — work, family, the Ring Road commute.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -235,7 +235,7 @@ export default function DelhiOsteoarthritisClinic() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                Managing osteoarthritis involves lifestyle choices that protect your joints and reduce inflammation.
+                What you do between visits matters. These habits take load off the joint and keep inflammation down.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (
@@ -259,9 +259,9 @@ export default function DelhiOsteoarthritisClinic() {
                 transition={{ duration: 0.6, delay: 1 }}
                 className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-blue-600"
               >
-                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Start Your Journey to Pain-Free Joints</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Get the joint assessed properly</h3>
                 <div className="text-center mb-6">
-                  <div className="text-gray-600">Complete AI Joint Assessment</div>
+                  <div className="text-gray-600">AI joint assessment at F-38, South Extension-1</div>
                 </div>
                 
                 <button
@@ -316,7 +316,7 @@ export default function DelhiOsteoarthritisClinic() {
 
       {/* Related Treatment Pages */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8">
-        <h2 className="text-2xl font-bold text-gray-900 mb-6">Explore More Treatments at OPTM Delhi</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-6">Other care at the Delhi clinic</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           <Link to="/pain-management-delhi" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
             <span className="text-gray-700 group-hover:text-purple-700 font-medium">Delhi Pain Management Clinic</span>

@@ -40,11 +40,11 @@ export default function BestSlippedDiscTreatmentKolkata() {
 
   const whyChooseUs = [
     "94% success rate in avoiding disc surgery",
-    "Non-invasive, drug-free treatment methods",
-    "Advanced AI diagnostics for precise treatment",
-    "Experienced spine specialists with proven results",
+    "Non-invasive, drug-free treatment — no operation as the first plan",
+    "AI spinal analysis that names which disc is involved",
+    "Spine specialists who treat herniation without surgery first",
     "Over 8,000 patients treated successfully",
-    "Comprehensive approach addressing root causes"
+    "We treat the disc and the muscles that failed around it"
   ];
 
   const preventionTips = [
@@ -71,7 +71,7 @@ export default function BestSlippedDiscTreatmentKolkata() {
                 Slipped Disc Treatment in Kolkata: Non-Surgical Relief for Back Pain
               </h1>
               <p className="text-xl text-red-200 mb-6">
-                Safe, Non-Surgical Spine Recovery Without Surgery
+                A herniated disc at Gariahat, treated without going under the knife
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
@@ -112,7 +112,7 @@ export default function BestSlippedDiscTreatmentKolkata() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Slipped Disc</h2>
               <p className="text-gray-700 leading-relaxed">
-                A slipped disc, also known as a herniated or prolapsed disc, occurs when the soft center of a spinal disc pushes through a crack in the tougher exterior casing. This can irritate nearby nerves and result in pain, numbness, or weakness in an arm or leg. While conventional medicine often recommends surgery for severe cases, at OPTM Healthcare Kolkata, we've successfully treated thousands of patients with our revolutionary non-surgical approach, helping them avoid risky spine surgery.
+                A slipped disc (herniated or prolapsed) is when the soft center of a spinal disc pushes through a crack in the tougher outer ring. That gel can press on a nerve. You feel it as shooting pain, numbness, or weakness in an arm or a leg — often after sitting in a South Kolkata commute or lifting something at home. Many surgeons in the city jump to an operation. At OPTM Healthcare, 145 Rash Behari Avenue, Gariahat, we treat the disc without surgery. Pain usually eases in the first 1–2 weeks. Function improves by weeks 6–8. Disc healing is typically 3–4 months.
               </p>
             </motion.section>
 
@@ -126,10 +126,10 @@ export default function BestSlippedDiscTreatmentKolkata() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What is a Slipped Disc?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  Your spine is made up of vertebrae (bones) cushioned by discs. These discs have a tough outer layer (annulus fibrosus) and a soft, gel-like center (nucleus pulposus). When the outer layer tears or weakens, the inner gel can bulge out or rupture, creating what's called a herniated or slipped disc.
+                  Your spine is a stack of bones (vertebrae) with discs in between. Each disc has a tough outer ring and a gel center. When that ring tears, the gel can bulge or leak. That is a herniated disc. It is mechanical, not mysterious.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  This herniated material can press on spinal nerves, causing pain that may radiate to other parts of your body. The location of the herniated disc determines where you'll feel pain - cervical (neck) disc problems affect arms and hands, while lumbar (lower back) disc issues typically cause leg pain (sciatica).
+                  Where it sits decides where it hurts. A neck disc can send pain into the arm and hand. A lower-back disc often sends pain down the leg — sciatica. Coughing, sitting, or getting out of a car in Gariahat traffic can light it up. Call +91-33-4008-5555 if the pain is already running down a limb.
                 </p>
                 
                 <div className="bg-orange-50 border-l-4 border-orange-500 p-4 rounded-r-lg">
@@ -181,11 +181,11 @@ export default function BestSlippedDiscTreatmentKolkata() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Non-Surgical Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How We Treat a Slipped Disc in Gariahat</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  At OPTM Healthcare Kolkata, we've developed a comprehensive, non-surgical treatment protocol that addresses the root causes of disc herniation. Our approach combines advanced AI diagnostics with proven natural therapies to promote disc healing and restore spinal function without the risks of surgery.
+                  At the Gariahat clinic we do not start with surgery. AI spinal analysis shows which disc is involved. Then spinal decompression, phytotherapy for inflammation, and movement work to get the spine stacking again. The point is to let the disc settle and the nerve quiet down without an operation.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -233,7 +233,7 @@ export default function BestSlippedDiscTreatmentKolkata() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                Preventing disc herniation is always better than treating it. Here are evidence-based strategies to protect your spine and reduce your risk of disc problems:
+                A disc that has herniated once can herniate again if you lift with a round back or sit slumped for hours. These habits protect the spine after treatment:
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (

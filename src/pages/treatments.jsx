@@ -18,23 +18,23 @@ export default function TreatmentsPage() {
       conditions: [
         {
           name: "Chronic Lower Back Pain",
-          description: "Persistent pain in the lower back lasting more than 3 months, often caused by muscle degeneration, disc problems, or spinal stenosis.",
-          whyOthersFail: "Traditional treatments focus on pain relief with medications that mask symptoms. Physical therapy often lacks biomarker-guided protocols.",
-          howOptmHelps: "Our AI biomarker testing identifies muscle age degeneration patterns. Targeted phytotherapy reverses muscle deterioration at the cellular level.",
+          description: "Pain in the lower back that has lasted more than 3 months. Often the disc is blamed. Often the real issue is muscle degeneration, disc chemistry, or a narrowed canal — and you cannot tell which from a pain score.",
+          whyOthersFail: "Tablets hide the pain. Physio is usually a generic sheet. Neither one measures the muscle biology driving the ache.",
+          howOptmHelps: "Blood biomarkers show muscle-age patterns an MRI misses. Phytotherapy treats that biology. Expect weeks, not overnight. We watch walking, sitting, and sleep.",
           successRate: "94%"
         },
         {
           name: "Herniated Disc Pain",
-          description: "Disc material pressing on nerve roots causing radiating pain, numbness, or weakness in legs or arms.",
-          whyOthersFail: "Surgery carries risks and doesn't address underlying muscle weakness. Steroids provide temporary relief but don't heal disc tissue.",
-          howOptmHelps: "Natural anti-inflammatory phyto-molecules reduce disc inflammation while Movement RX strengthens supporting muscles.",
+          description: "Disc material pressing on a nerve root. Pain, numbness, or weakness down a leg or arm. Surgery is one option. It is not the only one, and it does not fix weak supporting muscle.",
+          whyOthersFail: "Surgery has real risk and leaves the muscle problem untouched. Steroids quiet the flare, then it comes back.",
+          howOptmHelps: "Plant-molecular anti-inflammatories to settle disc chemistry, then Movement RX so the segment is actually supported. Typical active phase is 4–12 weeks.",
           successRate: "91%"
         },
         {
           name: "Sciatica",
-          description: "Sharp, shooting pain radiating from lower back down through the leg, often accompanied by numbness or tingling.",
-          whyOthersFail: "Nerve blocks are temporary. Anti-inflammatories have side effects and don't address nerve compression causes.",
-          howOptmHelps: "Biomarker-guided treatment reduces inflammation around nerve roots while restoring proper muscle function and spinal alignment.",
+          description: "Sharp pain from the lower back down the leg, often with numbness or tingling. The nerve is irritated. The job is to find why.",
+          whyOthersFail: "A nerve block lasts days to weeks. NSAIDs do not change what is compressing the nerve, and they cost the gut and kidneys.",
+          howOptmHelps: "We treat inflammation around the root and rebuild the muscle that should be unloading the spine. Measure: how far you walk before the leg lights up.",
           successRate: "96%"
         }
       ]
@@ -47,17 +47,17 @@ export default function TreatmentsPage() {
       conditions: [
         {
           name: "Osteoarthritis",
-          description: "Degenerative joint disease causing cartilage breakdown, joint stiffness, and progressive pain in knees, hips, and other joints.",
-          whyOthersFail: "NSAIDs damage stomach lining and kidneys. Cortisone injections accelerate cartilage breakdown. Joint replacement is irreversible.",
-          howOptmHelps: "Phyto-molecular therapy stimulates cartilage regeneration. AI diagnostics identify optimal treatment timing before irreversible damage.",
+          description: "Cartilage wears, the joint stiffens, stairs get loud. Knees and hips most often. Wear is real. It is not always a one-way ticket to a replacement.",
+          whyOthersFail: "NSAIDs cost the stomach and kidneys. Cortisone can speed cartilage loss. A replacement cannot be undone.",
+          howOptmHelps: "Phyto-molecular therapy aimed at cartilage repair, timed from bloodwork before the joint is a write-off. We measure pain on stairs, swelling, and markers over 8–16 weeks.",
           successRate: "93%",
           href: "/knee-oa-reversal"
         },
         {
           name: "Knee Pain Without Surgery",
-          description: "Chronic knee pain from various causes including meniscus tears, ligament strain, or patellofemoral syndrome.",
-          whyOthersFail: "Arthroscopic surgery doesn't improve outcomes vs conservative treatment. Recovery is lengthy with no guarantee of success.",
-          howOptmHelps: "Evidence-based protocols strengthen knee-supporting muscles. Targeted therapy heals damaged tissue without surgical risks.",
+          description: "A knee that has hurt for months — meniscus, ligament strain, or kneecap tracking. The scan is not always the whole story.",
+          whyOthersFail: "Keyhole surgery often does no better than careful non-surgical care, and recovery is long either way.",
+          howOptmHelps: "Strengthen the muscles that unload the knee and treat the tissue, not the report. No scalpel. Progress is walking distance and night pain, not a promise of a perfect MRI.",
           successRate: "95%",
           href: "/knee-pain"
         }
@@ -71,23 +71,23 @@ export default function TreatmentsPage() {
       conditions: [
         {
           name: "Cervical Spondylosis",
-          description: "Age-related wear and tear of cervical spine causing neck pain, stiffness, and potential nerve compression.",
-          whyOthersFail: "Cervical collars weaken neck muscles. Pain medications don't address underlying degeneration. Surgery has significant risks.",
-          howOptmHelps: "Muscle age diagnostics identify intervention points. Targeted strengthening and natural anti-inflammatories halt progression.",
+          description: "Wear in the neck joints. Stiffness, pain, sometimes a nerve getting crowded. Age is a factor. It is not an instruction to live with it.",
+          whyOthersFail: "A collar weakens the neck. Painkillers do not slow the wear. Surgery is a real operation with real risk.",
+          howOptmHelps: "Muscle-age bloodwork shows where to treat. Plant-based anti-inflammatories plus targeted strengthening. We watch rotation, night pain, and arm symptoms over weeks.",
           successRate: "92%"
         },
         {
           name: "Frozen Shoulder",
-          description: "Adhesive capsulitis causing severe shoulder stiffness and pain, typically lasting 1-3 years with conventional treatment.",
-          whyOthersFail: "Steroid injections provide temporary relief. Physical therapy alone doesn't address capsular inflammation effectively.",
-          howOptmHelps: "Phyto-molecular therapy dissolves adhesions naturally. Biomarker monitoring ensures optimal healing progression.",
+          description: "The capsule sticks. You cannot raise the arm. Conventional care often runs 1–3 years.",
+          whyOthersFail: "A steroid shot buys a quieter month. Physio alone rarely settles the capsule inflammation that is locking the joint.",
+          howOptmHelps: "Phyto-molecular therapy for the adhesions, with bloodwork so we know the inflammation is actually moving. Range of motion is the measure, not a hope.",
           successRate: "97%"
         },
         {
           name: "Chronic Neck Pain",
-          description: "Persistent neck pain from muscle tension, cervical disc problems, or whiplash injuries lasting months or years.",
-          whyOthersFail: "Muscle relaxants are addictive. Trigger point injections provide short-term relief without addressing root causes.",
-          howOptmHelps: "AI-powered assessment identifies specific muscle imbalances. Personalized Movement RX corrects biomechanical dysfunctions.",
+          description: "Neck pain that has lasted months or years — muscle tension, a disc, or an old whiplash. Desk work usually makes it worse.",
+          whyOthersFail: "Muscle relaxants can hook you. Trigger-point shots last days. Neither one names the imbalance.",
+          howOptmHelps: "The assessment finds which muscles are doing the wrong job. Movement RX retrains that. Desk setup is part of the plan, not a footnote.",
           successRate: "94%"
         }
       ]
@@ -100,23 +100,23 @@ export default function TreatmentsPage() {
       conditions: [
         {
           name: "Fibromyalgia",
-          description: "Widespread musculoskeletal pain accompanied by fatigue, sleep, memory, and mood issues affecting daily functioning.",
-          whyOthersFail: "Antidepressants and anticonvulsants have significant side effects. Pain medications lead to dependency without healing.",
-          howOptmHelps: "Biomarker testing reveals underlying metabolic dysfunctions. Targeted phytotherapy addresses root causes of muscle hypersensitivity.",
+          description: "Pain in many places, plus fatigue, broken sleep, and a foggy head. It is real. It is not 'all in your mind', and it is not one tablet.",
+          whyOthersFail: "Antidepressants and anticonvulsants have a long side-effect list. Painkillers create a second problem without treating the muscle hypersensitivity.",
+          howOptmHelps: "Bloodwork looks for metabolic drivers. Phytotherapy is aimed at those, not at the symptom list. Sleep and morning stiffness are what we track.",
           successRate: "88%"
         },
         {
           name: "Muscle Degeneration",
-          description: "Progressive loss of muscle mass, strength, and function due to aging, inactivity, or metabolic disorders.",
-          whyOthersFail: "Protein supplements and exercise alone don't address cellular dysfunction. Hormone therapy has cancer and cardiovascular risks.",
-          howOptmHelps: "AI muscle age assessment quantifies degeneration. Phyto-molecular intervention reverses cellular aging at the mitochondrial level.",
+          description: "Muscle getting smaller, weaker, slower — from age, sitting, or metabolism. Joints then take a beating they were not built for.",
+          whyOthersFail: "Protein powder and a gym plan do not fix the cell-level problem. Hormone therapy brings cancer and heart risk for some people.",
+          howOptmHelps: "AI muscle-age scoring tells us how far this has gone. Phyto-molecular treatment is aimed at that biology. Strength and stair count are the measures.",
           successRate: "96%"
         },
         {
           name: "Chronic Fatigue Syndrome",
-          description: "Severe, persistent fatigue not improved by rest, often accompanied by muscle pain, joint pain, and cognitive difficulties.",
-          whyOthersFail: "No FDA-approved treatments exist. Symptom management with stimulants and antidepressants doesn't address underlying pathology.",
-          howOptmHelps: "Comprehensive biomarker analysis identifies metabolic dysfunction. Natural energy restoration protocols heal at the cellular level.",
+          description: "Exhaustion that rest does not fix, often with muscle pain, joint pain, and trouble thinking clearly.",
+          whyOthersFail: "There is no FDA-approved cure. Stimulants and antidepressants manage the day. They do not treat the metabolism underneath.",
+          howOptmHelps: "A 60+ biomarker panel to find metabolic gaps, then a plant-based plan aimed at those gaps. Energy across the day is the measure, not a pep talk.",
           successRate: "85%"
         }
       ]
@@ -129,23 +129,23 @@ export default function TreatmentsPage() {
       conditions: [
         {
           name: "Sports Injuries",
-          description: "Acute and chronic injuries including sprains, strains, tendinitis, and overuse injuries affecting athletic performance.",
-          whyOthersFail: "RICE protocol delays healing. NSAIDs interfere with natural inflammatory healing process. Surgery often unnecessary.",
-          howOptmHelps: "Biomarker-guided recovery accelerates healing. Natural anti-inflammatories don't interfere with tissue repair mechanisms.",
+          description: "Sprains, strains, tendinitis, overuse. You want to train again, not sit on ice for a month.",
+          whyOthersFail: "RICE can slow repair. NSAIDs blunt the inflammation the tissue needs. Surgery is often more than the injury required.",
+          howOptmHelps: "Recovery timed from bloodwork. Plant-based anti-inflammatories that do not block repair the way NSAIDs can. Return to training is the measure.",
           successRate: "98%"
         },
         {
           name: "Tendinitis & Tendinosis",
-          description: "Inflammation or degeneration of tendons causing pain, stiffness, and reduced range of motion in affected joints.",
-          whyOthersFail: "Steroid injections weaken tendons and increase rupture risk. Conventional PT doesn't address tissue quality.",
-          howOptmHelps: "Phyto-molecular therapy rebuilds tendon matrix. Movement RX protocols restore optimal loading patterns.",
+          description: "A tendon that is inflamed or worn. Pain, stiffness, less motion. Resting it forever is not a plan.",
+          whyOthersFail: "Steroid shots weaken tendon and raise rupture risk. Standard PT often ignores tissue quality.",
+          howOptmHelps: "Phyto-molecular work on the tendon matrix, then Movement RX so load is put on correctly. Pain on the first 20 steps of a run is a useful score.",
           successRate: "93%"
         },
         {
           name: "Post-Surgical Recovery",
-          description: "Complications or prolonged recovery following orthopedic surgery including joint replacements or spine surgery.",
-          whyOthersFail: "Standard rehabilitation protocols ignore individual biomarker variations. Pain medications delay natural healing.",
-          howOptmHelps: "AI-powered recovery monitoring optimizes healing timeline. Natural therapies enhance surgical outcomes without side effects.",
+          description: "Slow or messy recovery after joint replacement or spine surgery. The operation is done. The biology still needs help.",
+          whyOthersFail: "One rehab sheet for everyone. Painkillers that slow the repair you are waiting for.",
+          howOptmHelps: "Follow-up markers to see if healing is actually on track, then plant-based support around the surgery you already had. We do not replace your surgeon. We try to make the months after less grim.",
           successRate: "91%"
         }
       ]
@@ -155,36 +155,36 @@ export default function TreatmentsPage() {
   const comparisonPoints = [
     {
       category: "Diagnosis Method",
-      traditional: "Symptom-based guessing with limited imaging",
-      optm: "AI-powered biomarker analysis with 97% accuracy",
+      traditional: "Symptoms plus a scan, then a guess",
+      optm: "AI bloodwork of 60+ markers, 97% diagnostic accuracy",
       icon: Brain
     },
     {
       category: "Treatment Approach",
-      traditional: "One-size-fits-all protocols with side effects",
-      optm: "Personalized therapy based on muscle age data",
+      traditional: "The same physio sheet and the same tablet",
+      optm: "Plan written from your muscle-age bloodwork",
       icon: Target
     },
     {
       category: "Success Rates",
-      traditional: "30-50% long-term success with high recurrence",
-      optm: "85-98% success with lasting results",
+      traditional: "30–50% lasting success, pain often returns",
+      optm: "85–98% clinic-reported success, followed over weeks",
       icon: CheckCircle
     },
     {
       category: "Safety Profile",
-      traditional: "Surgery risks, drug dependencies, side effects",
-      optm: "100% natural, zero side effects, non-invasive",
+      traditional: "Surgery risk, tablet dependence, side effects",
+      optm: "Non-surgical, plant-based, no scalpel",
       icon: Shield
     }
   ];
 
   const faqData = [
-    { q: "How do I know which treatment is right for my condition?", a: "Start with our AI biomarker assessment. This comprehensive blood analysis identifies the exact root cause of your pain with 97% accuracy. Based on the results, our clinicians will recommend the most effective treatment protocol for your specific condition." },
-    { q: "How long does it take to see results?", a: "Most patients experience significant improvement within 2-4 weeks of starting treatment. Complete recovery typically takes 8-16 weeks depending on the condition's severity and duration. We monitor progress with regular biomarker assessments." },
-    { q: "Are all treatments available at all clinics?", a: "Yes. Our full range of treatments is available at all three OPTM Healthcare clinics: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). All clinics follow the same evidence-based protocols." },
-    { q: "What if I've already tried physiotherapy or other treatments?", a: "Many of our patients have tried multiple treatments before coming to us. Our approach is fundamentally different because we start with AI biomarker diagnostics to identify the root cause — something no other treatment approach does. This allows us to treat conditions that haven't responded to conventional care." },
-    { q: "Is there a money-back guarantee?", a: "We are confident in our approach because it's based on 35 years of clinical research and 10,000+ successfully treated patients. While we don't offer a money-back guarantee (as medical outcomes vary by individual), we provide an honest prognosis at your first visit — if we don't believe we can help, we'll tell you upfront." },
+    { q: "How do I know which treatment is right for my condition?", a: "Start with the AI biomarker assessment. A 60+ marker blood test locates the cause with 97% diagnostic accuracy. From that, we write the protocol. We will not pick a package before we have seen your numbers." },
+    { q: "How long does it take to see results?", a: "Many people feel a real change in 2–4 weeks. A full course is usually 8–16 weeks, depending on how long this has been going on. We re-check biomarkers so we are not guessing from a good Tuesday." },
+    { q: "Are all treatments available at all clinics?", a: "Yes. Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11) run the same protocol. You are not getting a lighter version at one site." },
+    { q: "What if I've already tried physiotherapy or other treatments?", a: "Most people who walk in already have. We start with blood biomarkers, which is the part almost nobody else did. If the biology was never measured, the last physio round was never aimed at it." },
+    { q: "Is there a money-back guarantee?", a: "No. Outcomes vary. What you do get, on visit one, is an honest read: if we do not think we can help, we will say so. That call sits on 35 years of research and 10,000+ patients treated." },
   ];
 
   return (
@@ -194,8 +194,8 @@ export default function TreatmentsPage() {
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "MedicalWebPage",
-          "name": "Comprehensive Pain Treatment - OPTM Healthcare",
-          "description": "Advanced treatment for chronic pain, back pain, knee pain, arthritis, fibromyalgia, and musculoskeletal disorders using AI diagnostics and natural therapies.",
+          "name": "Non-Surgical Pain Treatment - OPTM Healthcare",
+          "description": "Treatment for chronic pain, back pain, knee pain, arthritis, fibromyalgia, and musculoskeletal disorders using AI diagnostics and plant-based therapies.",
           "mainEntity": {
             "@type": "MedicalBusiness",
             "name": "OPTM Healthcare",
@@ -231,7 +231,7 @@ export default function TreatmentsPage() {
               transition={{ delay: 0.2, duration: 0.6 }}
               className="inline-flex items-center px-6 py-3 bg-white/10 backdrop-blur-sm rounded-full text-blue-200 text-sm font-bold mb-6 border border-white/20"
             >
-              ðŸ¥ India's Most Comprehensive Pain Treatment Center
+              Non-surgical pain care in Delhi, Kolkata, and Panchkula
             </motion.div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl 2xl:text-7xl font-bold leading-tight mb-6">
@@ -239,7 +239,7 @@ export default function TreatmentsPage() {
             </h1>
             
             <p className="text-xl sm:text-2xl text-blue-200 max-w-4xl mx-auto leading-relaxed mb-8">
-              From chronic back pain to complex musculoskeletal disorders - discover why our AI-powered, natural treatment protocols achieve 85-98% success rates where traditional medicine fails.
+              Back pain, knees, neck, frozen shoulder, tendons. We measure 60+ blood biomarkers, then treat the biology. Clinic-reported success sits between 85% and 98%, depending on the condition. Weeks, not overnight.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
@@ -288,13 +288,13 @@ export default function TreatmentsPage() {
             className="text-center mb-16"
           >
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
-              Why Traditional Pain Treatments{" "}
+              Why the usual pain plan{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-orange-600">
-                Keep Failing You
+                keeps stalling
               </span>
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              The fundamental problem with conventional medicine: treating symptoms instead of causes
+              Tablets and injections treat the volume knob. They rarely treat the leak.
             </p>
           </motion.div>
 
@@ -347,13 +347,14 @@ export default function TreatmentsPage() {
             className="text-center mb-16"
           >
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
-              Comprehensive Treatment for{" "}
+              Conditions we treat{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-blue-600">
-                Complex Pain Conditions
+                without a default surgery referral
               </span>
             </h2>
             <p className="text-xl text-gray-600 max-w-4xl mx-auto">
-              Our AI-driven approach successfully treats conditions that conventional medicine struggles with
+              Bloodwork first, then a written plan. For a standard medical overview of joint wear, read the NIH page on{" "}
+              <a href="https://www.niams.nih.gov/health-topics/osteoarthritis" className="text-green-700 underline">osteoarthritis</a>.
             </p>
           </motion.div>
 
@@ -373,7 +374,7 @@ export default function TreatmentsPage() {
                     <h3 className="text-2xl sm:text-3xl font-bold">{category.category}</h3>
                   </div>
                   <p className="text-center text-lg opacity-90">
-                    Advanced treatment protocols for {category.conditions.length} conditions in this category
+                    {category.conditions.length} conditions in this group — same clinic method, different tissues
                   </p>
                 </div>
 
@@ -398,7 +399,7 @@ export default function TreatmentsPage() {
                       <div className="space-y-6">
                         {/* Description */}
                         <div>
-                          <h5 className="font-semibold text-gray-800 mb-2">What It Is:</h5>
+                          <h5 className="font-semibold text-gray-800 mb-2">What it is</h5>
                           <p className="text-gray-600 text-sm">{condition.description}</p>
                         </div>
 
@@ -406,7 +407,7 @@ export default function TreatmentsPage() {
                         <div className="bg-red-50 rounded-lg p-4 border border-red-200">
                           <h5 className="font-semibold text-red-800 mb-2 flex items-center">
                             <XCircle className="w-4 h-4 mr-2" />
-                            Why Traditional Treatment Fails:
+                            Why the usual plan stalls
                           </h5>
                           <p className="text-red-700 text-sm">{condition.whyOthersFail}</p>
                         </div>
@@ -415,7 +416,7 @@ export default function TreatmentsPage() {
                         <div className="bg-green-50 rounded-lg p-4 border border-green-200">
                           <h5 className="font-semibold text-green-800 mb-2 flex items-center">
                             <CheckCircle className="w-4 h-4 mr-2" />
-                            How OPTM Healthcare Helps:
+                            What we do instead
                           </h5>
                           <p className="text-green-700 text-sm">{condition.howOptmHelps}</p>
                         </div>
@@ -430,7 +431,7 @@ export default function TreatmentsPage() {
                           </a>
                           {condition.href && (
                             <Link to={condition.href} className="flex-shrink-0 bg-white border border-gray-200 text-gray-700 px-3 py-2 rounded-lg text-sm font-medium hover:bg-gray-50 transition-colors">
-                              Learn More â†’
+                              Learn More →
                             </Link>
                           )}
                         </div>
@@ -455,10 +456,10 @@ export default function TreatmentsPage() {
             className="text-center text-white"
           >
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
-              Ready to Experience Pain-Free Living?
+              Book the bloodwork, not another guess
             </h2>
             <p className="text-xl text-green-100 mb-8 max-w-3xl mx-auto">
-              Don't let chronic pain control your life. Our comprehensive treatment approach addresses the root cause of your condition with proven results.
+              If this has gone on for months, start with a 60+ biomarker assessment. We will tell you what we can treat, and over how many weeks.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center mb-8">
@@ -521,25 +522,25 @@ export default function TreatmentsPage() {
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-6">Treatment Costs & Packages</h2>
-            <p className="text-lg text-gray-600 text-center mb-8">Affordable, transparent pricing with no hidden costs</p>
+            <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-6">What you pay for</h2>
+            <p className="text-lg text-gray-600 text-center mb-8">Assessment is one visit. Treatment cost depends on the condition we find — no surprise add-ons on the day.</p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 shadow-md border border-gray-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Checkup</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Consultation</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Registration Fees</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-green-50 rounded-xl p-6 shadow-md border border-green-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Treatment Program</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Custom-priced by condition</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> All therapies & compounds included</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Biomarker monitoring throughout</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> EMI options available</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Custom-priced by condition</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> All therapies & compounds included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Biomarker monitoring throughout</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> EMI options available</li>
                 </ul>
               </div>
             </div>

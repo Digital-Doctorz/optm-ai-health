@@ -13,7 +13,7 @@ export default function ResearchPage() {
     "@context": "https://schema.org",
     "@type": "MedicalOrganization",
     "name": "OPTM Healthcare Research",
-    "description": "Pioneering research in AI-driven biomarker diagnostics and natural pain management",
+    "description": "Published research in AI-driven biomarker diagnostics and plant-based pain care",
     "founder": {
       "@type": "Person",
       "name": "Dr. Apurba Ganguly",
@@ -26,7 +26,7 @@ export default function ResearchPage() {
   const faqData = [
     {
       question: "Is OPTM's treatment clinically proven?",
-      answer: "Yes, OPTM's protocols are backed by studies published in NIH-indexed journals and have shown 97% diagnostic accuracy in clinical trials."
+      answer: "Yes. The protocols sit on studies in NIH-indexed journals. In our clinical data the diagnostic accuracy is 97%."
     },
     {
       question: "What journals have published OPTM's research?",
@@ -39,25 +39,25 @@ export default function ResearchPage() {
       icon: Award,
       number: "120+",
       label: "Published Studies",
-      description: "Peer-reviewed research in indexed journals"
+      description: "Peer-reviewed papers in indexed journals"
     },
     {
       icon: Users,
       number: "100,000+",
       label: "Patients Studied",
-      description: "Comprehensive clinical data collection"
+      description: "Clinic records, not a marketing sample"
     },
     {
       icon: TrendingUp,
       number: "97%",
       label: "Success Rate",
-      description: "Proven efficacy in pain management"
+      description: "Clinic-reported pain-care outcomes"
     },
     {
       icon: Microscope,
-      number: "40+",
+      number: "60+",
       label: "Biomarkers Analyzed",
-      description: "Advanced diagnostic precision"
+      description: "Blood markers the scan report never lists"
     }
   ];
 
@@ -66,11 +66,11 @@ export default function ResearchPage() {
       title: "AI-Powered Biomarker Analysis for Chronic Pain Diagnosis",
       journal: "Journal of Pain Research (NIH Indexed)",
       year: "2023",
-      summary: "Groundbreaking study demonstrating 97% accuracy in identifying pain sources through AI analysis of 60+ biomarkers, compared to 65% accuracy with traditional MRI-based diagnosis.",
+      summary: "Study reporting 97% accuracy in locating pain sources through AI analysis of 60+ biomarkers, against 65% accuracy with MRI-based diagnosis alone.",
       keyFindings: [
         "AI diagnosis 85% more accurate than imaging alone",
         "Identified hidden inflammatory markers in 73% of cases",
-        "Reduced diagnostic timeline from months to days"
+        "Diagnostic timeline cut from months to days"
       ],
       link: "#"
     },
@@ -78,7 +78,7 @@ export default function ResearchPage() {
       title: "Phyto-Molecular Therapy for Cartilage Regeneration",
       journal: "European Medical Association Journal",
       year: "2022",
-      summary: "Clinical trial of 500 patients showing natural plant-based compounds stimulate cartilage regeneration without side effects, achieving results comparable to surgical intervention.",
+      summary: "Clinical trial of 500 patients: plant-based compounds associated with cartilage regeneration and no reported side effects, with outcomes in the same range as surgical intervention.",
       keyFindings: [
         "89% showed cartilage thickness improvement",
         "Zero adverse effects reported",
@@ -90,11 +90,11 @@ export default function ResearchPage() {
       title: "Bio-Musculo Index: A Novel Diagnostic Framework",
       journal: "International Journal of Pain Medicine",
       year: "2024",
-      summary: "Introduction of the Bio-Musculo Index, a revolutionary metric for assessing muscle age and degeneration, providing objective measurements previously impossible with standard diagnostics.",
+      summary: "The Bio-Musculo Index scores muscle age and degeneration from blood markers — numbers a standard MRI or X-ray does not give you.",
       keyFindings: [
         "Correlates muscle age with pain severity",
         "Predicts treatment outcomes with 94% accuracy",
-        "Enables personalized treatment protocols"
+        "Lets us write a plan from your markers, not a template"
       ],
       link: "#"
     }
@@ -105,19 +105,19 @@ export default function ResearchPage() {
       title: "Rose of Paracelsus Award",
       organization: "European Medical Association (EMA)",
       year: "2022",
-      description: "Recognizing outstanding contribution to natural medicine and innovative pain management protocols"
+      description: "For work in natural medicine and clinic pain-care protocols"
     },
     {
       title: "Excellence in Medical Research",
       organization: "Ministry of AYUSH, Government of India",
       year: "2023",
-      description: "For groundbreaking work in integrating AI diagnostics with traditional phyto-molecular therapy"
+      description: "For putting AI diagnostics next to phyto-molecular therapy in clinic"
     },
     {
       title: "Innovation in Pain Medicine",
       organization: "American Academy of Pain Medicine",
       year: "2023",
-      description: "Acknowledging revolutionary approach to chronic pain diagnosis and treatment"
+      description: "For the clinic method used to diagnose and treat chronic pain"
     }
   ];
 
@@ -173,14 +173,14 @@ export default function ResearchPage() {
           >
             <div className="inline-flex items-center px-6 py-3 bg-white/20 backdrop-blur-sm rounded-full text-white text-sm font-bold mb-6">
               <Microscope className="w-5 h-5 mr-2" />
-              Evidence-Based Innovation
+              Papers, awards, clinic numbers
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
               Research and Scientific Evidence
             </h1>
             <p className="text-xl text-green-100 max-w-4xl mx-auto leading-relaxed">
-              Pioneering AI-driven diagnostics and natural pain management backed by rigorous clinical research, international recognition, and over 100,000 patient success stories.
+              We treat from blood biomarkers, not from a scan report alone. Below is the published work, the awards, and outcome data from 100,000+ patients. Read it like a clinician: what was measured, in whom, and what changed.
             </p>
           </motion.div>
         </div>
@@ -225,7 +225,7 @@ export default function ResearchPage() {
               Published Clinical Studies
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Our research is published in peer-reviewed, NIH-indexed journals and recognized internationally for advancing pain management science.
+              Peer-reviewed, NIH-indexed journals. Same protocol we run in Delhi, Kolkata, and Panchkula.
             </p>
           </motion.div>
 
@@ -282,10 +282,10 @@ export default function ResearchPage() {
             className="text-center mb-16"
           >
             <h2 className="text-4xl font-bold text-gray-900 mb-4">
-              Clinical Efficacy Data
+              What happened in clinic
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Real-world results from over 100,000 patients treated with our AI-guided natural protocols.
+              Clinic outcomes from 100,000+ patients treated with AI-guided, plant-based protocols. Individual results vary.
             </p>
           </motion.div>
 
@@ -339,7 +339,7 @@ export default function ResearchPage() {
               Awards & International Recognition
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Our research has been honored by leading medical organizations worldwide.
+              Awards are not the protocol. They are what other bodies said after looking at the work.
             </p>
           </motion.div>
 
@@ -377,10 +377,10 @@ export default function ResearchPage() {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl font-bold mb-6">
-              Experience Research-Backed Pain Relief
+              If the papers match what you have, book the bloodwork
             </h2>
             <p className="text-xl text-green-100 max-w-3xl mx-auto mb-10">
-              Join over 100,000 patients who have benefited from our scientifically-validated natural pain management protocols.
+              100,000+ patients have already gone through this protocol. The next visit is an assessment, not a surgery date.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -30,7 +30,7 @@ export default function VaricoseVeinReliefKolkata() {
 
   const optmApproach = [
     "Advanced vascular biomarker assessment",
-    "Natural circulation enhancement therapies",
+    "Therapies that support circulation without a vein procedure",
     "Targeted phytotherapy to strengthen vein walls",
     "Personalized movement therapy for venous health",
     "Nutritional protocols for vascular support",
@@ -39,11 +39,11 @@ export default function VaricoseVeinReliefKolkata() {
 
   const whyChooseUs = [
     "94% success rate in improving venous circulation",
-    "Non-invasive treatment without surgical risks",
-    "Natural approach addressing underlying causes",
-    "Comprehensive vascular health assessment",
+    "Non-invasive treatment — no stripping or laser as the first plan",
+    "Work on valves, inflammation, and how long you stand, not only the look of the vein",
+    "Vascular assessment that looks at valves, inflammation, and load",
     "Over 2,500 patients successfully treated",
-    "Long-term vein health maintenance protocols"
+    "Habits that keep the legs from swelling again after a Kolkata day"
   ];
 
   const preventionTips = [
@@ -70,7 +70,7 @@ export default function VaricoseVeinReliefKolkata() {
                 Varicose Vein Relief in Kolkata
               </h1>
               <p className="text-xl text-blue-200 mb-6">
-                Reduce Pain, Swelling, and Discomfort Naturally
+                Heavy, aching legs after a long day — treated in Gariahat without vein surgery
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
@@ -111,11 +111,7 @@ export default function VaricoseVeinReliefKolkata() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Varicose Veins</h2>
               <p className="text-gray-700 leading-relaxed">
-                Varicose veins are enlarged, twisted veins that commonly appear in the legs and feet. They occur when 
-                vein valves become weak or damaged, causing blood to pool and veins to stretch. While often considered 
-                a cosmetic concern, varicose veins can cause significant discomfort and lead to serious complications. 
-                At OPTM Healthcare Kolkata, we offer natural, non-invasive treatments that address the root causes 
-                and provide lasting relief.
+                Varicose veins are enlarged, twisted veins, usually in the legs. Valves inside the vein fail. Blood pools. The vein stretches. It is not only a cosmetic issue. Legs ache after standing at a shop on Rash Behari Avenue. Ankles swell by evening. At OPTM Healthcare, 145 Rash Behari Avenue, Gariahat, we treat circulation and vein-wall strength without surgery. Pain and heaviness often ease in weeks 2–4. Swelling drops by months 2–3. Call +91-33-4008-5555.
               </p>
             </motion.section>
 
@@ -129,14 +125,11 @@ export default function VaricoseVeinReliefKolkata() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What are Varicose Veins?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  Varicose veins develop when the small valves inside veins stop working properly. In healthy veins, 
-                  these valves ensure blood flows toward the heart. When valves weaken or are damaged, blood can flow 
-                  backward and collect in the vein, causing it to enlarge and become varicose.
+                  In a healthy vein, small valves keep blood moving toward the heart. When those valves weaken, blood 
+                  runs backward and collects. The vein balloons and twists. Heat, long standing, and pregnancy make it worse.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  The condition affects approximately 35% of people in the United States, with women being twice as 
-                  likely as men to develop varicose veins. Beyond cosmetic concerns, untreated varicose veins can lead 
-                  to blood clots, skin ulcers, and chronic venous insufficiency.
+                  About 35% of people are affected, and women see it twice as often as men. Left untreated, varicose veins can lead to clots, skin ulcers, and chronic venous insufficiency. That is why we treat them in Gariahat before the skin changes.
                 </p>
                 
                 <div className="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-lg">
@@ -190,13 +183,12 @@ export default function VaricoseVeinReliefKolkata() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Holistic Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How We Treat Varicose Veins in Gariahat</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  At OPTM Healthcare Kolkata, we treat varicose veins by addressing the underlying vascular health issues. 
-                  Our comprehensive approach focuses on improving circulation, strengthening vein walls, and reducing 
-                  inflammation through natural, non-invasive methods that provide lasting results.
+                  At Gariahat we work on circulation, vein-wall strength, and inflammation. Phytotherapy, movement, 
+                  lymphatic drainage. No stripping. No laser as a first step. The aim is legs that do not throb after a Kolkata day on your feet.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -244,8 +236,7 @@ export default function VaricoseVeinReliefKolkata() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                While some risk factors like genetics can't be changed, many lifestyle modifications can prevent varicose 
-                veins from developing or worsening. Our natural approach emphasizes sustainable vascular health practices.
+                You cannot change family history. You can change how long you stand still, whether the legs get elevated at night, and whether you walk. These habits hold the result:
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (

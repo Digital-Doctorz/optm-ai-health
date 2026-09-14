@@ -20,7 +20,8 @@ export const keywordUrls = {
   
   // Location-based keywords
   "Pain Management Delhi": "/pain-management-delhi",
-  "Pain Management Kolkata": "/pain-management-kolkata", 
+  "Pain Management Kolkata": "/pain-management-kolkata",
+  "Pain Management Panchkula": "/pain-management-panchkula", 
   
   // Condition-specific keywords - Delhi
   "Osteoarthritis Treatment Delhi": "/delhi-osteoarthritis-clinic",

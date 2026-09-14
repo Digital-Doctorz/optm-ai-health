@@ -60,7 +60,7 @@ export default function CartilageRegenerationKnee() {
               <span className="text-emerald-200">Knee Cartilage Naturally</span>
             </h1>
             <p className="text-xl text-emerald-100 max-w-3xl mx-auto mb-8">
-              The molecular science behind cartilage repair — and how OPTM's phyto-molecular protocol triggers genuine regrowth without PRP, stem cells, or surgery.
+              Cartilage cells can rebuild matrix if the joint fluid is clean and the load is fair. That is the science. No PRP. No stem-cell invoice. No scalpel for Grade 1–3.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-emerald-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-emerald-50 transition-all shadow-lg">
@@ -221,7 +221,7 @@ export default function CartilageRegenerationKnee() {
               <Link key={city} to={href} className="bg-white rounded-xl border border-emerald-200 p-4 hover:border-emerald-400 hover:shadow-md transition-all">
                 <div className="font-bold text-emerald-700 mb-1">{city}</div>
                 <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-emerald-600 mt-2 font-medium">Cartilage Repair Clinic â†’</div>
+                <div className="text-xs text-emerald-600 mt-2 font-medium">Cartilage Repair Clinic →</div>
               </Link>
             ))}
           </div>
@@ -234,7 +234,7 @@ export default function CartilageRegenerationKnee() {
           <p className="text-gray-500 text-sm mb-4">Continue in this series</p>
           <div className="flex flex-wrap justify-center gap-3">
             {[
-              ["/non-surgical-knee-guide", "â† Pillar Guide"],
+              ["/non-surgical-knee-guide", "← Pillar Guide"],
               ["/knee-oa-natural-treatment", "OA Natural Treatment"],
               ["/avoid-knee-replacement", "Avoid Knee Replacement"],
               ["/phytotherapy-knee-pain", "Phytotherapy for Knee Pain"],
@@ -250,8 +250,8 @@ export default function CartilageRegenerationKnee() {
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-emerald-600 to-teal-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-4">Start Your Cartilage Repair Journey</h2>
-          <p className="text-emerald-100 mb-8">Includes 60+ biomarker tests, expert assessment, and a personalised phyto-molecular repair protocol.</p>
+          <h2 className="text-3xl font-bold mb-4">Start With Markers, Not a Stem-Cell Brochure</h2>
+          <p className="text-emerald-100 mb-8">60+ blood tests, exam, and a repair protocol — or a referral if the cartilage is already gone.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-emerald-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-emerald-50 transition-all shadow-xl">
             Book My Assessment
           </button>

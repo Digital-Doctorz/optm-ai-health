@@ -28,21 +28,21 @@ export default function FibrosisMassagePanchkula() {
   ];
 
   const optmApproach = [
-    "Advanced biomarker assessment for fibrosis extent",
-    "Specialized manual therapy techniques for tissue breakdown",
-    "Natural anti-fibrotic phytotherapy protocols",
-    "Targeted movement therapy to restore flexibility",
-    "Ultrasonic therapy for deep tissue penetration",
-    "Nutritional support for healthy tissue regeneration"
+    "Biomarker assessment of how much fibrosis is still active",
+    "Manual therapy aimed at breaking down stuck scar",
+    "Anti-fibrotic phytotherapy",
+    "Movement work so the tissue stays mobile after it releases",
+    "Ultrasound for deeper, older scars",
+    "Nutrition that supports tissue repair instead of more scarring"
   ];
 
   const whyChooseUs = [
-    "93% success rate in reducing fibrotic tissue",
-    "Non-invasive treatment without surgical risks",
-    "Specialized techniques for scar tissue breakdown",
-    "Comprehensive approach addressing root causes",
-    "Over 1,800 patients with improved mobility",
-    "Long-term tissue health maintenance protocols"
+    "93% success at reducing fibrotic tissue",
+    "No surgery, no extra scar from treating the last one",
+    "Hands-on work written for scar, not a general massage",
+    "We treat the inflammation that keeps laying down fibre",
+    "Over 1,800 patients with better movement",
+    "A plan so the tissue does not stiffen again after you leave"
   ];
 
   const preventionTips = [
@@ -65,11 +65,11 @@ export default function FibrosisMassagePanchkula() {
                 Fibrosis Massage Therapy in Panchkula
               </h1>
               <p className="text-xl text-indigo-200 mb-6">
-                Break Down Scar Tissue for Better Movement
+                Scar tissue that will not stretch — treated in Sector 11
               </p>
               <button onClick={() => window.location.href = 'tel:+919988623407'} className="bg-white text-indigo-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-indigo-50 transition-all shadow-lg flex items-center">
                 <Calendar className="w-5 h-5 mr-2" />
-                Book Your Consultation Today
+                Book Consultation
               </button>
             </motion.div>
             <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.6, delay: 0.2 }} className="text-center">
@@ -90,7 +90,7 @@ export default function FibrosisMassagePanchkula() {
             <motion.section initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="bg-white rounded-xl p-8 shadow-lg">
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Fibrosis</h2>
               <p className="text-gray-700 leading-relaxed">
-                Fibrosis is the formation of excess fibrous connective tissue in response to injury, inflammation, or damage. This can lead to stiff, painful scar tissue that restricts movement and causes chronic discomfort. At OPTM Healthcare Panchkula, we offer specialized, non-invasive fibrosis therapy designed to break down this restrictive tissue, restore flexibility, and relieve associated pain, helping you regain your quality of life.
+                Fibrosis is extra scar tissue. After surgery, injury, or months of inflammation, the body lays down fibres that should have stopped. They do not. The area goes stiff, the nerve gets trapped, and movement starts to hurt. In Sector 11 we treat that tissue with our hands and with plant compounds that slow the fibrosis — not another operation to cut it out.
               </p>
             </motion.section>
 
@@ -98,10 +98,10 @@ export default function FibrosisMassagePanchkula() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What is Fibrosis?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  While scar tissue is a natural part of healing, fibrosis occurs when this process becomes excessive or uncontrolled. The resulting tissue is less flexible than normal tissue and can bind muscles, nerves, and joints, leading to a host of problems. It's common after surgery, significant injuries, or in conditions with chronic inflammation.
+                  Scar tissue is part of healing. Fibrosis is that process refusing to switch off. The new tissue is tougher than muscle, so it glues layers together — muscle to nerve, tendon to skin. After a knee surgery, a fracture, or years of inflammation, that glue is often the reason you still cannot bend the joint.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  Our advanced approach at the Panchkula clinic uses a combination of targeted manual therapies and natural anti-fibrotic agents. This helps to remodel the scar tissue, making it more pliable and functional, while our AI-diagnostics identify the underlying inflammation driving the fibrosis.
+                  At the Panchkula clinic we combine hands-on work with anti-fibrotic plant compounds. The scar has to become pliable again. The blood test tells us whether leftover inflammation is still feeding the fibrosis — if it is, massage alone will not hold.
                 </p>
                 <div className="bg-gray-100 border-l-4 border-gray-500 p-4 rounded-r-lg">
                   <h3 className="font-semibold text-gray-800 mb-2">Common Contributing Factors:</h3>
@@ -132,7 +132,7 @@ export default function FibrosisMassagePanchkula() {
               </div>
               <div className="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
                 <p className="text-red-800 font-semibold">
-                  Early Treatment Benefits: Addressing fibrosis early can prevent the formation of dense, hard-to-treat scar tissue and can significantly improve long-term mobility and comfort.
+                  Treat it early. Fresh fibrosis is softer. Wait a year and you are fighting rope. Call +91-99886-23407 if a scar from surgery or injury still dictates how you move.
                 </p>
               </div>
             </motion.section>
@@ -140,11 +140,11 @@ export default function FibrosisMassagePanchkula() {
             <motion.section initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.6 }} className="bg-white rounded-xl p-8 shadow-lg">
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Holistic Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How We Treat Fibrosis Here</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  Our fibrosis therapy in Panchkula is a specialized program designed to gently but effectively remodel restrictive scar tissue and restore healthy function.
+                  Fibrosis work in Panchkula is slow and specific. We remodel the scar until it moves like tissue again, then we keep it that way with movement and the blood work.
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {optmApproach.map((approach, index) => (
@@ -197,13 +197,13 @@ export default function FibrosisMassagePanchkula() {
           <div className="lg:col-span-1">
             <div className="sticky top-8 space-y-6">
               <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6, delay: 1 }} className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-indigo-600">
-                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Restore Your Mobility</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Get the Scar Moving</h3>
                 <div className="text-center mb-6">
-                  <div className="text-gray-600">Complete Tissue Health Assessment</div>
+                  <div className="text-gray-600">Tissue assessment in Sector 11</div>
                 </div>
                 <button onClick={() => window.location.href = 'tel:+919988623407'} className="w-full bg-gradient-to-r from-indigo-600 to-purple-700 text-white font-bold py-4 px-6 rounded-full hover:from-indigo-700 hover:to-purple-800 transition-all shadow-lg text-lg mb-4">
                   <Calendar className="w-5 h-5 mr-2 inline" />
-                  Book Your Consultation
+                  Book Consultation
                 </button>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-center text-gray-700">
@@ -212,7 +212,7 @@ export default function FibrosisMassagePanchkula() {
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Star className="w-4 h-4 mr-2 text-yellow-400" />
-                    <span>Specialists in Fibrosis & Scar Tissue Release</span>
+                    <span>Scar and fibrosis work — Sector 11, Panchkula</span>
                   </div>
                 </div>
               </motion.div>
