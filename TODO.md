@@ -1,0 +1,7 @@
+- [ ] Initialize todo list and explore files
+- [ ] Examine `src/seo/schema.js` for "what is", "how-to", and "FAQ" structure
+- [ ] Examine `src/seo/faq-data.js` for AI extraction suitability
+- [ ] Check for passage-level answer blocks on condition pages
+- [ ] Locate and evaluate `/pricing.md` and check integration
+- [ ] Review `public/robots.txt` for AI crawler policies
+- [ ] Provide summary and actionable improvements
