@@ -12,7 +12,7 @@ export default function SciaticaTreatmentPanchkula() {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
     "name": "Sciatica Treatment in Panchkula - Natural Relief Without Surgery",
-    "description": "Advanced AI-powered sciatica treatment in Panchkula. 95% success rate with natural nerve healing therapy. Relief from leg pain, numbness, and tingling without invasive procedures.",
+    "description": "Sciatica treatment in Sector 11, Panchkula. 95% success treating nerve pain without surgery or injections.",
     "medicalSpecialty": "Neurology"
   };
 
@@ -20,7 +20,7 @@ export default function SciaticaTreatmentPanchkula() {
     {
       type: "Acute Sciatica",
       duration: "Less than 6 weeks",
-      description: "Sudden onset of sharp, shooting pain down the leg. Usually triggered by a specific event like lifting, twisting, or prolonged sitting.",
+      description: "A sudden shoot down the leg after a lift, a twist, or a long sit. This is the version that still responds fast if you treat it now.",
       commonCauses: ["Herniated disc", "Muscle spasm", "Acute inflammation", "Piriformis syndrome"],
       successRate: "98%",
       recoveryTime: "4-6 weeks",
@@ -29,7 +29,7 @@ export default function SciaticaTreatmentPanchkula() {
     {
       type: "Chronic Sciatica",
       duration: "More than 12 weeks",
-      description: "Persistent or recurring nerve pain lasting months or years. Often accompanied by weakness, numbness, and functional limitations.",
+      description: "Months or years of the same nerve. Weakness and numbness often sit beside it. Chronic does not mean hopeless. It means the inflammation was never treated.",
       commonCauses: ["Degenerative disc disease", "Spinal stenosis", "Chronic inflammation", "Muscle degeneration"],
       successRate: "95%",
       recoveryTime: "8-12 weeks",
@@ -38,7 +38,7 @@ export default function SciaticaTreatmentPanchkula() {
     {
       type: "Neurogenic Sciatica",
       duration: "Variable",
-      description: "True nerve compression causing radiating pain, numbness, tingling, and weakness following the sciatic nerve pathway.",
+      description: "A real compressed nerve. Pain, numbness, tingling, weakness along the sciatic path — buttock to foot — not a hip that is pretending.",
       commonCauses: ["Disc herniation", "Bone spurs", "Spinal stenosis", "Spondylolisthesis"],
       successRate: "93%",
       recoveryTime: "10-12 weeks",
@@ -47,7 +47,7 @@ export default function SciaticaTreatmentPanchkula() {
     {
       type: "Referred Pain (Pseudo-Sciatica)",
       duration: "Variable",
-      description: "Leg pain mimicking sciatica but originating from muscles, joints, or other structures rather than nerve compression.",
+      description: "Leg pain that looks like sciatica but comes from piriformis, SI joint, or hip. Treat the disc and you will fail. We check which one you actually have.",
       commonCauses: ["Piriformis syndrome", "Sacroiliac dysfunction", "Myofascial pain", "Hip problems"],
       successRate: "97%",
       recoveryTime: "6-8 weeks",
@@ -56,21 +56,21 @@ export default function SciaticaTreatmentPanchkula() {
   ];
 
   const symptoms = [
-    { symptom: "Sharp, shooting pain from lower back down the leg", severity: "Very Common", icon: "âš¡", location: "Buttock to foot" },
-    { symptom: "Burning or tingling sensation (pins and needles)", severity: "Very Common", icon: "ðŸ”¥", location: "Leg and foot" },
-    { symptom: "Numbness in leg or foot", severity: "Common", icon: "ðŸ¦µ", location: "Specific dermatomes" },
-    { symptom: "Muscle weakness in affected leg", severity: "Concerning", icon: "ðŸ’ª", location: "Calf, foot, toes" },
-    { symptom: "Pain worse with sitting, standing, or walking", severity: "Very Common", icon: "ðŸ’º", location: "Entire pathway" },
-    { symptom: "Difficulty lifting foot (foot drop)", severity: "Advanced", icon: "âš ï¸", location: "Ankle/foot" },
-    { symptom: "Loss of reflexes in leg", severity: "Advanced", icon: "ðŸ”´", location: "Knee or ankle" },
-    { symptom: "Bowel or bladder dysfunction", severity: "EMERGENCY", icon: "ðŸš¨", location: "Cauda equina syndrome" }
+    { symptom: "Sharp, shooting pain from lower back down the leg", severity: "Very Common", icon: "⚡", location: "Buttock to foot" },
+    { symptom: "Burning or tingling sensation (pins and needles)", severity: "Very Common", icon: "🔥", location: "Leg and foot" },
+    { symptom: "Numbness in leg or foot", severity: "Common", icon: "🦵", location: "Specific dermatomes" },
+    { symptom: "Muscle weakness in affected leg", severity: "Concerning", icon: "💪", location: "Calf, foot, toes" },
+    { symptom: "Pain worse with sitting, standing, or walking", severity: "Very Common", icon: "💺", location: "Entire pathway" },
+    { symptom: "Difficulty lifting foot (foot drop)", severity: "Advanced", icon: "⚠️", location: "Ankle/foot" },
+    { symptom: "Loss of reflexes in leg", severity: "Advanced", icon: "🔴", location: "Knee or ankle" },
+    { symptom: "Bowel or bladder dysfunction", severity: "EMERGENCY", icon: "🚨", location: "Cauda equina syndrome" }
   ];
 
   const rootCauses = [
     {
       icon: Target,
       title: "Herniated Disc (Most Common - 90%)",
-      description: "A ruptured or bulging disc in the lumbar spine compresses the sciatic nerve root. Our AI biomarker testing identifies disc inflammation markers (MMP-3, COMP) and muscle enzyme imbalances that predict disc integrity.",
+      description: "A bulge or rupture at L4–L5 or L5–S1 sits on the nerve root. We measure MMP-3, COMP, and muscle enzymes — markers of disc and muscle trouble the MRI will not date for you.",
       scientificBasis: "Studies show 90% of sciatica cases involve disc herniation at L4-L5 or L5-S1 levels. Disc degeneration starts years before symptoms appear.",
       treatment: "Natural anti-inflammatory phytotherapy reduces disc swelling without steroids. Targeted exercises decompress nerve roots.",
       color: "from-red-500 to-orange-500"
@@ -78,7 +78,7 @@ export default function SciaticaTreatmentPanchkula() {
     {
       icon: Brain,
       title: "Spinal Stenosis",
-      description: "Narrowing of the spinal canal or nerve root foramen due to age-related changes, bone spurs, or ligament thickening. Our testing measures inflammatory markers driving stenosis progression.",
+      description: "The canal or the exit hole narrows — bone spur, thick ligament, age. We measure the inflammation that is making that narrowing worse, not only the millimetres on the scan.",
       scientificBasis: "Affects 10% of population over 50. Stenosis causes chronic nerve compression leading to progressive symptoms.",
       treatment: "Biomarker-guided therapy prevents stenosis progression. Movement protocols improve spinal canal space.",
       color: "from-blue-500 to-cyan-500"
@@ -86,7 +86,7 @@ export default function SciaticaTreatmentPanchkula() {
     {
       icon: Activity,
       title: "Piriformis Syndrome",
-      description: "The piriformis muscle in the buttock becomes tight or inflamed, compressing the sciatic nerve. Often misdiagnosed as disc herniation.",
+      description: "A tight piriformis in the buttock can crush the sciatic nerve. It is often called a disc. It is not. The treatment is completely different.",
       scientificBasis: "Accounts for 6-8% of sciatica cases. Muscle trigger points and fascial restrictions cause nerve irritation.",
       treatment: "Specialized manual therapy releases piriformis tension. Natural muscle relaxants without sedative side effects.",
       color: "from-purple-500 to-pink-500"
@@ -94,7 +94,7 @@ export default function SciaticaTreatmentPanchkula() {
     {
       icon: Heart,
       title: "Inflammatory Cascade",
-      description: "Chronic inflammation (elevated CRP, IL-6, TNF-alpha) sensitizes nerve tissue, amplifying pain signals. Our biomarker analysis quantifies inflammation severity.",
+      description: "High CRP, IL-6, TNF-alpha make the nerve scream at a small squeeze. That is why a modest bulge can hurt like a disaster. We measure that inflammation.",
       scientificBasis: "Pro-inflammatory cytokines increase nerve sensitivity by 200-300%, explaining why minor compression causes severe pain.",
       treatment: "Phyto-molecular therapy targets specific inflammatory pathways. Reduces nerve sensitivity without NSAIDs.",
       color: "from-green-500 to-emerald-500"
@@ -111,7 +111,7 @@ export default function SciaticaTreatmentPanchkula() {
     {
       step: "01",
       title: "AI Nerve Function & Biomarker Analysis",
-      description: "Comprehensive assessment including nerve conduction evaluation, reflex testing, and blood biomarker analysis (CRP, ESR, inflammatory cytokines, muscle enzymes). AI algorithms determine exact nerve compression level and inflammation severity.",
+      description: "Reflexes, nerve function, and blood: CRP, ESR, cytokines, muscle enzymes. The AI names the level and how inflamed the nerve is — so we do not treat L5 when it is S1.",
       duration: "Day 1",
       icon: Brain,
       outcomes: ["Identifies precise nerve root involvement", "Quantifies inflammation levels", "Predicts recovery timeline"]
@@ -119,7 +119,7 @@ export default function SciaticaTreatmentPanchkula() {
     {
       step: "02",
       title: "Nerve Decompression Therapy",
-      description: "Specialized manual therapy techniques and postural corrections to reduce nerve compression. Natural anti-inflammatory phytotherapy penetrates deep into affected tissues, reducing disc swelling and nerve irritation.",
+      description: "Hands-on work and posture to take pressure off the nerve. Phytotherapy into the inflamed disc and root. Swelling down, irritation down — without an epidural.",
       duration: "Weeks 1-4",
       icon: Target,
       outcomes: ["Reduces disc bulge/herniation", "Decreases nerve inflammation", "Improves spinal alignment"]
@@ -127,7 +127,7 @@ export default function SciaticaTreatmentPanchkula() {
     {
       step: "03",
       title: "Nerve Healing & Regeneration",
-      description: "Evidence-based nerve regeneration protocols using natural compounds that promote myelin repair and axonal healing. Addresses underlying metabolic factors affecting nerve health.",
+      description: "Then we treat the nerve itself — myelin and axon — and the metabolic problem that is stopping it healing. Pain eases first. Numbness takes longer. That is normal.",
       duration: "Weeks 4-8",
       icon: Heart,
       outcomes: ["Accelerates nerve tissue repair", "Restores nerve conduction", "Reduces neuropathic pain"]
@@ -135,7 +135,7 @@ export default function SciaticaTreatmentPanchkula() {
     {
       step: "04",
       title: "Core Strengthening & Prevention",
-      description: "Targeted exercises to strengthen core, paraspinal, and gluteal muscles. Prevents recurrence by correcting biomechanical dysfunctions and improving spinal stability.",
+      description: "Core, paraspinals, glutes. Recurrence is usually the same weak pattern coming back. We fix that before we discharge you.",
       duration: "Weeks 8-12",
       icon: Activity,
       outcomes: ["Prevents future episodes", "Restores normal movement patterns", "Long-term spinal health"]
@@ -194,31 +194,31 @@ export default function SciaticaTreatmentPanchkula() {
   const faqs = [
     {
       question: "How quickly can I expect relief from sciatica pain?",
-      answer: "Most patients experience significant pain reduction within 2-3 weeks of starting treatment. Complete resolution typically occurs in 8-12 weeks depending on severity. Acute sciatica (less than 6 weeks duration) responds faster than chronic cases, but even long-standing sciatica shows excellent improvement with our protocol."
+      answer: "Pain often drops in 2–3 weeks. Full settle is usually 8–12 weeks. Acute (under six weeks) moves faster. Long-standing sciatica still responds — it just takes the full course."
     },
     {
       question: "Can sciatica be cured without surgery?",
-      answer: "Yes! 95% of sciatica cases resolve with proper conservative treatment. Surgery should only be considered for cauda equina syndrome (emergency) or after 12+ weeks of failed conservative care. Our natural protocol addresses the root cause—disc inflammation and nerve compression—without surgical risks."
+      answer: "Yes. 95% of sciatica settles without surgery. Theatre is for cauda equina — an emergency — or after 12+ weeks of failed conservative care. We treat disc inflammation and compression. That is the cause in most people."
     },
     {
       question: "Why is OPTM's treatment more effective than pain medications?",
-      answer: "Pain medications (NSAIDs, opioids, gabapentin) only mask symptoms without healing the underlying nerve damage. They carry significant side effects and addiction risks. Our biomarker-guided therapy actually heals inflamed discs and compressed nerves, providing lasting relief without harmful drugs."
+      answer: "NSAIDs, opioids, gabapentin hide the signal. They do not heal the disc or the nerve. They also have a bill: stomach, sleep, habit. We treat the inflamed disc and the compressed nerve so the tablet is not a lifestyle."
     },
     {
       question: "Will the numbness and tingling go away?",
-      answer: "Yes, in most cases. As nerve compression reduces and inflammation resolves, sensory symptoms (numbness, tingling) typically improve. Nerve regeneration takes longer than pain relief—expect gradual improvement over 8-12 weeks. Our nerve healing protocols accelerate this process significantly."
+      answer: "Usually yes. Numbness and tingling follow after pain, because the nerve has to grow back. Give it 8–12 weeks. We treat the nerve, not only the pain, so this is not a surprise delay."
     },
     {
       question: "What causes sciatica to keep coming back?",
-      answer: "Recurrence happens when underlying muscle weakness, poor posture, and biomechanical dysfunction aren't addressed. Our comprehensive approach strengthens supporting muscles, corrects movement patterns, and heals disc tissue—reducing recurrence rate to just 8% compared to 40% with injections."
+      answer: "It comes back when the muscle and the posture were never treated. We strengthen the support, correct how you move, and treat the disc. Recurrence here is about 8%. After injections it is about 40%."
     },
     {
       question: "Can I continue my normal activities during treatment?",
-      answer: "Yes, with modifications. We provide specific activity guidelines based on your symptoms. Generally, avoid prolonged sitting, heavy lifting, and twisting. Walking and gentle movement actually help healing. Most patients return to full activities within 8-12 weeks."
+      answer: "Yes, with edits. Do not sit for hours, do not lift heavy, do not twist. Walk. Movement helps the disc. Most people are back to a full week in 8–12 weeks."
     },
     {
       question: "How do I know if I need emergency care?",
-      answer: "Seek immediate emergency care if you experience: loss of bowel/bladder control, saddle anesthesia (numbness in groin/buttocks), bilateral leg weakness, or rapidly progressive weakness. These indicate cauda equina syndrome—a surgical emergency. For other symptoms, our assessment can determine urgency."
+      answer: "Go to emergency if you lose bowel or bladder control, go numb in the saddle area, or both legs weaken fast. That is cauda equina — surgery, now. For the rest, we can tell you how urgent it is. Call +91-99886-23407."
     }
   ];
 
@@ -241,7 +241,7 @@ export default function SciaticaTreatmentPanchkula() {
               className="text-center mb-8"
             >
               <div className="inline-block bg-white/10 backdrop-blur-sm px-6 py-2 rounded-full text-sm font-bold mb-4">
-                âš¡ Sciatica & Nerve Pain Treatment
+                ⚡ Sciatica & Nerve Pain Treatment
               </div>
               
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
@@ -252,7 +252,7 @@ export default function SciaticaTreatmentPanchkula() {
               </h1>
 
               <p className="text-xl md:text-2xl text-purple-100 mb-8 leading-relaxed">
-                95% success rate with natural nerve healing therapy â€¢ Relief in 8-12 weeks â€¢ Serving Panchkula, Chandigarh & Tricity
+                95% of sciatica we treat settles without surgery. Most in 8–12 weeks. Sector 11, for Panchkula, Chandigarh, and Tricity. Call +91-99886-23407.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
@@ -323,7 +323,7 @@ export default function SciaticaTreatmentPanchkula() {
                 Understanding Different Types of Sciatica
               </h2>
               <p className="text-xl text-gray-600">
-                Accurate diagnosis determines the most effective treatment approach
+                Disc, stenosis, piriformis, or a fake sciatica from the hip. Wrong name, wrong treatment.
               </p>
             </div>
 
@@ -383,7 +383,7 @@ export default function SciaticaTreatmentPanchkula() {
                 Sciatica Symptoms & Nerve Pathways
               </h2>
               <p className="text-xl text-gray-600">
-                Understanding where pain travels helps identify the affected nerve root
+                Where the pain travels tells us which root is involved. That map matters more than a generic “sciatica” label.
               </p>
             </div>
 
@@ -444,7 +444,7 @@ export default function SciaticaTreatmentPanchkula() {
                 Root Causes of Sciatica
               </h2>
               <p className="text-xl text-gray-600">
-                Identifying the underlying cause enables targeted, effective treatment
+                A disc, a tight piriformis, and an inflamed nerve are three different jobs.
               </p>
             </div>
 
@@ -490,7 +490,7 @@ export default function SciaticaTreatmentPanchkula() {
                 OPTM's 4-Step Sciatica Recovery Protocol
               </h2>
               <p className="text-xl text-gray-600">
-                Comprehensive nerve healing approach for lasting relief
+                Four steps. Measure the nerve, take pressure off it, let it heal, then stop it happening again.
               </p>
             </div>
 
@@ -551,7 +551,7 @@ export default function SciaticaTreatmentPanchkula() {
                 Compare Treatment Options
               </h2>
               <p className="text-xl text-gray-600">
-                Why natural nerve healing outperforms conventional treatments
+                Epidural, tablets, microdiscectomy — compared with what we do in Sector 11.
               </p>
             </div>
 
@@ -643,7 +643,7 @@ export default function SciaticaTreatmentPanchkula() {
               Ready to End Your Sciatica Pain?
             </h2>
             <p className="text-xl mb-8">
-              Join hundreds who've achieved lasting nerve pain relief with our natural, AI-powered protocol
+              Hundreds of sciatica cases in this clinic. Call +91-99886-23407 if the leg still shoots.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">

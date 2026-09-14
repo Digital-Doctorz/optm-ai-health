@@ -39,7 +39,7 @@ import { normalizePath, toCanonicalPath } from './src/seo/constants.js';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const PORT = 5274;
+const PORT = Number(process.env.PRERENDER_PORT) || 5276;
 const BASE_URL = `http://localhost:${PORT}`;
 const RENDER_SETTLE_MS = 3000; // Allow all lazy components + MetaTagsManager to complete
 const NETWORKIDLE_TIMEOUT_MS = 15000;
@@ -100,9 +100,11 @@ async function prerender() {
       console.log(`✓ Local server: ${BASE_URL}`);
       resolve(s);
     });
+    s.keepAliveTimeout = 120000;
+    s.headersTimeout = 125000;
     s.on('error', (err) => {
       console.error(`✗ Express server error: ${err.message}`);
-      reject(err);
+      if (!s.listening) reject(err);
     });
   });
 
@@ -170,7 +172,7 @@ async function prerender() {
     process.exit(0);
   }
 
-  const CONCURRENCY = 5;
+  const CONCURRENCY = Number(process.env.PRERENDER_CONCURRENCY) || 2;
   const queue = [...routes];
 
   async function renderWorker(workerId) {
@@ -212,27 +214,29 @@ async function prerender() {
         // Abort unneeded resources to optimize rendering speed
         await page.setRequestInterception(true);
         page.on('request', (request) => {
-          const type = request.resourceType();
-          const reqUrl = request.url();
+          if (request.isInterceptResolutionHandled()) return;
+          try {
+            const type = request.resourceType();
+            const reqUrl = request.url();
 
-          // Abort images and media to speed up rendering, but allow fonts
-          // (some UI needs fonts to render complete layout)
-          if (type === 'image' || type === 'media') {
-            return request.abort();
+            if (type === 'image' || type === 'media') {
+              return request.abort();
+            }
+
+            if (
+              reqUrl.includes('googletagmanager.com') ||
+              reqUrl.includes('google-analytics.com') ||
+              reqUrl.includes('facebook.net') ||
+              reqUrl.includes('connect.facebook.net') ||
+              reqUrl.includes('doubleclick.net')
+            ) {
+              return request.abort();
+            }
+
+            request.continue();
+          } catch {
+            // Request may already be resolved if the page navigated away.
           }
-
-          // Abort analytics / tracking scripts
-          if (
-            reqUrl.includes('googletagmanager.com') ||
-            reqUrl.includes('google-analytics.com') ||
-            reqUrl.includes('facebook.net') ||
-            reqUrl.includes('connect.facebook.net') ||
-            reqUrl.includes('doubleclick.net')
-          ) {
-            return request.abort();
-          }
-
-          request.continue();
         });
 
         // Navigate — wait for domcontentloaded
@@ -324,6 +328,7 @@ async function prerender() {
         if (page) {
           await page.close().catch(() => {});
         }
+        await new Promise((r) => setTimeout(r, 150));
       }
     }
   }

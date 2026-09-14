@@ -40,11 +40,11 @@ export default function KneeJointDegenerationTherapyKolkata() {
 
   const whyChooseUs = [
     "92% success rate in improving knee function",
-    "Non-surgical, natural regeneration methods",
-    "Advanced AI diagnostics for precise treatment",
-    "Specialized knee restoration protocols",
+    "Non-surgical work on cartilage and the muscles that spare the joint",
+    "AI joint analysis before we treat, so the plan matches the grade of wear",
+    "Knee protocols used at the Gariahat clinic, not a one-size physio sheet",
     "Over 12,000 knee patients treated successfully",
-    "Comprehensive approach to long-term joint health"
+    "A plan that keeps the knee working after the pain eases"
   ];
 
   const preventionTips = [
@@ -71,7 +71,7 @@ export default function KneeJointDegenerationTherapyKolkata() {
                 Knee Pain Specialist Kolkata – Reverse Joint Degeneration Naturally
               </h1>
               <p className="text-xl text-teal-200 mb-6">
-                Strengthen and Restore Knee Function Naturally
+                Worn cartilage, treated in Gariahat — without jumping to replacement
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
@@ -112,7 +112,9 @@ export default function KneeJointDegenerationTherapyKolkata() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Knee Joint Degeneration</h2>
               <p className="text-gray-700 leading-relaxed">
-                Knee joint degeneration is a progressive condition where the cartilage that cushions your knee joint gradually breaks down, leading to pain, stiffness, and reduced mobility. This condition affects millions of people worldwide and can significantly impact your quality of life. At OPTM Healthcare Kolkata, we specialize in natural, non-surgical approaches to restore knee function and help you regain an active, pain-free lifestyle.
+                Knee joint degeneration is the slow wearing of the cartilage that cushions the joint. Stairs hurt. Sitting cross-legged at a family function becomes a calculation. The US National Institute of Arthritis and Musculoskeletal and Skin Diseases has a clear overview of osteoarthritis at{' '}
+                <a href="https://www.niams.nih.gov/health-topics/osteoarthritis" className="text-teal-700 underline" target="_blank" rel="noopener noreferrer">niams.nih.gov</a>.
+                At OPTM Healthcare, 145 Rash Behari Avenue, Gariahat, we treat this without starting at replacement surgery. Pain and swelling often ease in weeks 1–3. Daily function is the 10–16 week mark. Cartilage support is a 4–6 month job. Call +91-33-4008-5555.
               </p>
             </motion.section>
 
@@ -126,10 +128,10 @@ export default function KneeJointDegenerationTherapyKolkata() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What is Knee Joint Degeneration?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  Knee joint degeneration, often associated with osteoarthritis, occurs when the smooth cartilage that covers the ends of bones in your knee joint wears away. This cartilage acts as a shock absorber and allows bones to glide smoothly over each other. When it deteriorates, bones may rub against each other, causing pain, swelling, and stiffness.
+                  This is usually osteoarthritis: the smooth cartilage on the ends of the bones wears thin. That cartilage is a shock absorber. When it goes, bone rubs on bone. You get pain, swelling, and a knee that will not bend the way it used to — getting out of an auto, climbing the stairs at home in Ballygunge.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  The knee is a complex joint consisting of three bones: the femur (thigh bone), tibia (shin bone), and patella (kneecap). It's also supported by ligaments, tendons, and menisci (cartilage pads). Degeneration can affect any of these structures, but cartilage loss is typically the primary concern.
+                  The knee is three bones — femur, tibia, kneecap — held by ligaments, tendons, and menisci. Degeneration can touch any of those. Cartilage loss is still the part that changes walking first.
                 </p>
                 
                 <div className="bg-cyan-50 border-l-4 border-cyan-500 p-4 rounded-r-lg">
@@ -181,11 +183,11 @@ export default function KneeJointDegenerationTherapyKolkata() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Natural Knee Restoration Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How We Treat a Worn Knee in Gariahat</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  At OPTM Healthcare Kolkata, we believe in addressing knee degeneration through natural regeneration rather than masking symptoms. Our comprehensive approach combines advanced AI diagnostics with proven natural therapies to stimulate cartilage repair and restore optimal knee function.
+                  At the Gariahat clinic we do not mask a worn knee with tablets. AI joint analysis shows how far the degeneration has gone. Phytotherapy, mobility work, and load correction then support cartilage and the muscles that spare the joint.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -233,7 +235,7 @@ export default function KneeJointDegenerationTherapyKolkata() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Knee Health Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                Maintaining healthy knees requires a proactive approach. These evidence-based strategies can help prevent further degeneration and support your knees throughout life:
+                Weight, quadriceps strength, and footwear decide how much load the knee takes on a Kolkata pavement. Keep these habits after treatment:
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (

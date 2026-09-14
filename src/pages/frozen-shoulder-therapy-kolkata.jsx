@@ -156,19 +156,19 @@ export default function FrozenShoulderPage() {
                   <p className="text-gray-700 leading-relaxed mb-4">{t('frozenShoulder.surgicalProceduresDesc')}</p>
                   <ul className="space-y-2 text-gray-700">
                     <li className="flex items-start">
-                      <span className="text-red-500 mr-2">â€¢</span>
+                      <span className="text-red-500 mr-2">•</span>
                       <span>{t('frozenShoulder.steroidInjections')}</span>
                     </li>
                     <li className="flex items-start">
-                      <span className="text-red-500 mr-2">â€¢</span>
+                      <span className="text-red-500 mr-2">•</span>
                       <span>{t('frozenShoulder.hydrodilatation')}</span>
                     </li>
                     <li className="flex items-start">
-                      <span className="text-red-500 mr-2">â€¢</span>
+                      <span className="text-red-500 mr-2">•</span>
                       <span>{t('frozenShoulder.shoulderManipulation')}</span>
                     </li>
                     <li className="flex items-start">
-                      <span className="text-red-500 mr-2">â€¢</span>
+                      <span className="text-red-500 mr-2">•</span>
                       <span>{t('frozenShoulder.arthroscopy')}</span>
                     </li>
                   </ul>

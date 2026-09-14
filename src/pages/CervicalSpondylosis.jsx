@@ -33,11 +33,11 @@ export default function CervicalSpondylosisPage() {
   };
 
   const faqData = [
-    { question: "Can cervical spondylosis be reversed without surgery?", answer: "Yes. With our AI-guided approach, 93% of cervical spondylosis patients experience significant improvement without surgery. Early intervention yields the best outcomes." },
-    { question: "How long does non-surgical cervical spondylosis treatment take?", answer: "Most patients notice pain relief within 2-3 weeks of starting treatment. Full restoration of neck function typically takes 8-12 weeks." },
-    { question: "What causes cervical spondylosis?", answer: "Cervical spondylosis is caused by age-related wear and tear of the cervical spine, but muscle imbalances, poor posture, and repetitive strain accelerate the condition significantly." },
-    { question: "Is cervical spondylosis treatment safe for older adults?", answer: "Yes. Our natural, non-invasive protocol is particularly suitable for older adults who may not be candidates for surgery. We always conduct a full biomarker assessment first." },
-    { question: "Can cervical spondylosis be cured permanently?", answer: "While the degenerative changes cannot be fully 'reversed,' our treatment can halt progression, significantly reduce pain, and restore function. With ongoing maintenance and proper postural habits, most patients remain symptom-free long-term. We focus on what matters most: your quality of life and pain-free function." },
+    { question: "Can cervical spondylosis be reversed without surgery?", answer: "The discs will not become 20 again. Pain, stiffness, and arm tingling can. 93% of our patients improved without surgery. Earlier is easier." },
+    { question: "How long does non-surgical cervical spondylosis treatment take?", answer: "Pain usually eases in 2–3 weeks. Turning the head without bargaining takes 8–12 weeks for most people." },
+    { question: "What causes cervical spondylosis?", answer: "Age dries the discs. Desk posture, weak deep neck flexors, and old injuries speed it up. The scan shows wear. The muscle is why it sped up." },
+    { question: "Is cervical spondylosis treatment safe for older adults?", answer: "Yes. No incision, no anaesthetic. We still run blood work first. Myelopathy or rapidly worsening weakness is not treated here." },
+    { question: "Can cervical spondylosis be cured permanently?", answer: "We cannot un-wear the bone. We can stop the progression, drop the pain, and get the neck moving. Most people stay well if they keep the postural work. That is the honest version of 'cured.'" },
   ];
 
   useEffect(() => {
@@ -94,7 +94,7 @@ export default function CervicalSpondylosisPage() {
 
             <div className="bg-purple-50 border-2 border-purple-200 rounded-xl p-6 max-w-4xl mx-auto mb-8">
               <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
-                <strong className="text-purple-700">93% of cervical spondylosis patients avoid surgery with OPTM's protocol.</strong> Cervical spondylosis — age-related degeneration of the neck spine — causes chronic neck pain, stiffness, and radiating arm pain. OPTM's AI biomarker diagnostics identify the inflammatory and muscular drivers, then phyto-molecular therapy reverses the degeneration without surgery or steroid injections.
+                <strong className="text-purple-700">93% of our cervical spondylosis patients skip surgery.</strong> The discs and joints in the neck wear. The neck stiffens. Pain can run into the arm. We measure the inflammation and the muscle that should be holding the neck, then treat that — not a steroid shot into the same segment every six months.
               </p>
             </div>
 
@@ -148,13 +148,13 @@ export default function CervicalSpondylosisPage() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">What Is Cervical Spondylosis?</h2>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              Cervical spondylosis is an age-related degenerative condition affecting the cervical spine — the seven vertebrae in your neck. It involves the gradual wear and tear of the intervertebral discs, joints, and bones in the neck region. While it's extremely common (affecting over 85% of people over 60), it can also develop earlier due to poor posture, repetitive strain, or previous injuries.
+              Seven bones in the neck. Discs between them. They dry, thin, and the joints roughen. That is cervical spondylosis. Over 85% of people past 60 have it on a scan. Plenty of 30- and 40-year-olds with a desk and a phone have it too.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              At OPTM Healthcare, we've successfully treated over 8,500 cervical spondylosis patients with a 93% success rate in avoiding surgery. Our approach doesn't just manage symptoms — it addresses the underlying muscle imbalances, disc degeneration, and postural dysfunctions that drive the condition forward.
+              We have treated over 8,500 of these necks. 93% avoided surgery. Painkillers and a soft collar do not rebuild the deep neck flexors that should have been holding the head.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed">
-              Common symptoms include chronic neck pain, stiffness, headaches originating from the neck, numbness or tingling in the arms and hands, and reduced range of motion. When left untreated, cervical spondylosis can progress to cervical radiculopathy (nerve compression) or cervical myelopathy (spinal cord compression), making early intervention critical.
+              Neck pain, morning stiffness, a headache that starts at the base of the skull, tingling in the fingers, a grind when you turn. Leave it, and a nerve can get pinched (radiculopathy) or, rarely, the cord (myelopathy). Myelopathy — clumsy hands, unsteady walking — needs a spine surgeon, not this protocol.
             </p>
             </div>
         </div>
@@ -220,7 +220,7 @@ export default function CervicalSpondylosisPage() {
             <p className="text-lg text-gray-600 mb-8 text-center">Our cervical spondylosis protocol targets the root cause of degeneration, not just the symptoms</p>
             <div className="space-y-4">
               {[
-                { phase: "Week 1–2", title: "AI Biomarker Diagnosis", detail: "Comprehensive blood panel measuring 60+ biomarkers including inflammatory markers (IL-6, CRP, TNF-Î±), muscle age index, and metabolic health indicators. Combined with physical examination and postural assessment." },
+                { phase: "Week 1–2", title: "AI Biomarker Diagnosis", detail: "Blood panel of 60+ markers: IL-6, CRP, TNF-α, muscle age, metabolic health. Plus exam and posture. That is the map, not a guess from the X-ray." },
                 { phase: "Week 2–6", title: "Inflammation Control & Pain Relief", detail: "Pharmaceutical-grade phyto-molecular compounds including AKBA boswellic acids and curcumin-phospholipid complexes target cervical inflammation. Most patients report significant pain reduction within 2–3 weeks." },
                 { phase: "Week 6–10", title: "Disc & Tissue Regeneration", detail: "Chondrocyte-activating compounds promote disc matrix repair. Movement RX begins with gentle cervical stabilization exercises. Postural correction work starts to address forward head posture." },
                 { phase: "Week 10–14", title: "Functional Restoration", detail: "Advanced strengthening of deep neck flexors and upper back muscles. Proprioceptive retraining for long-term postural correction. Most patients achieve full pain-free neck function." },
@@ -250,19 +250,19 @@ export default function CervicalSpondylosisPage() {
               <div className="bg-purple-50 rounded-xl p-6 border border-purple-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Head to Toe Checkup</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Consultation</li>
-                  <li className="flex items-start"><span className="text-purple-600 mr-2">âœ“</span> Registration Fees</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-purple-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
               </div>
               <div className="bg-green-50 rounded-xl p-6 border border-green-200">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Treatment Packages</h3>
                 <ul className="space-y-2 text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Based on condition severity</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> All compounds and sessions included</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Follow-up monitoring included</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> EMI options available</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Based on condition severity</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> All compounds and sessions included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Follow-up monitoring included</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> EMI options available</li>
                 </ul>
               </div>
             </div>

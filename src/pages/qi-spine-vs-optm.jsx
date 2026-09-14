@@ -93,7 +93,7 @@ export default function QiSpineVsOptm() {
               <span className="text-blue-200">Comparison of Non-Surgical Spine Clinics</span>
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto mb-8">
-              Both QI Spine and OPTM offer non-surgical pain treatment, but their approaches differ significantly. Here's an honest, side-by-side comparison to help you decide.
+              Both treat pain without an operation. QI Spine is a spine-rehab clinic with mechanical testing. OPTM is a full-musculoskeletal clinic that starts with a blood panel. Different tools. Different patients they fit.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg">
@@ -148,7 +148,7 @@ export default function QiSpineVsOptm() {
       <section className="py-16 bg-white">
         <div className="max-w-6xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-gray-900 mb-4">Detailed Comparison</h2>
-          <p className="text-gray-600 mb-10">How QI Spine and OPTM compare across key dimensions that matter for your recovery.</p>
+          <p className="text-gray-600 mb-10">Same city, different method. Read the row that matches the pain you actually have.</p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border border-gray-200 rounded-xl overflow-hidden">
               <thead>
@@ -166,7 +166,7 @@ export default function QiSpineVsOptm() {
                   { dim: "Treatment Scope", qi: "Spine, back, neck only", optm: "Full body: spine, knee, shoulder, joints, sciatica, frozen shoulder, chronic pain, sports injuries", adv: "OPTM" },
                   { dim: "Treatment Method", qi: "Physiotherapy, micro-currents, rehabilitation exercises", optm: "Phyto-molecular therapy + Movement RX + metabolic correction + biomarker monitoring", adv: "OPTM" },
                   { dim: "Medication Free", qi: "Yes — non-surgical, drug-free", optm: "Yes — drug-free, no NSAIDs, no steroids, no opioids", adv: "Tie" },
-                  { dim: "Bioavailable Compounds", qi: "None — no plant-based molecular therapy", optm: "Standardised pharmaceutical-grade compounds: 29x bioavailable curcumin, â‰¥30% AKBA boswellic acids", adv: "OPTM" },
+                  { dim: "Bioavailable Compounds", qi: "None — no plant-based molecular therapy", optm: "Standardised pharmaceutical-grade compounds: 29x bioavailable curcumin, ≥30% AKBA boswellic acids", adv: "OPTM" },
                   { dim: "Surgery Recommendation", qi: "100% non-surgical; surgery only if necessary", optm: "100% non-surgical; never recommends surgery", adv: "Tie" },
                   { dim: "Clinic Network", qi: "22 clinics across 5 metro cities", optm: "3 clinics in Delhi, Kolkata, Panchkula", adv: "QI Spine" },
                   { dim: "Consultation Cost", qi: "₹500-1,000 (free first visit)", optm: "₹ (includes full AI biomarker test)", adv: "QI Spine" },
@@ -195,7 +195,7 @@ export default function QiSpineVsOptm() {
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-10">When to Choose Which</h2>
           <div className="grid md:grid-cols-2 gap-8">
             <div className="bg-blue-50 rounded-2xl p-8 border border-blue-200">
-              <h3 className="text-xl font-bold text-blue-800 mb-4">Choose QI Spine Ifâ€¦</h3>
+              <h3 className="text-xl font-bold text-blue-800 mb-4">Choose QI Spine If…</h3>
               <ul className="space-y-3">
                 {[
                   "You have back or neck pain only and want a spine specialist",
@@ -211,7 +211,7 @@ export default function QiSpineVsOptm() {
               </ul>
             </div>
             <div className="bg-green-50 rounded-2xl p-8 border border-green-200">
-              <h3 className="text-xl font-bold text-green-800 mb-4">Choose OPTM Ifâ€¦</h3>
+              <h3 className="text-xl font-bold text-green-800 mb-4">Choose OPTM If…</h3>
               <ul className="space-y-3">
                 {[
                   "You have knee pain, shoulder pain, sciatica, frozen shoulder, or joint conditions",
@@ -238,10 +238,10 @@ export default function QiSpineVsOptm() {
           <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">What OPTM Does That QI Spine Doesn't</h2>
           <div className="space-y-6">
             {[
-              { title: "AI Biomarker Diagnostics", desc: "QI Spine uses mechanical testing (spine flexibility and strength). OPTM tests 60+ blood biomarkers to identify exactly what is driving your pain — inflammation, muscle age, metabolic dysfunction, or immune response." },
-              { title: "Phyto-Molecular Therapy", desc: "No clinic in India besides OPTM uses standardised, pharmaceutical-grade phyto-molecular compounds. While QI Spine offers physiotherapy and micro-currents, OPTM delivers targeted plant compounds with proven bioavailability and clinical evidence." },
-              { title: "Full-Body Coverage", desc: "QI Spine treats spine conditions only. OPTM treats the entire musculoskeletal system — from cervical spine to ankle — making it the right choice for patients with multiple pain sites." },
-              { title: "Biomarker Monitoring", desc: "OPTM tracks your progress through repeat biomarker tests that objectively measure inflammation reduction, muscle age improvement, and metabolic correction. QI Spine relies on subjective pain scales and mechanical re-assessment." },
+              { title: "AI Biomarker Diagnostics", desc: "QI Spine measures how the spine moves. OPTM measures blood: 60+ markers for inflammation, muscle age, metabolism, immune activity. Mechanical testing and blood chemistry answer different questions. If your pain is mostly a movement problem, DSA is a fit. If the scan is 'normal' and you still hurt, the chemistry is the missing piece." },
+              { title: "Phyto-Molecular Therapy", desc: "QI Spine treats with physiotherapy and micro-currents. OPTM adds isolated plant compounds at a set dose (for example 29×-bioavailable curcumin, ≥30% AKBA boswellic acids). That is a drug-like plant fraction, not a kitchen herb, and not a substitute for good rehab." },
+              { title: "Full-Body Coverage", desc: "QI Spine is a spine and neck clinic. OPTM treats spine, knee, shoulder, joints, and sports injuries. If the only problem is a lumbar disc and you live near a QI clinic, that specialism is a feature. If the knee and the back are both involved, you need a clinic that will look at both." },
+              { title: "Biomarker Monitoring", desc: "OPTM repeats the blood panel to see whether inflammation and muscle age actually moved. QI Spine re-tests movement and pain scores. Both are legitimate follow-up. They measure different things." },
             ].map((item, i) => (
               <div key={i} className="bg-gray-50 rounded-xl p-6 border border-gray-200">
                 <div className="flex items-start gap-4">
@@ -279,8 +279,8 @@ export default function QiSpineVsOptm() {
       <section className="py-20 bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <Shield className="w-14 h-14 mx-auto mb-5 text-blue-200" />
-          <h2 className="text-3xl font-bold mb-4">Get an AI-Powered Second Opinion</h2>
-          <p className="text-blue-100 mb-8">Includes 60+ biomarker tests + AI diagnostics + personalised treatment plan. No referral needed.</p>
+          <h2 className="text-3xl font-bold mb-4">Want the blood-panel version of a second opinion?</h2>
+          <p className="text-blue-100 mb-8">60+ marker tests, software analysis, a written plan. No referral. If QI Spine already fits you, stay there.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-xl">
             Book My Assessment
           </button>

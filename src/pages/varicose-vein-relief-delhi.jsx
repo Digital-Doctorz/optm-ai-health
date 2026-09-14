@@ -28,21 +28,21 @@ export default function VaricoseVeinReliefDelhi() {
   ];
 
   const optmApproach = [
-    "AI-powered assessment of circulatory health and inflammation",
-    "Natural phytotherapy to strengthen vein walls and improve circulation",
-    "Targeted manual therapy to enhance blood flow",
-    "Personalized Movement RX with non-strenuous exercises",
-    "Nutritional guidance to reduce inflammation and support vascular health",
-    "Lifestyle adjustments to reduce pressure on leg veins"
+    "AI look at circulation and inflammation — not only a glance at the veins",
+    "Phytotherapy to support vein walls and return flow",
+    "Hands-on work to help blood leave the lower leg",
+    "Movement RX you can do without a gym — sitting and standing jobs included",
+    "Food guidance for inflammation and vessel health",
+    "How you sit in traffic and stand at work — changed so the veins catch a break"
   ];
 
   const whyChooseUs = [
     "92% success in reducing pain and swelling from varicose veins",
-    "Completely non-invasive and surgery-free approach",
-    "Focus on improving underlying vascular health",
-    "Addresses cosmetic concerns and physical discomfort",
-    "Prevents progression to more serious conditions like ulcers",
-    "Personalized care for safe and effective results"
+    "No stripping, no laser as the first move",
+    "We treat vein wall and valve function, not only the look",
+    "Heaviness and swelling matter as much as the colour",
+    "The aim is to stop this reaching ulcers",
+    "A plan for your legs and your day, not a one-size protocol"
   ];
 
   const preventionTips = [
@@ -66,10 +66,10 @@ export default function VaricoseVeinReliefDelhi() {
               transition={{ duration: 0.6 }}
             >
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-                Varicose Vein Relief in Delhi
+                Varicose Vein Relief in South Extension, Delhi
               </h1>
               <p className="text-xl text-blue-200 mb-6">
-                Reduce Pain, Swelling, and Discomfort Naturally
+                Heavy, aching legs — treated without jumping to laser or stripping
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
@@ -108,9 +108,9 @@ export default function VaricoseVeinReliefDelhi() {
               transition={{ duration: 0.6 }}
               className="bg-white rounded-xl p-8 shadow-lg"
             >
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Varicose Veins</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">Heavy legs after a day of sitting or standing</h2>
               <p className="text-gray-700 leading-relaxed">
-                Varicose veins are more than just a cosmetic issue; they can cause significant pain, discomfort, and lead to more serious health problems if left untreated. These enlarged, twisted veins occur when faulty valves allow blood to flow backward or pool. At OPTM Healthcare Delhi, we offer a safe, effective, and non-surgical treatment that focuses on improving your overall vascular health to provide lasting relief from varicose veins.
+                Varicose veins are not only a look. Valves in the leg veins fail. Blood pools. The veins swell, twist, ache. A Ring Road commute, a shop shift, a pregnancy — all raise the pressure. Creams and compression buy comfort. Laser and stripping have a place for some people. They are not the only option. At OPTM, F-38, Block-F, South Extension-1, we work on vein wall and circulation so heaviness and swelling drop without an operation. Call +91-11-4059-5555.
               </p>
             </motion.section>
 
@@ -124,10 +124,10 @@ export default function VaricoseVeinReliefDelhi() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What are Varicose Veins?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  Arteries carry blood from your heart to the rest of your tissues, and veins return blood from the rest of your body to your heart. To return blood to your heart, the veins in your legs must work against gravity. Weak or damaged valves can lead to blood pooling in the veins, causing them to stretch or twist.
+                  Arteries send blood out. Veins bring it back — in the legs, against gravity. Weak valves let blood sit. The vein stretches. That is the bulge you see, and the ache you feel by evening.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  Instead of invasive procedures like surgery or laser treatment, our approach uses natural phytotherapy to strengthen the walls of your veins and improve valve function. Combined with personalized exercises and therapies, we help your body restore healthy circulation naturally.
+                  We use phytotherapy for vein walls and valve function, plus movement that does not punish already tired legs. The goal is better return flow. If a vein is already ulcerated or clotted, we will say so and send you to the right acute care. Most people we see are not there yet.
                 </p>
                 
                 <div className="bg-gray-100 border-l-4 border-gray-500 p-4 rounded-r-lg">
@@ -165,7 +165,7 @@ export default function VaricoseVeinReliefDelhi() {
               </div>
               <div className="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
                 <p className="text-red-800 font-semibold">
-                  Early Treatment Benefits: Seeking treatment early can prevent complications like skin ulcers, bleeding, and blood clots. Our natural approach can improve symptoms and stop the condition from worsening.
+                  Treat heaviness before the skin darkens and breaks. Ulcers, bleeding, and clots are the late version of the same valve problem.
                 </p>
               </div>
             </motion.section>
@@ -179,11 +179,11 @@ export default function VaricoseVeinReliefDelhi() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Holistic Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How we treat varicose veins in Delhi</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  Our treatment program at the OPTM Healthcare clinic in Delhi is designed to provide comprehensive relief from varicose veins by addressing the underlying issues of poor circulation and vein health.
+                  Circulation and vein wall first. Appearance often follows once the legs are less congested. That is slower than a laser session. It does not burn a vein shut.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -208,7 +208,7 @@ export default function VaricoseVeinReliefDelhi() {
                     </div>
                     <div className="flex items-center">
                       <div className="w-3 h-3 bg-green-500 rounded-full mr-3"></div>
-                      <span className="text-sm"><strong>6+ Months:</strong> Enhanced circulation and long-term vein health</span>
+                      <span className="text-sm"><strong>6+ Months:</strong> Better return flow and longer-term vein health</span>
                     </div>
                   </div>
                 </div>
@@ -227,7 +227,7 @@ export default function VaricoseVeinReliefDelhi() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                Simple lifestyle changes can help prevent varicose veins from forming or getting worse.
+                Walk, do not stand still, elevate the legs when you can. Small habits beat another pair of tight socks as the whole plan.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (
@@ -251,9 +251,9 @@ export default function VaricoseVeinReliefDelhi() {
                 transition={{ duration: 0.6, delay: 1 }}
                 className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-blue-700"
               >
-                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Find Relief from Varicose Veins</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Get the legs assessed</h3>
                 <div className="text-center mb-6">
-                  <div className="text-gray-600">Complete Vascular Health Assessment</div>
+                  <div className="text-gray-600">Vascular assessment at F-38, South Extension-1</div>
                 </div>
                 
                 <button

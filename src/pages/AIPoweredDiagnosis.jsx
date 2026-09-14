@@ -100,7 +100,7 @@ export default function AIPoweredDiagnosisPage() {
             "name": "How much does an OPTM AI biomarker assessment cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "OPTM's comprehensive AI biomarker assessment includes the full 60+ biomarker panel, AI analysis, consultation with a pain specialist, and a personalised treatment plan."
+              "text": "OPTM's biomarker assessment includes the full 60+ marker panel, software analysis, a pain-specialist consult, and a written treatment plan."
             }
           },
           {
@@ -165,12 +165,12 @@ export default function AIPoweredDiagnosisPage() {
             
             <div className="bg-purple-50 border-2 border-purple-200 rounded-xl p-6 max-w-4xl mx-auto mb-6">
               <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
-                MRIs and X-rays show bones, discs, and gross structural damage. What they <em>don't</em> show: muscle enzyme levels, cytokine panels, inflammatory biomarkers, and muscle biological age — the actual drivers of 80% of chronic musculoskeletal pain. Our AI reads 60+ of these markers in one blood test and cross-references them against 100,000+ patient cases to find what's <strong>actually wrong with you</strong>. With 97% accuracy.
+                MRIs and X-rays show bones, discs, and large structural damage. They do not show muscle enzyme levels, cytokine panels, inflammatory markers, or muscle biological age — the chemistry behind a large share of chronic musculoskeletal pain. One blood test reads 60+ of those markers and matches the pattern against 100,000+ prior cases. Clinic series accuracy: 97%. That is pattern-matching, not a crystal ball.
               </p>
             </div>
             
             <p className="text-lg text-gray-600 max-w-4xl mx-auto leading-relaxed mb-8">
-              This is why our patients finally get answers after years of being told "everything looks normal." Because we're looking in the right place.
+              That is why people arrive after years of being told "everything looks normal." The scan was looking at structure. The pain was often in the blood chemistry.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
@@ -233,7 +233,7 @@ export default function AIPoweredDiagnosisPage() {
             className="text-center mb-12"
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-              Why Every Test You've Had So Far Has Failed to Find the Answer
+              Why the tests you already had can look normal while you still hurt
             </h2>
           </motion.div>
 
@@ -264,7 +264,7 @@ export default function AIPoweredDiagnosisPage() {
                 className="bg-red-50 rounded-xl p-6 border-2 border-red-200"
               >
                 <div className="w-12 h-12 bg-red-200 rounded-lg flex items-center justify-center mb-4">
-                  <span className="text-red-700 font-bold text-2xl">Ã—</span>
+                  <span className="text-red-700 font-bold text-2xl">×</span>
                 </div>
                 <h3 className="font-bold text-gray-900 text-lg mb-3">{problem.title}</h3>
                 <p className="text-gray-600 mb-4 leading-relaxed">{problem.description}</p>
@@ -286,10 +286,10 @@ export default function AIPoweredDiagnosisPage() {
             className="text-center mb-12"
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-              How Our AI Finds What 10 Years of Specialists Missed — In One Session
+              What happens in one assessment — and what the software is actually doing
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              It's not magic. It's pattern recognition at a scale no human doctor can match — 100,000+ patient profiles, 60+ simultaneous biomarker signals, cross-referenced in seconds. Here's what happens when you walk in for your assessment.
+              It is not magic. A clinician cannot hold 60+ simultaneous signals against 100,000+ prior profiles. Software can. A doctor still reads the output and decides the plan. Here is the visit, step by step.
             </p>
           </motion.div>
 
@@ -412,7 +412,7 @@ export default function AIPoweredDiagnosisPage() {
               {
                 title: t('aiDiagnosis.validation2Title'),
                 description: t('aiDiagnosis.validation2Desc'),
-                stat: "3Ã—"
+                stat: "3×"
               },
               {
                 title: t('aiDiagnosis.validation3Title'),
@@ -492,11 +492,11 @@ export default function AIPoweredDiagnosisPage() {
             transition={{ duration: 0.8 }}
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-              Stop Guessing. Start Knowing.
+              If the scan was 'normal', measure the chemistry.
             </h2>
             
             <p className="text-xl text-purple-100 mb-8 leading-relaxed">
-              Most of our patients spent years and lakhs of rupees getting answers that still didn't explain their pain. One AI biomarker session at OPTM changed that. We'll show you — in plain language — exactly what's driving your pain and what it will take to fix it. No jargon. No false hope. Just clarity.
+              Most people we see have already spent years and lakhs of rupees on answers that still did not explain the pain. One biomarker session will not rewrite that history. It will tell you, in plain language, which markers are off and what we would treat first. No jargon. No false hope. If the panel does not fit a non-surgical plan, we say so.
             </p>
 
             <motion.button

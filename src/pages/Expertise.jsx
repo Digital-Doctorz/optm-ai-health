@@ -43,17 +43,17 @@ export default function ExpertisePage() {
   const milestones = [
     { 
       year: "1988", 
-      achievement: "Started Revolutionary Pain Research", 
+      achievement: "Started pain biochemistry research", 
       location: "Medical College" 
     },
     { 
       year: "2005", 
-      achievement: "Developed First Biomarker Protocol", 
+      achievement: "First biomarker protocol in clinic", 
       location: "Research Institute" 
     },
     { 
       year: "2015", 
-      achievement: "Introduced AI Diagnostics in India", 
+      achievement: "Brought AI diagnostics into the OPTM protocol", 
       location: "OPTM Healthcare" 
     },
     { 
@@ -79,7 +79,7 @@ export default function ExpertisePage() {
           },
           "alumniOf": "Medical College (Research start)",
           "knowsAbout": ["Chronic Pain Management", "AI Diagnostics", "Biomarker Testing", "Phytotherapy", "Non-surgical pain treatment"],
-          "description": "Dr. Apurba Ganguly is the visionary behind OPTM Healthcare, pioneering AI-driven biomarker testing and drug-free healing protocols in India. With over 35 years of experience, he has successfully treated over 100,000 patients without surgery."
+          "description": "Dr. Apurba Ganguly founded OPTM Healthcare. 35+ years in pain biochemistry, AI biomarker testing, and drug-free protocols. Over 100,000 patients treated without surgery."
         })}
       </script>
 
@@ -205,8 +205,7 @@ export default function ExpertisePage() {
               >
                 <div className="absolute top-4 left-4 text-6xl text-blue-300 opacity-30">"</div>
                 <blockquote className="text-lg italic text-gray-200 mb-4 relative z-10 pl-8">
-                  "My mission is simple: eliminate chronic pain at its source using AI diagnostics and natural healing.
-                  No surgery, no drugs, just proven science that restores your body's natural ability to heal and thrive."
+                  "Most chronic pain is biology we can measure. We use blood biomarkers and muscle age, then treat with plant-based compounds and movement — not a knife, and not another painkiller prescription."
                 </blockquote>
                 <cite className="text-blue-400 font-semibold flex items-center">
                   <div className="w-2 h-2 bg-green-400 rounded-full mr-3"></div>
@@ -321,7 +320,7 @@ export default function ExpertisePage() {
               {[...Array(5)].map((_, i) => (
                 <Star key={i} className="w-5 h-5 sm:w-6 sm:h-6 fill-current text-yellow-400" />
               ))}
-              <span className="text-blue-200 ml-2 sm:ml-4 text-base sm:text-lg">Rated #1 Pain Specialist in India</span>
+              <span className="text-blue-200 ml-2 sm:ml-4 text-base sm:text-lg">Clinic visits in Delhi, Kolkata, and Panchkula</span>
             </div>
 
             <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-green-400">
@@ -352,10 +351,10 @@ export default function ExpertisePage() {
         >
           <div className="text-center mb-8 sm:mb-12">
             <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-green-400 mb-3 sm:mb-4 px-2">
-              Trusted by Healthcare Leaders Nationwide
+              What we can actually show you
             </h3>
             <p className="text-blue-200 max-w-2xl mx-auto text-sm sm:text-base lg:text-lg px-4 leading-relaxed">
-              Our revolutionary approach has earned recognition from medical professionals and industry leaders across India
+              35+ years of research, published papers, and clinic outcomes — not a slogan.
             </p>
           </div>
 
@@ -402,7 +401,7 @@ export default function ExpertisePage() {
                 35+
               </div>
               <p className="text-blue-200 text-xs sm:text-sm lg:text-base font-medium leading-tight px-1">
-                Years Leading Pain Specialists
+                Years of pain biochemistry research
               </p>
             </motion.div>
 

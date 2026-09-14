@@ -29,21 +29,21 @@ export default function PCOSNaturalTreatmentPanchkula() {
   ];
 
   const optmApproach = [
-    "Comprehensive hormonal biomarker assessment",
-    "Natural phytotherapy to balance reproductive hormones",
-    "Insulin sensitivity improvement through targeted nutrition",
-    "Stress management and cortisol regulation protocols",
-    "Customized lifestyle modification programs",
-    "Anti-inflammatory natural treatments"
+    "Hormone and insulin biomarker panel",
+    "Phytotherapy aimed at reproductive hormones",
+    "Food that actually improves insulin sensitivity",
+    "Cortisol and sleep — because stress wrecks the same axis",
+    "Daily changes written for your numbers, not a generic list",
+    "Anti-inflammatory treatment where the blood shows it"
   ];
 
   const whyChooseUs = [
-    "89% success rate in restoring regular cycles",
-    "Drug-free approach without side effects",
-    "Holistic treatment addressing root causes",
-    "Personalized protocols based on individual biomarkers",
-    "Over 3,000 women successfully treated",
-    "Long-term hormonal balance maintenance"
+    "89% success at restoring regular cycles",
+    "No long-term hormone tablet as the first move",
+    "We treat insulin and inflammation, not only the calendar",
+    "Protocol follows your biomarkers",
+    "Over 3,000 women treated",
+    "A plan for keeping the cycle once it returns"
   ];
 
   const preventionTips = [
@@ -70,14 +70,14 @@ export default function PCOSNaturalTreatmentPanchkula() {
                 PCOS Natural Treatment in Panchkula
               </h1>
               <p className="text-xl text-pink-200 mb-6">
-                Hormonal Balance & Symptom Relief Naturally
+                Periods, acne, weight — treated as a metabolic problem, not a pill to hide it
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919988623407'}
                 className="bg-white text-pink-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-pink-50 transition-all shadow-lg flex items-center"
               >
                 <Calendar className="w-5 h-5 mr-2" />
-                Book Your Consultation Today
+                Book Consultation
               </button>
             </motion.div>
             <motion.div
@@ -111,7 +111,7 @@ export default function PCOSNaturalTreatmentPanchkula() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding PCOS</h2>
               <p className="text-gray-700 leading-relaxed">
-                Polycystic Ovary Syndrome (PCOS) is a common hormonal disorder among women of reproductive age. It can cause irregular periods, excess hair growth, acne, and weight gain, and is a leading cause of infertility. At OPTM Healthcare Panchkula, we offer a natural, holistic treatment for PCOS that focuses on addressing the root hormonal and metabolic imbalances, helping you manage symptoms and improve your overall health without harsh medications.
+                PCOS is a hormone and metabolism problem, not a pair of ovaries that “have cysts.” Periods skip, hair grows where it should not, acne stays, weight sticks, and conceiving gets harder. Birth control can make the calendar look tidy. It does not fix insulin resistance. In Sector 11 we treat the metabolic side — the blood, the inflammation, the insulin — so the cycle has a chance to run on its own.
               </p>
             </motion.section>
 
@@ -125,10 +125,10 @@ export default function PCOSNaturalTreatmentPanchkula() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What is Polycystic Ovary Syndrome (PCOS)?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  PCOS is a complex condition characterized by an imbalance of reproductive hormones. This hormonal imbalance creates problems in the ovaries, which can fail to release eggs regularly or develop numerous small collections of fluid (follicles). The exact cause is unknown, but it often involves a combination of genetic and environmental factors.
+                  The ovaries stop releasing eggs on a regular clock. Small follicles stack up. Androgens rise. That is the textbook. Underneath, insulin is often the driver: the body does not use it well, the ovary reacts, and the cycle breaks. Genes load the gun. Food, sleep, and stress pull the trigger.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  Our treatment approach recognizes that PCOS is primarily a metabolic condition. We use advanced biomarker testing to understand your specific hormonal profile and insulin resistance levels. This allows us to create a personalized plan with natural therapies and lifestyle changes to restore balance from within.
+                  We start with a biomarker panel: hormones, insulin, inflammation. Then we write a plan that matches those numbers — phytotherapy, food, and the few lifestyle changes that actually move insulin. Not a photocopied “PCOS diet.”
                 </p>
                 
                 <div className="bg-gray-100 border-l-4 border-gray-500 p-4 rounded-r-lg">
@@ -166,7 +166,7 @@ export default function PCOSNaturalTreatmentPanchkula() {
               </div>
               <div className="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
                 <p className="text-red-800 font-semibold">
-                  Early Treatment Benefits: Early diagnosis and management of PCOS can help reduce the risk of long-term complications such as type 2 diabetes and heart disease. Our natural approach empowers you to take control of your health.
+                  Catch it early. Untreated PCOS raises the risk of type 2 diabetes and heart disease later. Treating insulin now is cheaper than treating those later. Call +91-99886-23407.
                 </p>
               </div>
             </motion.section>
@@ -180,11 +180,11 @@ export default function PCOSNaturalTreatmentPanchkula() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Holistic Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How We Treat PCOS Here</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  Conventional PCOS treatment often relies on birth control pills to regulate periods, which only masks the underlying problem. Our Panchkula clinic focuses on restoring your body's natural hormonal rhythm.
+                  The usual plan is a pill to force a bleed. The bleed is not the same as a cycle. In Panchkula we work on insulin and inflammation so the ovary can try again without a synthetic calendar.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -228,7 +228,7 @@ export default function PCOSNaturalTreatmentPanchkula() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                Lifestyle plays a crucial role in managing PCOS. We guide our patients toward sustainable habits for long-term health.
+                Lifestyle is not a slogan here. Weight, walking, sleep, and sugar are the levers that move insulin. We pick the ones that match your blood work.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (
@@ -252,9 +252,9 @@ export default function PCOSNaturalTreatmentPanchkula() {
                 transition={{ duration: 0.6, delay: 1 }}
                 className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-pink-600"
               >
-                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Regain Your Hormonal Health</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Get a Real Hormone Report</h3>
                 <div className="text-center mb-6">
-                  <div className="text-gray-600">Complete Hormonal Assessment</div>
+                  <div className="text-gray-600">Hormone and insulin panel — Sector 11</div>
                 </div>
                 
                 <button
@@ -262,7 +262,7 @@ export default function PCOSNaturalTreatmentPanchkula() {
                   className="w-full bg-gradient-to-r from-pink-600 to-purple-700 text-white font-bold py-4 px-6 rounded-full hover:from-pink-700 hover:to-purple-800 transition-all shadow-lg text-lg mb-4"
                 >
                   <Calendar className="w-5 h-5 mr-2 inline" />
-                  Book Your Consultation
+                  Book Consultation
                 </button>
 
                 <div className="space-y-3 text-sm">

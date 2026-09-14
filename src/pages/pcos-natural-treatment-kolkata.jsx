@@ -29,7 +29,7 @@ export default function PCOSNaturalTreatmentKolkata() {
   ];
 
   const optmApproach = [
-    "Comprehensive hormonal biomarker assessment",
+    "Hormonal biomarker assessment from blood work",
     "Natural phytotherapy to balance reproductive hormones",
     "Insulin sensitivity improvement through targeted nutrition",
     "Stress management and cortisol regulation protocols",
@@ -39,11 +39,11 @@ export default function PCOSNaturalTreatmentKolkata() {
 
   const whyChooseUs = [
     "89% success rate in restoring regular cycles",
-    "Drug-free approach without side effects",
-    "Holistic treatment addressing root causes",
-    "Personalized protocols based on individual biomarkers",
+    "Drug-free care, without adding another hormone pill as the only plan",
+    "Treatment aimed at insulin, inflammation, and hormones together",
+    "A protocol from your biomarkers, not a generic PCOS diet sheet",
     "Over 3,000 women successfully treated",
-    "Long-term hormonal balance maintenance"
+    "Follow-up that holds the cycle once it regularizes"
   ];
 
   const preventionTips = [
@@ -70,7 +70,7 @@ export default function PCOSNaturalTreatmentKolkata() {
                 PCOS Natural Treatment in Kolkata
               </h1>
               <p className="text-xl text-pink-200 mb-6">
-                Hormonal Balance & Symptom Relief Naturally
+                Irregular cycles and insulin resistance, treated in Gariahat without another hormone pill as the only plan
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
@@ -111,10 +111,7 @@ export default function PCOSNaturalTreatmentKolkata() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding PCOS</h2>
               <p className="text-gray-700 leading-relaxed">
-                Polycystic Ovary Syndrome (PCOS) is a common hormonal disorder affecting women of reproductive age. 
-                It impacts 1 in 10 women and can significantly affect fertility, metabolism, and overall quality of life. 
-                At OPTM Healthcare Kolkata, we understand that PCOS is not just about irregular periods - it's a complex 
-                condition requiring comprehensive, natural treatment that addresses the root causes of hormonal imbalance.
+                Polycystic Ovary Syndrome (PCOS) is a hormonal condition that affects about 1 in 10 women of reproductive age. Periods skip. Hair grows where you do not want it. Weight will not move. Fertility feels out of reach. At OPTM Healthcare, 145 Rash Behari Avenue, Gariahat, we treat PCOS as insulin, inflammation, and hormones together — not only as a period problem. Energy often lifts in months 1–2. Skin and hair changes by months 3–4. Cycles tend to regularize by months 4–6. Call +91-33-4008-5555.
               </p>
             </motion.section>
 
@@ -128,14 +125,10 @@ export default function PCOSNaturalTreatmentKolkata() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What is PCOS?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  PCOS is a hormonal disorder characterized by enlarged ovaries containing multiple small cysts. 
-                  Despite its name, the "cysts" are actually immature follicles, not true cysts. The condition 
-                  involves three main features: irregular ovulation, excess androgen hormones, and polycystic ovaries.
+                  PCOS means the ovaries are enlarged and hold many small, immature follicles — not true cysts, despite the name. Three features define it: irregular ovulation, extra androgen hormones, and that polycystic look on ultrasound.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  The disorder affects multiple body systems, leading to reproductive, metabolic, and psychological symptoms. 
-                  Women with PCOS often struggle with insulin resistance, which can lead to weight gain, diabetes risk, 
-                  and cardiovascular complications. The hormonal imbalance also affects mood, energy levels, and self-esteem.
+                  It is not only a gynae issue. Insulin resistance sits underneath a lot of the weight gain, the diabetes risk, and the tiredness. Mood and skin follow the same chemistry. South Kolkata patients often arrive after years of the pill as the only answer. We start with biomarkers instead.
                 </p>
                 
                 <div className="bg-pink-50 border-l-4 border-pink-500 p-4 rounded-r-lg">
@@ -189,13 +182,12 @@ export default function PCOSNaturalTreatmentKolkata() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Holistic Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How We Treat PCOS in Gariahat</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  At OPTM Healthcare Kolkata, we treat PCOS as a multi-system disorder requiring comprehensive care. 
-                  Our approach focuses on restoring hormonal balance naturally, improving insulin sensitivity, and 
-                  addressing the underlying inflammation that contributes to PCOS symptoms.
+                  In Gariahat we treat PCOS as a whole-body problem. Hormonal phytotherapy, insulin-focused nutrition, 
+                  cortisol and sleep work. The aim is a cycle you can predict and a metabolism that is not fighting you.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -243,8 +235,7 @@ export default function PCOSNaturalTreatmentKolkata() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                While PCOS has genetic components, lifestyle modifications can significantly improve symptoms and prevent complications. 
-                Our natural approach emphasizes sustainable changes that support long-term hormonal health.
+                Genes load the risk. Sleep, sugar, stress, and movement decide how loud PCOS gets. These are the habits that hold the result after treatment:
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (

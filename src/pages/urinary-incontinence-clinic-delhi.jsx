@@ -28,21 +28,21 @@ export default function UrinaryIncontinenceClinicDelhi() {
   ];
 
   const optmApproach = [
-    "AI-powered assessment of pelvic floor muscle health and function",
-    "Personalized pelvic floor muscle training (Kegel exercises)",
-    "Advanced biofeedback therapy to improve muscle control",
-    "Bladder training techniques to manage urgency",
-    "Natural phytotherapy to support bladder health",
-    "Lifestyle and dietary modifications"
+    "AI assessment of pelvic floor muscle health — not a pamphlet of Kegels",
+    "Pelvic floor training matched to your type of leak",
+    "Biofeedback so you know you are contracting the right muscle",
+    "Bladder training for urgency, not 'just hold it'",
+    "Phytotherapy to support bladder tissue",
+    "Drink, food, and toilet-timing changes that actually matter"
   ];
 
   const whyChooseUs = [
     "91% success rate in improving bladder control and reducing leakage",
-    "A private, respectful, and supportive clinical environment",
-    "Non-surgical, drug-free treatment programs",
-    "Personalized therapy tailored to your specific type of incontinence",
-    "Experienced therapists specializing in pelvic floor health",
-    "Focus on empowering you with long-term control"
+    "Private rooms. No corridor conversations about this.",
+    "No surgery, no anticholinergic fog as the plan",
+    "Stress leak and urge leak are treated as different problems",
+    "Therapists who work on pelvic floor every day",
+    "You leave knowing how to keep control, not just pad up"
   ];
 
   const preventionTips = [
@@ -66,10 +66,10 @@ export default function UrinaryIncontinenceClinicDelhi() {
               transition={{ duration: 0.6 }}
             >
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-                Urinary Incontinence Clinic in Delhi
+                Urinary Incontinence Clinic in South Extension, Delhi
               </h1>
               <p className="text-xl text-cyan-200 mb-6">
-                Rebuild Bladder Control & Confidence Naturally
+                Leaks with a cough, or a sudden urge — treated without rushing to surgery
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
@@ -108,9 +108,9 @@ export default function UrinaryIncontinenceClinicDelhi() {
               transition={{ duration: 0.6 }}
               className="bg-white rounded-xl p-8 shadow-lg"
             >
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Urinary Incontinence</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">This is common. It is also treatable.</h2>
               <p className="text-gray-700 leading-relaxed">
-                Urinary incontinence — the loss of bladder control — is a common and often embarrassing problem. The severity ranges from occasionally leaking urine when you cough or sneeze to having an urge to urinate that's so sudden and strong you don't get to a toilet in time. At OPTM Healthcare Delhi, we provide a discreet, respectful, and highly effective natural treatment program to help you regain control and confidence without surgery or medication.
+                Urinary incontinence is leaking urine you did not mean to. A cough, a laugh, a sneeze — or a sudden urge that does not wait for a toilet. People from GK, Defence Colony, and Noida delay for years because they do not want to say it out loud. Pads and "avoid water" are not treatment. At OPTM, F-38, Block-F, South Extension-1, this is a private consult. No surgery, no tablet fog. Call +91-11-4059-5555.
               </p>
             </motion.section>
 
@@ -124,10 +124,10 @@ export default function UrinaryIncontinenceClinicDelhi() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What Causes Urinary Incontinence?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  Incontinence isn't a disease; it's a symptom. It can be caused by everyday habits, underlying medical conditions, or physical problems. The most common types are Stress Incontinence (leakage from pressure like coughing) and Urge Incontinence (a sudden, intense urge).
+                  It is a symptom, not a diagnosis by itself. Stress incontinence leaks when pressure hits — cough, lift, laugh. Urge incontinence is a sudden, hard-to-ignore need. Childbirth, menopause, prostate problems, diabetes, and some medicines all play a part.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  Our unique approach begins with an AI-powered assessment to understand the health and strength of your pelvic floor muscles. Based on this data, we create a personalized therapy plan that strengthens these crucial muscles and retrains your bladder, addressing the root cause of the issue.
+                  A printed Kegel sheet fails because most people cannot find the right muscle. We assess pelvic floor strength with AI-supported testing, then train the muscle you actually have, and retrain the bladder. That is the difference between "I tried Kegels" and control coming back.
                 </p>
                 
                 <div className="bg-gray-100 border-l-4 border-gray-500 p-4 rounded-r-lg">
@@ -165,7 +165,7 @@ export default function UrinaryIncontinenceClinicDelhi() {
               </div>
               <div className="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
                 <p className="text-red-800 font-semibold">
-                  Early Treatment Benefits: You don't have to live with incontinence. Seeking treatment early can dramatically improve your quality of life and prevent the problem from worsening. Our natural methods are safe and highly effective.
+                  You do not have to organise your day around toilets. Early treatment is simpler. Waiting until every laugh is a leak makes the muscle work harder.
                 </p>
               </div>
             </motion.section>
@@ -179,11 +179,11 @@ export default function UrinaryIncontinenceClinicDelhi() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Holistic Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How we treat this in South Extension</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  Our clinic in Delhi offers a comprehensive program that goes far beyond simple exercises. We provide a multi-faceted approach to restore your body's natural control.
+                  More than a Kegel handout. We find the weak muscle, train it, settle the bladder, and change the habits that keep triggering urgency.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -227,7 +227,7 @@ export default function UrinaryIncontinenceClinicDelhi() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                These lifestyle adjustments can support your therapy and help maintain long-term bladder control.
+                What you drink, when you void, and constipation all change leak frequency. We keep the list short and specific.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (
@@ -251,9 +251,9 @@ export default function UrinaryIncontinenceClinicDelhi() {
                 transition={{ duration: 0.6, delay: 1 }}
                 className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-cyan-600"
               >
-                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Regain Your Confidence</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Book a private pelvic assessment</h3>
                 <div className="text-center mb-6">
-                  <div className="text-gray-600">Complete Pelvic Health Assessment</div>
+                  <div className="text-gray-600">F-38, Block-F, South Extension-1. Call +91-11-4059-5555.</div>
                 </div>
                 
                 <button

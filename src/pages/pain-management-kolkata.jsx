@@ -57,13 +57,13 @@ export default function PainManagementKolkataPage() {
   // Hero slides with SEO-optimized content for Kolkata
   const heroSlides = [
     {
-      badge: "ðŸ”¬ Kolkata's Only AI Biomarker Pain Clinic — Gariahat",
+      badge: "🔬 Kolkata's Only AI Biomarker Pain Clinic — Gariahat",
       title: {
         main: "Pain Clinic Kolkata:",
         highlight: "Root-Cause Diagnosis & Non-Surgical Treatment",
         location: "Gariahat, Kolkata.",
       },
-      description: "Most Kolkata patients come to us after 3–5 specialists, years of pain medication, and sometimes a surgery that didn't fix anything. Our AI reads 60+ biomarkers from your blood and finds what everyone else missed — in one session. 10,000+ Kolkata patients. 97% diagnostic accuracy.",
+      description: "Most Kolkata patients arrive after 3–5 specialists, years of pain tablets, and sometimes a surgery that changed nothing. Our AI reads 60+ biomarkers from your blood and finds what the scans missed — in one session. 10,000+ Kolkata patients. 97% diagnostic accuracy.",
       stats: { value: "10K+", label: "Kolkata Patients Healed" },
       icon: Brain
     }
@@ -101,7 +101,7 @@ export default function PainManagementKolkataPage() {
     },
     {
       name: "Ravi Shankar",
-      location: "Salt Lake",
+      location: "South Kolkata",
       rating: 5,
       review: "Suffered from shoulder impingement for years. The Movement RX program here is incredible. I have full range of motion back without any pain. Highly recommend!",
       condition: "Shoulder Impingement",
@@ -111,24 +111,24 @@ export default function PainManagementKolkataPage() {
   ];
 
   const specialtyConditions = [
-    { condition: "Chronic Back Pain", success: "97%", patients: "12,000+", icon: "ðŸ”¥" },
-    { condition: "Knee Arthritis", success: "95%", patients: "10,000+", icon: "ðŸ¦µ" },
-    { condition: "Cervical Spondylitis", success: "94%", patients: "8,000+", icon: "ðŸ”„" },
-    { condition: "Shoulder Pain", success: "92%", patients: "6,000+", icon: "âš¡" },
-    { condition: "Sciatica Treatment", success: "91%", patients: "5,000+", icon: "âš¡" },
-    { condition: "Fibromyalgia", success: "89%", patients: "4,000+", icon: "ðŸ›¡ï¸" }
+    { condition: "Chronic Back Pain", success: "97%", patients: "12,000+", icon: "🔥" },
+    { condition: "Knee Arthritis", success: "95%", patients: "10,000+", icon: "🦵" },
+    { condition: "Cervical Spondylitis", success: "94%", patients: "8,000+", icon: "🔄" },
+    { condition: "Shoulder Pain", success: "92%", patients: "6,000+", icon: "⚡" },
+    { condition: "Sciatica Treatment", success: "91%", patients: "5,000+", icon: "⚡" },
+    { condition: "Fibromyalgia", success: "89%", patients: "4,000+", icon: "🛡️" }
   ];
 
   const specializedTreatments = [
     {
       title: "AI Biomarker Diagnosis",
-      description: "Revolutionary AI-powered muscle testing and biomarker analysis to identify the exact source of your pain with 97% accuracy.",
+      description: "AI-guided muscle testing and biomarker analysis to find the source of your pain, with 97% diagnostic accuracy.",
       icon: <Brain className="w-8 h-8 text-indigo-500" />,
       keywords: ["AI Diagnosis", "Biomarker Testing", "Muscle Age Analysis"]
     },
     {
       title: "Advanced Phytotherapy",
-      description: "Natural plant-based treatments that heal damaged tissues and eliminate pain at the cellular level without side effects.",
+      description: "Plant-based treatments that work on damaged tissue and pain at the cellular level, without the side effects of long-term painkillers.",
       icon: <Heart className="w-8 h-8 text-red-500" />,
       keywords: ["Natural Healing", "Plant Medicine", "Zero Side Effects"]
     },
@@ -140,19 +140,19 @@ export default function PainManagementKolkataPage() {
     },
     {
       title: "Non-Surgical Spinal Care",
-      description: "Advanced spinal rehabilitation techniques that eliminate the need for surgery while providing lasting pain relief.",
+      description: "Spinal rehabilitation that aims to keep you off the operating table and reduce back pain you have lived with for years.",
       icon: <Stethoscope className="w-8 h-8 text-blue-500" />,
       keywords: ["Spinal Care", "Surgery Alternative", "Pain Relief"]
     },
     {
       title: "Joint & Arthritis Treatment",
-      description: "Comprehensive joint restoration therapy that reverses arthritis damage and restores full range of motion.",
+      description: "Joint restoration therapy for arthritis damage, stiffness, and lost range of motion — built around your biomarker results.",
       icon: <Shield className="w-8 h-8 text-yellow-500" />,
       keywords: ["Joint Health", "Arthritis Reversal", "Motion Restoration"]
     },
     {
       title: "Chronic Pain Management",
-      description: "Complete chronic pain elimination program addressing fibromyalgia, neuropathy, and complex pain syndromes.",
+      description: "A program for fibromyalgia, neuropathy, and mixed pain that has not settled with standard care.",
       icon: <Zap className="w-8 h-8 text-purple-500" />,
       keywords: ["Chronic Pain", "Fibromyalgia", "Neuropathy"]
     }
@@ -171,19 +171,19 @@ export default function PainManagementKolkataPage() {
   const faqs = [
     {
       question: "What makes OPTM Healthcare's pain management unique in Kolkata?",
-      answer: "OPTM Healthcare in Kolkata stands out due to its revolutionary AI-powered biomarker diagnosis, which accurately identifies the root cause of pain. We combine this with advanced phytotherapy and personalized Movement RX protocols, offering non-surgical, side-effect-free, and highly effective treatments."
+      answer: "At Gariahat we start with AI biomarker diagnosis, not another MRI you already have. That tells us why the pain is still there. Then phytotherapy and Movement RX. No surgery. No injections. You leave with a plan, not a prescription pad."
     },
     {
       question: "How accurate is the AI muscle testing at your Gariahat clinic?",
-      answer: "Our AI muscle testing system boasts an impressive 97% accuracy rate in identifying pain sources and determining muscle age. This advanced diagnostic tool provides far more precise insights than traditional imaging like MRI scans, leading to highly targeted and effective treatment plans."
+      answer: "97% accuracy in locating pain sources and measuring muscle age. An MRI shows structure. This test shows which muscles and inflammatory markers are actually driving the pain, so treatment is specific."
     },
     {
       question: "Can OPTM Healthcare help with chronic conditions like Fibromyalgia or Sciatica?",
-      answer: "Absolutely. We specialize in treating chronic and complex pain conditions, including Fibromyalgia, Neuropathic Pain, Sciatica, and severe Arthritis. Our holistic approach focuses on addressing the underlying biological issues, leading to significant and lasting relief for our patients."
+      answer: "Yes. We treat fibromyalgia, neuropathic pain, sciatica, and severe arthritis. The work is on the biology underneath — muscle age, inflammation, nerve irritation — not only the symptom of the day."
     },
     {
       question: "What should I expect during my first visit to the Kolkata clinic?",
-      answer: "Your first visit will involve a comprehensive AI-powered biomarker assessment to understand your pain's origin. Our expert pain specialists will then conduct a detailed consultation, followed by a personalized treatment plan tailored to your specific condition and needs. You'll receive a clear roadmap to pain relief."
+      answer: "You sit for an AI biomarker assessment so we can see where the pain is coming from. Then a consult with a pain specialist and a written plan. Same clinic: 145 Rash Behari Avenue, Gariahat. Call +91-33-4008-5555 if you want a slot this week."
     }
   ];
 
@@ -358,7 +358,7 @@ export default function PainManagementKolkataPage() {
                       <div className="w-5 h-5 sm:w-6 sm:h-6 bg-blue-100 rounded-full flex items-center justify-center mr-1 sm:mr-2 group-hover:bg-blue-200 transition-colors duration-200">
                         <Award className="w-2 h-2 sm:w-3 sm:h-3 text-blue-600" />
                       </div>
-                      <span className="font-medium text-xs whitespace-nowrap">20+ Years of Excellence</span>
+                      <span className="font-medium text-xs whitespace-nowrap">35+ Years of Expertise</span>
                     </div>
                     <div className="flex items-center group bg-white/80 backdrop-blur-sm rounded-full px-2 sm:px-3 py-1 sm:py-2 shadow-sm border">
                       <div className="w-5 h-5 sm:w-6 sm:h-6 bg-blue-100 rounded-full flex items-center justify-center mr-1 sm:mr-2 group-hover:bg-blue-200 transition-colors duration-200">
@@ -518,10 +518,10 @@ export default function PainManagementKolkataPage() {
               className="text-center mb-12"
             >
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-                Conditions We Reverse — Not Just Manage — at Our Kolkata Clinic
+                Conditions We Reverse — Not Just Manage — at Our Gariahat Clinic
               </h2>
               <p className="text-center text-gray-600 mt-4 max-w-3xl mx-auto">
-                Management means living with it. Reversal means fixing it. These are the conditions our Kolkata patients have walked away from — permanently, without surgery.
+                Management means living with it. We mean fixing the biology so you can walk Gariahat market or sit through a family dinner without planning around the pain. These are the conditions Kolkata patients have left behind without surgery.
               </p>
             </motion.div>
 
@@ -678,7 +678,7 @@ export default function PainManagementKolkataPage() {
                 Visit Our Kolkata Clinic
               </h2>
               <p className="text-lg text-gray-600">
-                Located in the heart of Gariahat for easy accessibility
+                On Rash Behari Avenue in Gariahat, close to Ballygunge, Dhakuria, and the rest of South Kolkata
               </p>
             </motion.div>
 
@@ -824,7 +824,7 @@ export default function PainManagementKolkataPage() {
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
                 Explore More About Our{" "}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600">
-                  Kolkata Clinic
+                  Gariahat Clinic
                 </span>
               </h2>
             </motion.div>
@@ -892,7 +892,7 @@ export default function PainManagementKolkataPage() {
                 <ul className="space-y-3">
                   <li>
                     <Link to="/expertise" className="flex items-center text-gray-700 hover:text-purple-600 font-medium transition-colors">
-                      <ArrowRight className="w-4 h-4 mr-2 text-purple-400" /> About Our Kolkata Clinic
+                      <ArrowRight className="w-4 h-4 mr-2 text-purple-400" /> About Our Gariahat Clinic
                     </Link>
                   </li>
                   <li>

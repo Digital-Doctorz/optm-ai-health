@@ -16,7 +16,7 @@
 
 [dev]
   command = "npm run dev"
-  port = 5173
+  port = 5174
 
 # ---------------------------------------------------------------------------
 # Redirects
@@ -41,18 +41,9 @@
   status = 301
   force = true
 
-# Sitemap redirects — /sitemap (HTML page) → /sitemap.xml (real XML)
-[[redirects]]
-  from = "/sitemap"
-  to = "/sitemap.xml"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/sitemap/"
-  to = "/sitemap.xml"
-  status = 301
-  force = true
+# HTML sitemap lives at /sitemap (prerendered page). XML sitemap is /sitemap.xml.
+# Do not 301 /sitemap → /sitemap.xml — that 404s the human-readable sitemap
+# and breaks footer/nav "Site Map" links.
 
 # ---------------------------------------------------------------------------
 # Security headers — apply to all responses

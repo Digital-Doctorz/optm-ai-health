@@ -14,7 +14,7 @@ export default function ChronicBackPainPanchkula() {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
     "name": "Chronic Back Pain Treatment in Panchkula - Natural Relief Without Surgery",
-    "description": "Advanced AI-powered chronic back pain treatment in Panchkula. 94% success rate with natural therapy. Avoid back surgery with evidence-based muscle regeneration protocols.",
+    "description": "Chronic back pain treatment in Sector 11, Panchkula. 94% success treating muscle degeneration without surgery.",
     "medicalSpecialty": "Pain Medicine"
   };
 
@@ -22,7 +22,7 @@ export default function ChronicBackPainPanchkula() {
     {
       type: "Lower Back Pain (Lumbar)",
       prevalence: "Most Common - 80% of cases",
-      description: "Pain in the lower back region, often radiating to hips and legs. Usually caused by muscle degeneration, disc problems, or spinal stenosis.",
+      description: "Pain in the low back, often into the hip or leg. Usually weak paraspinal muscle, a disc, or a narrow canal — not “just age.”",
       commonCauses: ["Muscle weakness", "Herniated disc", "Spinal stenosis", "Facet joint dysfunction"],
       successRate: "95%",
       color: "from-red-500 to-orange-500"
@@ -30,7 +30,7 @@ export default function ChronicBackPainPanchkula() {
     {
       type: "Upper Back Pain (Thoracic)",
       prevalence: "15-20% of cases",
-      description: "Pain between shoulder blades, often related to poor posture, muscle strain, or rib joint dysfunction.",
+      description: "Pain between the shoulder blades. Desk posture, a strained muscle, or a rib joint that is not moving.",
       commonCauses: ["Poor posture", "Muscle strain", "Rib dysfunction", "Degenerative disc disease"],
       successRate: "93%",
       color: "from-blue-500 to-cyan-500"
@@ -38,7 +38,7 @@ export default function ChronicBackPainPanchkula() {
     {
       type: "Chronic Mechanical Back Pain",
       prevalence: "60% of chronic cases",
-      description: "Persistent pain lasting more than 3 months, aggravated by movement. Root cause: muscular dystrophy and spinal instability.",
+      description: "Pain past three months, worse when you move. The usual driver is wasted muscle and a spine that is not being held.",
       commonCauses: ["Muscle degeneration", "Core weakness", "Spinal instability", "Biomechanical dysfunction"],
       successRate: "94%",
       color: "from-purple-500 to-pink-500"
@@ -46,7 +46,7 @@ export default function ChronicBackPainPanchkula() {
     {
       type: "Inflammatory Back Pain",
       prevalence: "10-15% of cases",
-      description: "Morning stiffness lasting >30 minutes, improves with movement. Often autoimmune-related.",
+      description: "Morning stiffness past 30 minutes that eases once you move. Worth checking for inflammatory disease, not only “a bad mattress.”",
       commonCauses: ["Ankylosing spondylitis", "Chronic inflammation", "Autoimmune factors", "Metabolic dysfunction"],
       successRate: "91%",
       color: "from-green-500 to-emerald-500"
@@ -54,42 +54,42 @@ export default function ChronicBackPainPanchkula() {
   ];
 
   const symptoms = [
-    { symptom: "Persistent dull ache in lower back", severity: "Very Common", icon: "ðŸ”´" },
-    { symptom: "Sharp, shooting pain down legs (sciatica)", severity: "Common", icon: "âš¡" },
-    { symptom: "Morning stiffness lasting >30 minutes", severity: "Common", icon: "ðŸŒ…" },
-    { symptom: "Pain worsens with sitting or standing", severity: "Very Common", icon: "ðŸ’º" },
-    { symptom: "Muscle spasms or cramping", severity: "Common", icon: "ðŸ’ª" },
-    { symptom: "Limited range of motion", severity: "Progressive", icon: "ðŸ”„" },
-    { symptom: "Weakness in legs or difficulty walking", severity: "Advanced", icon: "ðŸš¶" },
-    { symptom: "Numbness or tingling in extremities", severity: "Concerning", icon: "âš ï¸" }
+    { symptom: "Persistent dull ache in lower back", severity: "Very Common", icon: "🔴" },
+    { symptom: "Sharp, shooting pain down legs (sciatica)", severity: "Common", icon: "⚡" },
+    { symptom: "Morning stiffness lasting >30 minutes", severity: "Common", icon: "🌅" },
+    { symptom: "Pain worsens with sitting or standing", severity: "Very Common", icon: "💺" },
+    { symptom: "Muscle spasms or cramping", severity: "Common", icon: "💪" },
+    { symptom: "Limited range of motion", severity: "Progressive", icon: "🔄" },
+    { symptom: "Weakness in legs or difficulty walking", severity: "Advanced", icon: "🚶" },
+    { symptom: "Numbness or tingling in extremities", severity: "Concerning", icon: "⚠️" }
   ];
 
   const rootCauses = [
     {
       icon: Activity,
       title: "Muscle Degeneration (Primary Cause)",
-      description: "87% of chronic back pain cases involve paraspinal muscle weakness and atrophy. Our AI biomarker testing measures muscle enzyme levels (CK, LDH) that reveal 'muscle age' - often 15-20 years older than chronological age.",
+      description: "87% of chronic back pain cases involve weak, wasted paraspinal muscle. The blood test measures CK and LDH — muscle enzymes — and often shows a muscle age 15–20 years older than you.",
       scientificBasis: "Studies show that paraspinal muscle cross-sectional area decreases by 3-5% per decade after age 40. Fatty infiltration increases, reducing muscle strength and spinal support.",
       color: "from-red-500 to-orange-500"
     },
     {
       icon: Brain,
       title: "Metabolic Dysfunction",
-      description: "Cellular energy production issues prevent muscles from healing and regenerating. ATP synthesis decreases, leading to chronic fatigue and pain sensitization.",
+      description: "If the cell cannot make energy, the muscle cannot repair. ATP drops, the back fatigues, and the nervous system starts shouting at ordinary movement.",
       scientificBasis: "Mitochondrial dysfunction in muscle cells reduces oxidative capacity by up to 40% in chronic pain patients, preventing tissue repair.",
       color: "from-blue-500 to-cyan-500"
     },
     {
       icon: Heart,
       title: "Chronic Inflammation",
-      description: "Persistent low-grade inflammation (elevated CRP, ESR) damages tissues faster than they can heal. Pro-inflammatory cytokines create pain sensitivity.",
+      description: "A quiet, constant inflammation — high CRP, high ESR — chews tissue faster than it can rebuild. Cytokines make the same movement hurt more than it should.",
       scientificBasis: "Elevated IL-6, TNF-alpha, and CRP levels correlate with pain intensity and disability in chronic back pain patients.",
       color: "from-purple-500 to-pink-500"
     },
     {
       icon: Target,
       title: "Biomechanical Dysfunction",
-      description: "Postural imbalances, core weakness, and altered movement patterns create abnormal spinal loading, accelerating degeneration.",
+      description: "A weak core and a crooked load on the spine wear the discs faster. We see the pattern in how you stand, not only on the MRI.",
       scientificBasis: "Altered lumbar-pelvic rhythm and reduced core endurance are present in 95% of chronic back pain patients.",
       color: "from-green-500 to-emerald-500"
     }
@@ -99,8 +99,8 @@ export default function ChronicBackPainPanchkula() {
     {
       step: "01",
       phase: "Diagnostic Phase",
-      title: "Comprehensive AI Biomarker Analysis",
-      description: "Advanced blood testing analyzes 60+ biomarkers including muscle enzymes (CK, LDH, AST), inflammatory markers (CRP, ESR, IL-6), metabolic indicators (glucose, HbA1c, lipids), and oxidative stress markers. Our proprietary AI algorithm calculates your 'muscle age' and identifies specific metabolic dysfunctions.",
+      title: "AI Biomarker Analysis",
+      description: "A 60+ marker panel: muscle enzymes (CK, LDH, AST), inflammation (CRP, ESR, IL-6), metabolism (glucose, HbA1c, lipids), and oxidative stress. The AI calculates muscle age and names the metabolic problem — not a vague “you have degeneration.”",
       duration: "Day 1 - 2 hours",
       tests: ["Muscle enzyme panel", "Inflammatory markers", "Metabolic profile", "Oxidative stress assessment"],
       icon: Brain
@@ -109,7 +109,7 @@ export default function ChronicBackPainPanchkula() {
       step: "02",
       phase: "Assessment Phase",
       title: "Functional Movement & Postural Analysis",
-      description: "Detailed evaluation of spinal mobility, core strength, muscle imbalances, and movement patterns. We identify biomechanical dysfunctions contributing to pain and assess neurological function.",
+      description: "We watch how the spine moves, how the core holds, and whether a nerve is involved. The scan showed structure. This visit shows function.",
       duration: "Day 1 - 1 hour",
       tests: ["Range of motion testing", "Core stability assessment", "Postural analysis", "Neurological screening"],
       icon: Activity
@@ -118,7 +118,7 @@ export default function ChronicBackPainPanchkula() {
       step: "03",
       phase: "Planning Phase",
       title: "Personalized Treatment Protocol Design",
-      description: "Based on your biomarker profile, pain type, and movement assessment, we create a customized treatment plan targeting muscle regeneration, inflammation control, and biomechanical correction.",
+      description: "The plan follows your blood, your pain type, and how you move. Muscle first, inflammation second, then the way you load the spine.",
       duration: "Day 3-5",
       includes: ["Phytotherapy prescription", "Movement RX program", "Lifestyle modifications", "Progress tracking plan"],
       icon: Target
@@ -127,7 +127,7 @@ export default function ChronicBackPainPanchkula() {
       step: "04",
       phase: "Active Treatment",
       title: "Advanced Phytotherapy Application",
-      description: "Natural plant-based compounds with proven anti-inflammatory and muscle-regenerating properties are applied using specialized techniques. These phyto-molecules penetrate deep into paraspinal muscles, triggering cellular repair mechanisms.",
+      description: "Plant compounds go into the paraspinal muscle, not into a tablet that only dulls the alarm. Inflammation drops. The muscle gets a chance to repair.",
       duration: "Weeks 1-12",
       mechanism: ["Reduces inflammation", "Triggers muscle regeneration", "Improves blood flow", "Decreases pain sensitivity"],
       icon: Heart
@@ -136,7 +136,7 @@ export default function ChronicBackPainPanchkula() {
       step: "05",
       phase: "Rehabilitation",
       title: "Movement RX & Core Strengthening",
-      description: "Progressive exercise protocols strengthen core muscles, correct postural imbalances, and restore normal movement patterns. Exercises are customized based on your recovery stage and biomarker improvements.",
+      description: "Exercises written for the stage you are in. Core, posture, then real-world movement. We change them when the blood and the pain change.",
       duration: "Weeks 4-16",
       components: ["Core stabilization", "Postural correction", "Flexibility training", "Functional movement retraining"],
       icon: Award
@@ -145,7 +145,7 @@ export default function ChronicBackPainPanchkula() {
       step: "06",
       phase: "Monitoring",
       title: "Progress Tracking & Protocol Optimization",
-      description: "Regular biomarker retesting (every 4 weeks) tracks muscle regeneration, inflammation reduction, and metabolic improvements. We adjust protocols based on data to ensure optimal healing.",
+      description: "Blood again every four weeks. If muscle enzymes and CRP are not moving, the plan changes. We do not wait six months to find out it failed.",
       duration: "Monthly follow-ups",
       tracking: ["Pain intensity scores", "Functional capacity", "Biomarker trends", "Quality of life measures"],
       icon: TrendingUp
@@ -196,7 +196,7 @@ export default function ChronicBackPainPanchkula() {
       age: 58,
       location: "Chandigarh",
       duration: "15 years back pain",
-      text: "After 15 years of chronic back pain, trying every painkiller and therapy, OPTM's AI testing found severe muscle degeneration that no doctor had diagnosed. Their natural treatment healed my muscles - I'm pain-free for the first time in 15 years!",
+      text: "Fifteen years. Every tablet, every therapy. The AI test found muscle degeneration nobody had named. The treatment rebuilt that muscle. I had forgotten a morning without planning around the back.",
       result: "Pain-free after 15 years",
       treatment: "10 weeks",
       rating: 5
@@ -206,7 +206,7 @@ export default function ChronicBackPainPanchkula() {
       age: 42,
       location: "Panchkula",
       duration: "Chronic mechanical pain",
-      text: "I was scheduled for spinal fusion surgery. The Panchkula clinic's biomarker testing showed metabolic issues causing muscle weakness. Their phytotherapy and exercises worked - surgery cancelled! I can work and exercise pain-free now.",
+      text: "I had a date for spinal fusion. Sector 11 found a metabolic problem making the muscles weak. Phytotherapy and the exercises did the job. I cancelled the surgery. I work and I train without that old fear.",
       result: "Avoided ₹6 lakh surgery",
       treatment: "12 weeks",
       rating: 5
@@ -216,7 +216,7 @@ export default function ChronicBackPainPanchkula() {
       age: 51,
       location: "Panchkula",
       duration: "Post-pregnancy back pain",
-      text: "10 years of back pain after pregnancy. Every doctor said it's normal. OPTM found severe core muscle weakness and inflammation. Their treatment rebuilt my core strength naturally. Back to my active lifestyle!",
+      text: "Ten years after pregnancy, every doctor said this was normal. It was a wrecked core and inflammation. They rebuilt the core. I am back to a life that is not organised around the pain.",
       result: "Complete core rehabilitation",
       treatment: "14 weeks",
       rating: 5
@@ -226,35 +226,35 @@ export default function ChronicBackPainPanchkula() {
   const faqs = [
     {
       question: "How is chronic back pain different from acute back pain?",
-      answer: "Acute back pain lasts less than 6 weeks and usually resolves with rest and basic treatment. Chronic back pain persists for more than 3 months and indicates underlying systemic issues like muscle degeneration, metabolic dysfunction, or chronic inflammation. Chronic pain requires addressing root causes, not just symptom management."
+      answer: "Acute back pain lasts under six weeks and often settles with rest. Chronic means more than three months. That usually means wasted muscle, a metabolic problem, or ongoing inflammation. Masking it with a tablet is how it becomes a decade."
     },
     {
       question: "Why do painkillers and physiotherapy not work for chronic back pain?",
-      answer: "Painkillers only mask symptoms without healing underlying muscle degeneration or metabolic dysfunction. Standard physiotherapy often lacks biomarker-guided protocols and doesn't address cellular-level issues. That's why 60% of chronic back pain patients continue suffering despite these treatments. Our AI diagnostics identify the specific dysfunction in your case, allowing targeted healing."
+      answer: "Painkillers hide the signal. Standard physio rarely looks at the blood, so the cellular problem stays. That is why 60% of chronic back-pain patients are still hurting after those treatments. The AI panel names the dysfunction in your case, and we treat that."
     },
     {
       question: "What if I've already had back surgery and still have pain?",
-      answer: "Failed back surgery syndrome affects 20-40% of patients. Surgery addresses structural issues but doesn't heal muscle weakness or metabolic dysfunction - the actual pain generators. Our biomarker testing identifies post-surgical complications and we've successfully treated many post-surgery patients. 88% achieve significant pain reduction."
+      answer: "Failed back surgery sits in 20–40% of operated patients. The operation changed the structure. It did not rebuild the muscle or the metabolism that was generating the pain. We have treated a lot of those cases. 88% get a real drop in pain."
     },
     {
       question: "How long does it take to see results?",
-      answer: "Most patients notice pain reduction within 2-3 weeks as inflammation decreases. Significant functional improvement occurs at 6-8 weeks as muscles begin regenerating. Complete healing takes 10-14 weeks depending on severity. Unlike surgery requiring 6-12 months recovery, you stay active throughout our treatment."
+      answer: "Pain often eases in 2–3 weeks as inflammation drops. Function usually follows at 6–8 weeks as muscle starts to return. Full course is 10–14 weeks depending on how long this has been going. You keep working. Surgery asks for 6–12 months of recovery."
     },
     {
       question: "Can this help if I have disc problems shown on MRI?",
-      answer: "Yes! MRI abnormalities (bulging discs, degeneration) are present in 60% of pain-free people. The disc damage doesn't cause pain - muscle weakness and inflammation do. Our treatment strengthens supporting muscles, reduces disc pressure, and controls inflammation. 91% of disc-related back pain patients avoid surgery with our protocols."
+      answer: "Yes. Bulging discs show up in 60% of people who have no pain. The bulge is not automatically the pain. Weak muscle and inflammation usually are. We strengthen the support, take pressure off the disc, and treat the inflammation. 91% of our disc-related back-pain cases stay out of theatre."
     },
     {
       question: "What makes your Panchkula clinic different from other back pain treatments?",
-      answer: "We're the only clinic in Tricity using AI-powered biomarker diagnostics for back pain. While others rely on imaging (MRI, X-ray) that shows only structural damage, our testing reveals muscle age, metabolic dysfunction, and inflammatory status - the actual causes of chronic pain. This precision diagnosis enables targeted healing, achieving 94% success rate."
+      answer: "We are the clinic in Tricity that runs AI biomarker diagnostics for back pain. MRI and X-ray show structure. We measure muscle age, metabolism, and inflammation — the things that actually keep the pain going. That is why the success rate is 94%."
     },
     {
       question: "Is the treatment covered by insurance?",
-      answer: "As a natural therapy protocol, insurance coverage varies. However, our treatment costs ₹60,000-90,000 total - significantly less than back surgery (₹4-7 lakhs) with no surgical risks, complications, or lost work time. Many patients find it more economical even without insurance coverage."
+      answer: "Cover depends on the policy. The full protocol is ₹60,000–90,000. Back surgery is ₹4–7 lakhs plus time off work and the risk of a second operation. A lot of people do the sums even without insurance."
     },
     {
       question: "Can I continue working during treatment?",
-      answer: "Absolutely! Unlike surgery requiring extended time off, our treatment allows you to maintain normal activities. We recommend avoiding heavy lifting initially, but most patients continue working throughout treatment. The phytotherapy and exercises are designed to fit into your daily routine."
+      answer: "Yes. Skip heavy lifting at first. Most people keep their job. The treatment is built around a working week, not a hospital stay."
     }
   ];
 
@@ -278,7 +278,7 @@ export default function ChronicBackPainPanchkula() {
             >
               <div className="inline-flex items-center px-6 py-3 bg-white/10 backdrop-blur-md rounded-full border border-white/20 mb-6">
                 <Heart className="w-5 h-5 mr-2 text-red-400" />
-                <span className="font-bold text-sm">ðŸŽ¯ 94% Success Rate - End Chronic Back Pain Naturally</span>
+                <span className="font-bold text-sm">🎯 94% Success Rate - End Chronic Back Pain Naturally</span>
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
@@ -289,7 +289,7 @@ export default function ChronicBackPainPanchkula() {
               </h1>
 
               <p className="text-xl lg:text-2xl text-gray-200 mb-4 leading-relaxed">
-                End years of suffering with AI-powered root cause diagnosis. Heal muscle degeneration naturally - no surgery, no medications, no side effects.
+                Years of back pain usually live in wasted muscle, not only in a disc on film. We diagnose that, then treat it — no surgery, no long-term painkiller as the plan.
               </p>
 
               <div className="flex flex-wrap justify-center gap-4 text-sm mb-8">
@@ -341,7 +341,7 @@ export default function ChronicBackPainPanchkula() {
                 {" "}We Treat
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Understanding your specific type of back pain is crucial for effective treatment
+                Lower back is not the same as inflammatory stiffness. Naming the type is how treatment starts.
               </p>
             </div>
 
@@ -397,7 +397,7 @@ export default function ChronicBackPainPanchkula() {
                 Common Symptoms of Chronic Back Pain
               </h2>
               <p className="text-xl text-gray-600">
-                If you experience any of these symptoms regularly, our AI diagnostics can identify the root cause
+                If these show up most weeks, the blood test is how we find out why — not another “try physiotherapy.”
               </p>
             </div>
 
@@ -436,7 +436,7 @@ export default function ChronicBackPainPanchkula() {
                 {" "}Your Doctor Misses
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                MRIs show only structural damage. Our AI biomarker testing reveals cellular-level dysfunction causing your chronic pain.
+                An MRI shows wear. The biomarker panel shows the chemistry that is keeping the back angry.
               </p>
             </div>
 
@@ -466,10 +466,10 @@ export default function ChronicBackPainPanchkula() {
             <div className="bg-gradient-to-r from-red-600 to-orange-600 rounded-2xl p-8 text-white text-center">
               <h3 className="text-2xl font-bold mb-4">Why Traditional Treatments Fail for Chronic Back Pain</h3>
               <p className="text-lg mb-6">
-                Painkillers, epidural injections, and even surgery address only symptoms or structural damage. They don't heal muscle degeneration or metabolic dysfunction - the actual generators of chronic pain. That's why 60% of patients continue suffering despite these treatments.
+                Painkillers, epidurals, and surgery treat the alarm or the picture. They do not rebuild wasted muscle or fix a metabolic problem. That is why 60% of people are still in pain after those treatments.
               </p>
               <p className="text-xl font-bold text-yellow-300">
-                Our AI diagnostics identify and heal these root causes - achieving 94% success without surgery!
+                We treat those causes. 94% of our chronic back-pain cases improve without surgery.
               </p>
             </div>
           </div>
@@ -488,7 +488,7 @@ export default function ChronicBackPainPanchkula() {
                 </span>
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                A scientifically-validated process addressing root causes and triggering natural muscle regeneration
+                Six steps. Blood, movement, a written plan, phytotherapy, rehab, then we recheck the numbers.
               </p>
             </div>
 
@@ -600,7 +600,7 @@ export default function ChronicBackPainPanchkula() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-gradient-to-r from-red-600 to-orange-600 text-white px-10 py-4 rounded-full font-bold text-lg hover:from-red-700 hover:to-orange-700 transition-all shadow-lg"
               >
-                Start Your Healing Journey Today
+                Book Back Pain Assessment
               </button>
             </div>
           </div>
@@ -616,7 +616,7 @@ export default function ChronicBackPainPanchkula() {
                 OPTM vs Traditional Treatment
               </h2>
               <p className="text-xl text-gray-300">
-                See why our approach achieves 94% success while traditional methods often fail
+                94% of our cases improve. Painkillers and “rest” often do not — here is the comparison.
               </p>
             </div>
 
@@ -664,7 +664,7 @@ export default function ChronicBackPainPanchkula() {
                 </span>
               </h2>
               <p className="text-xl text-gray-600">
-                Patients who ended years of chronic back pain naturally
+                People from Panchkula and Chandigarh who were done with managing it.
               </p>
             </div>
 
@@ -694,7 +694,7 @@ export default function ChronicBackPainPanchkula() {
 
                   <div className="space-y-2 mb-4">
                     <div className="bg-green-50 rounded-lg p-3">
-                      <p className="text-sm font-bold text-green-800">âœ“ {testimonial.result}</p>
+                      <p className="text-sm font-bold text-green-800">✓ {testimonial.result}</p>
                     </div>
                     <div className="bg-blue-50 rounded-lg p-3">
                       <p className="text-sm font-bold text-blue-800">
@@ -734,7 +734,7 @@ export default function ChronicBackPainPanchkula() {
                 Frequently Asked Questions
               </h2>
               <p className="text-xl text-gray-600">
-                Everything you need to know about chronic back pain treatment in Panchkula
+                Straight answers before you book Sector 11.
               </p>
             </div>
 
@@ -779,7 +779,7 @@ export default function ChronicBackPainPanchkula() {
               Ready to End Your Chronic Back Pain?
             </h2>
             <p className="text-xl lg:text-2xl mb-8 text-gray-100">
-              Join 500+ Panchkula & Tricity patients who've healed naturally with our AI-powered muscle regeneration protocols.
+              500+ people in Panchkula and Tricity have used this protocol. Call +91-99886-23407.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
@@ -787,7 +787,7 @@ export default function ChronicBackPainPanchkula() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-red-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-50 transition-all duration-300 shadow-2xl"
               >
-                Book Comprehensive Assessment
+                Book Assessment
               </button>
               <a
                 href="tel:+919555955595"
@@ -818,7 +818,7 @@ export default function ChronicBackPainPanchkula() {
             </div>
 
             <p className="mt-8 text-sm text-gray-300">
-              ðŸ“ Located at 1003 Sector 11, Panchkula | Serving Chandigarh & Zirakpur & Beyond
+              📍 Located at 1003 Sector 11, Panchkula | Serving Chandigarh & Zirakpur & Beyond
             </p>
           </div>
         </div>

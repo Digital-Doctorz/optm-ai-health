@@ -141,11 +141,11 @@ export default function ChronicBackPainTreatmentKolkata() {
 
   const whyChooseUs = [
     "97% success rate in chronic back pain relief",
-    "Drug-free approach without surgical risks",
-    "Advanced AI diagnostics for precise treatment",
-    "Personalized protocols based on muscle age testing",
+    "Drug-free care, no surgical risks as the opening move",
+    "AI diagnostics that measure muscle age, not only an MRI",
+    "A protocol built from your muscle-age test, not a generic back class",
     "Over 5,000 patients successfully treated",
-    "Long-term spine health maintenance programs"
+    "Follow-up that keeps the spine stable after the pain settles"
   ];
 
   const preventionTips = [
@@ -172,7 +172,7 @@ export default function ChronicBackPainTreatmentKolkata() {
                 Chronic Back Pain Treatment Kolkata
               </h1>
               <p className="text-xl text-orange-200 mb-6">
-                Lasting Solutions for Spine & Muscle Pain
+                When the back has hurt for months — treated in Gariahat, without surgery
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
@@ -217,10 +217,7 @@ export default function ChronicBackPainTreatmentKolkata() {
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Chronic Back Pain</h2>
               <p className="text-gray-700 leading-relaxed">
                 Chronic back pain affects over 540 million people worldwide and is the leading cause of disability globally. 
-                Unlike acute back pain that resolves within weeks, chronic back pain persists for 3 months or longer, 
-                significantly impacting daily activities, work productivity, and quality of life. At OPTM Healthcare Kolkata, 
-                we understand that chronic back pain is often the result of underlying muscle degeneration and systemic 
-                imbalances that require comprehensive, natural treatment approaches.
+                Acute pain fades in weeks. Chronic pain stays past 3 months. You stop sitting through a film in South City. You plan auto rides around how long you can stand. At OPTM Healthcare, 145 Rash Behari Avenue, Gariahat, we treat that as a muscle-age and inflammation problem, not a life sentence. Pain often eases in 1–2 weeks. Strength builds over months 1–2. Muscle-age reversal is the 3–4 month mark.
               </p>
             </motion.section>
 
@@ -234,16 +231,13 @@ export default function ChronicBackPainTreatmentKolkata() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What is Chronic Back Pain?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  Chronic back pain is persistent pain in the lumbar (lower), thoracic (middle), or cervical (upper) spine 
-                  that lasts longer than 12 weeks. It can result from various factors including muscle degeneration, disc 
-                  problems, arthritis, or structural abnormalities. The condition creates a cycle where pain leads to 
-                  reduced activity, which further weakens muscles and worsens the problem.
+                  Chronic back pain is pain in the lower, middle, or upper spine that lasts longer than 12 weeks. Muscle 
+                  degeneration, a worn disc, arthritis, or a structural fault can start it. Then the cycle takes over: 
+                  pain, less movement, weaker muscles, more pain. Desk work in South Kolkata and long sitting in traffic feed that cycle.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  Our research shows that 80% of chronic back pain cases involve muscle age degeneration - where supporting 
-                  muscles become weaker and older than a person's chronological age. Traditional treatments often miss this 
-                  crucial factor, focusing only on pain relief rather than addressing the underlying muscle deterioration 
-                  that maintains the pain cycle.
+                  Our research shows that 80% of chronic back pain cases involve muscle age degeneration — supporting 
+                  muscles that are weaker and older than the person. Painkillers skip that fact. They dull the signal and leave the muscle still failing. Call +91-33-4008-5555 if this has already gone on for months.
                 </p>
                 
                 <div className="bg-orange-50 border-l-4 border-orange-500 p-4 rounded-r-lg">
@@ -281,14 +275,13 @@ export default function ChronicBackPainTreatmentKolkata() {
               </div>
               <div className="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
                 <p className="text-red-800 font-semibold">
-                  Critical Intervention Point: Don't let chronic back pain become a lifelong burden. Our muscle age 
-                  diagnostics can identify the exact cause of your pain and reverse the underlying muscle degeneration 
-                  before permanent damage occurs.
+                  Do not wait until the back is the only thing you plan a day around. Muscle-age diagnostics at Gariahat 
+                  name the cause. Treating degeneration early is easier than treating it after the muscle has failed.
                 </p>
               </div>
             </motion.section>
 
-            {/* Our Revolutionary Treatment Approach */}
+            {/* Treatment approach */}
             <motion.section
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -297,14 +290,13 @@ export default function ChronicBackPainTreatmentKolkata() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Revolutionary Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How We Treat Chronic Back Pain in Gariahat</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  At OPTM Healthcare Kolkata, we've developed a breakthrough approach to chronic back pain that addresses 
-                  the root cause - muscle age degeneration. Our AI-powered biomarker testing reveals your muscle's true 
-                  age and guides personalized treatment that reverses degeneration at the cellular level, providing 
-                  lasting relief without drugs or surgery.
+                  At the Gariahat clinic we measure muscle age with AI biomarker testing, then treat the degeneration 
+                  itself. Phytotherapy, Movement RX, posture work. No drugs. No surgery. The goal is a back that holds 
+                  you through a Kolkata day, not a few pain-free hours after a tablet.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -352,9 +344,8 @@ export default function ChronicBackPainTreatmentKolkata() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                Preventing chronic back pain requires maintaining spine health through proper posture, regular exercise, 
-                and lifestyle modifications that support muscle strength and flexibility. Our comprehensive approach 
-                includes sustainable habits that protect your spine long-term.
+                Once the pain settles, the spine still needs habits: posture at the desk, a stronger core, a mattress 
+                that does not sag. These are the ones we ask Gariahat patients to keep.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (
@@ -381,7 +372,7 @@ export default function ChronicBackPainTreatmentKolkata() {
                 transition={{ duration: 0.6, delay: 1 }}
                 className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-orange-600"
               >
-                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">End Back Pain Forever</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Get the Back Assessed</h3>
                 <div className="text-center mb-6">
                   <div className="text-gray-600">Complete Spine Assessment</div>
                 </div>

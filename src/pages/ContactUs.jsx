@@ -26,7 +26,7 @@ export default function ContactUs() {
 
       <div className="sr-only">
         <h1>Contact OPTM Healthcare</h1>
-        <p>Get in touch with OPTM Healthcare for non-surgical treatments.</p>
+        <p>Call or visit OPTM Healthcare in Delhi, Kolkata, or Panchkula for non-surgical pain care.</p>
       </div>
 
       <div className="min-h-screen">
@@ -34,7 +34,7 @@ export default function ContactUs() {
           <ErrorBoundary>
             <HeroSection 
               title="Contact Us"
-              subtitle="We're here to help you live a pain-free life without surgery."
+              subtitle="Three clinics. Same protocol. Call the one you can actually get to."
             />
           </ErrorBoundary>
           
@@ -44,6 +44,9 @@ export default function ContactUs() {
           ]} />
           
           <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <p className="text-center text-gray-600 max-w-2xl mx-auto mb-10">
+              If you have been told to “live with it” or to book a replacement, start here. After the bloodwork we will tell you whether we can help — and if we cannot, we will say so.
+            </p>
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
               {/* Delhi Clinic */}
               <div className="bg-white p-8 rounded-xl shadow-sm border border-gray-100 flex flex-col justify-between">

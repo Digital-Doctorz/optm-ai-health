@@ -43,6 +43,7 @@ coverage/
 
 # Scratch directory
 scratch/
+tmp_esbuild/
 base44/.app.jsonc
 
 # Diagnostic run output (regenerated on each prerender-diag run)

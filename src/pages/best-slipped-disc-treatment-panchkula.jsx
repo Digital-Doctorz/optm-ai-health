@@ -12,7 +12,7 @@ export default function SlippedDiscTreatmentPanchkula() {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
     "name": "Best Slipped Disc Treatment in Panchkula - Non-Surgical Relief | OPTM Healthcare",
-    "description": "Expert slipped disc treatment in Panchkula without surgery. 91% success rate with AI-powered diagnosis and natural healing protocols. Serving Panchkula, Chandigarh & Tricity.",
+    "description": "Slipped disc treatment in Sector 11, Panchkula without surgery. 91% success with AI diagnosis and phytotherapy. Serving Chandigarh and Tricity.",
     "mainEntity": {
       "@type": "MedicalCondition",
       "name": "Slipped Disc (Herniated Disc)",
@@ -22,12 +22,12 @@ export default function SlippedDiscTreatmentPanchkula() {
   };
 
   const benefits = [
-    "No surgery or invasive procedures required",
-    "Natural pain relief without harmful medications",
-    "AI-powered root cause diagnosis",
-    "Personalized treatment protocols",
-    "91% success rate with lasting results",
-    "Fast recovery - most patients improve within 8-12 weeks"
+    "No surgery and no injection as the opening move",
+    "Pain relief without a long course of strong tablets",
+    "AI diagnosis of why the disc is inflaming the nerve",
+    "A plan written for your scan and your blood, not a template",
+    "91% success rate, and it holds because the tissue is treated",
+    "Most people feel a real change in 8–12 weeks"
   ];
 
   const symptoms = [
@@ -52,7 +52,7 @@ export default function SlippedDiscTreatmentPanchkula() {
               animate={{ opacity: 1, y: 0 }}
               className="inline-block bg-white/10 backdrop-blur-sm px-6 py-2 rounded-full text-sm font-bold mb-6"
             >
-              ðŸŽ¯ Panchkula's Non-Surgical Slipped Disc Treatment Center
+              Sector 11 — slipped disc care without surgery
             </motion.div>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
@@ -60,7 +60,7 @@ export default function SlippedDiscTreatmentPanchkula() {
             </h1>
 
             <p className="text-xl mb-8 text-gray-200">
-              Avoid surgery with AI-powered diagnosis and natural healing protocols. 91% success rate treating herniated discs in Panchkula, Chandigarh, and Tricity region.
+              A herniated disc does not automatically mean an operation. We diagnose the inflammation around the nerve, treat that, and rebuild the muscles that keep the disc from slipping again. 91% of the discs we treat in Panchkula, Chandigarh, and Tricity stay out of theatre.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
@@ -110,7 +110,7 @@ export default function SlippedDiscTreatmentPanchkula() {
               Understanding Slipped Disc (Herniated Disc)
             </h2>
             <p className="text-lg text-gray-700 mb-8 text-center max-w-3xl mx-auto">
-              A slipped disc occurs when the soft cushion of tissue between the bones in your spine pushes out, pressing on nearby nerves and causing pain, numbness, or weakness.
+              A slipped disc is the soft pad between two vertebrae pushing out of place. That bulge can sit on a nerve. The result is back pain, a dead-leg feeling, or weakness — not always a surgical emergency.
             </p>
 
             <div className="grid md:grid-cols-2 gap-8">
@@ -153,7 +153,7 @@ export default function SlippedDiscTreatmentPanchkula() {
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-12 text-center">
-              Why Choose OPTM Panchkula for Slipped Disc Treatment
+              Why Tricity Patients Bring Disc Pain Here
             </h2>
 
             <div className="grid md:grid-cols-3 gap-8">
@@ -161,9 +161,9 @@ export default function SlippedDiscTreatmentPanchkula() {
                 <div className="w-16 h-16 bg-gradient-to-br from-blue-100 to-indigo-100 rounded-xl flex items-center justify-center mb-6">
                   <Target className="w-8 h-8 text-blue-600" />
                 </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-4">AI-Powered Diagnosis</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-4">AI Diagnosis</h3>
                 <p className="text-gray-700">
-                  97% accurate biomarker analysis identifies the exact cause of your disc problem - far beyond what MRI scans can reveal.
+                  97% accurate biomarker analysis. An MRI shows the bulge. The blood shows whether inflammation and muscle failure are keeping that bulge angry.
                 </p>
               </div>
 
@@ -171,9 +171,9 @@ export default function SlippedDiscTreatmentPanchkula() {
                 <div className="w-16 h-16 bg-gradient-to-br from-green-100 to-emerald-100 rounded-xl flex items-center justify-center mb-6">
                   <Shield className="w-8 h-8 text-green-600" />
                 </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-4">100% Natural Treatment</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-4">Phytomedicine, Not a Steroid Shot</h3>
                 <p className="text-gray-700">
-                  Evidence-based phytomedicine and natural therapies heal disc tissue without surgery, steroids, or harmful medications.
+                  Plant compounds aimed at the inflamed tissue around the disc. No surgery, no steroid, no “take this and rest for six weeks.”
                 </p>
               </div>
 
@@ -181,9 +181,9 @@ export default function SlippedDiscTreatmentPanchkula() {
                 <div className="w-16 h-16 bg-gradient-to-br from-purple-100 to-pink-100 rounded-xl flex items-center justify-center mb-6">
                   <Award className="w-8 h-8 text-purple-600" />
                 </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-4">35+ Years Research Expertise</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-4">35+ Years of Biochemistry</h3>
                 <p className="text-gray-700">
-                  Founded by Dr. Apurba Ganguly, our treatment protocols are backed by 35+ years of biochemistry research and clinical success.
+                  Dr. Apurba Ganguly’s research sits under every protocol we run in Sector 11. This is not a new spa treatment with a medical name.
                 </p>
               </div>
             </div>
@@ -199,7 +199,7 @@ export default function SlippedDiscTreatmentPanchkula() {
               Our Non-Surgical Slipped Disc Protocol
             </h2>
             <p className="text-lg text-gray-700 mb-10 text-center max-w-3xl mx-auto">
-              A herniated disc is a biological problem, not just a structural one. OPTM Panchkula reduces the inflammation irritating your nerve roots while restoring the spinal stability that prevents the disc from slipping again.
+              A herniated disc is a biological problem, not only a picture. In Sector 11 we quiet the inflammation on the nerve root and rebuild the deep muscles that keep the segment stable — so the disc has less reason to slip again.
             </p>
 
             <div className="grid md:grid-cols-3 gap-8">
@@ -207,21 +207,21 @@ export default function SlippedDiscTreatmentPanchkula() {
                 <div className="w-12 h-12 rounded-full bg-blue-600 text-white font-bold text-lg flex items-center justify-center mb-5">01</div>
                 <h3 className="text-lg font-bold text-gray-900 mb-3">AI Biomarker Assessment</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">
-                  A 60+ biomarker panel maps inflammation markers (CRP, IL-6) and muscle-age signals around the affected spinal segment. This tells us how the disc tissue is behaving — not just how it looks on an MRI.
+                  A 60+ biomarker panel maps CRP, IL-6, and muscle-age signals around the affected segment. That tells us how the disc tissue is behaving — not only how it looks on film.
                 </p>
               </div>
               <div className="bg-gray-50 rounded-2xl p-8 border border-gray-100">
                 <div className="w-12 h-12 rounded-full bg-blue-600 text-white font-bold text-lg flex items-center justify-center mb-5">02</div>
                 <h3 className="text-lg font-bold text-gray-900 mb-3">Phyto-Molecular Disc Therapy</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">
-                  Concentrated plant compounds reduce the inflammatory cascade around the herniated disc and support soft-tissue repair — without the side effects of oral steroids, injections, or narcotic painkillers.
+                  Concentrated plant compounds calm the inflammation around the herniated disc and help the soft tissue repair. You skip the oral steroid, the injection, and the narcotic that only buys a quiet week.
                 </p>
               </div>
               <div className="bg-gray-50 rounded-2xl p-8 border border-gray-100">
                 <div className="w-12 h-12 rounded-full bg-blue-600 text-white font-bold text-lg flex items-center justify-center mb-5">03</div>
                 <h3 className="text-lg font-bold text-gray-900 mb-3">Spinal Movement RX</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">
-                  Targeted movement programmes rebuild the deep core and paraspinal muscles that stabilise each spinal segment. Most patients notice meaningful relief within 8–12 weeks of starting the protocol.
+                  Targeted movement rebuilds the deep core and paraspinal muscles that hold each segment. Most people notice a real drop in pain within 8–12 weeks of starting.
                 </p>
               </div>
             </div>
@@ -251,7 +251,7 @@ export default function SlippedDiscTreatmentPanchkula() {
                 </a>
               </div>
               <div className="text-sm text-gray-600 mb-6">
-                Serving patients from Panchkula, Chandigarh, Zirakpur, Ambala & surrounding areas
+                Panchkula, Chandigarh, Zirakpur, Ambala, and nearby. Call +91-99886-23407.
               </div>
             </div>
 
@@ -259,7 +259,7 @@ export default function SlippedDiscTreatmentPanchkula() {
               onClick={() => window.location.href = 'tel:+919555955595'}
               className="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-blue-700 hover:to-indigo-700 transition-all shadow-xl"
             >
-              Book Your Assessment Now
+              Book Assessment
             </button>
 
             <div className="flex flex-wrap justify-center gap-6 mt-8 text-sm text-gray-600">

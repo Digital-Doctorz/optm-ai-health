@@ -116,7 +116,7 @@ export default function MuscleJointConnectionOsteoarthritis() {
               The Muscle-Joint Connection in Osteoarthritis
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto mb-8">
-              Why treating the joint alone fails and how addressing muscular degeneration provides lasting relief
+              Steroid shots, gel injections, and nerve blocks treat the joint you can see on the X-ray. The muscle that should have been protecting it has usually been wasting for years. Treat that, or the joint keeps failing.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg">
@@ -374,7 +374,7 @@ export default function MuscleJointConnectionOsteoarthritis() {
           
           <div className="mt-10 text-center">
             <p className="text-xl font-bold text-gray-900">
-              This muscle-first approach is why 89% of our patients avoid joint replacement surgery - we fix the support system so the joint can heal and stay healthy.
+              That is why 89% of our patients avoid replacement. Fix the support, and the joint can heal. Inject the joint and leave the muscle weak, and you will be back in six months.
             </p>
           </div>
         </div>
@@ -572,8 +572,8 @@ export default function MuscleJointConnectionOsteoarthritis() {
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-4">Stop Treating Symptoms, Start Fixing the Cause</h2>
-          <p className="text-blue-100 mb-8">Discover if muscular degeneration is causing your joint pain with our comprehensive biomarker assessment.</p>
+          <h2 className="text-3xl font-bold mb-4">If the Muscle Is Failing, Injecting the Joint Will Not Save It</h2>
+          <p className="text-blue-100 mb-8">Blood markers for muscle breakdown and inflammation. Then we tell you if that is what is driving the joint pain.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-xl">
             Book My Assessment
           </button>

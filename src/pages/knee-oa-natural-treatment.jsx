@@ -91,7 +91,7 @@ export default function KneeOANaturalTreatment() {
               <span className="text-blue-200">Be Reversed Without Surgery?</span>
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto mb-8">
-              The short answer: yes — for Grades 1, 2, and most Grade 3 cases. Here's the clinical evidence, the mechanism, and exactly how OPTM does it.
+              Short answer: yes — for Grade 1, 2, and most Grade 3. Grade 4 bone-on-bone is a different conversation. Here is the biology, the grades, and what we actually do.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg">
@@ -110,10 +110,10 @@ export default function KneeOANaturalTreatment() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-gray-900 mb-6">The Science: Can Cartilage Actually Grow Back?</h2>
           <p className="text-gray-700 leading-relaxed mb-5 text-lg">
-            For decades, medical textbooks stated that articular cartilage "cannot regenerate." This is now understood to be <strong>conditionally true</strong> — not universally true.
+            Textbooks used to say articular cartilage "cannot regenerate." That is conditionally true. It will not grow back in a joint that is still on fire.
           </p>
           <p className="text-gray-700 leading-relaxed mb-5">
-            Chondrocytes (cartilage cells) <em>do</em> have limited regenerative capacity, but that capacity is suppressed by three conditions present in almost every OA patient:
+            Chondrocytes (cartilage cells) can rebuild a limited amount of matrix. Three things, present in almost every OA patient, stop them:
           </p>
           <div className="space-y-4 mb-8">
             {[
@@ -122,7 +122,7 @@ export default function KneeOANaturalTreatment() {
               { title: "Muscle Atrophy & Joint Overload", desc: "Weakened quadriceps and hamstrings transfer excessive compressive force to cartilage. Until this is corrected, regeneration is futile." },
             ].map(item => (
               <div key={item.title} className="flex gap-4 items-start bg-red-50 rounded-xl p-5 border border-red-100">
-                <span className="text-red-500 text-xl mt-0.5">âš </span>
+                <span className="text-red-500 text-xl mt-0.5">⚠</span>
                 <div>
                   <h3 className="font-bold text-gray-900 mb-1">{item.title}</h3>
                   <p className="text-sm text-gray-600">{item.desc}</p>
@@ -131,7 +131,7 @@ export default function KneeOANaturalTreatment() {
             ))}
           </div>
           <p className="text-gray-700 leading-relaxed mb-5">
-            OPTM's protocol systematically addresses all three conditions simultaneously — which is why our reversal rates are so different from standard physiotherapy outcomes.
+            We treat all three at once. That is why our reversal numbers look nothing like "do these quad sets and come back in six weeks."
           </p>
         </div>
       </section>
@@ -142,9 +142,9 @@ export default function KneeOANaturalTreatment() {
           <h2 className="text-3xl font-bold text-gray-900 mb-10 text-center">OA Grading: What Can Be Reversed?</h2>
           <div className="grid sm:grid-cols-2 gap-5">
             {[
-              { grade: "Grade 1", color: "green", icon: "âœ“", outcome: "Highly Reversible (99%)", desc: "Minor cartilage softening, no visible joint space loss. Responds rapidly to phyto-molecular protocol — typically 4–8 weeks." },
-              { grade: "Grade 2", color: "green", icon: "âœ“", outcome: "Highly Reversible (96%)", desc: "Surface cartilage irregularities, minor osteophytes. Full reversal typically within 10–14 weeks." },
-              { grade: "Grade 3", color: "yellow", icon: "âœ“", outcome: "Reversible (89%)", desc: "Deep cartilage fissures, narrowed joint space. Significant regeneration possible. Requires full 16-week protocol." },
+              { grade: "Grade 1", color: "green", icon: "✓", outcome: "Highly Reversible (99%)", desc: "Minor cartilage softening, no visible joint space loss. Responds rapidly to phyto-molecular protocol — typically 4–8 weeks." },
+              { grade: "Grade 2", color: "green", icon: "✓", outcome: "Highly Reversible (96%)", desc: "Surface cartilage irregularities, minor osteophytes. Full reversal typically within 10–14 weeks." },
+              { grade: "Grade 3", color: "yellow", icon: "✓", outcome: "Reversible (89%)", desc: "Deep cartilage fissures, narrowed joint space. Significant regeneration possible. Requires full 16-week protocol." },
               { grade: "Grade 4", color: "red", icon: "~", outcome: "Partially Managed (Surgery Often Needed)", desc: "Complete cartilage loss, bone-on-bone contact. Non-surgical management may reduce pain, but structural repair is limited. We are honest about this." },
             ].map(g => (
               <div key={g.grade} className={`bg-white rounded-2xl p-6 border-2 ${g.color === 'green' ? 'border-green-300' : g.color === 'yellow' ? 'border-yellow-300' : 'border-red-200'}`}>
@@ -166,10 +166,10 @@ export default function KneeOANaturalTreatment() {
           <h2 className="text-3xl font-bold text-gray-900 mb-10">How OPTM Reverses Knee OA Naturally</h2>
           <div className="space-y-6">
             {[
-              { step: "1", color: "blue", title: "AI Biomarker Diagnostics", body: "We run a 60+ biomarker blood panel that identifies inflammatory cytokine levels, metabolic dysfunction, muscle enzyme markers, and micronutrient deficiencies. This tells us exactly which biological pathways are driving your OA — and allows us to target them precisely." },
-              { step: "2", color: "green", title: "Phyto-Molecular Inflammation Control", body: "Using clinically validated plant compounds — including specific boswellic acid fractions, curcumin phospholipid complexes, and proprietary OPTM formulations — we reduce IL-6 and TNF-Î± levels by an average of 62% within 3 weeks. This creates the biological environment necessary for cartilage repair." },
-              { step: "3", color: "purple", title: "Cartilage Regeneration Phase", body: "Once inflammation is controlled, targeted fibroblast-stimulating phytochemicals initiate matrix metalloproteinase inhibition and proteoglycan synthesis — the molecular processes of cartilage repair. Simultaneously, hyaluronic-acid-boosting compounds restore synovial fluid quality." },
-              { step: "4", color: "orange", title: "Structural Rehabilitation", body: "Personalised movement protocols rebuild quadriceps and VMO strength, correct valgus/varus alignment issues, and re-educate joint proprioception. This takes load off the healing cartilage and ensures the OA cannot return." },
+              { step: "1", color: "blue", title: "AI Biomarker Diagnostics", body: "60+ markers: cytokines, metabolic dysfunction, muscle enzymes, micronutrients. That tells us which pathway is driving your OA, so we are not treating someone else's knee." },
+              { step: "2", color: "green", title: "Phyto-Molecular Inflammation Control", body: "Boswellic acid fractions, curcumin-phospholipid complexes, and our clinic formulations. IL-6 and TNF-α drop by an average of 62% within 3 weeks. Cartilage cannot repair in a joint that is still inflamed." },
+              { step: "3", color: "purple", title: "Cartilage Regeneration Phase", body: "Once inflammation is down, compounds that inhibit matrix-destroying enzymes and support proteoglycan synthesis. Synovial fluid quality comes back with it." },
+              { step: "4", color: "orange", title: "Structural Rehabilitation", body: "Rebuild quad and VMO, correct valgus/varus load, retrain how the joint senses position. New matrix does not survive if the same crush is still there on every step." },
             ].map(s => (
               <div key={s.step} className="flex gap-5 bg-gray-50 rounded-xl p-6 border border-gray-100">
                 <div className={`w-12 h-12 rounded-full bg-${s.color}-600 text-white font-bold text-lg flex items-center justify-center flex-shrink-0`}>{s.step}</div>
@@ -263,7 +263,7 @@ export default function KneeOANaturalTreatment() {
               <Link key={city} to={href} className="bg-white rounded-xl border border-blue-200 p-4 hover:border-blue-400 hover:shadow-md transition-all">
                 <div className="font-bold text-blue-700 mb-1">{city}</div>
                 <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-blue-600 mt-2 font-medium">Natural OA Clinic â†’</div>
+                <div className="text-xs text-blue-600 mt-2 font-medium">Natural OA Clinic →</div>
               </Link>
             ))}
           </div>
@@ -294,7 +294,7 @@ export default function KneeOANaturalTreatment() {
           <p className="text-gray-500 text-sm mb-4">Continue reading in this series</p>
           <div className="flex flex-wrap justify-center gap-3">
             {[
-              ["/non-surgical-knee-guide", "â† Pillar Guide"],
+              ["/non-surgical-knee-guide", "← Pillar Guide"],
               ["/cartilage-regeneration-knee", "Cartilage Regeneration"],
               ["/avoid-knee-replacement", "Avoid Knee Replacement"],
               ["/phytotherapy-knee-pain", "Phytotherapy for Knee Pain"],
@@ -312,7 +312,7 @@ export default function KneeOANaturalTreatment() {
       <section className="py-20 bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Find Out If Your OA Can Be Reversed</h2>
-          <p className="text-blue-100 mb-8">Assessment includes biomarker testing, AI diagnostics, and an honest prognosis.</p>
+          <p className="text-blue-100 mb-8">Blood work, imaging review, and a straight grade: reversible, or surgical.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-xl">
             Book My Assessment
           </button>

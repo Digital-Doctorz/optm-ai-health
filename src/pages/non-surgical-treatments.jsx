@@ -48,7 +48,7 @@ export default function NonSurgicalTreatmentsHub() {
               Non-Surgical Knee Treatments: Long-Term Solutions for Joint Pain
             </h1>
             <p className="text-xl text-green-100 max-w-3xl mx-auto mb-8">
-              Surgery treats structure. Our protocols treat biology. That's why 89% of patients who were told surgery was their only option — recovered without it.
+              Surgery treats structure. We treat biology. 89% of people told surgery was the only option recovered without it. Grade 4 joints and surgical emergencies are still surgical. We will not pretend otherwise.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
@@ -94,7 +94,7 @@ export default function NonSurgicalTreatmentsHub() {
         <div className="max-w-6xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">How the OPTM Protocol Works</h2>
           <p className="text-lg text-gray-600 text-center max-w-3xl mx-auto mb-12">
-            Every non-surgical treatment follows the same three-stage sequence: find the biological root cause, correct it at the cellular level, then rebuild the biomechanics that broke down. This is why results are long-term rather than temporary.
+            Same three steps every time: find the biology, correct it, rebuild the mechanics. That is why this lasts longer than a painkiller cycle.
           </p>
           <div className="grid md:grid-cols-3 gap-8">
             {[
@@ -143,7 +143,7 @@ export default function NonSurgicalTreatmentsHub() {
               ["/degenerative-disc-disease", "Degenerative Disc Disease"],
               ["/cervical-spondylosis", "Cervical Spondylosis"],
               ["/sciatica", "Sciatica"],
-              ["/regenerative-medicine", "Regenerative Medicine â†’"],
+              ["/regenerative-medicine", "Regenerative Medicine →"],
             ].map(([href, label]) => (
               <Link key={href} to={href} className="flex items-center justify-between bg-white rounded-xl px-5 py-4 text-sm font-medium text-gray-800 hover:text-green-700 hover:border-green-400 border border-gray-200 transition-all shadow-sm hover:shadow-md">
                 {label} <ArrowRight className="w-4 h-4 text-green-500" />
@@ -159,7 +159,7 @@ export default function NonSurgicalTreatmentsHub() {
       <section className="py-20 bg-gradient-to-r from-green-600 to-emerald-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Find Out if You Can Avoid Surgery</h2>
-          <p className="text-green-100 mb-8 text-lg">Assessment includes 60+ biomarker tests, expert consultation, and a personalised non-surgical plan.</p>
+          <p className="text-green-100 mb-8 text-lg">60+ blood tests, a consult, and a plan — including if we should send you to a surgeon instead.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
             Book My Assessment
           </button>

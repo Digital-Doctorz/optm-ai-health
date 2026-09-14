@@ -21,7 +21,7 @@ export default function PainManagementPanchkula() {
     "@type": "MedicalClinic",
     "@id": "https://optmhealthcare.com/pain-management-panchkula#clinic",
     "name": "OPTM Healthcare - Panchkula Clinic",
-    "description": "Advanced AI-powered pain management clinic in Panchkula, Haryana. Specializing in natural, non-surgical treatment for chronic pain, knee osteoarthritis, back pain, and joint disorders.",
+    "description": "Pain clinic in Sector 11, Panchkula. Non-surgical care for chronic pain, knee osteoarthritis, back pain, and joint problems across Tricity.",
     "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
     "address": {
       "@type": "PostalAddress",
@@ -53,15 +53,15 @@ export default function PainManagementPanchkula() {
   const faqData = [
     {
       question: "What is the best treatment for knee pain in Panchkula?",
-      answer: "OPTM Healthcare offers the best non-surgical knee pain treatment in Panchkula using AI-powered diagnostics and natural phytotherapy."
+      answer: "At OPTM in Sector 11 we start with an AI biomarker panel, then treat the inflammation and muscle failure behind the knee pain — without replacement surgery."
     },
     {
       question: "Do you treat frozen shoulder without surgery?",
-      answer: "Yes, our frozen shoulder treatment protocol restores full range of motion naturally without surgery or steroid injections."
+      answer: "Yes. We treat frozen shoulder without surgery or steroid shots. Most people get useful movement back in weeks, not years."
     },
     {
       question: "Where is the OPTM clinic in Panchkula?",
-      answer: "Our Panchkula clinic is located at 1003 Sector 11, Panchkula, Haryana - 134109."
+      answer: "1003 Sector 11, Panchkula, Haryana 134109. Call +91-99886-23407."
     }
   ];
 
@@ -69,25 +69,25 @@ export default function PainManagementPanchkula() {
     {
       icon: Target,
       title: "97% AI Diagnostic Accuracy",
-      description: "Our advanced biomarker testing reveals cellular-level dysfunction that traditional MRI and X-rays cannot detect, identifying the true root cause of your pain.",
+      description: "The blood test shows cellular problems an MRI and X-ray never will. That is usually why the last three treatments did not stick.",
       color: "from-blue-500 to-cyan-500"
     },
     {
       icon: Shield,
-      title: "100% Surgery-Free Treatment",
-      description: "Evidence-based natural protocols reverse tissue damage without invasive procedures, medications, or harmful side effects.",
+      title: "Surgery-Free Treatment",
+      description: "Plant compounds and guided movement. No theatre, no long-term NSAIDs, no “rest and hope.” We treat the tissue that is actually failing.",
       color: "from-green-500 to-emerald-500"
     },
     {
       icon: Zap,
-      title: "Fast, Lasting Relief",
-      description: "Most patients experience significant pain reduction within 6-12 weeks, with results that last because we heal the underlying cause.",
+      title: "Relief That Holds",
+      description: "Most people feel a real drop in pain within 6–12 weeks. It holds because we treated the cause, not the week’s symptoms.",
       color: "from-purple-500 to-pink-500"
     },
     {
       icon: Brain,
-      title: "AI-Powered Precision",
-      description: "Proprietary AI algorithms analyze your muscle age and metabolic markers to create a personalized healing protocol unique to your body.",
+      title: "A Plan Written for Your Blood",
+      description: "The AI looks at muscle age and metabolic markers, then we write a protocol for that profile — not a generic “knee pack.”",
       color: "from-orange-500 to-red-500"
     }
   ];
@@ -97,7 +97,7 @@ export default function PainManagementPanchkula() {
       name: "Knee Osteoarthritis", 
       link: "/knee-joint-degeneration-therapy-panchkula", 
       success: "96%",
-      description: "Reverse cartilage degeneration naturally without knee replacement surgery",
+      description: "Treat cartilage wear without lining up for a knee replacement",
       icon: Activity,
       color: "from-green-600 to-emerald-600"
     },
@@ -105,7 +105,7 @@ export default function PainManagementPanchkula() {
       name: "Chronic Back Pain", 
       link: "/chronic-back-pain-treatment-panchkula", 
       success: "94%",
-      description: "End years of back pain by addressing muscle degeneration and spinal dysfunction",
+      description: "Years of back pain usually sit in weak paraspinal muscle and a spine that is not being supported",
       icon: Heart,
       color: "from-blue-600 to-cyan-600"
     },
@@ -113,7 +113,7 @@ export default function PainManagementPanchkula() {
       name: "Slipped Disc (Herniated Disc)", 
       link: "/best-slipped-disc-treatment-panchkula", 
       success: "91%",
-      description: "Natural disc healing protocols that avoid surgery and steroid injections",
+      description: "Disc care that does not start with surgery or a steroid shot",
       icon: Target,
       color: "from-purple-600 to-pink-600"
     },
@@ -121,7 +121,7 @@ export default function PainManagementPanchkula() {
       name: "Frozen Shoulder", 
       link: "/frozen-shoulder-therapy-panchkula", 
       success: "97%",
-      description: "Restore full shoulder mobility through natural anti-inflammatory therapy",
+      description: "Get the shoulder moving again without manipulation under anaesthesia",
       icon: Zap,
       color: "from-orange-600 to-red-600"
     },
@@ -129,7 +129,7 @@ export default function PainManagementPanchkula() {
       name: "Sciatica & Nerve Pain", 
       link: "/sciatica-treatment-panchkula", 
       success: "95%",
-      description: "Relief from radiating leg pain, numbness, and tingling without invasive procedures",
+      description: "Leg pain, numbness, and tingling treated without an injection or an operation",
       icon: Brain,
       color: "from-indigo-600 to-purple-600"
     }
@@ -141,76 +141,76 @@ export default function PainManagementPanchkula() {
       age: 58,
       location: "Chandigarh",
       condition: "Knee Osteoarthritis",
-      text: "I was scheduled for knee replacement surgery when I found OPTM. Their AI diagnosis revealed muscle degeneration that my orthopedic surgeon never mentioned. After 3 months of natural treatment, I'm completely pain-free and cancelled my surgery. The Panchkula clinic team is exceptional!",
+      text: "I already had a date for knee replacement when I walked into Sector 11. The AI report showed muscle degeneration my surgeon had never mentioned. Three months later I cancelled the surgery. The Panchkula team did not oversell it — they just treated what the blood showed.",
       rating: 5,
-      beforeAfter: "Grade 3 OA â†’ Pain-free in 12 weeks"
+      beforeAfter: "Grade 3 OA → Pain-free in 12 weeks"
     },
     {
       name: "Meena Sharma",
       age: 45,
       location: "Panchkula",
       condition: "Chronic Back Pain",
-      text: "15 years of back pain tried everything - physiotherapy, painkillers, even considered surgery. OPTM's biomarker testing found metabolic issues causing muscle weakness. Their phytotherapy worked like magic. I can't believe I'm pain-free after so many years!",
+      text: "Fifteen years of back pain. Physiotherapy, painkillers, a surgeon’s name on a slip. The biomarker test found a metabolic problem making the muscles weak. The phytotherapy was slow and unspectacular — and it worked. I had forgotten what a normal morning felt like.",
       rating: 5,
-      beforeAfter: "15 years pain â†’ Relief in 8 weeks"
+      beforeAfter: "15 years pain → Relief in 8 weeks"
     },
     {
       name: "Harpreet Kaur",
       age: 52,
       location: "Panchkula",
       condition: "Frozen Shoulder",
-      text: "My frozen shoulder was so severe I couldn't even comb my hair. Doctors said it would take 2-3 years to heal naturally or I could get surgery. OPTM's treatment restored my full range of motion in just 10 weeks! Truly revolutionary approach.",
+      text: "The shoulder was so stuck I could not comb my hair. Two doctors said two to three years, or surgery. At OPTM I had useful motion back in 10 weeks. No drama. Just a plan and follow-through.",
       rating: 5,
-      beforeAfter: "Severe adhesions â†’ Full mobility in 10 weeks"
+      beforeAfter: "Severe adhesions → Full mobility in 10 weeks"
     }
   ];
 
   const whyPanchkula = [
     {
       icon: Users,
-      title: "Expert Medical Team",
-      description: "Led by Dr. Apurba Ganguly's 35+ years of biochemistry research, our Panchkula clinic features specially trained practitioners in natural pain management."
+      title: "Doctors Who Read Biochemistry",
+      description: "The work sits on Dr. Apurba Ganguly’s 35+ years of biochemistry research. The Sector 11 team is trained to treat pain from that angle, not from a surgery list."
     },
     {
       icon: Award,
-      title: "State-of-the-Art Facility",
-      description: "Modern diagnostic equipment including AI biomarker analysis lab, ensuring accurate diagnosis and treatment monitoring."
+      title: "A Clinic Built Around the Blood Test",
+      description: "The lab work is on site. Biomarker analysis is not an add-on we outsource and forget. We use it to diagnose and to check whether treatment is actually moving."
     },
     {
       icon: Heart,
-      title: "Personalized Care",
-      description: "Each patient receives a customized treatment protocol based on their unique biomarker profile, medical history, and pain condition."
+      title: "A Plan for Your Case, Not a Package",
+      description: "Protocol follows your biomarker profile, your history, and the joint that actually hurts. Two people with “knee pain” rarely leave with the same sheet."
     },
     {
       icon: TrendingUp,
-      title: "Proven Track Record",
-      description: "500+ successful cases treated in Panchkula and Tricity region with 85-97% success rates across different conditions."
+      title: "Work We Can Point To",
+      description: "500+ people treated in Panchkula and Tricity. Success rates sit between 85% and 97% depending on the condition — we will tell you which number applies to yours."
     }
   ];
 
   const treatmentProcess = [
     {
       step: "01",
-      title: "Comprehensive AI Assessment",
-      description: "Advanced biomarker blood testing analyzes 50+ parameters to determine your 'muscle age' and identify root causes of pain at the cellular level.",
+      title: "AI Assessment",
+      description: "A blood test covering 50+ parameters. We calculate muscle age and look for the cellular reasons the joint still hurts after every scan came back “fine.”",
       duration: "Day 1 - 2 hours"
     },
     {
       step: "02",
-      title: "Detailed Diagnosis Report",
-      description: "Receive a comprehensive report explaining exactly what's causing your pain, why previous treatments failed, and your personalized healing roadmap.",
+      title: "A Report You Can Read",
+      description: "You get a written explanation: what is causing the pain, why the last treatments bounced, and what we will do next. No mystery PDF.",
       duration: "Day 3-5"
     },
     {
       step: "03",
-      title: "Customized Treatment Protocol",
-      description: "Begin your natural healing journey with evidence-based phytotherapy, Movement RX exercises, and lifestyle modifications tailored to your body.",
+      title: "Treatment That Matches the Report",
+      description: "Phytotherapy, Movement RX, and the daily changes that actually matter for your markers. You stay at work. You do not disappear into a hospital bed.",
       duration: "Week 1-12"
     },
     {
       step: "04",
-      title: "Progress Monitoring",
-      description: "Regular follow-ups with biomarker retesting to track healing progress and adjust protocols for optimal results.",
+      title: "We Recheck the Blood",
+      description: "Follow-ups include biomarker retesting. If the numbers are not moving, we change the plan. Guesswork is how people stay in pain for a decade.",
       duration: "Monthly"
     }
   ];
@@ -253,7 +253,7 @@ export default function PainManagementPanchkula() {
             >
               <div className="inline-flex items-center px-6 py-3 bg-white/10 backdrop-blur-md rounded-full border border-white/20">
                 <MapPin className="w-5 h-5 mr-2 text-green-400" />
-                <span className="font-bold text-sm">ðŸ† Tricity's Premier AI Pain Management Clinic</span>
+                <span className="font-bold text-sm">Sector 11, Panchkula — Tricity pain clinic</span>
               </div>
             </motion.div>
 
@@ -276,7 +276,7 @@ export default function PainManagementPanchkula() {
               transition={{ delay: 0.2 }}
               className="text-xl lg:text-2xl text-gray-200 mb-4 text-center max-w-4xl mx-auto leading-relaxed"
             >
-              For too long, Tricity patients had to travel to Delhi or Mumbai for real answers about their chronic pain. Not anymore. Our Sector 11 Panchkula clinic brings 35 years of Dr. Ganguly's research and AI biomarker diagnostics right to your neighbourhood — with 97% accuracy and zero surgery in 89% of cases.
+              For years people from Chandigarh and Panchkula flew to Delhi or Mumbai to get a straight answer about chronic pain. You do not have to. Sector 11 now runs the same 35-year Ganguly protocol and the same AI biomarker panel — 97% diagnostic accuracy, and 89% of surgical candidates stay out of theatre.
             </motion.p>
 
             <motion.p
@@ -343,13 +343,13 @@ export default function PainManagementPanchkula() {
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-3xl lg:text-5xl font-bold text-gray-900 mb-4">
-                Why Tricity Patients Drive Past Three Other Clinics to Come to{" "}
+                Why People Drive Past Three Other Clinics to Reach{" "}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-blue-600">
                   OPTM Panchkula
                 </span>
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Because we're not selling you treatments. We're finding your diagnosis — specifically, biologically, accurately — and then treating that. Here's what makes us different.
+                We are not selling a package. We find the diagnosis first — specific, biological, written down — and then we treat that. That is the whole difference.
               </p>
             </div>
 
@@ -374,7 +374,7 @@ export default function PainManagementPanchkula() {
 
             {/* Why This Clinic Specifically */}
             <div className="bg-gradient-to-br from-green-50 to-blue-50 rounded-3xl p-8 lg:p-12">
-              <h3 className="text-3xl font-bold text-gray-900 mb-8 text-center">What Makes Our Panchkula Clinic Special</h3>
+              <h3 className="text-3xl font-bold text-gray-900 mb-8 text-center">What This Clinic Actually Does</h3>
               <div className="grid md:grid-cols-2 gap-6">
                 {whyPanchkula.map((item, index) => (
                   <motion.div
@@ -406,10 +406,10 @@ export default function PainManagementPanchkula() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-3xl lg:text-5xl font-bold mb-4">
-                Here's Exactly What Happens When You Book Your Assessment
+                What Happens After You Book
               </h2>
               <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-                No mystery. No overwhelm. Four clear steps — and by the end of step two, you'll understand your pain better than you ever have. That's a promise.
+                Four steps. No fog. By the end of step two you should be able to explain your own pain to someone else — because we will have explained it to you.
               </p>
             </div>
 
@@ -445,7 +445,7 @@ export default function PainManagementPanchkula() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 shadow-2xl"
               >
-                Start Your Journey Today
+                Book the Assessment
               </button>
             </div>
           </div>
@@ -464,7 +464,7 @@ export default function PainManagementPanchkula() {
                 </span>
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Specialized treatment protocols for chronic pain conditions serving Panchkula, Chandigarh, Zirakpur, and the entire Tricity region
+                Knee, back, disc, shoulder, sciatica — the conditions we see every week from Panchkula, Chandigarh, Zirakpur, and the rest of Tricity.
               </p>
             </div>
 
@@ -532,7 +532,7 @@ export default function PainManagementPanchkula() {
                 </span>
               </h2>
               <p className="text-xl text-gray-600">
-                Don't just take our word for it - hear from patients who transformed their lives at our Panchkula clinic
+                People from Chandigarh and Panchkula who were done with “manage it.”
               </p>
             </div>
 
@@ -603,7 +603,7 @@ export default function PainManagementPanchkula() {
                   Visit Our Panchkula Clinic
                 </h2>
                 <p className="text-lg text-gray-700 mb-8 leading-relaxed">
-                  Conveniently located in Sector 11, Panchkula - easily accessible from Chandigarh, Zirakpur, Ambala, and surrounding areas. Our state-of-the-art facility features modern diagnostic equipment and a comfortable healing environment.
+                  Sector 11, Panchkula. Easy from Chandigarh, Zirakpur, Ambala. Blood work and consult in the same building — you are not sent across town for a test and back for a lecture.
                 </p>
 
                 {/* Contact Details */}
@@ -652,7 +652,7 @@ export default function PainManagementPanchkula() {
                   onClick={() => window.location.href = 'tel:+919555955595'}
                   className="w-full bg-gradient-to-r from-green-600 to-blue-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-700 hover:to-blue-700 transition-all shadow-lg flex items-center justify-center group"
                 >
-                  Book Your Assessment Now
+                  Book Assessment
                   <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </button>
               </motion.div>
@@ -689,10 +689,10 @@ export default function PainManagementPanchkula() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-3xl lg:text-5xl font-bold mb-6">
-              The Tricity Region Deserves Better Than "Just Manage It."
+              Tricity Deserves Better Than “Just Manage It.”
             </h2>
             <p className="text-xl lg:text-2xl mb-8 text-gray-100">
-              500+ Panchkula and Chandigarh patients chose to find out the truth about their pain — and reversed it naturally. You get the most comprehensive pain diagnosis available anywhere in North India. Come find out what's actually wrong.
+              500+ people from Panchkula and Chandigarh came to find out what was actually wrong — and treated it without surgery. Book the same assessment. Call +91-99886-23407.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center mb-10">
@@ -701,7 +701,7 @@ export default function PainManagementPanchkula() {
                 className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 shadow-2xl flex items-center justify-center"
               >
                 <Calendar className="mr-2 w-5 h-5" />
-                Book Comprehensive Assessment
+                Book Assessment
               </button>
               <a
                 href="tel:+919555955595"
@@ -734,7 +734,7 @@ export default function PainManagementPanchkula() {
 
             {/* Serving Areas */}
             <div className="mt-8 text-sm text-gray-300">
-              Proudly serving: Panchkula, Chandigarh, Zirakpur, Ambala, Yamunanagar, and surrounding areas
+              Panchkula, Chandigarh, Zirakpur, Ambala, Yamunanagar, and nearby towns.
             </div>
           </div>
         </div>
@@ -742,7 +742,7 @@ export default function PainManagementPanchkula() {
 
       {/* Related Treatment Pages */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8">
-        <h2 className="text-2xl font-bold text-gray-900 mb-6">Explore More Treatments in Panchkula</h2>
+        <h2 className="text-2xl font-bold text-gray-900 mb-6">More Care in Panchkula</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           <Link to="/panchkula" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
             <span className="text-gray-700 group-hover:text-blue-700 font-medium">OPTM Panchkula Overview</span>
@@ -767,19 +767,19 @@ export default function PainManagementPanchkula() {
 
       <SEOPageOptimizer
         title="Pain Management Panchkula – Non-Surgical, Drug-Free Clinic | Dr. Apurba Ganguly"
-        description="OPTM Panchkula offers non-surgical pain management in Tricity. AI biomarker diagnostics + phyto-molecular therapy. Avoid surgery. 100,000+ patients. Book assessment."
+        description="OPTM Panchkula treats chronic pain without surgery. AI biomarker tests and phytotherapy in Sector 11. 100,000+ patients across clinics. Call +91-99886-23407."
         keywords="pain management Panchkula, pain specialist Panchkula, non-surgical pain clinic Panchkula, chronic pain treatment Panchkula, back pain treatment Panchkula, knee pain treatment Panchkula, Tricity pain management"
         schemaData={{
           "@context": "https://schema.org",
           "@type": ["MedicalWebPage", "FAQPage"],
           "name": "Pain Management Panchkula – OPTM Healthcare",
-          "description": "Non-surgical pain management clinic in Panchkula. AI biomarker diagnostics + phyto-molecular therapy for back pain, knee pain, arthritis, and 30+ conditions. Serving Tricity area.",
+          "description": "Non-surgical pain clinic in Sector 11, Panchkula. AI biomarker tests and phytotherapy for back pain, knee pain, arthritis, and 30+ conditions across Tricity.",
           "about": { "@type": "MedicalCondition", "name": "Chronic Pain", "icd10Code": "G89.4" },
           "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
           "mainEntity": [
-            { "@type": "Question", "name": "Where is OPTM's Panchkula pain clinic located?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Panchkula is located in Sector 8, Panchkula, easily accessible from Chandigarh, Zirakpur, and all Tricity areas. Same-week appointments available." } },
-            { "@type": "Question", "name": "What pain conditions does OPTM Panchkula treat?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Panchkula treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, neck pain, arthritis, and more. Each patient receives personalized treatment based on their unique biomarker profile." } },
-            { "@type": "Question", "name": "Is the Panchkula treatment different from Delhi or Kolkata?", "acceptedAnswer": { "@type": "Answer", "text": "No — all OPTM clinics follow the same evidence-based, standardized protocol: AI biomarker diagnostics + pharmaceutical-grade phyto-molecular therapy. You receive identical quality care at any OPTM location." } }
+            { "@type": "Question", "name": "Where is OPTM's Panchkula pain clinic located?", "acceptedAnswer": { "@type": "Answer", "text": "1003 Sector 11, Panchkula. Easy from Chandigarh, Zirakpur, and the rest of Tricity. Call +91-99886-23407. Same-week appointments are often available." } },
+            { "@type": "Question", "name": "What pain conditions does OPTM Panchkula treat?", "acceptedAnswer": { "@type": "Answer", "text": "Knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, neck pain, arthritis, and more than 30 other chronic pain conditions. The plan follows your biomarker profile, not a generic list." } },
+            { "@type": "Question", "name": "Is the Panchkula treatment different from Delhi or Kolkata?", "acceptedAnswer": { "@type": "Answer", "text": "No. Every OPTM clinic uses the same protocol: AI biomarker diagnostics and pharmaceutical-grade phytotherapy. Sector 11 is not a lighter version of Delhi or Kolkata." } }
           ]
         }}
       />

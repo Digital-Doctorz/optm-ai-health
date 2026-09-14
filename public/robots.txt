@@ -7,6 +7,10 @@ Allow: /
 Disallow: /dashboard
 Disallow: /AppointmentDashboard
 Disallow: /LanguageTest
+Disallow: /language-test
+Disallow: /local-seo-dashboard
+Disallow: /directory-submission
+Disallow: /google-business-setup
 
 # GPTBot — OpenAI (ChatGPT web search)
 User-agent: GPTBot

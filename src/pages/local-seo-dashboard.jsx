@@ -2,7 +2,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { User } from '../entities/User';
-import { createPageUrl } from '@/utils';
 import LocalSEODashboard from '../components/LocalSEODashboard';
 import ReviewManagementSystem from '../components/ReviewManagementSystem';
 import GoogleBusinessProfileOptimizer from '../components/GoogleBusinessProfileOptimizer';
@@ -30,7 +29,7 @@ export default function LocalSEODashboardPage() {
         setUser(currentUser);
       } catch (error) {
         // Redirect to home if not logged in
-        window.location.href = createPageUrl('Home');
+        window.location.href = '/';
       }
       setIsLoading(false);
     };

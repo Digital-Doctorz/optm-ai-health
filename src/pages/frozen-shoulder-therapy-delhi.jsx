@@ -15,31 +15,31 @@ export default function FrozenShoulderTherapyDelhi() {
   const faqData = [
     {
       question: "What is the success rate of frozen shoulder treatment at OPTM Delhi?",
-      answer: "We have a 97% success rate in restoring shoulder mobility without surgery. Our combination of AI-biomarker testing to assess inflammation levels, natural phytotherapy to dissolve capsular adhesions, and gentle Movement RX stretching delivers faster, more comfortable recovery than conventional physiotherapy."
+      answer: "97% of our patients get useful shoulder movement back without surgery. We measure inflammation with AI biomarker tests, use phytotherapy on the stuck capsule, and stretch with Movement RX — not a forced manipulation under anaesthesia."
     },
     {
       question: "How long does frozen shoulder treatment take to work?",
-      answer: "Most patients experience significant pain reduction (especially at night) within 2–4 weeks. By 2–3 months, there is a gradual increase in both passive and active range of motion. Near-full restoration of shoulder function is typically achieved within 4–6 months."
+      answer: "Night pain usually eases in 2–4 weeks. By 2–3 months the arm starts to lift and rotate again. Most people are close to full use by 4–6 months. Waiting it out on your own can take 1–3 years."
     },
     {
       question: "Is the treatment painful? Do you use injections?",
-      answer: "No, our treatment is completely drug-free and injection-free. We use gentle manual therapy, natural phytotherapy to reduce inflammation, and pain-free Movement RX exercises. Unlike conventional approaches that may involve painful manipulation under anesthesia, our protocol is designed to be comfortable at every stage."
+      answer: "No injections, no painkillers as the treatment. Gentle hands-on work, phytotherapy, and Movement RX that should not flare the joint. We do not put you to sleep and wrench the shoulder."
     },
     {
       question: "What causes frozen shoulder, and can it come back?",
-      answer: "Frozen shoulder (adhesive capsulitis) is caused by inflammation, thickening, and tightening of the shoulder joint capsule. Risk factors include diabetes, thyroid disorders, and prolonged immobility after injury or surgery. Our treatment addresses the root inflammation and restores proper mechanics, significantly reducing the chance of recurrence."
+      answer: "The capsule around the joint thickens and sticks (adhesive capsulitis). Diabetes, thyroid problems, and keeping the arm still after injury or surgery raise the risk. Treat the inflammation and the mechanics and it is much less likely to freeze again."
     },
     {
       question: "How is OPTM's approach different from physiotherapy?",
-      answer: "Unlike standard physiotherapy, OPTM uses AI-powered biomarker diagnostics to precisely measure inflammation levels, natural phytotherapy that targets capsular adhesions at a cellular level, and a proprietary Movement RX protocol that progressively restores mobility without triggering pain. This integrated approach typically halves recovery time compared to conventional methods."
+      answer: "A typical Delhi physio session stretches a capsule that is still on fire. We measure the inflammation first, calm it with phytotherapy, then restore motion without picking a fight with the joint. Recovery is often about half the usual physio timeline."
     },
     {
       question: "Do I need to stop work during treatment?",
-      answer: "Most patients continue their daily activities and work during treatment. Our sessions are gentle, non-invasive, and require no downtime. You'll be given home exercises to complement your clinic visits, but these are designed to fit easily into your routine."
+      answer: "Most people keep working. Sessions are not surgical. You get home exercises that fit around a South Delhi day — not a two-hour gym plan."
     },
     {
       question: "Can you treat frozen shoulder at any stage?",
-      answer: "Yes, we can treat frozen shoulder at any stage—Freezing (painful), Frozen (stiff), or Thawing (recovery). While early treatment in the Freezing stage yields the fastest results, our protocol is effective even for chronic, long-standing frozen shoulder cases."
+      answer: "Yes — freezing (painful), frozen (stiff), or thawing. Early is faster. Long-standing stiffness still responds. Bring the arm in, even if this has gone on for a year."
     }
   ];
 
@@ -60,21 +60,21 @@ export default function FrozenShoulderTherapyDelhi() {
   ];
 
   const optmApproach = [
-    "AI-biomarker testing to assess inflammation levels",
-    "Natural phytotherapy to reduce inflammation and dissolve adhesions",
-    "Gentle, targeted stretching exercises (Movement RX)",
-    "Advanced manual therapy to improve mobility",
-    "Pain-free protocols to restore range of motion",
-    "Strengthening exercises once mobility improves"
+    "AI biomarker testing to measure how inflamed the capsule is",
+    "Phytotherapy to calm inflammation and loosen adhesions",
+    "Gentle Movement RX stretching — not forced range",
+    "Hands-on work to get the joint moving without a flare",
+    "Motion first, then strength, once the arm can lift",
+    "No steroids, no manipulation under anaesthesia"
   ];
 
   const whyChooseUs = [
     "97% success rate in restoring shoulder mobility without surgery",
-    "Avoids painful manipulation under anesthesia",
-    "Drug-free and injection-free treatment plan",
-    "Addresses the root cause of capsular inflammation",
-    "Faster recovery compared to conventional therapy",
-    "Personalized care from shoulder specialists"
+    "No manipulation under anaesthesia",
+    "No drugs, no injections as the plan",
+    "We treat the capsule inflammation, not only the stiffness",
+    "Usually faster than stretching a still-inflamed joint",
+    "Shoulder work at F-38, South Extension-1 — call +91-11-4059-5555"
   ];
 
   const preventionTips = [
@@ -98,14 +98,14 @@ export default function FrozenShoulderTherapyDelhi() {
               transition={{ duration: 0.6 }}
             >
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-                Frozen Shoulder Therapy Delhi
+                Frozen Shoulder Therapy in South Extension, Delhi
               </h1>
               <p className="text-xl text-indigo-200 mb-6">
-                Targeted Pain Relief & Mobility Restoration
+                Night pain and a stuck arm — treated without forcing the joint
               </p>
               <div className="bg-white/10 border border-white/20 rounded-xl p-5 mb-6">
                 <p className="text-lg text-white leading-relaxed font-medium">
-                  <strong className="text-indigo-200">Frozen shoulder (adhesive capsulitis) causes severe stiffness and pain that limits arm movement for months or years.</strong> OPTM Healthcare's non-surgical protocol uses AI biomarker diagnostics to identify the inflammatory drivers, then targets them with phyto-molecular therapy — restoring full shoulder mobility in 8–12 weeks without surgery, steroids, or manipulation under anesthesia.
+                  <strong className="text-indigo-200">If you cannot reach a shelf, wear a jacket, or sleep on that side, the capsule around the joint has likely stuck (adhesive capsulitis).</strong> Painkillers and steroid shots quiet it for a while. They do not free the capsule. At F-38, Block-F, South Extension-1 we measure the inflammation, treat it with phyto-molecular therapy, then restore motion with Movement RX. Useful movement often returns in 8–12 weeks — no surgery, no steroids, no wrenching under anaesthesia.
                 </p>
               </div>
               <button
@@ -136,15 +136,15 @@ export default function FrozenShoulderTherapyDelhi() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">What Is Frozen Shoulder?</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">What frozen shoulder actually is</h2>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              Frozen shoulder, medically known as adhesive capsulitis, is a condition characterized by progressive stiffness, pain, and loss of range of motion in the shoulder joint. It occurs when the capsule of connective tissue surrounding the shoulder joint thickens, becomes inflamed, and develops tight bands of tissue called adhesions. These adhesions restrict normal shoulder movement, making even simple activities like reaching for a shelf, dressing, or combing hair extremely painful and difficult.
+              Frozen shoulder (adhesive capsulitis) is a capsule problem, not a "weak muscle" problem. The bag of tissue around the ball-and-socket thickens, inflames, and lays down tight bands (adhesions). The arm stops going up, out, and behind the back. Dressing, combing hair, fastening a seatbelt — all of it hurts. People from Lajpat Nagar, GK, and Noida often wait, hoping it will thaw on its own.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              The condition typically progresses through three stages: the Freezing stage (painful with progressive stiffness), the Frozen stage (stiff but less painful), and the Thawing stage (gradual return of motion). Without intervention, this cycle can take 1–3 years to complete. At OPTM Healthcare Delhi, our targeted therapy can accelerate this process to 4–6 months, with a 97% success rate in restoring full shoulder function without injections or surgery.
+              Three stages: freezing (pain, motion fading), frozen (stiff, slightly less pain), thawing (motion creeping back). Left alone, that cycle can take 1–3 years. At this clinic we usually shorten it to 4–6 months, with a 97% success rate, without injections or surgery.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed">
-              What makes our approach unique is that we don't just stretch the shoulder — we address the underlying inflammation and adhesion formation at the cellular level using AI-guided diagnostics and pharmaceutical-grade natural compounds, then progressively restore mobility with our proprietary Movement RX protocol.
+              We do not just stretch a hot, stuck joint. AI tests show the inflammatory drivers. Phyto-molecular compounds work on the adhesions. Movement RX then returns motion without picking a fight with the capsule.
             </p>
           </div>
         </div>
@@ -163,9 +163,9 @@ export default function FrozenShoulderTherapyDelhi() {
               transition={{ duration: 0.6 }}
               className="bg-white rounded-xl p-8 shadow-lg"
             >
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Frozen Shoulder</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">Waiting it out is a long, sleepless option</h2>
               <p className="text-gray-700 leading-relaxed">
-                Frozen shoulder, also known as adhesive capsulitis, is a condition characterized by stiffness and pain in your shoulder joint. Signs and symptoms typically begin gradually, worsen over time, and then resolve, usually within one to three years. However, waiting for it to resolve on its own can be a long and painful process. At OPTM Healthcare Delhi, our targeted therapy accelerates recovery, restores mobility, and relieves pain much faster than conventional methods, without injections or surgery.
+                It starts slowly. Then you cannot lie on that side. Then the arm will not lift. Doctors often say it will thaw in a year or two. That is true for some people. It is also a long time to need help putting on a shirt. Steroid shots and forced stretching while the capsule is still inflamed often make the next day worse. We treat the inflammation first, then the stiffness. Call +91-11-4059-5555 to come to F-38, South Extension-1.
               </p>
             </motion.section>
 
@@ -179,10 +179,10 @@ export default function FrozenShoulderTherapyDelhi() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What is Frozen Shoulder?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  The bones, ligaments, and tendons that make up your shoulder joint are encased in a capsule of connective tissue. Frozen shoulder occurs when this capsule thickens and tightens around the shoulder joint, restricting its movement. The condition typically develops in three stages: Freezing, Frozen, and Thawing.
+                  Bones, ligaments, and tendons sit inside a capsule. When that capsule thickens and tightens, the joint cannot glide. Freezing, frozen, thawing — those are the stages. Diabetes and thyroid disease make this more likely. So does keeping the arm still after a fall or a surgery.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  Our advanced treatment directly targets the inflammation and adhesions within the joint capsule. Using natural anti-inflammatory phytotherapy and gentle Movement RX, we help to break down the restrictive tissue and restore the joint's natural lubrication and flexibility, speeding up the "thawing" process significantly.
+                  Phytotherapy targets the inflammation and the adhesions. Movement RX then restores glide. That is how we shorten the thaw, instead of yanking a joint that is not ready.
                 </p>
                 
                 <div className="bg-gray-100 border-l-4 border-gray-500 p-4 rounded-r-lg">
@@ -220,7 +220,7 @@ export default function FrozenShoulderTherapyDelhi() {
               </div>
               <div className="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
                 <p className="text-red-800 font-semibold">
-                  Early Treatment Benefits: Treating frozen shoulder in the early "freezing" stage can prevent severe stiffness and shorten the overall recovery time dramatically. Don't wait for it to get worse.
+                  Treat it in the freezing stage if you can. That is when we can stop the worst stiffness. Do not wait until the arm is glued to your side.
                 </p>
               </div>
             </motion.section>
@@ -236,15 +236,15 @@ export default function FrozenShoulderTherapyDelhi() {
               <div className="space-y-5">
                 <div className="bg-indigo-50 rounded-lg p-5">
                   <h3 className="font-bold text-gray-900 mb-2">Step 1: AI Biomarker Assessment</h3>
-                  <p className="text-gray-700 text-sm leading-relaxed">Our AI-powered blood analysis measures 60+ biomarkers including inflammatory markers, muscle age, and metabolic factors. This reveals the exact inflammatory state of your shoulder capsule and guides precise treatment selection.</p>
+                  <p className="text-gray-700 text-sm leading-relaxed">AI blood analysis of 60+ biomarkers — inflammation, muscle age, metabolic factors. That tells us how hot the capsule is, and which compounds to use. A scan shows stiffness. This shows why.</p>
                 </div>
                 <div className="bg-blue-50 rounded-lg p-5">
                   <h3 className="font-bold text-gray-900 mb-2">Step 2: Phyto-Molecular Therapy for Adhesion Dissolution</h3>
-                  <p className="text-gray-700 text-sm leading-relaxed">Pharmaceutical-grade natural compounds including proteolytic enzymes and anti-inflammatory botanicals target the capsular adhesions at the molecular level, breaking down restrictive tissue and reducing inflammation without steroids or NSAIDs.</p>
+                  <p className="text-gray-700 text-sm leading-relaxed">Pharmaceutical-grade plant compounds — proteolytic enzymes and anti-inflammatory botanicals — work on the adhesions. Inflammation drops without steroids or daily NSAIDs.</p>
                 </div>
                 <div className="bg-green-50 rounded-lg p-5">
                   <h3 className="font-bold text-gray-900 mb-2">Step 3: Movement RX — Progressive Mobility Restoration</h3>
-                  <p className="text-gray-700 text-sm leading-relaxed">Our personalised Movement RX protocol uses gentle, pain-free stretching and strengthening exercises that progressively restore range of motion. Unlike aggressive physiotherapy that can worsen inflammation, our approach works with your body's healing rhythm.</p>
+                  <p className="text-gray-700 text-sm leading-relaxed">Movement RX uses gentle stretching and, later, strengthening. Aggressive physio on a still-inflamed capsule often sets you back a week. We move with the joint, not against it.</p>
                 </div>
               </div>
             </motion.section>
@@ -258,11 +258,11 @@ export default function FrozenShoulderTherapyDelhi() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">Our Holistic Treatment Approach</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How we unstick a frozen shoulder in Delhi</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  Our Delhi clinic's protocol for frozen shoulder is designed to be gentle yet highly effective, focusing on restoring pain-free movement as quickly and safely as possible.
+                  Gentle on purpose. A forced stretch on a hot capsule is how people leave physio worse than they arrived. We restore pain-free motion as fast as the tissue will allow.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -332,7 +332,7 @@ export default function FrozenShoulderTherapyDelhi() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                While not always preventable, these tips can reduce your risk, especially after a shoulder injury.
+                You cannot always prevent it. After an injury or surgery, keeping the shoulder moving — without forcing it — is the main thing.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (
@@ -356,19 +356,19 @@ export default function FrozenShoulderTherapyDelhi() {
                 <div className="bg-indigo-50 rounded-lg p-5 border border-indigo-200">
                   <h3 className="font-bold text-gray-900 mb-2">Initial Assessment</h3>
                   <ul className="space-y-1 text-sm text-gray-700">
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Checkup</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Head to Toe Diagnosis</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Consultation</li>
-                  <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Registration Fees</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Checkup</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Diagnosis</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Consultation</li>
+                  <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
                 </div>
                 <div className="bg-green-50 rounded-lg p-5 border border-green-200">
                   <h3 className="font-bold text-gray-900 mb-2">Treatment Packages</h3>
                   <ul className="space-y-1 text-sm text-gray-700">
-                    <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Custom-priced by severity</li>
-                    <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> All compounds & sessions included</li>
-                    <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> Follow-up monitoring included</li>
-                    <li className="flex items-start"><span className="text-green-600 mr-2">âœ“</span> EMI options available</li>
+                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Custom-priced by severity</li>
+                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> All compounds & sessions included</li>
+                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Follow-up monitoring included</li>
+                    <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> EMI options available</li>
                   </ul>
                 </div>
               </div>
@@ -386,9 +386,9 @@ export default function FrozenShoulderTherapyDelhi() {
                 transition={{ duration: 0.6, delay: 1 }}
                 className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-indigo-600"
               >
-                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Unfreeze Your Shoulder</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Get the shoulder moving again</h3>
                 <div className="text-center mb-6">
-                  <div className="text-gray-600">Complete Shoulder Mobility Assessment</div>
+                  <div className="text-gray-600">Shoulder assessment at F-38, South Extension-1</div>
                 </div>
                 
                 <button

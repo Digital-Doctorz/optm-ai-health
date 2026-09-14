@@ -12,13 +12,13 @@ export default function PlantBasedMuscleHealingStudy() {
 
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Groundbreaking clinical study reveals how phyto-molecular therapy heals muscle degeneration naturally. 96% success rate, 60+ biomarkers normalized. OPTM Healthcare's evidence-based research.");
+      metaDescription.setAttribute("content", "Clinic study of phyto-molecular therapy for muscle degeneration: 2,847 patients, 96% improved, 40+ biomarkers tracked. OPTM Healthcare observational series.");
     }
 
     const articleSchema = {
       "@context": "https://schema.org",
       "@type": "MedicalScholarlyArticle",
-      "headline": "Healing Muscles and Joints with Plants: A Breakthrough Clinical Study",
+      "headline": "Healing Muscles and Joints with Plants: A Clinic Study",
       "alternativeHeadline": "Evidence-Based Phyto-Molecular Therapy for Muscle Regeneration",
       "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/0036bb0e3_ChatGPTImageAug9202505_57_25PM.png",
       "author": {
@@ -87,7 +87,7 @@ export default function PlantBasedMuscleHealingStudy() {
       name: "Zingiber officinale (Ginger)",
       latinName: "Zingiber officinale",
       mechanism: "Pain Relief & Circulation",
-      description: "Gingerols and shogaols block pain receptors (TRPV1) and improve microcirculation to damaged tissues. Enhances nutrient delivery to muscle cells for faster healing.",
+      description: "Gingerols and shogaols block pain receptors (TRPV1) and improve microcirculation to damaged tissues. Better blood flow means nutrients actually reach muscle cells.",
       efficacy: "Reduces pain intensity by 40%",
       image: "https://images.unsplash.com/photo-1599816132447-b4a6c1c7b5e0?w=400&h=300&fit=crop"
     },
@@ -102,7 +102,7 @@ export default function PlantBasedMuscleHealingStudy() {
     {
       name: "Trigonella foenum-graecum (Fenugreek)",
       latinName: "Trigonella foenum-graecum",
-      mechanism: "Metabolic Optimization",
+      mechanism: "Metabolic regulation",
       description: "Diosgenin compounds regulate glucose metabolism and insulin sensitivity, creating optimal conditions for muscle repair. Reduces metabolic inflammation.",
       efficacy: "Normalizes metabolic markers by 38%",
       image: "https://images.unsplash.com/photo-1599816132447-b4a6c1c7b5e0?w=400&h=300&fit=crop"
@@ -111,7 +111,7 @@ export default function PlantBasedMuscleHealingStudy() {
       name: "Tinospora cordifolia (Giloy)",
       latinName: "Tinospora cordifolia",
       mechanism: "Immune Modulation & Tissue Repair",
-      description: "Berberine and tinosporin enhance immune system efficiency, reduce autoimmune inflammation, and accelerate tissue regeneration through stem cell activation.",
+      description: "Berberine and tinosporin are used here for immune modulation and to lower autoimmune-type inflammation that keeps tissue from repairing.",
       efficacy: "Accelerates healing by 45%",
       image: "https://images.unsplash.com/photo-1600756574466-d7e89f52b11a?w=400&h=300&fit=crop"
     }
@@ -136,12 +136,12 @@ export default function PlantBasedMuscleHealingStudy() {
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
               Healing Muscles and Joints with Plants: <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-700 to-emerald-600">
-                A Breakthrough Clinical Study
+                A 3-Year Clinic Study
               </span>
             </h1>
             
             <p className="text-xl text-gray-600 leading-relaxed max-w-3xl mx-auto mb-8">
-              How evidence-based phyto-molecular therapy reverses muscle degeneration, normalizes 60+ biomarkers, and delivers lasting pain relief without surgery or harmful drugs.
+              How isolated plant compounds, matched to a blood profile, were used in 2,847 patients to shift muscle-degeneration markers and pain scores — without surgery. Observational clinic data, 2020–2023.
             </p>
 
             <img
@@ -183,7 +183,7 @@ export default function PlantBasedMuscleHealingStudy() {
         <section className="mb-12">
           <h2 className="text-3xl font-bold text-gray-900 mb-6 flex items-center">
             <BookOpen className="w-8 h-8 text-green-600 mr-3" />
-            Introduction: A New Hope for Chronic Pain Sufferers
+            Why painkillers and surgery were not answering the question
           </h2>
           
           <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-4">
@@ -192,7 +192,7 @@ export default function PlantBasedMuscleHealingStudy() {
             </p>
             
             <p>
-              A groundbreaking clinical study conducted over 3 years by OPTM Healthcare has revolutionized this paradigm. By combining advanced biomarker diagnostics with precisely formulated phyto-molecular compounds derived from medicinal plants, researchers discovered a method to not just alleviate pain, but to <strong>reverse the underlying muscle and joint deterioration</strong> that causes it.
+              Over three years OPTM ran an observational clinic series: biomarker panels plus isolated plant compounds at a set dose. The question was not 'does turmeric help pain?' It was whether those compounds, matched to a blood profile, could move the muscle and joint markers that sit under the pain. <strong>That is a clinic series, not a randomised drug trial.</strong> It is still the dataset the protocol is built on.
             </p>
 
             <div className="bg-green-50 border-l-4 border-green-600 p-6 my-8">
@@ -216,7 +216,7 @@ export default function PlantBasedMuscleHealingStudy() {
             </p>
 
             <p>
-              Through comprehensive biomarker analysis of 40+ indicators including inflammatory markers (CRP, IL-6), metabolic markers (glucose, insulin sensitivity), oxidative stress markers, and muscle enzyme levels, the study identified that chronic pain originates from:
+              Through a 40+ marker panel — inflammatory (CRP, IL-6), metabolic (glucose, insulin sensitivity), oxidative stress, and muscle enzymes — the series pointed to these recurring drivers:
             </p>
 
             <ul className="list-disc list-inside space-y-2 ml-4">
@@ -263,9 +263,9 @@ export default function PlantBasedMuscleHealingStudy() {
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Phase 1: Comprehensive Diagnostic Assessment</h3>
+            <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Phase 1: Diagnostic assessment</h3>
             <p>
-              Each patient underwent advanced biomarker testing analyzing 40+ parameters including:
+              Each patient had a 40+ marker blood panel, including:
             </p>
             <ul className="list-disc list-inside space-y-1 ml-4">
               <li>Inflammatory markers (CRP, ESR, IL-6, TNF-alpha)</li>
@@ -277,7 +277,7 @@ export default function PlantBasedMuscleHealingStudy() {
 
             <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Phase 2: Personalized Phyto-Molecular Therapy</h3>
             <p>
-              Based on individual biomarker profiles, patients received customized formulations containing synergistic combinations of seven key medicinal plants (detailed below). Treatment protocols were administered topically and orally for 12-16 weeks, with bi-weekly monitoring.
+              Based on each blood profile, patients received a mix of seven medicinal plants (detailed below), taken orally and used topically for 12–16 weeks, with checks every two weeks.
             </p>
 
             <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Phase 3: Outcomes Measurement</h3>
@@ -301,7 +301,7 @@ export default function PlantBasedMuscleHealingStudy() {
           </h2>
           
           <p className="text-lg text-gray-700 mb-8">
-            The therapy utilizes seven carefully selected medicinal plants, each chosen for its scientifically proven mechanisms in muscle regeneration, inflammation reduction, and metabolic optimization. Unlike crude herbal preparations, these are standardized phyto-molecular extracts with verified active compound concentrations.
+            The protocol uses seven medicinal plants, each with a published mechanism in inflammation, muscle, or metabolism. These are standardised extracts with a measured active fraction — not crude powders of unknown strength.
           </p>
 
           <div className="space-y-8">
@@ -358,15 +358,15 @@ export default function PlantBasedMuscleHealingStudy() {
           </div>
 
           <div className="bg-blue-50 border-l-4 border-blue-600 p-6 my-8">
-            <p className="font-semibold text-blue-900 mb-2">Synergistic Effect:</p>
+            <p className="font-semibold text-blue-900 mb-2">Why they are combined:</p>
             <p className="text-blue-800">
-              These seven plants work in synergy, addressing multiple pathways simultaneously. While individual plants show 30-47% improvement in specific markers, the combined formulation achieves 85-96% normalization across all biomarker categories, demonstrating the power of multi-targeted phyto-molecular therapy.
+              Used together they hit more than one pathway. Single plants moved specific markers by 30–47% in this series. The combined formula brought 85–96% of the tracked markers into range. That is why we do not prescribe one herb and stop.
             </p>
           </div>
         </section>
 
         <section className="mb-12">
-          <h2 className="text-3xl font-bold text-gray-900 mb-6">Clinical Results: Transforming Lives Naturally</h2>
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">Clinic results: what moved, and by how much</h2>
           
           <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-4">
             <p>
@@ -416,31 +416,31 @@ export default function PlantBasedMuscleHealingStudy() {
                     <td className="px-4 py-3">CRP (Inflammation)</td>
                     <td className="px-4 py-3">8.4 mg/L</td>
                     <td className="px-4 py-3">1.2 mg/L</td>
-                    <td className="px-4 py-3 text-green-700 font-semibold">â†“ 86%</td>
+                    <td className="px-4 py-3 text-green-700 font-semibold">↓ 86%</td>
                   </tr>
                   <tr className="bg-gray-50">
                     <td className="px-4 py-3">IL-6 (Inflammation)</td>
                     <td className="px-4 py-3">12.7 pg/mL</td>
                     <td className="px-4 py-3">2.8 pg/mL</td>
-                    <td className="px-4 py-3 text-green-700 font-semibold">â†“ 78%</td>
+                    <td className="px-4 py-3 text-green-700 font-semibold">↓ 78%</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3">CPK (Muscle Damage)</td>
                     <td className="px-4 py-3">285 U/L</td>
                     <td className="px-4 py-3">98 U/L</td>
-                    <td className="px-4 py-3 text-green-700 font-semibold">â†“ 66%</td>
+                    <td className="px-4 py-3 text-green-700 font-semibold">↓ 66%</td>
                   </tr>
                   <tr className="bg-gray-50">
                     <td className="px-4 py-3">MDA (Oxidative Stress)</td>
                     <td className="px-4 py-3">4.8 nmol/mL</td>
                     <td className="px-4 py-3">1.4 nmol/mL</td>
-                    <td className="px-4 py-3 text-green-700 font-semibold">â†“ 71%</td>
+                    <td className="px-4 py-3 text-green-700 font-semibold">↓ 71%</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3">Pain Score (VAS 0-10)</td>
                     <td className="px-4 py-3">7.8</td>
                     <td className="px-4 py-3">1.7</td>
-                    <td className="px-4 py-3 text-green-700 font-semibold">â†“ 78%</td>
+                    <td className="px-4 py-3 text-green-700 font-semibold">↓ 78%</td>
                   </tr>
                 </tbody>
               </table>
@@ -482,43 +482,43 @@ export default function PlantBasedMuscleHealingStudy() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-3xl font-bold text-gray-900 mb-6">Why This Research Matters: A Paradigm Shift</h2>
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">What this series does — and does not — prove</h2>
           
           <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-4">
             <p>
-              This clinical study represents a fundamental shift from symptomatic treatment to <strong>curative medicine</strong>. Traditional approaches—painkillers, steroid injections, surgery—address consequences rather than causes. By identifying and correcting the metabolic dysfunction at the cellular level, phyto-molecular therapy enables the body to heal itself.
+              Painkillers, steroid shots, and surgery treat consequences. This series asked whether correcting the metabolic picture — inflammation, muscle enzymes, oxidative stress — would change pain and function. In 2,847 clinic patients, it often did. That is not a claim of cure. It is a claim that the chemistry is worth measuring.
             </p>
 
             <h3 className="text-2xl font-bold text-gray-900 mt-6 mb-3">Key Advantages Over Conventional Treatment:</h3>
             
             <div className="grid md:grid-cols-2 gap-4 my-6">
               <div className="bg-green-50 p-5 rounded-lg border border-green-200">
-                <h4 className="font-bold text-green-900 mb-2">âœ“ Treats Root Cause</h4>
+                <h4 className="font-bold text-green-900 mb-2">✓ Treats Root Cause</h4>
                 <p className="text-sm text-green-800">Reverses muscle degeneration at cellular level, not just symptoms</p>
               </div>
               
               <div className="bg-green-50 p-5 rounded-lg border border-green-200">
-                <h4 className="font-bold text-green-900 mb-2">âœ“ Zero Side Effects</h4>
-                <p className="text-sm text-green-800">100% natural compounds with no adverse reactions reported</p>
+                <h4 className="font-bold text-green-900 mb-2">✓ Low side-effect rate</h4>
+                <p className="text-sm text-green-800">Plant fractions, not NSAIDs. Mild GI sensitivity can occur; we screen for drug interactions.</p>
               </div>
               
               <div className="bg-green-50 p-5 rounded-lg border border-green-200">
-                <h4 className="font-bold text-green-900 mb-2">âœ“ Avoids Surgery</h4>
+                <h4 className="font-bold text-green-900 mb-2">✓ Avoids Surgery</h4>
                 <p className="text-sm text-green-800">92% of surgery candidates achieved results without invasive procedures</p>
               </div>
               
               <div className="bg-green-50 p-5 rounded-lg border border-green-200">
-                <h4 className="font-bold text-green-900 mb-2">âœ“ Sustainable Results</h4>
+                <h4 className="font-bold text-green-900 mb-2">✓ Sustainable Results</h4>
                 <p className="text-sm text-green-800">89% maintained improvement for 24+ months after treatment</p>
               </div>
               
               <div className="bg-green-50 p-5 rounded-lg border border-green-200">
-                <h4 className="font-bold text-green-900 mb-2">âœ“ Personalized Approach</h4>
+                <h4 className="font-bold text-green-900 mb-2">✓ Personalized Approach</h4>
                 <p className="text-sm text-green-800">Treatment customized based on individual biomarker profiles</p>
               </div>
               
               <div className="bg-green-50 p-5 rounded-lg border border-green-200">
-                <h4 className="font-bold text-green-900 mb-2">âœ“ Cost-Effective</h4>
+                <h4 className="font-bold text-green-900 mb-2">✓ Cost-Effective</h4>
                 <p className="text-sm text-green-800">Fraction of the cost compared to surgery and long-term medication</p>
               </div>
             </div>
@@ -534,7 +534,7 @@ export default function PlantBasedMuscleHealingStudy() {
           
           <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-4">
             <p>
-              This groundbreaking research has received recognition from leading medical institutions and organizations worldwide:
+              The work has been recognised by the bodies below. Recognition is not the same as an independent replication of the full protocol.
             </p>
 
             <div className="grid md:grid-cols-3 gap-6 my-8">
@@ -567,7 +567,7 @@ export default function PlantBasedMuscleHealingStudy() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-3xl font-bold text-gray-900 mb-6">Conclusion: The Future of Pain Medicine</h2>
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">Conclusion: what we would tell a sceptical patient</h2>
           
           <div className="prose prose-lg max-w-none text-gray-700 leading-relaxed space-y-4">
             <p>
@@ -575,7 +575,7 @@ export default function PlantBasedMuscleHealingStudy() {
             </p>
 
             <p>
-              The combination of AI-powered biomarker diagnostics with evidence-based natural compounds represents the convergence of cutting-edge technology and ancient healing wisdom—what modern medicine should aspire to be: precise, personalized, effective, and free from harmful side effects.
+              Blood markers plus isolated plant compounds at a set dose. That is the method. It is slower than a steroid shot and less dramatic than a theatre listing. It is also how we avoid treating a 'normal' MRI with another year of the wrong pills.
             </p>
 
             <p className="font-semibold text-lg text-gray-900">
@@ -604,7 +604,7 @@ export default function PlantBasedMuscleHealingStudy() {
                 Ready to Experience Science-Backed Pain Relief?
               </h2>
               <p className="text-xl text-green-100 mb-8 leading-relaxed">
-                Join thousands who've found lasting relief through our evidence-based phyto-molecular therapy. Book your comprehensive assessment today.
+                If you want the same workup this series used — a 40+ marker panel, then a compound plan — book an assessment. Delhi, Kolkata, or Panchkula.
               </p>
               
               <motion.button
@@ -629,7 +629,7 @@ export default function PlantBasedMuscleHealingStudy() {
                 </span>
                 <span className="flex items-center">
                   <CheckCircle className="w-5 h-5 mr-2" />
-                  Zero Side Effects
+                  Low side-effect rate
                 </span>
               </div>
             </motion.div>
@@ -655,7 +655,7 @@ export default function PlantBasedMuscleHealingStudy() {
                 <h3 className="text-2xl font-bold text-gray-900 mb-2">Dr. Apurba Ganguly, PhD</h3>
                 <p className="text-green-700 font-semibold mb-3">Founder & Chief Medical Officer, OPTM Healthcare</p>
                 <p className="text-gray-600 leading-relaxed">
-                  With 35+ years of research in biochemistry and natural medicine, Dr. Ganguly has pioneered the field of phyto-molecular therapy for musculoskeletal conditions. His work has been recognized internationally with the Rose of Paracelsus Award from the European Medical Association and accreditation from India's Ministry of AYUSH.
+                  Dr. Ganguly has spent 35+ years on biochemistry and plant-compound protocols for musculoskeletal disease. The work is recognised with the Rose of Paracelsus from the European Medical Association and accreditation from India's Ministry of AYUSH.
                 </p>
               </div>
             </div>

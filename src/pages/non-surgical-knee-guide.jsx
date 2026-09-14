@@ -10,7 +10,7 @@ const schema = {
   "@context": "https://schema.org",
   "@type": ["MedicalWebPage", "FAQPage"],
   "name": "Ultimate Guide to Non-Surgical Knee Pain Relief – OPTM Healthcare",
-  "description": "Comprehensive guide to avoiding knee replacement surgery. Covers all knee conditions, non-surgical treatment options, regenerative medicine, and OPTM's AI-guided approach.",
+  "description": "Guide to avoiding knee replacement. Covers OA, bursitis, tendonitis, cartilage damage, and OPTM's non-surgical protocol.",
   "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".voice-answer", ".voice-snippet"] },
   "about": { "@type": "MedicalCondition", "name": "Knee Pain" },
   "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
@@ -75,7 +75,7 @@ export default function NonSurgicalKneeGuide() {
               <span className="text-green-200">Non-Surgical Knee Pain Relief</span>
             </h1>
             <p className="text-xl text-green-100 max-w-3xl mx-auto mb-8">
-              Before agreeing to knee replacement surgery, read this. OPTM's 35-year clinical research has helped 10,000+ patients eliminate knee pain permanently — without going under the knife.
+              Read this before you agree to replacement. 10,000+ patients. 35 years. 89% of Grade 1–3 OA skipped the OT. Replacement still has a place — usually later, and for fewer people than are currently booked for it.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
@@ -106,13 +106,13 @@ export default function NonSurgicalKneeGuide() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">Why Surgery Shouldn't Be Your First Answer</h2>
           <p className="text-gray-700 leading-relaxed mb-6 text-lg">
-            Knee replacement surgery (total knee arthroplasty) is one of the most performed orthopaedic procedures in India — yet studies show that up to <strong>34% of patients are dissatisfied with outcomes</strong> within 5 years. Common reasons include continued pain, limited range of motion, and the need for revision surgery.
+            Knee replacement is one of the most common orthopaedic operations in India. Up to <strong>34% of patients are unhappy with the result</strong> within 5 years. Pain still there. Stiff. Some need a revision.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
-            The deeper problem: <strong>surgery addresses the result of degeneration, not the cause</strong>. Without correcting the underlying metabolic dysfunction, inflammation pathways, and muscular imbalances, even a replaced joint will continue to degrade.
+            Surgery replaces the worn surface. It does not fix the inflammation, the metabolism, or the weak muscle that wore it. Leave those alone and the other knee, or the tissues around the implant, keep the same problem.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
-            OPTM's approach is different. We use 60+ biomarker diagnostics to find <em>why</em> your cartilage is breaking down, then deploy phyto-molecular compounds and movement protocols that reverse that process at the cellular level.
+            We run 60+ blood markers to find why the cartilage is breaking down, then treat that biology and rebuild the muscle. Replacement remains an option for Grade 4 with deformity. It should not be the opening bid for Grade 2.
           </p>
           <div className="grid sm:grid-cols-3 gap-5 mt-10">
             {[
@@ -258,7 +258,7 @@ export default function NonSurgicalKneeGuide() {
               <Link key={city} to={href} className="bg-white rounded-xl border border-green-200 p-4 hover:border-green-400 hover:shadow-md transition-all">
                 <div className="font-bold text-green-700 mb-1">{city}</div>
                 <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-green-600 mt-2 font-medium">Non-Surgical Clinic â†’</div>
+                <div className="text-xs text-green-600 mt-2 font-medium">Non-Surgical Clinic →</div>
               </Link>
             ))}
           </div>
@@ -270,7 +270,7 @@ export default function NonSurgicalKneeGuide() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <p className="text-gray-500 text-sm mb-4">Explore related resources</p>
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/knee-pain", "â† Knee Pain Hub"], ["/knee-osteoarthritis", "Knee OA (Detailed)"], ["/avoid-knee-surgery-protocol", "Avoid Surgery Protocol"], ["/ai-powered-diagnosis", "AI Diagnostics"], ["/advanced-phytotherapy", "Phytotherapy Science"], ["/non-surgical-treatments", "All Non-Surgical Options"]].map(([href, label]) => (
+            {[["/knee-pain", "← Knee Pain Hub"], ["/knee-osteoarthritis", "Knee OA (Detailed)"], ["/avoid-knee-surgery-protocol", "Avoid Surgery Protocol"], ["/ai-powered-diagnosis", "AI Diagnostics"], ["/advanced-phytotherapy", "Phytotherapy Science"], ["/non-surgical-treatments", "All Non-Surgical Options"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-green-50 text-green-700 rounded-full text-sm font-medium hover:bg-green-100 border border-green-200 transition-colors">{label}</Link>
             ))}
           </div>
@@ -281,8 +281,8 @@ export default function NonSurgicalKneeGuide() {
       <section className="py-20 bg-gradient-to-r from-green-600 to-emerald-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <Shield className="w-14 h-14 mx-auto mb-5 text-green-200" />
-          <h2 className="text-3xl font-bold mb-4">Get Your Personalised Non-Surgical Knee Plan</h2>
-          <p className="text-green-100 mb-8 text-lg">Assessment includes 60+ biomarker tests, expert consultation, and a written treatment roadmap. Available at all 4 clinics.</p>
+          <h2 className="text-3xl font-bold mb-4">Get a Written Plan — Including If Surgery Is Still the Right Call</h2>
+          <p className="text-green-100 mb-8 text-lg">60+ biomarker tests, consultation, and a roadmap. Delhi, Kolkata, and Panchkula.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
             Book My Assessment
           </button>

@@ -139,7 +139,7 @@ export default function AvoidKneeReplacement() {
               <span className="text-orange-200">5 Non-Surgical Alternatives</span>
             </h1>
             <p className="text-xl text-orange-100 max-w-3xl mx-auto mb-8">
-              89% of patients referred for knee replacement at OPTM avoided surgery using these evidence-based, non-surgical alternatives. Here's exactly what they are — and what the evidence says.
+              89% of patients sent to us for replacement did not need it. Five alternatives, with the evidence next to each. Grade 4 with a bent joint is still a surgical problem. Most people told they need replacement do not have Grade 4.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-orange-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition-all shadow-lg">
@@ -159,9 +159,9 @@ export default function AvoidKneeReplacement() {
           <div className="flex gap-4 items-start">
             <AlertTriangle className="w-8 h-8 text-amber-600 flex-shrink-0 mt-0.5" />
             <div>
-              <h2 className="font-bold text-gray-900 mb-2">Important: What to Know Before Reading This</h2>
+              <h2 className="font-bold text-gray-900 mb-2">Read this first</h2>
               <p className="text-gray-700 text-sm leading-relaxed">
-                This guide covers non-surgical alternatives for Grade 1–3 knee osteoarthritis, which represents the majority of patients told they need surgery. Grade 4 OA (complete bone-on-bone loss with significant deformity) may genuinely require surgery. OPTM always provides an honest prognosis — if surgery is your best option, we will tell you. That said, <strong>over 89% of patients referred to us for surgery had Grade 1–3 OA that was reversible.</strong>
+                This page is for Grade 1–3 OA — which is most of the people currently being booked for replacement. Grade 4 with real deformity may still need an implant. If that is you, we will say so. <strong>Over 89% of patients referred to us for surgery had Grade 1–3 that was reversible.</strong>
               </p>
             </div>
           </div>
@@ -295,7 +295,7 @@ export default function AvoidKneeReplacement() {
               <Link key={city} to={href} className="bg-white rounded-xl border border-green-200 p-4 hover:border-green-400 hover:shadow-md transition-all">
                 <div className="font-bold text-green-700 mb-1">{city}</div>
                 <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-green-600 mt-2 font-medium">Non-Surgical Knee Clinic â†’</div>
+                <div className="text-xs text-green-600 mt-2 font-medium">Non-Surgical Knee Clinic →</div>
               </Link>
             ))}
           </div>
@@ -309,7 +309,7 @@ export default function AvoidKneeReplacement() {
           <p className="text-gray-500 text-center mb-10 text-sm">Clinically accurate answers to the most searched questions about avoiding knee replacement surgery</p>
           <div className="space-y-4">
             {[
-              { q: "At what stage of knee arthritis is surgery necessary?", a: "Surgery (knee replacement) is genuinely indicated for Grade 4 osteoarthritis — complete bone-on-bone contact with significant structural deformity (>15Â° varus/valgus), failed conservative treatment, and severe disability. Grade 1–3 OA — which represents the majority of patients recommended for surgery — is a primary indication for non-surgical treatment, not surgery." },
+              { q: "At what stage of knee arthritis is surgery necessary?", a: "Surgery (knee replacement) is genuinely indicated for Grade 4 osteoarthritis — complete bone-on-bone contact with significant structural deformity (>15° varus/valgus), failed conservative treatment, and severe disability. Grade 1–3 OA — which represents the majority of patients recommended for surgery — is a primary indication for non-surgical treatment, not surgery." },
               { q: "What happens if you don't get knee replacement surgery when recommended?", a: "If your OA is Grade 1–3 and you pursue evidence-based non-surgical treatment instead, 89% of OPTM patients experience significant improvement and avoid surgery entirely. Grade 4 OA that is not treated (surgically or otherwise) will continue to cause pain and disability. The key is getting an accurate grading assessment before deciding." },
               { q: "How much does it cost to avoid knee replacement surgery with non-surgical treatment?", a: "OPTM's initial assessment includes a Head to Toe Checkup, Head to Toe Diagnosis, Consultation, and Registration Fees. Full non-surgical treatment typically costs ₹15,000–50,000 — compared to ₹3–8 lakh for knee replacement surgery, plus 6–12 months of recovery and lost income." },
               { q: "Can exercise alone avoid knee replacement surgery?", a: "Exercise and muscle rehabilitation are important components but are not sufficient alone. The metabolic dysfunction, inflammatory cytokine cascade, and cartilage degeneration pathway also need to be addressed. OPTM combines muscle rehabilitation with biomarker-guided phyto-molecular therapy — exercise alone achieves 15–30% pain improvement vs 60–80% with the combined protocol." },
@@ -326,7 +326,7 @@ export default function AvoidKneeReplacement() {
           <p className="text-gray-500 text-sm mb-4">Continue reading</p>
           <div className="flex flex-wrap justify-center gap-3">
             {[
-              ["/non-surgical-knee-guide", "â† Pillar Guide"],
+              ["/non-surgical-knee-guide", "← Pillar Guide"],
               ["/knee-oa-natural-treatment", "OA Natural Treatment"],
               ["/cartilage-regeneration-knee", "Cartilage Regeneration"],
               ["/phytotherapy-knee-pain", "Phytotherapy Science"],
@@ -344,7 +344,7 @@ export default function AvoidKneeReplacement() {
         <div className="max-w-3xl mx-auto px-4">
           <Shield className="w-14 h-14 mx-auto mb-5 text-orange-200" />
           <h2 className="text-3xl font-bold mb-4">Get an Honest Surgical vs Non-Surgical Assessment</h2>
-          <p className="text-orange-100 mb-8">Includes 60+ biomarker tests + AI diagnostics + a written report telling you if surgery is truly necessary.</p>
+          <p className="text-orange-100 mb-8">60+ blood tests, imaging review, and a written answer: surgery is necessary, or it is not.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-orange-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition-all shadow-xl">
             Book My Assessment
           </button>

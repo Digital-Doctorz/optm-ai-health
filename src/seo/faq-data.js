@@ -24,7 +24,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How much does an OPTM assessment cost?',
-      answer: 'OPTM Healthcare\'s comprehensive initial assessment includes an AI biomarker test, expert consultation, and a personalised treatment report.',
+      answer: 'The first visit covers an AI biomarker blood panel (60+ markers), a specialist consult, and a written treatment plan. You leave knowing what is driving the pain and what we would actually do about it.',
     },
   ],
   '/sciatica': [
@@ -256,7 +256,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'Is non-surgical pain treatment safe for everyone?',
-      answer: 'Our treatments are natural and non-invasive with minimal risk. We conduct a comprehensive AI biomarker assessment first to ensure the protocol is safe for your specific health profile.',
+      answer: 'Treatments are topical and plant-based, not surgical. We still start with a 60+ marker blood panel so we know whether the protocol is safe for your medications and health history before anything is applied.',
     },
     {
       question: 'What are the benefits of non-invasive pain management solutions?',
@@ -667,7 +667,7 @@ export const FAQ_BY_PATH = {
   '/fibrosis-massage-kolkata': [
     {
       question: 'What is fibrosis massage therapy?',
-      answer: 'Fibrosis massage therapy uses specialized manual techniques to break down excess scar tissue (fibrotic adhesions) that restrict movement and cause chronic pain. OPTM Healthcare Kolkata combines this with natural anti-fibrotic phytotherapy for comprehensive tissue remodeling.',
+      answer: 'Fibrosis massage works the scar tissue that glues muscle fibres together after injury or surgery. At OPTM Kolkata we pair that hands-on work with anti-fibrotic plant compounds so the tissue stays mobile instead of tightening up again.',
     },
     {
       question: 'Can fibrosis be treated without surgery in Kolkata?',
@@ -835,7 +835,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How much does an OPTM AI biomarker assessment cost?',
-      answer: 'OPTM\'s comprehensive AI biomarker assessment includes the full 60+ biomarker panel, AI analysis, consultation with a pain specialist, and a personalised treatment plan.',
+      answer: 'The assessment is a 60+ marker blood panel, AI analysis of those results, a consult with a pain specialist, and a written plan. You get a diagnosis you can act on, not a generic physio printout.',
     },
     {
       question: 'Is the AI diagnosis available at all OPTM clinics?',

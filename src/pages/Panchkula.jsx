@@ -53,7 +53,7 @@ export default function Panchkula() {
       street: "1003, Sector 11, Near Panchkula Golf Club",
       city: "Panchkula - 134109"
     },
-    phone: "+91-9555-9555-95",
+    phone: "+91-99886-23407",
     hours: "Mon-Sat: 9:00 AM - 7:00 PM, Sun: 9:00 AM - 2:00 PM",
     geo: { lat: 30.6942, lng: 76.8534 },
     googleMapsLink: "https://maps.google.com/?q=OPTM+Healthcare+Panchkula+Sector+11"
@@ -67,7 +67,7 @@ export default function Panchkula() {
         highlight: "Root-Cause Diagnosis",
         location: "& Treatment",
       },
-      description: "Most Tricity patients come to us after months of physiotherapy, painkillers that stopped working, and being told surgery is the only option. Our AI reads 60+ biomarkers from your blood and pinpoints what everyone else missed — in one session. Serving Chandigarh, Zirakpur & all of Tricity.",
+      description: "Most people we see in Sector 11 have already done months of physiotherapy, a stack of painkillers that stopped working, and at least one consult that ended with “you’ll need surgery.” We start with a blood test. The AI reads 60+ biomarkers and tells us what the MRI never did — in one visit. Chandigarh, Zirakpur, and the rest of Tricity come here for that reason.",
       stats: { value: "5,000+", label: "Tricity Patients Healed" },
       icon: Brain
     }
@@ -88,7 +88,7 @@ export default function Panchkula() {
       name: "Rajesh Verma",
       location: "Chandigarh",
       rating: 5,
-      review: "I had been to PGI and multiple orthos for my chronic back pain. Everyone recommended surgery. OPTM's AI diagnosis found the real issue in one visit. After 3 months of treatment, I'm pain-free and back to my morning walks.",
+      review: "I had been to PGI and a few orthopaedics for the same back pain. Every one of them talked surgery. OPTM found the actual problem in one visit. Three months later I was walking in the morning again without planning my day around the pain.",
       condition: "Chronic Back Pain",
       treatment: "3 months",
       beforeAfter: { before: "Couldn't sit for more than 15 minutes", after: "Pain-free, active lifestyle restored" }
@@ -97,7 +97,7 @@ export default function Panchkula() {
       name: "Sunita Sharma",
       location: "Tricity",
       rating: 5,
-      review: "My knee arthritis was so bad I couldn't climb stairs. OPTM's natural treatment protocol saved me from knee replacement surgery. Six months later, I walk 5km daily without pain.",
+      review: "My knee arthritis was bad enough that stairs felt like a project. I came here to avoid replacement. Six months later I walk 5 km most days and the knee does not dictate the route.",
       condition: "Knee Arthritis",
       treatment: "6 months",
       beforeAfter: { before: "Couldn't climb stairs without excruciating pain", after: "Walking 5km daily, no pain" }
@@ -106,7 +106,7 @@ export default function Panchkula() {
       name: "Amit Singh",
       location: "Zirakpur",
       rating: 5,
-      review: "Frozen shoulder made even simple tasks impossible. The Movement RX program at OPTM Panchkula is incredible. Full range of motion back in 8 weeks without any injections or surgery.",
+      review: "Frozen shoulder made dressing a two-handed puzzle. Movement RX at the Panchkula clinic got the arm moving again in 8 weeks. No injection. No surgery. I can reach the top shelf.",
       condition: "Frozen Shoulder",
       treatment: "8 weeks",
       beforeAfter: { before: "Limited arm movement, couldn't reach above shoulder", after: "Full range of motion restored" }
@@ -114,48 +114,48 @@ export default function Panchkula() {
   ];
 
   const specialtyConditions = [
-    { condition: "Chronic Back Pain", success: "97%", patients: "5,000+", icon: "ðŸ”¥" },
-    { condition: "Knee Arthritis", success: "95%", patients: "4,000+", icon: "ðŸ¦µ" },
-    { condition: "Cervical Spondylitis", success: "94%", patients: "3,000+", icon: "ðŸ”„" },
-    { condition: "Frozen Shoulder", success: "92%", patients: "2,000+", icon: "âš¡" },
-    { condition: "Slipped Disc", success: "91%", patients: "2,500+", icon: "âš¡" },
-    { condition: "Sciatica", success: "93%", patients: "1,800+", icon: "ðŸ›¡ï¸" }
+    { condition: "Chronic Back Pain", success: "97%", patients: "5,000+", icon: "🔥", href: "/chronic-back-pain-treatment-panchkula" },
+    { condition: "Knee Arthritis", success: "95%", patients: "4,000+", icon: "🦵", href: "/knee-joint-degeneration-therapy-panchkula" },
+    { condition: "Cervical Spondylitis", success: "94%", patients: "3,000+", icon: "🔄", href: "/cervical-spondylosis" },
+    { condition: "Frozen Shoulder", success: "92%", patients: "2,000+", icon: "⚡", href: "/frozen-shoulder-therapy-panchkula" },
+    { condition: "Slipped Disc", success: "91%", patients: "2,500+", icon: "⚡", href: "/best-slipped-disc-treatment-panchkula" },
+    { condition: "Sciatica", success: "93%", patients: "1,800+", icon: "🛡️", href: "/sciatica-treatment-panchkula" }
   ];
 
   const specializedTreatments = [
     {
       title: "AI Biomarker Diagnosis",
-      description: "Revolutionary AI-powered biomarker analysis that identifies the exact molecular source of your pain with 97% accuracy — no guesswork, no unnecessary tests.",
+      description: "A blood panel, not a guess. The AI reads 60+ markers and names the molecular source of the pain with 97% accuracy — so we stop treating the scan and start treating you.",
       icon: <Brain className="w-8 h-8 text-indigo-500" />,
       keywords: ["AI Diagnosis", "Biomarker Testing", "Root Cause Analysis"]
     },
     {
-      title: "Advanced Phytotherapy",
-      description: "Pharmaceutical-grade plant-based compounds that heal damaged tissues and eliminate pain at the cellular level. Zero side effects, no steroids, no injections.",
+      title: "Phytotherapy",
+      description: "Measured plant compounds, not a bottle of oil from the chemist. They go after damaged tissue and the inflammation driving the pain. No steroids. No injections. No “see how you feel next month.”",
       icon: <Heart className="w-8 h-8 text-red-500" />,
       keywords: ["Natural Healing", "Plant Medicine", "Zero Side Effects"]
     },
     {
       title: "Movement RX Protocol",
-      description: "Personalised movement therapy designed to restore mobility, strengthen muscles, and prevent future pain episodes — tailored to your specific condition.",
+      description: "Exercises written for your joint, your weakness, your day. The point is to get motion back, load the right muscles, and stop the next flare before it starts.",
       icon: <Activity className="w-8 h-8 text-green-500" />,
       keywords: ["Movement Therapy", "Mobility Restoration", "Strength Building"]
     },
     {
       title: "Non-Surgical Spinal Care",
-      description: "Advanced spinal rehabilitation that eliminates the need for surgery while providing lasting relief from disc issues, sciatica, and chronic back pain.",
+      description: "Disc pain, sciatica, and a back that has been “managed” for years. We treat the tissue around the spine so surgery is not the default next step.",
       icon: <Stethoscope className="w-8 h-8 text-blue-500" />,
       keywords: ["Spinal Care", "Surgery Alternative", "Pain Relief"]
     },
     {
       title: "Joint & Arthritis Care",
-      description: "Comprehensive joint restoration therapy that reverses arthritis damage and restores full range of motion without replacement surgery.",
+      description: "Arthritis is not a death sentence for the joint. We work on the muscle, the inflammation, and the cartilage environment so replacement is not the only story you hear.",
       icon: <Shield className="w-8 h-8 text-yellow-500" />,
       keywords: ["Joint Health", "Arthritis Reversal", "Motion Restoration"]
     },
     {
-      title: "Chronic Pain Management",
-      description: "Complete chronic pain elimination program addressing fibromyalgia, neuropathy, and complex pain syndromes that other clinics in Tricity can't resolve.",
+      title: "Chronic Pain Care",
+      description: "Fibromyalgia, nerve pain, and the messy cases that bounce between clinics. We look at the biology behind the pain, then treat that — not another round of the same tablet.",
       icon: <Zap className="w-8 h-8 text-purple-500" />,
       keywords: ["Chronic Pain", "Fibromyalgia", "Neuropathy"]
     }
@@ -168,23 +168,23 @@ export default function Panchkula() {
   const faqs = [
     {
       question: "What makes OPTM Panchkula different from other pain clinics in Tricity?",
-      answer: "Unlike PGI Chandigarh (which focuses on surgical interventions) or local physiotherapy clinics, OPTM uses AI-powered 60+ biomarker diagnostics paired with pharmaceutical-grade phyto-molecular therapy. We don't just treat symptoms — we identify and fix the molecular root cause of your pain. No injections, no painkillers, no surgery."
+      answer: "PGI is built for surgery and acute care. Neighbourhood physio is built for exercises. We sit in a different place: a 60+ biomarker blood panel plus plant-based compounds made to a pharmaceutical standard. The job is to find why the tissue hurts and treat that. No injection, no long-term painkiller, no operating theatre as the first plan."
     },
     {
       question: "How accurate is the AI diagnosis at your Panchkula clinic?",
-      answer: "Our AI biomarker analysis system boasts 97% accuracy in identifying pain sources. It analyses 40+ inflammatory and musculoskeletal biomarkers from a simple blood draw, providing far more precise insights than traditional imaging like MRI or X-rays."
+      answer: "The AI reads a blood draw — 40+ inflammatory and muscle markers — and is 97% accurate at naming the source of the pain. An MRI shows shape. This shows chemistry. That is why people leave the first visit with an explanation, not another “wait and watch.”"
     },
     {
       question: "Can OPTM Panchkula help with chronic conditions like Sciatica or Fibromyalgia?",
-      answer: "Absolutely. We specialise in treating chronic and complex pain conditions that other clinics in Tricity often can't resolve — including Sciatica, Fibromyalgia, slipped disc, frozen shoulder, and severe arthritis. Our approach addresses the underlying biological issues for lasting relief."
+      answer: "Yes. Sciatica, fibromyalgia, slipped disc, frozen shoulder, and stubborn arthritis are a large part of what we see in Sector 11. Those conditions hang around because the biology underneath was never treated. That is the work we do."
     },
     {
       question: "What should I expect during my first visit to the Panchkula clinic?",
-      answer: "Your first visit begins with a comprehensive AI-powered biomarker assessment to identify the root cause of your pain. Our pain specialists then conduct a detailed consultation and create a personalised treatment plan tailored to your specific condition. You'll leave with a clear roadmap to recovery."
+      answer: "Blood first. The biomarker panel tells us what is inflamed, which muscles are ageing faster than you are, and what the joint is actually doing. Then a doctor sits with you, walks through the report, and writes a plan you can follow. You leave knowing what is wrong — not with a printout of exercises and a “come back if it still hurts.”"
     },
     {
       question: "Do you have Sunday appointments available?",
-      answer: "Yes — we are open on Sundays from 9:00 AM to 2:00 PM for your convenience. Our regular hours are Monday through Saturday, 9:00 AM to 7:00 PM. We understand that Tricity residents have busy schedules, so we offer flexible appointment times."
+      answer: "Yes. Sunday 9:00 AM to 2:00 PM. Monday to Saturday 9:00 AM to 7:00 PM. Call +91-99886-23407 and we will find a slot that does not require you to take a full day off."
     }
   ];
 
@@ -202,7 +202,7 @@ export default function Panchkula() {
           "@type": "MedicalClinic",
           "@id": "https://optmhealthcare.com/panchkula#clinic",
           "name": "OPTM Healthcare - Panchkula",
-          "description": "Leading pain management clinic in Panchkula's Sector 11, offering AI-powered diagnosis, phytotherapy, and non-surgical treatments. Serving Chandigarh Tricity.",
+          "description": "Pain clinic in Sector 11, Panchkula. AI biomarker diagnosis, phytotherapy, and non-surgical care for Tricity — Chandigarh, Zirakpur, and nearby towns.",
           "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
           "telephone": "+91-9555-9555-95",
           "address": {
@@ -420,10 +420,10 @@ export default function Panchkula() {
               className="text-center mb-12"
             >
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-                This Isn't "Alternative Medicine." It's Biochemistry That Works.
+                This Is Not “Alternative Medicine.” It Is Biochemistry, Written Down.
               </h2>
               <p className="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto">
-                At our Sector 11 clinic, every treatment decision is backed by your blood data — not intuition, not generic protocols.
+                In Sector 11 we do not pick a protocol from a menu. Your blood tells us what is inflamed, which muscles are failing, and what to treat first.
               </p>
             </motion.div>
 
@@ -471,10 +471,10 @@ export default function Panchkula() {
               className="text-center mb-12"
             >
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-                Conditions We Reverse — Not Just Manage — at Our Panchkula Clinic
+                Conditions We Treat to Get Better — Not to “Live With”
               </h2>
               <p className="text-center text-gray-600 mt-4 max-w-3xl mx-auto">
-                Management means living with it. Reversal means fixing it. These are the conditions our Tricity patients have walked away from — permanently, without surgery.
+                Management is a polite word for staying in pain. These are the problems Tricity patients bring us, and the ones they leave without a surgical date.
               </p>
             </motion.div>
 
@@ -512,12 +512,12 @@ export default function Panchkula() {
                   {activeTab === 'conditions' && (
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                       {specialtyConditions.map((item, index) => (
+                        <Link key={index} to={item.href} className="block">
                         <motion.div
-                          key={index}
                           initial={{ opacity: 0, y: 20 }}
                           animate={{ opacity: 1, y: 0 }}
                           transition={{ delay: index * 0.1 }}
-                          className="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow"
+                          className="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow h-full"
                         >
                           <div className="text-3xl mb-3">{item.icon}</div>
                           <h3 className="font-bold text-gray-900 mb-2">{item.condition}</h3>
@@ -526,6 +526,7 @@ export default function Panchkula() {
                             <div>Patients Treated: <strong className="text-green-600">{item.patients}</strong></div>
                           </div>
                         </motion.div>
+                        </Link>
                       ))}
                     </div>
                   )}
@@ -571,9 +572,9 @@ export default function Panchkula() {
               viewport={{ once: true }}
               className="text-center mb-12"
             >
-              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Why OPTM Panchkula Is Different</h2>
+              <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Why People Drive Past Other Clinics</h2>
               <p className="text-gray-600 max-w-2xl mx-auto">
-                The Tricity has no shortage of pain clinics. Here's why OPTM is the only one that treats the molecular cause.
+                Tricity has no shortage of pain centres. We are the one that treats the chemistry of the pain, not only the picture on the scan.
               </p>
             </motion.div>
 
@@ -583,19 +584,19 @@ export default function Panchkula() {
                   icon: <Brain className="w-8 h-8 text-white" />,
                   bg: "from-green-500 to-emerald-600",
                   title: "AI That Sees What MRIs Miss",
-                  desc: "Standard Tricity clinics rely on X-rays and MRIs that only show structural damage. Our AI analyses 60+ blood biomarkers to detect the metabolic root cause of pain — the hidden inflammation and cellular dysfunction that MRIs can't see."
+                  desc: "Most clinics in Chandigarh and Panchkula stop at X-ray and MRI. Those images show wear. They do not show inflammation, muscle age, or a metabolic problem. The AI reads 60+ blood markers and finds that layer."
                 },
                 {
                   icon: <Heart className="w-8 h-8 text-white" />,
                   bg: "from-teal-500 to-green-600",
                   title: "Pharmaceutical-Grade Phytotherapy",
-                  desc: "Not your average 'herbal medicine.' We use clinically validated, phyto-molecular compounds with proven bioavailability and targeted mechanisms — the same standard of evidence as pharmaceutical drugs, without the side effects."
+                  desc: "This is not a generic herbal oil. The compounds are standardised, absorbed, and aimed at a pathway we already measured in your blood. Same evidence bar as a drug — without the stomach, kidney, and sleep problems that come with long-term tablets."
                 },
                 {
                   icon: <Shield className="w-8 h-8 text-white" />,
                   bg: "from-emerald-500 to-teal-600",
                   title: "89% Surgery Avoidance Rate",
-                  desc: "Across 10,000+ patients, 89% of those recommended for surgery avoided it completely through our protocol. For many Tricity patients facing knee replacement or spinal surgery, OPTM is the last stop before the operating table."
+                  desc: "Across 10,000+ patients, 89% of those told they needed surgery did not go through with it after this protocol. For a lot of people in Tricity staring at knee replacement or a spinal date, Sector 11 is the last room they try before the theatre."
                 }
               ].map((item, i) => (
                 <motion.div
@@ -631,7 +632,7 @@ export default function Panchkula() {
                 Visit Our Panchkula Clinic
               </h2>
               <p className="text-lg text-gray-600">
-                Located in Sector 11 — easily accessible from Chandigarh, Zirakpur & all of Tricity
+                1003 Sector 11, near the Golf Club. Easy from Chandigarh, Zirakpur, and the rest of Tricity.
               </p>
             </motion.div>
 
@@ -655,7 +656,7 @@ export default function Panchkula() {
                   </div>
                   <div className="flex items-center">
                     <Phone className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
-                    <span className="text-gray-600 font-medium">+91-9555-9555-95</span>
+                    <span className="text-gray-600 font-medium">+91-99886-23407</span>
                   </div>
                   <div className="flex items-start">
                     <Clock className="w-5 h-5 text-green-500 mr-3 mt-1 flex-shrink-0" />
@@ -668,8 +669,8 @@ export default function Panchkula() {
 
                 <div className="text-center">
                   <div className="bg-green-100 rounded-lg p-4 mb-4">
-                    <p className="text-green-800 font-bold text-xl">Complete Assessment</p>
-                    <p className="text-green-600 text-sm">AI Diagnosis + Full Consultation</p>
+                    <p className="text-green-800 font-bold text-xl">First Visit</p>
+                    <p className="text-green-600 text-sm">AI diagnosis and a proper consult — not a five-minute prescription</p>
                   </div>
                   <a
                     href="tel:+919555955595"
@@ -723,10 +724,10 @@ export default function Panchkula() {
               transition={{ duration: 0.6 }}
             >
               <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
-                Stop Searching. Start Healing.
+                If You Are Tired of Being Told to Wait
               </h2>
               <p className="text-green-100 text-lg mb-8 max-w-2xl mx-auto">
-                Your AI biomarker diagnosis is one blood draw away. Join 5,000+ Tricity patients who found the real cause of their pain.
+                The diagnosis is one blood draw. 5,000+ people in Tricity already used that report to find out why they hurt. Call +91-99886-23407.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <a
@@ -759,7 +760,7 @@ export default function Panchkula() {
               className="text-center mb-12"
             >
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
-                What Tricity Patients Ask Before Their First Visit
+                Questions We Hear Before a First Visit in Sector 11
               </h2>
             </motion.div>
 
@@ -848,7 +849,7 @@ export default function Panchkula() {
                 viewport={{ once: true }}
                 className="bg-white p-6 rounded-2xl shadow-lg border border-gray-100"
               >
-                <h3 className="text-xl font-bold text-gray-900 mb-4">Advanced Treatments</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-4">How We Treat</h3>
                 <ul className="space-y-3">
                   {[
                     { name: "AI Biomarker Diagnosis", link: "/ai-powered-pain-management" },
@@ -856,7 +857,7 @@ export default function Panchkula() {
                     { name: "Movement RX", link: "/natural-pain-relief" },
                     { name: "Non-Surgical Spine", link: "/non-surgical-pain-management" },
                     { name: "Joint Pain Treatment", link: "/chronic-pain-treatment" },
-                    { name: "Chronic Pain Solutions", link: "/chronic-pain-treatment" }
+                    { name: "Chronic Pain Care", link: "/chronic-pain-treatment" }
                   ].map((treatment, index) => (
                     <li key={index}>
                       <Link to={treatment.link} className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">

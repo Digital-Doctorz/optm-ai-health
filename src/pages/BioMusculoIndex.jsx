@@ -10,16 +10,16 @@ export default function BioMusculoIndexPage() {
   const { t } = useLanguage();
 
   useEffect(() => {
-    document.title = "Bio-Musculo Index | AI-Powered Muscle Age Testing | OPTM Healthcare";const metaDescription = document.querySelector('meta[name="description"]');
+    document.title = "Bio-Musculo Index | Muscle Age Blood Testing | OPTM Healthcare";const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Discover your muscle age with OPTM's revolutionary Bio-Musculo Index (BMI). AI-powered biomarker testing reveals the true cause of chronic pain. Available in Delhi, Kolkata & Panchkula.");
+      metaDescription.setAttribute("content", "The Bio-Musculo Index estimates muscle biological age from a 60+ marker blood panel. Used to explain chronic pain that scans miss. Delhi, Kolkata and Panchkula.");
     }
 
     const schema = {
       "@context": "https://schema.org",
       "@type": "MedicalWebPage",
       "name": "Bio-Musculo Index - OPTM Healthcare",
-      "description": "Revolutionary biomarker testing system that determines muscle age and identifies root causes of chronic pain",
+      "description": "Blood-marker panel that estimates muscle biological age and flags metabolic drivers of chronic musculoskeletal pain",
       "mainEntity": {
         "@type": "MedicalTest",
         "name": "Bio-Musculo Index (BMI)",
@@ -349,7 +349,7 @@ export default function BioMusculoIndexPage() {
                 <div className="bg-white rounded-xl p-6 shadow-md">
                   <div className="flex items-start">
                     <div className="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0 mt-1">
-                      <span className="text-red-600 font-bold text-xl">Ã—</span>
+                      <span className="text-red-600 font-bold text-xl">×</span>
                     </div>
                     <div>
                       <h3 className="font-bold text-gray-900 mb-2">{t('bioMusculo.limitation1Title')}</h3>
@@ -361,7 +361,7 @@ export default function BioMusculoIndexPage() {
                 <div className="bg-white rounded-xl p-6 shadow-md">
                   <div className="flex items-start">
                     <div className="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0 mt-1">
-                      <span className="text-red-600 font-bold text-xl">Ã—</span>
+                      <span className="text-red-600 font-bold text-xl">×</span>
                     </div>
                     <div>
                       <h3 className="font-bold text-gray-900 mb-2">{t('bioMusculo.limitation2Title')}</h3>
@@ -373,7 +373,7 @@ export default function BioMusculoIndexPage() {
                 <div className="bg-white rounded-xl p-6 shadow-md">
                   <div className="flex items-start">
                     <div className="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0 mt-1">
-                      <span className="text-red-600 font-bold text-xl">Ã—</span>
+                      <span className="text-red-600 font-bold text-xl">×</span>
                     </div>
                     <div>
                       <h3 className="font-bold text-gray-900 mb-2">{t('bioMusculo.limitation3Title')}</h3>
