@@ -155,7 +155,7 @@ export default function WhyChooseUsSection() {
 
           <div className="flex justify-center mt-8">
             <div className="text-sm font-medium tracking-wide text-muted-foreground bg-card/80 backdrop-blur-md px-6 py-3 rounded-full shadow-sm border border-border">
-              <- Scroll to explore solutions ->
+              {'<- Scroll to explore solutions ->'}
             </div>
           </div>
         </div>
