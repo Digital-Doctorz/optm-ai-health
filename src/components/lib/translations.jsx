@@ -402,7 +402,7 @@ export const translations = {
         bn: "অবস্থান",
         pa: "ਸਥਾਨ"
       },
-      book990: {
+      book1800: {
         en: "Call to Book",
         hi: "कॉल करें",
         bn: "কল করুন",
