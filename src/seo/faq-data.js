@@ -1079,7 +1079,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What does the initial assessment cost at OPTM Kolkata?',
-      answer: 'The initial AI biomarker diagnostic assessment starts from \u20B9990. A full written cost estimate is provided at consultation before any treatment begins.'
+      answer: 'The initial AI biomarker diagnostic assessment starts from 1800. A full written cost estimate is provided at consultation before any treatment begins.'
     },
     {
       question: 'Will I definitely avoid surgery with non-surgical treatment?',

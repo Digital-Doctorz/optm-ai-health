@@ -155,7 +155,7 @@ export default function WhyChooseUsSection() {
 
           <div className="flex justify-center mt-8">
             <div className="text-sm font-medium tracking-wide text-muted-foreground bg-card/80 backdrop-blur-md px-6 py-3 rounded-full shadow-sm border border-border">
-              ← Scroll to explore solutions →
+              <- Scroll to explore solutions ->
             </div>
           </div>
         </div>
@@ -166,7 +166,7 @@ export default function WhyChooseUsSection() {
             onClick={() => window.location.href = 'tel:+919555955595'}
             className="inline-flex items-center bg-primary text-primary-foreground px-10 py-5 rounded-[16px] font-bold text-lg hover:bg-primary/90 transition-all shadow-[0_10px_30px_rgba(76,29,149,0.2)] transform hover:-translate-y-1"
           >
-            Book Your Assessment — Stop Guessing, Start Healing
+            Book Your Assessment - Stop Guessing, Start Healing
             <ArrowRight className="ml-3 w-5 h-5" />
           </button>
           

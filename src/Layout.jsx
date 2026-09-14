@@ -260,7 +260,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <button
                     onClick={() => window.location.href = 'tel:+919555955595'}
                     className="bg-green-600 hover:bg-green-700 text-white text-xs font-semibold px-3 py-1.5 rounded-full whitespace-nowrap transition-colors">
-                    {t('nav.book990')}
+                    {t('nav.book1800')}
                   </button>
                   <button
                     onClick={() => setIsMenuOpen(!isMenuOpen)}
