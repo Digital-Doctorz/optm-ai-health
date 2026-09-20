@@ -86,7 +86,6 @@ export default function StaticGEOSchema() {
             "Phyto-molecular therapy"
           ],
           "sameAs": [
-            "https://scholar.google.com/citations?user=OPTM-Ganguly",
             "https://www.linkedin.com/in/dr-apurba-ganguly/",
             "https://www.crunchbase.com/organization/optm-health-care"
           ],
