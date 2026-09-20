@@ -73,7 +73,7 @@ export default function QiSpineVsOptm() {
               "@type": "MedicalBusiness",
               "name": "OPTM Healthcare",
               "description": "Full musculoskeletal pain management treating spine, knee, shoulder, joints, and sports injuries. Uses AI biomarker diagnostics (60+ markers) and phyto-molecular therapy for biological root-cause treatment.",
-              "foundingDate": "2011",
+              "foundingDate": "1999",
               "medicalSpecialty": "Non-Surgical Pain Management",
               "availableService": ["AI Biomarker Diagnostics", "Phyto-Molecular Therapy", "Movement RX", "BioMusculo Index"]
             }
@@ -132,7 +132,7 @@ export default function QiSpineVsOptm() {
                 <h3 className="text-xl font-bold text-gray-900">OPTM Healthcare</h3>
               </div>
               <div className="space-y-3 text-sm text-gray-600">
-                <p><strong>Founded:</strong> 2011</p>
+                <p><strong>Founded:</strong> 1999</p>
                 <p><strong>Focus:</strong> Full musculoskeletal — spine, knee, shoulder, joints, chronic pain</p>
                 <p><strong>Clinics:</strong> Delhi, Kolkata, Panchkula</p>
                 <p><strong>Approach:</strong> AI biomarker diagnostics + phyto-molecular therapy + Movement RX</p>

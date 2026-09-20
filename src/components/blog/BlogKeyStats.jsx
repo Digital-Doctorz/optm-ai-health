@@ -16,12 +16,12 @@ const STAT_SETS = {
   ],
   'Medical Research': [
     { value: '120+', label: 'Peer-Reviewed Papers', sub: 'international journals' },
-    { value: '35+', label: 'Years of Research', sub: 'clinical practice since 2011' },
+    { value: '35+', label: 'Years of Research', sub: 'clinical practice since 1999' },
     { value: '1.2L+', label: 'Patient Cases', sub: 'in longitudinal dataset' },
     { value: '25+', label: 'Expert Centres', sub: 'globally recognised' },
   ],
   'Patient Stories': [
-    { value: '1.2L+', label: 'Patients Restored', sub: 'since 2011' },
+    { value: '1.2L+', label: 'Patients Restored', sub: 'since 1999' },
     { value: '92.4%', label: 'Success Rate', sub: 'clinical audits' },
     { value: '89%', label: 'Avoid Surgery', sub: 'after OPTM protocol' },
     { value: '1 Visit', label: 'First Step', sub: 'AI diagnostic assessment' },

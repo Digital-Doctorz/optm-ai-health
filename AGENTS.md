@@ -14,14 +14,14 @@
 
 ## Progress
 ### Done
-- **Fixed llms.txt** — rewrote with kebab-case canonical URLs, correct founding year (2011), correct phone numbers, expanded pages (knee-bursitis, knee-tendonitis, etc.), FAQ section, key statistics with sources
+- **Fixed llms.txt** — rewrote with kebab-case canonical URLs, correct founding year (1999), correct phone numbers, expanded pages (knee-bursitis, knee-tendonitis, etc.), FAQ section, key statistics with sources
 - **Fixed LlmsTxt.jsx** — updated pre block + sr-only block to match corrected llms.txt content
 - **Fixed 12 PascalCase `@id`/`url` fields** in StaticGEOSchema.jsx (KneeOsteoarthritis→knee-osteoarthritis, Sciatica→sciatica, CervicalSpondylosis→cervical-spondylosis, DegenerativeDiscDisease→degenerative-disc-disease, AIPoweredDiagnosis→ai-powered-diagnosis, BioMusculoIndex→bio-musculo-index)
 - **Fixed `@id`/`url` in AIPoweredDiagnosis.jsx** and **OurProcess.jsx** schema (PascalCase→kebab-case)
 - **Fixed seoConfig.js**: `url` for founder → `/about-us`
 - **Fixed SEOHelpers.jsx** demo sitemap: /Services→/services, /OurProcess→/our-process, /Expertise→/expertise
 - **Added homepage Dataset schema** with 6 cited statistics (PropertyValue) for AI/LLM extractability — covers patients treated, surgery avoidance rate, success rate, biomarker count, founder experience, satisfaction rate
-- **Added source citations** to homepage stat cards — visible "n=1,000+ cohort (2019-2024)", "Since 2011", "Dr. Apurba Ganguly" labels beneath each stat
+- **Added source citations** to homepage stat cards — visible "n=1,000+ cohort (2019-2024)", "Since 1999", "Dr. Apurba Ganguly" labels beneath each stat
 - **Updated sr-only block** on homepage with full stat context including cited numbers
 - Removed duplicate H1 shell block from `index.html` and MedicallyReviewedBy usage from FibrosisTherapy.jsx, KneeOsteoarthritis.jsx, SpinePainTreatment.jsx
 - Updated `sanitizeStaticHtml` to strip leftover `<noscript><main>...</main></noscript>` and stray shell H1

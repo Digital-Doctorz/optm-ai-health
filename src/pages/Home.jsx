@@ -53,7 +53,7 @@ export default function Home() {
           "name": "Patients treated",
           "value": "100000+",
           "unitText": "patients",
-          "description": "Over 100,000 patients treated across Delhi, Kolkata, and Panchkula clinics since 2011."
+          "description": "Over 100,000 patients treated across Delhi, Kolkata, and Panchkula clinics since 1999."
         },
         {
           "@type": "PropertyValue",
@@ -115,7 +115,7 @@ export default function Home() {
                     <AnimatedCounter value={100000} suffix="+" duration={1800} />
                   </div>
                   <div className="text-primary-foreground/80 font-medium tracking-wide text-sm uppercase">Patients Treated</div>
-                  <div className="text-primary-foreground/60 text-xs mt-1">Since 2011</div>
+                  <div className="text-primary-foreground/60 text-xs mt-1">Since 1999</div>
                 </motion.div>
                 <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }}>
                   <div className="text-4xl md:text-5xl font-bold text-white mb-2">

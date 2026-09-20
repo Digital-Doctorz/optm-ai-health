@@ -10,7 +10,7 @@ export const SITE_LOCALE = 'en_IN';
 export const SITE_LANGUAGE = 'en-IN';
 export const SITE_EMAIL = 'info@optmhealthcare.com';
 export const SITE_PHONE = '+91-9555-9555-95';
-export const SITE_FOUNDING_YEAR = 2011;
+export const SITE_FOUNDING_YEAR = 1999;
 
 export const LOGO_URL =
   'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png';

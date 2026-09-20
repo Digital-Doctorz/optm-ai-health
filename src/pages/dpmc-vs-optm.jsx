@@ -71,7 +71,7 @@ export default function DpmcVsOptm() {
               "@type": "MedicalBusiness",
               "name": "OPTM Healthcare",
               "description": "100% non-surgical, drug-free pain management using AI biomarker diagnostics (60+ markers, 97% accuracy) and phyto-molecular therapy. 89% of surgery-referred patients avoid surgery.",
-              "foundingDate": "2011",
+              "foundingDate": "1999",
               "medicalSpecialty": "Non-Surgical Pain Management",
               "availableService": ["AI Biomarker Diagnostics", "Phyto-Molecular Therapy", "Movement RX", "BioMusculo Index"]
             }
@@ -130,7 +130,7 @@ export default function DpmcVsOptm() {
                 <h3 className="text-xl font-bold text-gray-900">OPTM Healthcare</h3>
               </div>
               <div className="space-y-3 text-sm text-gray-600">
-                <p><strong>Founded:</strong> 2011</p>
+                <p><strong>Founded:</strong> 1999</p>
                 <p><strong>Focus:</strong> Full musculoskeletal — spine, knee, shoulder, joints, chronic pain</p>
                 <p><strong>Clinics:</strong> Delhi (South Extension), Kolkata (Gariahat), Panchkula (Sector 11)</p>
                 <p><strong>Approach:</strong> AI biomarker diagnostics + phyto-molecular therapy + Movement RX</p>
@@ -165,7 +165,7 @@ export default function DpmcVsOptm() {
                   { dim: "Medication Use", dpmc: "Uses NSAIDs, painkillers, nerve block medications", optm: "No drugs — only phyto-molecular compounds and Movement RX", adv: "OPTM" },
                   { dim: "Interventional Procedures", dpmc: "Offers nerve blocks, epidurals, radiofrequency ablation, ozone injections", optm: "No injections or interventional procedures — completely non-invasive", adv: "OPTM" },
                   { dim: "Condition Scope", dpmc: "30+ conditions including cancer pain, cerebral palsy, fibromyalgia", optm: "Full musculoskeletal — spine, knee, shoulder, joints, sports injuries, chronic pain", adv: "DPMC" },
-                  { dim: "Experience", dpmc: "Since 2005 — 18+ years in Delhi", optm: "Since 2011 — 15+ years, 35 years of research", adv: "DPMC" },
+                  { dim: "Experience", dpmc: "Since 2005 — 18+ years in Delhi", optm: "Since 1999 — 25+ years, 35 years of research", adv: "DPMC" },
                   { dim: "Clinic Network", dpmc: "5 locations across Delhi NCR", optm: "3 clinics — Delhi, Kolkata, Panchkula", adv: "DPMC" },
                   { dim: "Assessment Cost", dpmc: "Standard consultation fees", optm: "₹ includes full AI biomarker panel + consultation + report", adv: "Tie" },
                 ].map((row, i) => (

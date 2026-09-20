@@ -1391,7 +1391,7 @@ export const translations = {
     },
     aboutUs: {
       metaTitle: {
-        en: "About OPTM Healthcare — Non-Surgical Pain Care Since 2011",
+        en: "About OPTM Healthcare — Non-Surgical Pain Care Since 1999",
         hi: "OPTM हेल्थकेयर के बारे में - 35+ साल की प्राकृतिक दर्द राहत उत्कृष्टता",
         bn: "OPTM হেলথকেয়ার সম্পর্কে - ৩৫+ বছরের প্রাকৃতিক ব্যথা উপশমের উৎকর্ষতা",
         pa: "OPTM ਹੈਲਥਕੇਅਰ ਬਾਰੇ - 35+ ਸਾਲਾਂ ਦੀ ਕੁਦਰਤੀ ਦਰਦ ਰਾਹਤ ਉੱਤਮਤਾ"
@@ -1409,10 +1409,10 @@ export const translations = {
         pa: "ਭਾਰਤ ਵਿੱਚ AI-ਸੰਚਾਲਿਤ ਕੁਦਰਤੀ ਦਰਦ ਪ੍ਰਬੰਧਨ ਦਾ ਮੋਹਰੀ"
       },
       subtitle: {
-        en: "Since 2011 we have treated chronic pain by measuring muscle biology first",
-        hi: "2011 से, हम क्रांतिकारी बायोमार्कर-निर्देशित चिकित्सा के माध्यम से जीवन को बदल रहे हैं",
+        en: "Since 1999 we have treated chronic pain by measuring muscle biology first",
+        hi: "1999 से, हम क्रांतिकारी बायोमार्कर-निर्देशित चिकित्सा के माध्यम से जीवन को बदल रहे हैं",
         bn: "২০১১ সাল থেকে, আমরা বিপ্লবী বায়োমার্কার-নির্দেশিত থেরাপির মাধ্যমে জীবন রূপান্তরিত করছি",
-        pa: "2011 ਤੋਂ, ਅਸੀਂ ਕ੍ਰਾਂਤੀਕਾਰੀ ਬਾਇਓਮਾਰਕਰ-ਮਾਰਗਦਰਸ਼ਿਤ ਥੈਰੇਪੀ ਰਾਹੀਂ ਜੀਵਨ ਬਦਲ ਰਹੇ ਹਾਂ"
+        pa: "1999 ਤੋਂ, ਅਸੀਂ ਕ੍ਰਾਂਤੀਕਾਰੀ ਬਾਇਓਮਾਰਕਰ-ਮਾਰਗਦਰਸ਼ਿਤ ਥੈਰੇਪੀ ਰਾਹੀਂ ਜੀਵਨ ਬਦਲ ਰਹੇ ਹਾਂ"
       },
       heroTitle: {
         en: "Natural pain care, built from biochemistry and blood biomarkers",

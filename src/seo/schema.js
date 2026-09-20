@@ -37,7 +37,7 @@ export function getOrganizationSchema() {
     },
     description:
       "India's leading non-surgical pain management clinic using AI diagnostics and advanced phytotherapy.",
-    foundingDate: '2011',
+    foundingDate: '1999',
     telephone: SITE_PHONE,
     email: SITE_EMAIL,
     sameAs: [
@@ -554,7 +554,7 @@ export function getDatasetSchema() {
         name: 'Patients treated',
         value: '10000+',
         unitText: 'patients',
-        description: 'Over 10,000 patients treated across Delhi, Kolkata, and Panchkula clinics since 2011.',
+        description: 'Over 10,000 patients treated across Delhi, Kolkata, and Panchkula clinics since 1999.',
       },
       {
         '@type': 'PropertyValue',
