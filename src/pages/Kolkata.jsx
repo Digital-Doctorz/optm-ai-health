@@ -28,7 +28,7 @@ export default function Kolkata() {
       <SEOOptimizer page={{ name: 'Kolkata', url: '/kolkata' }} customSchema={schema} />
 
       <div className="sr-only">
-        <h1>Pain Clinic Kolkata — Non-Surgical Pain Management in Gariahat | OPTM</h1>
+        <p>Pain Clinic Kolkata — Non-Surgical Pain Management in Gariahat | OPTM</p>
         <p>OPTM Healthcare is a pain clinic in Gariahat, Kolkata. We treat back pain, knee pain, neck pain, and slipped discs without surgery at 145 Rash Behari Avenue.</p>
       </div>
 
