@@ -28,7 +28,7 @@ export default function StaticGEOSchema() {
           },
           "description": "OPTM Healthcare is India's leading non-surgical pain management and musculoskeletal treatment center. Using AI-powered diagnosis, the BioMusculo Index, and advanced phytotherapy, OPTM treats knee osteoarthritis, slipped disc, sciatica, frozen shoulder, cervical spondylosis, and 30+ other conditions without surgery.",
           "telephone": "+91-9555-9555-95",
-          "foundingDate": "2011",
+          "foundingDate": "1999",
           "founder": { "@type": "Physician", "name": "Apurba Ganguly", "jobTitle": "Chief Scientist & Founder", "hasCredential": "PhD Biochemistry, University of Calcutta", "award": "Rose of Paracelsus Award (2005)" },
           "numberOfEmployees": { "@type": "QuantitativeValue", "value": 50 },
           "knowsAbout": [

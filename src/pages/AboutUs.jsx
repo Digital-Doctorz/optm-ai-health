@@ -25,7 +25,10 @@ export default function AboutUs() {
     },
     "alumniOf": "Calcutta Medical College",
     "knowsAbout": ["Biochemistry", "Pain Management", "Phytomedicine", "Artificial Intelligence in Healthcare"],
-    "award": "Rose of Paracelsus Award (EMA)",
+    "award": [
+      "Rose of Paracelsus Award (EMA)",
+      "Best Scientist of the Year (Scientific Laurels)"
+    ],
     "sameAs": [
       "https://www.linkedin.com/in/dr-apurba-ganguly/",
       "https://scholar.google.com/citations?user=DrApurbaGanguly"
@@ -91,7 +94,7 @@ export default function AboutUs() {
                 {t('aboutUs.badge')}
               </div>
               <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-                About OPTM Healthcare – Non-Surgical Pain Management Since 2011
+                About OPTM Healthcare – Non-Surgical Pain Management Since 1999
               </h1>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
                 {t('aboutUs.heroSubtitle')}
@@ -220,6 +223,17 @@ export default function AboutUs() {
                     <Microscope className="w-6 h-6 text-blue-500 flex-shrink-0" />
                     <span className="text-gray-700 font-medium">{t('aboutUs.recognition3')}</span>
                   </div>
+                  <div className="flex items-center gap-4">
+                    <img
+                      src="/Scientist-of-the-year-Dr-Apurba-Ganguly.png"
+                      alt="Best Scientist of the Year Award by Scientific Laurels for Dr. Apurba Ganguly"
+                      width={48}
+                      height={48}
+                      className="w-12 h-auto object-contain flex-shrink-0"
+                      loading="lazy"
+                    />
+                    <span className="text-gray-700 font-medium">Best Scientist of the Year – Scientific Laurels</span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -231,8 +245,8 @@ export default function AboutUs() {
       <section id="our-story" className="py-20">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">We opened in 2011 because surgery and painkillers were the only two answers most people got</h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">Since 2011 we have asked a simpler question: <em>can we treat the biology driving the pain, without a joint replacement, a steroid series, or a lifetime of tablets?</em></p>
+            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">We opened in 1999 because surgery and painkillers were the only two answers most people got</h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">Since 1999 we have asked a simpler question: <em>can we treat the biology driving the pain, without a joint replacement, a steroid series, or a lifetime of tablets?</em></p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-12">

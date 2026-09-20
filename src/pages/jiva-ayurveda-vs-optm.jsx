@@ -70,7 +70,7 @@ export default function JivaAyurvedaVsOptm() {
               "@type": "MedicalBusiness",
               "name": "OPTM Healthcare",
               "description": "Modern non-surgical pain management using AI biomarker diagnostics (60+ markers, 97% accuracy) and standardised pharmaceutical-grade phyto-molecular compounds with published clinical research.",
-              "foundingDate": "2011",
+              "foundingDate": "1999",
               "medicalSpecialty": "Non-Surgical Pain Management",
               "availableService": ["AI Biomarker Diagnostics", "Phyto-Molecular Therapy", "Movement RX", "BioMusculo Index"]
             }
@@ -129,7 +129,7 @@ export default function JivaAyurvedaVsOptm() {
                 <h3 className="text-xl font-bold text-gray-900">OPTM Healthcare</h3>
               </div>
               <div className="space-y-3 text-sm text-gray-600">
-                <p><strong>Founded:</strong> 2011 by Dr. Apurba Ganguly</p>
+                <p><strong>Founded:</strong> 1999 by Dr. Apurba Ganguly</p>
                 <p><strong>Focus:</strong> Evidence-based non-surgical pain management</p>
                 <p><strong>Clinics:</strong> Delhi, Kolkata, Panchkula</p>
                 <p><strong>Approach:</strong> AI biomarker diagnostics + standardised phyto-molecular therapy + Movement RX</p>

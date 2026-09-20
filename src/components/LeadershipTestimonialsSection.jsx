@@ -174,7 +174,7 @@ export default function LeadershipTestimonialsSection() {
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ delay: (index % 6) * 0.05, duration: 0.4 }}
                   viewport={{ once: true }}
-                  className="flex-shrink-0 w-64 sm:w-72 group optimized-animation"
+                  className="flex-shrink-0 w-60 sm:w-72 group optimized-animation"
                 >
                   <div className="bg-card/90 backdrop-blur-sm rounded-xl p-4 sm:p-6 shadow-lg hover:shadow-xl transition-all duration-300 border border-emerald-100/50 hover:border-emerald-200/50 transform hover:-translate-y-1 h-full relative overflow-hidden">
                     {/* Quote Icon */}

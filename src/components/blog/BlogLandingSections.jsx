@@ -263,7 +263,7 @@ export const ProofSection = ({ patientImageUrl = "https://images.unsplash.com/ph
         <div className={`${isNested ? 'lg:col-span-7' : ''} space-y-12`}>
           <div className="grid grid-cols-2 gap-6">
             {[
-              { label: "Patients Restored", value: "1.2 Lakh+", sub: "Since 2011" },
+              { label: "Patients Restored", value: "1.2 Lakh+", sub: "Since 1999" },
               { label: "Success Quotient", value: "92.4%", sub: "Clinical audits" },
               { label: "Peer Reviewed", value: "120+", sub: "Research papers" },
               { label: "Global Reach", value: "25+", sub: "Expert centres" }

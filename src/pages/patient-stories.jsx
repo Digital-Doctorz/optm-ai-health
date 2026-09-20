@@ -41,7 +41,7 @@ export default function PatientStoriesPage() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Patient Stories — In Their Own Words | OPTM Healthcare"
-        description="Video stories from OPTM patients. 10,000+ treated since 2011. 89% of a 2019–2024 knee cohort avoided replacement. Delhi, Kolkata, and Panchkula."
+        description="Video stories from OPTM patients. 10,000+ treated since 1999. 89% of a 2019–2024 knee cohort avoided replacement. Delhi, Kolkata, and Panchkula."
         keywords="OPTM patient stories, knee replacement avoided, back pain recovery, patient testimonials India, non-surgical recovery stories"
         schemaData={schema}
       />
@@ -59,7 +59,7 @@ export default function PatientStoriesPage() {
               <span className="block text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-400 mt-2">from Non-Surgical Pain Treatment</span>
             </h1>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto mb-8">
-              These are clinic patients, not actors. 10,000+ people treated since 2011. In a 2019–2024 knee cohort, 89% avoided replacement. Watch the videos. Then decide if the bloodwork visit is worth it.
+              These are clinic patients, not actors. 10,000+ people treated since 1999. In a 2019–2024 knee cohort, 89% avoided replacement. Watch the videos. Then decide if the bloodwork visit is worth it.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               {filters.map(f => (
@@ -120,7 +120,7 @@ export default function PatientStoriesPage() {
           </p>
           <div className="grid sm:grid-cols-3 gap-6">
             {[
-              ["10,000+", "Patients treated since 2011"],
+              ["10,000+", "Patients treated since 1999"],
               ["89%", "Avoided knee replacement surgery (2019–2024 cohort)"],
               ["94–97%", "Reported treatment success (OPTM internal audit)"],
             ].map(([val, label]) => (

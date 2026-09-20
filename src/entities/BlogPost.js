@@ -11,6 +11,46 @@ function getBlogData() {
 
 // Unique content map keyed by post slug
 const CONTENT_MAP = {
+  'dr-ganguly-scientist-of-the-year': {
+    body: `Dr. Apurba Ganguly has been awarded \"Scientist of the Year\" in Biochemistry by Scientific Laurels for his pioneering research in biomarker discovery and non-surgical tissue regeneration. This recognition validates a career dedicated to transforming musculoskeletal care from structural interventions to biochemical precision. OPTM Healthcare's biomarker-led phytotherapy protocol has helped 100,000+ patients avoid surgery through molecular repair and targeted anti-inflammatory treatment.
+
+What makes this approach transformative is the shift from reacting to structural damage to understanding the body's biochemical signals. Traditional orthopedic diagnosis relies on structural imaging — MRI scans showing bone and cartilage wear. However, two patients with identical scans can have completely different pain levels, inflammation profiles, and recovery trajectories. Why? Because pain is not just structural — it is biochemical.
+
+OPTM's AI diagnostic platform analyses over 60+ specific protein biomarkers — including C-Reactive Protein (CRP), Interleukin-6 (IL-6), Aldolase-A, and joint-specific inflammatory enzymes — to build a molecular portrait of each patient's condition. Within 72 hours of initial assessment, the system generates a personalised treatment protocol calibrated to that individual's unique cellular environment. This is precision medicine at its most advanced — treating the root cause rather than masking symptoms.
+
+The clinical impact is profound. With over 25 years of research, 50+ peer-reviewed papers, and eight patent applications, Dr. Ganguly has created a clinical environment where outcomes are the primary metric of success. OPTM Health Care's data shows that this objective, biomarker-first approach allows over 89% of patients told they required surgery to avoid it entirely, proving that the future of medicine is hidden not in surgical suites, but within our own cells.
+
+What makes Dr. Ganguly's approach different from standard physiotherapy? Standard physical therapy usually focuses on movement mechanics. OPTM bridges this with molecular biochemistry, using blood-based biomarker testing to identify the inflammatory drivers of tissue decline before prescribing targeted nano-phytopharmaceuticals.
+
+Can biomarker diagnostics help early-stage arthritis? Yes. Because biomarker shifts occur at the cellular level long before structural changes appear on an X-ray, this approach is invaluable for early intervention and prevention.
+
+Are these protocols peer-reviewed? Absolutely. Dr. Ganguly's research has been published in numerous international journals, and his clinical methodologies are supported by meta-analyses confirming their efficacy in treating degenerative conditions.
+
+Ready to Start Your Pain-Free Journey?
+Book your AI biomarker diagnostic assessment today
+Call +91 99033 69903
+Book Appointment`,
+    tldr: [
+      "Dr. Apurba Ganguly awarded 'Scientist of the Year' in Biochemistry by Scientific Laurels.",
+      "His research proves chronic pain is chemical, not just structural, invalidating pure reliance on MRIs.",
+      "OPTM's biomarker-led phytotherapy protocol has helped 100,000+ patients avoid surgery.",
+      "Precision in diagnostics and molecular repair is replacing reactive care with data-backed resolution."
+    ],
+    faqs: [
+      {
+        "question": "What makes Dr. Ganguly's approach different from standard physiotherapy?",
+        "answer": "Standard physical therapy usually focuses on movement mechanics. OPTM bridges this with molecular biochemistry, using blood-based biomarker testing to identify the inflammatory drivers of tissue decline before prescribing targeted nano-phytopharmaceuticals."
+      },
+      {
+        "question": "Can biomarker diagnostics help early-stage arthritis?",
+        "answer": "Yes. Because biomarker shifts occur at the cellular level long before structural changes appear on an X-ray, this approach is invaluable for early intervention and prevention."
+      },
+      {
+        "question": "Are these protocols peer-reviewed?",
+        "answer": "Absolutely. Dr. Ganguly's research has been published in numerous international journals, and his clinical methodologies are supported by meta-analyses confirming their efficacy in treating degenerative conditions."
+      }
+    ]
+  },
   'revolutionizing-pain-management-ai': {
     body: `Artificial intelligence has entered the clinic — and for patients suffering from chronic joint and musculoskeletal pain, this is transformational news. At OPTM Healthcare, our AI-powered diagnostic platform does something no X-ray or MRI can: it reads the biochemical language your body is speaking right now.
 
@@ -465,7 +505,7 @@ The surgical era of orthopedics is not ending tomorrow. But for any patient unde
     ],
     faqs: [
       { question: "Is stem cell therapy for joints available at OPTM currently?", answer: "OPTM's current protocol focuses on biochemical and phytomedicine-based regeneration, which achieves excellent outcomes for Grade 1–3 disease. Stem cell integration for Grade 4 cases is an area we are actively monitoring in the research literature, and our protocols evolve as evidence matures." },
-      { question: "What makes OPTM's patient database significant for AI development?", answer: "With over 1.2 lakh non-surgical musculoskeletal patients treated since 2011, OPTM has one of the largest longitudinal datasets of its kind in Asia. This dataset informs our AI's predictive models with real-world South Asian patient data — which is underrepresented in global orthopedic research dominated by Western populations." },
+      { question: "What makes OPTM's patient database significant for AI development?",       answer: "With over 1.2 lakh non-surgical musculoskeletal patients treated since 1999, OPTM has one of the largest longitudinal datasets of its kind in Asia. This dataset informs our AI's predictive models with real-world South Asian patient data — which is underrepresented in global orthopedic research dominated by Western populations." },
       { question: "Will joint replacements become completely obsolete?", answer: "Unlikely by 2030. For patients with catastrophic joint destruction, severe bone deformity, or failed regenerative treatment, surgical replacement will remain necessary. But the percentage of patients reaching that stage should dramatically reduce as early molecular diagnosis and prevention become standard." },
       { question: "What can I do now to future-proof my joints?", answer: "Get a biomarker assessment. Understand your current inflammatory status, Vitamin D3 levels, and bone remodelling markers. Address identified deficiencies early. Begin movement correction for any postural asymmetries before they translate to structural damage. Prevention at 40 is infinitely more effective than treatment at 60." }
     ]
