@@ -1,1 +1,234 @@
-import { useEffect } from 'react'; /** * Comprehensive SEO Optimizer Component * Fixes: Missing itemListElement in BreadcrumbList, Duplicate FAQPage schema */ export default function SEOOptimizer({ page, customSchema = null, faqData = null, localBusiness = null, reviews = null }) { useEffect(() => { // Clear existing schema to prevent duplicates const existingSchemas = document.querySelectorAll('script[type="application/ld+json"]'); existingSchemas.forEach(script => { if (script.getAttribute('data-seo-optimizer')) { script.remove(); } }); // Base Organization Schema const organizationSchema = { "@context": "https://schema.org", "@type": ["MedicalBusiness", "MedicalClinic"], "@id": "https://optmhealthcare.com/#organization", "name": "OPTM Healthcare", "alternateName": "OPTM AI Health Care", "url": "https://optmhealthcare.com", "logo": { "@type": "ImageObject", "url": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png", "width": 200, "height": 60 }, "description": "India's leading AI-driven pain management clinics specializing in natural, non-surgical chronic pain treatment.", "telephone": "+919555955595", "sameAs": [ "https://www.facebook.com/OPTMHealthCare/", "https://www.linkedin.com/company/optm-health-care/", "https://www.instagram.com/optmhealthcare/" ], "address": [ { "@type": "PostalAddress", "streetAddress": "F,38 BLOCK-F, South Extension - 1", "addressLocality": "New Delhi", "addressRegion": "Delhi", "postalCode": "110049", "addressCountry": "IN" }, { "@type": "PostalAddress", "streetAddress": "145, Rash Behari Avenue, Gariahat", "addressLocality": "Kolkata", "addressRegion": "West Bengal", "postalCode": "700029", "addressCountry": "IN" }, { "@type": "PostalAddress", "streetAddress": "1003 Sector 11", "addressLocality": "Panchkula", "addressRegion": "Haryana", "postalCode": "134109", "addressCountry": "IN" } ] }; // Website Schema with Sitelinks Search Box const websiteSchema = { "@context": "https://schema.org", "@type": "WebSite", "@id": "https://optmhealthcare.com/#website", "url": "https://optmhealthcare.com", "name": "OPTM Healthcare", "publisher": { "@id": "https://optmhealthcare.com/#organization" }, "potentialAction": { "@type": "SearchAction", "target": { "@type": "EntryPoint", "urlTemplate": "https://optmhealthcare.com/blog?search={search_term_string}" }, "query-input": "required name=search_term_string" } }; // Breadcrumb Schema const breadcrumbSchema = { "@context": "https://schema.org", "@type": "BreadcrumbList", "@id": "https://optmhealthcare.com/#breadcrumb", "itemListElement": [ { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://optmhealthcare.com" } ] }; // Add current page to breadcrumb if provided if (page && page.name && page.url) { breadcrumbSchema.itemListElement.push({ "@type": "ListItem", "position": 2, "name": page.name, "item": `https://optmhealthcare.com${page.url}` }); } // FAQ Schema — only inject when faqData is explicitly provided (prevents generic duplicates) let faqSchema = null; if (faqData && faqData.length > 0) { faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", "@id": `https://optmhealthcare.com${page?.url || '/'}#faq`, "mainEntity": faqData.map(faq => ({ "@type": "Question", "name": faq.question, "acceptedAnswer": { "@type": "Answer", "text": faq.answer } })) }; } // Medical Services Schema (Default) const servicesSchema = { "@context": "https://schema.org", "@type": "MedicalBusiness", "name": "OPTM Healthcare Services", "hasOfferCatalog": { "@type": "OfferCatalog", "name": "Pain Management Services", "itemListElement": [ { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "AI-Powered Pain Diagnosis", "description": "Advanced biomarker analysis for precise pain diagnosis" } }, { "@type": "Offer", "itemOffered": { "@type": "MedicalTherapy", "name": "Natural Phytotherapy Treatment", "description": "Non-surgical, plant-based pain management" } }, { "@type": "Offer", "itemOffered": { "@type": "MedicalTest", "name": "Bio-Musculo Index Assessment", "description": "Comprehensive muscle health evaluation" } } ] } }; // Speakable/WebPage schema is handled globally by MetaTagsManager — skip here to avoid duplicates // Medical Condition / How-To Schema for featured snippets const practiceSchema = { "@context": "https://schema.org", "@type": "MedicalOrganization", "@id": "https://optmhealthcare.com/#medorg", "name": "OPTM Healthcare", "url": "https://optmhealthcare.com", "medicalSpecialty": [ "https://schema.org/PainMedicine", "https://schema.org/Physiatry", "https://schema.org/Rheumatology" ], "knowsAbout": [ "Non-surgical pain management", "AI biomarker diagnostics", "Phytomedicine", "Osteoarthritis", "Chronic musculoskeletal pain" ] }; // Combine all schemas — only include faqSchema when explicitly provided const schemas = [ organizationSchema, websiteSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : []), ...(customSchema ? [customSchema] : []), ...(localBusiness ? [localBusiness] : []), servicesSchema, practiceSchema ]; // Insert schemas into document schemas.forEach((schema, index) => { const script = document.createElement('script'); script.type = 'application/ld+json'; script.setAttribute('data-seo-optimizer', 'true'); script.textContent = JSON.stringify(schema); document.head.appendChild(script); }); // Add Canonical Tag let canonicalLink = document.querySelector("link[rel='canonical']"); if (!canonicalLink) { canonicalLink = document.createElement("link"); canonicalLink.setAttribute("rel", "canonical"); document.head.appendChild(canonicalLink); } // Construct canonical URL const baseUrl = "https://optmhealthcare.com"; const cleanPath = page?.url ? page.url.split('?')[0] : window.location.pathname; // Ensure no trailing slash unless it's root, or consistently handle them. // Here we'll just join base + path canonicalLink.setAttribute("href", `${baseUrl}${cleanPath === '/' ? '' : cleanPath}`); }, [page, customSchema]); return null; }
+import { useEffect } from 'react';
+
+/**
+ * Comprehensive SEO Optimizer Component
+ * Fixes: Missing itemListElement in BreadcrumbList, Duplicate FAQPage schema
+ */
+export default function SEOOptimizer({ 
+  page, 
+  customSchema = null,
+  faqData = null,
+  localBusiness = null,
+  reviews = null
+}) {
+  useEffect(() => {
+    // Clear existing schema to prevent duplicates
+    const existingSchemas = document.querySelectorAll('script[type="application/ld+json"]');
+    existingSchemas.forEach(script => {
+      if (script.getAttribute('data-seo-optimizer')) {
+        script.remove();
+      }
+    });
+
+    // Base Organization Schema
+    const organizationSchema = {
+      "@context": "https://schema.org",
+      "@type": ["MedicalBusiness", "MedicalClinic"],
+      "@id": "https://optmhealthcare.com/#organization",
+      "name": "OPTM Healthcare",
+      "alternateName": "OPTM AI Health Care",
+      "url": "https://optmhealthcare.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png",
+        "width": 200,
+        "height": 60
+      },
+      "description": "India's leading AI-driven pain management clinics specializing in natural, non-surgical chronic pain treatment.",
+      "telephone": "+919555955595",
+      "sameAs": [
+        "https://www.facebook.com/OPTMHealthCare/",
+        "https://www.linkedin.com/company/optm-health-care/",
+        "https://www.instagram.com/optmhealthcare/"
+      ],
+      "address": [
+        {
+          "@type": "PostalAddress",
+          "streetAddress": "F,38 BLOCK-F, South Extension - 1",
+          "addressLocality": "New Delhi",
+          "addressRegion": "Delhi",
+          "postalCode": "110049",
+          "addressCountry": "IN"
+        },
+        {
+          "@type": "PostalAddress",
+          "streetAddress": "145, Rash Behari Avenue, Gariahat",
+          "addressLocality": "Kolkata",
+          "addressRegion": "West Bengal",
+          "postalCode": "700029",
+          "addressCountry": "IN"
+        },
+        {
+          "@type": "PostalAddress",
+          "streetAddress": "1003 Sector 11",
+          "addressLocality": "Panchkula",
+          "addressRegion": "Haryana",
+          "postalCode": "134109",
+          "addressCountry": "IN"
+        }
+      ]
+    };
+
+    // Website Schema with Sitelinks Search Box
+    const websiteSchema = {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://optmhealthcare.com/#website",
+      "url": "https://optmhealthcare.com",
+      "name": "OPTM Healthcare",
+      "publisher": {
+        "@id": "https://optmhealthcare.com/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://optmhealthcare.com/blog?search={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    };
+
+    // Breadcrumb Schema
+    const breadcrumbSchema = {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": "https://optmhealthcare.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://optmhealthcare.com"
+        }
+      ]
+    };
+
+    // Add current page to breadcrumb if provided
+    if (page && page.name && page.url) {
+      breadcrumbSchema.itemListElement.push({
+        "@type": "ListItem",
+        "position": 2,
+        "name": page.name,
+        "item": `https://optmhealthcare.com${page.url}`
+      });
+    }
+
+    // FAQ Schema — only inject when faqData is explicitly provided (prevents generic duplicates)
+    let faqSchema = null;
+    if (faqData && faqData.length > 0) {
+      faqSchema = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": `https://optmhealthcare.com${page?.url || '/'}#faq`,
+        "mainEntity": faqData.map(faq => ({
+          "@type": "Question",
+          "name": faq.question,
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": faq.answer
+          }
+        }))
+      };
+    }
+
+    // Medical Services Schema (Default)
+    const servicesSchema = {
+      "@context": "https://schema.org",
+      "@type": "MedicalBusiness",
+      "name": "OPTM Healthcare Services",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Pain Management Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "MedicalProcedure",
+              "name": "AI-Powered Pain Diagnosis",
+              "description": "Advanced biomarker analysis for precise pain diagnosis"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "MedicalTherapy",
+              "name": "Natural Phytotherapy Treatment",
+              "description": "Non-surgical, plant-based pain management"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "MedicalTest",
+              "name": "Bio-Musculo Index Assessment",
+              "description": "Comprehensive muscle health evaluation"
+            }
+          }
+        ]
+      }
+    };
+
+    // Speakable/WebPage schema is handled globally by MetaTagsManager — skip here to avoid duplicates
+
+    // Medical Condition / How-To Schema for featured snippets
+    const practiceSchema = {
+      "@context": "https://schema.org",
+      "@type": "MedicalOrganization",
+      "@id": "https://optmhealthcare.com/#medorg",
+      "name": "OPTM Healthcare",
+      "url": "https://optmhealthcare.com",
+      "medicalSpecialty": [
+        "https://schema.org/PainMedicine",
+        "https://schema.org/Physiatry",
+        "https://schema.org/Rheumatology"
+      ],
+      "knowsAbout": [
+        "Non-surgical pain management",
+        "AI biomarker diagnostics",
+        "Phytomedicine",
+        "Osteoarthritis",
+        "Chronic musculoskeletal pain"
+      ]
+    };
+
+    // Combine all schemas — only include faqSchema when explicitly provided
+    const schemas = [
+      organizationSchema,
+      websiteSchema,
+      breadcrumbSchema,
+      ...(faqSchema ? [faqSchema] : []),
+      ...(customSchema ? [customSchema] : []),
+      ...(localBusiness ? [localBusiness] : []),
+      servicesSchema,
+      practiceSchema
+    ];
+
+    // Insert schemas into document
+    schemas.forEach((schema, index) => {
+      const script = document.createElement('script');
+      script.type = 'application/ld+json';
+      script.setAttribute('data-seo-optimizer', 'true');
+      script.textContent = JSON.stringify(schema);
+      document.head.appendChild(script);
+    });
+
+    // Add Canonical Tag
+    let canonicalLink = document.querySelector("link[rel='canonical']");
+    if (!canonicalLink) {
+      canonicalLink = document.createElement("link");
+      canonicalLink.setAttribute("rel", "canonical");
+      document.head.appendChild(canonicalLink);
+    }
+    
+    // Construct canonical URL
+    const baseUrl = "https://optmhealthcare.com";
+    const cleanPath = page?.url ? page.url.split('?')[0] : window.location.pathname;
+    // Ensure no trailing slash unless it's root, or consistently handle them. 
+    // Here we'll just join base + path
+    canonicalLink.setAttribute("href", `${baseUrl}${cleanPath === '/' ? '' : cleanPath}`);
+
+  }, [page, customSchema]);
+
+  return null;
+}
