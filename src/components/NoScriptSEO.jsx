@@ -52,9 +52,7 @@ export default function NoScriptSEO() {
                 <span itemProp="postalCode">110049</span>,
                 <span itemProp="addressCountry">India</span>
               </div>
-              <div itemProp="aggregateRating" itemScope itemType="https://schema.org/AggregateRating">
-                Rating: <span itemProp="ratingValue">4.9</span>/5 based on <span itemProp="reviewCount">2000</span> patient reviews
-              </div>
+              
               <p>Conditions treated at Delhi clinic: Knee osteoarthritis, slipped disc, sciatica, frozen shoulder, cervical spondylosis, chronic back pain, PCOS, varicose veins, urinary incontinence.</p>
             </div>
 
@@ -68,9 +66,7 @@ export default function NoScriptSEO() {
                 <span itemProp="postalCode">700029</span>,
                 <span itemProp="addressCountry">India</span>
               </div>
-              <div itemProp="aggregateRating" itemScope itemType="https://schema.org/AggregateRating">
-                Rating: <span itemProp="ratingValue">4.9</span>/5 based on <span itemProp="reviewCount">2000</span> patient reviews
-              </div>
+              
             </div>
 
             <div itemScope itemType="https://schema.org/MedicalClinic">
@@ -83,9 +79,7 @@ export default function NoScriptSEO() {
                 <span itemProp="postalCode">134109</span>,
                 <span itemProp="addressCountry">India</span>
               </div>
-              <div itemProp="aggregateRating" itemScope itemType="https://schema.org/AggregateRating">
-                Rating: <span itemProp="ratingValue">4.9</span>/5 based on <span itemProp="reviewCount">2000</span> patient reviews
-              </div>
+              
             </div>
           </section>
 

@@ -29,7 +29,7 @@ export default function Delhi() {
       <SEOOptimizer page={{ name: 'Delhi', url: '/delhi' }} customSchema={schema} />
 
       <div className="sr-only">
-        <h1>Pain Management Clinic in Delhi — South Extension</h1>
+        <p>Pain Management Clinic in Delhi  South Extension</p>
         <p>Non-surgical care for knee pain, back pain, and joint problems at our South Extension-1 clinic in Delhi.</p>
       </div>
 

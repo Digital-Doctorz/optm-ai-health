@@ -132,39 +132,6 @@ export default function SEOOptimizer({
       };
     }
 
-    // Aggregate Rating Schema (if reviews provided)
-    let aggregateRatingSchema = null;
-    if (reviews && reviews.length > 0) {
-const totalRating = reviews.reduce((acc, curr) => acc + (curr.rating || 0), 0);
-      const avgRating = reviews.length > 0 ? totalRating / reviews.length : 0;
-      aggregateRatingSchema = {
-        "@context": "https://schema.org",
-        "@type": "AggregateRating",
-        "@id": "https://optmhealthcare.com/#reviews",
-        "name": "OPTM Healthcare Patient Reviews",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": avgRating.toFixed(1),
-          "reviewCount": reviews.length,
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": reviews.map(r => ({
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": r.rating,
-            "bestRating": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": r.name
-          },
-          "reviewBody": r.review
-        }))
-      };
-    }
-
     // Medical Services Schema (Default)
     const servicesSchema = {
       "@context": "https://schema.org",
