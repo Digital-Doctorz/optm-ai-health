@@ -1,0 +1,12 @@
+# OPTM Healthcare
+
+> AI-powered non-surgical pain management clinics in Delhi, Kolkata and Panchkula.
+
+OPTM Healthcare provides AI-guided biomarker diagnostics, phytotherapy, and non-surgical care for chronic musculoskeletal pain.
+
+Canonical resource: https://optmhealthcare.com/llms.txt
+
+## Clinics
+- Delhi: https://optmhealthcare.com/pain-management-delhi
+- Kolkata: https://optmhealthcare.com/pain-management-kolkata
+- Panchkula: https://optmhealthcare.com/pain-management-panchkula

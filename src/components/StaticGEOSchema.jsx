@@ -4,7 +4,7 @@ import { useEffect } from 'react';
  * StaticGEOSchema
  * Injects a comprehensive JSON-LD @graph into <head> on every page.
  * Covers: Organization, 3 MedicalClinic locations, 12 MedicalConditions,
- * Person (Dr. Apurba Ganguly), FAQPage, AggregateRating, WebSite.
+ * Person (Dr. Apurba Ganguly), FAQPage, WebSite.
  */
 export default function StaticGEOSchema() {
   useEffect(() => {
@@ -48,14 +48,7 @@ export default function StaticGEOSchema() {
             "https://www.linkedin.com/company/optm-health-care",
             "https://www.crunchbase.com/organization/optm-health-care"
           ],
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "2000",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
-        },
+          
 
         // ── WEBSITE ───────────────────────────────────────────────────
         {
@@ -93,7 +86,6 @@ export default function StaticGEOSchema() {
             "Phyto-molecular therapy"
           ],
           "sameAs": [
-            "https://scholar.google.com/citations?user=OPTM-Ganguly",
             "https://www.linkedin.com/in/dr-apurba-ganguly/",
             "https://www.crunchbase.com/organization/optm-health-care"
           ],
@@ -120,7 +112,7 @@ export default function StaticGEOSchema() {
             { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", "closes": "18:00" }
           ],
           "medicalSpecialty": "Pain Management",
-          "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2000", "bestRating": "5" },
+          
           "availableService": [
             { "@type": "MedicalProcedure", "name": "Non-Surgical Knee Pain Treatment Delhi" },
             { "@type": "MedicalProcedure", "name": "Slipped Disc Treatment Delhi" },
@@ -148,7 +140,7 @@ export default function StaticGEOSchema() {
           },
           "geo": { "@type": "GeoCoordinates", "latitude": 22.5726, "longitude": 88.3639 },
           "medicalSpecialty": "Pain Management",
-          "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2000", "bestRating": "5" },
+          
           "availableService": [
             { "@type": "MedicalProcedure", "name": "Non-Surgical Knee Pain Treatment Kolkata" },
             { "@type": "MedicalProcedure", "name": "Slipped Disc Treatment Kolkata" },
@@ -176,7 +168,7 @@ export default function StaticGEOSchema() {
             { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:30", "closes": "18:30" }
           ],
           "medicalSpecialty": "Pain Management",
-          "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2000", "bestRating": "5" },
+          
           "parentOrganization": { "@id": "https://optmhealthcare.com/#organization" }
         },
 

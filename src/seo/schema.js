@@ -318,13 +318,7 @@ export function getClinicSchema(locationKey) {
     ],
     areaServed: c.areaServed.map((name) => ({ '@type': 'City', name })),
     availableLanguage: c.languages,
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: c.rating.ratingValue,
-      reviewCount: c.rating.reviewCount,
-      bestRating: '5',
-      worstRating: '1',
-    },
+    
     parentOrganization: { '@id': `${SITE_BASE_URL}/#organization` },
     image: LOGO_URL,
   };
@@ -381,13 +375,7 @@ export function getMedicalBusinessSchema(locationKey = null) {
       'https://www.youtube.com/@OPTMHealthcare',
       'https://www.crunchbase.com/organization/optm-health-care',
     ],
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.9',
-      reviewCount: '2000',
-      bestRating: '5',
-      worstRating: '1',
-    },
+    
   };
 }
 

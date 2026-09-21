@@ -85,7 +85,7 @@ const LOCATIONS = {
       { "@type": "Physician", "name": "Dr. Dipti R. Kamath", "hasCredential": "MBBS, MROEM" },
     ],
     "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+South+Extension+Delhi",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2000", "bestRating": "5", "worstRating": "1" },
+    
     "parentOrganization": { "@id": "https://optmhealthcare.com/#organization" },
     "paymentAccepted": ["Cash","Credit Card","Debit Card","UPI","Net Banking"],
     "currenciesAccepted": "INR",
@@ -129,7 +129,7 @@ const LOCATIONS = {
     ],
     "physician": [PHYSICIAN],
     "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Gariahat+Kolkata",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2000", "bestRating": "5", "worstRating": "1" },
+    
     "parentOrganization": { "@id": "https://optmhealthcare.com/#organization" },
     "paymentAccepted": ["Cash","Credit Card","Debit Card","UPI","Net Banking"],
     "currenciesAccepted": "INR",
@@ -172,7 +172,7 @@ const LOCATIONS = {
     ],
     "physician": [PHYSICIAN],
     "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Panchkula+Sector+11",
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2000", "bestRating": "5", "worstRating": "1" },
+    
     "parentOrganization": { "@id": "https://optmhealthcare.com/#organization" },
     "paymentAccepted": ["Cash","Credit Card","Debit Card","UPI","Net Banking"],
     "currenciesAccepted": "INR",

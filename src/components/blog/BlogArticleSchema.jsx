@@ -51,7 +51,6 @@ export default function BlogArticleSchema({
         "url": `${BASE_URL}/about-us`,
         "sameAs": [
           `${BASE_URL}/about-us`,
-          "https://scholar.google.com/citations?user=OPTM-Ganguly",
           "https://www.linkedin.com/in/dr-apurba-ganguly/"
         ],
       },
