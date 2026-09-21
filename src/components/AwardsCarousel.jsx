@@ -40,9 +40,9 @@ export default function AwardsCarousel() {
       {/* Desktop View - Static Aligned Grid */}
       <div className="hidden lg:block">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8 items-center">
+          <div className="flex items-stretch justify-between gap-4 lg:gap-6">
             {awards.map((award, index) => (
-              <div key={index} className="flex flex-col items-center text-center space-y-4 group">
+              <div key={index} className="flex-1 basis-0 min-w-0 flex flex-col items-center text-center space-y-4 group">
                 <img 
                   src={award.logo} 
                   alt={award.alt}
