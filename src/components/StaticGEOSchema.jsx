@@ -50,7 +50,8 @@ export default function StaticGEOSchema() {
           ],
           
 
-        // ── WEBSITE ───────────────────────────────────────────────────
+        },
+        
         {
           "@type": "WebSite",
           "@id": "https://optmhealthcare.com/#website",
