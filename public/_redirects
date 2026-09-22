@@ -98,7 +98,7 @@
 /varicose-vein-relief-mohali /varicose-vein-relief-panchkula 301!
 
 # Missing assets to real 404 (not SPA shell)
-/pdf/* /404.html 404!
+/pdf!
 
 # CRITICAL: replace SPA soft-404 catch-all (was /* /index.html 200)
-/* /404.html 404
+
