@@ -1,64 +1,15 @@
+# Keep static asset caching here; route redirects live in public/_redirects.
 [[headers]]
 for = "/*.jpeg"
 [headers.values]
 Cache-Control = "public, max-age=2592000"
+
 [[headers]]
 for = "/*.webp"
 [headers.values]
 Cache-Control = "public, max-age=2592000"
+
 [[headers]]
 for = "/*.avif"
 [headers.values]
 Cache-Control = "public, max-age=2592000"
-
-# Absolute destinations are intentional: avoid forwarding legacy queries.
-[[redirects]]
-from = "/blog-post"
-to = "https://optmhealthcare.com/blog/:slug"
-status = 301
-force = true
-query = {slug = ":slug"}
-[[redirects]]
-from = "/blog-post/"
-to = "https://optmhealthcare.com/blog/:slug"
-status = 301
-force = true
-query = {slug = ":slug"}
-[[redirects]]
-from = "/Blog-Post"
-to = "https://optmhealthcare.com/blog/:slug"
-status = 301
-force = true
-query = {slug = ":slug"}
-[[redirects]]
-from = "/Blog-Post/"
-to = "https://optmhealthcare.com/blog/:slug"
-status = 301
-force = true
-query = {slug = ":slug"}
-[[redirects]]
-from = "/ServiceDetail"
-to = "https://optmhealthcare.com/services"
-status = 301
-force = true
-[[redirects]]
-from = "/ServiceDetail/"
-to = "https://optmhealthcare.com/services"
-status = 301
-force = true
-[[redirects]]
-from = "/servicedetail"
-to = "https://optmhealthcare.com/services"
-status = 301
-force = true
-[[redirects]]
-from = "/servicedetail/"
-to = "https://optmhealthcare.com/services"
-status = 301
-force = true
-
-# Unknown routes must remain real 404s.
-[[redirects]]
-from = "/*"
-to = "/404.html"
-status = 404
