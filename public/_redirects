@@ -1,104 +1,12 @@
-# Legacy PascalCase / old routes (keep)
-/AboutUs /about-us 301!
-/OurProcess /our-process 301!
-/PatientStories /patient-stories 301!
-/Expertise /expertise 301!
-/Research /research 301!
-/Services /services 301!
-/ContactUs /contact-us 301!
-/contactus /contact-us 301!
-/KneeOsteoarthritis /knee-osteoarthritis 301!
-/DegenerativeDiscDisease /degenerative-disc-disease 301!
-/CervicalSpondylosis /cervical-spondylosis 301!
-/Sciatica /sciatica 301!
-/SpinePainTreatment /spine-pain-treatment 301!
-/FibrosisTherapy /fibrosis-therapy 301!
-/AIPoweredDiagnosis /ai-powered-diagnosis 301!
-/AdvancedPhytotherapy /advanced-phytotherapy 301!
-/BioMusculoIndex /bio-musculo-index 301!
-/Blog/* /blog/* 301!
-/Kolkata /kolkata 301!
-/Panchkula /panchkula 301!
-/Delhi /delhi 301!
-/LlmsTxt /llms.txt 301!
-/Homepage / 301!
-/HomePage / 301!
-/OurScience /our-process 301!
-/SuccessStories /patient-stories 301!
-/BioMuscleIndex /bio-musculo-index 301!
-/Home / 301!
-
-# Soft-404 gaps (GSC)
-/home / 301!
-/home/ / 301!
-/index.php / 301!
-/index.php/ / 301!
-/BlogPost /blog 301!
-/BlogPost/ /blog 301!
-# Query-aware /blog-post and ServiceDetail redirects live below.
-/google-business-setup / 301!
-/google-business-setup/ / 301!
-/kneeosteoarthritis /knee-osteoarthritis 301!
-/kneeosteoarthritis/ /knee-osteoarthritis 301!
-
-# Query-aware legacy redirects (must precede catch-all)
-
-
-
-
-# Explicit known GSC slug fallbacks
-
-
-
-
-# Strip legacy ServiceDetail query strings
-
-
-
-
-
-# Mohali to Panchkula / treatments (keep)
-/adhesive-capsulitis-treatment-mohali /frozen-shoulder-therapy-panchkula 301!
-/best-slipped-disc-treatment-mohali /best-slipped-disc-treatment-panchkula 301!
-/best-sports-injury-treatment-mohali /panchkula 301!
-/chronic-back-pain-treatment-mohali /chronic-back-pain-treatment-panchkula 301!
-/clinic-for-ankle-heel-spur-mohali /clinic-for-ankle-heel-spur-panchkula 301!
-/failed-back-surgery-syndrome-expert-mohali /chronic-back-pain-treatment-panchkula 301!
-/fibrosis-massage-mohali /fibrosis-massage-panchkula 301!
-/frozen-shoulder-therapy-mohali /frozen-shoulder-therapy-panchkula 301!
-/holistic-spinal-degeneration-care-mohali /degenerative-disc-disease 301!
-/joints-health-clinic-mohali /pain-management-panchkula 301!
-/knee-joint-degeneration-therapy-mohali /knee-joint-degeneration-therapy-panchkula 301!
-/migraine-specialist-mohali /migraine-specialist-panchkula 301!
-/mohali-osteoarthritis-clinic /knee-osteoarthritis 301!
-/natural-gout-treatment-mohali /panchkula 301!
-/neck-spondylosis-doctor-mohali /cervical-spondylosis 301!
-/pain-management-mohali /pain-management-panchkula 301!
-/pcos-natural-treatment-mohali /pcos-natural-treatment-panchkula 301!
-/pelvic-floor-clinic-mohali /panchkula 301!
-/psychosomatic-pain-therapist-mohali /panchkula 301!
-/rheumatoid-arthritis-relief-mohali /panchkula 301!
-/rheumatoid-arthritis-relief-panchkula /treatments 301!
-/rheumatoid-arthritis-relief-kolkata /treatments 301!
-/rheumatoid-arthritis-relief-delhi /treatments 301!
-
-# Missing city/treatment aliases
-/migraine-specialist-delhi /pain-management-delhi 301!
-/migraine-specialist-kolkata /pain-management-kolkata 301!
-/migraine-specialist-panchkula /pain-management-panchkula 301!
-/migraine-treatment-delhi /pain-management-delhi 301!
-/migraine-treatment-kolkata /pain-management-kolkata 301!
-/migraine-treatment-panchkula /pain-management-panchkula 301!
-/knee-pain-treatment-kolkata /knee-joint-degeneration-therapy-kolkata 301!
-/knee-pain-treatment-panchkula /knee-joint-degeneration-therapy-panchkula 301!
-/knee-joint-degeneration /knee-joint-degeneration-therapy-delhi 301!
-/dr-apurba-ganguly /about-us 301!
-/Dr-Apurba-Ganguly /about-us 301!
-/urinary-incontinence-clinic-mohali /urinary-incontinence-clinic-panchkula 301!
-/varicose-vein-relief-mohali /varicose-vein-relief-panchkula 301!
-
-# Missing assets to real 404 (not SPA shell)
-/pdf!
-
-# CRITICAL: replace SPA soft-404 catch-all (was /* /index.html 200)
-
+# Correct query captures: inline param=:value (Netlify _redirects syntax)
+/blog-post slug=:slug /blog/:slug 301!
+/blog-post/ slug=:slug /blog/:slug 301!
+/Blog-Post slug=:slug /blog/:slug 301!
+/Blog-Post/ slug=:slug /blog/:slug 301!
+# Strip legacy ServiceDetail query strings (destination ? removes query)
+/ServiceDetail /services? 301!
+/ServiceDetail/ /services? 301!
+/servicedetail /services? 301!
+/servicedetail/ /services? 301!
+# Soft-404 catch-all must remain last
+/* /404.html 404
