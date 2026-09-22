@@ -1,12 +1,12 @@
-# Correct query captures: inline param=:value (Netlify _redirects syntax)
-/blog-post slug=:slug /blog/:slug 301!
-/blog-post/ slug=:slug /blog/:slug 301!
-/Blog-Post slug=:slug /blog/:slug 301!
-/Blog-Post/ slug=:slug /blog/:slug 301!
-# Strip legacy ServiceDetail query strings (destination ? removes query)
-/ServiceDetail /services? 301!
-/ServiceDetail/ /services? 301!
-/servicedetail /services? 301!
-/servicedetail/ /services? 301!
+# Correct query captures and strip incoming query strings
+/blog-post slug=:slug /blog/:slug? 301!
+/blog-post/ slug=:slug /blog/:slug? 301!
+/Blog-Post slug=:slug /blog/:slug? 301!
+/Blog-Post/ slug=:slug /blog/:slug? 301!
+# Capture legacy service id so trailing ? discards it
+/ServiceDetail id=:id /services? 301!
+/ServiceDetail/ id=:id /services? 301!
+/servicedetail id=:id /services? 301!
+/servicedetail/ id=:id /services? 301!
 # Soft-404 catch-all must remain last
 /* /404.html 404
