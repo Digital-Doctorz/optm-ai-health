@@ -42,20 +42,20 @@
 /kneeosteoarthritis/ /knee-osteoarthritis 301!
 
 # Query-aware legacy redirects (must precede catch-all)
-/blog-post /blog/:slug 301! Query=slug
-/blog-post/ /blog/:slug 301! Query=slug
-/Blog-Post /blog/:slug 301! Query=slug
-/Blog-Post/ /blog/:slug 301! Query=slug
+/blog-post /blog/:slug 301! slug=:slug
+/blog-post/ /blog/:slug 301! slug=:slug
+/Blog-Post /blog/:slug 301! slug=:slug
+/Blog-Post/ /blog/:slug 301! slug=:slug
 # Explicit known GSC slug fallbacks
 /blog-post?slug=kolkata-humidity-arthritis-monsoon-pain-relief /blog/kolkata-humidity-arthritis-monsoon-pain-relief 301!
 /blog-post/?slug=kolkata-humidity-arthritis-monsoon-pain-relief /blog/kolkata-humidity-arthritis-monsoon-pain-relief 301!
 /Blog-Post?slug=kolkata-humidity-arthritis-monsoon-pain-relief /blog/kolkata-humidity-arthritis-monsoon-pain-relief 301!
 /Blog-Post/?slug=kolkata-humidity-arthritis-monsoon-pain-relief /blog/kolkata-humidity-arthritis-monsoon-pain-relief 301!
 # Strip legacy ServiceDetail query strings
-/ServiceDetail /services? 301!
-/ServiceDetail/ /services? 301!
-/servicedetail /services? 301!
-/servicedetail/ /services? 301!
+/ServiceDetail id=:id /services? 301!
+/ServiceDetail/ id=:id /services? 301!
+/ServiceDetail id=:id /services? 301!
+/ServiceDetail/ id=:id /services? 301!
 
 # Mohali to Panchkula / treatments (keep)
 /adhesive-capsulitis-treatment-mohali /frozen-shoulder-therapy-panchkula 301!
