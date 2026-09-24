@@ -4,7 +4,7 @@ import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
 import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle } from 'lucide-react';
 
-export default function ClinicForAnkleHeelSpurPanchkula() {
+export default function ClinicForAnkleHeelSpurDelhi() {
   const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
@@ -28,21 +28,21 @@ export default function ClinicForAnkleHeelSpurPanchkula() {
   ];
 
   const optmApproach = [
-    "How the foot actually loads — not only an X-ray of the spur",
-    "Anti-inflammatory work so the fascia stops laying down more calcium",
-    "Manual therapy for a stiff ankle and a locked plantar fascia",
-    "Movement RX to correct the gait that started this",
-    "Phytotherapy for the inflamed attachment",
-    "Nutrition that does not feed more calcium dumping"
+    "Imaging and a walk/gait look — why that heel is overloaded",
+    "Anti-inflammatory care so the fascia stops laying down more calcium",
+    "Hands-on work for foot and ankle motion",
+    "Movement RX to correct how you walk, not another gel pad as the whole plan",
+    "Phytotherapy for bone and the soft tissue around the spur",
+    "Food guidance around calcium handling — not a random supplement stack"
   ];
 
   const whyChooseUs = [
-    "92% success at relieving heel-spur pain",
-    "No surgery, no steroid into the fascia",
-    "We look at how you walk, not only the bone hook",
-    "The plan follows the fascia and the gait, not a template",
-    "Over 1,200 patients walking without that first-step stab",
-    "A follow-up plan so the heel does not flare the next season"
+    "92% success rate in heel spur pain relief",
+    "No spur-removal surgery as the first answer",
+    "A proper look at how the foot loads, not only the X-ray hook",
+    "Treat why the fascia is strained, not only the morning stab",
+    "Over 1,200 patients walking without that first-step pain",
+    "A plan so the heel does not flare every time you stand in a queue"
   ];
 
   const preventionTips = [
@@ -62,14 +62,14 @@ export default function ClinicForAnkleHeelSpurPanchkula() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.6 }}>
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-                Ankle Heel Spur Clinic Panchkula
+                Ankle & Heel Spur Clinic
               </h1>
               <p className="text-xl text-green-200 mb-6">
-                First-step pain in the heel — treated in Sector 11 without surgery
+                That first-step morning stab — treated without rushing to a needle or an operation
               </p>
-              <button onClick={() => window.location.href = 'tel:+919988623407'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg flex items-center">
+              <button onClick={() => window.location.href = 'tel:+911140595555'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg flex items-center">
                 <Calendar className="w-5 h-5 mr-2" />
-                Book Consultation
+                Book Your Consultation Today
               </button>
             </motion.div>
             <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.6, delay: 0.2 }} className="text-center">
@@ -88,9 +88,9 @@ export default function ClinicForAnkleHeelSpurPanchkula() {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           <div className="lg:col-span-2 space-y-12">
             <motion.section initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="bg-white rounded-xl p-8 shadow-lg">
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Heel Spurs</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">That stab when your foot hits the floor</h2>
               <p className="text-gray-700 leading-relaxed">
-                A heel spur is a calcium hook on the heel bone. The bone is not always the thing that hurts. The fascia and the inflamed tissue around it are. That is why people can have a spur on X-ray and still walk, or have a small spur and dread the first step out of bed. In Sector 11 we treat the inflammation and the way the foot loads — not an operation to shave bone that was never the whole story.
+                A heel spur is extra bone on the calcaneus, or around the ankle. The hook on the X-ray is not always what hurts. The plantar fascia and the inflamed tissue around it usually are. First steps in the morning, standing in a South Delhi kitchen, a day of walking the market — that is when it bites. Painkillers and a cortisone shot quiet it. They do not change how the foot loads. At OPTM, F-38, Block-F, South Extension-1, we treat the fascia strain and the walk pattern, so you are not booking the next injection. Call +91-11-4059-5555.
               </p>
             </motion.section>
 
@@ -98,10 +98,10 @@ export default function ClinicForAnkleHeelSpurPanchkula() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">What are Heel Spurs?</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  The plantar fascia is the tight band from heel to toes. When it is pulled, day after day, the body dumps calcium at the attachment as if that will help. It does not. You get a hook of bone and a fascia that is still angry. Morning pain is the classic sign: the fascia has shortened overnight, then you stand on it.
+                  Calcium lays down a hook on the heel when the plantar fascia — the band from heel to toes — is strained again and again. The body is trying to brace a tissue that will not rest. That is why a spur and plantar fasciitis so often travel together.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  It builds over months. Plantar fasciitis usually sits next to it. We see it in people over 40, in runners, and in anyone who stands on hard floors all day — teachers, shop staff, factory shifts. The spur irritates the soft tissue when you load the foot. That is the pain, not the calcium itself.
+                  It builds over months. More common after 40, in people who run, and in anyone who stands all day — shop floors, kitchens, hospital shifts. Pain hits when the irritated tissue takes weight, not because the bone hook "pokes" with every step.
                 </p>
                 <div className="bg-green-50 border-l-4 border-green-500 p-4 rounded-r-lg">
                   <h3 className="font-semibold text-green-800 mb-2">Common Contributing Factors:</h3>
@@ -132,7 +132,7 @@ export default function ClinicForAnkleHeelSpurPanchkula() {
               </div>
               <div className="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
                 <p className="text-red-800 font-semibold">
-                  Treat the heel before you start limping. A limp loads the other knee and hip. We reduce the inflammation and fix how the foot hits the ground so you are not buying a second joint problem. Call +91-99886-23407.
+                  Treat the heel before you start limping onto the other leg. That limp loads the ankle, knee, and hip. Early care is cheaper than a chain of joint problems.
                 </p>
               </div>
             </motion.section>
@@ -140,11 +140,11 @@ export default function ClinicForAnkleHeelSpurPanchkula() {
             <motion.section initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.6 }} className="bg-white rounded-xl p-8 shadow-lg">
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">How We Treat Heel Pain Here</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How we treat heel spurs in Delhi</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  We treat the pain and the reason the fascia keeps tearing. Inflammation down, foot mechanics corrected, no surgery and no steroid that thins the fascia further. Most people notice the morning stab ease in two to four weeks.
+                  Calm the fascia, fix how the foot loads, skip the steroid that can thin tissue. Surgery to shave a spur is a last resort here, not a starting point.
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {optmApproach.map((approach, index) => (
@@ -184,7 +184,7 @@ export default function ClinicForAnkleHeelSpurPanchkula() {
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                Keep the fascia supported. Shoes with a real sole, calf stretches, less standing on marble in dress shoes. Recurrence is usually the same load coming back after the pain has gone.
+                Support the arch, do not stand still on hard floors for hours, stretch the calf. Recurrence is usually the same overload coming back.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (
@@ -201,18 +201,18 @@ export default function ClinicForAnkleHeelSpurPanchkula() {
           <div className="lg:col-span-1">
             <div className="sticky top-8 space-y-6">
               <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.6, delay: 1 }} className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-green-600">
-                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Walk Without That First-Step Pain</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Get the heel assessed</h3>
                 <div className="text-center mb-6">
-                  <div className="text-gray-600">Foot assessment in Sector 11</div>
+                  <div className="text-gray-600">Foot assessment at F-38, South Extension-1</div>
                 </div>
-                <button onClick={() => window.location.href = 'tel:+919988623407'} className="w-full bg-gradient-to-r from-green-600 to-teal-600 text-white font-bold py-4 px-6 rounded-full hover:from-green-700 hover:to-teal-700 transition-all shadow-lg text-lg mb-4">
+                <button onClick={() => window.location.href = 'tel:+911140595555'} className="w-full bg-gradient-to-r from-green-600 to-teal-600 text-white font-bold py-4 px-6 rounded-full hover:from-green-700 hover:to-teal-700 transition-all shadow-lg text-lg mb-4">
                   <Calendar className="w-5 h-5 mr-2 inline" />
-                  Book Consultation
+                  Book Your Consultation
                 </button>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-green-500" />
-                    <span className="font-semibold">+91-99886-23407</span>
+                    <span className="font-semibold">+91-11-4059-5555</span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Star className="w-4 h-4 mr-2 text-yellow-400" />
@@ -240,7 +240,7 @@ export default function ClinicForAnkleHeelSpurPanchkula() {
         </div>
       </div>
 
-      <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} defaultLocation="Panchkula" />
+      <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} defaultLocation="Delhi" />
     </div>
   );
 }

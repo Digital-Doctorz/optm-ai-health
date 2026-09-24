@@ -7,6 +7,8 @@
  * so the prerendered HTML contains FAQPage schema that crawlers can see.
  */
 
+import { getCitySuffixAliases } from './constants.js';
+
 /** @type {Record<string, {question: string, answer: string}[]>} */
 export const FAQ_BY_PATH = {
   '/': [
@@ -485,8 +487,16 @@ export const FAQ_BY_PATH = {
       answer: 'Most patients feel significant improvement within 2–3 weeks. Objective cartilage regeneration measurable on MRI occurs over 12–16 weeks.',
     },
     {
+      question: 'How can I repair knee cartilage without surgery?',
+      answer: 'The most clinically proven non-surgical approach uses pharmaceutical-grade plant compounds (AKBA boswellic acids, curcumin-phospholipid complexes) combined with biomarker-guided metabolic correction and muscle rehabilitation. OPTM Healthcare uses this protocol at clinics in Delhi, Kolkata, and Panchkula.',
+    },
+    {
       question: 'What does the reversal protocol involve?',
       answer: 'The protocol combines AI biomarker diagnostics, pharmaceutical-grade phyto-molecular compounds, metabolic correction, and targeted muscle rehabilitation.',
+    },
+    {
+      question: 'Where can I get knee cartilage treatment near me?',
+      answer: 'OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book an assessment for full biomarker testing.',
     },
   ],
   '/best-slipped-disc-treatment-delhi': [
@@ -788,7 +798,7 @@ export const FAQ_BY_PATH = {
       answer: 'Anti-inflammatory foods like turmeric, omega-3 rich fish, leafy greens, berries, and nuts support joint health. OPTM\'s biomarker testing identifies which dietary changes will most benefit your specific inflammatory profile.',
     },
   ],
-  '/knee-pain-treatment-delhi': [
+  '/knee-pain-treatment': [
     {
       question: 'Where is the best knee pain clinic in Delhi?',
       answer: 'OPTM Healthcare at South Extension Part 1, New Delhi 110049 is Delhi\'s leading non-surgical knee clinic with 3,500+ patients treated.',
@@ -1094,5 +1104,11 @@ export const FAQ_BY_PATH = {
  */
 export function getFaqsForPath(path) {
   const normalized = path.toLowerCase().replace(/\/$/, '') || '/';
-  return FAQ_BY_PATH[normalized] || [];
+  const direct = FAQ_BY_PATH[normalized];
+  if (direct && direct.length) return direct;
+  // Base routes inherited FAQs from retired -delhi/-kolkata/-panchkula keys
+  for (const alias of getCitySuffixAliases(normalized)) {
+    if (FAQ_BY_PATH[alias]?.length) return FAQ_BY_PATH[alias];
+  }
+  return [];
 }

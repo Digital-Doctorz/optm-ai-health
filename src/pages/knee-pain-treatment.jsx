@@ -61,7 +61,7 @@ export default function KneePainTreatmentDelhi() {
       <BreadcrumbSchema breadcrumbs={[
         { name: "Knee Pain", url: "/knee-pain" },
         { name: "Non-Surgical Guide", url: "/non-surgical-knee-guide" },
-        { name: "Knee Pain Treatment Delhi", url: "/knee-pain-treatment-delhi" }
+        { name: "Knee Pain Treatment Delhi", url: "/knee-pain-treatment" }
       ]} />
 
       {/* Hero */}
@@ -72,7 +72,7 @@ export default function KneePainTreatmentDelhi() {
               <MapPin className="w-4 h-4" /> South Extension, New Delhi
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
-              Knee Pain Treatment in South Extension, Delhi{' '}<br />
+              Knee Pain Treatment{' '}<br />
               <span className="text-green-200">Without Surgery</span>
             </h1>
             <p className="text-xl text-green-100 max-w-3xl mx-auto mb-8">

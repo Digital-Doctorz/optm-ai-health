@@ -74,43 +74,43 @@ const LayoutContent = ({ children, currentPageName }) => {
   // Get active route dynamically to match active location context
   const getActiveRoute = useMemo(() => (basePath) => {
     if (activeCity === "kolkata") {
-      if (basePath === "slipped-disc") return "/best-slipped-disc-treatment-kolkata";
-      if (basePath === "back-pain") return "/chronic-back-pain-treatment-kolkata";
-      if (basePath === "osteoarthritis") return "/kolkata-osteoarthritis-clinic";
-      if (basePath === "knee-joint") return "/knee-joint-degeneration-therapy-kolkata";
-      if (basePath === "frozen-shoulder") return "/frozen-shoulder-therapy-kolkata";
-      if (basePath === "fibrosis") return "/fibrosis-massage-kolkata";
-      if (basePath === "pcos") return "/pcos-natural-treatment-kolkata";
-      if (basePath === "incontinence") return "/urinary-incontinence-clinic-kolkata";
-      if (basePath === "varicose") return "/varicose-vein-relief-kolkata";
-      if (basePath === "ankle-heel-spur") return "/clinic-for-ankle-heel-spur-kolkata";
-      if (basePath === "sciatica") return "/sciatica-treatment-kolkata";
+      if (basePath === "slipped-disc") return "/best-slipped-disc-treatment";
+      if (basePath === "back-pain") return "/chronic-back-pain-treatment";
+      if (basePath === "osteoarthritis") return "/osteoarthritis-clinic";
+      if (basePath === "knee-joint") return "/knee-joint-degeneration-therapy";
+      if (basePath === "frozen-shoulder") return "/frozen-shoulder-therapy";
+      if (basePath === "fibrosis") return "/fibrosis-massage";
+      if (basePath === "pcos") return "/pcos-natural-treatment";
+      if (basePath === "incontinence") return "/urinary-incontinence-clinic";
+      if (basePath === "varicose") return "/varicose-vein-relief";
+      if (basePath === "ankle-heel-spur") return "/clinic-for-ankle-heel-spur";
+      if (basePath === "sciatica") return "/sciatica-treatment";
     } else if (activeCity === "panchkula") {
-      if (basePath === "slipped-disc") return "/best-slipped-disc-treatment-panchkula";
-      if (basePath === "back-pain") return "/chronic-back-pain-treatment-panchkula";
-      if (basePath === "osteoarthritis") return "/knee-joint-degeneration-therapy-panchkula";
-      if (basePath === "knee-joint") return "/knee-joint-degeneration-therapy-panchkula";
-      if (basePath === "frozen-shoulder") return "/frozen-shoulder-therapy-panchkula";
-      if (basePath === "sciatica") return "/sciatica-treatment-panchkula";
-      if (basePath === "ankle-heel-spur") return "/clinic-for-ankle-heel-spur-panchkula";
-      if (basePath === "fibrosis") return "/fibrosis-massage-panchkula";
-      if (basePath === "pcos") return "/pcos-natural-treatment-panchkula";
-      if (basePath === "incontinence") return "/urinary-incontinence-clinic-panchkula";
-      if (basePath === "varicose") return "/varicose-vein-relief-panchkula";
+      if (basePath === "slipped-disc") return "/best-slipped-disc-treatment";
+      if (basePath === "back-pain") return "/chronic-back-pain-treatment";
+      if (basePath === "osteoarthritis") return "/osteoarthritis-clinic";
+      if (basePath === "knee-joint") return "/knee-joint-degeneration-therapy";
+      if (basePath === "frozen-shoulder") return "/frozen-shoulder-therapy";
+      if (basePath === "sciatica") return "/sciatica-treatment";
+      if (basePath === "ankle-heel-spur") return "/clinic-for-ankle-heel-spur";
+      if (basePath === "fibrosis") return "/fibrosis-massage";
+      if (basePath === "pcos") return "/pcos-natural-treatment";
+      if (basePath === "incontinence") return "/urinary-incontinence-clinic";
+      if (basePath === "varicose") return "/varicose-vein-relief";
     }
     
     // Default to Delhi
-    if (basePath === "slipped-disc") return "/best-slipped-disc-treatment-delhi";
-    if (basePath === "back-pain") return "/chronic-back-pain-treatment-delhi";
-    if (basePath === "osteoarthritis") return "/delhi-osteoarthritis-clinic";
-    if (basePath === "knee-joint") return "/knee-joint-degeneration-therapy-delhi";
-    if (basePath === "frozen-shoulder") return "/frozen-shoulder-therapy-delhi";
-    if (basePath === "fibrosis") return "/fibrosis-massage-delhi";
-    if (basePath === "ankle-heel-spur") return "/clinic-for-ankle-heel-spur-delhi";
-    if (basePath === "pcos") return "/pcos-natural-treatment-delhi";
-    if (basePath === "incontinence") return "/urinary-incontinence-clinic-delhi";
-    if (basePath === "varicose") return "/varicose-vein-relief-delhi";
-    if (basePath === "sciatica") return "/sciatica";
+    if (basePath === "slipped-disc") return "/best-slipped-disc-treatment";
+    if (basePath === "back-pain") return "/chronic-back-pain-treatment";
+    if (basePath === "osteoarthritis") return "/osteoarthritis-clinic";
+    if (basePath === "knee-joint") return "/knee-joint-degeneration-therapy";
+    if (basePath === "frozen-shoulder") return "/frozen-shoulder-therapy";
+    if (basePath === "fibrosis") return "/fibrosis-massage";
+    if (basePath === "ankle-heel-spur") return "/clinic-for-ankle-heel-spur";
+    if (basePath === "pcos") return "/pcos-natural-treatment";
+    if (basePath === "incontinence") return "/urinary-incontinence-clinic";
+    if (basePath === "varicose") return "/varicose-vein-relief";
+    if (basePath === "sciatica") return "/sciatica-treatment";
     
     return "/";
   }, [activeCity]);
@@ -173,7 +173,7 @@ const LayoutContent = ({ children, currentPageName }) => {
         { name: t('footer.oaNaturalTreatment'), href: "/knee-oa-natural-treatment" },
         { name: t('footer.cartilageRegeneration'), href: "/cartilage-regeneration-knee" },
         { name: t('footer.avoidKneeReplacement'), href: "/avoid-knee-replacement" },
-        { name: "Knee Pain Delhi Clinic", href: "/knee-pain-treatment-delhi" },
+        { name: "Knee Pain Delhi Clinic", href: "/knee-pain-treatment" },
         { name: "Phytotherapy for Knee", href: "/phytotherapy-knee-pain" },
         { name: "Knee Bursitis", href: "/knee-bursitis" },
         { name: "Knee Tendonitis", href: "/knee-tendonitis" },
@@ -639,7 +639,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <li><Link to="/knee-oa-natural-treatment" className="hover:text-white transition-colors block">{t('footer.oaNaturalTreatment')}</Link></li>
                   <li><Link to="/cartilage-regeneration-knee" className="hover:text-white transition-colors block">{t('footer.cartilageRegeneration')}</Link></li>
                   <li><Link to="/avoid-knee-replacement" className="hover:text-white transition-colors block">{t('footer.avoidKneeReplacement')}</Link></li>
-                  <li><Link to="/knee-pain-treatment-delhi" className="hover:text-white transition-colors block">Knee Pain Delhi Clinic</Link></li>
+                  <li><Link to="/knee-pain-treatment" className="hover:text-white transition-colors block">Knee Pain Delhi Clinic</Link></li>
                   <li><Link to="/phytotherapy-knee-pain" className="hover:text-white transition-colors block">Phytotherapy for Knee</Link></li>
                   <li><Link to="/knee-bursitis" className="hover:text-white transition-colors block">Knee Bursitis</Link></li>
                   <li><Link to="/knee-tendonitis" className="hover:text-white transition-colors block">Knee Tendonitis</Link></li>

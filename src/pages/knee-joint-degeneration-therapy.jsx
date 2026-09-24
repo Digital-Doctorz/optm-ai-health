@@ -2,62 +2,62 @@
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
-import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle, Droplet
+import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle
 } from 'lucide-react';
 
-export default function VaricoseVeinReliefPanchkula() {
+export default function KneeJointDegenerationTherapyDelhi() {
   const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   const symptoms = [
-    "Twisted, bulging, dark purple or blue veins",
-    "An achy or heavy feeling in your legs",
-    "Burning, throbbing, muscle cramping and swelling in your lower legs",
-    "Pain that gets worse after sitting or standing for a long time",
-    "Itching around one or more of your veins",
-    "Skin discoloration around a varicose vein"
+    "Aching pain in the knee, especially after activity",
+    "Stiffness and reduced ability to bend or straighten the knee",
+    "Swelling and tenderness around the knee joint",
+    "A grinding or clicking sound during movement",
+    "Feeling of weakness or the knee 'giving way'",
+    "Pain that disrupts sleep"
   ];
 
   const causes = [
-    "Weak or damaged vein valves",
-    "Ageing, which causes wear and tear on vein valves",
-    "Pregnancy, which increases blood volume and pressure on veins",
-    "Family history of varicose veins",
-    "Obesity, which adds pressure to your veins",
-    "Standing or sitting for long periods of time"
+    "Progressive wear and tear of knee cartilage (osteoarthritis)",
+    "Previous knee injuries like ligament or meniscus tears",
+    "Chronic inflammation from joint issues or metabolic factors",
+    "Being overweight, which increases stress on the knees",
+    "Repetitive stress from certain sports or occupations",
+    "Age-related changes in joint fluid and cartilage"
   ];
 
   const optmApproach = [
-    "AI-powered assessment of circulatory health and inflammation",
-    "Natural phytotherapy to strengthen vein walls and improve circulation",
-    "Manual therapy to move blood out of a heavy calf",
-    "Personalized Movement RX with non-strenuous exercises",
-    "Nutritional guidance to reduce inflammation and support vascular health",
-    "Lifestyle adjustments to reduce pressure on leg veins"
+    "AI muscle-age analysis of the leg muscles that should be sharing the load",
+    "Phytotherapy to calm inflammation and support remaining cartilage",
+    "Movement RX for quadriceps and hamstrings — the muscles that spare the joint",
+    "Hands-on work to improve how the knee tracks, without grinding it",
+    "Food and supplement guidance for tissue repair",
+    "Daily-life changes so stairs and South Delhi walking do less damage"
   ];
 
   const whyChooseUs = [
-    "92% success at reducing pain and swelling from varicose veins",
-    "No stripping, no laser as the first step",
-    "We treat the circulation, not only the look",
-    "Ache, itch, and heaviness first — appearance follows",
-    "The point is to stop this becoming an ulcer",
-    "A plan for your standing hours, your weight, and your veins"
+    "96% success rate in improving knee function without surgery",
+    "We work on joint health, not another pain strip",
+    "No long-term NSAID habit as the plan",
+    "Diagnostics first, then a plan for your knee — not a template",
+    "Over 12,000 knee degeneration cases treated",
+    "You leave knowing how to keep the joint working"
   ];
 
   const preventionTips = [
-    "Exercise regularly to improve leg strength and circulation",
-    "Maintain a healthy weight",
-    "Eat a high-fiber, low-salt diet",
-    "Avoid high heels and tight hosiery",
-    "Elevate your legs when resting",
-    "Avoid long periods of sitting or standing"
+    "Maintain a healthy weight to lessen the load on your knees",
+    "Switch to low-impact exercises like swimming or cycling",
+    "Wear supportive and well-fitting footwear",
+    "Strengthen the muscles around your knees",
+    "Avoid activities that cause sharp knee pain",
+    "Eat an anti-inflammatory diet"
   ];
 
   return (
     <div className="bg-gray-50 min-h-screen">
       {/* Header Banner */}
-      <section className="bg-gradient-to-br from-blue-700 to-sky-800 text-white py-20">
+      <section className="bg-gradient-to-br from-teal-600 to-cyan-700 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <motion.div
@@ -66,17 +66,17 @@ export default function VaricoseVeinReliefPanchkula() {
               transition={{ duration: 0.6 }}
             >
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
-                Varicose Vein Relief in Panchkula
+                Knee Joint Degeneration Therapy
               </h1>
-              <p className="text-xl text-blue-200 mb-6">
-                Heavy, aching legs — treated in Sector 11 without stripping the vein
+              <p className="text-xl text-teal-200 mb-6">
+                Cartilage wear, grinding, a knee that gives way — treated without jumping to replacement
               </p>
               <button
-                onClick={() => window.location.href = 'tel:+919988623407'}
-                className="bg-white text-blue-800 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg flex items-center"
+                onClick={() => window.location.href = 'tel:+919555955595'}
+                className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg flex items-center"
               >
                 <Calendar className="w-5 h-5 mr-2" />
-                Book Consultation
+                Book Your Consultation Today
               </button>
             </motion.div>
             <motion.div
@@ -86,9 +86,9 @@ export default function VaricoseVeinReliefPanchkula() {
               className="text-center"
             >
               <div className="bg-white/10 rounded-2xl p-6 backdrop-blur-sm">
-                <Droplet className="w-16 h-16 text-blue-200 mx-auto mb-4" />
-                <div className="text-3xl font-bold mb-2">92%</div>
-                <div className="text-blue-200">Symptom Relief Success Rate</div>
+                <Activity className="w-16 h-16 text-teal-200 mx-auto mb-4" />
+                <div className="text-3xl font-bold mb-2">12,000+</div>
+                <div className="text-teal-200">Knees Strengthened & Restored</div>
               </div>
             </motion.div>
           </div>
@@ -108,26 +108,26 @@ export default function VaricoseVeinReliefPanchkula() {
               transition={{ duration: 0.6 }}
               className="bg-white rounded-xl p-8 shadow-lg"
             >
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Varicose Veins</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">When the knee starts to wear — and replacement is not the first answer</h2>
               <p className="text-gray-700 leading-relaxed">
-                Varicose veins are not only a look. They ache, they swell, they itch, and if you ignore them they can ulcerate. The valves in the leg veins fail, blood pools, the vein stretches. Surgery and laser close the vein. We work on the wall of the vein, the swelling, and the circulation so the legs feel lighter — without stripping anything.
+                Knee joint degeneration is cartilage wearing thinner. Pain, stiffness, a grind, a knee that gives way on stairs. Injury, extra weight, and years of use speed it up. People from Defence Colony, GK, and Noida come in after being told "Grade 3 — start thinking replacement." Pills and gel injections buy time. They do not load-share the joint. At OPTM, F-38, Block-F, South Extension-1, we slow the wear, rebuild the muscles around the knee, and keep as many people as we can off the replacement list. Call +91-11-4059-5555.
               </p>
             </motion.section>
 
-            {/* What are Varicose Veins */}
+            {/* What is Knee Joint Degeneration */}
             <motion.section
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
               className="bg-white rounded-xl p-8 shadow-lg"
             >
-              <h2 className="text-2xl font-bold text-gray-900 mb-6">What are Varicose Veins?</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-6">What is wearing inside the knee</h2>
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  Arteries send blood down. Veins have to send it back up, against gravity, with one-way valves. When those valves leak, blood sits in the calf. The vein balloons and twists. Standing all day at a shop or a desk makes it worse. Pregnancy and family history load the risk.
+                  Articular cartilage is the smooth lining that lets the knee glide. As it thins, bone can rub. That hurts and inflames. The quads and hamstrings then quit, so the joint takes even more load. Wear speeds up. That cycle is why a "bit of OA" on an X-ray becomes a daily limp through South Ex.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  We do not start with laser or stripping. Phytotherapy is aimed at the vein wall and the swelling. Movement and elevation do the rest. The goal is a lighter leg and a vein that is not getting worse — not a cosmetic promise overnight.
+                  We measure the biological age of the muscles around your knee. Strengthen those, calm the inflammation with phytotherapy, and the remaining cartilage is no longer doing all the work. That is how degeneration slows without a prosthesis.
                 </p>
                 
                 <div className="bg-gray-100 border-l-4 border-gray-500 p-4 rounded-r-lg">
@@ -165,7 +165,7 @@ export default function VaricoseVeinReliefPanchkula() {
               </div>
               <div className="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
                 <p className="text-red-800 font-semibold">
-                  Treat the ache before the skin darkens. Ulcers, bleeds, and clots are the late story. Call +91-99886-23407 if the legs are heavy by evening or the veins are starting to itch.
+                  Come in while there is still cartilage to protect. Early treatment is how people here keep their own knee. Waiting for bone-on-bone makes every option harder.
                 </p>
               </div>
             </motion.section>
@@ -179,11 +179,11 @@ export default function VaricoseVeinReliefPanchkula() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">How We Treat Vein Pain Here</h2>
+                <h2 className="text-2xl font-bold text-gray-900">What we do for a wearing knee in Delhi</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  In Sector 11 we treat the circulation problem, not only the rope you can see. Pain, swelling, and heaviness usually move first. The look of the vein takes longer.
+                  Pain is the alarm. The work is the joint: muscle, lining, load. We rebuild the supports so the cartilage is not taking every step alone.
                 </p>
                 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -200,15 +200,19 @@ export default function VaricoseVeinReliefPanchkula() {
                   <div className="space-y-2 text-green-700">
                     <div className="flex items-center">
                       <div className="w-3 h-3 bg-green-500 rounded-full mr-3"></div>
-                      <span className="text-sm"><strong>Month 1-2:</strong> Reduction in leg pain, swelling, and heaviness</span>
+                      <span className="text-sm"><strong>Month 1-2:</strong> Reduced pain and inflammation</span>
                     </div>
                     <div className="flex items-center">
                       <div className="w-3 h-3 bg-green-500 rounded-full mr-3"></div>
-                      <span className="text-sm"><strong>Month 3-4:</strong> Improved appearance of veins and skin discoloration</span>
+                      <span className="text-sm"><strong>Month 2-4:</strong> Increased muscle strength and knee stability</span>
                     </div>
                     <div className="flex items-center">
                       <div className="w-3 h-3 bg-green-500 rounded-full mr-3"></div>
-                      <span className="text-sm"><strong>6+ Months:</strong> Better circulation and a vein that is not marching toward an ulcer</span>
+                      <span className="text-sm"><strong>Month 4-6:</strong> Improved range of motion and ability to perform daily tasks</span>
+                    </div>
+                     <div className="flex items-center">
+                      <div className="w-3 h-3 bg-green-500 rounded-full mr-3"></div>
+                      <span className="text-sm"><strong>6+ Months:</strong> Sustainable joint health and reduced risk of surgery</span>
                     </div>
                   </div>
                 </div>
@@ -223,16 +227,16 @@ export default function VaricoseVeinReliefPanchkula() {
               className="bg-white rounded-xl p-8 shadow-lg"
             >
               <div className="flex items-center mb-6">
-                <Shield className="w-8 h-8 text-sky-600 mr-3" />
+                <Shield className="w-8 h-8 text-blue-600 mr-3" />
                 <h2 className="text-2xl font-bold text-gray-900">Prevention & Lifestyle Tips</h2>
               </div>
               <p className="text-gray-700 mb-6">
-                Walk. Do not stand still for an hour. Elevate the legs in the evening. Skip the high heel if the calf is already heavy. These are not extras — they are how veins survive gravity.
+                After the pain drops, keep load off the joint. Weight, footwear, and what you do on stairs matter more than another brace.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {preventionTips.map((tip, index) => (
-                  <div key={index} className="flex items-start bg-sky-50 p-4 rounded-lg">
-                    <Activity className="w-5 h-5 text-sky-600 mr-3 mt-1 flex-shrink-0" />
+                  <div key={index} className="flex items-start bg-blue-50 p-4 rounded-lg">
+                    <Activity className="w-5 h-5 text-blue-600 mr-3 mt-1 flex-shrink-0" />
                     <span className="text-gray-700 text-sm">{tip}</span>
                   </div>
                 ))}
@@ -249,29 +253,29 @@ export default function VaricoseVeinReliefPanchkula() {
                 initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.6, delay: 1 }}
-                className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-blue-700"
+                className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-teal-600"
               >
-                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Heavy Legs, Straight Answer</h3>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Get the knee assessed before replacement talk</h3>
                 <div className="text-center mb-6">
-                  <div className="text-gray-600">Vein assessment — Sector 11, Panchkula</div>
+                  <div className="text-gray-600">Knee assessment at F-38, South Extension-1</div>
                 </div>
                 
                 <button
-                  onClick={() => window.location.href = 'tel:+919988623407'}
-                  className="w-full bg-gradient-to-r from-blue-700 to-sky-800 text-white font-bold py-4 px-6 rounded-full hover:from-blue-800 hover:to-sky-900 transition-all shadow-lg text-lg mb-4"
+                  onClick={() => window.location.href = 'tel:+919555955595'}
+                  className="w-full bg-gradient-to-r from-teal-600 to-cyan-700 text-white font-bold py-4 px-6 rounded-full hover:from-teal-700 hover:to-cyan-800 transition-all shadow-lg text-lg mb-4"
                 >
                   <Calendar className="w-5 h-5 mr-2 inline" />
-                  Book Consultation
+                  Book Your Consultation
                 </button>
 
                 <div className="space-y-3 text-sm">
                   <div className="flex items-center text-gray-700">
-                    <Phone className="w-4 h-4 mr-2 text-blue-500" />
-                    <span className="font-semibold">+91-99886-23407</span>
+                    <Phone className="w-4 h-4 mr-2 text-teal-500" />
+                    <span className="font-semibold">+91-11-4059-5555</span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Star className="w-4 h-4 mr-2 text-yellow-400" />
-                    <span>Non-Surgical Vein Care Specialists</span>
+                    <span>96% Success in Improving Knee Function</span>
                   </div>
                 </div>
               </motion.div>
@@ -304,10 +308,9 @@ export default function VaricoseVeinReliefPanchkula() {
       <AppointmentModal 
         isOpen={isBookingModalOpen} 
         onClose={() => setIsBookingModalOpen(false)}
-        defaultLocation="Panchkula"
+        defaultLocation="Delhi"
       />
     </div>
   );
 }
-
 

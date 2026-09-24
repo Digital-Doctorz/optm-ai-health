@@ -60,13 +60,19 @@ function extractBlogPosts() {
 
 /**
  * Convert a PAGES key to a URL pathname.
- * PascalCase keys like "KneeOsteoarthritis" become "/KneeOsteoarthritis"
+ * PascalCase keys like "KneeOsteoarthritis" become "/knee-osteoarthritis"
  * to match how the React Router is configured. Lowercase kebab keys pass
- * through unchanged.
+ * through unchanged. Remove any city suffix (-delhi, -kolkata, -panchkula).
  */
 function keyToPath(key) {
   if (key === 'Home') return '/';
-  return `/${key}`;
+  let path = key;
+  // Remove city suffix if present (files were renamed to remove city suffixes)
+  if (path.endsWith('-delhi')) path = path.slice(0, -5);
+  if (path.endsWith('-kolkata')) path = path.slice(0, -8);
+  if (path.endsWith('-panchkula')) path = path.slice(0, -10);
+  // Convert PascalCase to kebab-case
+  return `/${path.replace(/([A-Z])/g, '-$1').toLowerCase().replace(/^[-]/, '')}`;
 }
 
 /**

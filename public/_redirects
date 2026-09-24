@@ -58,24 +58,24 @@
 /LanguageTest  /404.html  404!
 /LanguageTest/  /404.html  404!
 
-# Mohali to Panchkula / treatments (keep)
-/adhesive-capsulitis-treatment-mohali /frozen-shoulder-therapy-panchkula 301!
-/best-slipped-disc-treatment-mohali /best-slipped-disc-treatment-panchkula 301!
+# Mohali to base treatment routes (city-suffixed files were renamed away)
+/adhesive-capsulitis-treatment-mohali /frozen-shoulder-therapy 301!
+/best-slipped-disc-treatment-mohali /best-slipped-disc-treatment 301!
 /best-sports-injury-treatment-mohali /panchkula 301!
-/chronic-back-pain-treatment-mohali /chronic-back-pain-treatment-panchkula 301!
-/clinic-for-ankle-heel-spur-mohali /clinic-for-ankle-heel-spur-panchkula 301!
-/failed-back-surgery-syndrome-expert-mohali /chronic-back-pain-treatment-panchkula 301!
-/fibrosis-massage-mohali /fibrosis-massage-panchkula 301!
-/frozen-shoulder-therapy-mohali /frozen-shoulder-therapy-panchkula 301!
+/chronic-back-pain-treatment-mohali /chronic-back-pain-treatment 301!
+/clinic-for-ankle-heel-spur-mohali /clinic-for-ankle-heel-spur 301!
+/failed-back-surgery-syndrome-expert-mohali /chronic-back-pain-treatment 301!
+/fibrosis-massage-mohali /fibrosis-massage 301!
+/frozen-shoulder-therapy-mohali /frozen-shoulder-therapy 301!
 /holistic-spinal-degeneration-care-mohali /degenerative-disc-disease 301!
 /joints-health-clinic-mohali /pain-management-panchkula 301!
-/knee-joint-degeneration-therapy-mohali /knee-joint-degeneration-therapy-panchkula 301!
-/migraine-specialist-mohali /migraine-specialist-panchkula 301!
+/knee-joint-degeneration-therapy-mohali /knee-joint-degeneration-therapy 301!
+/migraine-specialist-mohali /pain-management-panchkula 301!
 /mohali-osteoarthritis-clinic /knee-osteoarthritis 301!
 /natural-gout-treatment-mohali /panchkula 301!
 /neck-spondylosis-doctor-mohali /cervical-spondylosis 301!
 /pain-management-mohali /pain-management-panchkula 301!
-/pcos-natural-treatment-mohali /pcos-natural-treatment-panchkula 301!
+/pcos-natural-treatment-mohali /pcos-natural-treatment 301!
 /pelvic-floor-clinic-mohali /panchkula 301!
 /psychosomatic-pain-therapist-mohali /panchkula 301!
 /rheumatoid-arthritis-relief-mohali /panchkula 301!
@@ -90,13 +90,47 @@
 /migraine-treatment-delhi /pain-management-delhi 301!
 /migraine-treatment-kolkata /pain-management-kolkata 301!
 /migraine-treatment-panchkula /pain-management-panchkula 301!
-/knee-pain-treatment-kolkata /knee-joint-degeneration-therapy-kolkata 301!
-/knee-pain-treatment-panchkula /knee-joint-degeneration-therapy-panchkula 301!
-/knee-joint-degeneration /knee-joint-degeneration-therapy-delhi 301!
+/knee-pain-treatment-kolkata /knee-joint-degeneration-therapy 301!
+/knee-pain-treatment-panchkula /knee-joint-degeneration-therapy 301!
+/knee-pain-treatment-delhi /knee-pain-treatment 301!
+/knee-joint-degeneration /knee-joint-degeneration-therapy 301!
 /dr-apurba-ganguly /about-us 301!
 /Dr-Apurba-Ganguly /about-us 301!
-/urinary-incontinence-clinic-mohali /urinary-incontinence-clinic-panchkula 301!
-/varicose-vein-relief-mohali /varicose-vein-relief-panchkula 301!
+/urinary-incontinence-clinic-mohali /urinary-incontinence-clinic 301!
+/varicose-vein-relief-mohali /varicose-vein-relief 301!
+
+# Legacy city-suffixed treatment URLs → base routes (files renamed; SPA has no -delhi keys)
+/delhi-osteoarthritis-clinic /osteoarthritis-clinic 301!
+/best-slipped-disc-treatment-delhi /best-slipped-disc-treatment 301!
+/best-slipped-disc-treatment-kolkata /best-slipped-disc-treatment 301!
+/best-slipped-disc-treatment-panchkula /best-slipped-disc-treatment 301!
+/knee-joint-degeneration-therapy-delhi /knee-joint-degeneration-therapy 301!
+/knee-joint-degeneration-therapy-kolkata /knee-joint-degeneration-therapy 301!
+/knee-joint-degeneration-therapy-panchkula /knee-joint-degeneration-therapy 301!
+/chronic-back-pain-treatment-delhi /chronic-back-pain-treatment 301!
+/chronic-back-pain-treatment-kolkata /chronic-back-pain-treatment 301!
+/chronic-back-pain-treatment-panchkula /chronic-back-pain-treatment 301!
+/frozen-shoulder-therapy-delhi /frozen-shoulder-therapy 301!
+/frozen-shoulder-therapy-kolkata /frozen-shoulder-therapy 301!
+/frozen-shoulder-therapy-panchkula /frozen-shoulder-therapy 301!
+/fibrosis-massage-delhi /fibrosis-massage 301!
+/fibrosis-massage-kolkata /fibrosis-massage 301!
+/fibrosis-massage-panchkula /fibrosis-massage 301!
+/pcos-natural-treatment-delhi /pcos-natural-treatment 301!
+/pcos-natural-treatment-kolkata /pcos-natural-treatment 301!
+/pcos-natural-treatment-panchkula /pcos-natural-treatment 301!
+/varicose-vein-relief-delhi /varicose-vein-relief 301!
+/varicose-vein-relief-kolkata /varicose-vein-relief 301!
+/varicose-vein-relief-panchkula /varicose-vein-relief 301!
+/urinary-incontinence-clinic-delhi /urinary-incontinence-clinic 301!
+/urinary-incontinence-clinic-kolkata /urinary-incontinence-clinic 301!
+/urinary-incontinence-clinic-panchkula /urinary-incontinence-clinic 301!
+/clinic-for-ankle-heel-spur-delhi /clinic-for-ankle-heel-spur 301!
+/clinic-for-ankle-heel-spur-kolkata /clinic-for-ankle-heel-spur 301!
+/clinic-for-ankle-heel-spur-panchkula /clinic-for-ankle-heel-spur 301!
+/sciatica-treatment-delhi /sciatica-treatment 301!
+/sciatica-treatment-kolkata /sciatica-treatment 301!
+/sciatica-treatment-panchkula /sciatica-treatment 301!
 
 # Missing assets to real 404 (not SPA shell)
 /pdf/*  /404.html  404!
