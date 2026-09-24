@@ -262,7 +262,7 @@ export default function KneeOAReversal() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <p className="text-gray-500 text-sm mb-4">Continue exploring</p>
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/knee-pain", "← All Knee Pain"], ["/knee-cartilage-repair", "Cartilage Regeneration Guide"], ["/avoid-knee-replacement", "Avoid Knee Replacement"], ["/phytotherapy-knee-pain", "Phytotherapy for Knee Pain"], ["/knee-pain-treatment-delhi", "Knee Pain Delhi"]].map(([href, label]) => (
+            {[["/knee-pain", "← All Knee Pain"], ["/knee-cartilage-repair", "Cartilage Regeneration Guide"], ["/avoid-knee-replacement", "Avoid Knee Replacement"], ["/phytotherapy-knee-pain", "Phytotherapy for Knee Pain"], ["/knee-pain-treatment", "Knee Pain" ]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-green-50 text-green-700 rounded-full text-sm font-medium hover:bg-green-100 border border-green-200 transition-colors">
                 {label}
               </Link>

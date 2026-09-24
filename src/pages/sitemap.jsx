@@ -192,7 +192,7 @@ export default function SitemapPage() {
         { url: "/knee-oa-natural-treatment", text: "OA Natural Treatment" },
         { url: "/cartilage-regeneration-knee", text: "Cartilage Regeneration" },
         { url: "/avoid-knee-replacement", text: "5 Alternatives to Knee Replacement" },
-        { url: "/knee-pain-treatment-delhi", text: "Knee Pain Treatment Delhi" },
+        { url: "/knee-pain-treatment", text: "Knee Pain Treatment" },
         { url: "/phytotherapy-knee-pain", text: "Phytotherapy for Knee Pain" },
         { url: "/knee-bursitis", text: "Knee Bursitis" },
         { url: "/knee-tendonitis", text: "Knee Tendonitis" },

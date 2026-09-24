@@ -6,16 +6,16 @@ import { useLanguage } from '@/components/hooks/useLanguage';
 import { createPageUrl } from '@/utils';
 
 const seoKeywords = [
-  { keyword: "Delhi osteoarthritis clinic", page: "delhi-osteoarthritis-clinic", icon: Heart },
-  { keyword: "best slipped disc treatment Delhi", page: "best-slipped-disc-treatment-delhi", icon: Shield },
-  { keyword: "knee joint degeneration therapy Delhi", page: "knee-joint-degeneration-therapy-delhi", icon: Stethoscope },
-  { keyword: "PCOS natural treatment Delhi", page: "pcos-natural-treatment-delhi", icon: Target },
-  { keyword: "varicose vein relief South Extension", page: "varicose-vein-relief-delhi", icon: Heart },
-  { keyword: "urinary incontinence clinic Delhi", page: "urinary-incontinence-clinic-delhi", icon: Shield },
-  { keyword: "frozen shoulder therapy South Delhi", page: "frozen-shoulder-therapy-delhi", icon: Stethoscope },
-  { keyword: "fibrosis treatment Delhi", page: "fibrosis-massage-delhi", icon: Target },
-  { keyword: "chronic back pain treatment Delhi", page: "chronic-back-pain-treatment-delhi", icon: Shield },
-  { keyword: "clinic for ankle heel spur", page: "clinic-for-ankle-heel-spur-delhi", icon: Stethoscope },
+  { keyword: "Delhi osteoarthritis clinic", page: "osteoarthritis-clinic", icon: Heart },
+  { keyword: "best slipped disc treatment Delhi", page: "best-slipped-disc-treatment", icon: Shield },
+  { keyword: "knee joint degeneration therapy Delhi", page: "knee-joint-degeneration-therapy", icon: Stethoscope },
+  { keyword: "PCOS natural treatment Delhi", page: "pcos-natural-treatment", icon: Target },
+  { keyword: "varicose vein relief South Extension", page: "varicose-vein-relief", icon: Heart },
+  { keyword: "urinary incontinence clinic Delhi", page: "urinary-incontinence-clinic", icon: Shield },
+  { keyword: "frozen shoulder therapy South Delhi", page: "frozen-shoulder-therapy", icon: Stethoscope },
+  { keyword: "fibrosis treatment Delhi", page: "fibrosis-massage", icon: Target },
+  { keyword: "chronic back pain treatment Delhi", page: "chronic-back-pain-treatment", icon: Shield },
+  { keyword: "clinic for ankle heel spur", page: "clinic-for-ankle-heel-spur", icon: Stethoscope },
   { keyword: "spine pain treatment", page: "spine-pain-treatment", icon: Target }
 ];
 

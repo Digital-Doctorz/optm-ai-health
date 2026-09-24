@@ -71,7 +71,7 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 - [BioMusculo Index](https://optmhealthcare.com/bio-musculo-index): Proprietary muscle health scoring
 
 ## City-Specific Treatment Pages
-- [Knee Pain Treatment Delhi](https://optmhealthcare.com/knee-pain-treatment-delhi): AI knee OA treatment at Delhi clinic
+- [Knee Pain Treatment](https://optmhealthcare.com/knee-pain-treatment): AI knee OA treatment
 - [Sciatica Treatment Delhi](https://optmhealthcare.com/sciatica-treatment-delhi): Non-surgical sciatica at Delhi
 - [Frozen Shoulder Delhi](https://optmhealthcare.com/frozen-shoulder-therapy-delhi): Adhesive capsulitis at Delhi
 - [Rheumatoid Arthritis Treatment](https://optmhealthcare.com/treatments): Non-surgical RA and joint-pain care

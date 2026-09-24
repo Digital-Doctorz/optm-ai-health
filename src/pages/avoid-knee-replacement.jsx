@@ -330,7 +330,7 @@ export default function AvoidKneeReplacement() {
               ["/knee-oa-natural-treatment", "OA Natural Treatment"],
               ["/cartilage-regeneration-knee", "Cartilage Regeneration"],
               ["/phytotherapy-knee-pain", "Phytotherapy Science"],
-              ["/knee-pain-treatment-delhi", "Delhi Clinic"],
+              ["/knee-pain-treatment", "Delhi Clinic"],
               ["/avoid-knee-surgery-protocol", "Surgery Avoidance Protocol"],
             ].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-orange-50 text-orange-700 rounded-full text-sm font-medium hover:bg-orange-100 border border-orange-200 transition-colors">{label}</Link>

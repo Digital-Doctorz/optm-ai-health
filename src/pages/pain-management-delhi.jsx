@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   Phone,
@@ -55,7 +55,7 @@ export default function PainManagementDelhiPage() {
         highlight: "Clinic in South Extension,",
         location: "Delhi"
       },
-      description: "Most Delhi pain clinics treat the ache. We find what is driving it — 60+ biomarker tests your last doctor never ran. One visit at F-38, South Extension-1. A real answer.",
+      description: "Most Delhi pain clinics treat the ache. We find what is driving it — 60+ biomarker tests your last doctor never ran. One visit at F-38, South Extension-1.",
       stats: { value: "5,000+", label: "Delhi Patients Healed" },
       icon: Award
     },
@@ -120,7 +120,7 @@ export default function PainManagementDelhiPage() {
     {
       icon: <Activity className="w-8 h-8 text-blue-600 mb-2" />,
       title: "Movement RX Protocol",
-      description: "Movement RX rebuilds the specific muscles that have given up against gravity and years of sitting in Delhi traffic. Not generic physio. Neuromuscular work based on your biomarker data.",
+      description: "Movement RX rebuilds the specific muscles that have given up against gravity and years of Delhi traffic. Not generic physio. Neuromuscular work based on your biomarker data.",
       keywords: ["Movement Therapy", "Muscle Rebuilding"]
     },
     {
@@ -139,9 +139,9 @@ export default function PainManagementDelhiPage() {
       review: "My chronic back pain is gone after 3 months of treatment. Dr. Ganguly looked at why my back was failing, not just the pain.",
       condition: "Chronic Back Pain",
       treatment: "3 months",
-      beforeAfter: { 
-        before: "Severe pain, couldn't walk", 
-        after: "Pain-free, active lifestyle" 
+      beforeAfter: {
+        before: "Severe pain, couldn't walk",
+        after: "Pain-free, active lifestyle"
       }
     },
     {
@@ -151,9 +151,9 @@ export default function PainManagementDelhiPage() {
       review: "I avoided knee surgery. The AI diagnostics found the exact problem my earlier scans never explained.",
       condition: "Knee Arthritis",
       treatment: "4 months",
-      beforeAfter: { 
-        before: "Scheduled for surgery", 
-        after: "No surgery needed" 
+      beforeAfter: {
+        before: "Scheduled for surgery",
+        after: "No surgery needed"
       }
     }
   ];
@@ -206,24 +206,19 @@ export default function PainManagementDelhiPage() {
       <HighTrafficKeywords city="Delhi" />
       <SEOOptimizer
         page={{ name: 'Pain Management Delhi', url: '/pain-management-delhi' }}
-        faqData={[
-          {
-            question: "What makes OPTM AI Health different from other pain clinics in Delhi?",
-            answer: "We use advanced AI-powered muscle testing and biomarker analysis to identify the root cause of pain, not just treat symptoms. Our approach has helped over 5,000 patients avoid surgery."
-          },
-          {
-            question: "How effective is the treatment for chronic conditions?",
-            answer: "Our success rates are exceptional - 97% for chronic back pain, 95% for knee arthritis. We focus on natural healing methods that address underlying causes."
-          },
-          {
-            question: "Where is the OPTM clinic located in Delhi?",
-            answer: "Our Delhi clinic is conveniently located in South Extension Part 1, New Delhi 110049."
-          },
-          {
-            question: "Do you offer consultations for back pain in Delhi?",
-            answer: "Yes, we specialize in non-surgical back pain treatment using AI diagnostics and phytotherapy."
-          }
-        ]}
+        faqData={[{
+          question: "What makes OPTM AI Health different from other pain clinics in Delhi?",
+          answer: "We use advanced AI-powered muscle testing and biomarker analysis to identify the root cause of pain, not just treat symptoms. Our approach has helped over 5,000 patients avoid surgery."
+        }, {
+          question: "How effective is the treatment for chronic conditions?",
+          answer: "Our success rates are exceptional - 97% for chronic back pain, 95% for knee arthritis. We focus on natural healing methods that address underlying causes."
+        }, {
+          question: "Where is the OPTM clinic located in Delhi?",
+          answer: "Our Delhi clinic is conveniently located in South Extension Part 1, New Delhi 110049."
+        }, {
+          question: "Do you offer consultations for back pain in Delhi?",
+          answer: "Yes, we specialize in non-surgical back pain treatment using AI diagnostics and phytotherapy for patients in Delhi."
+        }]}
       />
 
       <div className="min-h-screen bg-gray-50">
@@ -389,9 +384,8 @@ export default function PainManagementDelhiPage() {
         <DelhiSEOSection />
         <RelatedLinksSection currentPage="delhi" location="Delhi" />
       </div>
-
       
-
+      
       <AppointmentModal
         isOpen={isBookingModalOpen}
         onClose={() => setIsBookingModalOpen(false)}
@@ -400,4 +394,3 @@ export default function PainManagementDelhiPage() {
     </>
   );
 }
-

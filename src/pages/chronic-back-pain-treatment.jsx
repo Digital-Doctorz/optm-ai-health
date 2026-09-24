@@ -72,7 +72,7 @@ export default function ChronicBackPainTreatmentDelhi() {
                 🏆 Non-surgical back pain clinic — South Extension, Delhi
               </div>
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">
-                Chronic Back Pain Treatment in South Extension, Delhi
+                Chronic Back Pain Treatment
               </h1>
               <p className="text-xl text-red-100 mb-4 leading-relaxed">
                 10,000+ Delhi patients arrived after years of painkillers, physio, injections, and "live with it." One blood test showed the usual gap: weak, worn spinal muscles an MRI never measures. Then we treated that. No theatre. No long-term NSAIDs.

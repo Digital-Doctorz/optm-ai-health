@@ -26,7 +26,7 @@ const clusterPages = [
   { href: "/knee-oa-natural-treatment", title: "Can Knee OA Be Reversed Naturally?", desc: "Evidence that Grade 1–3 osteoarthritis can be reversed without surgery or steroids.", tag: "Most Popular" },
   { href: "/cartilage-regeneration-knee", title: "How to Regenerate Knee Cartilage", desc: "The science behind cartilage regrowth and the phyto-molecular compounds that trigger it.", tag: "Science Deep-Dive" },
   { href: "/avoid-knee-replacement", title: "5 Non-Surgical Alternatives to Knee Replacement", desc: "Real options backed by clinical research — beyond painkillers and physiotherapy.", tag: "Action Guide" },
-  { href: "/knee-pain-treatment-delhi", title: "Knee Pain Treatment Delhi", desc: "South Extension clinic: non-surgical protocols, AI diagnostics, same-week appointments.", tag: "Delhi" },
+  { href: "/knee-pain-treatment", title: "Knee Pain Treatment", desc: "South Extension clinic: non-surgical protocols, AI diagnostics, same-week appointments.", tag: "Delhi" },
   { href: "/phytotherapy-knee-pain", title: "Phytotherapy for Knee Pain", desc: "How plant-based compounds reverse inflammation, stimulate healing, and eliminate pain.", tag: "Natural Science" },
 ];
 
