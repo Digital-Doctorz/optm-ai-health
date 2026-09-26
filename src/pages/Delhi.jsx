@@ -37,6 +37,7 @@ export default function Delhi() {
         <div itemScope itemType="https://schema.org/MedicalWebPage">
           <ErrorBoundary>
             <HeroSection 
+              seoH1Prefix="Delhi Pain Management Clinic: South Extension — "
               title="Pain Clinic in South Extension, Delhi"
               subtitle="If you have been told to live with knee, spine, or joint pain — or that surgery is next — come to F-38, South Extension-1. We test what is actually driving the pain, then treat that."
             />
@@ -61,7 +62,7 @@ export default function Delhi() {
                     </p>
                     <p className="flex items-center gap-3">
                       <Phone className="w-5 h-5 text-purple-600 flex-shrink-0" />
-                      <span>+91-11-4059-5555</span>
+                      <a href="tel:+911140595555" className="hover:text-purple-700 hover:underline">+91-11-4059-5555</a>
                     </p>
                     <p className="flex items-start gap-3">
                       <span className="font-semibold text-gray-900 flex-shrink-0">Hours:</span>
@@ -147,7 +148,7 @@ export default function Delhi() {
                   <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">Visit Us in South Extension</h2>
                   <div className="space-y-2 text-gray-600">
                     <p className="flex items-center gap-2"><MapPin className="w-5 h-5 text-purple-600 flex-shrink-0" /> South Extension Part 1, New Delhi 110049</p>
-                    <p className="flex items-center gap-2"><Phone className="w-5 h-5 text-purple-600 flex-shrink-0" /> +91-11-4059-5555</p>
+                    <p className="flex items-center gap-2"><Phone className="w-5 h-5 text-purple-600 flex-shrink-0" /> <a href="tel:+911140595555" className="hover:text-purple-700 hover:underline">+91-11-4059-5555</a></p>
                     <p>Monday – Saturday, 10:00 AM – 7:00 PM</p>
                   </div>
                   <p className="mt-4 text-gray-600">F-38, Block-F, South Extension-1. Easy from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and the rest of Delhi NCR. Call +91-11-4059-5555.</p>

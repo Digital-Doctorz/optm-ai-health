@@ -22,7 +22,9 @@ const GoldAccent = () => (
   </svg>
 );
 
-export default function HeroSection() {
+const DEFAULT_SEO_H1_PREFIX = 'Non-Surgical Pain Management & Knee, Spine Relief India — ';
+
+export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX } = {}) {
   const { t } = useLanguage();
   const [activeSlide, setActiveSlide] = useState(0);
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -116,7 +118,7 @@ export default function HeroSection() {
                 {/* Headline */}
                 <div className="space-y-2">
                   <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-4xl xl:text-5xl font-black text-white leading-[1.2] tracking-tight pb-1">
-                    <span className="sr-only">Non-Surgical Pain Management & Knee, Spine Relief India — </span>
+                    <span className="sr-only">{seoH1Prefix}</span>
                     {slides[activeSlide].headline}
                   </h1>
                   <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-4xl xl:text-5xl font-black leading-[1.2] tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-green-300 to-teal-300 whitespace-pre-line pb-1">
