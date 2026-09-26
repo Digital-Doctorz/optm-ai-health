@@ -70,7 +70,7 @@
 /holistic-spinal-degeneration-care-mohali /degenerative-disc-disease 301!
 /joints-health-clinic-mohali /panchkula 301!
 /knee-joint-degeneration-therapy-mohali /knee-joint-degeneration-therapy 301!
-/migraine-specialist-mohali /pain-management-panchkula 301!
+/migraine-specialist-mohali /panchkula 301!
 /mohali-osteoarthritis-clinic /knee-osteoarthritis 301!
 /natural-gout-treatment-mohali /panchkula 301!
 /neck-spondylosis-doctor-mohali /cervical-spondylosis 301!
@@ -84,12 +84,12 @@
 /rheumatoid-arthritis-relief-delhi /treatments 301!
 
 # Missing city/treatment aliases
-/migraine-specialist-delhi /pain-management-delhi 301!
-/migraine-specialist-kolkata /pain-management-kolkata 301!
-/migraine-specialist-panchkula /pain-management-panchkula 301!
-/migraine-treatment-delhi /pain-management-delhi 301!
-/migraine-treatment-kolkata /pain-management-kolkata 301!
-/migraine-treatment-panchkula /pain-management-panchkula 301!
+/migraine-specialist-delhi /delhi 301!
+/migraine-specialist-kolkata /kolkata 301!
+/migraine-specialist-panchkula /panchkula 301!
+/migraine-treatment-delhi /delhi 301!
+/migraine-treatment-kolkata /kolkata 301!
+/migraine-treatment-panchkula /panchkula 301!
 /knee-pain-treatment-kolkata /knee-joint-degeneration-therapy 301!
 /knee-pain-treatment-panchkula /knee-joint-degeneration-therapy 301!
 /knee-pain-treatment-delhi /knee-pain-treatment 301!
@@ -131,6 +131,11 @@
 /sciatica-treatment-delhi /sciatica-treatment 301!
 /sciatica-treatment-kolkata /sciatica-treatment 301!
 /sciatica-treatment-panchkula /sciatica-treatment 301!
+
+# Retired pain-management-{city} routes (were 404) -> city clinic hubs
+/pain-management-delhi /delhi 301!
+/pain-management-kolkata /kolkata 301!
+/pain-management-panchkula /panchkula 301!
 
 # Missing assets to real 404 (not SPA shell)
 /pdf/*  /404.html  404!
