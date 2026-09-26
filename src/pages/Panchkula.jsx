@@ -204,7 +204,7 @@ export default function Panchkula() {
           "name": "OPTM Healthcare - Panchkula",
           "description": "Pain clinic in Sector 11, Panchkula. AI biomarker diagnosis, phytotherapy, and non-surgical care for Tricity — Chandigarh, Zirakpur, and nearby towns.",
           "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
-          "telephone": "+91-9555-9555-95",
+          "telephone": "+91-99886-23407",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "1003, Sector 11, Near Panchkula Golf Club",
@@ -315,7 +315,7 @@ export default function Panchkula() {
                       <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
                     </a>
                     <a
-                      href="tel:+919555955595"
+                      href="tel:+919988623407"
                       className="inline-flex items-center justify-center px-6 py-3 border-2 border-green-600 text-green-600 font-bold rounded-full text-sm sm:text-base hover:bg-green-50 transition-all shadow-lg hover:shadow-xl"
                     >
                       <Phone className="w-4 h-4 mr-2" />
@@ -656,7 +656,7 @@ export default function Panchkula() {
                   </div>
                   <div className="flex items-center">
                     <Phone className="w-5 h-5 text-green-500 mr-3 flex-shrink-0" />
-                    <span className="text-gray-600 font-medium">+91-99886-23407</span>
+                    <a href="tel:+919988623407" className="text-gray-600 font-medium hover:text-green-700 hover:underline">+91-99886-23407</a>
                   </div>
                   <div className="flex items-start">
                     <Clock className="w-5 h-5 text-green-500 mr-3 mt-1 flex-shrink-0" />
@@ -673,7 +673,7 @@ export default function Panchkula() {
                     <p className="text-green-600 text-sm">AI diagnosis and a proper consult — not a five-minute prescription</p>
                   </div>
                   <a
-                    href="tel:+919555955595"
+                    href="tel:+919988623407"
                     className="w-full bg-gradient-to-r from-green-600 to-green-700 text-white font-bold py-3 px-6 rounded-full hover:from-green-700 hover:to-green-800 transition-all shadow-lg block text-center"
                   >
                     Call to Book
@@ -731,7 +731,7 @@ export default function Panchkula() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <a
-                  href="tel:+919555955595"
+                  href="tel:+919988623407"
                   className="inline-flex items-center justify-center px-8 py-4 bg-white text-green-700 font-bold rounded-full text-lg hover:bg-green-50 transition-all shadow-xl hover:shadow-2xl"
                 >
                   <Calendar className="w-5 h-5 mr-2" />
