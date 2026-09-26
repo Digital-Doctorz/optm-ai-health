@@ -1044,6 +1044,24 @@ export const FAQ_BY_PATH = {
       answer: 'Our clinics are open Monday to Saturday from 10:00 AM to 7:00 PM. We are closed on Sundays.',
     },
   ],
+  '/blog': [
+    {
+      question: 'What does the OPTM Healthcare blog cover?',
+      answer: 'Clinic notes, research summaries, and patient stories on non-surgical care for knee osteoarthritis, back pain, slipped disc, sciatica, frozen shoulder, and other joint and muscle conditions, along with explainers on biomarker diagnostics and phytotherapy.',
+    },
+    {
+      question: 'Can I use the blog articles instead of seeing a doctor?',
+      answer: 'No. The articles are general education. Chronic pain needs a proper clinical evaluation, so speak to a qualified clinician before starting, stopping, or changing any treatment.',
+    },
+    {
+      question: 'Where are OPTM Healthcare clinics located?',
+      answer: 'OPTM Healthcare has clinics in Delhi (F-38, South Extension-1), Kolkata (145 Rash Behari Avenue, Gariahat), and Panchkula (1003, Sector 11).',
+    },
+    {
+      question: 'How do I book an assessment?',
+      answer: 'Call the national helpline +91-9555-9555-95 or use the contact page at https://optmhealthcare.com/contact-us. Clinic lines: Delhi +91-11-4059-5555, Kolkata +91-33-4008-5555, Panchkula +91-99886-23407.',
+    },
+  ],
   '/blog/best-orthopedic-doctor-kolkata': [
     {
       question: 'What is the best natural treatment for knee pain in Kolkata?',
