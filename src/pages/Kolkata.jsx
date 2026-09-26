@@ -36,6 +36,7 @@ export default function Kolkata() {
         <div itemScope itemType="https://schema.org/MedicalWebPage">
           <ErrorBoundary>
             <HeroSection 
+              seoH1Prefix="Kolkata Pain Management Clinic: Gariahat — "
               title="Non-Surgical Pain Management Clinic in Kolkata"
               subtitle="Knee, spine, and joint pain treated in Gariahat without surgery. We read your blood markers, then treat the chemistry driving the pain."
             />
@@ -61,7 +62,7 @@ export default function Kolkata() {
                     </p>
                     <p className="flex items-center gap-3">
                       <Phone className="w-5 h-5 text-purple-600 flex-shrink-0" />
-                      <span>+91-33-4008-5555</span>
+                      <a href="tel:+913340085555" className="hover:text-purple-700 hover:underline">+91-33-4008-5555</a>
                     </p>
                     <p className="flex items-start gap-3">
                       <span className="font-semibold text-gray-900 flex-shrink-0">Hours:</span>
@@ -154,7 +155,7 @@ export default function Kolkata() {
               <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">Visit OPTM Kolkata Clinic</h2>
               <div className="space-y-2 text-gray-600">
                 <p className="flex items-center gap-2"><MapPin className="w-5 h-5 text-purple-600 flex-shrink-0" /> 145, Rash Behari Avenue, Gariahat – a short ride from Ballygunge, Tollygunge, Jadavpur & Lake Gardens</p>
-                <p className="flex items-center gap-2"><Phone className="w-5 h-5 text-purple-600 flex-shrink-0" /> +91-33-4008-5555</p>
+                <p className="flex items-center gap-2"><Phone className="w-5 h-5 text-purple-600 flex-shrink-0" /> <a href="tel:+913340085555" className="hover:text-purple-700 hover:underline">+91-33-4008-5555</a></p>
                 <p>Monday – Saturday, 10:00 AM – 8:00 PM</p>
               </div>
               <p className="mt-4 text-gray-600">We sit on Rash Behari Avenue in Gariahat. Patients come from Ballygunge, Tollygunge, Jadavpur, Lake Gardens, and the rest of Kolkata and West Bengal.</p>
