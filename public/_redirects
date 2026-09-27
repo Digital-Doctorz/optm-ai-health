@@ -58,6 +58,10 @@
 /LanguageTest  /404.html  404!
 /LanguageTest/  /404.html  404!
 
+# Bare Mohali city hub (was 404) → Panchkula clinic
+/mohali /panchkula 301!
+/mohali/ /panchkula 301!
+
 # Mohali to base treatment routes (city-suffixed files were renamed away)
 /adhesive-capsulitis-treatment-mohali /frozen-shoulder-therapy 301!
 /best-slipped-disc-treatment-mohali /best-slipped-disc-treatment 301!
