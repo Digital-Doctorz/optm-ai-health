@@ -225,16 +225,16 @@ export const KEYWORDS_BY_PATH = {
 };
 
 export const STATIC_TITLES = {
-  '/': 'Non-Surgical Pain Management | Delhi, Kolkata & Panchkula | OPTM',
-  '/services': 'Pain Management Services | AI Diagnostics & Physiotherapy',
+  '/': 'Non-Surgical Pain Management in Delhi, Kolkata',
+  '/services': 'Pain Management Services | AI Diagnostics',
   '/blog': 'Pain Relief Blog | Knee, Back & Chronic Pain Insights',
   '/about-us': 'About OPTM | Dr. Apurba Ganguly – 35+ Years Pain Research',
   '/aboutus': 'About OPTM | Dr. Apurba Ganguly – 35+ Years Pain Research',
   '/our-process': 'How OPTM Works | AI Diagnosis to Pain-Free Living in 4 Steps',
   '/ourprocess': 'How OPTM Works | AI Diagnosis to Pain-Free Living in 4 Steps',
-  '/patient-stories': 'Patient Success Stories | Real Results, Non-Surgical Treatment',
-  '/patientstories': 'Patient Success Stories | Real Results, Non-Surgical Treatment',
-  '/expertise': 'Medical Expertise | AI Diagnostics & Orthopedic Care | OPTM',
+  '/patient-stories': 'Patient Success Stories | Non-Surgical Results',
+  '/patientstories': 'Patient Success Stories | Non-Surgical Results',
+  '/expertise': 'Medical Expertise | AI Diagnostics & Care',
   '/treatments': 'All Pain Treatments | Non-Surgical Options | OPTM',
   '/research': 'Clinical Research | Evidence-Based Pain Treatment | OPTM',
   '/sitemap': 'Sitemap | OPTM Healthcare – All Pages',
@@ -242,7 +242,7 @@ export const STATIC_TITLES = {
   '/pain-management': 'Pain Management | AI Diagnosis & Physiotherapy | OPTM',
 
   '/delhi': 'Pain Management Clinic in Delhi, South Extension | OPTM',
-  '/kolkata': 'Pain Clinic Kolkata – Gariahat | Knee, Back & Neck | OPTM',
+  '/kolkata': 'Pain Clinic Kolkata – Gariahat | Knee, Back',
   '/panchkula': 'Pain Clinic Panchkula – Sector 11 | Non-Surgical | OPTM',
 
   '/llms-txt': 'llms.txt for AI Assistants | OPTM Healthcare',
