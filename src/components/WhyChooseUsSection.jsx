@@ -102,9 +102,9 @@ export default function WhyChooseUsSection() {
           </h2>
           <p className="text-lg md:text-xl text-muted-foreground max-w-4xl mx-auto leading-relaxed px-2">
             Think of your pain like a fire alarm going off. Most treatments throw water on the alarm — they silence the noise. We find where the fire actually started. That's why our results last. Available at our clinics in{' '}
-            <Link to="/pain-management-delhi" className="text-primary hover:underline font-semibold transition-colors">Delhi</Link>,{' '}
-            <Link to="/pain-management-kolkata" className="text-primary hover:underline font-semibold transition-colors">Kolkata</Link>, and{' '}
-            <Link to="/pain-management-panchkula" className="text-primary hover:underline font-semibold transition-colors">Panchkula</Link>.
+            <Link to="/delhi" className="text-primary hover:underline font-semibold transition-colors">Delhi</Link>,{' '}
+            <Link to="/kolkata" className="text-primary hover:underline font-semibold transition-colors">Kolkata</Link>, and{' '}
+            <Link to="/panchkula" className="text-primary hover:underline font-semibold transition-colors">Panchkula</Link>.
           </p>
         </div>
 

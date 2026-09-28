@@ -67,12 +67,18 @@ function extractBlogPosts() {
 function keyToPath(key) {
   if (key === 'Home') return '/';
   let path = key;
-  // Remove city suffix if present (files were renamed to remove city suffixes)
-  if (path.endsWith('-delhi')) path = path.slice(0, -5);
+  // Remove city suffix if present (files were renamed to remove city suffixes).
+  // NOTE: slice lengths include the leading hyphen — '-delhi' is 6 chars.
+  if (path.endsWith('-delhi')) path = path.slice(0, -6);
   if (path.endsWith('-kolkata')) path = path.slice(0, -8);
   if (path.endsWith('-panchkula')) path = path.slice(0, -10);
   // Convert PascalCase to kebab-case
-  return `/${path.replace(/([A-Z])/g, '-$1').toLowerCase().replace(/^[-]/, '')}`;
+  const kebab = `/${path.replace(/([A-Z])/g, '-$1').toLowerCase().replace(/^[-]/, '')}`;
+  // PascalCase conversion is naive (AIPoweredDiagnosis -> /a-i-powered-diagnosis).
+  // Resolve through CANONICAL_PATHS so the prerender path always matches a
+  // route that React Router actually serves (otherwise the prerendered file
+  // would contain the 404 page).
+  return toCanonicalPath(kebab);
 }
 
 /**
@@ -177,6 +183,30 @@ export function getAllIndexableRoutes() {
 }
 
 /**
+ * noindex (INTERNAL_PATHS) routes that are still linked from the UI and
+ * therefore must exist as real static files — otherwise Netlify's catch-all
+ * 404 rule turns them into hard 404s. They keep their `noindex` robots meta;
+ * they are intentionally NOT added to sitemap.xml.
+ */
+const PRERENDER_ONLY_PATHS = ['/llms-txt'];
+
+/**
+ * Full pre-render target list: every indexable route plus the noindex routes
+ * that need a physical file (see PRERENDER_ONLY_PATHS).
+ */
+export function getAllPrerenderRoutes() {
+  const indexable = getAllIndexableRoutes();
+  const have = new Set(indexable.map((r) => toCanonicalPath(r.path)));
+  const extra = PRERENDER_ONLY_PATHS.filter((p) => !have.has(toCanonicalPath(p))).map((p) => ({
+    key: p.replace(/^\//, ''),
+    path: p,
+    source: 'pages',
+    pageData: {},
+  }));
+  return [...indexable, ...extra];
+}
+
+/**
  * Return routes to include in sitemap.xml.
  * Same as indexable but with priority/changefreq hints.
  */
@@ -197,7 +227,7 @@ export function getSitemapRoutes() {
     if (r.path === '/') {
       priority = 1.0;
       changefreq = 'weekly';
-    } else if (/pain-management-/.test(r.path) || /^\/(delhi|kolkata|panchkula)$/.test(r.path)) {
+    } else if (/^\/pain-management-/.test(r.path) || /^\/(delhi|kolkata|panchkula)$/.test(r.path)) {
       priority = 0.9;
       changefreq = 'weekly';
     } else if (r.path.startsWith('/blog/')) {

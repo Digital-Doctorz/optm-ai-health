@@ -114,12 +114,12 @@ export default function Panchkula() {
   ];
 
   const specialtyConditions = [
-    { condition: "Chronic Back Pain", success: "97%", patients: "5,000+", icon: "🔥", href: "/chronic-back-pain-treatment-panchkula" },
-    { condition: "Knee Arthritis", success: "95%", patients: "4,000+", icon: "🦵", href: "/knee-joint-degeneration-therapy-panchkula" },
+    { condition: "Chronic Back Pain", success: "97%", patients: "5,000+", icon: "🔥", href: "/chronic-back-pain-treatment" },
+    { condition: "Knee Arthritis", success: "95%", patients: "4,000+", icon: "🦵", href: "/knee-joint-degeneration-therapy" },
     { condition: "Cervical Spondylitis", success: "94%", patients: "3,000+", icon: "🔄", href: "/cervical-spondylosis" },
-    { condition: "Frozen Shoulder", success: "92%", patients: "2,000+", icon: "⚡", href: "/frozen-shoulder-therapy-panchkula" },
-    { condition: "Slipped Disc", success: "91%", patients: "2,500+", icon: "⚡", href: "/best-slipped-disc-treatment-panchkula" },
-    { condition: "Sciatica", success: "93%", patients: "1,800+", icon: "🛡️", href: "/sciatica-treatment-panchkula" }
+    { condition: "Frozen Shoulder", success: "92%", patients: "2,000+", icon: "⚡", href: "/frozen-shoulder-therapy" },
+    { condition: "Slipped Disc", success: "91%", patients: "2,500+", icon: "⚡", href: "/best-slipped-disc-treatment" },
+    { condition: "Sciatica", success: "93%", patients: "1,800+", icon: "🛡️", href: "/sciatica-treatment" }
   ];
 
   const specializedTreatments = [
@@ -878,57 +878,57 @@ export default function Panchkula() {
                 <h3 className="text-xl font-bold text-gray-900 mb-4">Panchkula Services</h3>
                 <ul className="space-y-3">
                   <li>
-                    <Link to="/pain-management-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
+                    <Link to="/panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
                       <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Pain Management Panchkula
                     </Link>
                   </li>
                   <li>
-                    <Link to="/best-slipped-disc-treatment-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
+                    <Link to="/best-slipped-disc-treatment" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
                       <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Slipped Disc Treatment
                     </Link>
                   </li>
                   <li>
-                    <Link to="/chronic-back-pain-treatment-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
+                    <Link to="/chronic-back-pain-treatment" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
                       <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Back Pain Treatment
                     </Link>
                   </li>
                   <li>
-                    <Link to="/knee-joint-degeneration-therapy-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
+                    <Link to="/knee-joint-degeneration-therapy" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
                       <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Knee Joint Therapy
                     </Link>
                   </li>
                   <li>
-                    <Link to="/frozen-shoulder-therapy-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
+                    <Link to="/frozen-shoulder-therapy" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
                       <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Frozen Shoulder Therapy
                     </Link>
                   </li>
                   <li>
-                    <Link to="/sciatica-treatment-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
+                    <Link to="/sciatica-treatment" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
                       <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Sciatica Treatment
                     </Link>
                   </li>
                   <li>
-                    <Link to="/fibrosis-massage-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
+                    <Link to="/fibrosis-massage" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
                       <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Fibrosis Massage Therapy
                     </Link>
                   </li>
                   <li>
-                    <Link to="/varicose-vein-relief-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
+                    <Link to="/varicose-vein-relief" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
                       <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Varicose Vein Relief
                     </Link>
                   </li>
                   <li>
-                    <Link to="/pcos-natural-treatment-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
+                    <Link to="/pcos-natural-treatment" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
                       <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> PCOS Natural Treatment
                     </Link>
                   </li>
                   <li>
-                    <Link to="/urinary-incontinence-clinic-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
+                    <Link to="/urinary-incontinence-clinic" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
                       <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Urinary Incontinence Clinic
                     </Link>
                   </li>
                   <li>
-                    <Link to="/clinic-for-ankle-heel-spur-panchkula" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
+                    <Link to="/clinic-for-ankle-heel-spur" className="flex items-center text-gray-700 hover:text-green-600 font-medium transition-colors">
                       <ArrowRight className="w-4 h-4 mr-2 text-green-400" /> Ankle &amp; Heel Spur Clinic
                     </Link>
                   </li>

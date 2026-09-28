@@ -300,15 +300,15 @@ export default function NaturalPainReliefPage() {
             <div className="flex flex-wrap justify-center items-center gap-6 text-green-100">
               <div className="flex items-center">
                 <MapPin className="w-4 h-4 mr-1" />
-                <Link to="/pain-management-delhi" className="hover:text-white">Delhi Clinic</Link>
+                <Link to="/delhi" className="hover:text-white">Delhi Clinic</Link>
               </div>
               <div className="flex items-center">
                 <MapPin className="w-4 h-4 mr-1" />
-                <Link to="/pain-management-kolkata" className="hover:text-white">Kolkata Clinic</Link>
+                <Link to="/kolkata" className="hover:text-white">Kolkata Clinic</Link>
               </div>
               <div className="flex items-center">
                 <MapPin className="w-4 h-4 mr-1" />
-                <Link to="/pain-management-panchkula" className="hover:text-white">Panchkula Clinic</Link>
+                <Link to="/panchkula" className="hover:text-white">Panchkula Clinic</Link>
               </div>
             </div>
           </motion.div>

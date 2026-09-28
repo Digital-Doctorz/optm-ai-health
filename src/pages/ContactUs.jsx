@@ -25,7 +25,6 @@ export default function ContactUs() {
       <SEOOptimizer page={{ name: 'Contact Us', url: '/contact-us' }} customSchema={schema} />
 
       <div className="sr-only">
-        <h1>Contact OPTM Healthcare</h1>
         <p>Call or visit OPTM Healthcare in Delhi, Kolkata, or Panchkula for non-surgical pain care.</p>
       </div>
 
@@ -33,6 +32,7 @@ export default function ContactUs() {
         <div itemScope itemType="https://schema.org/ContactPage">
           <ErrorBoundary>
             <HeroSection 
+              seoH1Prefix="Contact OPTM Healthcare — "
               title="Contact Us"
               subtitle="Three clinics. Same protocol. Call the one you can actually get to."
             />

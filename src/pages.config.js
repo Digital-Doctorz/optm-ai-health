@@ -152,6 +152,7 @@ export const PAGES = {
     "fibrosis-therapy": FibrosisTherapy,
     "Home": Home,
     "kolkata": Kolkata,
+    "kolkata-osteoarthritis-clinic": kolkataOsteoarthritisClinic,
     "panchkula": Panchkula,
     "LanguageTest": LanguageTest,
     "language-test": LanguageTest,

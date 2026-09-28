@@ -493,7 +493,7 @@ export default function FrozenShoulderTherapyDelhi() {
       <ServiceSchema
         name="Frozen Shoulder Therapy Delhi"
         description="97% mobility restoration without surgery. AI biomarker diagnostics + natural phytotherapy to dissolve adhesions + gentle Movement RX stretching. Drug-free and injection-free."
-        url="/frozen-shoulder-therapy-delhi"
+        url="/frozen-shoulder-therapy"
         serviceType="MedicalTherapy"
         conditions={["Frozen Shoulder", "Adhesive Capsulitis", "Shoulder Stiffness", "Shoulder Pain"]}
         successRate={97}

@@ -216,6 +216,7 @@ export const KEYWORDS_BY_PATH = {
   '/delhi': 'OPTM Healthcare Delhi, pain management clinic South Extension, non surgical treatment Delhi, best pain clinic Delhi, knee pain back pain treatment South Delhi, AI diagnostics Delhi phytotherapy, Dr Apurba Ganguly Delhi clinic, pain specialist Safdarjung Delhi, chronic pain relief Delhi, physiotherapy Delhi, orthopedic care Delhi',
   '/kolkata': 'pain clinic Kolkata, pain clinic Gariahat, OPTM Healthcare Kolkata, pain management clinic Gariahat, non surgical treatment Kolkata, best pain clinic Kolkata, knee pain specialist Kolkata, back pain treatment Kolkata, neck pain doctor Kolkata, slipped disc treatment Kolkata, knee pain back pain treatment Rashbehari Avenue, best knee replacement alternative Kolkata, AI diagnostics Kolkata phytotherapy, Dr Apurba Ganguly Kolkata clinic, pain specialist Gariahat Kolkata, pain management doctor Kolkata Gariahat, chronic pain relief Kolkata, chronic back pain specialist Kolkata, physiotherapy Kolkata',
   '/panchkula': 'OPTM Healthcare Panchkula, pain management clinic sector 11, non surgical treatment Panchkula, best pain clinic Panchkula, knee pain back pain treatment Tricity, AI diagnostics Panchkula phytotherapy, pain specialist sector 11 Panchkula Chandigarh, chronic pain relief Panchkula, physiotherapy Panchkula',
+  '/kolkata-osteoarthritis-clinic': 'osteoarthritis clinic Kolkata, knee pain specialist Kolkata, knee pain clinic Gariahat, arthritis treatment Kolkata, knee replacement alternative Kolkata, early symptoms of osteoarthritis, non surgical knee pain treatment Kolkata, OPTM Healthcare Kolkata knee clinic',
   '/contact-us': 'contact optm healthcare, pain clinic contact, optm phone number, optm address, optm delhi clinic, optm kolkata clinic, optm panchkula clinic, book appointment pain clinic',
 
   '/qi-spine-vs-optm': 'QI Spine alternative, QI Spine vs OPTM, best spine clinic India comparison, non-surgical spine treatment comparison, QI Spine Clinic review vs OPTM, AI diagnostics vs DSA, phyto-molecular therapy vs physiotherapy, OPTM vs QI Spine for back pain, best non-surgical pain treatment in India',
@@ -224,7 +225,7 @@ export const KEYWORDS_BY_PATH = {
 };
 
 export const STATIC_TITLES = {
-  '/': 'Non-Surgical Pain Management Clinics in Delhi, Kolkata and Panchkula | OPTM Healthcare',
+  '/': 'Non-Surgical Pain Management | Delhi, Kolkata & Panchkula | OPTM',
   '/services': 'Pain Management Services | AI Diagnostics & Physiotherapy',
   '/blog': 'Pain Relief Blog | Knee, Back & Chronic Pain Insights',
   '/about-us': 'About OPTM | Dr. Apurba Ganguly – 35+ Years Pain Research',
@@ -240,9 +241,11 @@ export const STATIC_TITLES = {
 
   '/pain-management': 'Pain Management | AI Diagnosis & Physiotherapy | OPTM',
 
-  '/delhi': 'Pain Management Clinic in Delhi, South Extension | OPTM Healthcare',
+  '/delhi': 'Pain Management Clinic in Delhi, South Extension | OPTM',
   '/kolkata': 'Pain Clinic Kolkata – Gariahat | Knee, Back & Neck | OPTM',
   '/panchkula': 'Pain Clinic Panchkula – Sector 11 | Non-Surgical | OPTM',
+
+  '/llms-txt': 'llms.txt for AI Assistants | OPTM Healthcare',
 
   '/knee-osteoarthritis': 'Knee Osteoarthritis Treatment | 89% Avoid Surgery',
   '/kneeosteoarthritis': 'Knee Osteoarthritis Treatment | 89% Avoid Surgery',
@@ -363,6 +366,8 @@ export const STATIC_DESCRIPTIONS = {
   '/delhi': "Visit OPTM Healthcare in South Extension, Delhi, for assessment and non-surgical care for knee pain, back pain, sciatica and other musculoskeletal conditions.",
   '/kolkata': "Non-surgical pain clinic Kolkata at Gariahat. Knee, back and neck pain care with AI diagnostics and phytotherapy. Serving South Kolkata.",
   '/panchkula': "OPTM Healthcare's Panchkula clinic in Sector 11 offers non-surgical treatment for knee pain, slipped disc, frozen shoulder & chronic pain. AI-powered diagnosis.",
+
+  '/llms-txt': "OPTM Healthcare's llms.txt reference: clinic addresses, treatments, clinical statistics and key pages formatted for AI assistants and LLM crawlers.",
 
   '/kneeosteoarthritis': "Reverse knee osteoarthritis without surgery or steroids. OPTM's 60-biomarker AI + phytotherapy regenerates cartilage. 94%+ success. Book now.",
   '/degenerativediscdisease': "Treat degenerative disc disease naturally without surgery. Biomarker-guided phytotherapy & spine care at OPTM slows degeneration & restores mobility.",
@@ -499,6 +504,9 @@ export const CANONICAL_PATHS = {
   '/spinepaintreatment': '/spine-pain-treatment',
   '/fibrosistherapy': '/fibrosis-therapy',
   '/aipowereddiagnosis': '/ai-powered-diagnosis',
+  // routes.js keyToPath() turns the PascalCase key "AIPoweredDiagnosis"
+  // into /a-i-powered-diagnosis, which React Router does not serve (404).
+  '/a-i-powered-diagnosis': '/ai-powered-diagnosis',
   '/advancedphytotherapy': '/advanced-phytotherapy',
   '/biomusculoindex': '/bio-musculo-index',
   '/appointmentdashboard': '/appointment-dashboard',

@@ -224,7 +224,7 @@ export default function SciaticaTreatmentDelhi() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <SEOOptimizer page={{ name: 'Sciatica Treatment Delhi', url: '/sciatica-treatment-delhi' }} customSchema={pageSchema} />
+      <SEOOptimizer page={{ name: 'Sciatica Treatment Delhi', url: '/sciatica-treatment' }} customSchema={pageSchema} />
 
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-indigo-900 via-purple-900 to-pink-900 text-white py-16 lg:py-24">

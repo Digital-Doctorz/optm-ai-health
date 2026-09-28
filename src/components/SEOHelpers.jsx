@@ -100,14 +100,14 @@ export const SitemapXmlContent = () => {
 
   <!-- SEO: Location Pages - High priority for local SEO -->
   <url>
-    <loc>https://optmhealthcare.com/pain-management-delhi</loc>
+    <loc>https://optmhealthcare.com/delhi</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://optmhealthcare.com/pain-management-kolkata</loc>
+    <loc>https://optmhealthcare.com/kolkata</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -137,7 +137,7 @@ export const SitemapXmlContent = () => {
   </url>
 
   <url>
-    <loc>https://optmhealthcare.com/Dr-Apurba-Ganguly</loc>
+    <loc>https://optmhealthcare.com/about-us</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -145,14 +145,14 @@ export const SitemapXmlContent = () => {
 
   <!-- Delhi Condition Pages -->
   <url>
-    <loc>https://optmhealthcare.com/delhi-osteoarthritis-clinic</loc>
+    <loc>https://optmhealthcare.com/osteoarthritis-clinic</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://optmhealthcare.com/best-slipped-disc-treatment-delhi</loc>
+    <loc>https://optmhealthcare.com/best-slipped-disc-treatment</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -167,7 +167,7 @@ export const SitemapXmlContent = () => {
   </url>
 
   <url>
-    <loc>https://optmhealthcare.com/best-slipped-disc-treatment-kolkata</loc>
+    <loc>https://optmhealthcare.com/best-slipped-disc-treatment</loc>
     <lastmod>2024-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

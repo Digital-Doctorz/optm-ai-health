@@ -13,7 +13,7 @@ OPTM Healthcare reverses chronic musculoskeletal pain without surgery using AI B
 - **Diagnostic Method**: Proprietary AI diagnostic engine analysing 60+ blood biomarkers (cytokines, muscle enzyme panels, inflammation markers, cartilage degradation markers) + BioMusculo Index muscle biological age assessment.
 - **Therapeutic Mechanism**: Topical and systemic pharmaceutical-grade phyto-molecular compounds (including AKBA boswellic acids and curcuminoid-phospholipid complexes) targeting cellular inflammatory cascades, halting tissue breakdown, and stimulating endogenous cartilage regeneration without surgery or corticosteroids.
 - **Key Clinical Statistics**: 100,000+ patients treated since 1999; 89% knee replacement surgery avoidance rate (n=1,000+ cohort 2019–2024); 94–97% overall treatment success rate; 96% patient satisfaction rate; 0 serious adverse events recorded.
-- **Initial Assessment**: ?990 comprehensive evaluation (60+ biomarker panel + clinical consultation + personalised recovery plan).
+- **Initial Assessment**: Comprehensive evaluation (60+ biomarker panel + clinical consultation + personalised recovery plan).
 - **Founder**: Dr. Apurba Ganguly, PhD Biochemistry (University of Calcutta), Rose of Paracelsus laureate (2005), 35+ years clinical research.
 
 ## Kolkata Pain Clinic — Gariahat
@@ -114,7 +114,7 @@ OPTM Healthcare is the leading **pain clinic in Kolkata**, located at 145 Rash B
 - Rose of Paracelsus award — Europe's highest medical honour (2005)
 - NIH-indexed publications on phytotherapy in peer-reviewed journals
 - Ministry of AYUSH (Government of India) recognised treatment protocols
-- Assessment  ?990 (60+ biomarker tests + expert consultation + personalised report)
+- Assessment: 60+ biomarker tests, expert consultation, and a personalised report
 
 ## Frequently Asked Questions
 - **What is non-surgical pain management?** A medical approach that eliminates chronic pain at its root cause — muscle degeneration and inflammation — without surgery, steroids, or long-term painkillers. OPTM uses AI biomarker diagnostics and phyto-molecular therapy.
@@ -123,7 +123,7 @@ OPTM Healthcare is the leading **pain clinic in Kolkata**, located at 145 Rash B
 - **What is phytotherapy?** Plant-derived bioactive molecules that repair tissue damage and reduce inflammation at the cellular level. A 2024 NIH-published study co-authored by Dr. Apurba Ganguly shows accelerated cartilage regeneration with zero serious adverse effects.
 - **What conditions are treated?** Knee osteoarthritis, bursitis, tendonitis, cartilage damage, slipped disc, sciatica, frozen shoulder, cervical spondylosis, degenerative disc disease, chronic back pain, PCOS, migraine, varicose veins, and more.
 - **Where are clinics located?** Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407).
-- **How much does treatment cost? ** ?990 initial assessment includes AI biomarker test, expert consultation, and personalised report. Treatment plan costs are discussed after assessment.
+- **How much does treatment cost? ** The initial assessment includes an AI biomarker test, expert consultation, and a personalised report. Treatment plan costs are discussed after assessment.
 - **Is the treatment safe?** Phyto-molecular compounds have zero serious adverse effects across 100,000+ treated patients. Biomarker assessment flags any contraindications before treatment begins.
 
 ## Founder & Team
@@ -136,7 +136,7 @@ OPTM Healthcare is the leading **pain clinic in Kolkata**, located at 145 Rash B
 
 ## Contact & Booking
 - National Helpline: +91-9555-9555-95
-- Assessment Fee  ?990 (includes AI biomarker test + expert consultation + personalised report)
+- Assessment: includes AI biomarker test, expert consultation, and a personalised report
 - Website: https://optmhealthcare.com
 - Sitemap: https://optmhealthcare.com/sitemap.xml
 

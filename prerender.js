@@ -28,7 +28,7 @@ import { fileURLToPath } from 'node:url';
 import express from 'express';
 import puppeteer from 'puppeteer';
 
-import { getAllIndexableRoutes, summarize } from './src/seo/routes.js';
+import { getAllPrerenderRoutes, summarize } from './src/seo/routes.js';
 import {
   injectRouteMetadataIntoHtml,
   sanitizeStaticHtml,
@@ -84,9 +84,9 @@ async function prerender() {
   console.log(`  • ${summary.indexable} indexable (pre-render targets)`);
   console.log(`  • ${summary.nonIndexable} non-indexable (noindex)`);
 
-  const routes = getAllIndexableRoutes();
+  const routes = getAllPrerenderRoutes();
   if (routes.length === 0) {
-    console.warn('⚠ No indexable routes to prerender. Aborting.');
+    console.warn('⚠ No routes to prerender. Aborting.');
     return;
   }
 

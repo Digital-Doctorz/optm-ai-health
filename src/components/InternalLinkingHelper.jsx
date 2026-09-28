@@ -25,7 +25,7 @@ export const keywordUrls = {
   "Pain Management Panchkula": "/pain-management",
   
   // Condition-specific keywords - All cities
-  "Osteoarthritis Treatment": "/delhi-osteoarthritis-clinic",
+  "Osteoarthritis Treatment": "/osteoarthritis-clinic",
   "Slipped Disc Treatment": "/best-slipped-disc-treatment",
   "Knee Pain Treatment": "/knee-joint-degeneration-therapy",
   "Back Pain Treatment": "/chronic-back-pain-treatment",

@@ -205,9 +205,9 @@ export default function KneeOsteoarthritisPage() {
           </div>
           <div className="grid sm:grid-cols-4 gap-4 text-center">
             {[
-              { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
-              { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
-              { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
+              { city: "Delhi", href: "/delhi", phone: "+91-11-4059-5555" },
+              { city: "Kolkata", href: "/kolkata", phone: "+91-33-4008-5555" },
+              { city: "Panchkula", href: "/panchkula", phone: "+91-99886-23407" },
             ].map(({ city, href, phone }) => (
               <Link key={city} to={href} className="bg-white rounded-xl border border-blue-200 p-4 hover:border-blue-400 hover:shadow-md transition-all">
                 <div className="font-bold text-blue-700 mb-1">{city}</div>

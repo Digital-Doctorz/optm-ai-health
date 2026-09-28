@@ -48,9 +48,9 @@ export default function SitemapPage() {
       icon: MapPin,
       title: "Clinic Locations",
       links: [
-        { url: "/pain-management-delhi", text: "Delhi Clinic – South Extension" },
-        { url: "/pain-management-kolkata", text: "Kolkata Clinic – Gariahat" },
-        { url: "/pain-management-panchkula", text: "Panchkula Clinic – Sector 11" },
+        { url: "/delhi", text: "Delhi Clinic – South Extension" },
+        { url: "/kolkata", text: "Kolkata Clinic – Gariahat" },
+        { url: "/panchkula", text: "Panchkula Clinic – Sector 11" },
       ]
     },
     {
@@ -78,13 +78,13 @@ export default function SitemapPage() {
             </Link>
           </li>
           <li>
-            <Link to="/best-slipped-disc-treatment-delhi" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
+            <Link to="/best-slipped-disc-treatment" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
               Slipped Disc Treatment
             </Link>
           </li>
           <li>
-            <Link to="/chronic-back-pain-treatment-delhi" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
+            <Link to="/chronic-back-pain-treatment" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
               Chronic Back Pain Care
             </Link>
@@ -96,49 +96,49 @@ export default function SitemapPage() {
             </Link>
           </li>
           <li>
-            <Link to="/delhi-osteoarthritis-clinic" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
+            <Link to="/osteoarthritis-clinic" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
               Osteoarthritis Clinic
             </Link>
           </li>
           <li>
-            <Link to="/knee-joint-degeneration-therapy-delhi" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
+            <Link to="/knee-joint-degeneration-therapy" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
               Knee Joint Degeneration
             </Link>
           </li>
           <li>
-            <Link to="/frozen-shoulder-therapy-delhi" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
+            <Link to="/frozen-shoulder-therapy" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
               Frozen Shoulder Therapy
             </Link>
           </li>
           <li>
-            <Link to="/clinic-for-ankle-heel-spur-kolkata" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
+            <Link to="/clinic-for-ankle-heel-spur" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
               Ankle & Heel Spur
             </Link>
           </li>
           <li>
-            <Link to="/fibrosis-massage-delhi" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
+            <Link to="/fibrosis-massage" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
               Fibrosis Massage Clinic
             </Link>
           </li>
           <li>
-            <Link to="/pcos-natural-treatment-delhi" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
+            <Link to="/pcos-natural-treatment" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
               PCOS Natural Treatment
             </Link>
           </li>
           <li>
-            <Link to="/urinary-incontinence-clinic-delhi" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
+            <Link to="/urinary-incontinence-clinic" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
               Urinary Incontinence
             </Link>
           </li>
           <li>
-            <Link to="/varicose-vein-relief-delhi" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
+            <Link to="/varicose-vein-relief" className="text-gray-700 hover:text-green-700 transition-colors flex items-center gap-2 group">
               <span className="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0" />
               Varicose Vein Relief
             </Link>
@@ -220,10 +220,8 @@ export default function SitemapPage() {
         { url: "/delhi", text: "Delhi Hub" },
         { url: "/kolkata", text: "Kolkata Hub" },
         { url: "/panchkula", text: "Panchkula Hub" },
-        { url: "/sciatica-treatment-delhi", text: "Sciatica Treatment Delhi" },
-        { url: "/sciatica-treatment-kolkata", text: "Sciatica Treatment Kolkata" },
-        { url: "/clinic-for-ankle-heel-spur-delhi", text: "Heel Spur Clinic Delhi" },
-        { url: "/clinic-for-ankle-heel-spur-panchkula", text: "Heel Spur Clinic Panchkula" },
+        { url: "/sciatica-treatment", text: "Sciatica Treatment" },
+        { url: "/clinic-for-ankle-heel-spur", text: "Heel Spur Clinic" },
         { url: "/fibrosis-massage-safety", text: "Fibrosis Massage Safety" },
         { url: "/knee-cartilage-repair", text: "Knee Cartilage Repair" },
         { url: "/knee-oa-reversal", text: "Knee OA Reversal" },

@@ -192,20 +192,20 @@ export default function PainManagementDelhiPage() {
   return (
     <>
       <BreadcrumbSchema 
-        breadcrumbs={[{ name: "Delhi Pain Management Clinic", url: "/pain-management-delhi" }]}
+        breadcrumbs={[{ name: "Delhi Pain Management Clinic", url: "/pain-management" }]}
       />
       <MedicalBusinessSchema location="delhi" />
       <ServiceSchema
         name="Pain Management – Delhi"
         description="AI-powered non-surgical pain treatment at South Extension, New Delhi. Covers knee osteoarthritis, back pain, sciatica, frozen shoulder, and more."
-        url="/pain-management-delhi"
+        url="/pain-management"
         conditions={["Knee Osteoarthritis","Chronic Back Pain","Sciatica","Cervical Spondylosis","Frozen Shoulder"]}
         locations={["delhi"]}
         successRate={89}
       />
       <HighTrafficKeywords city="Delhi" />
       <SEOOptimizer
-        page={{ name: 'Pain Management Delhi', url: '/pain-management-delhi' }}
+        page={{ name: 'Pain Management Delhi', url: '/pain-management' }}
         faqData={[{
           question: "What makes OPTM AI Health different from other pain clinics in Delhi?",
           answer: "We use advanced AI-powered muscle testing and biomarker analysis to identify the root cause of pain, not just treat symptoms. Our approach has helped over 5,000 patients avoid surgery."

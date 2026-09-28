@@ -192,20 +192,20 @@ export default function PainManagementKolkataPage() {
   return (
     <>
       <BreadcrumbSchema 
-        breadcrumbs={[{ name: "Kolkata Pain Management Clinic", url: "/pain-management-kolkata" }]}
+        breadcrumbs={[{ name: "Kolkata Pain Management Clinic", url: "/pain-management" }]}
       />
       <MedicalBusinessSchema location="kolkata" />
       <ServiceSchema
         name="Pain Management – Kolkata"
         description="AI-powered non-surgical pain treatment at Ballygunge, Kolkata. Covers knee osteoarthritis, back pain, sciatica, frozen shoulder, and more."
-        url="/pain-management-kolkata"
+        url="/pain-management"
         conditions={["Knee Osteoarthritis","Chronic Back Pain","Sciatica","Cervical Spondylosis","Frozen Shoulder"]}
         locations={["kolkata"]}
         successRate={88}
       />
       <HighTrafficKeywords city="Kolkata" />
       <SEOOptimizer
-        page={{ name: 'Pain Management Kolkata', url: '/pain-management-kolkata' }}
+        page={{ name: 'Pain Management Kolkata', url: '/pain-management' }}
         faqData={[{
           question: "What makes OPTM AI Health different from other pain clinics in Kolkata?",
           answer: "We use advanced AI-powered muscle testing and biomarker analysis to identify the root cause of pain, not just treat symptoms. Our approach has helped over 3,500 patients avoid surgery."
