@@ -141,6 +141,13 @@
 /pain-management-kolkata /kolkata 301!
 /pain-management-panchkula /panchkula 301!
 
+# Orphan static duplicate of the phytomedicine blog post -> canonical post
+/knee-phytomedicine.html /blog/knee-pain-phytomedicine-heals-without-surgery 301!
+/knee-phytomedicine /blog/knee-pain-phytomedicine-heals-without-surgery 301!
+
+# Naive PascalCase -> kebab artifact (React Router only serves the kebab path)
+/a-i-powered-diagnosis /ai-powered-diagnosis 301!
+
 # Missing assets to real 404 (not SPA shell)
 /pdf/*  /404.html  404!
 

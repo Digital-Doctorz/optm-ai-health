@@ -492,7 +492,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
       <ServiceSchema
         name="Best Slipped Disc Treatment Delhi"
         description="95% success rate in avoiding surgery for slipped disc. AI biomarker diagnostics + natural phytotherapy for nerve inflammation + Movement RX spinal rehabilitation. 8,000+ disc cases resolved."
-        url="/best-slipped-disc-treatment-delhi"
+        url="/best-slipped-disc-treatment"
         serviceType="MedicalTherapy"
         conditions={["Slipped Disc", "Herniated Disc", "Disc Prolapse", "Lumbar Disc Disease", "Cervical Disc Herniation"]}
         successRate={95}

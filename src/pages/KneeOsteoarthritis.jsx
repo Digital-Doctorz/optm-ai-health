@@ -602,9 +602,9 @@ export default function KneeOsteoarthritis() {
               </div>
               <div className="grid sm:grid-cols-4 gap-4 text-center">
                 {[
-                  { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
-                  { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
-                  { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
+                  { city: "Delhi", href: "/delhi", phone: "+91-11-4059-5555" },
+                  { city: "Kolkata", href: "/kolkata", phone: "+91-33-4008-5555" },
+                  { city: "Panchkula", href: "/panchkula", phone: "+91-99886-23407" },
                                   ].map(({ city, href, phone }) => (
                   <Link key={city} to={href} className="bg-white rounded-xl border border-blue-200 p-4 hover:border-blue-400 hover:shadow-md transition-all">
                     <div className="font-bold text-blue-700 mb-1">{city}</div>
@@ -623,7 +623,7 @@ export default function KneeOsteoarthritis() {
             <div className="max-w-6xl mx-auto">
               <h2 className="text-3xl font-bold text-center mb-12">Find Knee Osteoarthritis Treatment Near You</h2>
               <div className="grid md:grid-cols-3 gap-8">
-                <Link to="/knee-joint-degeneration-therapy-delhi" className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all group">
+                <Link to="/delhi" className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all group">
                   <div className="flex items-center mb-4">
                     <MapPin className="w-6 h-6 text-red-500 mr-2" />
                     <h3 className="text-xl font-bold group-hover:text-blue-600">Delhi Clinic</h3>
@@ -632,7 +632,7 @@ export default function KneeOsteoarthritis() {
                   <span className="text-blue-600 font-semibold flex items-center">View Delhi Services <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" /></span>
                 </Link>
                 
-                <Link to="/knee-joint-degeneration-therapy-kolkata" className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all group">
+                <Link to="/kolkata" className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all group">
                   <div className="flex items-center mb-4">
                     <MapPin className="w-6 h-6 text-green-500 mr-2" />
                     <h3 className="text-xl font-bold group-hover:text-blue-600">Kolkata Clinic</h3>
@@ -641,7 +641,7 @@ export default function KneeOsteoarthritis() {
                   <span className="text-blue-600 font-semibold flex items-center">View Kolkata Services <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" /></span>
                 </Link>
 
-                <Link to="/knee-joint-degeneration-therapy-panchkula" className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all group">
+                <Link to="/panchkula" className="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all group">
                   <div className="flex items-center mb-4">
                     <MapPin className="w-6 h-6 text-purple-500 mr-2" />
                     <h3 className="text-xl font-bold group-hover:text-blue-600">Panchkula Clinic</h3>

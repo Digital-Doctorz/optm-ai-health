@@ -121,9 +121,9 @@ const LayoutContent = ({ children, currentPageName }) => {
   }, [pathname]);
 
   const locations = [
-    { name: t('nav.delhiClinic'), href: "/pain-management-delhi" },
-    { name: t('nav.kolkataClinic'), href: "/pain-management-kolkata" },
-    { name: t('nav.panchkulaClinic'), href: "/pain-management-panchkula" },
+    { name: t('nav.delhiClinic'), href: "/delhi" },
+    { name: t('nav.kolkataClinic'), href: "/kolkata" },
+    { name: t('nav.panchkulaClinic'), href: "/panchkula" },
   ];
   const cityHubs = [
     { name: t('nav.delhi'), href: "/delhi" },
@@ -684,7 +684,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                     <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
                   </div>
                   <div>
-                    <Link to="/pain-management-delhi" className="text-white font-semibold text-sm hover:text-green-400 transition-colors">Delhi – South Extension</Link>
+                    <Link to="/delhi" className="text-white font-semibold text-sm hover:text-green-400 transition-colors">Delhi – South Extension</Link>
                     <p className="text-gray-400 text-xs mt-0.5 leading-relaxed">F-38, Block-F, South Extension-1, New Delhi</p>
                     <a href="tel:+911140595555" className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">+91-11-4059-5555</a>
                   </div>
@@ -694,7 +694,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                     <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
                   </div>
                   <div>
-                    <Link to="/pain-management-kolkata" className="text-white font-semibold text-sm hover:text-green-400 transition-colors">Kolkata – Gariahat</Link>
+                    <Link to="/kolkata" className="text-white font-semibold text-sm hover:text-green-400 transition-colors">Kolkata – Gariahat</Link>
                     <p className="text-gray-400 text-xs mt-0.5 leading-relaxed">145, Rash Behari Avenue, Gariahat, Kolkata</p>
                     <a href="tel:+913340085555" className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">+91-33-4008-5555</a>
                   </div>
@@ -704,7 +704,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                     <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
                   </div>
                   <div>
-                    <Link to="/pain-management-panchkula" className="text-white font-semibold text-sm hover:text-green-400 transition-colors">Panchkula – Sector 11</Link>
+                    <Link to="/panchkula" className="text-white font-semibold text-sm hover:text-green-400 transition-colors">Panchkula – Sector 11</Link>
                     <p className="text-gray-400 text-xs mt-0.5 leading-relaxed">1003, Sector 11, Near Golf Club, Panchkula</p>
                     <a href="tel:+919988623407" className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">+91-99886-23407</a>
                   </div>

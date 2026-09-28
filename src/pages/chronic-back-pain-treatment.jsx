@@ -323,19 +323,19 @@ export default function ChronicBackPainTreatmentDelhi() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8">
         <h2 className="text-2xl font-bold text-gray-900 mb-6">Related spine care at South Extension</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          <Link to="/pain-management-delhi" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
+          <Link to="/delhi" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
             <span className="text-gray-700 group-hover:text-blue-700 font-medium">Delhi Pain Management Clinic</span>
             <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-blue-600 transition" />
           </Link>
-          <Link to="/best-slipped-disc-treatment-delhi" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
+          <Link to="/best-slipped-disc-treatment" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
             <span className="text-gray-700 group-hover:text-blue-700 font-medium">Slipped Disc Treatment Delhi</span>
             <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-blue-600 transition" />
           </Link>
-          <Link to="/delhi-osteoarthritis-clinic" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
+          <Link to="/osteoarthritis-clinic" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
             <span className="text-gray-700 group-hover:text-blue-700 font-medium">Osteoarthritis Clinic Delhi</span>
             <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-blue-600 transition" />
           </Link>
-          <Link to="/knee-joint-degeneration-therapy-delhi" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
+          <Link to="/knee-joint-degeneration-therapy" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition group">
             <span className="text-gray-700 group-hover:text-blue-700 font-medium">Knee Degeneration Therapy</span>
             <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-blue-600 transition" />
           </Link>
@@ -348,7 +348,7 @@ export default function ChronicBackPainTreatmentDelhi() {
 
       {/* Breadcrumb */}<BreadcrumbSchema breadcrumbs={[
   { name: "Chronic Pain", url: "/chronic-pain-treatment" },
-  { name: "Back Pain Treatment Delhi", url: "/chronic-back-pain-treatment-delhi" }
+  { name: "Back Pain Treatment Delhi", url: "/chronic-back-pain-treatment" }
 ]} />
 
       

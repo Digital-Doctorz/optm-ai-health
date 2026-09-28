@@ -64,7 +64,7 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 - [Sciatica](https://optmhealthcare.com/sciatica): Sciatic nerve pain management
 - [Degenerative Disc Disease](https://optmhealthcare.com/degenerative-disc-disease): Spinal disc treatment
 - [Chronic Pain](https://optmhealthcare.com/chronic-pain-treatment): Root-cause pain care without surgery
-- [Frozen Shoulder](https://optmhealthcare.com/frozen-shoulder-therapy-delhi): Adhesive capsulitis treatment
+- [Frozen Shoulder](https://optmhealthcare.com/frozen-shoulder-therapy): Adhesive capsulitis treatment
 
 ## AI Technology
 - [AI Powered Diagnosis](https://optmhealthcare.com/ai-powered-diagnosis): 60+ blood biomarker + AI analysis
@@ -72,15 +72,15 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 
 ## City-Specific Treatment Pages
 - [Knee Pain Treatment](https://optmhealthcare.com/knee-pain-treatment): AI knee OA treatment
-- [Sciatica Treatment Delhi](https://optmhealthcare.com/sciatica-treatment-delhi): Non-surgical sciatica at Delhi
-- [Frozen Shoulder Delhi](https://optmhealthcare.com/frozen-shoulder-therapy-delhi): Adhesive capsulitis at Delhi
+- [Sciatica Treatment Delhi](https://optmhealthcare.com/sciatica-treatment): Non-surgical sciatica at Delhi
+- [Frozen Shoulder Delhi](https://optmhealthcare.com/frozen-shoulder-therapy): Adhesive capsulitis at Delhi
 - [Rheumatoid Arthritis Treatment](https://optmhealthcare.com/treatments): Non-surgical RA and joint-pain care
-- [Pain Management Delhi](https://optmhealthcare.com/pain-management-delhi): Delhi clinic hub
+- [Pain Management Delhi](https://optmhealthcare.com/delhi): Delhi clinic hub
 
 ## Clinic Locations
-- [Delhi Clinic](https://optmhealthcare.com/pain-management-delhi): F-38, Block-F, South Extension-1, New Delhi 110049 | +91-11-4059-5555
-- [Kolkata Clinic](https://optmhealthcare.com/pain-management-kolkata): 145, Rash Behari Avenue, Gariahat, Kolkata 700029 | +91-33-4008-5555
-- [Panchkula Clinic](https://optmhealthcare.com/pain-management-panchkula): 1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109 | +91-99886-23407
+- [Delhi Clinic](https://optmhealthcare.com/delhi): F-38, Block-F, South Extension-1, New Delhi 110049 | +91-11-4059-5555
+- [Kolkata Clinic](https://optmhealthcare.com/kolkata): 145, Rash Behari Avenue, Gariahat, Kolkata 700029 | +91-33-4008-5555
+- [Panchkula Clinic](https://optmhealthcare.com/panchkula): 1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109 | +91-99886-23407
 
 ## About
 - [About OPTM](https://optmhealthcare.com/about-us): Company history and mission
@@ -152,9 +152,9 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 
           <h2>Clinic Locations</h2>
           <ul>
-            <li><a href="https://optmhealthcare.com/pain-management-delhi">Delhi Clinic</a> — F-38, Block-F, South Extension-1, New Delhi 110049, Phone: +91-11-4059-5555</li>
-            <li><a href="https://optmhealthcare.com/pain-management-kolkata">Kolkata Clinic</a> — 145, Rash Behari Avenue, Gariahat, Kolkata 700029, Phone: +91-33-4008-5555</li>
-            <li><a href="https://optmhealthcare.com/pain-management-panchkula">Panchkula Clinic</a> — 1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109, Phone: +91-99886-23407</li>
+            <li><a href="https://optmhealthcare.com/delhi">Delhi Clinic</a> — F-38, Block-F, South Extension-1, New Delhi 110049, Phone: +91-11-4059-5555</li>
+            <li><a href="https://optmhealthcare.com/kolkata">Kolkata Clinic</a> — 145, Rash Behari Avenue, Gariahat, Kolkata 700029, Phone: +91-33-4008-5555</li>
+            <li><a href="https://optmhealthcare.com/panchkula">Panchkula Clinic</a> — 1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109, Phone: +91-99886-23407</li>
           </ul>
 
           <h2>About OPTM Healthcare</h2>

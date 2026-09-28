@@ -192,20 +192,20 @@ export default function PainManagementPanchkulaPage() {
   return (
     <>
       <BreadcrumbSchema 
-        breadcrumbs={[{ name: "Panchkula Pain Management Clinic", url: "/pain-management-panchkula" }]}
+        breadcrumbs={[{ name: "Panchkula Pain Management Clinic", url: "/pain-management" }]}
       />
       <MedicalBusinessSchema location="panchkula" />
       <ServiceSchema
         name="Pain Management – Panchkula"
         description="AI-powered non-surgical pain treatment at Sector 20, Panchkula. Covers knee osteoarthritis, back pain, sciatica, frozen shoulder, and more."
-        url="/pain-management-panchkula"
+        url="/pain-management"
         conditions={["Knee Osteoarthritis","Chronic Back Pain","Sciatica","Cervical Spondylosis","Frozen Shoulder"]}
         locations={["panchkula"]}
         successRate={87}
       />
       <HighTrafficKeywords city="Panchkula" />
       <SEOOptimizer
-        page={{ name: 'Pain Management Panchkula', url: '/pain-management-panchkula' }}
+        page={{ name: 'Pain Management Panchkula', url: '/pain-management' }}
         faqData={[{
           question: "What makes OPTM AI Health different from other pain clinics in Panchkula?",
           answer: "We use advanced AI-powered muscle testing and biomarker analysis to identify the root cause of pain, not just treat symptoms. Our approach has helped over 2,000 patients avoid surgery."

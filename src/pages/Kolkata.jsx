@@ -127,17 +127,17 @@ export default function Kolkata() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
               { name: "Knee Osteoarthritis", url: "/kolkata-osteoarthritis-clinic" },
-              { name: "Chronic Back Pain", url: "/chronic-back-pain-treatment-kolkata" },
-              { name: "Slipped Disc", url: "/best-slipped-disc-treatment-kolkata" },
-              { name: "Frozen Shoulder", url: "/frozen-shoulder-therapy-kolkata" },
-              { name: "Knee Joint Degeneration", url: "/knee-joint-degeneration-therapy-kolkata" },
-              { name: "Pain Management", url: "/pain-management-kolkata" },
-              { name: "Sciatica", url: "/sciatica-treatment-kolkata" },
-              { name: "Fibrosis & Massage Therapy", url: "/fibrosis-massage-kolkata" },
-              { name: "Varicose Veins", url: "/varicose-vein-relief-kolkata" },
-              { name: "PCOS", url: "/pcos-natural-treatment-kolkata" },
-              { name: "Urinary Incontinence", url: "/urinary-incontinence-clinic-kolkata" },
-              { name: "Ankle & Heel Spur", url: "/clinic-for-ankle-heel-spur-kolkata" }
+              { name: "Chronic Back Pain", url: "/chronic-back-pain-treatment" },
+              { name: "Slipped Disc", url: "/best-slipped-disc-treatment" },
+              { name: "Frozen Shoulder", url: "/frozen-shoulder-therapy" },
+              { name: "Knee Joint Degeneration", url: "/knee-joint-degeneration-therapy" },
+              { name: "Pain Management", url: "/kolkata" },
+              { name: "Sciatica", url: "/sciatica-treatment" },
+              { name: "Fibrosis & Massage Therapy", url: "/fibrosis-massage" },
+              { name: "Varicose Veins", url: "/varicose-vein-relief" },
+              { name: "PCOS", url: "/pcos-natural-treatment" },
+              { name: "Urinary Incontinence", url: "/urinary-incontinence-clinic" },
+              { name: "Ankle & Heel Spur", url: "/clinic-for-ankle-heel-spur" }
             ].map((condition, i) => (
               <Link key={i} to={condition.url} className="flex items-center justify-between p-4 bg-gray-50 rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
                 <span className="text-gray-700 group-hover:text-purple-700 font-medium">{condition.name}</span>

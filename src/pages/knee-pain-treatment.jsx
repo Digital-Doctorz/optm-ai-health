@@ -257,11 +257,11 @@ export default function KneePainTreatmentDelhi() {
           <div className="flex flex-wrap justify-center gap-3">
             {[
               ["/non-surgical-knee-guide", "← Non-Surgical Guide"],
-              ["/pain-management-delhi", "Delhi Clinic (Full)"],
+              ["/delhi", "Delhi Clinic (Full)"],
               ["/knee-oa-natural-treatment", "OA Natural Treatment"],
               ["/avoid-knee-replacement", "Avoid Knee Replacement"],
-              ["/delhi-osteoarthritis-clinic", "Osteoarthritis Clinic Delhi"],
-              ["/knee-joint-degeneration-therapy-delhi", "Knee Degeneration Therapy Delhi"],
+              ["/osteoarthritis-clinic", "Osteoarthritis Clinic Delhi"],
+              ["/knee-joint-degeneration-therapy", "Knee Degeneration Therapy Delhi"],
             ].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-green-50 text-green-700 rounded-full text-sm font-medium hover:bg-green-100 border border-green-200 transition-colors">{label}</Link>
             ))}

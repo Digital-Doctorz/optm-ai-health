@@ -49,3 +49,6 @@ base44/.app.jsonc
 
 # Diagnostic run output (regenerated on each prerender-diag run)
 scripts/diag-results.json
+
+# SEO audit output (regenerated on each `node scripts/seo-audit.cjs` run)
+scripts/seo-audit-report.json

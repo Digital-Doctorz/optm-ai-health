@@ -96,9 +96,9 @@ export default function StaticGEOSchema() {
         // ── MEDICAL CLINICS ───────────────────────────────────────────
         {
           "@type": "MedicalClinic",
-          "@id": "https://optmhealthcare.com/pain-management-delhi#clinic",
+          "@id": "https://optmhealthcare.com/delhi#clinic",
           "name": "OPTM Healthcare - Delhi",
-          "url": "https://optmhealthcare.com/pain-management-delhi",
+          "url": "https://optmhealthcare.com/delhi",
           "telephone": "+91-11-4059-5555",
           "address": {
             "@type": "PostalAddress",
@@ -127,9 +127,9 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "MedicalClinic",
-          "@id": "https://optmhealthcare.com/pain-management-kolkata#clinic",
+          "@id": "https://optmhealthcare.com/kolkata#clinic",
           "name": "OPTM Healthcare - Kolkata",
-          "url": "https://optmhealthcare.com/pain-management-kolkata",
+          "url": "https://optmhealthcare.com/kolkata",
           "telephone": "+91-33-4008-5555",
           "address": {
             "@type": "PostalAddress",
@@ -152,9 +152,9 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "MedicalClinic",
-          "@id": "https://optmhealthcare.com/pain-management-panchkula#clinic",
+          "@id": "https://optmhealthcare.com/panchkula#clinic",
           "name": "OPTM Healthcare - Panchkula",
-          "url": "https://optmhealthcare.com/pain-management-panchkula",
+          "url": "https://optmhealthcare.com/panchkula",
           "telephone": "+91-99886-23407",
           "address": {
             "@type": "PostalAddress",

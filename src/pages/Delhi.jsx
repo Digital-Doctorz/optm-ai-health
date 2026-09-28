@@ -119,18 +119,18 @@ export default function Delhi() {
               <h2 className="text-3xl md:text-4xl font-bold text-center mb-8">Conditions Treated at OPTM Delhi</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                 {[
-                  { name: "Knee Osteoarthritis", url: "/delhi-osteoarthritis-clinic" },
-                  { name: "Chronic Back Pain", url: "/chronic-back-pain-treatment-delhi" },
-                  { name: "Slipped Disc", url: "/best-slipped-disc-treatment-delhi" },
-                  { name: "Frozen Shoulder", url: "/frozen-shoulder-therapy-delhi" },
-                  { name: "Knee Joint Degeneration", url: "/knee-joint-degeneration-therapy-delhi" },
-                  { name: "Sciatica", url: "/sciatica-treatment-delhi" },
-                  { name: "Fibrosis & Massage Therapy", url: "/fibrosis-massage-delhi" },
-                  { name: "Varicose Veins", url: "/varicose-vein-relief-delhi" },
-                  { name: "PCOS", url: "/pcos-natural-treatment-delhi" },
-                  { name: "Urinary Incontinence", url: "/urinary-incontinence-clinic-delhi" },
+                  { name: "Knee Osteoarthritis", url: "/osteoarthritis-clinic" },
+                  { name: "Chronic Back Pain", url: "/chronic-back-pain-treatment" },
+                  { name: "Slipped Disc", url: "/best-slipped-disc-treatment" },
+                  { name: "Frozen Shoulder", url: "/frozen-shoulder-therapy" },
+                  { name: "Knee Joint Degeneration", url: "/knee-joint-degeneration-therapy" },
+                  { name: "Sciatica", url: "/sciatica-treatment" },
+                  { name: "Fibrosis & Massage Therapy", url: "/fibrosis-massage" },
+                  { name: "Varicose Veins", url: "/varicose-vein-relief" },
+                  { name: "PCOS", url: "/pcos-natural-treatment" },
+                  { name: "Urinary Incontinence", url: "/urinary-incontinence-clinic" },
                   { name: "Knee Pain", url: "/knee-pain-treatment" },
-                  { name: "Ankle & Heel Spur", url: "/clinic-for-ankle-heel-spur-delhi" }
+                  { name: "Ankle & Heel Spur", url: "/clinic-for-ankle-heel-spur" }
                 ].map((condition, i) => (
                   <Link key={i} to={condition.url} className="flex items-center justify-between p-4 bg-gray-50 rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
                     <span className="text-gray-700 group-hover:text-purple-700 font-medium">{condition.name}</span>
