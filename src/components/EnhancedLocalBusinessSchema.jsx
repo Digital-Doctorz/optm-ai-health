@@ -97,12 +97,6 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
           { "@type": "City", "name": "Faridabad" }
         ],
         "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+South+Extension+Delhi",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "2000",
-          "bestRating": "5"
-        },
           "parentOrganization": {
             "@type": "MedicalOrganization",
             "@id": "https://optmhealthcare.com/#organization"
@@ -157,12 +151,6 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
           { "@type": "City", "name": "Dhakuria" }
         ],
         "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Gariahat+Kolkata",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "2000",
-          "bestRating": "5"
-        },
         "parentOrganization": {
           "@type": "MedicalOrganization",
           "@id": "https://optmhealthcare.com/#organization"
@@ -215,12 +203,6 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
           { "@type": "City", "name": "Zirakpur" }
         ],
         "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Panchkula+Sector+11",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "2000",
-          "bestRating": "5"
-        },
         "parentOrganization": {
           "@type": "MedicalOrganization",
           "@id": "https://optmhealthcare.com/#organization"

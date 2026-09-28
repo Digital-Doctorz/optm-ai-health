@@ -48,10 +48,9 @@ export default function StaticGEOSchema() {
             "https://www.linkedin.com/company/optm-health-care",
             "https://www.crunchbase.com/organization/optm-health-care"
           ],
-          
-
         },
-        
+
+        // ── WEBSITE ───────────────────────────────────────────────────
         {
           "@type": "WebSite",
           "@id": "https://optmhealthcare.com/#website",
@@ -96,9 +95,9 @@ export default function StaticGEOSchema() {
         // ── MEDICAL CLINICS ───────────────────────────────────────────
         {
           "@type": "MedicalClinic",
-          "@id": "https://optmhealthcare.com/delhi#clinic",
+          "@id": "https://optmhealthcare.com/pain-management-delhi#clinic",
           "name": "OPTM Healthcare - Delhi",
-          "url": "https://optmhealthcare.com/delhi",
+          "url": "https://optmhealthcare.com/pain-management-delhi",
           "telephone": "+91-11-4059-5555",
           "address": {
             "@type": "PostalAddress",
@@ -127,9 +126,9 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "MedicalClinic",
-          "@id": "https://optmhealthcare.com/kolkata#clinic",
+          "@id": "https://optmhealthcare.com/pain-management-kolkata#clinic",
           "name": "OPTM Healthcare - Kolkata",
-          "url": "https://optmhealthcare.com/kolkata",
+          "url": "https://optmhealthcare.com/pain-management-kolkata",
           "telephone": "+91-33-4008-5555",
           "address": {
             "@type": "PostalAddress",
@@ -152,9 +151,9 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "MedicalClinic",
-          "@id": "https://optmhealthcare.com/panchkula#clinic",
+          "@id": "https://optmhealthcare.com/pain-management-panchkula#clinic",
           "name": "OPTM Healthcare - Panchkula",
-          "url": "https://optmhealthcare.com/panchkula",
+          "url": "https://optmhealthcare.com/pain-management-panchkula",
           "telephone": "+91-99886-23407",
           "address": {
             "@type": "PostalAddress",
@@ -292,32 +291,6 @@ export default function StaticGEOSchema() {
           "url": "https://optmhealthcare.com/ai-powered-diagnosis",
           "description": "Machine learning diagnostic system that analyses patient biomarkers, imaging data, and clinical history to identify the root cellular and metabolic causes of musculoskeletal pain, enabling precision non-surgical treatment planning.",
           "provider": { "@id": "https://optmhealthcare.com/#organization" }
-        },
-
-        // ── PATIENT REVIEWS ───────────────────────────────────────────
-        {
-          "@type": "Review",
-          "itemReviewed": { "@id": "https://optmhealthcare.com/#organization" },
-          "author": { "@type": "Person", "name": "Rajesh Kumar" },
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-          "reviewBody": "I was told I needed knee replacement surgery. After 3 months of treatment at OPTM Delhi, my pain is 90% gone and I can walk normally. Truly life-changing.",
-          "datePublished": "2024-08-15"
-        },
-        {
-          "@type": "Review",
-          "itemReviewed": { "@id": "https://optmhealthcare.com/#organization" },
-          "author": { "@type": "Person", "name": "Sunita Sharma" },
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-          "reviewBody": "Suffered from chronic back pain and slipped disc for 5 years. OPTM's non-surgical treatment gave me my life back. No surgery, no side effects.",
-          "datePublished": "2024-09-22"
-        },
-        {
-          "@type": "Review",
-          "itemReviewed": { "@id": "https://optmhealthcare.com/#organization" },
-          "author": { "@type": "Person", "name": "Priya Banerjee" },
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-          "reviewBody": "Frozen shoulder for 2 years, couldn't lift my arm. After OPTM Kolkata treatment, I have full mobility back. Highly recommend.",
-          "datePublished": "2024-10-05"
         }
       ]
     };
