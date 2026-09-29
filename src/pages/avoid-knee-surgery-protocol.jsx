@@ -122,34 +122,46 @@ export default function AvoidKneeSurgeryProtocol() {
               <p className="text-gray-600 mb-6">Get the complete scientific breakdown + patient case studies</p>
               
               <form onSubmit={handleFormSubmit} className="space-y-4">
-                <input
-                  type="text"
-                  placeholder="Your Name"
-                  value={name}
-                  onChange={(e) => setName(e.target.value)}
-                  required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent text-gray-900"
-                />
-                <input
-                  type="email"
-                  placeholder="Your Best Email"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent text-gray-900"
-                />
-                <select
-                  value={city}
-                  onChange={(e) => setCity(e.target.value)}
-                  required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent text-gray-900"
-                >
-                  <option value="">Select Your City</option>
-                  <option value="Delhi">Delhi</option>
-                  <option value="Kolkata">Kolkata</option>
-                  <option value="Panchkula">Panchkula</option>
-                  <option value="Other">Other</option>
-                </select>
+                <div>
+                  <label htmlFor="aksp-name" className="block text-sm font-semibold text-gray-700 mb-1">Your Name</label>
+                  <input
+                    id="aksp-name"
+                    type="text"
+                    placeholder="Your Name"
+                    value={name}
+                    onChange={(e) => setName(e.target.value)}
+                    required
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent text-gray-900"
+                  />
+                </div>
+                <div>
+                  <label htmlFor="aksp-email" className="block text-sm font-semibold text-gray-700 mb-1">Your Best Email</label>
+                  <input
+                    id="aksp-email"
+                    type="email"
+                    placeholder="Your Best Email"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    required
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent text-gray-900"
+                  />
+                </div>
+                <div>
+                  <label htmlFor="aksp-city" className="block text-sm font-semibold text-gray-700 mb-1">Your City</label>
+                  <select
+                    id="aksp-city"
+                    value={city}
+                    onChange={(e) => setCity(e.target.value)}
+                    required
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent text-gray-900"
+                  >
+                    <option value="">Select Your City</option>
+                    <option value="Delhi">Delhi</option>
+                    <option value="Kolkata">Kolkata</option>
+                    <option value="Panchkula">Panchkula</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
                 <button
                   type="submit"
                   className="w-full bg-gradient-to-r from-red-600 to-orange-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:from-red-700 hover:to-orange-700 transition-all shadow-lg"
