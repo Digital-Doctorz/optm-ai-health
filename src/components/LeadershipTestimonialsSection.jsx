@@ -187,7 +187,7 @@ export default function LeadershipTestimonialsSection() {
                     
                     <div className="relative z-10">
                       {/* Star Rating */}
-                      <div className="flex items-center mb-3" aria-label={`Rating: 5 out of 5 stars`}>
+                      <div className="flex items-center mb-3" role="img" aria-label="Rating: 5 out of 5 stars">
                         {[...Array(5)].map((_, i) => (
                           <Star key={i} className="w-3 h-3 fill-current text-yellow-400" aria-hidden="true" />
                         ))}

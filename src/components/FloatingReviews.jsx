@@ -67,7 +67,7 @@ export default function FloatingReviews() {
             </div>
           </div>
           
-          <div className="flex mb-1.5" aria-label={`Rating: ${reviews[activeReview].rating} out of 5 stars`}>
+          <div className="flex mb-1.5" role="img" aria-label={`Rating: ${reviews[activeReview].rating} out of 5 stars`}>
             {[...Array(5)].map((_, i) => (
               <Star key={i} className="w-3 h-3 fill-current text-yellow-400" aria-hidden="true" />
             ))}

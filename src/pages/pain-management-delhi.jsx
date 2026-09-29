@@ -313,7 +313,10 @@ export default function PainManagementDelhiPage() {
               {heroSlides.map((_, index) => (
                 <button
                   key={index}
+                  type="button"
                   onClick={() => setActiveSlide(index)}
+                  aria-label={`Go to slide ${index + 1}`}
+                  aria-current={activeSlide === index}
                   className={`w-2 h-2 sm:w-3 sm:h-3 rounded-full transition-all duration-300 ${
                     activeSlide === index
                       ? 'bg-blue-600 w-6 sm:w-8'

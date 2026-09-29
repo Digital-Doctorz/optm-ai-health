@@ -183,6 +183,7 @@ export default function BlogPage() {
           <div className="relative w-full md:flex-1">
             <Search className="absolute left-6 top-1/2 -translate-y-1/2 w-6 h-6 text-[#00C853]" />
             <Input
+              aria-label="Search articles, treatments, or symptoms"
               placeholder="Search articles, treatments, or symptoms..."
               className="pl-16 h-16 text-xl border-none focus:ring-0 bg-slate-100/50 rounded-2xl placeholder:text-slate-400 font-medium"
               value={searchTerm}
@@ -194,7 +195,7 @@ export default function BlogPage() {
                <SlidersHorizontal className="w-6 h-6" />
              </div>
             <Select value={categoryFilter} onValueChange={setCategoryFilter}>
-              <SelectTrigger className="w-full md:w-[280px] h-16 bg-slate-900 text-white border-none rounded-2xl text-lg font-black uppercase tracking-widest px-8 shadow-xl">
+              <SelectTrigger aria-label="Filter articles by category" className="w-full md:w-[280px] h-16 bg-slate-900 text-white border-none rounded-2xl text-lg font-black uppercase tracking-widest px-8 shadow-xl">
                 <SelectValue placeholder="All Categories" />
               </SelectTrigger>
               <SelectContent className="rounded-2xl border-none shadow-2xl">
@@ -259,6 +260,7 @@ export default function BlogPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-5 max-w-2xl mx-auto bg-white/10 p-4 rounded-[32px] backdrop-blur-xl border border-white/10 shadow-2xl">
               <Input 
+                aria-label="Your email address"
                 placeholder="Enter your professional email" 
                 className="bg-transparent border-none h-16 text-xl rounded-2xl focus:ring-0 placeholder:text-white/40 font-medium px-6" 
               />
