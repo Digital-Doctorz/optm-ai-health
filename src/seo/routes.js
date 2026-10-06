@@ -60,13 +60,25 @@ function extractBlogPosts() {
 
 /**
  * Convert a PAGES key to a URL pathname.
- * PascalCase keys like "KneeOsteoarthritis" become "/KneeOsteoarthritis"
+ * PascalCase keys like "KneeOsteoarthritis" become "/knee-osteoarthritis"
  * to match how the React Router is configured. Lowercase kebab keys pass
- * through unchanged.
+ * through unchanged. Remove any city suffix (-delhi, -kolkata, -panchkula).
  */
 function keyToPath(key) {
   if (key === 'Home') return '/';
-  return `/${key}`;
+  let path = key;
+  // Remove city suffix if present (files were renamed to remove city suffixes).
+  // NOTE: slice lengths include the leading hyphen — '-delhi' is 6 chars.
+  if (path.endsWith('-delhi')) path = path.slice(0, -6);
+  if (path.endsWith('-kolkata')) path = path.slice(0, -8);
+  if (path.endsWith('-panchkula')) path = path.slice(0, -10);
+  // Convert PascalCase to kebab-case
+  const kebab = `/${path.replace(/([A-Z])/g, '-$1').toLowerCase().replace(/^[-]/, '')}`;
+  // PascalCase conversion is naive (AIPoweredDiagnosis -> /a-i-powered-diagnosis).
+  // Resolve through CANONICAL_PATHS so the prerender path always matches a
+  // route that React Router actually serves (otherwise the prerendered file
+  // would contain the 404 page).
+  return toCanonicalPath(kebab);
 }
 
 /**
@@ -78,7 +90,7 @@ const PER_ROUTE_PAGE_DATA = {
   '/': {
     video: {
       name: 'OPTM Healthcare — Non-Surgical Pain Management',
-      description: 'Learn about OPTM Healthcare\'s AI-powered non-surgical pain management approach. 100,000+ patients treated.',
+      description: 'Learn about OPTM Healthcare\'s AI-powered non-surgical pain management approach. 10,000+ patients treated.',
       contentUrl: 'https://www.youtube.com/watch?v=ppkCZRvpgvI',
       embedUrl: 'https://www.youtube.com/embed/ppkCZRvpgvI',
       uploadDate: '2020-01-01',
@@ -142,7 +154,7 @@ export function getBlogRoutes() {
       authorBio: p.authorBio || '',
       authorTitle: p.authorTitle || '',
       authorImage: p.authorImage || '',
-      datePublished: p.date || p.publishedAt,
+      datePublished: p.publicationDate || (p.date ? new Date(p.date).toISOString().split('T')[0] : '2020-01-01'),
       image: p.image || p.featuredImage,
       slug: p.id,
     };
@@ -171,6 +183,30 @@ export function getAllIndexableRoutes() {
 }
 
 /**
+ * noindex (INTERNAL_PATHS) routes that are still linked from the UI and
+ * therefore must exist as real static files — otherwise Netlify's catch-all
+ * 404 rule turns them into hard 404s. They keep their `noindex` robots meta;
+ * they are intentionally NOT added to sitemap.xml.
+ */
+const PRERENDER_ONLY_PATHS = ['/llms-txt'];
+
+/**
+ * Full pre-render target list: every indexable route plus the noindex routes
+ * that need a physical file (see PRERENDER_ONLY_PATHS).
+ */
+export function getAllPrerenderRoutes() {
+  const indexable = getAllIndexableRoutes();
+  const have = new Set(indexable.map((r) => toCanonicalPath(r.path)));
+  const extra = PRERENDER_ONLY_PATHS.filter((p) => !have.has(toCanonicalPath(p))).map((p) => ({
+    key: p.replace(/^\//, ''),
+    path: p,
+    source: 'pages',
+    pageData: {},
+  }));
+  return [...indexable, ...extra];
+}
+
+/**
  * Return routes to include in sitemap.xml.
  * Same as indexable but with priority/changefreq hints.
  */
@@ -191,7 +227,7 @@ export function getSitemapRoutes() {
     if (r.path === '/') {
       priority = 1.0;
       changefreq = 'weekly';
-    } else if (/pain-management-/.test(r.path) || /^\/(delhi|kolkata|panchkula)$/.test(r.path)) {
+    } else if (/^\/pain-management-/.test(r.path) || /^\/(delhi|kolkata|panchkula)$/.test(r.path)) {
       priority = 0.9;
       changefreq = 'weekly';
     } else if (r.path.startsWith('/blog/')) {

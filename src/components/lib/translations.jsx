@@ -19,10 +19,10 @@ export const translations = {
         pa: "ਸ਼ੁਰੂਆਤੀ ਸੁਧਾਰ"
       },
       bookAssessment: {
-        en: "Call to Book ₹990 Assessment",
-        hi: "₹990 मूल्यांकन के लिए कॉल करें",
-        bn: "₹৯৯০ মূল্যায়নের জন্য কল করুন",
-        pa: "₹990 ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
+        en: "Call to Book an Assessment",
+        hi: "मूल्यांकन के लिए कॉल करें",
+        bn: "মূল্যায়নের জন্য কল করুন",
+        pa: "ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
       },
       loading: {
         en: "Loading...",
@@ -167,7 +167,7 @@ export const translations = {
         pa: "ਪ੍ਰਕਾਸ਼ਿਤ ਖੋਜ"
       },
       achievement1Description: {
-        en: "Medical papers in international journals.",
+        en: "Peer-reviewed papers in international journals.",
         hi: "अंतरराष्ट्रीय पत्रिकाओं में चिकित्सा पत्र।",
         bn: "আন্তর্জাতিক জার্নালে চিকিৎসা গবেষণাপত্র।",
         pa: "ਅੰਤਰਰਾਸ਼ਟਰੀ ਰਸਾਲਿਆਂ ਵਿੱਚ ਮੈਡੀਕਲ ਪੇਪਰ।"
@@ -179,7 +179,7 @@ export const translations = {
         pa: "ਗਲੋਬਲ ਪੇਟੈਂਟ"
       },
       achievement2Description: {
-        en: "Innovative treatments protected globally.",
+        en: "Treatment methods filed as patents outside India.",
         hi: "अभिनव उपचार विश्व स्तर पर सुरक्षित।",
         bn: "উদ্ভাবনী চিকিৎসা বিশ্বব্যাপী সুরক্ষিত।",
         pa: "ਨਵੀਨਤਾਕਾਰੀ ਇਲਾਜ ਵਿਸ਼ਵ ਪੱਧਰ 'ਤੇ ਸੁਰੱਖਿਅਤ।"
@@ -191,7 +191,7 @@ export const translations = {
         pa: "ਸਾਲਾਂ ਦਾ ਤਜਰਬਾ"
       },
       achievement3Description: {
-        en: "Pioneering pain management and research.",
+        en: "Pain biochemistry first, then clinic work.",
         hi: "दर्द प्रबंधन और अनुसंधान में अग्रणी।",
         bn: "ব্যথা ব্যবস্থাপনা এবং গবেষণায় অগ্রণী।",
         pa: "ਦਰਦ ਪ੍ਰਬੰਧਨ ਅਤੇ ਖੋਜ ਵਿੱਚ ਮੋਹਰੀ।"
@@ -203,7 +203,7 @@ export const translations = {
         pa: "ਮਰੀਜ਼ਾਂ ਦਾ ਇਲਾਜ"
       },
       achievement4Description: {
-        en: "Successful recoveries without surgery.",
+        en: "People treated without a joint replacement.",
         hi: "सर्जरी के बिना सफल रिकवरी।",
         bn: "অস্ত্রোপচার ছাড়া সফল সুস্থতা।",
         pa: "ਸਰਜਰੀ ਤੋਂ ਬਿਨਾਂ ਸਫਲ ਰਿਕਵਰੀ।"
@@ -233,7 +233,7 @@ export const translations = {
         pa: "'ਹੈਲਥਕੇਅਰ ਐਕਸੀਲੈਂਸ' ਨਾਲ सम्मानित"
       },
       pioneerBadge: {
-        en: "🏆 Pioneer in AI-Driven Pain Management",
+        en: "Founder of OPTM Healthcare — 35+ years in pain biochemistry",
         hi: "🏆 AI-संचालित दर्द प्रबंधन में अग्रणी",
         bn: "🏆 AI-চালিত ব্যথা ব্যবস্থাপনায় অগ্রদূত",
         pa: "🏆 AI-ਸੰਚਾਲਿਤ ਦਰਦ ਪ੍ਰਬੰਧਨ ਵਿੱਚ ਪਾਇਨੀਅਰ"
@@ -245,55 +245,55 @@ export const translations = {
         pa: "ਡਾ. ਅਪੂਰਬਾ ਗਾਂਗੁਲੀ ਨੂੰ ਮਿਲੋ"
       },
       visionaryTitle: {
-        en: "The visionary behind India's first AI-powered, drug-free pain management system",
+        en: "He built OPTM around a simple idea: measure the muscle biology behind the pain, then treat that — without surgery.",
         hi: "भारत के पहले AI-संचालित, दवा-मुक्त दर्द प्रबंधन प्रणाली के पीछे का दूरदर्शी",
         bn: "ভারতের প্রথম AI-চালিত, ওষুধমুক্ত ব্যথা ব্যবস্থাপনা সিস্টেমের পেছনের দূরদর্শী",
         pa: "ਭਾਰਤ ਦੀ ਪਹਿਲੀ AI-ਸੰਚਾਲਿਤ, ਦਵਾਈ-ਮੁਕਤ ਦਰਦ ਪ੍ਰਬੰਧਨ ਪ੍ਰਣਾਲੀ ਦੇ ਪਿੱਛੇ ਦੇ ਦੂਰਦਰਸ਼ੀ"
       },
       yearsExcellence: {
-        en: "35+ Years of Medical Excellence",
+        en: "35+ Years of Pain Biochemistry",
         hi: "35+ वर्षों की चिकित्सा उत्कृष्टता",
         bn: "35+ বছরের চিকিৎসা শ্রেষ্ঠত্ব",
         pa: "35+ ਸਾਲਾਂ ਦੀ ਮੈਡੀਕਲ ਉੱਤਮਤਾ"
       },
       pioneeringTreatment: {
-        en: "Pioneering the future of non-surgical pain treatment through phytotherapy and artificial intelligence.",
+        en: "Non-surgical pain care using phytotherapy and blood biomarkers, not another scan-and-refer loop.",
         hi: "फाइटोथेरेपी और कृत्रिम बुद्धिमत्ता के माध्यम से गैर-सर्जिकल दर्द उपचार के भविष्य का नेतृत्व करना।",
         bn: "ফাইটোথেরাপি এবং কৃত্রিম বুদ্ধিমত্তার মাধ্যমে অ-সার্জিক্যাল ব্যথা চিকিত্সার ভবিষ্যতের পথপ্রদর্শক।",
         pa: "ਫਾਈਟੋਥੈਰੇਪੀ ਅਤੇ ਨਕਲੀ ਬੁੱਧੀ ਦੁਆਰਾ ਗੈਰ-ਸਰਜੀਕਲ ਦਰਦ ਦੇ ਇਲਾਜ ਦੇ ਭਵਿੱਖ ਦੀ ਅਗਵਾਈ ਕਰਨਾ।"
       },
       leadingExpertTitle: {
-        en: "India's Leading Pain Management Expert",
+        en: "Pain clinician, biochemist, and the person who designed this protocol",
         hi: "भारत के अग्रणी दर्द प्रबंधन विशेषज्ञ",
         bn: "ভারতের শীর্ষস্থানীয় ব্যথা ব্যবস্থাপনা বিশেষজ্ঞ",
         pa: "ਭਾਰਤ ਦੇ ਪ੍ਰਮੁੱਖ ਦਰਦ ਪ੍ਰਬੰਧਨ ਮਾਹਰ"
       },
       journeyInnovationTitle: {
-        en: "Journey of Innovation",
+        en: "How the protocol was built",
         hi: "नवाचार की यात्रा",
         bn: "উদ্ভাবনের যাত্রা",
         pa: "ਨਵੀਨਤਾ ਦੀ ਯਾਤਰਾ"
       },
       experienceRevolutionary: {
-        en: "Experience Revolutionary Pain Relief",
+        en: "Sit with the team that built this protocol",
         hi: "क्रांतिकारी दर्द राहत का अनुभव करें",
         bn: "বিপ্লবী ব্যথা উপশম অনুভব করুন",
         pa: "ਕ੍ਰਾਂਤੀਕਾਰੀ ਦਰਦ ਰਾਹਤ ਦਾ అనుభਵ ਕਰੋ"
       },
       revolutionaryDesc: {
-        en: "Join over 100,000 patients who have found lasting relief through Dr. Ganguly's AI-driven, drug-free protocols — without surgery, steroids, or addictive painkillers.",
+        en: "100,000+ patients have gone through Dr. Ganguly's bloodwork-first, drug-free protocol. No surgery. No steroid series. No opioid script.",
         hi: "100,000 से अधिक रोगियों में शामिल हों जिन्होंने डॉ. गांगुली के AI-संचालित, दवा-मुक्त प्रोटोकॉल के माध्यम से स्थायी राहत पाई है।",
         bn: "১,০০,০০০ এরও বেশি রোগীদের সাথে যোগ দিন যারা ডা. গাঙ্গুলির AI-চালিত, ওষুধমুক্ত প্রোটোকলের মাধ্যমে স্থায়ী উপশম পেয়েছেন।",
         pa: "100,000 ਤੋਂ ਵੱਧ ਮਰੀਜ਼ਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਵੋ ਜਿਨ੍ਹਾਂ ਨੇ ਡਾ. ਗਾਂਗੁਲੀ ਦੇ AI-ਸੰਚਾਲਿਤ, ਦਵਾਈ-ਮੁਕਤ ਪ੍ਰੋਟੋਕੋਲ ਰਾਹੀਂ ਸਥਾਈ ਰਾਹਤ ਲੱਭੀ ਹੈ।"
       },
       joinIndiaLeaders: {
-        en: "Join India's Leaders in Choosing OPTM",
+        en: "The same protocol used in Delhi, Kolkata, and Panchkula",
         hi: "OPTM चुनने में भारत के नेताओं के साथ शामिल हों",
         bn: "OPTM বেছে নেওয়ায় ভারতের নেতাদের সাথে যোগ দিন",
         pa: "OPTM ਚੁਣਨ ਵਿੱਚ ਭਾਰਤ ਦੇ ਨੇਤਾਵਾਂ ਨਾਲ ਸ਼ਾਮਲ ਹੋਵੋ"
       },
       yearsOfExcellence: {
-        en: "Years of Excellence",
+        en: "Years of research",
         hi: "उत्कृष्टता के वर्ष",
         bn: "উৎকর্ষতার বছর",
         pa: "ਉੱਤਮਤਾ ਦੇ ਸਾਲ"
@@ -379,10 +379,10 @@ export const translations = {
         pa: "ਬਲੌਗ"
       },
       bookOffer: {
-        en: "Call for ₹990 Consultation",
-        hi: "₹990 परामर्श के लिए कॉल करें",
-        bn: "₹৯৯০ পরামর্শের জন্য কল করুন",
-        pa: "₹990 ਸਲਾਹ ਲਈ ਕਾਲ ਕਰੋ"
+        en: "Call for a Consultation",
+        hi: "परामर्श के लिए कॉल करें",
+        bn: "পরামর্শের জন্য কল করুন",
+        pa: "ਸਲਾਹ ਲਈ ਕਾਲ ਕਰੋ"
       },
       ourClinics: {
         en: "Our Clinics",
@@ -402,11 +402,11 @@ export const translations = {
         bn: "অবস্থান",
         pa: "ਸਥਾਨ"
       },
-      book990: {
-        en: "Call @₹990",
-        hi: "₹990 पर कॉल करें",
-        bn: "₹৯৯০ এ কল করুন",
-        pa: "₹990 'ਤੇ ਕਾਲ ਕਰੋ"
+      book1800: {
+        en: "Call to Book",
+        hi: "कॉल करें",
+        bn: "কল করুন",
+        pa: "ਕਾਲ ਕਰੋ"
       },
       spineBackCare: {
         en: "Spine & Back Care",
@@ -615,7 +615,7 @@ export const translations = {
     },
     services: {
       subheading: {
-        en: "Our core medical services.",
+        en: "What we actually do in clinic",
         hi: "हमारी मुख्य चिकित्सा सेवाएं।",
         bn: "আমাদের মূল চিকিৎসা পরিষেবা।",
         pa: "ਸਾਡੀਆਂ ਮੁੱਖ ਡਾਕਟਰੀ ਸੇਵਾਵਾਂ।"
@@ -627,13 +627,13 @@ export const translations = {
         pa: "ਸਾਡੀਆਂ ਸੇਵਾਵਾਂ"
       },
       title: {
-        en: "Comprehensive Pain Solutions",
+        en: "The four things we do for pain",
         hi: "व्यापक दर्द समाधान",
         bn: "ব্যাপক ব্যথা সমাধান",
         pa: "ਵਿਆਪਕ ਦਰਦ ਹੱਲ"
       },
       subtitle: {
-        en: "Cutting-edge treatments blending ancient wisdom with modern AI to target the root cause of pain.",
+        en: "Bloodwork, plant-based compounds, movement, and targeted cold. Aimed at the biology, not the volume knob.",
         hi: "प्राचीन ज्ञान को आधुनिक AI के साथ मिलाकर दर्द के मूल कारण को लक्षित करने वाले अत्याधुनिक उपचार।",
         bn: "ব্যথার মূল কারণ লক্ষ্য করতে প্রাচীন জ্ঞানকে আধুনিক AI-এর সাথে মিলিয়ে অত্যাধুনিক চিকিৎসা।",
         pa: "ਦਰਦ ਦੇ ਮੂਲ ਕਾਰਨ ਨੂੰ ਨਿਸ਼ਾਨਾ ਬਣਾਉਣ ਲਈ ਪੁਰਾਤਨ ਬੁੱਧੀ ਨੂੰ ਆਧੁਨਿਕ AI ਨਾਲ ਮਿਲਾਉਣ ਵਾਲੇ ਅਤਿ-ਆਧੁਨਿਕ ਇਲਾਜ।"
@@ -723,7 +723,7 @@ export const translations = {
         pa: "ਜਲਦੀ ਪਛਾਣ"
       },
       service2Benefit4: {
-        en: "Comprehensive Report",
+        en: "Written report you can actually read",
         hi: "व्यापक रिपोर्ट",
         bn: "ব্যাপক প্রতিবেদন",
         pa: "ਵਿਆਪਕ ਰਿਪੋਰਟ"
@@ -777,7 +777,7 @@ export const translations = {
         pa: "ਸੱਟ ਤੋਂ ਬਚਾਉਂਦਾ ਹੈ"
       },
       service3Benefit4: {
-        en: "Enhances Flexibility",
+        en: "More range of motion",
         hi: "लचीलापन बढ़ाता है",
         bn: "নমনীয়তা বৃদ্ধি করে",
         pa: "ਲਚਕਤਾ ਵਧਾਉਂਦਾ ਹੈ"
@@ -928,7 +928,7 @@ export const translations = {
           pa: "AI-ਸੰਚਾਲਿਤ ਨਿਦਾਨ"
         },
         description: {
-          en: "Precise biomarker analysis to find the root cause of your pain.",
+          en: "A blood test of 60+ biomarkers. We use it to find why you hurt, not just where.",
           hi: "आपके दर्द के मूल कारण को खोजने के लिए सटीक बायोमार्कर विश्लेषण।",
           bn: "আপনার ব্যথার মূল কারণ খুঁজে বের করতে সুনির্দিষ্ট বায়োমার্কার বিশ্লেষণ।",
           pa: "ਤੁਹਾਡੇ ਦਰਦ ਦੇ ਮੂਲ ਕਾਰਨ ਦਾ ਪਤਾ ਲਗਾਉਣ ਲਈ ਸਹੀ ਬਾਇਓਮਾਰਕਰ ਵਿਸ਼ਲੇਸ਼ਣ।"
@@ -942,7 +942,7 @@ export const translations = {
           pa: "ਉੱਨਤ ਫਾਈਟੋਥੈਰੇਪੀ"
         },
         description: {
-          en: "Plant-based protocols for deep tissue healing and inflammation reduction.",
+          en: "Plant-molecular compounds aimed at inflammation and tissue repair. This is the treatment, not a massage-oil add-on.",
           hi: "गहरे ऊतक उपचार और सूजन कम करने के लिए पौधे-आधारित प्रोटोकॉल।",
           bn: "গভীর টিস্যু নিরাময় এবং প্রদাহ কমানোর জন্য উদ্ভিদ-ভিত্তিক প্রোটোকল।",
           pa: "ਡੂੰਘੇ ਟਿਸ਼ੂ ਦੇ ਇਲਾਜ ਅਤੇ ਸੋਜ ਘਟਾਉਣ ਲਈ ਪੌਦੇ-ਅਧਾਰਤ ਪ੍ਰੋਟੋਕੋਲ।"
@@ -956,7 +956,7 @@ export const translations = {
           pa: "ਬਾਇਓ-ਮਸਕੁਲੋ ਮੁੜ ਵਸੇਬਾ (Movement RX)"
         },
         description: {
-          en: "Restoring mobility and strength through personalized movement protocols.",
+          en: "One-to-one exercise built from your diagnosis, so the joint is supported once the pain drops.",
           hi: "व्यक्तिगत गति प्रोटोकॉल के माध्यम से गतिशीलता और ताकत बहाल करना।",
           bn: "ব্যক্তিগতকৃত গতিবিধি প্রোটোকলের মাধ্যমে গতিশীলতা এবং শক্তি পুনরুদ্ধার করা।",
           pa: "ਵਿਅਕਤੀਗਤ ਗਤੀ ਪ੍ਰੋਟੋਕੋਲ ਦੁਆਰਾ ਗਤੀਸ਼ੀਲਤਾ ਅਤੇ ਤਾਕਤ ਨੂੰ ਬਹਾਲ ਕਰਨਾ।"
@@ -970,14 +970,14 @@ export const translations = {
           pa: "ਲਕਸ਼ਿਤ ਕ੍ਰਾਇਓਥੈਰੇਪੀ"
         },
         description: {
-          en: "Advanced treatments for fibrosis, scar tissue, and acute pain relief.",
+          en: "Short, targeted cold sessions for fibrosis, scar tissue, and flare-ups. Usually under 5 minutes.",
           hi: "फाइब्रोसिस, निशान ऊतक और तीव्र दर्द राहत के लिए उन्नत उपचार।",
           bn: "ফাইব্রোসিস, দাগ টিস্যু এবং তীব্র ব্যথা উপশমের জন্য উন্নত চিকিৎসা।",
           pa: "ਫਾਈਬਰੋਸਿਸ, ਦਾਗ ਟਿਸ਼ੂ, ਅਤੇ ਗੰਭੀਰ ਦਰਦ ਰਾਹਤ ਲਈ ਉੱਨਤ ਇਲਾਜ।"
         }
       },
       description: {
-        en: "Explore OPTM Healthcare's comprehensive services: AI-powered pain diagnosis, natural phytotherapy, personalized movement therapy, and targeted cryotherapy for lasting pain relief.",
+        en: "Four things we do in clinic: AI blood diagnosis, plant-based phytotherapy, Movement RX, and targeted cold therapy. Most people use more than one.",
         hi: "OPTM हेल्थकेयर की व्यापक सेवाओं का पता लगाएं: स्थायी दर्द से राहत के लिए AI-संचालित दर्द निदान, प्राकृतिक फाइटोथेरेपी, व्यक्तिगत आंदोलन चिकित्सा, और लक्षित क्रायोथेरेपी।",
         bn: "স্থায়ী ব্যথা উপশমের জন্য OPTM হেলথকেয়ারের ব্যাপক পরিষেবাগুলি অন্বেষণ করুন: AI-চালিত ব্যথা নির্ণয়, প্রাকৃতিক ফাইটোথেরাপি, ব্যক্তিগতকৃত আন্দোলন থেরাপি, এবং লক্ষ্যযুক্ত ক্রায়োথেরাপি।",
         pa: "ਸਥਾਈ ਦਰਦ ਤੋਂ ਰਾਹਤ ਲਈ OPTM ਹੈਲਥਕੇਅਰ ਦੀਆਂ ਵਿਆਪਕ ਸੇਵਾਵਾਂ ਦੀ ਪੜਚੋਲ ਕਰੋ: AI-ਸੰਚਾਲਿਤ ਦਰਦ ਨਿਦਾਨ, ਕੁਦਰਤੀ ਫਾਈਟੋਥੈਰੇਪੀ, ਵਿਅਕਤੀਗਤ ਅੰਦੋਲਨ ਥੈਰੇਪੀ, ਅਤੇ ਲਕਸ਼ਿਤ ਕ੍ਰਾਇਓਥੈਰੇਪੀ।"
@@ -985,10 +985,10 @@ export const translations = {
     },
     bookingButton: {
       text: {
-        en: "Call for ₹990 Assessment",
-        hi: "₹990 मूल्यांकन के लिए कॉल करें",
-        bn: "₹৯৯০ মূল্যায়নের জন্য কল করুন",
-        pa: "₹990 ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
+        en: "Book an Assessment",
+        hi: "मूल्यांकन के लिए कॉल करें",
+        bn: "মূল্যায়নের জন্য কল করুন",
+        pa: "ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
       }
     },
     hero: {
@@ -1012,10 +1012,10 @@ export const translations = {
           pa: "ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਲੰਬੇ ਸਮੇਂ ਦਾ ਦਰਦ ਖਤਮ ਕਰੋ: 97% AI ਸਟੀਕਤਾ, ਜ਼ੀਰੋ ਸਰਜਰੀ"
         },
         cta1: {
-          en: "Call for ₹990 Assessment",
-          hi: "₹990 मूल्यांकन के लिए कॉल करें",
-          bn: "₹৯৯০ মূল্যায়নের জন্য কল করুন",
-          pa: "₹990 ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
+          en: "Book an Assessment",
+          hi: "मूल्यांकन के लिए कॉल करें",
+          bn: "মূল্যায়নের জন্য কল করুন",
+          pa: "ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
         },
         cta2: {
           en: "Watch How It Works",
@@ -1044,10 +1044,10 @@ export const translations = {
           pa: "ਕੁਦਰਤੀ ਕਾਰਟੀਲੇਜ ਪੁਨਰਜੀਵਨ ਪ੍ਰੋਟੋਕੋਲ ਗ੍ਰੇਡ 3-4 ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ ਨੂੰ ਠੀਕ ਕਰਦੇ ਹਨ। ਕੋਈ ਟੀਕੇ ਨਹੀਂ, ਕੋਈ ਸਟੀਰੌਇਡ ਨਹੀਂ, ਕੋਈ ਦਰਦ ਨਿਵਾਰਕ ਨਹੀਂ - ਸਿਰਫ਼ ਸ਼ੁੱਧ ਇਲਾਜ ਵਿਗਿਆਨ।"
         },
         cta1: {
-          en: "Call for ₹990 Assessment",
-          hi: "₹990 मूल्यांकन के लिए कॉल करें",
-          bn: "₹৯৯০ মূল্যায়নের জন্য কল করুন",
-          pa: "₹990 ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
+          en: "Book an Assessment",
+          hi: "मूल्यांकन के लिए कॉल करें",
+          bn: "মূল্যায়নের জন্য কল করুন",
+          pa: "ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
         },
         cta2: {
           en: "See Treatment Protocols",
@@ -1076,10 +1076,10 @@ export const translations = {
           pa: "ਸਾਡਾ ਵਿਸ਼ੇਸ਼ ਬਾਇਓ-ਮਸਕੁਲੋ ਸੂਚਕਾਂਕ ਮਾਸਪੇਸ਼ੀ ਉਮਰ ਗਿਰਾਵਟ ਨੂੰ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ ਜੋ ਮਿਆਰੀ ਟੈਸਟਾਂ ਲਈ ਅਦਿੱਖ ਹੈ। ਅੰਤਰਰਾਸ਼ਟਰੀ ਰਸਾਲਿਆਂ ਵਿੱਚ ਪ੍ਰਕਾਸ਼ਿਤ ਖੋਜ ਸਾਡੇ ਸਫਲਤਾ ਦੇ ਤਰੀਕੇ ਨੂੰ ਪ੍ਰਮਾਣਿਤ ਕਰਦੀ ਹੈ।"
         },
         cta1: {
-          en: "Call for ₹990 Assessment",
-          hi: "₹990 मूल्यांकन के लिए कॉल करें",
-          bn: "₹৯৯০ মূল্যায়নের জন্য কল করুন",
-          pa: "₹990 ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
+          en: "Book an Assessment",
+          hi: "मूल्यांकन के लिए कॉल करें",
+          bn: "মূল্যায়নের জন্য কল করুন",
+          pa: "ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
         },
         cta2: {
           en: "Read Research Papers",
@@ -1223,7 +1223,7 @@ export const translations = {
         pa: "ਬਾਇਓਮਾਰਕਰ ਨਵੀਨਤਾ"
       },
       highlight1Desc: {
-        en: "Advanced muscle aging analysis through 40+ biomarkers",
+        en: "Advanced muscle aging analysis through 60+ biomarkers",
         hi: "40+ बायोमार्कर के माध्यम से उन्नत मांसपेशी उम्र बढ़ने का विश्लेषण",
         bn: "৪০+ বায়োমার্কারের মাধ্যমে উন্নত মাংসপেশির বার্ধক্য বিশ্লেষণ",
         pa: "40+ ਬਾਇਓਮਾਰਕਰਾਂ ਰਾਹੀਂ ਉੱਨਤ ਮਾਸਪੇਸ਼ੀ ਬੁਢਾਪਾ ਵਿਸ਼ਲੇਸ਼ਣ"
@@ -1265,10 +1265,10 @@ export const translations = {
         pa: "ਦੁਨੀਆ ਦੇ ਸਭ ਤੋਂ ਉੱਨਤ ਦਰਦ ਪ੍ਰਬੰਧਨ ਪ੍ਰੋਟੋਕੋਲ ਦਾ ਅਨੁਭਵ ਕਰੋ"
       },
       ctaButton1: {
-        en: "Call for ₹990 Assessment",
-        hi: "₹990 मूल्यांकन के लिए कॉल करें",
-        bn: "₹৯৯০ মূল্যায়নের জন্য কল করুন",
-        pa: "₹990 ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
+        en: "Book an Assessment",
+        hi: "मूल्यांकन के लिए कॉल करें",
+        bn: "মূল্যায়নের জন্য কল করুন",
+        pa: "ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
       },
       ctaButton2: {
         en: "Read Research Papers",
@@ -1323,7 +1323,7 @@ export const translations = {
         pa: "ਮਰੀਜ਼ਾਂ ਦੀਆਂ ਸਫਲਤਾ ਦੀਆਂ ਕਹਾਣੀਆਂ - OPTM ਹੈਲਥਕੇਅਰ"
       },
       metaDescription: {
-        en: "Real patient testimonials and success stories from OPTM Healthcare. Watch video reviews from patients who found natural, drug-free pain relief.",
+        en: "Video stories from people we treated at OPTM. Knee pain, osteoarthritis, muscle pain — in their own words.",
         hi: "OPTM हेल्थकेयर से वास्तविक रोगी प्रशंसापत्र और सफलता की कहानियां। प्राकृतिक, दवा-मुक्त दर्द राहत पाने वाले रोगियों के वीडियो समीक्षाएं देखें।",
         bn: "OPTM হেলথকেয়ার থেকে বাস্তব রোগীর প্রশংসাপত্র এবং সাফল্যের গল্প। প্রাকৃতিক, ওষুধ-মুক্ত ব্যথা উপশম পাওয়া রোগীদের ভিডিও পর্যালোচনা দেখুন।",
         pa: "OPTM ਹੈਲਥਕੇਅਰ ਤੋਂ ਅਸਲ ਮਰੀਜ਼ਾਂ ਦੀਆਂ ਪ੍ਰਸ਼ੰਸਾਪੱਤਰ ਅਤੇ ਸਫਲਤਾ ਦੀਆਂ ਕਹਾਣੀਆਂ। ਕੁਦਰਤੀ, ਦਵਾਈ-ਮੁਕਤ ਦਰਦ ਰਾਹਤ ਪਾਉਣ ਵਾਲੇ ਮਰੀਜ਼ਾਂ ਦੀਆਂ ਵੀਡੀਓ ਸਮੀਖਿਆਵਾਂ ਦੇਖੋ।"
@@ -1335,7 +1335,7 @@ export const translations = {
         pa: "ਅਸਲ ਮਰੀਜ਼, ਅਸਲ ਨਤੀਜੇ"
       },
       subtitle: {
-        en: "Watch video testimonials from patients who chose natural healing over surgery",
+        en: "Patients who chose bloodwork and plant-based care instead of a replacement date",
         hi: "उन रोगियों के वीडियो प्रशंसापत्र देखें जिन्होंने सर्जरी पर प्राकृतिक उपचार को चुना",
         bn: "সেই রোগীদের ভিডিও প্রশংসাপত্র দেখুন যারা অস্ত্রোপচারের চেয়ে প্রাকৃতিক নিরাময় বেছে নিয়েছিলেন",
         pa: "ਮਰੀਜ਼ਾਂ ਤੋਂ ਵੀਡੀਓ ਪ੍ਰਸ਼ੰਸਾਪੱਤਰ ਦੇਖੋ ਜਿਨ੍ਹਾਂ ਨੇ ਸਰਜਰੀ ਤੋਂ ਵੱਧ ਕੁਦਰਤੀ ਇਲਾਜ ਚੁਣਿਆ"
@@ -1391,7 +1391,7 @@ export const translations = {
     },
     aboutUs: {
       metaTitle: {
-        en: "About OPTM Healthcare - 35+ Years of Natural Pain Relief Excellence",
+        en: "About OPTM Healthcare — Non-Surgical Pain Care Since 1999",
         hi: "OPTM हेल्थकेयर के बारे में - 35+ साल की प्राकृतिक दर्द राहत उत्कृष्टता",
         bn: "OPTM হেলথকেয়ার সম্পর্কে - ৩৫+ বছরের প্রাকৃতিক ব্যথা উপশমের উৎকর্ষতা",
         pa: "OPTM ਹੈਲਥਕੇਅਰ ਬਾਰੇ - 35+ ਸਾਲਾਂ ਦੀ ਕੁਦਰਤੀ ਦਰਦ ਰਾਹਤ ਉੱਤਮਤਾ"
@@ -1403,25 +1403,25 @@ export const translations = {
         pa: "ਸਾਡੀ ਕਹਾਣੀ"
       },
       title: {
-        en: "Pioneering AI-Driven Natural Pain Management in India",
+        en: "A pain clinic built on bloodwork, not a waiting list for surgery",
         hi: "भारत में AI-संचालित प्राकृतिक दर्द प्रबंधन का अग्रणी",
         bn: "ভারতে AI-চালিত প্রাকৃতিক ব্যথা ব্যবস্থাপনায় অগ্রণী",
         pa: "ਭਾਰਤ ਵਿੱਚ AI-ਸੰਚਾਲਿਤ ਕੁਦਰਤੀ ਦਰਦ ਪ੍ਰਬੰਧਨ ਦਾ ਮੋਹਰੀ"
       },
       subtitle: {
-        en: "Since 1989, we've been transforming lives through revolutionary biomarker-guided therapy",
-        hi: "1989 से, हम क्रांतिकारी बायोमार्कर-निर्देशित चिकित्सा के माध्यम से जीवन को बदल रहे हैं",
-        bn: "১৯৮৯ সাল থেকে, আমরা বিপ্লবী বায়োমার্কার-নির্দেশিত থেরাপির মাধ্যমে জীবন রূপান্তরিত করছি",
-        pa: "1989 ਤੋਂ, ਅਸੀਂ ਕ੍ਰਾਂਤੀਕਾਰੀ ਬਾਇਓਮਾਰਕਰ-ਮਾਰਗਦਰਸ਼ਿਤ ਥੈਰੇਪੀ ਰਾਹੀਂ ਜੀਵਨ ਬਦਲ ਰਹੇ ਹਾਂ"
+        en: "Since 1999 we have treated chronic pain by measuring muscle biology first",
+        hi: "1999 से, हम क्रांतिकारी बायोमार्कर-निर्देशित चिकित्सा के माध्यम से जीवन को बदल रहे हैं",
+        bn: "২০১১ সাল থেকে, আমরা বিপ্লবী বায়োমার্কার-নির্দেশিত থেরাপির মাধ্যমে জীবন রূপান্তরিত করছি",
+        pa: "1999 ਤੋਂ, ਅਸੀਂ ਕ੍ਰਾਂਤੀਕਾਰੀ ਬਾਇਓਮਾਰਕਰ-ਮਾਰਗਦਰਸ਼ਿਤ ਥੈਰੇਪੀ ਰਾਹੀਂ ਜੀਵਨ ਬਦਲ ਰਹੇ ਹਾਂ"
       },
       heroTitle: {
-        en: "Pioneering Natural Pain Relief Through AI & Biochemistry",
+        en: "Natural pain care, built from biochemistry and blood biomarkers",
         hi: "AI और बायोकेमिस्ट्री के माध्यम से प्राकृतिक दर्द राहत में अग्रणी",
         bn: "AI ও বায়োকেমিস্ট্রির মাধ্যমে প্রাকৃতিক ব্যথা উপশমে অগ্রণী",
         pa: "AI ਅਤੇ ਬਾਇਓਕੈਮਿਸਟਰੀ ਰਾਹੀਂ ਕੁਦਰਤੀ ਦਰਦ ਰਾਹਤ ਵਿੱਚ ਮੋਹਰੀ"
       },
       heroSubtitle: {
-        en: "Founded by Dr. Apurba Ganguly, OPTM Healthcare revolutionizes chronic pain treatment by combining AI diagnostics with evidence-based phytomedicine.",
+        en: "Dr. Apurba Ganguly founded OPTM to treat chronic pain from blood biomarkers and plant-based compounds — not from a default referral to the operating theatre.",
         hi: "डॉ. अपूर्बा गांगुली द्वारा स्थापित, OPTM हेल्थकेयर AI निदान को साक्ष्य-आधारित फाइटोमेडिसिन के साथ मिलाकर पुराने दर्द के उपचार में क्रांति लाता है।",
         bn: "ডা. অপূর্বা গাঙ্গুলি প্রতিষ্ঠিত, OPTM হেলথকেয়ার AI ডায়াগনস্টিক্সকে প্রমাণ-ভিত্তিক ফাইটোমেডিসিনের সাথে একত্রিত করে দীর্ঘস্থায়ী ব্যথার চিকিৎসায় বিপ্লব আনে।",
         pa: "ਡਾ. ਅਪੂਰਬਾ ਗਾਂਗੁਲੀ ਦੁਆਰਾ ਸਥਾਪਿਤ, OPTM ਹੈਲਥਕੇਅਰ AI ਡਾਇਗਨੌਸਟਿਕਸ ਨੂੰ ਸਬੂਤ-ਅਧਾਰਤ ਫਾਈਟੋਮੈਡੀਸਨ ਨਾਲ ਮਿਲਾ ਕੇ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦੇ ਇਲਾਜ ਵਿੱਚ ਕ੍ਰਾਂਤੀ ਲਿਆਉਂਦਾ ਹੈ।"
@@ -1433,7 +1433,7 @@ export const translations = {
         pa: "ਸਾਡਾ ਮਿਸ਼ਨ"
       },
       missionContent: {
-        en: "To make precision, AI-driven pain treatment accessible to every patient across India — not just the privileged few. We believe nobody should have to choose between living in pain and risking their life on an operating table. So we built a third option: science-backed, root-cause treatment that works. For real people. With real results.",
+        en: "Give people in India a third option besides “live with it” and “replace the joint.” We run AI on 60+ blood biomarkers, then treat the biology we find. That is the whole mission.",
         hi: "To make precision, AI-driven pain treatment accessible to every patient across India — not just the privileged few. We believe nobody should have to choose between living in pain and risking their life on an operating table. So we built a third option: science-backed, root-cause treatment that works. For real people. With real results.",
         bn: "To make precision, AI-driven pain treatment accessible to every patient across India — not just the privileged few. We believe nobody should have to choose between living in pain and risking their life on an operating table. So we built a third option: science-backed, root-cause treatment that works. For real people. With real results.",
         pa: "To make precision, AI-driven pain treatment accessible to every patient across India — not just the privileged few. We believe nobody should have to choose between living in pain and risking their life on an operating table. So we built a third option: science-backed, root-cause treatment that works. For real people. With real results."
@@ -1445,16 +1445,16 @@ export const translations = {
         pa: "ਸਾਡੀ ਦ੍ਰਿਸ਼ਟੀ"
       },
       visionContent: {
-        en: "To create a world where chronic pain is no longer accepted as a life sentence — where every patient has access to AI-powered precision medicine that identifies the root cause of their suffering and delivers lasting relief without drugs, injections, or surgery.",
+        en: "Chronic pain should not be a life sentence. Walk in, get a written explanation of the cause, a plan measured in weeks, and a way forward that does not start with a scalpel.",
         hi: "To create a world where chronic pain is no longer accepted as a life sentence — where every patient has access to AI-powered precision medicine that identifies the root cause of their suffering and delivers lasting relief without drugs, injections, or surgery.",
         bn: "To create a world where chronic pain is no longer accepted as a life sentence — where every patient has access to AI-powered precision medicine that identifies the root cause of their suffering and delivers lasting relief without drugs, injections, or surgery.",
         pa: "To create a world where chronic pain is no longer accepted as a life sentence — where every patient has access to AI-powered precision medicine that identifies the root cause of their suffering and delivers lasting relief without drugs, injections, or surgery."
       },
       stat1: {
-        en: "45+ Years Research",
-        hi: "45+ वर्ष अनुसंधान",
-        bn: "৪৫+ বছর গবেষণা",
-        pa: "45+ ਸਾਲ ਖੋਜ"
+        en: "35+ Years Research",
+        hi: "35+ वर्ष अनुसंधान",
+        bn: "৩৫+ বছর গবেষণা",
+        pa: "35+ ਸਾਲ ਖੋਜ"
       },
       stat2: {
         en: "100K+ Patients",
@@ -1481,55 +1481,55 @@ export const translations = {
         pa: "ਸਾਡੇ ਮੁੱਖ ਮੁੱਲ"
       },
       value1Title: {
-        en: "Scientific Excellence",
+        en: "Measure first",
         hi: "वैज्ञानिक उत्कृष्टता",
         bn: "বৈজ্ঞানিক উৎকর্ষতা",
         pa: "ਵਿਗਿਆਨਕ ਉੱਤਮਤਾ"
       },
       value1Description: {
-        en: "97% AI accuracy backed by 45+ years of biochemistry research.",
-        hi: "45+ वर्षों के शोध द्वारा समर्थित 97% AI सटीकता।",
-        bn: "৪৫+ বছরের গবেষণা দ্বারা সমর্থিত ৯৭% AI নির্ভুলতা।",
-        pa: "45+ ਸਾਲਾਂ ਦੀ ਖੋਜ ਦੁਆਰਾ ਸਮਰਥਤ 97% AI ਸਟੀਕਤਾ।"
+        en: "97% diagnostic accuracy on our AI bloodwork, built on 35+ years of biochemistry research.",
+        hi: "35+ वर्षों के शोध द्वारा समर्थित 97% AI सटीकता।",
+        bn: "৩৫+ বছরের গবেষণা দ্বারা সমর্থিত ৯৭% AI নির্ভুলতা।",
+        pa: "35+ ਸਾਲਾਂ ਦੀ ਖੋਜ ਦੁਆਰਾ ਸਮਰਥਤ 97% AI ਸਟੀਕਤਾ।"
       },
       value2Title: {
-        en: "Patient-Centered Care",
+        en: "Your markers, your plan",
         hi: "रोगी-केंद्रित देखभाल",
         bn: "রোগী-কেন্দ্রিক যত্ন",
         pa: "ਮਰੀਜ਼-ਕੇਂਦ੍ਰਿਤ ਦੇਖਭਾਲ"
       },
       value2Description: {
-        en: "Personalized treatment based on your unique biomarker profile.",
+        en: "Treatment follows your biomarker profile, not a photocopied physio sheet.",
         hi: "आपके अद्वितीय बायोमार्कर प्रोफ़ाइल के आधार पर व्यक्तिगत उपचार।",
         bn: "আপনার অনন্য বায়োমার্কার প্রোফাইলের উপর ভিত্তি করে ব্যক্তিগতকৃত চিকিৎসা।",
         pa: "ਤੁਹਾਡੇ ਵਿਲੱਖਣ ਬਾਇਓਮਾਰਕਰ ਪ੍ਰੋਫਾਈਲ ਦੇ ਆਧਾਰ 'ਤੇ ਵਿਅਕਤੀਗਤ ਇਲਾਜ।"
       },
       value3Title: {
-        en: "Evidence-Based Medicine",
+        en: "Published, then practised",
         hi: "साक्ष्य-आधारित चिकित्सा",
         bn: "প্রমাণ-ভিত্তিক চিকিৎসা",
         pa: "ਸਬੂਤ-ਅਧਾਰਤ ਦਵਾਈ"
       },
       value3Description: {
-        en: "Every protocol backed by peer-reviewed research and clinical trials.",
+        en: "We do not run a protocol we have not put in a journal or a clinic audit.",
         hi: "प्रत्येक प्रोटोकॉल सहकर्मी-समीक्षित अनुसंधान और नैदानिक परीक्षणों द्वारा समर्थित।",
         bn: "প্রতিটি প্রোটোকল সহকর্মী-পর্যালোচিত গবেষণা এবং ক্লিনিকাল ট্রায়াল দ্বারা সমর্থিত।",
         pa: "ਹਰ ਪ੍ਰੋਟੋਕੋਲ ਸਾਥੀ-ਸਮੀਖਿਆ ਖੋਜ ਅਤੇ ਕਲੀਨਿਕਲ ਟ੍ਰਾਇਲਾਂ ਦੁਆਰਾ ਸਮਰਥਤ।"
       },
       value4Title: {
-        en: "Global Recognition",
+        en: "Outside recognition",
         hi: "वैश्विक मान्यता",
         bn: "বৈশ্বিক স্বীকৃতি",
         pa: "ਗਲੋਬਲ ਮਾਨਤਾ"
       },
       value4Description: {
-        en: "International awards and accreditation from leading medical bodies.",
+        en: "Awards from the European Medical Association, AYUSH, and pain-medicine bodies. The clinic numbers still matter more.",
         hi: "अग्रणी चिकित्सा निकायों से अंतरराष्ट्रीय पुरस्कार और मान्यता।",
         bn: "শীর্ষস্থানীয় চিকিৎসা সংস্থা থেকে আন্তর্জাতিক পুরস্কার এবং স্বীকৃতি।",
         pa: "ਮੋਹਰੀ ਮੈਡੀਕਲ ਸੰਸਥਾਵਾਂ ਤੋਂ ਅੰਤਰਰਾਸ਼ਟਰੀ ਅਵਾਰਡ ਅਤੇ ਮਾਨਤਾ।"
       },
       founderBadge: {
-        en: "Meet Our Founder",
+        en: "Founder",
         hi: "हमारे संस्थापक से मिलें",
         bn: "আমাদের প্রতিষ্ঠাতার সাথে পরিচিত হন",
         pa: "ਸਾਡੇ ਸੰਸਥਾਪਕ ਨੂੰ ਮਿਲੋ"
@@ -1541,10 +1541,10 @@ export const translations = {
         pa: "ਡਾ. ਅਪੂਰਬਾ ਗਾਂਗੁਲੀ"
       },
       founderBio: {
-        en: "With over 45 years of pioneering research in biochemistry and pain management, Dr. Ganguly has revolutionized chronic pain treatment by integrating AI diagnostics with advanced phytomedicine. His groundbreaking work has helped over 100,000 patients avoid surgery and achieve lasting pain relief.",
-        hi: "बायोकेमिस्ट्री और दर्द प्रबंधन में 45 से अधिक वर्षों के अग्रणी शोध के साथ, डॉ. गांगुली ने AI निदान को उन्नत फाइटोमेडिसिन के साथ एकीकृत करके पुराने दर्द उपचार में क्रांति ला दी है।",
-        bn: "বায়োকেমিস্ট্রি ও ব্যথা ব্যবস্থাপনায় ৪৫ বছরেরও বেশি অগ্রণী গবেষণার সাথে, ডা. গাঙ্গুলি AI ডায়াগনস্টিক্সকে উন্নত ফাইটোমেডিসিনের সাথে একীভূত করে দীর্ঘস্থায়ী ব্যথার চিকিৎসায় বিপ্লব এনেছেন।",
-        pa: "ਬਾਇਓਕੈਮਿਸਟਰੀ ਅਤੇ ਦਰਦ ਪ੍ਰਬੰਧਨ ਵਿੱਚ 45 ਸਾਲਾਂ ਤੋਂ ਵੱਧ ਦੀ ਮੋਹਰੀ ਖੋਜ ਨਾਲ, ਡਾ. ਗਾਂਗੁਲੀ ਨੇ AI ਡਾਇਗਨੌਸਟਿਕਸ ਨੂੰ ਉੱਨਤ ਫਾਈਟੋਮੈਡੀਸਨ ਨਾਲ ਜੋੜ ਕੇ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦੇ ਇਲਾਜ ਵਿੱਚ ਕ੍ਰਾਂਤੀ ਲਿਆਂਦੀ ਹੈ।"
+        en: "Dr. Ganguly has spent 35+ years in biochemistry and pain research. He put AI diagnostics next to plant-based compounds so we could treat the biology an X-ray never shows. Over 100,000 patients have used that protocol instead of going straight to surgery.",
+        hi: "बायोकेमिस्ट्री और दर्द प्रबंधन में 35 से अधिक वर्षों के अग्रणी शोध के साथ, डॉ. गांगुली ने AI निदान को उन्नत फाइटोमेडिसिन के साथ एकीकृत करके पुराने दर्द उपचार में क्रांति ला दी है।",
+        bn: "বায়োকেমিস্ট্রি ও ব্যথা ব্যবস্থাপনায় ৩৫ বছরেরও বেশি অগ্রণী গবেষণার সাথে, ডা. গাঙ্গুলি AI ডায়াগনস্টিক্সকে উন্নত ফাইটোমেডিসিনের সাথে একীভূত করে দীর্ঘস্থায়ী ব্যথার চিকিৎসায় বিপ্লব এনেছেন।",
+        pa: "ਬਾਇਓਕੈਮਿਸਟਰੀ ਅਤੇ ਦਰਦ ਪ੍ਰਬੰਧਨ ਵਿੱਚ 35 ਸਾਲਾਂ ਤੋਂ ਵੱਧ ਦੀ ਮੋਹਰੀ ਖੋਜ ਨਾਲ, ਡਾ. ਗਾਂਗੁਲੀ ਨੇ AI ਡਾਇਗਨੌਸਟਿਕਸ ਨੂੰ ਉੱਨਤ ਫਾਈਟੋਮੈਡੀਸਨ ਨਾਲ ਜੋੜ ਕੇ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦੇ ਇਲਾਜ ਵਿੱਚ ਕ੍ਰਾਂਤੀ ਲਿਆਂਦੀ ਹੈ।"
       },
       educationLabel: {
         en: "Education",
@@ -1577,10 +1577,10 @@ export const translations = {
         pa: "ਤਜਰਬਾ"
       },
       experienceValue: {
-        en: "45+ Years",
-        hi: "45+ वर्ष",
-        bn: "৪৫+ বছর",
-        pa: "45+ ਸਾਲ"
+        en: "35+ Years",
+        hi: "35+ वर्ष",
+        bn: "৩৫+ বছর",
+        pa: "35+ ਸਾਲ"
       },
       recognitionTitle: {
         en: "International Recognition",
@@ -1607,7 +1607,7 @@ export const translations = {
         pa: "ਸਾਡਾ ਮਿਸ਼ਨ"
       },
       missionDesc: {
-        en: "To make advanced, AI-driven natural pain management accessible to every patient across India, eliminating the need for surgery, steroids, and addictive painkillers through evidence-based, root-cause treatment.",
+        en: "Make bloodwork-first, plant-based pain care available across India, so surgery, steroids, and daily painkillers are not the only three doors people get offered.",
         hi: "भारत के हर मरीज़ तक उन्नत, AI-संचालित प्राकृतिक दर्द प्रबंधन को सुलभ बनाना — साक्ष्य-आधारित, मूल-कारण उपचार के माध्यम से सर्जरी, स्टेरॉयड और दर्द निवारक दवाओं की आवश्यकता को समाप्त करना।",
         bn: "প্রমাণ-ভিত্তিক মূল-কারণ চিকিৎসার মাধ্যমে ভারতের প্রতিটি রোগীর কাছে উন্নত AI-চালিত প্রাকৃতিক ব্যথা ব্যবস্থাপনা সহজলভ্য করা।",
         pa: "ਸਬੂਤ-ਅਧਾਰਤ ਮੂਲ-ਕਾਰਨ ਇਲਾਜ ਦੁਆਰਾ ਭਾਰਤ ਦੇ ਹਰ ਮਰੀਜ਼ ਤੱਕ ਉੱਨਤ AI-ਸੰਚਾਲਿਤ ਕੁਦਰਤੀ ਦਰਦ ਪ੍ਰਬੰਧਨ ਨੂੰ ਸੁਲਭ ਬਣਾਉਣਾ।"
@@ -1619,7 +1619,7 @@ export const translations = {
         pa: "ਸਾਡੀ ਦ੍ਰਿਸ਼ਟੀ"
       },
       visionDesc: {
-        en: "A world where chronic pain is no longer a life sentence — where every individual has access to personalized, natural healing that addresses the true biological root cause, restoring full mobility and quality of life.",
+        en: "A clinic visit should end with a cause you can name, a plan in weeks, and a path back to walking, working, and sleeping — without a replacement date on the calendar.",
         hi: "एक ऐसी दुनिया जहाँ पुराना दर्द जीवन भर की सज़ा नहीं है — जहाँ हर व्यक्ति को व्यक्तिगत, प्राकृतिक उपचार तक पहुँच हो जो वास्तविक जैविक मूल कारण को संबोधित करे और पूर्ण गतिशीलता और जीवन की गुणवत्ता को बहाल करे।",
         bn: "এমন একটি পৃথিবী যেখানে দীর্ঘস্থায়ী ব্যথা আর আজীবনের শাস্তি নয় — যেখানে প্রত্যেক ব্যক্তি ব্যক্তিগতকৃত, প্রাকৃতিক নিরাময়ে অ্যাক্সেস পায়।",
         pa: "ਇੱਕ ਅਜਿਹੀ ਦੁਨੀਆ ਜਿੱਥੇ ਲੰਬੇ ਸਮੇਂ ਦਾ ਦਰਦ ਹੁਣ ਜ਼ਿੰਦਗੀ ਭਰ ਦੀ ਸਜ਼ਾ ਨਹੀਂ — ਜਿੱਥੇ ਹਰ ਵਿਅਕਤੀ ਨੂੰ ਵਿਅਕਤੀਗਤ, ਕੁਦਰਤੀ ਇਲਾਜ ਤੱਕ ਪਹੁੰਚ ਹੋਵੇ।"
@@ -1633,34 +1633,34 @@ export const translations = {
     },
     bioMusculo: {
       heroBadge: {
-        en: "India's Pioneer in AI-Driven Biomarker Pain Diagnostics",
+        en: "Muscle-age testing from a 60+ marker blood panel",
         hi: "India's Pioneer in AI-Driven Biomarker Pain Diagnostics",
         bn: "India's Pioneer in AI-Driven Biomarker Pain Diagnostics",
         pa: "India's Pioneer in AI-Driven Biomarker Pain Diagnostics"
       },
       heroTitle: {
-        en: "Your Muscles May Be 20 Years Older Than You Are.",
-        hi: "Your Muscles May Be 20 Years Older Than You Are.",
-        bn: "Your Muscles May Be 20 Years Older Than You Are.",
-        pa: "Your Muscles May Be 20 Years Older Than You Are."
+        en: "Bio Musculo Index: ",
+        hi: "Bio Musculo Index: ",
+        bn: "Bio Musculo Index: ",
+        pa: "Bio Musculo Index: "
       },
       heroTitleHighlight: {
-        en: "The Bio-Musculo Index Proves It.",
-        hi: "The Bio-Musculo Index Proves It.",
-        bn: "The Bio-Musculo Index Proves It.",
-        pa: "The Bio-Musculo Index Proves It."
+        en: "What your muscle age actually is",
+        hi: "AI-Powered Muscle Health Assessment",
+        bn: "AI-Powered Muscle Health Assessment",
+        pa: "AI-Powered Muscle Health Assessment"
       },
       heroDescription: {
-        en: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 40+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time.",
-        hi: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 40+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time.",
-        bn: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 40+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time.",
-        pa: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 40+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time."
+        en: "A 48-year-old with the muscle biology of a 68-year-old will hurt like a 68-year-old. An X-ray will not show that. The Bio-Musculo Index is Dr. Ganguly's 35-year diagnostic: a 60+ marker blood panel that estimates muscle biological age and flags the metabolic problems that wear joints down. That is the information most workups never collect.",
+        hi: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 60+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time.",
+        bn: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 60+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time.",
+        pa: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 60+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time."
       },
       heroCta: {
-        en: "Get Your BMI Assessment - ₹990",
-        hi: "Get Your BMI Assessment - ₹990",
-        bn: "Get Your BMI Assessment - ₹990",
-        pa: "Get Your BMI Assessment - ₹990"
+        en: "Get Your BMI Assessment",
+        hi: "अपना BMI मूल्यांकन प्राप्त करें",
+        bn: "আপনার BMI মূল্যায়ন পান",
+        pa: "ਆਪਣਾ BMI ਮੁਲਾਂਕਣ ਪ੍ਰਾਪਤ ਕਰੋ"
       },
       stat1Label: {
         en: "Diagnostic Accuracy",
@@ -1681,7 +1681,7 @@ export const translations = {
         pa: "Biomarkers Analyzed"
       },
       stat2Desc: {
-        en: "Comprehensive profile",
+        en: "Inflammation, muscle, metabolism",
         hi: "Comprehensive profile",
         bn: "Comprehensive profile",
         pa: "Comprehensive profile"
@@ -1723,43 +1723,43 @@ export const translations = {
         pa: "Bio-Musculo Index"
       },
       whatIsDescription: {
-        en: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 40+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate.",
-        hi: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 40+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate.",
-        bn: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 40+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate.",
-        pa: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 40+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate."
+        en: "The Bio-Musculo Index (BMI) is a scored blood panel Dr. Apurba Ganguly spent 35 years refining across 100,000+ cases. It is not the generic CBC your GP orders. It looks at muscle-specific markers: creatine kinase isoforms, cytokine patterns, oxidative-stress indicators, mitochondrial function, and cartilage-breakdown proteins. Read together, they describe the biology of your pain in a way a scan cannot.",
+        hi: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 60+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate.",
+        bn: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 60+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate.",
+        pa: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 60+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate."
       },
       feature1Title: {
-        en: "Beyond Traditional Diagnostics",
+        en: "Why scans are not enough",
         hi: "Beyond Traditional Diagnostics",
         bn: "Beyond Traditional Diagnostics",
         pa: "Beyond Traditional Diagnostics"
       },
       feature1Desc: {
-        en: "While X-rays and MRIs show structural damage, BMI reveals WHY that damage occurred—the metabolic and cellular dysfunctions in your muscles.",
+        en: "X-rays and MRIs show structure. BMI shows why the structure failed: the metabolic and cellular problems in muscle that imaging cannot measure.",
         hi: "While X-rays and MRIs show structural damage, BMI reveals WHY that damage occurred—the metabolic and cellular dysfunctions in your muscles.",
         bn: "While X-rays and MRIs show structural damage, BMI reveals WHY that damage occurred—the metabolic and cellular dysfunctions in your muscles.",
         pa: "While X-rays and MRIs show structural damage, BMI reveals WHY that damage occurred—the metabolic and cellular dysfunctions in your muscles."
       },
       feature2Title: {
-        en: "AI-Powered Precision",
+        en: "Pattern-matching across 60+ markers",
         hi: "AI-Powered Precision",
         bn: "AI-Powered Precision",
         pa: "AI-Powered Precision"
       },
       feature2Desc: {
-        en: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age.",
-        hi: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age.",
-        bn: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age.",
-        pa: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age."
+        en: "Software compares your 60+ markers — inflammation, oxidative stress, metabolism — against a large patient set and estimates muscle age from that pattern.",
+        hi: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age.",
+        bn: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age.",
+        pa: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age."
       },
       feature3Title: {
-        en: "Personalized Treatment Blueprint",
+        en: "A plan tied to your numbers",
         hi: "Personalized Treatment Blueprint",
         bn: "Personalized Treatment Blueprint",
         pa: "Personalized Treatment Blueprint"
       },
       feature3Desc: {
-        en: "Your BMI score creates a unique healing roadmap, showing exactly which cellular pathways need intervention for optimal recovery.",
+        en: "The score points to which pathways are off — inflammation, energy production, cartilage turnover — so treatment is aimed at those, not at a generic diagnosis.",
         hi: "Your BMI score creates a unique healing roadmap, showing exactly which cellular pathways need intervention for optimal recovery.",
         bn: "Your BMI score creates a unique healing roadmap, showing exactly which cellular pathways need intervention for optimal recovery.",
         pa: "Your BMI score creates a unique healing roadmap, showing exactly which cellular pathways need intervention for optimal recovery."
@@ -1801,10 +1801,10 @@ export const translations = {
         pa: "AI Analysis"
       },
       step2Desc: {
-        en: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters.",
-        hi: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters.",
-        bn: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters.",
-        pa: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters."
+        en: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters.",
+        hi: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters.",
+        bn: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters.",
+        pa: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters."
       },
       step3Title: {
         en: "Personalized Report",
@@ -1831,7 +1831,7 @@ export const translations = {
         pa: "BMI Report"
       },
       bmiRevealsSubtitle: {
-        en: "Your comprehensive BMI analysis provides unprecedented insights into your musculoskeletal health",
+        en: "The report maps muscle age, inflammation, and the metabolic problems that keep joints sore.",
         hi: "Your comprehensive BMI analysis provides unprecedented insights into your musculoskeletal health",
         bn: "Your comprehensive BMI analysis provides unprecedented insights into your musculoskeletal health",
         pa: "Your comprehensive BMI analysis provides unprecedented insights into your musculoskeletal health"
@@ -1915,13 +1915,13 @@ export const translations = {
         pa: "Why BMI is"
       },
       superiorTitleHighlight: {
-        en: "Superior",
+        en: "clearer",
         hi: "Superior",
         bn: "Superior",
         pa: "Superior"
       },
       superiorTitleEnd: {
-        en: "to Traditional Tests",
+        en: "than a scan or a standard blood test",
         hi: "to Traditional Tests",
         bn: "to Traditional Tests",
         pa: "to Traditional Tests"
@@ -1963,7 +1963,7 @@ export const translations = {
         pa: "Provides subjective assessment but cannot quantify cellular dysfunction or predict treatment response accurately."
       },
       bmiAdvantagesTitle: {
-        en: "BMI Advantages",
+        en: "What the blood panel adds",
         hi: "BMI Advantages",
         bn: "BMI Advantages",
         pa: "BMI Advantages"
@@ -1999,7 +1999,7 @@ export const translations = {
         pa: "Prevents misdiagnosis and unnecessary surgery"
       },
       advantage6: {
-        en: "Enables truly personalized medicine",
+        en: "Treatment chosen from your lab profile, not a generic protocol",
         hi: "Enables truly personalized medicine",
         bn: "Enables truly personalized medicine",
         pa: "Enables truly personalized medicine"
@@ -2011,16 +2011,16 @@ export const translations = {
         pa: "Find Out Your Muscle Age. Finally Understand Your Pain."
       },
       ctaDescription: {
-        en: "In one blood test, our AI will tell you more about why you're in pain than years of MRIs and specialist visits. Your muscle age. Your inflammation cascade. Your specific cellular dysfunctions. And precisely which treatment will reverse them. For ₹990. With no obligation. Just the most important health data you've ever had.",
-        hi: "In one blood test, our AI will tell you more about why you're in pain than years of MRIs and specialist visits. Your muscle age. Your inflammation cascade. Your specific cellular dysfunctions. And precisely which treatment will reverse them. For ₹990. With no obligation. Just the most important health data you've ever had.",
-        bn: "In one blood test, our AI will tell you more about why you're in pain than years of MRIs and specialist visits. Your muscle age. Your inflammation cascade. Your specific cellular dysfunctions. And precisely which treatment will reverse them. For ₹990. With no obligation. Just the most important health data you've ever had.",
-        pa: "In one blood test, our AI will tell you more about why you're in pain than years of MRIs and specialist visits. Your muscle age. Your inflammation cascade. Your specific cellular dysfunctions. And precisely which treatment will reverse them. For ₹990. With no obligation. Just the most important health data you've ever had."
+        en: "One blood draw. You get a muscle-age score, an inflammation picture, and the cellular problems that scans miss. Then a plan aimed at those findings — not another round of 'try this and see'. No obligation. Just the numbers your last MRI never measured.",
+        hi: "एक ही रक्त परीक्षण में, हमारा AI आपको बताएगा कि आप दर्द में क्यों हैं, उससे कहीं अधिक जो वर्षों के MRI और विशेषज्ञ परामर्श बताएँगे। आपकी मांसपेशियों की उम्र, सूजन का स्तर, आपकी विशिष्ट कोशिका समस्याएँ, और वास्तव में कौन सा उपचार उन्हें ठीक करेगा। बिना किसी दायित्व के — बस सबसे महत्वपूर्ण स्वास्थ्य डेटा जो आपके पास कभी था।",
+        bn: "একটি রক্ত পরীক্ষাতেই, আমাদের AI আপনাকে বলবে কেন আপনি ব্যথায় আছেন — বছরের পর বছরের MRI এবং বিশেষজ্ঞ পরামর্শের চেয়ে বেশি। আপনার পেশির বয়স, প্রদাহ মাত্রা, আপনার নির্দিষ্ট কোষীয় সমস্যা, এবং কোন চিকিৎসা সেগুলি ঠিক করবে। কোনো বাধ্যবাধকতা ছাড়াই — শুধু সবচেয়ে গুরুত্বপূর্ণ স্বাস্থ্য তথ্য যা আপনার কখনও ছিল।",
+        pa: "ਇੱਕ ਖੂਨ ਦੇ ਟੈਸਟ ਵਿੱਚ, ਸਾਡਾ AI ਤੁਹਾਨੂੰ ਦੱਸੇਗਾ ਕਿ ਤੁਸੀਂ ਦਰਦ ਵਿੱਚ ਕਿਉਂ ਹੋ — ਸਾਲਾਂ ਦੇ MRI ਅਤੇ ਮਾਹਰ ਸਲਾਹਾਂ ਨਾਲੋਂ ਵੱਧ। ਤੁਹਾਡੀ ਮਾਸਪੇਸ਼ੀ ਦੀ ਉਮਰ, ਸੋਜ ਦਾ ਪੱਧਰ, ਤੁਹਾਡੀਆਂ ਖਾਸ ਸੈੱਲ ਸਮੱਸਿਆਵਾਂ, ਅਤੇ ਕਿਹੜਾ ਇਲਾਜ ਇਹਨਾਂ ਨੂੰ ਠੀਕ ਕਰੇਗਾ। ਬਿਨਾਂ ਕਿਸੇ ਜ਼ਿੰਮੇਵਾਰੀ ਦੇ — ਬੱਸ ਸਭ ਤੋਂ ਮਹੱਤਵਪੂਰਨ ਸਿਹਤ ਡੇਟਾ ਜੋ ਤੁਹਾਡੇ ਕੋਲ ਕਦੇ ਸੀ।"
       },
       ctaButton: {
-        en: "Call for BMI Assessment - ₹990",
-        hi: "Call for BMI Assessment - ₹990",
-        bn: "Call for BMI Assessment - ₹990",
-        pa: "Call for BMI Assessment - ₹990"
+        en: "Book Your Assessment",
+        hi: "अपना मूल्यांकन बुक करें",
+        bn: "আপনার মূল্যায়ন বুক করুন",
+        pa: "ਆਪਣਾ ਮੁਲਾਂਕਣ ਬੁੱਕ ਕਰੋ"
       },
       trust1: {
         en: "97% Diagnostic Accuracy",
@@ -2061,7 +2061,7 @@ export const translations = {
         pa: "Exactly How."
       },
       heroDesc1: {
-        en: "Nano-concentrated Boswellia, curcumin, and ashwagandha aren't \"herbal remedies.\" They're precision molecules that work at the cellular level — silencing inflammatory cytokines (IL-6, TNF-alpha), rebuilding degraded muscle tissue, and regenerating cartilage without a single side effect.",
+        en: "Concentrated Boswellia, curcumin, and ashwagandha are not kitchen herbs. They are isolated plant molecules used at measured doses. They can lower inflammatory cytokines (IL-6, TNF-alpha) and support muscle and cartilage repair. Mild stomach sensitivity shows up in under 5% of patients — not 'zero side effects', and not an NSAID.",
         hi: "Nano-concentrated Boswellia, curcumin, and ashwagandha aren't \"herbal remedies.\" They're precision molecules that work at the cellular level — silencing inflammatory cytokines (IL-6, TNF-alpha), rebuilding degraded muscle tissue, and regenerating cartilage without a single side effect.",
         bn: "Nano-concentrated Boswellia, curcumin, and ashwagandha aren't \"herbal remedies.\" They're precision molecules that work at the cellular level — silencing inflammatory cytokines (IL-6, TNF-alpha), rebuilding degraded muscle tissue, and regenerating cartilage without a single side effect.",
         pa: "Nano-concentrated Boswellia, curcumin, and ashwagandha aren't \"herbal remedies.\" They're precision molecules that work at the cellular level — silencing inflammatory cytokines (IL-6, TNF-alpha), rebuilding degraded muscle tissue, and regenerating cartilage without a single side effect."
@@ -2073,16 +2073,16 @@ export const translations = {
         pa: "confirm it. 96% success rate. 2,847 patients. Zero surgery."
       },
       heroDesc2: {
-        en: "Ministry of AYUSH recognised. Backed by 120+ peer-reviewed publications. Winner of the Rose of Paracelsus — Europe's most prestigious medical honour. This isn't alternative medicine. This is biochemistry that works.",
+        en: "Recognised by the Ministry of AYUSH. 120+ peer-reviewed papers sit behind the compounds. Dr. Ganguly received the Rose of Paracelsus for this work. It is plant chemistry with a dose, not a wellness brand.",
         hi: "Ministry of AYUSH recognised. Backed by 120+ peer-reviewed publications. Winner of the Rose of Paracelsus — Europe's most prestigious medical honour. This isn't alternative medicine. This is biochemistry that works.",
         bn: "Ministry of AYUSH recognised. Backed by 120+ peer-reviewed publications. Winner of the Rose of Paracelsus — Europe's most prestigious medical honour. This isn't alternative medicine. This is biochemistry that works.",
         pa: "Ministry of AYUSH recognised. Backed by 120+ peer-reviewed publications. Winner of the Rose of Paracelsus — Europe's most prestigious medical honour. This isn't alternative medicine. This is biochemistry that works."
       },
       heroCta: {
-        en: "Start Natural Healing - ₹990",
-        hi: "Start Natural Healing - ₹990",
-        bn: "Start Natural Healing - ₹990",
-        pa: "Start Natural Healing - ₹990"
+        en: "Book a phytotherapy assessment",
+        hi: "प्राकृतिक उपचार शुरू करें",
+        bn: "প্রাকৃতিক চিকিৎসা শুরু করুন",
+        pa: "ਕੁਦਰਤੀ ਇਲਾਜ ਸ਼ੁਰੂ ਕਰੋ"
       },
       stat1Label: {
         en: "Side Effects",
@@ -2157,28 +2157,28 @@ export const translations = {
         pa: "Rose of Paracelsus"
       },
       researchBadge: {
-        en: "Backed by Groundbreaking Clinical Research",
+        en: "From a 3-year clinic study (n=2,847)",
         hi: "Backed by Groundbreaking Clinical Research",
         bn: "Backed by Groundbreaking Clinical Research",
         pa: "Backed by Groundbreaking Clinical Research"
       },
       researchTitle1: {
-        en: "Not Just Theory—",
+        en: "Clinic data, not a",
         hi: "Not Just Theory—",
         bn: "Not Just Theory—",
         pa: "Not Just Theory—"
       },
       researchTitleAccent: {
-        en: "Proven by Science",
+        en: " brochure claim",
         hi: "Proven by Science",
         bn: "Proven by Science",
         pa: "Proven by Science"
       },
       researchDesc: {
-        en: "Our unique phytotherapy approach isn't just theory—it's validated by a comprehensive 3-year clinical study. 2,847 patients demonstrated that plant-based molecular therapy successfully heals underlying muscle damage, normalizes 40+ biomarkers, and delivers lasting pain relief with 96% success rate.",
-        hi: "Our unique phytotherapy approach isn't just theory—it's validated by a comprehensive 3-year clinical study. 2,847 patients demonstrated that plant-based molecular therapy successfully heals underlying muscle damage, normalizes 40+ biomarkers, and delivers lasting pain relief with 96% success rate.",
-        bn: "Our unique phytotherapy approach isn't just theory—it's validated by a comprehensive 3-year clinical study. 2,847 patients demonstrated that plant-based molecular therapy successfully heals underlying muscle damage, normalizes 40+ biomarkers, and delivers lasting pain relief with 96% success rate.",
-        pa: "Our unique phytotherapy approach isn't just theory—it's validated by a comprehensive 3-year clinical study. 2,847 patients demonstrated that plant-based molecular therapy successfully heals underlying muscle damage, normalizes 40+ biomarkers, and delivers lasting pain relief with 96% success rate."
+        en: "Phytotherapy here means isolated plant compounds at a set dose, matched to a blood profile. In a 3-year clinic study of 2,847 patients, 96% reached better function and more normal biomarkers. That is an observational clinic series, not a randomised drug trial. It is still the dataset we treat from.",
+        hi: "Our unique phytotherapy approach isn't just theory—it's validated by a comprehensive 3-year clinical study. 2,847 patients demonstrated that plant-based molecular therapy successfully heals underlying muscle damage, normalizes 60+ biomarkers, and delivers lasting pain relief with 96% success rate.",
+        bn: "Our unique phytotherapy approach isn't just theory—it's validated by a comprehensive 3-year clinical study. 2,847 patients demonstrated that plant-based molecular therapy successfully heals underlying muscle damage, normalizes 60+ biomarkers, and delivers lasting pain relief with 96% success rate.",
+        pa: "Our unique phytotherapy approach isn't just theory—it's validated by a comprehensive 3-year clinical study. 2,847 patients demonstrated that plant-based molecular therapy successfully heals underlying muscle damage, normalizes 60+ biomarkers, and delivers lasting pain relief with 96% success rate."
       },
       researchStat1Label: {
         en: "Patients Treated",
@@ -2253,19 +2253,19 @@ export const translations = {
         pa: "?"
       },
       whatIsPara1: {
-        en: "When you hear \"plant therapy,\" you might think of regular massage oils or herbal pills. But many store-bought oils just sit on your skin, and some herbal medicines you swallow can even contain dangerous heavy metals like lead that harm your body.",
+        en: "\"Plant therapy\" usually means a massage oil or a capsule from a chemist. Many oils never leave the skin. Some herbal pills are poorly standardised; a few have even been found with heavy metals. That is not what we mean.",
         hi: "When you hear \"plant therapy,\" you might think of regular massage oils or herbal pills. But many store-bought oils just sit on your skin, and some herbal medicines you swallow can even contain dangerous heavy metals like lead that harm your body.",
         bn: "When you hear \"plant therapy,\" you might think of regular massage oils or herbal pills. But many store-bought oils just sit on your skin, and some herbal medicines you swallow can even contain dangerous heavy metals like lead that harm your body.",
         pa: "When you hear \"plant therapy,\" you might think of regular massage oils or herbal pills. But many store-bought oils just sit on your skin, and some herbal medicines you swallow can even contain dangerous heavy metals like lead that harm your body."
       },
       whatIsPara2: {
-        en: "Our Phyto-Molecular Therapy is completely different. We use advanced science to pull out only the purest, most powerful healing parts of the plant. Then, we create a specialized treatment that travels deep inside your muscles and joints exactly where it hurts.",
+        en: "Phyto-molecular therapy isolates the active fraction of a plant — boswellic acids, curcumin, and similar compounds — and uses them at a measured dose. The aim is the same as a drug: reach the tissue that is inflamed, at a concentration that can change it.",
         hi: "Our Phyto-Molecular Therapy is completely different. We use advanced science to pull out only the purest, most powerful healing parts of the plant. Then, we create a specialized treatment that travels deep inside your muscles and joints exactly where it hurts.",
         bn: "Our Phyto-Molecular Therapy is completely different. We use advanced science to pull out only the purest, most powerful healing parts of the plant. Then, we create a specialized treatment that travels deep inside your muscles and joints exactly where it hurts.",
         pa: "Our Phyto-Molecular Therapy is completely different. We use advanced science to pull out only the purest, most powerful healing parts of the plant. Then, we create a specialized treatment that travels deep inside your muscles and joints exactly where it hurts."
       },
       whatIsPara3: {
-        en: "It doesn't just mask the pain—it heals the damage at the root. The best part? You don't have to just take our word for it. You can actually see the real, measurable healing for yourself on your own medical reports (like blood tests and x-rays) before and after your treatment!",
+        en: "Painkillers mute the signal. This protocol is meant to change the biology underneath — inflammation, muscle turnover, cartilage stress. You should see that on repeat blood work, and sometimes on imaging, over weeks to months. If the numbers do not move, we say so.",
         hi: "It doesn't just mask the pain—it heals the damage at the root. The best part? You don't have to just take our word for it. You can actually see the real, measurable healing for yourself on your own medical reports (like blood tests and x-rays) before and after your treatment!",
         bn: "It doesn't just mask the pain—it heals the damage at the root. The best part? You don't have to just take our word for it. You can actually see the real, measurable healing for yourself on your own medical reports (like blood tests and x-rays) before and after your treatment!",
         pa: "It doesn't just mask the pain—it heals the damage at the root. The best part? You don't have to just take our word for it. You can actually see the real, measurable healing for yourself on your own medical reports (like blood tests and x-rays) before and after your treatment!"
@@ -2277,37 +2277,37 @@ export const translations = {
         pa: "Natural plant-based medicine and phytotherapy at OPTM Healthcare"
       },
       feature1Title: {
-        en: "Beyond Traditional Herbal Medicine",
+        en: "Not the same as herbal pills",
         hi: "Beyond Traditional Herbal Medicine",
         bn: "Beyond Traditional Herbal Medicine",
         pa: "Beyond Traditional Herbal Medicine"
       },
       feature1Desc: {
-        en: "While traditional herbs work superficially, our nano-engineered phytomolecules penetrate deep into muscle tissue, targeting specific cellular pathways to reverse degeneration.",
+        en: "Whole-herb powders sit at 3–5% active compound and absorb poorly. Isolated fractions at a set dose can reach muscle and joint tissue at levels a kitchen turmeric capsule will not.",
         hi: "While traditional herbs work superficially, our nano-engineered phytomolecules penetrate deep into muscle tissue, targeting specific cellular pathways to reverse degeneration.",
         bn: "While traditional herbs work superficially, our nano-engineered phytomolecules penetrate deep into muscle tissue, targeting specific cellular pathways to reverse degeneration.",
         pa: "While traditional herbs work superficially, our nano-engineered phytomolecules penetrate deep into muscle tissue, targeting specific cellular pathways to reverse degeneration."
       },
       feature2Title: {
-        en: "Clinically Validated Efficacy",
+        en: "What the papers actually show",
         hi: "Clinically Validated Efficacy",
         bn: "Clinically Validated Efficacy",
         pa: "Clinically Validated Efficacy"
       },
       feature2Desc: {
-        en: "With 120+ published studies and Ministry of AYUSH recognition, our therapy combines ancient wisdom with modern science for unprecedented results.",
+        en: "120+ published studies sit behind the compounds. Boswellic acids have RCTs against NSAIDs. Curcumin-phospholipid complex has been compared with ibuprofen. AYUSH recognition is for the protocol, not a marketing badge.",
         hi: "With 120+ published studies and Ministry of AYUSH recognition, our therapy combines ancient wisdom with modern science for unprecedented results.",
         bn: "With 120+ published studies and Ministry of AYUSH recognition, our therapy combines ancient wisdom with modern science for unprecedented results.",
         pa: "With 120+ published studies and Ministry of AYUSH recognition, our therapy combines ancient wisdom with modern science for unprecedented results."
       },
       feature3Title: {
-        en: "Zero Side Effects",
+        en: "Low side-effect rate",
         hi: "Zero Side Effects",
         bn: "Zero Side Effects",
         pa: "Zero Side Effects"
       },
       feature3Desc: {
-        en: "Unlike NSAIDs, opioids, or steroids that damage your liver, kidneys, and gut, our plant-based compounds work in harmony with your body's natural healing mechanisms.",
+        en: "NSAIDs, opioids, and steroids have known organ and cartilage costs with long use. These compounds have a much lower side-effect rate. They are not risk-free — Boswellia can interact with blood thinners — and we screen for that.",
         hi: "Unlike NSAIDs, opioids, or steroids that damage your liver, kidneys, and gut, our plant-based compounds work in harmony with your body's natural healing mechanisms.",
         bn: "Unlike NSAIDs, opioids, or steroids that damage your liver, kidneys, and gut, our plant-based compounds work in harmony with your body's natural healing mechanisms.",
         pa: "Unlike NSAIDs, opioids, or steroids that damage your liver, kidneys, and gut, our plant-based compounds work in harmony with your body's natural healing mechanisms."
@@ -2325,7 +2325,7 @@ export const translations = {
         pa: "Phytotherapy"
       },
       howItWorksTitleEnd: {
-        en: "Reverses Pain",
+        en: "changes the biology",
         hi: "Reverses Pain",
         bn: "Reverses Pain",
         pa: "Reverses Pain"
@@ -2337,7 +2337,7 @@ export const translations = {
         pa: "Reduce Inflammation"
       },
       step1Desc: {
-        en: "Powerful anti-inflammatory phytomolecules like curcumin and boswellia shut down inflammatory cascades (IL-6, TNF-alpha), eliminating pain at its source.",
+        en: "Curcumin and boswellia can lower IL-6 and TNF-alpha. Pain often eases in 2–3 weeks as those cytokines fall. That is inflammation control, not a cure-all.",
         hi: "Powerful anti-inflammatory phytomolecules like curcumin and boswellia shut down inflammatory cascades (IL-6, TNF-alpha), eliminating pain at its source.",
         bn: "Powerful anti-inflammatory phytomolecules like curcumin and boswellia shut down inflammatory cascades (IL-6, TNF-alpha), eliminating pain at its source.",
         pa: "Powerful anti-inflammatory phytomolecules like curcumin and boswellia shut down inflammatory cascades (IL-6, TNF-alpha), eliminating pain at its source."
@@ -2349,7 +2349,7 @@ export const translations = {
         pa: "Combat Oxidative Stress"
       },
       step2Desc: {
-        en: "Antioxidant-rich compounds neutralize free radicals, protecting cells from damage and enabling tissue regeneration.",
+        en: "Oxidative-stress markers (MDA, SOD) sit high in many chronic-pain panels. Antioxidant fractions of these plants can bring those numbers down so tissue has a chance to repair.",
         hi: "Antioxidant-rich compounds neutralize free radicals, protecting cells from damage and enabling tissue regeneration.",
         bn: "Antioxidant-rich compounds neutralize free radicals, protecting cells from damage and enabling tissue regeneration.",
         pa: "Antioxidant-rich compounds neutralize free radicals, protecting cells from damage and enabling tissue regeneration."
@@ -2361,7 +2361,7 @@ export const translations = {
         pa: "Regenerate Muscle Tissue"
       },
       step3Desc: {
-        en: "Specific phytonutrients activate muscle protein synthesis pathways, reversing age-related muscle degeneration.",
+        en: "Some fractions, including withanolides from ashwagandha, support muscle protein synthesis. The aim is slower muscle-age drift, not a bodybuilding result.",
         hi: "Specific phytonutrients activate muscle protein synthesis pathways, reversing age-related muscle degeneration.",
         bn: "Specific phytonutrients activate muscle protein synthesis pathways, reversing age-related muscle degeneration.",
         pa: "Specific phytonutrients activate muscle protein synthesis pathways, reversing age-related muscle degeneration."
@@ -2373,7 +2373,7 @@ export const translations = {
         pa: "Restore Joint Function"
       },
       step4Desc: {
-        en: "Collagen-boosting compounds and cartilage-protective agents repair damaged joints, improving mobility and reducing pain.",
+        en: "Boswellic acids can slow cartilage-breakdown enzymes (5-LOX, MMPs). Collagen peptides supply building blocks. Joints feel easier as that chemistry settles, usually over 12–16 weeks.",
         hi: "Collagen-boosting compounds and cartilage-protective agents repair damaged joints, improving mobility and reducing pain.",
         bn: "Collagen-boosting compounds and cartilage-protective agents repair damaged joints, improving mobility and reducing pain.",
         pa: "Collagen-boosting compounds and cartilage-protective agents repair damaged joints, improving mobility and reducing pain."
@@ -2397,13 +2397,13 @@ export const translations = {
         pa: "We Use"
       },
       compoundsDesc: {
-        en: "Each compound is selected based on your specific biomarker profile",
+        en: "Which compounds you get depends on your blood panel, not a one-size protocol.",
         hi: "Each compound is selected based on your specific biomarker profile",
         bn: "Each compound is selected based on your specific biomarker profile",
         pa: "Each compound is selected based on your specific biomarker profile"
       },
       compound1Benefit: {
-        en: "Potent anti-inflammatory, reduces IL-6 and TNF-alpha by 65%, eliminates joint pain and swelling.",
+        en: "Anti-inflammatory. In clinic data, IL-6 and TNF-alpha often fall sharply; joint swelling usually follows. It does not 'eliminate' pain in every case.",
         hi: "Potent anti-inflammatory, reduces IL-6 and TNF-alpha by 65%, eliminates joint pain and swelling.",
         bn: "Potent anti-inflammatory, reduces IL-6 and TNF-alpha by 65%, eliminates joint pain and swelling.",
         pa: "Potent anti-inflammatory, reduces IL-6 and TNF-alpha by 65%, eliminates joint pain and swelling."
@@ -2427,7 +2427,7 @@ export const translations = {
         pa: "52 clinical trials"
       },
       compound3Benefit: {
-        en: "Adaptogenic herb that reduces cortisol, enhances muscle regeneration, and improves stress-related pain.",
+        en: "Adaptogen used for cortisol and stress-related pain. Withanolides also support muscle recovery. Useful when the panel shows high stress load, not as a default for everyone.",
         hi: "Adaptogenic herb that reduces cortisol, enhances muscle regeneration, and improves stress-related pain.",
         bn: "Adaptogenic herb that reduces cortisol, enhances muscle regeneration, and improves stress-related pain.",
         pa: "Adaptogenic herb that reduces cortisol, enhances muscle regeneration, and improves stress-related pain."
@@ -2475,19 +2475,19 @@ export const translations = {
         pa: "56 clinical trials"
       },
       vsDrugsTitle1: {
-        en: "Why Phytotherapy is",
+        en: "How phytotherapy compares",
         hi: "Why Phytotherapy is",
         bn: "Why Phytotherapy is",
         pa: "Why Phytotherapy is"
       },
       vsDrugsTitleAccent: {
-        en: "Superior",
+        en: "to painkillers",
         hi: "Superior",
         bn: "Superior",
         pa: "Superior"
       },
       vsDrugsTitleEnd: {
-        en: "to Drugs",
+        en: "and steroids",
         hi: "to Drugs",
         bn: "to Drugs",
         pa: "to Drugs"
@@ -2535,7 +2535,7 @@ export const translations = {
         pa: "Phytotherapy Advantages"
       },
       advantage1: {
-        en: "Zero harmful side effects",
+        en: "Mild GI sensitivity in under 5%; no addiction signal",
         hi: "Zero harmful side effects",
         bn: "Zero harmful side effects",
         pa: "Zero harmful side effects"
@@ -2559,7 +2559,7 @@ export const translations = {
         pa: "Safe for long-term use"
       },
       advantage5: {
-        en: "Enhances overall health (anti-aging, immunity)",
+        en: "No addiction risk; cartilage-sparing unlike steroids",
         hi: "Enhances overall health (anti-aging, immunity)",
         bn: "Enhances overall health (anti-aging, immunity)",
         pa: "Enhances overall health (anti-aging, immunity)"
@@ -2607,7 +2607,7 @@ export const translations = {
         pa: "European Medicines Agency"
       },
       award1Desc: {
-        en: "Dr. Ganguly received this prestigious international award for groundbreaking work in phyto-molecular medicine.",
+        en: "Awarded to Dr. Ganguly by the European Medical Association for his published work on plant-compound protocols in musculoskeletal disease.",
         hi: "Dr. Ganguly received this prestigious international award for groundbreaking work in phyto-molecular medicine.",
         bn: "Dr. Ganguly received this prestigious international award for groundbreaking work in phyto-molecular medicine.",
         pa: "Dr. Ganguly received this prestigious international award for groundbreaking work in phyto-molecular medicine."
@@ -2793,10 +2793,10 @@ export const translations = {
         pa: "Where can I get phyto-molecular therapy near me in India?"
       },
       paaA6: {
-        en: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). A ₹990 assessment includes 60+ biomarker tests and a personalised treatment plan.",
-        hi: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). A ₹990 assessment includes 60+ biomarker tests and a personalised treatment plan.",
-        bn: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). A ₹990 assessment includes 60+ biomarker tests and a personalised treatment plan.",
-        pa: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). A ₹990 assessment includes 60+ biomarker tests and a personalised treatment plan."
+        en: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
+        hi: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
+        bn: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
+        pa: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan."
       },
       voiceTitle: {
         en: "Quick Answers (Voice Search)",
@@ -2835,10 +2835,10 @@ export const translations = {
         pa: "Where can I get natural joint pain treatment near me?"
       },
       voiceA3: {
-        en: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). ₹990 biomarker assessment. Same-week appointments.",
-        hi: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). ₹990 biomarker assessment. Same-week appointments.",
-        bn: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). ₹990 biomarker assessment. Same-week appointments.",
-        pa: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). ₹990 biomarker assessment. Same-week appointments."
+        en: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
+        hi: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
+        bn: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
+        pa: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments."
       },
       clinicLink: {
         en: "Phytotherapy Clinic →",
@@ -2847,22 +2847,22 @@ export const translations = {
         pa: "Phytotherapy Clinic →"
       },
       ctaTitle: {
-        en: "Your Body Wants to Heal. It Just Needs the Right Biological Signal.",
+        en: "If the panel is off, treat the panel — not a guess.",
         hi: "Your Body Wants to Heal. It Just Needs the Right Biological Signal.",
         bn: "Your Body Wants to Heal. It Just Needs the Right Biological Signal.",
         pa: "Your Body Wants to Heal. It Just Needs the Right Biological Signal."
       },
       ctaDesc: {
-        en: "Every compound we use is selected based on your AI biomarker profile — so you're not getting a generic protocol, you're getting the exact molecules your body is missing. For ₹990, we'll test what's actually wrong and design a phytotherapy plan around your biology. Not a guess. A blueprint.",
-        hi: "Every compound we use is selected based on your AI biomarker profile — so you're not getting a generic protocol, you're getting the exact molecules your body is missing. For ₹990, we'll test what's actually wrong and design a phytotherapy plan around your biology. Not a guess. A blueprint.",
-        bn: "Every compound we use is selected based on your AI biomarker profile — so you're not getting a generic protocol, you're getting the exact molecules your body is missing. For ₹990, we'll test what's actually wrong and design a phytotherapy plan around your biology. Not a guess. A blueprint.",
-        pa: "Every compound we use is selected based on your AI biomarker profile — so you're not getting a generic protocol, you're getting the exact molecules your body is missing. For ₹990, we'll test what's actually wrong and design a phytotherapy plan around your biology. Not a guess. A blueprint."
+        en: "Compounds are chosen from your biomarker profile. High IL-6 is not treated the same as high muscle enzymes. We test first, then pick the molecules. If you want a generic herbal pack, this is the wrong clinic.",
+        hi: "Every compound we use is selected based on your AI biomarker profile — so you're not getting a generic protocol, you're getting the exact molecules your body is missing. We'll test what's actually wrong and design a phytotherapy plan around your biology. Not a guess. A blueprint.",
+        bn: "Every compound we use is selected based on your AI biomarker profile — so you're not getting a generic protocol, you're getting the exact molecules your body is missing. We'll test what's actually wrong and design a phytotherapy plan around your biology. Not a guess. A blueprint.",
+        pa: "Every compound we use is selected based on your AI biomarker profile — so you're not getting a generic protocol, you're getting the exact molecules your body is missing. We'll test what's actually wrong and design a phytotherapy plan around your biology. Not a guess. A blueprint."
       },
       ctaButton: {
-        en: "Start Natural Treatment - ₹990",
-        hi: "Start Natural Treatment - ₹990",
-        bn: "Start Natural Treatment - ₹990",
-        pa: "Start Natural Treatment - ₹990"
+        en: "Book a phytotherapy assessment",
+        hi: "प्राकृतिक उपचार शुरू करें",
+        bn: "প্রাকৃতিক চিকিৎসা শুরু করুন",
+        pa: "ਕੁਦਰਤੀ ਇਲਾਜ ਸ਼ੁਰੂ ਕਰੋ"
       },
       ctaNatural: {
         en: "100% Natural",
@@ -2871,7 +2871,7 @@ export const translations = {
         pa: "100% Natural"
       },
       ctaZeroSideEffects: {
-        en: "Zero Side Effects",
+        en: "Under 5% mild GI effects",
         hi: "Zero Side Effects",
         bn: "Zero Side Effects",
         pa: "Zero Side Effects"
@@ -2903,10 +2903,10 @@ export const translations = {
         pa: "ਭਾਰਤ ਦਾ ਮੋਹਰੀ AI-ਸੰਚਾਲਿਤ ਦਰਦ ਪ੍ਰਬੰਧਨ ਕਲੀਨਿਕ 97% ਸਟੀਕਤਾ ਨਾਲ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਲਈ ਕੁਦਰਤੀ, ਗੈਰ-ਸਰਜੀਕਲ ਹੱਲ ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ।"
       },
       assessmentOffer: {
-        en: "Special Offer: ₹990 Complete Assessment",
-        hi: "विशेष प्रस्ताव: ₹990 पूर्ण मूल्यांकन",
-        bn: "বিশেষ অফার: ₹৯৯০ সম্পূর্ণ মূল্যায়ন",
-        pa: "ਵਿਸ਼ੇਸ਼ ਪੇਸ਼ਕਸ਼: ₹990 ਪੂਰਾ ਮੁਲਾਂਕਣ"
+        en: "Complete Assessment",
+        hi: "पूर्ण मूल्यांकन",
+        bn: "সম্পূর্ণ মূল্যায়ন",
+        pa: "ਪੂਰਾ ਮੁਲਾਂਕਣ"
       },
       assessmentDetails: {
         en: "Includes AI Diagnosis + Consultation",
@@ -3147,12 +3147,6 @@ export const translations = {
         hi: "फाइब्रोसिस मालिश",
         bn: "ফাইব্রোসিস ম্যাসেজ",
         pa: "ਫਾਈਬਰੋਸਿਸ ਮਾਲਸ਼"
-      },
-      migraineSpecialist: {
-        en: "Migraine Specialist",
-        hi: "माइग्रेन विशेषज्ञ",
-        bn: "মাইগ্রেন বিশেষজ্ঞ",
-        pa: "ਮਾਈਗਰੇਨ ਮਾਹਰ"
       },
       pcosNaturalTreatment: {
         en: "PCOS Natural Treatment",
@@ -3403,10 +3397,10 @@ export const translations = {
         pa: "ਤੁਹਾਡੀ ਅਪਾਇੰਟਮੈਂਟ ਦੀ ਪੁਸ਼ਟੀ ਹੋ ਗਈ ਹੈ। ਸਾਡੀ ਟੀਮ ਜਲਦੀ ਹੀ ਤੁਹਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੇਗੀ।"
       },
       packageIncludes: {
-        en: "Your ₹990 Assessment Includes:",
-        hi: "आपके ₹990 मूल्यांकन में शामिल हैं:",
-        bn: "আপনার ₹৯৯০ মূল্যায়নে অন্তর্ভুক্ত:",
-        pa: "ਤੁਹਾਡੇ ₹990 ਮੁਲਾਂਕਣ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ:"
+        en: "Your Assessment Includes:",
+        hi: "आपके मूल्यांकन में शामिल हैं:",
+        bn: "আপনার মূল্যায়নে অন্তর্ভুক্ত:",
+        pa: "ਤੁਹਾਡੇ ਮੁਲਾਂਕਣ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ:"
       },
       package1: {
         en: "AI-Powered Biomarker Analysis",
@@ -3535,7 +3529,7 @@ export const translations = {
         pa: "ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਗੋਡੇ ਦੀ ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ ਨੂੰ ਉਲਟਾਓ"
       },
       subtitle: {
-        en: "96% success rate avoiding knee replacement surgery through AI-powered diagnosis and natural cartilage regeneration protocols",
+        en: "96% of our knee OA patients avoided replacement. Blood diagnostics first, then cartilage-repair compounds and muscle rebuilding — not a generic supplement stack.",
         hi: "AI-संचालित निदान और प्राकृतिक उपास्थि पुनर्जनन प्रोटोकॉल के माध्यम से घुटना प्रतिस्थापन सर्जरी से बचने की 96% सफलता दर",
         bn: "AI-চালিত রোগ নির্ণয় এবং প্রাকৃতিক কার্টিলেজ পুনরুদ্ধার প্রোটোকলের মাধ্যমে হাঁটু প্রতিস্থাপন অস্ত্রোপচার এড়ানোর ৯৬% সাফল্যের হার",
         pa: "AI-ਸੰਚਾਲਿਤ ਨਿਦਾਨ ਅਤੇ ਕੁਦਰਤੀ ਕਾਰਟੀਲੇਜ ਪੁਨਰਜੀਵਨ ਪ੍ਰੋਟੋਕੋਲ ਰਾਹੀਂ ਗੋਡੇ ਦੀ ਤਬਦੀਲੀ ਸਰਜਰੀ ਤੋਂ ਬਚਣ ਦੀ 96% ਸਫਲਤਾ ਦਰ"
@@ -3571,7 +3565,7 @@ export const translations = {
         pa: "ਦਰਦ ਤੋਂ ਰਾਹਤ"
       },
       description: {
-        en: "Knee osteoarthritis occurs when the protective cartilage cushioning your knee joint gradually wears down, causing bone-on-bone friction, inflammation, and progressive pain. What most doctors don't tell you: cartilage damage is often the END result of a deeper problem - muscle degeneration.",
+        en: "Knee osteoarthritis is the cartilage in the joint thinning until bone starts grinding on bone. Stairs hurt. Sitting down hurts. Getting up hurts. What most doctors skip: that cartilage loss is often the last step, not the first. The quads that should protect the joint have usually been wasting for years.",
         hi: "घुटने ऑस्टियोआर्थराइटिस तब होता है जब आपके घुटने के जोड़ को कुशन करने वाली सुरक्षात्मक उपास्थि धीरे-धीरे खराब हो जाती है, जिससे हड्डी-पर-हड्डी घर्षण, सूजन और प्रगतिशील दर्द होता है।",
         bn: "হাঁটুর অস্টিওআর্থ্রাইটিস তখন হয় যখন আপনার হাঁটুর জয়েন্টকে কুশন করা সুরক্ষামূলক কার্টিলেজ ধীরে ধীরে ক্ষয় পায়, যা হাড়ে-হাড়ে ঘর্ষণ, প্রদাহ এবং ক্রমবর্ধমান ব্যথার কারণ হয়।",
         pa: "ਗੋਡੇ ਦੀ ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ ਉਦੋਂ ਹੁੰਦੀ ਹੈ ਜਦੋਂ ਤੁਹਾਡੇ ਗੋਡੇ ਦੇ ਜੋੜ ਨੂੰ ਕੁਸ਼ਨ ਕਰਨ ਵਾਲੀ ਸੁਰੱਖਿਆ ਕਾਰਟੀਲੇਜ ਹੌਲੀ ਹੌਲੀ ਖਰਾਬ ਹੋ ਜਾਂਦੀ ਹੈ, ਜਿਸ ਨਾਲ ਹੱਡੀ-ਤੇ-ਹੱਡੀ ਰਗੜ, ਸੋਜਸ਼ ਅਤੇ ਵਧਦਾ ਦਰਦ ਹੁੰਦਾ ਹੈ।"
@@ -3631,37 +3625,37 @@ export const translations = {
         pa: "ਸੱਚਾਈ: "
       },
       truthContent: {
-        en: "Your knee pain isn't just about worn-out cartilage. Most cases of knee osteoarthritis actually begin with hidden muscle degeneration (MD-OADs). Standard MRIs miss this entirely — which is why 60% of patients receive incorrect treatment before finding real relief at OPTM.",
+        en: "Your knee pain is not only worn cartilage. Most OA cases start with hidden muscle degeneration (MD-OADs). A standard MRI does not show that — which is why 60% of patients get the wrong treatment before they get here.",
         hi: "आपका घुटने का दर्द सिर्फ खराब उपास्थि के बारे में नहीं है। घुटने के ऑस्टियोआर्थराइटिस के अधिकांश मामले वास्तव में छिपे हुए मांसपेशी अध:पतन (MD-OADs) से शुरू होते हैं। मानक MRI इसे पूरी तरह से याद करते हैं।",
         bn: "আপনার হাঁটুর ব্যথা শুধু ক্ষয়প্রাপ্ত কার্টিলেজের কারণে নয়। হাঁটুর অস্টিওআর্থ্রাইটিসের বেশিরভাগ ক্ষেত্রেই শুরু হয় লুকানো পেশী ক্ষয় (MD-OADs) থেকে। স্ট্যান্ডার্ড MRI এটি সম্পূর্ণভাবে মিস করে।",
         pa: "ਤੁਹਾਡਾ ਗੋਡੇ ਦਾ ਦਰਦ ਸਿਰਫ ਘਸੀਆਂ ਹੋਈ ਕਾਰਟੀਲੇਜ ਬਾਰੇ ਨਹੀਂ ਹੈ। ਗੋਡੇ ਦੇ ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ ਦੇ ਜ਼ਿਆਦਾਤਰ ਮਾਮਲੇ ਅਸਲ ਵਿੱਚ ਲੁਕਵੇਂ ਮਾਸਪੇਸ਼ੀ ਗਿਰਾਵਟ (MD-OADs) ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ। ਸਟੈਂਡਰਡ MRI ਇਸਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਗੁਆ ਦਿੰਦੇ ਹਨ।"
       },
       painPoint1: {
-        en: "Pain when climbing stairs or walking",
+        en: "Stairs, or even a short walk to the gate, make the knee complain",
         hi: "सीढ़ियाँ चढ़ने या चलने पर दर्द",
         bn: "সিঁড়ি বেয়ে ওঠা বা হাঁটার সময় ব্যথা",
         pa: "ਪੌੜੀਆਂ ਚੜ੍ਹਨ ਜਾਂ ਤੁਰਨ ਵੇਲੇ ਦਰਦ"
       },
       painPoint2: {
-        en: "Stiffness after sitting for long periods",
+        en: "Stiff after a long sit — the first few steps look like a waddle",
         hi: "लंबे समय तक बैठने के बाद अकड़न",
         bn: "দীর্ঘক্ষণ বসে থাকার পরে শক্ত হয়ে যাওয়া",
         pa: "ਲੰਬੇ ਸਮੇਂ ਤੱਕ ਬੈਠਣ ਤੋਂ ਬਾਅਦ ਜਕੜਨ"
       },
       painPoint3: {
-        en: "Swelling and warmth around the knee joint",
+        en: "The joint looks puffy and feels warm by evening",
         hi: "घुटने के जोड़ के आसपास सूजन और गर्मी",
         bn: "হাঁটুর জয়েন্টের চারপাশে ফোলাভাব ও তাপ",
         pa: "ਗੋਡੇ ਦੇ ਜੋੜ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਸੋਜ ਅਤੇ ਗਰਮੀ"
       },
       painPoint4: {
-        en: "Grinding or clicking sounds when moving",
+        en: "A grind or click you can hear — and feel — when you bend it",
         hi: "चलने पर घिसाई या क्लिक करने की आवाज़",
         bn: "নড়াচড়া করার সময় ঘষা বা ক্লিক করার শব্দ",
         pa: "ਹਿੱਲਣ 'ਤੇ ਰਗੜ ਜਾਂ ਕਲਿਕ ਕਰਨ ਦੀ ਆਵਾਜ਼"
       },
       painPoint5: {
-        en: "Difficulty bending or straightening the knee",
+        en: "Cannot fully bend or straighten it without bargaining with the joint",
         hi: "घुटने को मोड़ने या सीधा करने में कठिनाई",
         bn: "হাঁটু বাঁকানো বা সোজা করতে অসুবিধা",
         pa: "ਗੋਡੇ ਨੂੰ ਮੋੜਨ ਜਾਂ ਸਿੱਧਾ ਕਰਨ ਵਿੱਚ ਮੁਸ਼ਕਲ"
@@ -3673,7 +3667,7 @@ export const translations = {
         pa: "OPTM ਦੇ ਗੋਡੇ OA ਇਲਾਜ ਨਾਲ ਨਤੀਜੇ ਦੇਖਣ ਵਿੱਚ ਕਿੰਨਾ ਸਮਾਂ ਲੱਗਦਾ ਹੈ?"
       },
       faqA1: {
-        en: "Most patients experience significant pain reduction within 2-3 weeks. Complete healing typically occurs within 12-16 weeks.",
+        en: "Most people feel less pain in 2–3 weeks. The joint work — markers, strength, stairs — takes 12–16 weeks.",
         hi: "अधिकांश रोगी 2-3 सप्ताह के भीतर महत्वपूर्ण दर्द कमी का अनुभव करते हैं। पूर्ण उपचार आमतौर पर 12-16 सप्ताह के भीतर होता है।",
         bn: "বেশিরভাগ রোগী ২-৩ সপ্তাহের মধ্যে উল্লেখযোগ্য ব্যথা কমা অনুভব করেন। সম্পূর্ণ নিরাময় সাধারণত ১২-১৬ সপ্তাহের মধ্যে হয়।",
         pa: "ਜ਼ਿਆਦਾਤਰ ਮਰੀਜ਼ 2-3 ਹਫ਼ਤਿਆਂ ਦੇ ਅੰਦਰ ਮਹੱਤਵਪੂਰਨ ਦਰਦ ਘਟਣ ਦਾ ਅਨੁਭਵ ਕਰਦੇ ਹਨ। ਪੂਰੀ ਤਰ੍ਹਾਂ ਠੀਕ ਹੋਣਾ ਆਮ ਤੌਰ 'ਤੇ 12-16 ਹਫ਼ਤਿਆਂ ਦੇ ਅੰਦਰ ਹੁੰਦਾ ਹੈ।"
@@ -3685,7 +3679,7 @@ export const translations = {
         pa: "ਕੀ OPTM ਦਾ ਇਲਾਜ ਗ੍ਰੇਡ 3-4 ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ ਲਈ ਕੰਮ ਕਰ ਸਕਦਾ ਹੈ?"
       },
       faqA2: {
-        en: "Yes. Our natural cartilage regeneration protocols have successfully treated even Grade 3-4 osteoarthritis cases, helping patients avoid surgery.",
+        en: "Grade 3, usually yes — 89% of our Grade 3 patients avoided replacement. Grade 4 bone-on-bone may still need a surgeon. We say which at visit one.",
         hi: "हाँ। हमारे प्राकृतिक उपास्थि पुनर्जनन प्रोटोकॉल ने ग्रेड 3-4 ऑस्टियोआर्थराइटिस मामलों का भी सफलतापूर्वक इलाज किया है।",
         bn: "হ্যাঁ। আমাদের প্রাকৃতিক কার্টিলেজ পুনরুদ্ধার প্রোটোকল গ্রেড ৩-৪ অস্টিওআর্থ্রাইটিস ক্ষেত্রেও সফলভাবে চিকিৎসা করেছে।",
         pa: "ਹਾਂ। ਸਾਡੇ ਕੁਦਰਤੀ ਕਾਰਟੀਲੇਜ ਪੁਨਰਜੀਵਨ ਪ੍ਰੋਟੋਕੋਲ ਨੇ ਗ੍ਰੇਡ 3-4 ਆਸਟੀਓਆਰਥਰਾਈਟਿਸ ਮਾਮਲਿਆਂ ਦਾ ਵੀ ਸਫਲਤਾਪੂਰਵਕ ਇਲਾਜ ਕੀਤਾ ਹੈ।"
@@ -3697,7 +3691,7 @@ export const translations = {
         pa: "OPTM ਦਾ ਤਰੀਕਾ ਕੀ ਵੱਖਰਾ ਬਣਾਉਂਦਾ ਹੈ?"
       },
       faqA3: {
-        en: "We focus on the root cause — muscle degeneration — using AI biomarker testing to reverse the condition naturally, rather than just masking symptoms.",
+        en: "We treat the muscle degeneration and metabolic inflammation that started the cartilage loss, instead of only numbing the joint.",
         hi: "हम मूल कारण पर ध्यान केंद्रित करते हैं — मांसपेशी अध:पतन — AI बायोमार्कर परीक्षण का उपयोग करके स्थिति को प्राकृतिक रूप से उलटने के लिए।",
         bn: "আমরা মূল কারণে মনোযোগ দিই — মাংসপেশির ক্ষয় — AI বায়োমার্কার পরীক্ষা ব্যবহার করে স্বাভাবিকভাবে অবস্থাটি ঠিক করতে।",
         pa: "ਅਸੀਂ ਮੂਲ ਕਾਰਨ 'ਤੇ ਧਿਆਨ ਕੇਂਦ੍ਰਿਤ ਕਰਦੇ ਹਾਂ — ਮਾਸਪੇਸ਼ੀ ਗਿਰਾਵਟ — AI ਬਾਇਓਮਾਰਕਰ ਟੈਸਟ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਸਥਿਤੀ ਨੂੰ ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਉਲਟਾਉਣ ਲਈ।"
@@ -3711,13 +3705,13 @@ export const translations = {
         pa: "OPTM ਵਿਧੀ"
       },
       title: {
-        en: "How It Works: Our 4-Step Data-Driven Process",
+        en: "How treatment actually runs: four steps, several weeks",
         hi: "यह कैसे काम करता है: हमारी 4-चरण डेटा-संचालित प्रक्रिया",
         bn: "এটি কীভাবে কাজ করে: আমাদের ৪-ধাপের ডাটা-চালিত প্রক্রিয়া",
         pa: "ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ: ਸਾਡੀ 4-ਕਦਮ ਡਾਟਾ-ਸੰਚਾਲਿਤ ਪ੍ਰਕਿਰਿਆ"
       },
       subtitle: {
-        en: "Customized to restore movement and vitality, our scientifically-validated protocol addresses the root cause of chronic pain for lasting relief.",
+        en: "Bloodwork, a written plan, plant-based therapy plus movement, then follow-up markers. Most people are in active treatment 4–12 weeks.",
         hi: "आंदोलन और जीवन शक्ति को बहाल करने के लिए अनुकूलित, हमारा वैज्ञानिक रूप से मान्य प्रोटोकॉल स्थायी राहत के लिए पुराने दर्द के मूल कारण को संबोधित करता है।",
         bn: "গতি এবং জীবনীশক্তি পুনরুদ্ধার করতে কাস্টমাইজ করা, আমাদের বৈজ্ঞানিকভাবে বৈধ প্রোটোকল স্থায়ী উপশমের জন্য দীর্ঘস্থায়ী ব্যথার মূল কারণ সমাধান করে।",
         pa: "ਗਤੀ ਅਤੇ ਜੀਵਨ ਸ਼ਕਤੀ ਨੂੰ ਬਹਾਲ ਕਰਨ ਲਈ ਅਨੁਕੂਲਿਤ, ਸਾਡਾ ਵਿਗਿਆਨਕ ਤੌਰ 'ਤੇ ਪ੍ਰਮਾਣਿਤ ਪ੍ਰੋਟੋਕੋਲ ਸਥਾਈ ਰਾਹਤ ਲਈ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦੇ ਮੂਲ ਕਾਰਨ ਨੂੰ ਹੱਲ ਕਰਦਾ ਹੈ।"
@@ -3735,7 +3729,7 @@ export const translations = {
         pa: "ਡੂੰਘੀ ਮਾਸਪੇਸ਼ੀ ਅਤੇ ਜੋੜਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ"
       },
       step1Description: {
-        en: "Our AI-driven analysis and advanced biomarker testing reveals your muscle age, inflammation levels, and mobility patterns. This comprehensive assessment identifies the root cause your MRI missed.",
+        en: "We run AI analysis and biomarker testing for muscle age, inflammation, and how you move. That is the map an MRI often never draws.",
         hi: "हमारा AI-संचालित विश्लेषण और उन्नत बायोमार्कर परीक्षण आपकी मांसपेशी आयु, सूजन के स्तर और गतिशीलता पैटर्न को प्रकट करता है।",
         bn: "আমাদের AI-চালিত বিশ্লেষণ এবং উন্নত বায়োমার্কার পরীক্ষা আপনার মাংসপেশির বয়স, প্রদাহের মাত্রা এবং গতিশীলতার ধরন প্রকাশ করে।",
         pa: "ਸਾਡਾ AI-ਸੰਚਾਲਿਤ ਵਿਸ਼ਲੇਸ਼ਣ ਅਤੇ ਉੱਨਤ ਬਾਇਓਮਾਰਕਰ ਟੈਸਟਿੰਗ ਤੁਹਾਡੀ ਮਾਸਪੇਸ਼ੀ ਦੀ ਉਮਰ, ਸੋਜ਼ ਦੇ ਪੱਧਰ ਅਤੇ ਗਤੀਸ਼ੀਲਤਾ ਦੇ ਨਮੂਨੇ ਨੂੰ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।"
@@ -3765,7 +3759,7 @@ export const translations = {
         pa: "AI-ਸੰਚਾਲਿਤ ਮਾਸਪੇਸ਼ੀ ਉਮਰ ਅਤੇ ਬਾਇਓਮਾਰਕਰ ਵਿਸ਼ਲੇਸ਼ਣ"
       },
       step1Point1: {
-        en: "40+ biomarker analysis from a simple blood sample",
+        en: "60+ biomarker analysis from a simple blood sample",
         hi: "एक साधारण रक्त नमूने से 40+ बायोमार्कर विश्लेषण",
         bn: "একটি সাধারণ রক্তের নমুনা থেকে ৪০+ বায়োমার্কার বিশ্লেষণ",
         pa: "ਇੱਕ ਸਧਾਰਨ ਖੂਨ ਦੇ ਨਮੂਨੇ ਤੋਂ 40+ ਬਾਇਓਮਾਰਕਰ ਵਿਸ਼ਲੇਸ਼ਣ"
@@ -3783,7 +3777,7 @@ export const translations = {
         pa: "ਰਵਾਇਤੀ MRI ਦੁਆਰਾ ਖੁੰਝੇ ਮੂਲ ਕਾਰਨ ਦੀ ਪਛਾਣ ਕਰਦਾ ਹੈ"
       },
       step1Point4: {
-        en: "Comprehensive mobility & posture evaluation",
+        en: "Mobility and posture check, not just a form",
         hi: "व्यापक गतिशीलता और मुद्रा मूल्यांकन",
         bn: "ব্যাপক গতিশীলতা ও ভঙ্গি মূল্যায়ন",
         pa: "ਵਿਆਪਕ ਗਤੀਸ਼ੀਲਤਾ ਅਤੇ ਮੁਦਰਾ ਮੁਲਾਂਕਣ"
@@ -3813,25 +3807,25 @@ export const translations = {
         pa: "ਦਵਾਈ-ਮੁਕਤ, ਕੁਦਰਤੀ ਇਲਾਜ"
       },
       step4Subtitle: {
-        en: "Sustained Long-Term Results",
+        en: "Keep the result after the pain eases",
         hi: "निरंतर दीर्घकालिक परिणाम",
         bn: "টেকসই দীর্ঘমেয়াদী ফলাফল",
         pa: "ਨਿਰੰਤਰ ਲੰਬੇ ਸਮੇਂ ਦੇ ਨਤੀਜੇ"
       },
       step2Description: {
-        en: "Based on your unique biomarker profile, our chronic pain specialist creates a fully personalized treatment plan with a clear healing timeline and preventative strategies to ensure lasting results.",
+        en: "A pain clinician sits with your biomarker profile and writes a plan: what we treat, in what order, and over how many weeks. You leave knowing the timeline, not a slogan.",
         hi: "आपके अद्वितीय बायोमार्कर प्रोफ़ाइल के आधार पर, हमारे दर्द विशेषज्ञ एक पूरी तरह से व्यक्तिगत उपचार योजना बनाते हैं जिसमें स्पष्ट उपचार समयरेखा और निवारक रणनीतियाँ शामिल हैं।",
         bn: "আপনার অনন্য বায়োমার্কার প্রোফাইলের উপর ভিত্তি করে, আমাদের ব্যথা বিশেষজ্ঞ একটি সম্পূর্ণ ব্যক্তিগতকৃত চিকিৎসা পরিকল্পনা তৈরি করেন।",
         pa: "ਤੁਹਾਡੇ ਵਿਲੱਖਣ ਬਾਇਓਮਾਰਕਰ ਪ੍ਰੋਫਾਈਲ ਦੇ ਆਧਾਰ 'ਤੇ, ਸਾਡੇ ਦਰਦ ਮਾਹਰ ਇੱਕ ਪੂਰੀ ਤਰ੍ਹਾਂ ਵਿਅਕਤੀਗਤ ਇਲਾਜ ਯੋਜਨਾ ਬਣਾਉਂਦੇ ਹਨ।"
       },
       step3Description: {
-        en: "We administer evidence-based, natural plant therapies combined with personalized Movement RX protocols to reverse muscle degeneration naturally, with zero side effects and long-lasting relief.",
+        en: "Plant-molecular therapy plus Movement RX. The job is to reverse muscle degeneration, not to numb the joint. Active treatment is usually 4–12 weeks.",
         hi: "हम साक्ष्य-आधारित, प्राकृतिक पादप चिकित्सा और व्यक्तिगत मूवमेंट RX प्रोटोकॉल का उपयोग करके मांसपेशियों के अध:पतन को प्राकृतिक रूप से उलटते हैं — बिना किसी दुष्प्रभाव के।",
         bn: "আমরা প্রমাণ-ভিত্তিক প্রাকৃতিক ফাইটোথেরাপি এবং ব্যক্তিগতকৃত মুভমেন্ট RX প্রোটোকল ব্যবহার করে মাংসপেশির ক্ষয় স্বাভাবিকভাবে ঠিক করি।",
         pa: "ਅਸੀਂ ਸਬੂਤ-ਅਧਾਰਤ ਕੁਦਰਤੀ ਫਾਈਟੋਥੈਰੇਪੀ ਅਤੇ ਵਿਅਕਤੀਗਤ ਮੂਵਮੈਂਟ RX ਪ੍ਰੋਟੋਕੋਲ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਮਾਸਪੇਸ਼ੀ ਗਿਰਾਵਟ ਨੂੰ ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਉਲਟਾਉਂਦੇ ਹਾਂ।"
       },
       step4Description: {
-        en: "To ensure lasting results, we conduct regular biomarker monitoring and continuously adjust your treatment plan. This ongoing optimization provides sustained pain relief and prevents future recurrence.",
+        en: "We re-test biomarkers and change the plan when the numbers change. That is how relief lasts after week 12, instead of fading when you stop coming in.",
         hi: "स्थायी परिणाम सुनिश्चित करने के लिए, हम नियमित बायोमार्कर निगरानी करते हैं और आपकी उपचार योजना को लगातार अनुकूलित करते हैं — दीर्घकालिक राहत और पुनरावृत्ति की रोकथाम के लिए।",
         bn: "স্থায়ী ফলাফল নিশ্চিত করতে আমরা নিয়মিত বায়োমার্কার পর্যবেক্ষণ করি এবং আপনার চিকিৎসা পরিকল্পনা ক্রমাগত সামঞ্জস্য করি।",
         pa: "ਸਥਾਈ ਨਤੀਜੇ ਯਕੀਨੀ ਕਰਨ ਲਈ, ਅਸੀਂ ਨਿਯਮਤ ਬਾਇਓਮਾਰਕਰ ਨਿਗਰਾਨੀ ਕਰਦੇ ਹਾਂ ਅਤੇ ਤੁਹਾਡੀ ਯੋਜਨਾ ਨੂੰ ਲਗਾਤਾਰ ਬਿਹਤਰ ਬਣਾਉਂਦੇ ਹਾਂ।"
@@ -3921,7 +3915,7 @@ export const translations = {
         pa: "94% ਮਰੀਜ਼ ਸਫਲਤਾ ਦਰ"
       },
       step4Headline: {
-        en: "Sustained long-term results",
+        en: "Keep the result after the pain eases",
         hi: "निरंतर दीर्घकालिक परिणाम",
         bn: "টেকসই দীর্ঘমেয়াদী ফলাফল",
         pa: "ਨਿਰੰਤਰ ਲੰਬੇ ਸਮੇਂ ਦੇ ਨਤੀਜੇ"
@@ -3933,7 +3927,7 @@ export const translations = {
         pa: "ਤਰੱਕੀ ਨੂੰ ਟ੍ਰੈਕ ਕਰਨ ਲਈ ਨਿਯਮਤ ਬਾਇਓਮਾਰਕਰ ਨਿਗਰਾਨੀ"
       },
       step4Point2: {
-        en: "Protocol optimization based on recovery data",
+        en: "Plan updated from recovery data, not from a calendar",
         hi: "रिकवरी डेटा के आधार पर प्रोटोकॉल अनुकूलन",
         bn: "পুনরুদ্ধার ডেটার ভিত্তিতে প্রোটোকল অপ্টিমাইজেশন",
         pa: "ਰਿਕਵਰੀ ਡੇਟਾ ਦੇ ਆਧਾਰ 'ਤੇ ਪ੍ਰੋਟੋਕੋਲ ਅਨੁਕੂਲਨ"
@@ -3969,7 +3963,7 @@ export const translations = {
         pa: "ਭਾਰਤ ਭਰ ਵਿੱਚ ਸਾਬਤ ਨਤੀਜੇ"
       },
       provenResultsSubtitle: {
-        en: "Our data-driven protocol has transformed the lives of thousands across Delhi, Kolkata, and Panchkula.",
+        en: "These figures come from clinic work in Delhi, Kolkata, and Panchkula — including people who arrived after being told surgery was the only option.",
         hi: "हमारा डेटा-संचालित प्रोटोकॉल दिल्ली, कोलकाता और पंचकूला में हजारों लोगों के जीवन को बदल दिया है।",
         bn: "আমাদের ডেটা-চালিত প্রোটোকল দিল্লি, কলকাতা ও পঞ্চকুলায় হাজার হাজার মানুষের জীবন বদলে দিয়েছে।",
         pa: "ਸਾਡਾ ਡਾਟਾ-ਸੰਚਾਲਿਤ ਪ੍ਰੋਟੋਕੋਲ ਦਿੱਲੀ, ਕੋਲਕਾਤਾ ਅਤੇ ਪੰਚਕੂਲਾ ਵਿੱਚ ਹਜ਼ਾਰਾਂ ਲੋਕਾਂ ਦੀ ਜ਼ਿੰਦਗੀ ਬਦਲ ਚੁੱਕਾ ਹੈ।"
@@ -4041,7 +4035,7 @@ export const translations = {
         pa: "ਸਮੱਸਿਆ ਨੂੰ ਠੀਕ ਕਰਦੇ ਹਨ — ਸਿਰਫ਼ ਦਰਦ ਨਹੀਂ।"
       },
       heroSubtitle: {
-        en: "Every step in our protocol is evidence-based, biomarker-driven, and designed around one goal: finding the exact biological reason your body is in pain — and reversing it. No guessing. No filler. Just precise, targeted healing that sticks.",
+        en: "Every step has one job: find the biological reason you hurt, then treat that. Expect weeks, not overnight. We measure bloodwork so we are not guessing.",
         hi: "हमारे प्रोटोकॉल का हर कदम साक्ष्य-आधारित, बायोमार्कर-संचालित है और एक लक्ष्य के इर्द-गिर्द डिज़ाइन किया गया है: आपके शरीर में दर्द का सटीक जैविक कारण खोजना — और उसे ठीक करना। कोई अनुमान नहीं। कोई भरावट नहीं। बस सटीक, लक्षित उपचार जो टिकता है।",
         bn: "আমাদের প্রোটোকলের প্রতিটি ধাপ প্রমাণ-ভিত্তিক, বায়োমার্কার-চালিত এবং একটি লক্ষ্যকে কেন্দ্র করে তৈরি: আপনার শরীরে ব্যথার সঠিক জৈবিক কারণ খুঁজে বের করা — এবং তা ঠিক করা। কোনো অনুমান নয়। কোনো ফিলার নয়। শুধু নির্ভুল, লক্ষ্যভিত্তিক নিরাময় যা স্থায়ী হয়।",
         pa: "ਸਾਡੇ ਪ੍ਰੋਟੋਕੋਲ ਦਾ ਹਰ ਕਦਮ ਸਬੂਤ-ਅਧਾਰਤ, ਬਾਇਓਮਾਰਕਰ-ਸੰਚਾਲਿਤ ਹੈ ਅਤੇ ਇੱਕ ਟੀਚੇ ਦੁਆਲੇ ਡਿਜ਼ਾਇਨ ਕੀਤਾ ਗਿਆ ਹੈ: ਤੁਹਾਡੇ ਸਰੀਰ ਵਿੱਚ ਦਰਦ ਦਾ ਸਹੀ ਜੈਵਿਕ ਕਾਰਨ ਲੱਭਣਾ — ਅਤੇ ਇਸ ਨੂੰ ਠੀਕ ਕਰਨਾ। ਕੋਈ ਅੰਦਾਜ਼ਾ ਨਹੀਂ। ਕੋਈ ਫਿਲਰ ਨਹੀਂ। ਬੱਸ ਸਹੀ, ਟੀਚੇ ਵਾਲਾ ਇਲਾਜ ਜੋ ਟਿਕਦਾ ਹੈ।"
@@ -4079,16 +4073,16 @@ export const translations = {
         pa: "ਬਾਇਓ-ਮਸਕੁਲੋ ਇੰਡੈਕਸ ਇਸ ਨੂੰ ਸਾਬਤ ਕਰਦਾ ਹੈ।"
       },
       heroDescription: {
-        en: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 40+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time.",
+        en: "A 48-year-old with the muscle biology of a 68-year-old will have the pain of a 68-year-old. But your doctor looked at your X-ray, not your muscles. The Bio-Musculo Index — Dr. Ganguly's 35-year proprietary diagnostic — analyses 60+ blood biomarkers to calculate your actual muscle biological age and identify every metabolic dysfunction that's silently destroying your joints. This is why we find answers other specialists miss. Every. Single. Time.",
         hi: "एक 48 साल की उम्र में 68 साल की मांसपेशी जैविकी वाले व्यक्ति को 68 साल वाला दर्द होगा। लेकिन आपके डॉक्टर ने आपकी एक्स-रे देखी, मांसपेशियां नहीं। बायो-मस्कुलो इंडेक्स — डॉ. गांगुली का 35 वर्षों का स्वामित्व निदान — 40+ रक्त बायोमार्करों का विश्लेषण करता है ताकि आपकी वास्तविक मांसपेशी जैविक आयु की गणना की जा सके और हर उस चयापचय विकार की पहचान की जा सके जो चुपचाप आपके जोड़ों को नष्ट कर रहा है। इसलिए हम वो जवाब ढूंढ लेते हैं जो दूसरे विशेषज्ञ चूक जाते हैं। हर। एक। बार।",
         bn: "৪৮ বছরের একজন ব্যক্তির যদি ৬৮ বছরের মাংসপেশির জীববিজ্ঞান থাকে, তাহলে তার ব্যথাও ৬৮ বছরের মতো হবে। কিন্তু আপনার ডাক্তার আপনার এক্স-রে দেখেছেন, মাংসপেশি নয়। বায়ো-মাসকুলো ইনডেক্স — ড. গাঙ্গুলির ৩৫ বছরের মালিকানাধীন ডায়াগনস্টিক — ৪০+ রক্তের বায়োমার্কার বিশ্লেষণ করে আপনার প্রকৃত মাংসপেশির জৈবিক বয়স গণনা করে এবং প্রতিটি বিপাকীয় কর্মহীনতা চিহ্নিত করে যা নীরবে আপনার জয়েন্টগুলো ধ্বংস করছে। এই কারণেই আমরা সেই উত্তর খুঁজে পাই যা অন্য বিশেষজ্ঞরা মিস করেন। প্রতিবার।",
         pa: "48 ਸਾਲ ਦੀ ਉਮਰ ਦੇ ਵਿਅਕਤੀ ਵਿੱਚ ਜੇਕਰ 68 ਸਾਲ ਦੀ ਮਾਸਪੇਸ਼ੀ ਜੀਵ-ਵਿਗਿਆਨ ਹੋਵੇ ਤਾਂ ਉਸ ਨੂੰ 68 ਸਾਲ ਵਾਲਾ ਦਰਦ ਹੋਵੇਗਾ। ਪਰ ਤੁਹਾਡੇ ਡਾਕਟਰ ਨੇ ਤੁਹਾਡੀ ਐਕਸ-ਰੇ ਦੇਖੀ, ਮਾਸਪੇਸ਼ੀਆਂ ਨਹੀਂ। ਬਾਇਓ-ਮਸਕੁਲੋ ਇੰਡੈਕਸ — ਡਾ. ਗਾਂਗੁਲੀ ਦਾ 35 ਸਾਲਾਂ ਦਾ ਮਲਕੀਅਤ ਨਿਦਾਨ — 40+ ਖੂਨ ਦੇ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦਾ ਹੈ ਤਾਂ ਜੋ ਤੁਹਾਡੀ ਅਸਲ ਮਾਸਪੇਸ਼ੀ ਜੈਵਿਕ ਉਮਰ ਦੀ ਗਣਨਾ ਕੀਤੀ ਜਾ ਸਕੇ ਅਤੇ ਹਰ ਉਸ ਮੈਟਾਬੋਲਿਕ ਨੁਕਸ ਦੀ ਪਛਾਣ ਕੀਤੀ ਜਾ ਸਕੇ ਜੋ ਚੁੱਪਚਾਪ ਤੁਹਾਡੇ ਜੋੜਾਂ ਨੂੰ ਤਬਾਹ ਕਰ ਰਿਹਾ ਹੈ। ਇਸ ਲਈ ਅਸੀਂ ਉਹ ਜਵਾਬ ਲੱਭ ਲੈਂਦੇ ਹਾਂ ਜੋ ਹੋਰ ਮਾਹਰ ਖੁੰਝ ਜਾਂਦੇ ਹਨ। ਹਰ ਵਾਰ।"
       },
       ctaButton: {
-        en: "Get Your BMI Assessment - ₹990",
-        hi: "अपना BMI मूल्यांकन करवाएं - ₹990",
-        bn: "আপনার BMI মূল্যায়ন করুন - ₹৯৯০",
-        pa: "ਆਪਣਾ BMI ਮੁਲਾਂਕਣ ਕਰਵਾਓ - ₹990"
+        en: "Get Your BMI Assessment",
+        hi: "अपना BMI मूल्यांकन करवाएं",
+        bn: "আপনার BMI মূল্যায়ন করুন",
+        pa: "ਆਪਣਾ BMI ਮੁਲਾਂਕਣ ਕਰਵਾਓ"
       },
       statDiagnosticAccuracy: {
         en: "Diagnostic Accuracy",
@@ -4109,7 +4103,7 @@ export const translations = {
         pa: "ਵਿਸ਼ਲੇਸ਼ਣ ਕੀਤੇ ਬਾਇਓਮਾਰਕਰ"
       },
       statBiomarkersDesc: {
-        en: "Comprehensive profile",
+        en: "Inflammation, muscle, metabolism",
         hi: "व्यापक प्रोफ़ाइल",
         bn: "বিস্তারিত প্রোফাইল",
         pa: "ਵਿਆਪਕ ਪ੍ਰੋਫਾਈਲ"
@@ -4151,7 +4145,7 @@ export const translations = {
         pa: "ਬਾਇਓ-ਮਸਕੁਲੋ ਇੰਡੈਕਸ"
       },
       whatIsBMIDesc: {
-        en: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 40+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate.",
+        en: "The Bio-Musculo Index (BMI) is the diagnostic breakthrough that took Dr. Apurba Ganguly 35 years to develop and refine across 100,000+ patient cases. It's a proprietary AI analysis of 60+ specific blood biomarkers — not the generic panels your GP orders, but muscle-specific markers: creatine kinase isoforms, cytokine cascades, oxidative stress indicators, mitochondrial function markers, and cartilage degradation proteins. Together, they paint a picture of your musculoskeletal biology that no imaging scan can replicate.",
         hi: "बायो-मस्कुलो इंडेक्स (BMI) वह नैदानिक सफलता है जिसे डॉ. अपूर्बा गांगुली ने 35 वर्षों में 1,00,000+ रोगी मामलों में विकसित और परिष्कृत किया। यह 40+ विशिष्ट रक्त बायोमार्करों का एक स्वामित्व AI विश्लेषण है — आपके GP द्वारा ऑर्डर किए गए सामान्य पैनल नहीं, बल्कि मांसपेशी-विशिष्ट मार्कर: क्रिएटिन काइनेज आइसोफॉर्म, साइटोकाइन कैस्केड, ऑक्सीडेटिव स्ट्रेस इंडिकेटर, माइटोकॉन्ड्रियल फ़ंक्शन मार्कर, और कार्टिलेज डिग्रेडेशन प्रोटीन। ये मिलकर आपके मस्कुलोस्केलेटल बायोलॉजी की एक ऐसी तस्वीर बनाते हैं जो कोई भी इमेजिंग स्कैन नहीं बना सकता।",
         bn: "বায়ো-মাসকুলো ইনডেক্স (BMI) হলো সেই ডায়াগনস্টিক সাফল্য যা ড. অপূর্বা গাঙ্গুলি ১,০০,০০০+ রোগীর ক্ষেত্রে ৩৫ বছর ধরে উন্নত ও পরিমার্জিত করেছেন। এটি ৪০+ নির্দিষ্ট রক্তের বায়োমার্কারের একটি মালিকানাধীন AI বিশ্লেষণ — আপনার জিপি যে সাধারণ প্যানেল অর্ডার করেন তা নয়, বরং মাংসপেশি-নির্দিষ্ট মার্কার: ক্রিয়েটাইন কাইনেজ আইসোফর্ম, সাইটোকাইন ক্যাসকেড, অক্সিডেটিভ স্ট্রেস ইন্ডিকেটর, মাইটোকন্ড্রিয়াল ফাংশন মার্কার এবং কার্টিলেজ ডিগ্রেডেশন প্রোটিন। এগুলো একসাথে আপনার পেশীকঙ্কালতন্ত্রের জীববিদ্যার এমন একটি চিত্র তৈরি করে যা কোনো ইমেজিং স্ক্যান তৈরি করতে পারে না।",
         pa: "ਬਾਇਓ-ਮਸਕੁਲੋ ਇੰਡੈਕਸ (BMI) ਉਹ ਡਾਇਗਨੌਸਟਿਕ ਸਫਲਤਾ ਹੈ ਜਿਸ ਨੂੰ ਡਾ. ਅਪੂਰਬਾ ਗਾਂਗੁਲੀ ਨੇ 1,00,000+ ਮਰੀਜ਼ਾਂ ਦੇ ਮਾਮਲਿਆਂ ਵਿੱਚ 35 ਸਾਲਾਂ ਵਿੱਚ ਵਿਕਸਤ ਅਤੇ ਸੁਧਾਰਿਆ। ਇਹ 40+ ਵਿਸ਼ੇਸ਼ ਖੂਨ ਦੇ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਇੱਕ ਮਲਕੀਅਤ AI ਵਿਸ਼ਲੇਸ਼ਣ ਹੈ — ਤੁਹਾਡੇ GP ਵੱਲੋਂ ਆਰਡਰ ਕੀਤੇ ਸਧਾਰਨ ਪੈਨਲ ਨਹੀਂ, ਪਰ ਮਾਸਪੇਸ਼ੀ-ਵਿਸ਼ੇਸ਼ ਮਾਰਕਰ: ਕ੍ਰਿਏਟਿਨ ਕਾਈਨੇਜ਼ ਆਈਸੋਫਾਰਮ, ਸਾਈਟੋਕਾਈਨ ਕੈਸਕੇਡ, ਆਕਸੀਡੇਟਿਵ ਸਟ੍ਰੈਸ ਸੰਕੇਤਕ, ਮਾਈਟੋਕੌਂਡ੍ਰੀਅਲ ਫੰਕਸ਼ਨ ਮਾਰਕਰ, ਅਤੇ ਕਾਰਟੀਲੇਜ ਡਿਗ੍ਰੇਡੇਸ਼ਨ ਪ੍ਰੋਟੀਨ। ਇਹ ਮਿਲ ਕੇ ਤੁਹਾਡੀ ਮਾਸਪੇਸ਼ੀ-ਹੱਡੀ ਜੀਵ-ਵਿਗਿਆਨ ਦੀ ਅਜਿਹੀ ਤਸਵੀਰ ਬਣਾਉਂਦੇ ਹਨ ਜੋ ਕੋਈ ਵੀ ਇਮੇਜਿੰਗ ਸਕੈਨ ਨਹੀਂ ਬਣਾ ਸਕਦਾ।"
@@ -4175,7 +4169,7 @@ export const translations = {
         pa: "AI-ਸੰਚਾਲਿਤ ਸ਼ੁੱਧਤਾ"
       },
       featureAIDesc: {
-        en: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age.",
+        en: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, and metabolic parameters to calculate your precise muscle age.",
         hi: "हमारा स्वामित्व AI एल्गोरिदम 40+ बायोमार्करों का विश्लेषण करता है जिसमें सूजन मार्कर, ऑक्सीडेटिव स्ट्रेस संकेतक और चयापचय पैरामीटर शामिल हैं ताकि आपकी सटीक मांसपेशी आयु की गणना की जा सके।",
         bn: "আমাদের মালিকানাধীন AI অ্যালগরিদম ৪০+ বায়োমার্কার বিশ্লেষণ করে যার মধ্যে প্রদাহ মার্কার, অক্সিডেটিভ স্ট্রেস সূচক এবং বিপাকীয় প্যারামিটার রয়েছে আপনার সঠিক মাংসপেশির বয়স গণনা করতে।",
         pa: "ਸਾਡਾ ਮਲਕੀਅਤ AI ਐਲਗੋਰਿਦਮ 40+ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦਾ ਹੈ ਜਿਸ ਵਿੱਚ ਸੋਜ਼ ਮਾਰਕਰ, ਆਕਸੀਡੇਟਿਵ ਸਟ੍ਰੈਸ ਸੰਕੇਤਕ ਅਤੇ ਮੈਟਾਬੋਲਿਕ ਪੈਰਾਮੀਟਰ ਸ਼ਾਮਲ ਹਨ ਤਾਂ ਜੋ ਤੁਹਾਡੀ ਸਹੀ ਮਾਸਪੇਸ਼ੀ ਉਮਰ ਦੀ ਗਣਨਾ ਕੀਤੀ ਜਾ ਸਕੇ।"
@@ -4229,7 +4223,7 @@ export const translations = {
         pa: "AI ਵਿਸ਼ਲੇਸ਼ਣ"
       },
       step2Desc: {
-        en: "Our proprietary AI algorithm analyzes 40+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters.",
+        en: "Our proprietary AI algorithm analyzes 60+ biomarkers including inflammatory markers, oxidative stress indicators, mitochondrial function, and metabolic parameters.",
         hi: "हमारा स्वामित्व AI एल्गोरिदम 40+ बायोमार्करों का विश्लेषण करता है जिसमें सूजन मार्कर, ऑक्सीडेटिव स्ट्रेस संकेतक, माइटोकॉन्ड्रियल फ़ंक्शन और चयापचय पैरामीटर शामिल हैं।",
         bn: "আমাদের মালিকানাধীন AI অ্যালগরিদম ৪০+ বায়োমার্কার বিশ্লেষণ করে যার মধ্যে প্রদাহ মার্কার, অক্সিডেটিভ স্ট্রেস সূচক, মাইটোকন্ড্রিয়াল ফাংশন এবং বিপাকীয় প্যারামিটার রয়েছে।",
         pa: "ਸਾਡਾ ਮਲਕੀਅਤ AI ਐਲਗੋਰਿਦਮ 40+ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦਾ ਹੈ ਜਿਸ ਵਿੱਚ ਸੋਜ਼ ਮਾਰਕਰ, ਆਕਸੀਡੇਟਿਵ ਸਟ੍ਰੈਸ ਸੰਕੇਤਕ, ਮਾਈਟੋਕੌਂਡ੍ਰੀਅਲ ਫੰਕਸ਼ਨ ਅਤੇ ਮੈਟਾਬੋਲਿਕ ਪੈਰਾਮੀਟਰ ਸ਼ਾਮਲ ਹਨ।"
@@ -4265,7 +4259,7 @@ export const translations = {
         pa: " ਕੀ ਦੱਸਦੀ ਹੈ"
       },
       bmiReportSubtitle: {
-        en: "Your comprehensive BMI analysis provides unprecedented insights into your musculoskeletal health",
+        en: "The report maps muscle age, inflammation, and the metabolic problems that keep joints sore.",
         hi: "आपका व्यापक BMI विश्लेषण आपके मस्कुलोस्केलेटल स्वास्थ्य में अभूतपूर्व अंतर्दृष्टि प्रदान करता है",
         bn: "আপনার বিস্তৃত BMI বিশ্লেষণ আপনার পেশীকঙ্কালতন্ত্রের স্বাস্থ্য সম্পর্কে অভূতপূর্ব অন্তর্দৃষ্টি প্রদান করে",
         pa: "ਤੁਹਾਡਾ ਵਿਆਪਕ BMI ਵਿਸ਼ਲੇਸ਼ਣ ਤੁਹਾਡੀ ਮਾਸਪੇਸ਼ੀ-ਹੱਡੀ ਸਿਹਤ ਬਾਰੇ ਬੇਮਿਸਾਲ ਜਾਣਕਾਰੀ ਦਿੰਦਾ ਹੈ"
@@ -4463,7 +4457,7 @@ export const translations = {
     },
     aiDiagnosis: {
       badge: {
-        en: "India's Most Advanced AI Diagnostic System",
+        en: "Blood-marker diagnosis for chronic pain",
         hi: "भारत की सबसे उन्नत AI निदान प्रणाली",
         bn: "ভারতের সবচেয়ে উন্নত AI ডায়াগনস্টিক সিস্টেম",
         pa: "ਭਾਰਤ ਦੀ ਸਭ ਤੋਂ ਉੱਨਤ AI ਡਾਇਗਨੌਸਟਿਕ ਪ੍ਰਣਾਲੀ"
@@ -4481,25 +4475,25 @@ export const translations = {
         pa: "ਦਰਦ ਦੇ ਮੂਲ ਕਾਰਨ ਦਾ ਪਤਾ ਲਗਾਉਣ ਵਿੱਚ 97% ਸਟੀਕਤਾ"
       },
       description: {
-        en: "While conventional medicine guesses based on symptoms, our proprietary AI analyzes 40+ biomarkers to pinpoint exactly why you're in pain—with unprecedented precision.",
+        en: "Symptom-based visits guess. This workup reads 60+ blood markers and matches the pattern against a large patient set to say why you hurt — inflammation, muscle breakdown, metabolic drift — not just where it hurts.",
         hi: "जबकि पारंपरिक चिकित्सा लक्षणों के आधार पर अनुमान लगाती है, हमारी स्वामित्व AI 40+ बायोमार्कर का विश्लेषण करती है।",
         bn: "যখন প্রচলিত চিকিৎসা লক্ষণের ভিত্তিতে অনুমান করে, আমাদের AI ৪০+ বায়োমার্কার বিশ্লেষণ করে সঠিকভাবে কারণ চিহ্নিত করে।",
         pa: "ਜਦੋਂ ਕਿ ਰਵਾਇਤੀ ਦਵਾਈ ਲੱਛਣਾਂ ਦੇ ਆਧਾਰ 'ਤੇ ਅੰਦਾਜ਼ਾ ਲਗਾਉਂਦੀ ਹੈ, ਸਾਡੀ AI 40+ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦੀ ਹੈ।"
       },
       ctaButton: {
-        en: "Experience AI Diagnosis - ₹990",
-        hi: "AI निदान का अनुभव करें - ₹990",
-        bn: "AI রোগ নির্ণয় অনুভব করুন - ₹৯৯০",
-        pa: "AI ਨਿਦਾਨ ਦਾ ਅਨੁਭਵ ਕਰੋ - ₹990"
+        en: "Book a biomarker assessment",
+        hi: "AI निदान का अनुभव करें",
+        bn: "AI রোগ নির্ণয় অনুভব করুন",
+        pa: "AI ਨਿਦਾਨ ਦਾ ਅਨੁਭਵ ਕਰੋ"
       },
       ctaTitle: {
-        en: "Experience the Future of Pain Diagnosis",
+        en: "Get the blood work your last MRI skipped",
         hi: "दर्द निदान के भविष्य का अनुभव करें",
         bn: "ব্যথা নির্ণয়ের ভবিষ্যৎ অনুভব করুন",
         pa: "ਦਰਦ ਨਿਦਾਨ ਦੇ ਭਵਿੱਖ ਦਾ ਅਨੁਭਵ ਕਰੋ"
       },
       answerBlock: {
-        en: "Unlike conventional medicine that merely treats symptoms, OPTM's AI-Powered Diagnosis system analyzes 40+ biomarkers to identify the true root cause of your chronic pain. Using advanced machine learning algorithms, our system detects MD-OADs (Muscular Dystrophy during Osteoarthritic Disorders) and abnormal musculo-postural features that standard MRIs and X-rays routinely miss.",
+        en: "An MRI shows bones, discs, and large tears. It does not show cytokine levels, muscle enzymes, or muscle biological age — the chemistry that drives a lot of chronic musculoskeletal pain. OPTM's panel reads 60+ of those markers and looks for patterns, including MD-OADs (muscular dystrophy during osteoarthritic disorders), that imaging routinely misses.",
         hi: "पारंपरिक चिकित्सा के विपरीत जो केवल लक्षणों का इलाज करती है, OPTM का AI-संचालित निदान प्रणाली आपके पुराने दर्द के वास्तविक मूल कारण की पहचान करने के लिए 40+ बायोमार्कर का विश्लेषण करती है।",
         bn: "প্রচলিত চিকিৎসার বিপরীতে যা শুধুমাত্র লক্ষণের চিকিৎসা করে, OPTM-এর AI-চালিত রোগ নির্ণয় সিস্টেম আপনার দীর্ঘস্থায়ী ব্যথার প্রকৃত মূল কারণ সনাক্ত করতে ৪০+ বায়োমার্কার বিশ্লেষণ করে।",
         pa: "ਰਵਾਇਤੀ ਦਵਾਈ ਦੇ ਉਲਟ ਜੋ ਸਿਰਫ ਲੱਛਣਾਂ ਦਾ ਇਲਾਜ ਕਰਦੀ ਹੈ, OPTM ਦੀ AI-ਸੰਚਾਲਿਤ ਨਿਦਾਨ ਪ੍ਰਣਾਲੀ ਤੁਹਾਡੇ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦੇ ਅਸਲ ਮੂਲ ਕਾਰਨ ਦੀ ਪਛਾਣ ਕਰਨ ਲਈ 40+ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦੀ ਹੈ।"
@@ -4599,19 +4593,19 @@ export const translations = {
         pa: "ਆਪਣੇ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦਾ ਅਸਲ ਮੂਲ ਕਾਰਨ ਲੱਭੋ"
       },
       howItWorksDesc: {
-        en: "Our proprietary AI system combines biomarker analysis with advanced pattern recognition to deliver unprecedented diagnostic accuracy.",
+        en: "The software compares your marker pattern with 100,000+ prior cases. A human cannot hold that many combinations at once. A clinician still reads the report and decides what to do.",
         hi: "हमारा स्वामित्व AI सिस्टम बायोमार्कर विश्लेषण को उन्नत पैटर्न पहचान के साथ जोड़ता है।",
         bn: "আমাদের মালিকানাধীন AI সিস্টেম বায়োমার্কার বিশ্লেষণকে উন্নত প্যাটার্ন স্বীকৃতির সাথে একত্রিত করে।",
         pa: "ਸਾਡਾ ਮਾਲਕੀਅਤ AI ਸਿਸਟਮ ਬਾਇਓਮਾਰਕਰ ਵਿਸ਼ਲੇਸ਼ਣ ਨੂੰ ਉੱਨਤ ਪੈਟਰਨ ਪਛਾਣ ਨਾਲ ਜੋੜਦਾ ਹੈ।"
       },
       howItWorksTitle: {
-        en: "How OPTM's AI Diagnosis Works",
+        en: "What happens in the assessment",
         hi: "OPTM का AI निदान कैसे काम करता है",
         bn: "OPTM-এর AI রোগ নির্ণয় কীভাবে কাজ করে",
         pa: "OPTM ਦਾ AI ਨਿਦਾਨ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ"
       },
       metaDescription: {
-        en: "Experience India's most advanced AI-powered diagnosis system. Analyze 40+ biomarkers to pinpoint the root cause of chronic pain with 97% accuracy.",
+        en: "Experience India's most advanced AI-powered diagnosis system. Analyze 60+ biomarkers to pinpoint the root cause of chronic pain with 97% accuracy.",
         hi: "भारत की सबसे उन्नत AI-संचालित निदान प्रणाली का अनुभव करें। 40+ बायोमार्कर का विश्लेषण करें।",
         bn: "ভারতের সবচেয়ে উন্নত AI-চালিত রোগ নির্ণয় সিস্টেম অনুভব করুন। ৪০+ বায়োমার্কার বিশ্লেষণ করুন।",
         pa: "ਭਾਰਤ ਦੀ ਸਭ ਤੋਂ ਉੱਨਤ AI-ਸੰਚਾਲਿਤ ਨਿਦਾਨ ਪ੍ਰਣਾਲੀ ਦਾ ਅਨੁਭਵ ਕਰੋ। 40+ ਬਾਇਓਮਾਰਕਰਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰੋ।"
@@ -4629,7 +4623,7 @@ export const translations = {
         pa: "ਸਿਰਫ 40% ਨਿਦਾਨ ਸਟੀਕਤਾ"
       },
       problem1Desc: {
-        en: "Most doctors rely on symptom-based guesswork, leading to misdiagnosis and ineffective treatment that fails to address the root cause.",
+        en: "If the exam and the scan look 'normal', the next step is often a trial of pills. That is reasonable when the chemistry was never measured. It is also why many people bounce between clinics.",
         hi: "अधिकांश डॉक्टर लक्षण-आधारित अनुमान पर निर्भर होते हैं, जिससे गलत निदान और अप्रभावी उपचार होता है।",
         bn: "বেশিরভাগ ডাক্তার লক্ষণ-ভিত্তিক অনুমানের উপর নির্ভর করেন, যার ফলে ভুল নির্ণয় এবং অকার্যকর চিকিৎসা হয়।",
         pa: "ਜ਼ਿਆਦਾਤਰ ਡਾਕਟਰ ਲੱਛਣ-ਆਧਾਰਿਤ ਅੰਦਾਜ਼ੇ 'ਤੇ ਨਿਰਭਰ ਕਰਦੇ ਹਨ, ਜਿਸ ਨਾਲ ਗਲਤ ਨਿਦਾਨ ਅਤੇ ਬੇਅਸਰ ਇਲਾਜ ਹੁੰਦਾ ਹੈ।"
@@ -4647,7 +4641,7 @@ export const translations = {
         pa: "60% ਮੂਲ ਕਾਰਨਾਂ ਨੂੰ ਗੁਆ ਦਿੰਦਾ ਹੈ"
       },
       problem2Desc: {
-        en: "Standard MRIs and X-rays miss crucial soft tissue abnormalities and muscular imbalances that are often the true source of chronic pain.",
+        en: "MRI and X-ray miss muscle enzyme levels, cytokine panels, and muscle biological age. Plenty of people with 'normal' scans still have biochemical drivers of pain.",
         hi: "मानक MRI और X-रे महत्वपूर्ण नरम ऊतक असामान्यताओं और मांसपेशियों के असंतुलन को याद करते हैं।",
         bn: "স্ট্যান্ডার্ড MRI এবং X-ray গুরুত্বপূর্ণ নরম টিস্যু অস্বাভাবিকতা এবং পেশী ভারসাম্যহীনতা মিস করে।",
         pa: "ਸਟੈਂਡਰਡ MRI ਅਤੇ X-ਰੇ ਮਹੱਤਵਪੂਰਨ ਨਰਮ ਟਿਸ਼ੂ ਅਸਧਾਰਨਤਾਵਾਂ ਅਤੇ ਮਾਸਪੇਸ਼ੀ ਅਸੰਤੁਲਨ ਨੂੰ ਗੁਆ ਦਿੰਦੇ ਹਨ।"
@@ -4665,7 +4659,7 @@ export const translations = {
         pa: "ਔਸਤ 3.2 ਸਾਲ ਦੇਰੀ"
       },
       problem3Desc: {
-        en: "Without precise diagnosis, patients waste months or years on ineffective treatments while their underlying condition continues to worsen.",
+        en: "Wrong treatment is not just wasted money. Inflammation and muscle loss keep going while you wait for the next specialist slot. Average delay to a useful diagnosis in this group: 3.2 years.",
         hi: "सटीक निदान के बिना, मरीज अप्रभावी उपचारों पर महीनों या साल बर्बाद करते हैं।",
         bn: "সঠিক নির্ণয় ছাড়া, রোগীরা অকার্যকর চিকিৎসায় মাস বা বছর নষ্ট করে।",
         pa: "ਸਟੀਕ ਨਿਦਾਨ ਤੋਂ ਬਿਨਾਂ, ਮਰੀਜ਼ ਬੇਅਸਰ ਇਲਾਜਾਂ 'ਤੇ ਮਹੀਨੇ ਜਾਂ ਸਾਲ ਬਰਬਾਦ ਕਰਦੇ ਹਨ।"
@@ -4683,7 +4677,7 @@ export const translations = {
         pa: "ਰਵਾਇਤੀ ਨਿਦਾਨ ਕਿਉਂ ਅਸਫਲ ਹੁੰਦਾ ਹੈ"
       },
       stat1Description: {
-        en: "Comprehensive biomarker panel",
+        en: "Inflammation, muscle, metabolism, cartilage",
         hi: "व्यापक बायोमार्कर पैनल",
         bn: "ব্যাপক বায়োমার্কার প্যানেল",
         pa: "ਵਿਆਪਕ ਬਾਇਓਮਾਰਕਰ ਪੈਨਲ"
@@ -4761,7 +4755,7 @@ export const translations = {
         pa: "ਬਾਇਓਮਾਰਕਰ ਸੰਗ੍ਰਹਿ"
       },
       step1Desc: {
-        en: "We collect 40+ biomarkers through advanced diagnostic tests, analyzing inflammatory markers, muscle enzymes, and joint health indicators.",
+        en: "A blood draw. No fasting. About 10 minutes. The lab runs inflammatory markers, muscle enzymes, metabolic and joint-turnover indicators — 60+ in total.",
         hi: "हम उन्नत नैदानिक परीक्षणों के माध्यम से 40+ बायोमार्कर एकत्र करते हैं।",
         bn: "আমরা উন্নত ডায়াগনস্টিক পরীক্ষার মাধ্যমে ৪০+ বায়োমার্কার সংগ্রহ করি।",
         pa: "ਅਸੀਂ ਉੱਨਤ ਨਿਦਾਨ ਟੈਸਟਾਂ ਰਾਹੀਂ 40+ ਬਾਇਓਮਾਰਕਰ ਇਕੱਠੇ ਕਰਦੇ ਹਾਂ।"
@@ -4773,7 +4767,7 @@ export const translations = {
         pa: "AI ਪੈਟਰਨ ਵਿਸ਼ਲੇਸ਼ਣ"
       },
       step2Desc: {
-        en: "Our machine learning algorithms analyze thousands of data points, identifying patterns invisible to the human eye.",
+        en: "The model compares your profile with 1.2 lakh+ prior cases. It is looking for combinations a single clinician cannot hold in working memory — not for a magic answer.",
         hi: "हमारे मशीन लर्निंग एल्गोरिदम हजारों डेटा बिंदुओं का विश्लेषण करते हैं।",
         bn: "আমাদের মেশিন লার্নিং অ্যালগরিদম হাজার হাজার ডেটা পয়েন্ট বিশ্লেষণ করে।",
         pa: "ਸਾਡੇ ਮਸ਼ੀਨ ਲਰਨਿੰਗ ਐਲਗੋਰਿਥਮ ਹਜ਼ਾਰਾਂ ਡੇਟਾ ਪੁਆਇੰਟਾਂ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦੇ ਹਨ।"
@@ -4785,7 +4779,7 @@ export const translations = {
         pa: "ਮੂਲ ਕਾਰਨ ਦਾ ਪਤਾ ਲਗਾਉਣਾ"
       },
       step3Desc: {
-        en: "The AI pinpoints the exact root cause of your pain, identifying MD-OADs and abnormal postural features.",
+        en: "The output flags likely drivers: muscle degeneration, cytokine dysregulation, vitamin or metabolic gaps, MD-OADs. A clinician then checks that against your exam.",
         hi: "AI आपके दर्द के सटीक मूल कारण का पता लगाता है।",
         bn: "AI আপনার ব্যথার সঠিক মূল কারণ চিহ্নিত করে।",
         pa: "AI ਤੁਹਾਡੇ ਦਰਦ ਦੇ ਸਹੀ ਮੂਲ ਕਾਰਨ ਦਾ ਪਤਾ ਲਗਾਉਂਦਾ ਹੈ।"
@@ -4797,16 +4791,16 @@ export const translations = {
         pa: "ਨਿੱਜੀ ਇਲਾਜ ਯੋਜਨਾ"
       },
       step4Desc: {
-        en: "Receive a customized treatment protocol designed specifically for your unique biomarker profile and condition.",
+        en: "You leave with a written plan: which compounds, which movement work, and a predicted timeline. If the panel does not support a non-surgical path, we say that too.",
         hi: "अपने अद्वितीय बायोमार्कर प्रोफाइल के लिए विशेष रूप से डिज़ाइन की गई उपचार प्रोटोकॉल प्राप्त करें।",
         bn: "আপনার অনন্য বায়োমার্কার প্রোফাইলের জন্য বিশেষভাবে ডিজাইন করা চিকিৎসা প্রোটোকল গ্রহণ করুন।",
         pa: "ਆਪਣੇ ਵਿਲੱਖਣ ਬਾਇਓਮਾਰਕਰ ਪ੍ਰੋਫਾਈਲ ਲਈ ਵਿਸ਼ੇਸ਼ ਤੌਰ 'ਤੇ ਤਿਆਰ ਕੀਤਾ ਗਿਆ ਇਲਾਜ ਪ੍ਰੋਟੋਕੋਲ ਪ੍ਰਾਪਤ ਕਰੋ।"
       },
       subHeadline: {
-        en: "Backed by 15+ years of clinical research and 100,000+ successfully diagnosed patients",
-        hi: "15+ वर्षों के नैदानिक शोध और 100,000+ सफलतापूर्वक निदान रोगियों द्वारा समर्थित",
-        bn: "১৫+ বছর ক্লিনিকাল গবেষণা এবং ১,০০,০০০+ সফলভাবে নির্ণয়কৃত রোগী দ্বারা সমর্থিত",
-        pa: "15+ ਸਾਲਾਂ ਦੀ ਕਲੀਨਿਕਲ ਖੋਜ ਅਤੇ 100,000+ ਸਫਲਤਾਪੂਰਵਕ ਨਿਦਾਨ ਕੀਤੇ ਮਰੀਜ਼ਾਂ ਦੁਆਰਾ ਸਮਰਥਿਤ"
+        en: "Backed by 35+ years of clinical research and 100,000+ successfully diagnosed patients",
+        hi: "35+ वर्षों के नैदानिक शोध और 100,000+ सफलतापूर्वक निदान रोगियों द्वारा समर्थित",
+        bn: "৩৫+ বছর ক্লিনিকাল গবেষণা এবং ১,০০,০০০+ সফলভাবে নির্ণয়কৃত রোগী দ্বারা সমর্থিত",
+        pa: "35+ ਸਾਲਾਂ ਦੀ ਕਲੀਨਿਕਲ ਖੋਜ ਅਤੇ 100,000+ ਸਫਲਤਾਪੂਰਵਕ ਨਿਦਾਨ ਕੀਤੇ ਮਰੀਜ਼ਾਂ ਦੁਆਰਾ ਸਮਰਥਿਤ"
       },
       trust1: {
         en: "100% Pain-Free Guarantee",
@@ -4827,7 +4821,7 @@ export const translations = {
         pa: "10,000+ ਪ੍ਰਮਾਣਿਤ ਮਰੀਜ਼ ਸਮੀਖਿਆਵਾਂ"
       },
       validation1Desc: {
-        en: "Our AI system achieves 97% accuracy in identifying the root cause of chronic pain, validated across 1,450+ clinical cases over 4 years.",
+        en: "97% diagnostic agreement across 1,450+ clinic cases (2020–2024) when the panel was checked against later clinical course. Internal data, not a multi-centre RCT.",
         hi: "हमारा AI सिस्टम पुराने दर्द के मूल कारण की पहचान में 97% सटीकता प्राप्त करता है।",
         bn: "আমাদের AI সিস্টেম দীর্ঘস্থায়ী ব্যথার মূল কারণ সনাক্তে ৯৭% নির্ভুলতা অর্জন করে।",
         pa: "ਸਾਡਾ AI ਸਿਸਟਮ ਲੰਬੇ ਸਮੇਂ ਦੇ ਦਰਦ ਦੇ ਮੂਲ ਕਾਰਨ ਦੀ ਪਛਾਣ ਵਿੱਚ 97% ਸਟੀਕਤਾ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ।"
@@ -4863,13 +4857,13 @@ export const translations = {
         pa: "96% ਮਰੀਜ਼ ਸੰਤੁਸ਼ਟੀ"
       },
       validationTitle: {
-        en: "Clinically Validated Results",
+        en: "What the clinic series shows",
         hi: "चिकित्सकीय रूप से मान्य परिणाम",
         bn: "চিকিৎসাগতভাবে বৈধ ফলাফল",
         pa: "ਕਲੀਨਿਕਲ ਤੌਰ 'ਤੇ ਪ੍ਰਮਾਣਿਤ ਨਤੀਜੇ"
       },
       whatAIAnalyzesTitle: {
-        en: "What Our AI Analyzes",
+        en: "What the 60+ markers actually include",
         hi: "हमारा AI क्या विश्लेषण करता है",
         bn: "আমাদের AI কী বিশ্লেষণ করে",
         pa: "ਸਾਡਾ AI ਕੀ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਦਾ ਹੈ"
@@ -4923,7 +4917,7 @@ export const translations = {
         }
       },
       ctaDesc: {
-        en: "Stop guessing. Get AI-powered precision diagnosis that reveals exactly why you're in pain and how to fix it.",
+        en: "If years of scans still have not explained the pain, measure the chemistry. One panel, a written plan, no jargon.",
         hi: "अनुमान लगाना बंद करें। AI-संचालित सटीक निदान प्राप्त करें।",
         bn: "অনুমান করা বন্ধ করুন। AI-চালিত সুনির্দিষ্ট নির্ণয় পান যা ঠিক কারণ প্রকাশ করে।",
         pa: "ਅੰਦਾਜ਼ਾ ਲਗਾਉਣਾ ਬੰਦ ਕਰੋ। AI-ਸੰਚਾਲਿਤ ਸਟੀਕ ਨਿਦਾਨ ਪ੍ਰਾਪਤ ਕਰੋ।"
@@ -4955,10 +4949,10 @@ export const translations = {
         pa: "That Neck Pain, Headache, and Tingling in Your Arms? It's Not \"Just Stress.\" And It Won't Go Away on Its Own."
       },
       heroSubtitle: {
-        en: "Cervical spondylosis affects 85% of people over 60 — but increasingly hits people in their 30s and 40s who sit at desks for hours. The standard advice? \"Rest, take ibuprofen, do some stretching.\" That's why you're still in pain months later. We go deeper — 40+ biomarkers, muscle-age analysis, and phytomolecular therapy that actually repairs the tissue. 93% of our patients avoid surgery entirely.",
-        hi: "Cervical spondylosis affects 85% of people over 60 — but increasingly hits people in their 30s and 40s who sit at desks for hours. The standard advice? \"Rest, take ibuprofen, do some stretching.\" That's why you're still in pain months later. We go deeper — 40+ biomarkers, muscle-age analysis, and phytomolecular therapy that actually repairs the tissue. 93% of our patients avoid surgery entirely.",
-        bn: "Cervical spondylosis affects 85% of people over 60 — but increasingly hits people in their 30s and 40s who sit at desks for hours. The standard advice? \"Rest, take ibuprofen, do some stretching.\" That's why you're still in pain months later. We go deeper — 40+ biomarkers, muscle-age analysis, and phytomolecular therapy that actually repairs the tissue. 93% of our patients avoid surgery entirely.",
-        pa: "Cervical spondylosis affects 85% of people over 60 — but increasingly hits people in their 30s and 40s who sit at desks for hours. The standard advice? \"Rest, take ibuprofen, do some stretching.\" That's why you're still in pain months later. We go deeper — 40+ biomarkers, muscle-age analysis, and phytomolecular therapy that actually repairs the tissue. 93% of our patients avoid surgery entirely."
+        en: "Cervical spondylosis affects 85% of people over 60 — but increasingly hits people in their 30s and 40s who sit at desks for hours. The standard advice? \"Rest, take ibuprofen, do some stretching.\" That's why you're still in pain months later. We go deeper — 60+ biomarkers, muscle-age analysis, and phytomolecular therapy that actually repairs the tissue. 93% of our patients avoid surgery entirely.",
+        hi: "Cervical spondylosis affects 85% of people over 60 — but increasingly hits people in their 30s and 40s who sit at desks for hours. The standard advice? \"Rest, take ibuprofen, do some stretching.\" That's why you're still in pain months later. We go deeper — 60+ biomarkers, muscle-age analysis, and phytomolecular therapy that actually repairs the tissue. 93% of our patients avoid surgery entirely.",
+        bn: "Cervical spondylosis affects 85% of people over 60 — but increasingly hits people in their 30s and 40s who sit at desks for hours. The standard advice? \"Rest, take ibuprofen, do some stretching.\" That's why you're still in pain months later. We go deeper — 60+ biomarkers, muscle-age analysis, and phytomolecular therapy that actually repairs the tissue. 93% of our patients avoid surgery entirely.",
+        pa: "Cervical spondylosis affects 85% of people over 60 — but increasingly hits people in their 30s and 40s who sit at desks for hours. The standard advice? \"Rest, take ibuprofen, do some stretching.\" That's why you're still in pain months later. We go deeper — 60+ biomarkers, muscle-age analysis, and phytomolecular therapy that actually repairs the tissue. 93% of our patients avoid surgery entirely."
       },
       subtitle: {
         en: "Neck pain, stiffness, and radiating arm pain from cervical spondylosis can be reversed naturally. Our AI diagnostics identify the exact cause and our phytomolecular therapy restores disc health without surgery.",
@@ -5093,10 +5087,10 @@ export const translations = {
         pa: "Your Neck Was Built to Last 100 Years. Let's Help It Do That."
       },
       ctaDesc: {
-        en: "One AI biomarker session reveals the exact cellular drivers of your cervical pain — inflammation markers, muscle enzyme levels, cartilage degradation signals. Then we build a treatment plan around your biology. Not a generic protocol. Your plan. For ₹990.",
-        hi: "One AI biomarker session reveals the exact cellular drivers of your cervical pain — inflammation markers, muscle enzyme levels, cartilage degradation signals. Then we build a treatment plan around your biology. Not a generic protocol. Your plan. For ₹990.",
-        bn: "One AI biomarker session reveals the exact cellular drivers of your cervical pain — inflammation markers, muscle enzyme levels, cartilage degradation signals. Then we build a treatment plan around your biology. Not a generic protocol. Your plan. For ₹990.",
-        pa: "One AI biomarker session reveals the exact cellular drivers of your cervical pain — inflammation markers, muscle enzyme levels, cartilage degradation signals. Then we build a treatment plan around your biology. Not a generic protocol. Your plan. For ₹990."
+        en: "One AI biomarker session reveals the exact cellular drivers of your cervical pain — inflammation markers, muscle enzyme levels, cartilage degradation signals. Then we build a treatment plan around your biology. Not a generic protocol. Your plan.",
+        hi: "One AI biomarker session reveals the exact cellular drivers of your cervical pain — inflammation markers, muscle enzyme levels, cartilage degradation signals. Then we build a treatment plan around your biology. Not a generic protocol. Your plan.",
+        bn: "One AI biomarker session reveals the exact cellular drivers of your cervical pain — inflammation markers, muscle enzyme levels, cartilage degradation signals. Then we build a treatment plan around your biology. Not a generic protocol. Your plan.",
+        pa: "One AI biomarker session reveals the exact cellular drivers of your cervical pain — inflammation markers, muscle enzyme levels, cartilage degradation signals. Then we build a treatment plan around your biology. Not a generic protocol. Your plan."
       }
     },
     pageContent: {
@@ -5137,10 +5131,10 @@ export const translations = {
         pa: "ਦਰਦ ਪ੍ਰਬੰਧਨ"
       },
       bookAssessment: {
-        en: "Call to Book ₹990 Assessment",
-        hi: "₹990 मूल्यांकन के लिए कॉल करें",
-        bn: "₹৯৯০ মূল্যায়নের জন্য কল করুন",
-        pa: "₹990 ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
+        en: "Call to Book an Assessment",
+        hi: "मूल्यांकन के लिए कॉल करें",
+        bn: "মূল্যায়নের জন্য কল করুন",
+        pa: "ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
       },
       localSeoKeywordsFor: {
         en: "Local SEO Keywords for {location}",
@@ -5277,13 +5271,13 @@ export const translations = {
         pa: "ਟੀਕਿਆਂ ਤੋਂ ਬਿਨਾਂ ਸਾਇਟਿਕ ਦਰਦ ਖਤਮ ਕਰੋ"
       },
       subtitle: {
-        en: "Radiating leg pain is a signal of nerve compression. Our AI-driven protocol identifies the exact site of pressure and uses phytomolecules to reduce inflammation and restore mobility.",
+        en: "Pain down the leg means a nerve is being compressed. We find where, calm the inflammation, then fix the muscle that let it happen.",
         hi: "पैर का दर्द तंत्रिका संपीड़न का संकेत है। हमारा AI-संचालित प्रोटोकॉल दबाव के सटीक स्थान की पहचान करता है।",
         bn: "পায়ে ছড়িয়ে পড়া ব্যথা স্নায়ু চাপের সংকেত। আমাদের AI-চালিত প্রোটোকল চাপের সঠিক স্থানটি চিহ্নিত করে।",
         pa: "ਲੱਤ ਵਿੱਚ ਫੈਲਣ ਵਾਲਾ ਦਰਦ ਨਸਾਂ ਦੇ ਦਬਾਅ ਦਾ ਸੰਕੇਤ ਹੈ। ਸਾਡਾ AI-ਸੰਚਾਲਿਤ ਪ੍ਰੋਟੋਕੋਲ ਦਬਾਅ ਦੀ ਸਹੀ ਥਾਂ ਦੀ ਪਛਾਣ ਕਰਦਾ ਹੈ।"
       },
       definition: {
-        en: "Sciatica refers to pain that radiates along the path of the sciatic nerve, which branches from your lower back through your hips and buttocks and down each leg. Typically, sciatica affects only one side of your body and is caused by a herniated disc or bone spur compressing the nerve.",
+        en: "Sciatica is pain travelling the sciatic nerve — lower back, through the buttock, down one leg. A disc, a spur, or tight muscle is sitting on that nerve. It is a symptom, not a disease.",
         hi: "साइटिका उस दर्द को संदर्भित करता है जो साइटिक तंत्रिका के मार्ग के साथ फैलता है, जो आपकी निचली पीठ से आपके कूल्हों और नितंबों के माध्यम से और प्रत्येक पैर के नीचे शाखा करता है।",
         bn: "সায়াটিকা বলতে সেই ব্যথাকে বোঝায় যা সায়াটিক স্নায়ুর পথ ধরে ছড়িয়ে পড়ে, যা আপনার পিঠের নিচ থেকে আপনার নিতম্বের মাধ্যমে প্রতিটি পায়ের নিচে চলে যায়।",
         pa: "ਸਾਇਟਿਕਾ ਉਸ ਦਰਦ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ ਜੋ ਸਾਇਟਿਕ ਨਰਵ ਦੇ ਰਸਤੇ ਦੇ ਨਾਲ ਫੈਲਦਾ ਹੈ, ਜੋ ਤੁਹਾਡੀ ਪਿੱਠ ਦੇ ਹੇਠਲੇ ਹਿੱਸੇ ਤੋਂ ਤੁਹਾਡੇ ਕੂਲ੍ਹਿਆਂ ਅਤੇ ਨਿਤੰਬਾਂ ਰਾਹੀਂ ਹਰੇਕ ਲੱਤ ਦੇ ਹੇਠਾਂ ਜਾਂਦਾ ਹੈ।"
@@ -5483,10 +5477,10 @@ export const translations = {
         pa: "Every epidural, every pain pill, every round of physio — they all target the wrong thing. Sciatica isn't a nerve problem. It's a muscle problem that's compressing your nerve. Fix the muscles, and the pain stops. Our AI finds exactly which muscles are failing, and our therapy reverses it. No surgery. No steroids. No guessing."
       },
       heroCta: {
-        en: "Call for ₹990 Assessment",
-        hi: "Call for ₹990 Assessment",
-        bn: "Call for ₹990 Assessment",
-        pa: "Call for ₹990 Assessment"
+        en: "Book an Assessment",
+        hi: "मूल्यांकन के लिए कॉल करें",
+        bn: "মূল্যায়নের জন্য কল করুন",
+        pa: "ਮੁਲਾਂਕਣ ਲਈ ਕਾਲ ਕਰੋ"
       },
       learnMoreCta: {
         en: "Learn How It Works",
@@ -5687,7 +5681,7 @@ export const translations = {
         pa: "Can sciatica be cured permanently without surgery?"
       },
       faqA1: {
-        en: "Yes. OPTM Healthcare achieves a 95% success rate in treating sciatica without surgery by addressing the root muscular causes. When we restore proper muscle support, the nerve compression resolves naturally and permanently.",
+        en: "95% of our sciatica patients avoided surgery. Restore the muscle support around the lumbar spine and the nerve is no longer being sat on. Cauda equina is not this clinic.",
         hi: "Yes. OPTM Healthcare achieves a 95% success rate in treating sciatica without surgery by addressing the root muscular causes. When we restore proper muscle support, the nerve compression resolves naturally and permanently.",
         bn: "Yes. OPTM Healthcare achieves a 95% success rate in treating sciatica without surgery by addressing the root muscular causes. When we restore proper muscle support, the nerve compression resolves naturally and permanently.",
         pa: "Yes. OPTM Healthcare achieves a 95% success rate in treating sciatica without surgery by addressing the root muscular causes. When we restore proper muscle support, the nerve compression resolves naturally and permanently."
@@ -5765,16 +5759,16 @@ export const translations = {
         pa: "You Don't Have to Live Like This. Book the Test That Finds the Real Cause."
       },
       ctaDesc: {
-        en: "For ₹990, our AI analyses 40+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
-        hi: "For ₹990, our AI analyses 40+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
-        bn: "For ₹990, our AI analyses 40+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
-        pa: "For ₹990, our AI analyses 40+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation."
+        en: "Our AI analyses 60+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
+        hi: "Our AI analyses 60+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
+        bn: "Our AI analyses 60+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation.",
+        pa: "Our AI analyses 60+ biomarkers from your blood and tells you exactly which muscles are failing and what's compressing your sciatic nerve. Then we build a plan to fix it. One visit. Real answers. No obligation."
       },
       ctaButton: {
-        en: "Book Your ₹990 Assessment Now",
-        hi: "Book Your ₹990 Assessment Now",
-        bn: "Book Your ₹990 Assessment Now",
-        pa: "Book Your ₹990 Assessment Now"
+        en: "Book Your Assessment Now",
+        hi: "Book Your Assessment Now",
+        bn: "Book Your Assessment Now",
+        pa: "Book Your Assessment Now"
       },
       badge1: {
         en: "95% Success Rate",
@@ -5959,19 +5953,19 @@ export const translations = {
         ]
       },
       overviewTitle: {
-        en: "Understanding Frozen Shoulder",
+        en: "Frozen Shoulder in Gariahat — What It Actually Is",
         hi: "फ्रोजन शोल्डर को समझना",
         bn: "ফ্রোজেন শোল্ডার বোঝা",
         pa: "ਫਰੋਜ਼ਨ ਸ਼ੋਲਡਰ ਨੂੰ ਸਮਝਣਾ"
       },
       overviewDesc: {
-        en: "A condition characterized by stiffness and pain in your shoulder joint.",
+        en: "Frozen shoulder (adhesive capsulitis) is a capsule that has thickened and stuck. You cannot raise the arm to dress, reach a shelf, or sleep on that side. Night pain is often the first thing patients in South Kolkata mention. At OPTM Healthcare, 145 Rash Behari Avenue, Gariahat, we treat the fibrosis inside the capsule — not with a steroid shot as the only plan. Night pain often eases within 14 days. Range of motion is rebuilt over weeks with phytotherapy and Movement RX. Call +91-33-4008-5555.",
         hi: "आपके कंधे के जोड़ में कठोरता और दर्द की विशेषता वाली स्थिति।",
         bn: "আপনার কাঁধের জয়েন্টে শক্ত হওয়া এবং ব্যথার দ্বারা চিহ্নিত একটি অবস্থা।",
         pa: "ਤੁਹਾਡੇ ਮੋਢੇ ਦੇ ਜੋੜ ਵਿੱਚ ਕਠੋਰਤਾ ਅਤੇ ਦਰਦ ਦੁਆਰਾ ਦਰਸਾਈ ਗਈ ਸਥਿਤੀ।"
       },
       diagnosisTitle: {
-        en: "How We Diagnose",
+        en: "How We Diagnose Frozen Shoulder in Gariahat",
         hi: "हम कैसे निदान करते हैं",
         bn: "আমরা কীভাবে নির্ণয় করি",
         pa: "ਅਸੀਂ ਕਿਵੇਂ ਨਿਦਾਨ ਕਰਦੇ ਹਾਂ"
@@ -5983,7 +5977,7 @@ export const translations = {
         pa: "ਸਰੀਰਕ ਮੁਆਇਨਾ"
       },
       physicalExamDesc: {
-        en: "Assessing range of motion and pain levels.",
+        en: "We move the shoulder ourselves and ask you to move it. Active and passive range tell us how stuck the capsule is, and which directions hurt first.",
         hi: "गति और दर्द के स्तर की सीमा का आकलन करना।",
         bn: "গতির পরিসীমা এবং ব্যথার মাত্রা মূল্যায়ন করা।",
         pa: "ਗਤੀ ਦੀ ਰੇਂਜ ਅਤੇ ਦਰਦ ਦੇ ਪੱਧਰਾਂ ਦਾ ਮੁਲਾਂਕਣ ਕਰਨਾ।"
@@ -5995,13 +5989,13 @@ export const translations = {
         pa: "ਇਮੇਜਿੰਗ ਟੈਸਟ"
       },
       imagingTestsDesc: {
-        en: "X-rays or MRI to rule out other problems.",
+        en: "X-ray or MRI can rule out a tear or arthritis. They often look almost normal in frozen shoulder, which is why people are told nothing is wrong.",
         hi: "अन्य समस्याओं को दूर करने के लिए एक्स-रे या एमआरआई।",
         bn: "অন্যান্য সমস্যাগুলি বাতিল করতে এক্স-রে বা এমআরআই।",
         pa: "ਹੋਰ ਸਮੱਸਿਆਵਾਂ ਨੂੰ ਰੱਦ ਕਰਨ ਲਈ ਐਕਸ-रे ਜਾਂ ਐਮਆਰਆਈ।"
       },
       imagingLimitations: {
-        en: "Standard imaging may not show the full extent of fibrosis.",
+        en: "A scan can miss the fibrosis that is actually locking the joint. That is why we do not stop at imaging.",
         hi: "मानक इमेजिंग फाइब्रोसिस की पूरी सीमा नहीं दिखा सकता है।",
         bn: "স্ট্যান্ডার্ড ইমেজিং ফাইব্রোসিসের সম্পূর্ণ মাত্রা নাও দেখাতে পারে।",
         pa: "ਮਿਆਰੀ ਇਮੇਜਿੰਗ ਫਾਈਬਰੋਸਿਸ ਦੀ ਪੂਰੀ ਹੱਦ ਨਹੀਂ ਦਿਖਾ ਸਕਦੀ।"
@@ -6013,7 +6007,7 @@ export const translations = {
         pa: "OPTM ਉੱਨਤ ਨਿਦਾਨ"
       },
       optmDiagnosisDesc: {
-        en: "AI-driven analysis to pinpoint the exact cause of pain.",
+        en: "At Gariahat, AI biomarker analysis measures capsular inflammation and muscle involvement so treatment is aimed at what is stuck, not a generic shoulder protocol.",
         hi: "दर्द के सटीक कारण का पता लगाने के लिए एआई-संचालित विश्लेषण।",
         bn: "ব্যথার সঠিক কারণ চিহ্নিত করতে এআই-চালিত বিশ্লেষণ।",
         pa: "ਦਰਦ ਦੇ ਸਹੀ ਕਾਰਨ ਦਾ ਪਤਾ ਲਗਾਉਣ ਲਈ ਏਆਈ-ਸੰਚਾਲਿਤ ਵਿਸ਼ਲੇਸ਼ਣ।"
@@ -6031,7 +6025,7 @@ export const translations = {
         pa: "ਦਵਾਈਆਂ"
       },
       medicationsDesc: {
-        en: "Pain relievers and anti-inflammatory drugs.",
+        en: "Painkillers and anti-inflammatory tablets dull the night pain. They do not unstick the capsule. The stiffness is still there in the morning.",
         hi: "दर्द निवारक और विरोधी भड़काऊ दवाएं।",
         bn: "ব্যথানাশক এবং প্রদাহবিরোধী ওষুধ।",
         pa: "ਦਰਦ ਨਿਵਾਰਕ ਅਤੇ ਸਾੜ ਵਿਰੋਧੀ ਦਵਾਈਆਂ।"
@@ -6043,7 +6037,7 @@ export const translations = {
         pa: "ਫਿਜ਼ੀਕਲ ਥੈਰੇਪੀ"
       },
       physicalTherapyDesc: {
-        en: "Exercises to improve range of motion.",
+        en: "Exercises help, but forcing a frozen capsule can inflame it further. We time movement after the tissue has started to give.",
         hi: "गति की सीमा में सुधार करने के लिए व्यायाम।",
         bn: "গতির পরিসীমা উন্নত করার জন্য ব্যায়াম।",
         pa: "ਗਤੀ ਦੀ ਰੇਂਜ ਨੂੰ ਬਿਹਤਰ ਬਣਾਉਣ ਲਈ ਕਸਰਤਾਂ।"
@@ -6055,7 +6049,7 @@ export const translations = {
         pa: "ਸਰਜੀਕਲ ਪ੍ਰਕਿਰਿਆਵਾਂ"
       },
       surgicalProceduresDesc: {
-        en: "Used as a last resort for severe cases.",
+        en: "Surgery is a last resort. Manipulation under anaesthesia and arthroscopic release carry risk, and recovery is still slow.",
         hi: "गंभीर मामलों के लिए अंतिम उपाय के रूप में उपयोग किया जाता है।",
         bn: "গুরুতর ক্ষেত্রে শেষ অবলম্বন হিসেবে ব্যবহৃত হয়।",
         pa: "ਗੰਭੀਰ ਮਾਮਲਿਆਂ ਲਈ ਆਖਰੀ ਉਪਾਅ ਵਜੋਂ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
@@ -6085,7 +6079,7 @@ export const translations = {
         pa: "ਆਰਥਰੋਸਕੋਪੀ"
       },
       conventionalLimitations: {
-        en: "May provide only temporary relief or involve invasive risks.",
+        en: "Tablets, injections, and surgery often buy time or add risk. They rarely treat the scar inside the capsule.",
         hi: "केवल अस्थायी राहत प्रदान कर सकता है या आक्रामक जोखिम शामिल हो सकते हैं।",
         bn: "শুধুমাত্র অস্থায়ী ত্রাণ প্রদান করতে পারে বা আক্রমণাত্মক ঝুঁকি জড়িত থাকতে পারে।",
         pa: "ਸਿਰਫ਼ ਅਸਥਾਈ ਰਾਹਤ ਪ੍ਰਦਾਨ ਕਰ ਸਕਦਾ ਹੈ বা ਹਮਲਾਵਰ ਜੋਖਮ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹਨ।"
@@ -6115,7 +6109,7 @@ export const translations = {
         pa: "ਲਾਭਦਾਇਕ ਕਸਰਤਾਂ"
       },
       exercisesIntro: {
-        en: "Simple movements to help regain shoulder mobility.",
+        en: "These are the movements we use in Gariahat once the capsule has started to soften. Do them slowly. Pain that spikes at night means you went too hard.",
         hi: "कंधे की गतिशीलता वापस पाने में मदद करने के लिए सरल आंदोलन।",
         bn: "কাঁধের গতিশীলতা ফিরে পেতে সাহায্য করার জন্য সহজ নড়াচড়া।",
         pa: "ਮੋਢੇ ਦੀ ਗਤੀਸ਼ੀਲਤਾ ਵਾਪਸ ਪਾਉਣ ਵਿੱਚ ਮਦਦ ਲਈ ਸਧਾਰਨ ਹਰਕਤਾਂ।"
@@ -6127,19 +6121,19 @@ export const translations = {
         pa: "ਮਰੀਜ਼ ਦੀ ਸੰਤੁਸ਼ਟੀ"
       },
       heroTitle: {
-        en: "Frozen Shoulder Treatment in Kolkata",
+        en: "Frozen Shoulder Treatment in Gariahat, Kolkata",
         hi: "कोलकाता में फ्रोजन शोल्डर थेरेपी",
         bn: "কলকাতায় ফ্রোজেন শোল্ডার থেরাপি",
         pa: "ਕੋਲਕਾਤਾ ਵਿੱਚ ਫਰੋਜ਼ਨ ਸ਼ੋਲਡਰ ਥੈਰੇਪੀ"
       },
       heroSubtitle: {
-        en: "Targeted Pain Relief & Mobility Restoration",
+        en: "When you cannot raise the arm to dress or sleep on that side. We treat adhesive capsulitis without surgery.",
         hi: "लक्षित दर्द राहत और गतिशीलता बहाली",
         bn: "লক্ষ্যযুক্ত ব্যথা উপশম এবং গতিশীলতা পুনরুদ্ধার",
         pa: "ਲਕਸ਼ਿਤ ਦਰਦ ਰਾਹਤ ਅਤੇ ਗਤੀਸ਼ੀਲਤਾ ਬਹਾਲੀ"
       },
       ctaTitle: {
-        en: "Unfreeze Your Shoulder",
+        en: "Get the Shoulder Moving Again",
         hi: "अपने कंधे को ठीक करें",
         bn: "আপনার কাঁধ সচল করুন",
         pa: "ਆਪਣੇ ਮੋਢੇ ਨੂੰ ਠੀਕ ਕਰੋ"
@@ -6157,7 +6151,7 @@ export const translations = {
         pa: "ਦਰਦ ਦੀਆਂ ਦਵਾਈਆਂ"
       },
       conventional1Desc: {
-        en: "Temporary relief with risk of dependency and side effects.",
+        en: "Short relief. The capsule stays stuck. Stomach and kidney cost if you stay on them.",
         hi: "निर्भरता और दुष्प्रभावों के जोखिम के साथ अस्थायी राहत।",
         bn: "নির্ভরতা এবং পার্শ্বপ্রতিক্রিয়ার ঝুঁকি সহ সাময়িক উপশম।",
         pa: "ਨਿਰਭਰਤਾ ਅਤੇ ਮਾੜੇ ਪ੍ਰਭਾਵਾਂ ਦੇ ਜੋਖਮ ਨਾਲ ਅਸਥਾਈ ਰਾਹਤ।"
@@ -6169,7 +6163,7 @@ export const translations = {
         pa: "ਸਟੀਰੌਇਡ ਟੀਕੇ"
       },
       conventional2Desc: {
-        en: "Can damage cartilage and weaken tendons over time.",
+        en: "A shot can quiet pain for weeks. Repeat injections can thin cartilage and weaken tendon.",
         hi: "समय के साथ उपास्थि को नुकसान पहुंचा सकता है और टेंडन को कमजोर कर सकता है।",
         bn: "সময়ের সাথে সাথে তরুণাস্থি ক্ষতিগ্রস্ত করতে পারে এবং টেন্ডন দুর্বল করতে পারে।",
         pa: "ਸਮੇਂ ਦੇ ਨਾਲ ਕਾਰਟੀਲੇਜ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾ ਸਕਦਾ ਹੈ ਅਤੇ ਟੈਂਡਨ ਨੂੰ ਕਮਜ਼ੋਰ ਕਰ ਸਕਦਾ ਹੈ।"
@@ -6181,7 +6175,7 @@ export const translations = {
         pa: "ਸਰਜੀਕਲ ਰੀਲੀਜ਼"
       },
       conventional3Desc: {
-        en: "Invasive procedure with painful recovery and surgical risks.",
+        en: "An operation with a hard recovery. The capsule can stiffen again if the biology is not treated.",
         hi: "दर्दनाक रिकवरी और सर्जिकल जोखिमों के साथ आक्रामक प्रक्रिया।",
         bn: "কষ্টদায়ক পুনরুদ্ধার এবং অস্ত্রোপচারের ঝুঁকি সহ আক্রমণাত্মক পদ্ধতি।",
         pa: "ਦਰਦਨਾਕ ਰਿਕਵਰੀ ਅਤੇ ਸਰਜੀਕਲ ਜੋਖਮਾਂ ਨਾਲ ਹਮਲਾਵਰ ਪ੍ਰਕਿਰਿਆ।"
@@ -6193,7 +6187,7 @@ export const translations = {
         pa: "AI-ਸੰਚਾਲਿਤ ਨਿਦਾਨ"
       },
       optm1Desc: {
-        en: "Precisely measures capsular inflammation levels.",
+        en: "Measures how inflamed the capsule is, so we are not guessing from an MRI that looks normal.",
         hi: "कैप्सूलर सूजन के स्तर को सटीक रूप से मापता है।",
         bn: "ক্যাপসুলার প্রদাহের মাত্রা সঠিকভাবে পরিমাপ করে।",
         pa: "ਕੈਪਸੂਲਰ ਸੋਜ ਦੇ ਪੱਧਰ ਨੂੰ ਸਹੀ ਢੰਗ ਨਾਲ ਮਾਪਦਾ ਹੈ।"
@@ -6205,7 +6199,7 @@ export const translations = {
         pa: "ਕੁਦਰਤੀ ਫਾਈਟੋਥੈਰੇਪੀ"
       },
       optm2Desc: {
-        en: "Dissolves adhesions and heals tissue at a cellular level.",
+        en: "Plant-derived compounds used to work on adhesions and inflamed capsule tissue.",
         hi: "आसंजनों को समाप्त करता है और सेलुलर स्तर पर ऊतकों को ठीक करता है।",
         bn: "কোষের স্তরে জট দূর করে এবং টিস্যু নিরাময় করে।",
         pa: "ਜੁੜਾਵਾਂ ਨੂੰ ਘੋਲਦਾ ਹੈ ਅਤੇ ਸੈਲੂਲਰ ਪੱਧਰ 'ਤੇ ਟਿਸ਼ੂ ਨੂੰ ਠੀਕ ਕਰਦਾ ਹੈ।"
@@ -6217,7 +6211,7 @@ export const translations = {
         pa: "Movement RX ਪ੍ਰੋਟੋਕੋਲ"
       },
       optm3Desc: {
-        en: "Pain-free stretching designed to progressively restore range of motion.",
+        en: "Stretches timed so they restore range without inflaming the joint overnight.",
         hi: "गतिशीलता की सीमा को धीरे-धीरे बहाल करने के लिए दर्द मुक्त स्ट्रेचिंग।",
         bn: "ধীরে ধীরে গতির পরিধি পুনরুদ্ধার করার জন্য ব্যথামুক্ত স্ট্রেচিং।",
         pa: "ਗਤੀ ਦੀ ਸੀਮਾ ਨੂੰ ਹੌਲੀ-ਹੌਲੀ ਬਹਾਲ ਕਰਨ ਲਈ ਦਰਦ-ਮੁਕਤ ਸਟ੍ਰੈਚਿੰਗ।"
@@ -6229,7 +6223,7 @@ export const translations = {
         pa: "ਪੈਂਡੂਲਮ ਸਟ੍ਰੈਚ"
       },
       exercise1Desc: {
-        en: "Relax shoulder muscles and gently swing arm to increase mobility.",
+        en: "Lean forward, let the arm hang, and swing it gently. This is often the first move we allow.",
         hi: "कंधे की मांसपेशियों को आराम दें और गतिशीलता बढ़ाने के लिए हाथ को धीरे से घुमाएं।",
         bn: "কাঁধের পেশী শিথিল করুন এবং গতিশীলতা বাড়াতে হাতটি আলতো করে দোলান।",
         pa: "ਮੋਢੇ ਦੀਆਂ ਮਾਸਪੇਸ਼ੀਆਂ ਨੂੰ ਆਰਾਮ ਦਿਓ ਅਤੇ ਗਤੀਸ਼ੀਲਤਾ ਵਧਾਉਣ ਲਈ ਬਾਂਹ ਨੂੰ ਹੌਲੀ-ਹੌਲੀ ਹਿਲਾਓ।"
@@ -6241,7 +6235,7 @@ export const translations = {
         pa: "ਤੌਲੀਆ ਸਟ੍ਰੈਚ"
       },
       exercise2Desc: {
-        en: "Hold a towel behind your back and gently pull up to stretch the shoulder.",
+        en: "Hold a towel behind your back and pull up gently. Stop if night pain spikes.",
         hi: "अपनी पीठ के पीछे एक तौलिया पकड़ें और कंधे को स्ट्रेच करने के लिए धीरे से ऊपर खींचें।",
         bn: "আপনার পিঠের পিছনে একটি তোয়ালে ধরে রাখুন এবং কাঁধ প্রসারিত করতে আলতো করে উপরের দিকে টানুন।",
         pa: "ਆਪਣੀ ਪਿੱਠ ਦੇ ਪਿੱਛੇ ਇੱਕ ਤੌਲੀਆ ਫੜੋ ਅਤੇ ਮੋਢੇ ਨੂੰ ਖਿੱਚਣ ਲਈ ਹੌਲੀ ਹੌਲੀ ਉੱਪਰ ਵੱਲ ਖਿੱਚੋ।"
@@ -6253,7 +6247,7 @@ export const translations = {
         pa: "ਫਿੰਗਰ ਵਾਕ"
       },
       exercise3Desc: {
-        en: "Walk fingers up a wall to gradually lift the arm without strain.",
+        en: "Walk your fingers up a wall. The arm lifts without you forcing the shoulder through pain.",
         hi: "बिना खिंचाव के धीरे-धीरे हाथ उठाने के लिए उंगलियों को दीवार पर ऊपर की ओर चलाएं।",
         bn: "বিনা কষ্টে আলতো করে হাতটি ওপরে তুলতে দেয়ালের ওপর আঙুল দিয়ে হাঁটুন।",
         pa: "ਬਿਨਾਂ ਖਿਚਾਅ ਦੇ ਬਾਂਹ ਨੂੰ ਹੌਲੀ-ਹੌਲੀ ਉੱਪਰ ਚੁੱਕਣ ਲਈ ਉਂਗਲਾਂ ਨੂੰ ਕੰਧ 'ਤੇ ਉੱਪਰ ਵੱਲ ਚਲਾਓ।"
@@ -6265,7 +6259,7 @@ export const translations = {
         pa: "ਕਰੌਸ-ਬਾਡੀ ਰੀਚ"
       },
       exercise4Desc: {
-        en: "Gently pull the affected arm across your chest to stretch the capsule.",
+        en: "Draw the affected arm across the chest. A slow stretch of the capsule, not a yank.",
         hi: "कैप्सूल को स्ट्रेच करने के लिए प्रभावित हाथ को धीरे से अपनी छाती के पार खींचें।",
         bn: "ক্যাপসুল প্রসারিত করতে আক্রান্ত হাতটি আলতো করে আপনার বুকের ওপর টানুন।",
         pa: "ਕੈਪਸੂਲ ਨੂੰ ਖਿੱਚਣ ਲਈ ਪ੍ਰਭਾਵਿਤ ਬਾਂਹ ਨੂੰ ਹੌਲੀ ਹੌਲੀ ਆਪਣੀ ਛਾਤੀ ਦੇ ਪਾਰ ਖਿੱਚੋ।"
@@ -6277,7 +6271,7 @@ export const translations = {
         pa: "ਕੱਛ ਸਟ੍ਰੈਚ"
       },
       exercise5Desc: {
-        en: "Place arm on a shelf and gently bend knees to stretch the underarm.",
+        en: "Rest the forearm on a shelf and bend the knees a little so the armpit opens.",
         hi: "हाथ को शेल्फ पर रखें and अंडरआर्म को स्ट्रेच करने के लिए घुटनों को धीरे से मोड़ें।",
         bn: "একটি তাকে হাত রাখুন এবং বগল প্রসারিত করতে আলতো করে হাঁটু বাঁকান।",
         pa: "ਬਾਂਹ ਨੂੰ ਸ਼ੈਲਫ 'ਤੇ ਰੱਖੋ ਅਤੇ ਅੰਡਰਆਰਮ ਨੂੰ ਖਿੱਚਣ ਲਈ ਹੌਲੀ ਹੌਲੀ ਗੋਡੇ ਮੋੜੋ।"
@@ -6289,7 +6283,7 @@ export const translations = {
         pa: "ਬਾਹਰ ਵੱਲ ਰੋਟੇਸ਼ਨ"
       },
       exercise6Desc: {
-        en: "Hold a band or stick and rotate the forearm outward to improve joint rotation.",
+        en: "Hold a stick or band and rotate the forearm outward. This is how we get rotation back.",
         hi: "एक बैंड या छड़ी पकड़ें और जोड़ के रोटेशन को बेहतर बनाने के लिए अग्रबाहु को बाहर की ओर घुमाएं।",
         bn: "একটি ব্যান্ড বা লাঠি ধরুন এবং জয়েন্টের ঘূর্ণন উন্নত করতে হাতটি বাইরের দিকে ঘোরান।",
         pa: "ਜੋੜ ਦੇ ਰੋਟੇਸ਼ਨ ਨੂੰ ਬਿਹਤਰ ਬਣਾਉਣ ਲਈ ਇੱਕ ਬੈਂਡ ਜਾਂ ਸੋਟੀ ਫੜੋ ਅਤੇ ਬਾਂਹ ਨੂੰ ਬਾਹਰ ਵੱਲ ਘੁਮਾਓ।"
@@ -6301,7 +6295,7 @@ export const translations = {
         pa: "ਅੰਦਰੂਨੀ ਰੋਟੇਸ਼ਨ"
       },
       exercise7Desc: {
-        en: "Rotate forearm inward against resistance to strengthen support muscles.",
+        en: "Rotate the forearm inward against a band. Builds the muscles that hold the joint once it moves again.",
         hi: "सहायक मांसपेशियों को मजबूत करने के लिए प्रतिरोध के खिलाफ अग्रबाहु को अंदर की ओर घुमाएं।",
         bn: "সহায়ক পেশীগুলিকে শক্তিশালী করতে প্রতিরোধের বিরুদ্ধে হাতটি ভেতরের দিকে ঘোরান।",
         pa: "ਸਹਾਇਕ ਮਾਸਪੇਸ਼ੀਆਂ ਨੂੰ ਮਜ਼ਬੂਤ ਕਰਨ ਲਈ ਪ੍ਰਤੀਰੋਧ ਦੇ ਵਿਰੁੱਧ ਬਾਂਹ ਨੂੰ ਅੰਦਰ ਵੱਲ ਘੁਮਾਓ।"
@@ -6551,10 +6545,10 @@ export const translations = {
         pa: "You've Tried Everything Else. Try the One Thing That Actually Looks for the Root Cause."
       },
       ctaDesc: {
-        en: "For ₹990 — a complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for.",
-        hi: "For ₹990 — a complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for.",
-        bn: "For ₹990 — a complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for.",
-        pa: "For ₹990 — a complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for."
+        en: "A complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for.",
+        hi: "A complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for.",
+        bn: "A complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for.",
+        pa: "A complete AI biomarker assessment, an expert consultation, and a clear, honest treatment plan. No jargon. No pressure. Just answers you've been waiting for."
       },
       metric1Value: {
         en: "96%",
@@ -6841,7 +6835,7 @@ export const translations = {
         pa: "ਮਾਸਪੇਸ਼ੀ ਫਾਈਬਰੋਸਿਸ ਨੂੰ ਸਮਝਣਾ"
       },
       understandingDesc: {
-        en: "Fibrosis occurs when healthy muscle tissue is replaced by fibrous connective tissue (scar tissue) due to chronic inflammation, injury, or overuse. This hardens the muscles, restricts movement, and causes persistent pain that standard massage cannot fix.",
+        en: "Healthy muscle gets replaced by scar. Inflammation, injury, or years of overuse. The muscle hardens. It will not stretch. A standard massage cannot turn rope back into muscle.",
         hi: "फाइब्रोसिस तब होता है जब स्वस्थ मांसपेशी ऊतक को पुरानी सूजन, चोट या अत्यधिक उपयोग के कारण रेशेदार संयोजी ऊतक (निशान ऊतक) द्वारा बदल दिया जाता है। यह मांसपेशियों को कठोर बनाता है, गति को प्रतिबंधित करता है, और लगातार दर्द का कारण बनता है जिसे सामान्य मालिश ठीक नहीं कर सकती।",
         bn: "ফাইব্রোসিস ঘটে যখন সুস্থ পেশী টিস্যু দীর্ঘস্থায়ী প্রদাহ, আঘাত বা অতিরিক্ত ব্যবহারের কারণে তন্তুযুক্ত সংযোগকারী টিস্যু (দাগ টিস্যু) দ্বারা প্রতিস্থাপিত হয়। এটি পেশী শক্ত করে, চলাচল সীমাবদ্ধ করে এবং ক্রমাগত ব্যথা সৃষ্টি করে যা সাধারণ মালিশ দিয়ে ঠিক করা যায় না।",
         pa: "ਫਾਈਬਰੋਸਿਸ ਉਦੋਂ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਸਿਹਤਮੰਦ ਮਾਸਪੇਸ਼ੀ ਟਿਸ਼ੂ ਨੂੰ ਲੰਬੇ ਸਮੇਂ ਦੀ ਸੋਜ, ਸੱਟ ਜਾਂ ਜ਼ਿਆਦਾ ਵਰਤੋਂ ਕਾਰਨ ਰੇਸ਼ੇਦਾਰ ਕਨੈਕਟਿਵ ਟਿਸ਼ੂ (ਦਾਗ ਟਿਸ਼ੂ) ਦੁਆਰਾ ਬਦਲ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਇਹ ਮਾਸਪੇਸ਼ੀਆਂ ਨੂੰ ਸਖ਼ਤ ਕਰਦਾ ਹੈ, ਗਤੀ ਨੂੰ ਰੋਕਦਾ ਹੈ, ਅਤੇ ਲਗਾਤਾਰ ਦਰਦ ਦਾ ਕਾਰਨ ਬਣਦਾ ਹੈ ਜੋ ਆਮ ਮਾਲਿਸ਼ ਠੀਕ ਨਹੀਂ ਕਰ ਸਕਦੀ।"
@@ -6919,7 +6913,7 @@ export const translations = {
         pa: "ਫਾਈਟੋਥੈਰੇਪੀ ਐਪਲੀਕੇਸ਼ਨਾਂ"
       },
       phytotherapyDesc: {
-        en: "We use specialized herbal pastes and oils that penetrate deep into the muscle layers to soften hardened tissue and reduce inflammation naturally.",
+        en: "Pastes and oils that reach deep muscle layers, soften the hardened tissue, and drop the inflammation. Hands alone cannot do that part.",
         hi: "हम विशेष हर्बल पेस्ट और तेलों का उपयोग करते हैं जो कठोर ऊतक को नरम करने और प्राकृतिक रूप से सूजन को कम करने के लिए मांसपेशियों की परतों में गहराई तक प्रवेश करते हैं।",
         bn: "আমরা বিশেষায়িত ভেষজ পেস্ট এবং তেল ব্যবহার করি যা শক্ত টিস্যু নরম করতে এবং প্রাকৃতিকভাবে প্রদাহ কমাতে পেশীর স্তরে গভীরভাবে প্রবেশ করে।",
         pa: "ਅਸੀਂ ਵਿਸ਼ੇਸ਼ ਹਰਬਲ ਪੇਸਟ ਅਤੇ ਤੇਲ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹਾਂ ਜੋ ਸਖ਼ਤ ਟਿਸ਼ੂ ਨੂੰ ਨਰਮ ਕਰਨ ਅਤੇ ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਸੋਜ ਨੂੰ ਘਟਾਉਣ ਲਈ ਮਾਸਪੇਸ਼ੀਆਂ ਦੀਆਂ ਪਰਤਾਂ ਵਿੱਚ ਡੂੰਘਾਈ ਤੱਕ ਪ੍ਰਵੇਸ਼ ਕਰਦੇ ਹਨ।"
@@ -6949,7 +6943,7 @@ export const translations = {
         pa: "ਮਾਇਓਫੇਸ਼ੀਅਲ ਰੀਲੀਜ਼"
       },
       myofascialDesc: {
-        en: "Targeted manual therapy techniques designed to break down scar tissue adhesions and realign muscle fibers for improved function.",
+        en: "Hands-on work aimed at adhesions, then lining the muscle fibres up so they can actually contract again.",
         hi: "लक्षित मैनुअल थेरेपी तकनीकें जो निशान ऊतक आसंजनों को तोड़ने और बेहतर कार्य के लिए मांसपेशी फाइबर को पुनः संरेखित करने के लिए डिज़ाइन की गई हैं।",
         bn: "লক্ষ্যযুক্ত ম্যানুয়াল থেরাপি কৌশল যা দাগ টিস্যুর জট খুলতে এবং উন্নত কার্যকারিতার জন্য পেশী তন্তু পুনর্বিন্যাস করতে ডিজাইন করা হয়েছে।",
         pa: "ਟਾਰਗੇਟਡ ਮੈਨੁਅਲ ਥੈਰੇਪੀ ਤਕਨੀਕਾਂ ਜੋ ਦਾਗ ਟਿਸ਼ੂ ਦੇ ਜੁੜਾਵਾਂ ਨੂੰ ਤੋੜਨ ਅਤੇ ਬਿਹਤਰ ਕਾਰਜ ਲਈ ਮਾਸਪੇਸ਼ੀ ਫਾਈਬਰਾਂ ਨੂੰ ਮੁੜ ਇਕਸਾਰ ਕਰਨ ਲਈ ਤਿਆਰ ਕੀਤੀਆਂ ਗਈਆਂ ਹਨ।"
@@ -6967,7 +6961,7 @@ export const translations = {
         pa: "ਖੂਨ ਦੇ ਪ੍ਰਵਾਹ ਵਿੱਚ ਸੁਧਾਰ ਕਰਦਾ ਹੈ"
       },
       myofascial3: {
-        en: "Enhances range of motion",
+        en: "Gets range of motion back",
         hi: "गति की सीमा बढ़ाता है",
         bn: "গতিশীলতার পরিধি বাড়ায়",
         pa: "ਗਤੀ ਦੀ ਸੀਮਾ ਵਧਾਉਂਦਾ ਹੈ"

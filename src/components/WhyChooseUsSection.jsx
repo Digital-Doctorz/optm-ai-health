@@ -16,7 +16,7 @@ export default function WhyChooseUsSection() {
   const problemSolutions = [
     {
       problem: "You've seen 3 doctors. Done physio. Tried every supplement. And you're still waking up at 3am in pain, wondering if this is just your life now.",
-      solution: "We run 40+ biomarker tests that most doctors have never heard of. In one visit, we know more about your muscle biology than years of X-rays and MRIs told you. That's where real treatment starts.",
+      solution: "We run 60+ biomarker tests that most doctors have never heard of. In one visit, we know more about your muscle biology than years of X-rays and MRIs told you. That's where real treatment starts.",
       icon: Target
     },
     {
@@ -102,9 +102,9 @@ export default function WhyChooseUsSection() {
           </h2>
           <p className="text-lg md:text-xl text-muted-foreground max-w-4xl mx-auto leading-relaxed px-2">
             Think of your pain like a fire alarm going off. Most treatments throw water on the alarm — they silence the noise. We find where the fire actually started. That's why our results last. Available at our clinics in{' '}
-            <Link to="/pain-management-delhi" className="text-primary hover:underline font-semibold transition-colors">Delhi</Link>,{' '}
-            <Link to="/pain-management-kolkata" className="text-primary hover:underline font-semibold transition-colors">Kolkata</Link>, and{' '}
-            <Link to="/pain-management-panchkula" className="text-primary hover:underline font-semibold transition-colors">Panchkula</Link>.
+            <Link to="/delhi" className="text-primary hover:underline font-semibold transition-colors">Delhi</Link>,{' '}
+            <Link to="/kolkata" className="text-primary hover:underline font-semibold transition-colors">Kolkata</Link>, and{' '}
+            <Link to="/panchkula" className="text-primary hover:underline font-semibold transition-colors">Panchkula</Link>.
           </p>
         </div>
 
@@ -155,7 +155,7 @@ export default function WhyChooseUsSection() {
 
           <div className="flex justify-center mt-8">
             <div className="text-sm font-medium tracking-wide text-muted-foreground bg-card/80 backdrop-blur-md px-6 py-3 rounded-full shadow-sm border border-border">
-              ← Scroll to explore solutions →
+              {'<- Scroll to explore solutions ->'}
             </div>
           </div>
         </div>
@@ -166,13 +166,13 @@ export default function WhyChooseUsSection() {
             onClick={() => window.location.href = 'tel:+919555955595'}
             className="inline-flex items-center bg-primary text-primary-foreground px-10 py-5 rounded-[16px] font-bold text-lg hover:bg-primary/90 transition-all shadow-[0_10px_30px_rgba(76,29,149,0.2)] transform hover:-translate-y-1"
           >
-            Book Your ₹990 Assessment — Stop Guessing, Start Healing
+            Book Your Assessment - Stop Guessing, Start Healing
             <ArrowRight className="ml-3 w-5 h-5" />
           </button>
           
           <p className="mt-6 text-sm text-muted-foreground font-medium">
             <CheckCircle className="w-4 h-4 inline text-primary mr-2" />
-            Includes AI Biomarker Test + Expert Consultation + Personalised Report — All for ₹990
+            Includes AI Biomarker Test + Expert Consultation + Personalised Report
           </p>
         </div>
       </div>

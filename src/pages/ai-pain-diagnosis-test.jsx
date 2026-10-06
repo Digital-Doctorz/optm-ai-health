@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, XCircle, Calendar, ArrowRight, Phone, MapPin, TrendingUp, DollarSign, Target, Zap, Shield } from 'lucide-react';
 import AppointmentModal from '@/components/AppointmentModal';
@@ -21,28 +21,28 @@ export default function AIPainDiagnosisTest() {
   const keyTakeaways = [
     {
       icon: Target,
-      title: "Stop Guessing, Start Measuring",
-      description: "Traditional pain diagnosis is a guessing game. AI biomarker testing provides objective, molecular-level data to find the true cause."
+      title: "Stop guessing, start measuring",
+      description: "A pain visit without blood chemistry is mostly history plus a scan. This test adds molecular data so the plan is aimed at a mechanism, not a label."
     },
     {
       icon: TrendingUp,
-      title: "AI is Superior to MRI for Chronic Pain",
-      description: "MRIs show structure but miss the functional and biological source of pain. AI analyzes thousands of data points for an 85% more accurate diagnosis."
+      title: "MRI shows structure. This test shows chemistry.",
+      description: "Scans miss the functional and biological source of a lot of chronic pain. Pattern-matching across the marker set is how we get to 97% clinic-series accuracy — 85% more than imaging alone on this chart."
     },
     {
       icon: DollarSign,
-      title: "Precision Saves You Money",
-      description: "The initial cost of the test is an investment that prevents years of wasted spending on ineffective treatments, saving you thousands in the long run."
+      title: "A wrong diagnosis is the expensive part",
+      description: "The test is not cheap relative to a single consult. Years of the wrong physio, pills, and procedures usually cost more. The rupee figures in the table below are the comparison we use in clinic."
     },
     {
       icon: Zap,
-      title: "Identify the Mechanism, Not Just the Symptom",
-      description: "We find the root biological cause (e.g., inflammation, neuropathy) instead of just labeling your symptoms."
+      title: "Name the mechanism, not just the symptom",
+      description: "Inflammatory, neuropathic, metabolic, or mixed. The label 'chronic back pain' does not tell you which of those it is."
     },
     {
       icon: Shield,
-      title: "Your Pain Gets a Voice",
-      description: "For the first time, you get objective, scientific proof of your pain, empowering you and guiding a truly personalized treatment plan."
+      title: "A report you can point to",
+      description: "You leave with numbers, not a 1–10 pain scale. That is useful for you and for any other doctor you later see."
     }
   ];
 
@@ -73,7 +73,7 @@ export default function AIPainDiagnosisTest() {
     },
     {
       question: "Is AI-driven pain diagnosis accurate?",
-      answer: "Yes, it is incredibly accurate. By analyzing the molecular source code of your pain, it provides a level of diagnostic precision that is a massive leap forward from traditional subjective assessments and structural imaging."
+      answer: "Clinic series accuracy is 97% when the panel is checked against later clinical course. That is internal data, not a multi-centre RCT. It is still a large step up from a subjective 1–10 scale plus a scan that can look normal."
     }
   ];
 
@@ -100,7 +100,7 @@ export default function AIPainDiagnosisTest() {
             </h1>
             
             <p className="text-lg md:text-xl lg:text-2xl text-blue-100 max-w-4xl mx-auto mb-10 leading-relaxed">
-              Finally, an objective, data-driven test that pinpoints the true source of your chronic pain. Available in <span className="font-bold text-white">Delhi, Kolkata, & Panchkula</span>.
+              A blood-marker test for chronic pain, read against a large patient set. Clinics in <span className="font-bold text-white">Delhi, Kolkata, and Panchkula</span>.
             </p>
 
 
@@ -110,7 +110,7 @@ export default function AIPainDiagnosisTest() {
               {!showSuccess ? (
                 <>
                   <h2 className="text-2xl sm:text-3xl font-bold mb-4">Get Our Free Guide: "The 5 Myths of Pain Diagnosis"</h2>
-                  <p className="mb-6 text-slate-600 text-lg">Enter your email to learn how AI is revolutionizing pain treatment in India.</p>
+                  <p className="mb-6 text-slate-600 text-lg">Enter your email for a short guide on why scans miss so much chronic pain — and what a 60+ marker panel adds.</p>
                   <form onSubmit={handleEmailSubmit} className="space-y-4">
                     <input
                       type="email"
@@ -164,7 +164,7 @@ export default function AIPainDiagnosisTest() {
                 That's not science fiction. That's what we do.
               </p>
               <p className="text-lg text-slate-700">
-                We use a revolutionary <strong>AI pain diagnosis test</strong> at our precision pain clinics in Delhi, Kolkata, and Panchkula to find the source of your pain at a molecular level. It's time to stop treating symptoms and start fixing the real problem.
+                We use an <strong>AI pain diagnosis test</strong> at clinics in Delhi, Kolkata, and Panchkula to look for the molecular source of the pain. Symptom-only treatment is what you already tried. This is the chemistry underneath.
               </p>
             </div>
           </motion.div>
@@ -181,7 +181,7 @@ export default function AIPainDiagnosisTest() {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-8 text-center">
-              NEVER Guess Again! Book Your Precision Biomarker Test for Pain Today
+              Book the biomarker test. Guessing is what the last five visits were.
             </h2>
 
             <div className="grid md:grid-cols-2 gap-12 items-center mb-12">
@@ -189,7 +189,9 @@ export default function AIPainDiagnosisTest() {
                 <img
                   src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&h=600&fit=crop"
                   alt="Patient discussing AI biomarker test results with a doctor at OPTM Healthcare"
-                  className="rounded-2xl shadow-2xl"
+                  width="800"
+                  height="600"
+                  className="w-full h-auto max-w-full rounded-2xl shadow-2xl"
                   loading="lazy"
                   onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
                 />
@@ -236,7 +238,7 @@ export default function AIPainDiagnosisTest() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-gradient-to-r from-green-600 to-green-700 text-white px-10 py-5 rounded-full font-bold text-xl hover:from-green-700 hover:to-green-800 transition-all duration-300 transform hover:scale-105 shadow-2xl inline-flex items-center"
               >
-                Book Your Biomarker Test Now - ₹990
+                Book Your Biomarker Test Now
                 <ArrowRight className="ml-3 w-6 h-6" />
               </button>
             </div>
@@ -254,7 +256,7 @@ export default function AIPainDiagnosisTest() {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-8 text-center">
-              Unlock Advanced Pain Diagnosis: Why AI Beats MRI and X-Ray Scans By 85%
+              Why this panel beats MRI and X-ray by 85% for chronic pain without a clear structural lesion
             </h2>
 
             <div className="grid md:grid-cols-2 gap-12 items-center mb-12">
@@ -290,7 +292,9 @@ export default function AIPainDiagnosisTest() {
                 <img
                   src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=600&fit=crop"
                   alt="Infographic comparing a blurry MRI scan to a precise AI biomarker analysis for chronic pain diagnosis"
-                  className="rounded-2xl shadow-2xl"
+                  width="800"
+                  height="600"
+                  className="w-full h-auto max-w-full rounded-2xl shadow-2xl"
                   loading="lazy"
                   onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
                 />
@@ -325,12 +329,12 @@ export default function AIPainDiagnosisTest() {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-8 text-center">
-              The OPTM Healthcare Cost Shock: Precision Diagnosis That Saves You Thousands
+              What the test costs versus years of the wrong treatment
             </h2>
 
             <div className="max-w-4xl mx-auto">
               <p className="text-xl text-slate-700 leading-relaxed mb-6 text-center">
-                Let's talk about money. You might think a cutting-edge test sounds expensive.
+                Let's talk about money. A full marker panel is not a cheap consult.
               </p>
 
               <div className="bg-gradient-to-r from-red-600 to-red-700 text-white rounded-2xl p-8 mb-8 text-center">
@@ -380,7 +384,7 @@ export default function AIPainDiagnosisTest() {
                   </div>
                   <ul className="space-y-3">
                     {[
-                      { item: "ONE comprehensive test", cost: "₹990 assessment" },
+                      { item: "ONE 60+ marker panel + consult", cost: "₹ assessment" },
                       { item: "Precise diagnosis", cost: "Included" },
                       { item: "Targeted treatment plan", cost: "Personalized" },
                       { item: "Faster recovery time", cost: "Weeks, not years" },
@@ -417,7 +421,7 @@ export default function AIPainDiagnosisTest() {
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-gradient-to-r from-green-600 to-green-700 text-white px-10 py-5 rounded-full font-bold text-xl hover:from-green-700 hover:to-green-800 transition-all duration-300 transform hover:scale-105 shadow-2xl inline-flex items-center"
               >
-                Invest in Your Diagnosis Today - ₹990
+                Invest in Your Diagnosis Today
                 <ArrowRight className="ml-3 w-6 h-6" />
               </button>
             </div>
@@ -435,7 +439,7 @@ export default function AIPainDiagnosisTest() {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-8 text-center">
-              Chronic Pain Trap? Get the AI Chronic Pain Test That Pinpoints Mechanisms, Not Just Symptoms
+              'Chronic pain' is a description. This test is meant to name the mechanism.
             </h2>
 
             <div className="max-w-4xl mx-auto space-y-8">
@@ -522,7 +526,7 @@ export default function AIPainDiagnosisTest() {
             className="text-center"
           >
             <h2 className="text-4xl md:text-5xl font-black mb-8">
-              Urgent? Schedule Your OPTM Pain Consultation and Stop the Delay
+              Waiting another month while the pain pathway settles is not free.
             </h2>
 
             <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 mb-10">
@@ -580,7 +584,7 @@ export default function AIPainDiagnosisTest() {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-8 text-center">
-              Need Objective Proof? Find the Biomarker Analysis Lab Empowering Next-Gen Pain Care
+              Need numbers, not a 1–10 scale? That is what the lab is for.
             </h2>
 
             <div className="grid md:grid-cols-2 gap-12 items-center mb-12">
@@ -588,8 +592,11 @@ export default function AIPainDiagnosisTest() {
                 <img
                   src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&h=600&fit=crop"
                   alt="Scientist at an OPTM biomarker analysis lab using advanced equipment to process samples"
-                  className="rounded-2xl shadow-2xl"
+                  width="800"
+                  height="600"
+                  className="w-full h-auto max-w-full rounded-2xl shadow-2xl"
                   loading="lazy"
+                  onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
                 />
               </div>
 
@@ -606,7 +613,7 @@ export default function AIPainDiagnosisTest() {
                 </p>
 
                 <p className="text-xl text-slate-700 leading-relaxed">
-                  We run a state-of-the-art <strong>biomarker analysis lab</strong> dedicated to the science of pain. Think of our scientists as CSI detectives for your body.
+                  We run a <strong>biomarker analysis lab</strong> built around pain chemistry. The work is applied biochemistry plus pattern-matching — not a metaphor, a lab report.
                 </p>
 
                 <div className="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl p-6 border-2 border-blue-300">
@@ -653,7 +660,7 @@ export default function AIPainDiagnosisTest() {
             viewport={{ once: true }}
           >
             <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-8 text-center">
-              The Future Is Now: Why AI Medical Diagnosis is the Only Way to Treat Complex Pain
+              Why a human alone cannot hold this many variables — and why the doctor is still in the room
             </h2>
 
             <div className="max-w-4xl mx-auto space-y-8">
@@ -666,19 +673,19 @@ export default function AIPainDiagnosisTest() {
                   <h3 className="text-2xl font-bold text-slate-900 mb-4">Human Doctor (Alone)</h3>
                   <ul className="space-y-3 text-slate-700">
                     <li className="flex items-start">
-                      <span className="text-red-600 font-bold mr-2">✗</span>
+                      <span className="text-red-600 font-bold mr-2">âœ—</span>
                       <span>Can assess 5-10 variables at once</span>
                     </li>
                     <li className="flex items-start">
-                      <span className="text-red-600 font-bold mr-2">✗</span>
+                      <span className="text-red-600 font-bold mr-2">âœ—</span>
                       <span>Relies on pattern recognition from past cases</span>
                     </li>
                     <li className="flex items-start">
-                      <span className="text-red-600 font-bold mr-2">✗</span>
+                      <span className="text-red-600 font-bold mr-2">âœ—</span>
                       <span>Limited by human cognitive capacity</span>
                     </li>
                     <li className="flex items-start">
-                      <span className="text-red-600 font-bold mr-2">✗</span>
+                      <span className="text-red-600 font-bold mr-2">âœ—</span>
                       <span>Can miss subtle biomarker patterns</span>
                     </li>
                   </ul>
@@ -710,10 +717,10 @@ export default function AIPainDiagnosisTest() {
               <div className="bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-2xl p-8">
                 <h3 className="text-2xl font-bold mb-4">From Generalized to Personalized Medicine</h3>
                 <p className="text-xl mb-6">
-                  This is the shift from generalized medicine to personalized medicine. It's the difference between a standard suit off the rack and a bespoke suit tailored to your exact measurements.
+                  This is the shift from a standard protocol to a plan written from your lab sheet. Same clinic, different numbers, different compounds.
                 </p>
                 <p className="text-lg mb-4">
-                  Complex, multifactorial problems like chronic pain demand a sophisticated solution. Relying on outdated methods is like trying to navigate a new city with a map from 1950.
+                  Chronic pain is multi-factorial. A scan-plus-painkiller map is incomplete. The extra layer is blood chemistry, then a doctor who can read it.
                 </p>
                 <p className="text-xl font-bold">
                   It's time to upgrade your map.
@@ -817,7 +824,7 @@ export default function AIPainDiagnosisTest() {
                 className="bg-white text-green-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-2xl inline-flex items-center justify-center"
               >
                 <Calendar className="mr-3 w-6 h-6" />
-                Book Complete Assessment - ₹990
+                Book Complete Assessment
               </button>
               <a
                 href="tel:+919555955595"
@@ -836,7 +843,7 @@ export default function AIPainDiagnosisTest() {
               </div>
               <div className="flex items-center">
                 <CheckCircle className="w-5 h-5 mr-2" />
-                <span>40+ Biomarkers Analyzed</span>
+                <span>60+ Biomarkers Analyzed</span>
               </div>
               <div className="flex items-center">
                 <CheckCircle className="w-5 h-5 mr-2" />
@@ -844,7 +851,7 @@ export default function AIPainDiagnosisTest() {
               </div>
               <div className="flex items-center">
                 <CheckCircle className="w-5 h-5 mr-2" />
-                <span>Zero Side Effects</span>
+                <span>Non-surgical workup</span>
               </div>
             </div>
 
@@ -895,3 +902,4 @@ export default function AIPainDiagnosisTest() {
     </div>
   );
 }
+

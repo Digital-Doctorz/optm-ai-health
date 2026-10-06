@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, Leaf, Dna, Activity, Brain, ArrowRight, ChevronDown } from 'lucide-react';
@@ -11,7 +11,7 @@ const schema = {
   "@context": "https://schema.org",
   "@type": ["MedicalWebPage", "FAQPage"],
   "name": "Regenerative Medicine – OPTM Healthcare",
-  "description": "Advanced regenerative medicine using AI-guided phyto-molecular therapy for natural tissue repair and regeneration. Dr. Apurba Ganguly's 45+ years of research.",
+  "description": "Non-surgical regenerative work at OPTM: biomarker mapping, isolated plant compounds, movement, and nutrition. Dr. Apurba Ganguly's 35+ years of research.",
   "about": { "@type": "MedicalCondition", "name": "Tissue Degeneration" },
   "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
   "mainEntity": [
@@ -52,7 +52,7 @@ export default function RegenerativeMedicinePage() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Regenerative Medicine India – Phyto-Molecular Therapy | OPTM Healthcare"
-        description="India's advanced regenerative medicine with AI diagnostics + phyto-molecular therapy. Natural tissue repair without injections or stem cells. Treats arthritis, disc issues, cartilage damage. Book ₹990 assessment."
+        description="Regenerative work without injections or stem cells: a 60+ marker panel, then plant compounds and movement. For arthritis, disc issues, cartilage damage. Book an assessment."
         keywords="regenerative medicine India, phyto-molecular therapy, natural tissue regeneration, joint regeneration treatment, cartilage repair naturally, non-surgical regenerative medicine"
         schemaData={schema}
       />
@@ -69,11 +69,11 @@ export default function RegenerativeMedicinePage() {
               Regenerative Medicine – Joint & Tissue Repair Naturally
             </h1>
             <p className="text-xl text-teal-100 max-w-3xl mx-auto mb-8">
-              OPTM's regenerative therapy approach targets joint pain, sports injuries & tissue degeneration without injections or surgery. We change the biological environment — so your body does the healing it was always capable of.
+              Joint pain, sports injuries, and tissue wear — treated without injections or surgery. The method is to change the biochemical environment (inflammation, nutrition, muscle load) so repair has a chance. It is slow. Cartilage does not grow back in a week.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg">
-                Book ₹990 Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -86,7 +86,7 @@ export default function RegenerativeMedicinePage() {
       {/* Stats */}
       <div className="bg-teal-50 border-b border-teal-100">
         <div className="max-w-5xl mx-auto px-4 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-          {[["50,000+", "Patients Treated"], ["89%", "Surgery Avoided"], ["35 Years", "Research Foundation"], ["3 Pubs", "PubMed-Indexed Studies"]].map(([val, label]) => (
+          {[["10,000+", "Patients Treated"], ["89%", "Surgery Avoided"], ["35 Years", "Research Foundation"], ["3 Pubs", "PubMed-Indexed Studies"]].map(([val, label]) => (
             <div key={label}>
               <div className="text-2xl font-bold text-teal-700">{val}</div>
               <div className="text-sm text-gray-600">{label}</div>
@@ -99,7 +99,7 @@ export default function RegenerativeMedicinePage() {
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">The 4 Pillars of OPTM Regenerative Medicine for Joint Pain</h2>
-          <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">Each pillar reinforces the others. Together they create conditions where your body's repair mechanisms can work at full capacity.</p>
+          <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">None of these works well alone. Markers without a plan are a lab bill. Compounds without load management are a bottle. Together they set conditions for repair.</p>
           <div className="grid sm:grid-cols-2 gap-8">
             {pillars.map(({ icon: Icon, title, desc }) => (
               <div key={title} className="bg-teal-50 rounded-2xl p-8 border border-teal-100 hover:border-teal-300 transition-all">
@@ -118,7 +118,7 @@ export default function RegenerativeMedicinePage() {
       <section className="py-16 bg-white">
         <div className="max-w-6xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">Conditions Treated with Regenerative Medicine for Joint & Sports Injury Recovery</h2>
-          <p className="text-center text-gray-600 max-w-2xl mx-auto mb-10">Our phyto-molecular approach can regenerate a wide range of degenerated tissues</p>
+          <p className="text-center text-gray-600 max-w-2xl mx-auto mb-10">Grade 1–3 wear responds better than bone-on-bone. We say no when the joint is past what biology can reasonably do.</p>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
             {[
               "Knee Osteoarthritis", "Cartilage Degeneration", "Disc Degeneration", "Tendon Injuries",
@@ -140,7 +140,7 @@ export default function RegenerativeMedicinePage() {
           <p className="text-center text-gray-600 max-w-2xl mx-auto mb-12">Your body's natural repair mechanisms, activated and accelerated by precise molecular targeting</p>
           <div className="max-w-4xl mx-auto space-y-5">
             {[
-              { phase: "Week 1–2", title: "Deep Biomarker Mapping", detail: "Comprehensive blood analysis measuring 60+ biomarkers including inflammatory cytokines, growth factors, oxidative stress markers, and tissue repair capacity. Your unique regenerative potential is quantified." },
+              { phase: "Week 1–2", title: "Biomarker mapping", detail: "A 60+ marker blood panel: inflammatory cytokines, growth factors, oxidative stress, tissue-repair capacity. That score is your starting point — not a promise of regeneration." },
               { phase: "Week 2–6", title: "Cellular Activation Phase", detail: "Pharmaceutical-grade phyto-molecular compounds target specific regeneration pathways. Anti-inflammatory compounds reduce catabolic environment while growth-promoting compounds activate tissue repair. Most patients feel initial improvements." },
               { phase: "Week 6–12", title: "Active Tissue Regeneration", detail: "During this critical phase, collagen synthesis increases, cartilage matrix rebuilding occurs, and tendon/ligament structure strengthens. Movement RX begins to guide proper tissue alignment during regeneration." },
               { phase: "Week 12–24", title: "Functional Remodeling", detail: "Newly regenerated tissue undergoes functional remodeling. Strengthening exercises integrate the repaired tissue into normal movement patterns. Follow-up biomarker panel confirms regenerative progress." },
@@ -164,10 +164,10 @@ export default function RegenerativeMedicinePage() {
         <div className="max-w-6xl mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-center text-gray-900 mb-6">Cost of Regenerative Medicine at OPTM</h2>
-            <p className="text-center text-gray-600 mb-8">Invest in regeneration — not temporary relief</p>
+            <p className="text-center text-gray-600 mb-8">Priced as a programme, not a single shot. Relief from a steroid is cheaper this month and more expensive over two years.</p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-teal-50 rounded-xl p-6 border border-teal-200">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment — ₹990</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Initial Assessment</h3>
                 <ul className="space-y-2 text-gray-700">
                   <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Head to Toe Checkup</li>
                   <li className="flex items-start"><span className="text-teal-600 mr-2">✓</span> Head to Toe Diagnosis</li>
@@ -271,8 +271,8 @@ export default function RegenerativeMedicinePage() {
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-teal-600 to-cyan-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-4">Start Your Regenerative Journey</h2>
-          <p className="text-teal-100 mb-8 text-lg">₹990 assessment — full biomarker mapping + personalised regenerative plan.</p>
+          <h2 className="text-3xl font-bold mb-4">Start with the blood panel</h2>
+          <p className="text-teal-100 mb-8 text-lg">Assessment: biomarker mapping, then a written plan. If the joint is past this method, we will say so in that visit.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-teal-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-xl">
             Book My Assessment
           </button>
@@ -312,3 +312,4 @@ export default function RegenerativeMedicinePage() {
     </div>
   );
 }
+

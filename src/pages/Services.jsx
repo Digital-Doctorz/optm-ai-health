@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+﻿import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Leaf, Brain, Activity, Snowflake, CheckCircle, ArrowRight } from "lucide-react";
 import { useLanguage } from '@/components/hooks/useLanguage';
@@ -12,17 +12,17 @@ export default function ServicesPage() {
   const { t } = useLanguage();
   const [openFaq, setOpenFaq] = useState(null);
 
-  const pageTitle = "Comprehensive Pain Management Services | OPTM Healthcare";
-  const metaDescription = "Explore OPTM Healthcare's comprehensive services: AI-powered pain diagnosis, natural phytotherapy, personalized movement therapy, and targeted cryotherapy for lasting pain relief.";
+  const pageTitle = "Non-Surgical Pain Care Services | OPTM Healthcare";
+  const metaDescription = "AI blood diagnosis, plant-based phytotherapy, Movement RX, and targeted cryotherapy. Most people use more than one. Typical active treatment: 4–12 weeks.";
   const keywords = "pain management services, AI pain diagnosis, phytotherapy treatment, movement therapy, cryotherapy pain relief";
 
   const faqData = [
-    { question: "What is AI-powered pain diagnosis?", answer: "Our AI-powered pain diagnosis analyzes 40+ biomarkers from a simple blood test to identify the root cause of your pain, providing data-driven treatment recommendations with 97% accuracy." },
-    { question: "How does phytotherapy help with pain?", answer: "Phytotherapy uses concentrated plant-based compounds to reduce inflammation, promote tissue regeneration, and support the body's natural healing process — with zero side effects." },
-    { question: "What is Movement RX and who is it for?", answer: "Movement RX is a personalized physical therapy protocol designed to strengthen supporting muscles, restore proper biomechanics, and prevent future injuries. It's suitable for all ages." },
-    { question: "How does cryotherapy work for pain relief?", answer: "Cryotherapy applies targeted cold therapy to reduce inflammation and numb pain instantly. Each session takes less than 5 minutes and accelerates your recovery process." },
-    { question: "Which OPTM service is right for my condition?", answer: "The right service depends on your specific condition and its root cause. We recommend starting with our AI-powered pain diagnosis which identifies the underlying issue with 97% accuracy. Based on the results, we'll recommend the most effective combination of phytotherapy, Movement RX, or cryotherapy for your specific needs." },
-    { question: "Can I combine multiple OPTM services?", answer: "Yes. In fact, most patients achieve the best results through a combination of services. For example, AI diagnosis identifies the root cause, phytotherapy reduces inflammation at the cellular level, and Movement RX restores proper function and prevents recurrence. Our clinicians design a personalised protocol using the right mix." },
+    { question: "What is AI-powered pain diagnosis?", answer: "A blood test. We run 60+ biomarkers through our AI model to find why you hurt, not only where. In our data this is 97% accurate. You get a written plan from that, not a guess from the scan." },
+    { question: "How does phytotherapy help with pain?", answer: "Phytotherapy is plant-molecular treatment aimed at inflammation and tissue repair. It is the medicine layer of the protocol, not a spa add-on. Most people stay on it through the 4–12 week active phase." },
+    { question: "What is Movement RX and who is it for?", answer: "One-to-one exercise built from your diagnosis. We use it once pain and swelling are down, so the joint is actually supported. It is for the person who has been given a printout of generic physio and still cannot climb stairs." },
+    { question: "How does cryotherapy work for pain relief?", answer: "Targeted cold on the painful area. It brings swelling down and takes the edge off a flare. Sessions are usually under 5 minutes. Useful early on, or after a Movement RX session, not as the whole treatment." },
+    { question: "Which OPTM service is right for my condition?", answer: "Start with the bloodwork. The 60+ biomarker test tells us the cause with 97% diagnostic accuracy. From there we pick phytotherapy, Movement RX, cryotherapy, or a mix. We will not sell you all four if you do not need all four." },
+    { question: "Can I combine multiple OPTM services?", answer: "Yes — and most people do. Diagnosis finds the cause. Phytotherapy treats the biology. Movement RX rebuilds support. Cold therapy handles flares. Your clinician writes the mix after the assessment, not before." },
   ];
 
   const servicePageMap = {
@@ -42,12 +42,12 @@ export default function ServicesPage() {
       bgColor: 'from-blue-50 to-sky-50',
       stats: [
         { value: '97%', label: 'Diagnostic Accuracy' },
-        { value: '40+', label: 'Biomarkers Analyzed' },
+        { value: '60+', label: 'Biomarkers Analyzed' },
       ],
       benefits: [
-        "Identifies the true source of pain",
-        "Data-driven, personalized treatment",
-        "Avoids unnecessary procedures"
+        "Finds why you hurt, not just where",
+        "Plan written from your markers",
+        "Stops a lot of 'just get the MRI' loops"
       ]
     },
     {
@@ -62,9 +62,9 @@ export default function ServicesPage() {
         { value: 'Zero', label: 'Side Effects*' },
       ],
       benefits: [
-        "Reduces inflammation naturally",
-        "Promotes tissue regeneration",
-        "Safe for long-term use"
+        "Works on inflammation at tissue level",
+        "Aimed at repair, not numbing",
+        "Built for weeks of use, not one session"
       ]
     },
     {
@@ -79,9 +79,9 @@ export default function ServicesPage() {
         { value: 'Custom', label: 'Exercise Protocol' },
       ],
       benefits: [
-        "Restores functional movement",
-        "Strengthens supporting muscles",
-        "Prevents future injuries"
+        "Gets you walking and climbing again",
+        "Strengthens the muscles that spare the joint",
+        "Cuts the chance the pain returns"
       ]
     },
     {
@@ -96,9 +96,9 @@ export default function ServicesPage() {
         { value: 'Targeted', label: 'Pain Relief' },
       ],
       benefits: [
-        "Immediate pain reduction",
-        "Decreases inflammation fast",
-        "Accelerates recovery process"
+        "Takes the edge off a flare",
+        "Brings swelling down quickly",
+        "Useful after movement sessions"
       ]
     }
   ];
@@ -188,24 +188,24 @@ export default function ServicesPage() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-6">How Our Services Work Together</h2>
-            <p className="text-lg text-gray-600 text-center mb-8 max-w-3xl mx-auto">Each service is powerful alone, but together they create a comprehensive healing system</p>
+            <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-6">How the four pieces fit</h2>
+            <p className="text-lg text-gray-600 text-center mb-8 max-w-3xl mx-auto">One service is rarely the whole job. Diagnosis first, then treatment, then movement, with cold therapy when a flare gets in the way.</p>
             <div className="space-y-6">
               <div className="bg-blue-50 rounded-xl p-6 border border-blue-200">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">1. AI-Powered Diagnosis — The Foundation</h3>
-                <p className="text-gray-700 leading-relaxed">Every journey begins with our AI biomarker analysis. A simple blood test measures 40+ biomarkers including inflammatory markers, muscle age, metabolic health, and tissue repair capacity. This gives us an unprecedented window into the root cause of your pain, allowing us to design a truly personalised treatment protocol.</p>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">1. AI-Powered Diagnosis — the map</h3>
+                <p className="text-gray-700 leading-relaxed">We start with blood. A test of 60+ biomarkers covers inflammation, muscle age, metabolic health, and tissue-repair capacity. That is what we use to write your plan. An MRI can show structure. This shows the biology that is actually hurting.</p>
               </div>
               <div className="bg-green-50 rounded-xl p-6 border border-green-200">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">2. Phytotherapy — Cellular Healing</h3>
-                <p className="text-gray-700 leading-relaxed">Based on your biomarker profile, we select pharmaceutical-grade plant compounds precisely matched to your needs. These natural molecules reduce inflammation at the cellular level, promote tissue regeneration, and support your body's innate healing mechanisms — without the side effects of pharmaceutical drugs.</p>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">2. Phytotherapy — the treatment layer</h3>
+                <p className="text-gray-700 leading-relaxed">From your marker profile we pick plant-molecular compounds matched to the inflammation and repair gaps we found. This is not a generic herbal oil. It is the medicine you use for weeks while the biology shifts — without the gut and kidney cost of long-term NSAIDs.</p>
               </div>
               <div className="bg-purple-50 rounded-xl p-6 border border-purple-200">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">3. Movement RX — Functional Restoration</h3>
-                <p className="text-gray-700 leading-relaxed">Once pain and inflammation are under control, our personalised Movement RX protocol retrains your muscles and joints to function correctly. This isn't generic physiotherapy — it's a data-driven exercise programme designed to correct the specific biomechanical dysfunctions identified in your diagnosis.</p>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">3. Movement RX — so the joint stays quiet</h3>
+                <p className="text-gray-700 leading-relaxed">When pain and swelling are down, we retrain the muscles that should have been supporting the joint. Not a photocopied physio sheet. Exercises picked from the same diagnosis, so you are not strengthening the wrong pattern.</p>
               </div>
               <div className="bg-cyan-50 rounded-xl p-6 border border-cyan-200">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">4. Cryotherapy — Accelerated Recovery</h3>
-                <p className="text-gray-700 leading-relaxed">Targeted cryotherapy sessions provide immediate pain relief and inflammation reduction, particularly useful during the early stages of treatment or after Movement RX sessions. Each session takes less than 5 minutes and can significantly accelerate your recovery.</p>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">4. Cryotherapy — for flares, not as the whole plan</h3>
+                <p className="text-gray-700 leading-relaxed">Targeted cold takes swelling down and eases a bad day. We use it early, or after a Movement RX session. Under 5 minutes. It is a tool, not the protocol.</p>
               </div>
             </div>
           </div>
@@ -219,10 +219,10 @@ export default function ServicesPage() {
             <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-6">Typical Treatment Timeline</h2>
             <div className="space-y-4">
               {[
-                { phase: "Day 1", title: "AI Assessment & Diagnosis", detail: "Book your ₹990 assessment. Comprehensive blood test and physical examination. Personalised protocol designed within 24 hours." },
-                { phase: "Week 1–4", title: "Active Treatment Phase", detail: "Phytotherapy begins. Most patients experience 30-50% pain reduction in the first 2 weeks. Cryotherapy sessions for acute pain if needed." },
-                { phase: "Week 4–12", title: "Rehabilitation & Strengthening", detail: "Movement RX sessions begin. Continued phytotherapy for deep healing. Function and mobility progressively improve." },
-                { phase: "Week 12+", title: "Maintenance & Prevention", detail: "Transition to maintenance protocol. Lifestyle and ergonomic guidance. Periodic monitoring to prevent recurrence." },
+                { phase: "Day 1", title: "AI Assessment & Diagnosis", detail: "Blood test of 60+ markers plus a physical exam. Written protocol, usually within 24 hours. This visit is diagnosis, not a sales close." },
+                { phase: "Week 1–4", title: "Active Treatment Phase", detail: "Phytotherapy starts. Many people notice 30–50% less pain in the first 2 weeks. Cold therapy if a flare is still loud." },
+                { phase: "Week 4–12", title: "Rebuild support", detail: "Movement RX starts. Phytotherapy continues. Stairs, walking, and sleep are what we watch — not a pain score in isolation." },
+                { phase: "Week 12+", title: "Keep it from coming back", detail: "Maintenance plan, how you sit and lift, and follow-up markers so we catch a slide before it becomes the same old pain." },
               ].map(({ phase, title, detail }) => (
                 <div key={phase} className="bg-white rounded-xl p-5 shadow-sm border border-gray-200 flex items-start gap-4">
                   <div className="bg-green-600 text-white px-3 py-1 rounded-full text-sm font-bold whitespace-nowrap">{phase}</div>
@@ -241,11 +241,11 @@ export default function ServicesPage() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-6">Service Costs & Packages</h2>
-            <p className="text-lg text-gray-600 text-center mb-8">Transparent pricing — no hidden fees, no upselling</p>
+            <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-6">What the assessment includes</h2>
+            <p className="text-lg text-gray-600 text-center mb-8">No surprise add-ons on the day. Treatment cost depends on the condition we find.</p>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-green-50 rounded-xl p-6 border border-green-200">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">AI Diagnosis — ₹990</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">AI Diagnosis</h3>
                 <ul className="space-y-2 text-gray-700">
                   <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Checkup</li>
                   <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Diagnosis</li>
@@ -330,3 +330,4 @@ export default function ServicesPage() {
     </>
   );
 }
+

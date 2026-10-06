@@ -12,7 +12,9 @@ export default function BlogPostAuthorBlock({
       <div className="flex items-start gap-4">
         <img 
           src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png"
-          alt="Dr. Apurba Ganguly"
+          alt="Dr. Apurba Ganguly — Chief Scientist & Founder, OPTM Healthcare"
+          width="80"
+          height="80"
           className="w-20 h-20 rounded-full object-cover border-2 border-green-600"
           loading="lazy"
           onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}

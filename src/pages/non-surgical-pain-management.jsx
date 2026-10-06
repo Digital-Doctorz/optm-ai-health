@@ -1,4 +1,4 @@
-
+﻿
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Shield, Heart, Activity, XCircle, Brain } from 'lucide-react';
@@ -36,7 +36,7 @@ export default function NonSurgicalPainManagementPage() {
     { question: "Can chronic pain really be managed without surgery?", answer: "Yes. Over 98% of our patients successfully manage their chronic pain without surgery using a combination of AI-guided diagnostics, phyto-molecular therapy, and personalized movement protocols." },
     { question: "How long does non-surgical pain management take to work?", answer: "Most patients experience significant pain reduction within 2-4 weeks of starting treatment. Full recovery typically takes 8-12 weeks depending on the condition and severity." },
     { question: "What conditions can be treated without surgery?", answer: "We treat a wide range of conditions including knee osteoarthritis, back pain, slipped disc, sciatica, cervical spondylosis, muscle fibrosis, and other chronic pain conditions." },
-    { question: "Is non-surgical pain treatment safe for everyone?", answer: "Our treatments are natural and non-invasive with minimal risk. We conduct a comprehensive AI biomarker assessment first to ensure the protocol is safe for your specific health profile." },
+    { question: "Is non-surgical pain treatment safe for everyone?", answer: "No. We run blood work first. Active infection, uncontrolled diabetes, and some blood thinners change the plan. Surgical emergencies are not treated here." },
     { question: "How does non-surgical treatment differ from pain medication?", answer: "Pain medications mask symptoms temporarily without addressing the underlying cause. Non-surgical treatment at OPTM targets the root biological drivers — inflammation, muscle degeneration, and metabolic dysfunction — leading to lasting relief rather than temporary suppression." },
     { question: "Will I need to take time off work for treatment?", answer: "Most treatments require minimal downtime. Phyto-molecular therapy sessions are typically 45-60 minutes and can be scheduled around your work day. Some patients benefit from 1-2 days of light activity after intensive sessions, but most resume normal activities immediately." },
     { question: "What if non-surgical treatment doesn't work for me?", answer: "Our AI diagnostic system achieves 97% accuracy in identifying the root cause, so treatment failure is rare. If you do not respond to the initial protocol, we reassess your biomarkers and adjust the approach. Surgery remains an option, but we exhaust all non-surgical avenues first." },
@@ -63,7 +63,7 @@ export default function NonSurgicalPainManagementPage() {
             <Shield className="w-16 h-16 mx-auto mb-4 text-green-200" />
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4">Non-Surgical Pain Management – Pain Therapy & Rehabilitation</h1>
             <p className="text-xl sm:text-2xl text-green-100 max-w-4xl mx-auto">
-              Discover safe, drug-free alternatives to surgery for chronic back pain, knee pain, sciatica & joint conditions. 98% avoid invasive procedures.
+              Back, knee, sciatica, joints. 98% of our patients did not need an operation. Surgery is still the right call for some — we will say if that is you.
             </p>
             <button 
               onClick={() => window.location.href = 'tel:+919555955595'}
@@ -107,9 +107,9 @@ export default function NonSurgicalPainManagementPage() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              { icon: Heart, title: "Phyto-Molecular Therapy", desc: "Using concentrated plant-based compounds to reduce inflammation and regenerate damaged tissue at a cellular level." },
-              { icon: Activity, title: "Personalized Movement RX", desc: "Customized physical therapy protocols that strengthen supporting muscles and restore proper biomechanics, preventing future injury." },
-              { icon: Brain, title: "AI-Powered Guidance", desc: "Leveraging our diagnostic data to guide your treatment, ensuring we are always targeting the root cause for maximum effectiveness." }
+              { icon: Heart, title: "Phyto-Molecular Therapy", desc: "Concentrated plant compounds that drop inflammation and give damaged tissue a chance to repair. Not a cortisone shot." },
+              { icon: Activity, title: "Personalized Movement RX", desc: "Strengthen the muscles that should have been protecting the joint or disc. Built off your markers, not a printout." },
+              { icon: Brain, title: "AI-Powered Guidance", desc: "The blood panel decides the plan. We do not guess from the MRI caption." },
             ].map((approach, index) => (
               <div key={index} className="bg-white p-8 rounded-xl shadow-lg text-center">
                 <div className="flex justify-center items-center mb-4 bg-green-100 rounded-full w-20 h-20 mx-auto">
@@ -161,7 +161,7 @@ export default function NonSurgicalPainManagementPage() {
                 <span className="text-2xl font-bold text-white">1</span>
               </div>
               <h3 className="font-bold text-gray-900 mb-2">AI Biomarker Assessment</h3>
-              <p className="text-gray-600 text-sm">A simple blood test analyzes 40+ biomarkers to identify the root cause of your pain with 97% accuracy.</p>
+              <p className="text-gray-600 text-sm">A simple blood test analyzes 60+ biomarkers to identify the root cause of your pain with 97% accuracy.</p>
             </div>
             <div className="text-center">
               <div className="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -197,7 +197,7 @@ export default function NonSurgicalPainManagementPage() {
               <div key={i} className="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-100 transition-colors flex justify-between items-center">
                   {faq.question}
-                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed">{faq.answer}</div>}
               </div>
@@ -229,3 +229,5 @@ export default function NonSurgicalPainManagementPage() {
     </div>
   );
 }
+
+

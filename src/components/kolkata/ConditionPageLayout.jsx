@@ -124,19 +124,19 @@ export default function ConditionPageLayout({ pageData }) {
               <motion.section variants={staggerContainer} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }}>
                 <motion.h2 variants={fadeInUp} className="text-3xl font-bold text-gray-900 mb-6">Explore More Treatments at Our Kolkata Clinic</motion.h2>
                 <motion.div variants={fadeInUp} className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <Link to="/pain-management-kolkata" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
+                  <Link to="/kolkata" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
                     <span className="text-gray-700 group-hover:text-purple-700 font-medium">Kolkata Pain Management Clinic</span>
                     <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-purple-600 transition" />
                   </Link>
-                  <Link to="/best-slipped-disc-treatment-kolkata" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
+                  <Link to="/best-slipped-disc-treatment" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
                     <span className="text-gray-700 group-hover:text-purple-700 font-medium">Slipped Disc Treatment Kolkata</span>
                     <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-purple-600 transition" />
                   </Link>
-                  <Link to="/chronic-back-pain-treatment-kolkata" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
+                  <Link to="/chronic-back-pain-treatment" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
                     <span className="text-gray-700 group-hover:text-purple-700 font-medium">Back Pain Treatment Kolkata</span>
                     <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-purple-600 transition" />
                   </Link>
-                  <Link to="/frozen-shoulder-therapy-kolkata" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
+                  <Link to="/frozen-shoulder-therapy" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
                     <span className="text-gray-700 group-hover:text-purple-700 font-medium">Frozen Shoulder Therapy Kolkata</span>
                     <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-purple-600 transition" />
                   </Link>
@@ -150,7 +150,7 @@ export default function ConditionPageLayout({ pageData }) {
               <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.6 }} className="bg-white rounded-2xl shadow-lg p-6 border-t-4 border-purple-500">
                 <h3 className="text-2xl font-bold text-gray-900 mb-4">{pageData.caseStudy.title}</h3>
                 <div className="flex items-center space-x-3 mb-4">
-                  <img src="https://i.pravatar.cc/48?u=patient1" alt={`${pageData.caseStudy.patient} - ${pageData.caseStudy.title}`} className="w-12 h-12 rounded-full" onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }} />
+                  <img src="https://i.pravatar.cc/48?u=patient1" alt={`${pageData.caseStudy.patient} - ${pageData.caseStudy.title}`} width="48" height="48" className="w-12 h-12 rounded-full" loading="lazy" onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }} />
                   <div>
                     <p className="font-semibold text-gray-800">{pageData.caseStudy.patient}</p>
                     <p className="text-sm text-gray-500">{pageData.caseStudy.location}</p>
@@ -176,7 +176,7 @@ export default function ConditionPageLayout({ pageData }) {
                 <h3 className="text-2xl font-bold mb-4">Take the First Step to Relief</h3>
                 <p className="mb-6">Book your AI-powered assessment today and discover the true cause of your pain.</p>
                 <a href="tel:+919555955595" className="w-full bg-white text-purple-600 font-bold py-3 px-6 rounded-full hover:bg-gray-100 transition shadow-lg block text-center mt-4">
-                  Call to Book - ₹990
+                  Call to Book
                 </a>
               </motion.div>
             </aside>

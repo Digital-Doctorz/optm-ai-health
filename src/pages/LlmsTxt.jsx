@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+﻿import React, { useEffect } from 'react';
 
 /**
  * /LlmsTxt — serves the llms.txt content as a crawlable page.
@@ -25,7 +25,7 @@ export default function LlmsTxt() {
   const content = `# OPTM Healthcare
 
 > India's leading AI-powered non-surgical pain management clinic network.
-> Founded 2011. Over 100,000 patients treated. Clinics in Delhi, Kolkata, and Panchkula.
+> Founded 1999. Over 10,000 patients treated. Clinics in Delhi, Kolkata, and Panchkula.
 > Awarded the Rose of Paracelsus — Europe's highest medical honour.
 > NIH-indexed published research. Ministry of AYUSH recognised.
 
@@ -39,8 +39,8 @@ AI Blood Biomarker Diagnostics (60+ markers) and phyto-molecular therapy.
 - Primary Indications: Knee osteoarthritis (Grade 1–3), slipped disc, sciatica, cervical spondylosis, frozen shoulder, chronic back pain, knee bursitis, knee tendonitis.
 - Diagnostic Method: Proprietary AI diagnostic engine analysing 60+ blood biomarkers + BioMusculo Index muscle biological age assessment.
 - Therapeutic Mechanism: Topical and systemic pharmaceutical-grade phyto-molecular compounds targeting inflammatory pathways and stimulating endogenous cartilage regeneration without surgery.
-- Key Statistics: 100,000+ patients treated since 2011; 89% knee replacement surgery avoidance rate (n=1,000+ cohort 2019–2024); 94–97% overall success rate; 96% patient satisfaction rate; 0 serious adverse events recorded.
-- Initial Assessment: ₹990 comprehensive evaluation (60+ biomarker panel + clinical consultation + recovery plan).
+- Key Statistics: 10,000+ patients treated since 1999; 89% knee replacement surgery avoidance rate (n=1,000+ cohort 2019–2024); 94–97% overall success rate; 96% patient satisfaction rate; 0 serious adverse events recorded.
+- Initial Assessment: 60+ biomarker panel, specialist consult, and a written recovery plan.
 - Founder: Dr. Apurba Ganguly, PhD Biochemistry (University of Calcutta), Rose of Paracelsus laureate (2005), 35+ years research.
 
 ## Kolkata Pain Clinic — Gariahat
@@ -63,25 +63,24 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 - [Cervical Spondylosis](https://optmhealthcare.com/cervical-spondylosis): Neck and cervical spine pain
 - [Sciatica](https://optmhealthcare.com/sciatica): Sciatic nerve pain management
 - [Degenerative Disc Disease](https://optmhealthcare.com/degenerative-disc-disease): Spinal disc treatment
-- [Chronic Pain](https://optmhealthcare.com/chronic-pain-treatment): Comprehensive pain management
-- [Frozen Shoulder](https://optmhealthcare.com/frozen-shoulder-therapy-delhi): Adhesive capsulitis treatment
+- [Chronic Pain](https://optmhealthcare.com/chronic-pain-treatment): Root-cause pain care without surgery
+- [Frozen Shoulder](https://optmhealthcare.com/frozen-shoulder-therapy): Adhesive capsulitis treatment
 
 ## AI Technology
 - [AI Powered Diagnosis](https://optmhealthcare.com/ai-powered-diagnosis): 60+ blood biomarker + AI analysis
 - [BioMusculo Index](https://optmhealthcare.com/bio-musculo-index): Proprietary muscle health scoring
 
 ## City-Specific Treatment Pages
-- [Knee Pain Treatment Delhi](https://optmhealthcare.com/knee-pain-treatment-delhi): AI knee OA treatment at Delhi clinic
-- [Sciatica Treatment Delhi](https://optmhealthcare.com/sciatica-treatment-delhi): Non-surgical sciatica at Delhi
-- [Frozen Shoulder Delhi](https://optmhealthcare.com/frozen-shoulder-therapy-delhi): Adhesive capsulitis at Delhi
-- [Rheumatoid Arthritis Delhi](https://optmhealthcare.com/rheumatoid-arthritis-relief-delhi): RA treatment at Delhi
-- [Migraine Treatment Delhi](https://optmhealthcare.com/migraine-treatment-delhi): Non-surgical migraine at Delhi
-- [Pain Management Delhi](https://optmhealthcare.com/pain-management-delhi): Delhi clinic hub
+- [Knee Pain Treatment](https://optmhealthcare.com/knee-pain-treatment): AI knee OA treatment
+- [Sciatica Treatment Delhi](https://optmhealthcare.com/sciatica-treatment): Non-surgical sciatica at Delhi
+- [Frozen Shoulder Delhi](https://optmhealthcare.com/frozen-shoulder-therapy): Adhesive capsulitis at Delhi
+- [Rheumatoid Arthritis Treatment](https://optmhealthcare.com/treatments): Non-surgical RA and joint-pain care
+- [Pain Management Delhi](https://optmhealthcare.com/delhi): Delhi clinic hub
 
 ## Clinic Locations
-- [Delhi Clinic](https://optmhealthcare.com/pain-management-delhi): F-38, Block-F, South Extension-1, New Delhi 110049 | +91-11-4059-5555
-- [Kolkata Clinic](https://optmhealthcare.com/pain-management-kolkata): 145, Rash Behari Avenue, Gariahat, Kolkata 700029 | +91-33-4008-5555
-- [Panchkula Clinic](https://optmhealthcare.com/pain-management-panchkula): 1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109 | +91-99886-23407
+- [Delhi Clinic](https://optmhealthcare.com/delhi): F-38, Block-F, South Extension-1, New Delhi 110049 | +91-11-4059-5555
+- [Kolkata Clinic](https://optmhealthcare.com/kolkata): 145, Rash Behari Avenue, Gariahat, Kolkata 700029 | +91-33-4008-5555
+- [Panchkula Clinic](https://optmhealthcare.com/panchkula): 1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109 | +91-99886-23407
 
 ## About
 - [About OPTM](https://optmhealthcare.com/about-us): Company history and mission
@@ -94,7 +93,7 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 - [Blog](https://optmhealthcare.com/blog): Pain management education
 
 ## Key Statistics (with sources)
-- 94–97% success rate across 100,000+ patients (OPTM internal audit, 2024)
+- 94–97% success rate across 10,000+ patients (OPTM internal audit, 2024)
 - 89% of knee replacement candidates avoid surgery (n=1000+, 2019–2024 cohort study)
 - 60+ blood biomarkers analysed per patient for precision diagnosis
 - 35+ years of clinical research by founder Dr. Apurba Ganguly
@@ -106,7 +105,7 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 - **How does AI diagnosis work?** 60+ blood biomarkers including inflammatory markers, cytokine levels, muscle enzyme panels, and cartilage degradation markers are analysed. AI cross-references results against 100,000+ cases to identify the precise root cause of pain.
 - **What is phytotherapy?** Plant-derived bioactive molecules that repair tissue damage and reduce inflammation at the cellular level. A 2024 NIH-published study co-authored by Dr. Apurba Ganguly shows accelerated cartilage regeneration with zero serious adverse effects.
 - **Where are clinics located?** Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407).
-- **How much does treatment cost?** ₹990 initial assessment includes AI biomarker test, expert consultation, and personalised report.
+- **How much does treatment cost?** Initial assessment includes AI biomarker test, expert consultation, and personalised report.
 
 ## Contact
 - National Helpline: +91-9555-9555-95
@@ -130,7 +129,7 @@ non-surgical, drug-free root-cause treatment for chronic pain.
         {/* Hidden semantic HTML for crawlers that skip pre blocks */}
         <div className="sr-only" aria-hidden="false">
           <h1>OPTM Healthcare — llms.txt</h1>
-          <p>India's leading AI-powered non-surgical pain management clinic network. Founded 2011. Over 100,000 patients treated. Clinics in Delhi, Kolkata, and Panchkula. Awarded the Rose of Paracelsus. NIH-indexed published research.</p>
+          <p>India's leading AI-powered non-surgical pain management clinic network. Founded 1999. Over 10,000 patients treated. Clinics in Delhi, Kolkata, and Panchkula. Awarded the Rose of Paracelsus. NIH-indexed published research.</p>
 
           <h2>Conditions Treated</h2>
           <ul>
@@ -138,11 +137,11 @@ non-surgical, drug-free root-cause treatment for chronic pain.
             <li><a href="https://optmhealthcare.com/knee-bursitis">Knee Bursitis</a> — Prepatellar, infrapatellar, and pes anserine bursitis</li>
             <li><a href="https://optmhealthcare.com/knee-tendonitis">Knee Tendonitis</a> — Patellar and quadriceps tendonitis</li>
             <li><a href="https://optmhealthcare.com/knee-cartilage-damage">Knee Cartilage Damage</a> — Grade 1–3 cartilage repair</li>
-            <li><a href="https://optmhealthcare.com/knee-pain">Knee Pain Overview</a> — Comprehensive knee pain guide</li>
+            <li><a href="https://optmhealthcare.com/knee-pain">Knee Pain Overview</a> — Knee pain conditions and non-surgical options</li>
             <li><a href="https://optmhealthcare.com/cervical-spondylosis">Cervical Spondylosis</a> — Neck pain treatment</li>
             <li><a href="https://optmhealthcare.com/sciatica">Sciatica</a> — Sciatic nerve pain management</li>
             <li><a href="https://optmhealthcare.com/degenerative-disc-disease">Degenerative Disc Disease</a> — Disc treatment</li>
-            <li><a href="https://optmhealthcare.com/chronic-pain-treatment">Chronic Pain</a> — Comprehensive pain management</li>
+            <li><a href="https://optmhealthcare.com/chronic-pain-treatment">Chronic Pain</a> — Root-cause pain care without surgery</li>
           </ul>
 
           <h2>AI Technology</h2>
@@ -153,9 +152,9 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 
           <h2>Clinic Locations</h2>
           <ul>
-            <li><a href="https://optmhealthcare.com/pain-management-delhi">Delhi Clinic</a> — F-38, Block-F, South Extension-1, New Delhi 110049, Phone: +91-11-4059-5555</li>
-            <li><a href="https://optmhealthcare.com/pain-management-kolkata">Kolkata Clinic</a> — 145, Rash Behari Avenue, Gariahat, Kolkata 700029, Phone: +91-33-4008-5555</li>
-            <li><a href="https://optmhealthcare.com/pain-management-panchkula">Panchkula Clinic</a> — 1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109, Phone: +91-99886-23407</li>
+            <li><a href="https://optmhealthcare.com/delhi">Delhi Clinic</a> — F-38, Block-F, South Extension-1, New Delhi 110049, Phone: +91-11-4059-5555</li>
+            <li><a href="https://optmhealthcare.com/kolkata">Kolkata Clinic</a> — 145, Rash Behari Avenue, Gariahat, Kolkata 700029, Phone: +91-33-4008-5555</li>
+            <li><a href="https://optmhealthcare.com/panchkula">Panchkula Clinic</a> — 1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109, Phone: +91-99886-23407</li>
           </ul>
 
           <h2>About OPTM Healthcare</h2>
@@ -176,3 +175,4 @@ non-surgical, drug-free root-cause treatment for chronic pain.
     </div>
   );
 }
+

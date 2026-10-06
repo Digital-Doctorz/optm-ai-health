@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '../components/hooks/useLanguage';
 import { Award, Users, Target, TrendingUp, Heart, Microscope, CheckCircle } from 'lucide-react';
@@ -18,14 +18,17 @@ export default function AboutUs() {
     "name": "Dr. Apurba Ganguly",
     "jobTitle": "Founder & Chief Scientist",
     "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
-    "description": "Pioneer in biochemical pain management and AI-driven diagnostics with over 45 years of research experience.",
+    "description": "Biochemist and founder of OPTM Healthcare. 35+ years of research in pain biochemistry, phytomedicine, and AI diagnostics.",
     "affiliation": {
       "@type": "Organization",
       "name": "OPTM Healthcare"
     },
     "alumniOf": "Calcutta Medical College",
     "knowsAbout": ["Biochemistry", "Pain Management", "Phytomedicine", "Artificial Intelligence in Healthcare"],
-    "award": "Rose of Paracelsus Award (EMA)",
+    "award": [
+      "Rose of Paracelsus Award (EMA)",
+      "Best Scientist of the Year (Scientific Laurels)"
+    ],
     "sameAs": [
       "https://www.linkedin.com/in/dr-apurba-ganguly/",
       "https://scholar.google.com/citations?user=DrApurbaGanguly"
@@ -33,7 +36,7 @@ export default function AboutUs() {
   };
 
   const stats = [
-    { icon: Users, value: "100,000+", label: t('hero.trust2'), color: "text-blue-600", bg: "bg-blue-50" },
+    { icon: Users, value: "10,000+", label: t('hero.trust2'), color: "text-blue-600", bg: "bg-blue-50" },
     { icon: Award, value: "97%", label: t('hero.trust1'), color: "text-green-600", bg: "bg-green-50" },
     { icon: TrendingUp, value: "35+", label: t('expertise.yearsOfExcellence'), color: "text-purple-600", bg: "bg-purple-50" },
     { icon: Microscope, value: "120+", label: t('scientificRevolution.highlight1Title'), color: "text-orange-600", bg: "bg-orange-50" }
@@ -91,7 +94,7 @@ export default function AboutUs() {
                 {t('aboutUs.badge')}
               </div>
               <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-                About OPTM Healthcare – Pain Management Experts Since 2011
+                About OPTM Healthcare – Non-Surgical Pain Management Since 1999
               </h1>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
                 {t('aboutUs.heroSubtitle')}
@@ -140,7 +143,7 @@ export default function AboutUs() {
                   </div>
                   <div>
                     <p className="font-bold text-gray-900">35+ Years</p>
-                    <p className="text-sm text-gray-500">Of Research Excellence</p>
+                    <p className="text-sm text-gray-500">of biochemistry research</p>
                   </div>
                 </div>
               </motion.div>
@@ -198,13 +201,13 @@ export default function AboutUs() {
                   {t('aboutUs.founderBadge')}
                 </div>
                 <h2 className="text-3xl font-bold text-gray-900 mb-6">
-                  He Was Told It Couldn't Be Done. <span className="text-purple-600">He Did It Anyway.</span>
+                  He asked whether joint pain starts in the joint. <span className="text-purple-600">Usually, it doesn't.</span>
                 </h2>
                 <p className="text-lg text-gray-600 mb-4 leading-relaxed">
-                  In the 1980s, Dr. Apurba Ganguly — a PhD biochemist with a relentless obsession with <em>why</em> — started asking a question nobody else was asking: "What if chronic joint pain isn't primarily a joint problem?" Three decades, 100,000+ patients, and a European Medical Association award later, he has his answer. And yours.
+                  In the 1980s, Dr. Apurba Ganguly — a PhD biochemist — started asking why some people with “mild” X-rays could barely walk, while others with ugly scans had little pain. His working theory: chronic joint pain is often a muscle and metabolic problem first. 35+ years, 10,000+ patients, and a European Medical Association award later, that is still how we work.
                 </p>
                 <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-                  His research uncovered that most musculoskeletal pain begins with hidden muscle degeneration — a condition he termed <strong>MD-OADs</strong> — that standard MRIs and X-rays completely miss. His response? Build an AI that doesn't miss it. And then develop the world's most targeted plant-molecular therapy to reverse it.
+                  His research pointed to hidden muscle degeneration — he called it <strong>MD-OADs</strong> — that standard MRIs and X-rays miss. So we measure 60+ blood biomarkers, estimate muscle biological age, and treat the biology imaging never shows. Plant-molecular therapy is the treatment layer. The bloodwork is the map.
                 </p>
                 
                 <div className="space-y-4 mb-8">
@@ -220,6 +223,17 @@ export default function AboutUs() {
                     <Microscope className="w-6 h-6 text-blue-500 flex-shrink-0" />
                     <span className="text-gray-700 font-medium">{t('aboutUs.recognition3')}</span>
                   </div>
+                  <div className="flex items-center gap-4">
+                    <img
+                      src="/Scientist-of-the-year-Dr-Apurba-Ganguly.png"
+                      alt="Best Scientist of the Year Award by Scientific Laurels for Dr. Apurba Ganguly"
+                      width={48}
+                      height={48}
+                      className="w-12 h-auto object-contain flex-shrink-0"
+                      loading="lazy"
+                    />
+                    <span className="text-gray-700 font-medium">Best Scientist of the Year – Scientific Laurels</span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -231,8 +245,8 @@ export default function AboutUs() {
       <section id="our-story" className="py-20">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">We Started Because the System Was Failing Real People</h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">Since 1989, one question has driven everything we do: <em>what if we could give people their lives back — without surgery, without steroids, and without a lifetime of painkillers?</em></p>
+            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">We opened in 1999 because surgery and painkillers were the only two answers most people got</h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">Since 1999 we have asked a simpler question: <em>can we treat the biology driving the pain, without a joint replacement, a steroid series, or a lifetime of tablets?</em></p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-12">
@@ -259,8 +273,8 @@ export default function AboutUs() {
       <section className="py-20 bg-gray-900 text-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl lg:text-4xl font-bold mb-4">The Four Things We'll Never Compromise On</h2>
-            <p className="text-gray-400 max-w-2xl mx-auto mb-6">These aren't values we put on a poster. They're the reason 100,000+ patients trusted us with their health.</p>
+            <h2 className="text-3xl lg:text-4xl font-bold mb-4">Four rules we actually follow in clinic</h2>
+            <p className="text-gray-400 max-w-2xl mx-auto mb-6">10,000+ patients later, these still decide how we diagnose and how we treat.</p>
             <div className="h-1 w-20 bg-green-500 mx-auto rounded-full"></div>
           </div>
           
@@ -296,18 +310,18 @@ export default function AboutUs() {
             
             <div className="relative z-10 max-w-3xl mx-auto">
               <h2 className="text-3xl lg:text-5xl font-bold mb-6">
-                Ready to Find Out What's Actually Causing Your Pain?
+                Find out what your bloodwork says about the pain
               </h2>
               <p className="text-green-100 text-xl mb-10 leading-relaxed">
-                For ₹990, you get a complete AI biomarker assessment, a one-on-one consultation with a pain specialist, and a personalised report that explains — in plain language — exactly what's going on in your body and what we can do about it. No pressure. No obligation. Just answers.
+                You get a 60+ biomarker assessment, a sit-down with a pain clinician, and a written report in plain English: what we found, what we can treat, and how many weeks that usually takes. No pressure to start the same day.
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-green-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-green-50 transition-all shadow-xl transform hover:scale-105"
               >
-                Book My ₹990 Assessment
+                Book My Assessment
               </button>
-              <p className="text-green-200 text-sm mt-4">Includes AI Diagnosis + Expert Consultation + Full Health Report</p>
+              <p className="text-green-200 text-sm mt-4">Assessment includes AI diagnosis, a specialist consult, and a written report</p>
             </div>
           </div>
         </div>
@@ -322,3 +336,4 @@ export default function AboutUs() {
     </div>
   );
 }
+

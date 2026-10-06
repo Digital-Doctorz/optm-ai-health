@@ -7,6 +7,8 @@
  * so the prerendered HTML contains FAQPage schema that crawlers can see.
  */
 
+import { getCitySuffixAliases } from './constants.js';
+
 /** @type {Record<string, {question: string, answer: string}[]>} */
 export const FAQ_BY_PATH = {
   '/': [
@@ -24,7 +26,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How much does an OPTM assessment cost?',
-      answer: 'OPTM Healthcare offers a comprehensive ₹990 initial assessment that includes an AI biomarker test, expert consultation, and a personalised treatment report.',
+      answer: 'The first visit covers an AI biomarker blood panel (60+ markers), a specialist consult, and a written treatment plan. You leave knowing what is driving the pain and what we would actually do about it.',
     },
   ],
   '/sciatica': [
@@ -52,7 +54,7 @@ export const FAQ_BY_PATH = {
   '/kneeosteoarthritis': [
     {
       question: 'Can knee osteoarthritis be reversed without surgery?',
-      answer: 'Yes. OPTM Healthcare has reversed Grade 1–3 knee osteoarthritis in 89% of 50,000+ patients using AI biomarker diagnostics and phyto-molecular therapy. Only Grade 4 bone-on-bone OA may require surgery.',
+      answer: 'Yes. OPTM Healthcare has reversed Grade 1–3 knee osteoarthritis in 89% of 10,000+ patients using AI biomarker diagnostics and phyto-molecular therapy. Only Grade 4 bone-on-bone OA may require surgery.',
     },
     {
       question: 'How long does it take to see results with OPTM\'s knee OA treatment?',
@@ -190,11 +192,11 @@ export const FAQ_BY_PATH = {
   '/BioMusculoIndex': [
     {
       question: 'What is the BioLeg Clock?',
-      answer: 'The BioLeg Clock is a biological aging assessment tool that measures the age of your lower limbs using 24 circulating biomarkers. It provides a biological leg age compared to your chronological age, helping identify accelerated aging in the lower extremities.',
+      answer: 'The BioLeg Clock is a biological aging assessment tool that measures the age of your lower limbs using 60+ circulating biomarkers. It provides a biological leg age compared to your chronological age, helping identify accelerated aging in the lower extremities.',
     },
     {
       question: 'How is the test performed?',
-      answer: 'The test uses a simple fasting blood draw to analyze 24 biomarkers across 7 physiological domains. No special preparation is needed beyond fasting for 8-12 hours prior to the test.',
+      answer: 'The test uses a simple fasting blood draw to analyze 60+ biomarkers across 7 physiological domains. No special preparation is needed beyond fasting for 8-12 hours prior to the test.',
     },
     {
       question: 'What does a higher biological age mean?',
@@ -208,7 +210,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What is the best non-surgical treatment for knee pain near me?',
-      answer: 'OPTM Healthcare offers non-surgical knee pain treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Our ₹990 assessment includes AI biomarker diagnostics.',
+      answer: 'OPTM Healthcare offers non-surgical knee pain treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Our assessment includes AI biomarker diagnostics.',
     },
     {
       question: 'How do I know if I need knee replacement surgery?',
@@ -256,7 +258,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'Is non-surgical pain treatment safe for everyone?',
-      answer: 'Our treatments are natural and non-invasive with minimal risk. We conduct a comprehensive AI biomarker assessment first to ensure the protocol is safe for your specific health profile.',
+      answer: 'Treatments are topical and plant-based, not surgical. We still start with a 60+ marker blood panel so we know whether the protocol is safe for your medications and health history before anything is applied.',
     },
     {
       question: 'What are the benefits of non-invasive pain management solutions?',
@@ -274,7 +276,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What types of chronic pain does OPTM treat?',
-      answer: 'OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, fibromyalgia, neuropathy, migraines, tendonitis, and plantar fasciitis.',
+      answer: 'OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, fibromyalgia, neuropathy, tendonitis, and plantar fasciitis.',
     },
     {
       question: 'How is OPTM\'s chronic pain treatment different from painkillers?',
@@ -354,7 +356,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What is the best non-surgical treatment for knee pain near me?',
-      answer: 'OPTM Healthcare offers non-surgical knee pain treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Our ₹990 assessment includes AI biomarker diagnostics.',
+      answer: 'OPTM Healthcare offers non-surgical knee pain treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Our assessment includes AI biomarker diagnostics.',
     },
     {
       question: 'How do I know if I need knee replacement surgery?',
@@ -485,8 +487,16 @@ export const FAQ_BY_PATH = {
       answer: 'Most patients feel significant improvement within 2–3 weeks. Objective cartilage regeneration measurable on MRI occurs over 12–16 weeks.',
     },
     {
+      question: 'How can I repair knee cartilage without surgery?',
+      answer: 'The most clinically proven non-surgical approach uses pharmaceutical-grade plant compounds (AKBA boswellic acids, curcumin-phospholipid complexes) combined with biomarker-guided metabolic correction and muscle rehabilitation. OPTM Healthcare uses this protocol at clinics in Delhi, Kolkata, and Panchkula.',
+    },
+    {
       question: 'What does the reversal protocol involve?',
       answer: 'The protocol combines AI biomarker diagnostics, pharmaceutical-grade phyto-molecular compounds, metabolic correction, and targeted muscle rehabilitation.',
+    },
+    {
+      question: 'Where can I get knee cartilage treatment near me?',
+      answer: 'OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book an assessment for full biomarker testing.',
     },
   ],
   '/best-slipped-disc-treatment-delhi': [
@@ -667,7 +677,7 @@ export const FAQ_BY_PATH = {
   '/fibrosis-massage-kolkata': [
     {
       question: 'What is fibrosis massage therapy?',
-      answer: 'Fibrosis massage therapy uses specialized manual techniques to break down excess scar tissue (fibrotic adhesions) that restrict movement and cause chronic pain. OPTM Healthcare Kolkata combines this with natural anti-fibrotic phytotherapy for comprehensive tissue remodeling.',
+      answer: 'Fibrosis massage works the scar tissue that glues muscle fibres together after injury or surgery. At OPTM Kolkata we pair that hands-on work with anti-fibrotic plant compounds so the tissue stays mobile instead of tightening up again.',
     },
     {
       question: 'Can fibrosis be treated without surgery in Kolkata?',
@@ -699,7 +709,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What is the cost of treatment?',
-      answer: 'Start with a ₹990 AI biomarker assessment. Treatment costs vary by condition and protocol.',
+      answer: 'Start with an AI biomarker assessment. Treatment protocols are personalised to your condition and tailored after diagnosis.',
     },
     {
       question: 'How do I book an appointment?',
@@ -788,7 +798,7 @@ export const FAQ_BY_PATH = {
       answer: 'Anti-inflammatory foods like turmeric, omega-3 rich fish, leafy greens, berries, and nuts support joint health. OPTM\'s biomarker testing identifies which dietary changes will most benefit your specific inflammatory profile.',
     },
   ],
-  '/knee-pain-treatment-delhi': [
+  '/knee-pain-treatment': [
     {
       question: 'Where is the best knee pain clinic in Delhi?',
       answer: 'OPTM Healthcare at South Extension Part 1, New Delhi 110049 is Delhi\'s leading non-surgical knee clinic with 3,500+ patients treated.',
@@ -827,7 +837,7 @@ export const FAQ_BY_PATH = {
   '/aipowereddiagnosis': [
     {
       question: 'What is AI-powered pain diagnosis?',
-      answer: 'OPTM\'s AI diagnostic system analyses 50+ blood biomarkers — including inflammatory cytokines, muscle enzymes, and metabolic markers — using machine learning to identify the precise root cause of chronic pain. It achieves 97% diagnostic accuracy by cross-referencing your profile against 1.2 lakh+ patient cases.',
+      answer: 'OPTM\'s AI diagnostic system analyses 60+ blood biomarkers — including inflammatory cytokines, muscle enzymes, and metabolic markers — using machine learning to identify the precise root cause of chronic pain. It achieves 97% diagnostic accuracy by cross-referencing your profile against 1.2 lakh+ patient cases.',
     },
     {
       question: 'Why do MRI and X-rays miss the cause of my pain?',
@@ -835,7 +845,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How much does an OPTM AI biomarker assessment cost?',
-      answer: 'OPTM\'s comprehensive AI biomarker assessment costs ₹990. This includes the full 50+ biomarker panel, AI analysis, consultation with a pain specialist, and a personalised treatment plan.',
+      answer: 'The assessment is a 60+ marker blood panel, AI analysis of those results, a consult with a pain specialist, and a written plan. You get a diagnosis you can act on, not a generic physio printout.',
     },
     {
       question: 'Is the AI diagnosis available at all OPTM clinics?',
@@ -953,7 +963,7 @@ export const FAQ_BY_PATH = {
   '/about-us': [
     {
       question: 'Who founded OPTM Healthcare?',
-      answer: 'OPTM Healthcare was founded by Dr. Apurba Ganguly, PhD Biochemistry, with over 45 years of research in musculoskeletal medicine.',
+      answer: 'OPTM Healthcare was founded by Dr. Apurba Ganguly, PhD Biochemistry, with over 35 years of research in musculoskeletal medicine.',
     },
     {
       question: 'What is the Rose of Paracelsus award?',
@@ -967,13 +977,13 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How many patients has OPTM treated?',
-      answer: 'OPTM has treated over 100,000 patients across India with a 94–97% success rate.',
+      answer: 'OPTM has treated over 10,000 patients across India with a 94–97% success rate.',
     },
   ],
   '/our-process': [
     {
       question: 'What is the first step at OPTM?',
-      answer: 'The first step is our AI biomarker assessment (₹990) which analyzes 60+ biomarkers to identify the root cause of your pain.',
+      answer: 'The first step is our AI biomarker assessment which analyzes 60+ biomarkers to identify the root cause of your pain.',
     },
     {
       question: 'How long does the full treatment process take?',
@@ -1034,6 +1044,24 @@ export const FAQ_BY_PATH = {
       answer: 'Our clinics are open Monday to Saturday from 10:00 AM to 7:00 PM. We are closed on Sundays.',
     },
   ],
+  '/blog': [
+    {
+      question: 'What does the OPTM Healthcare blog cover?',
+      answer: 'Clinic notes, research summaries, and patient stories on non-surgical care for knee osteoarthritis, back pain, slipped disc, sciatica, frozen shoulder, and other joint and muscle conditions, along with explainers on biomarker diagnostics and phytotherapy.',
+    },
+    {
+      question: 'Can I use the blog articles instead of seeing a doctor?',
+      answer: 'No. The articles are general education. Chronic pain needs a proper clinical evaluation, so speak to a qualified clinician before starting, stopping, or changing any treatment.',
+    },
+    {
+      question: 'Where are OPTM Healthcare clinics located?',
+      answer: 'OPTM Healthcare has clinics in Delhi (F-38, South Extension-1), Kolkata (145 Rash Behari Avenue, Gariahat), and Panchkula (1003, Sector 11).',
+    },
+    {
+      question: 'How do I book an assessment?',
+      answer: 'Call the national helpline +91-9555-9555-95 or use the contact page at https://optmhealthcare.com/contact-us. Clinic lines: Delhi +91-11-4059-5555, Kolkata +91-33-4008-5555, Panchkula +91-99886-23407.',
+    },
+  ],
   '/blog/best-orthopedic-doctor-kolkata': [
     {
       question: 'What is the best natural treatment for knee pain in Kolkata?',
@@ -1079,7 +1107,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What does the initial assessment cost at OPTM Kolkata?',
-      answer: 'The initial AI biomarker diagnostic assessment starts from \u20B9990. A full written cost estimate is provided at consultation before any treatment begins.'
+      answer: 'The initial AI biomarker diagnostic assessment starts from 1800. A full written cost estimate is provided at consultation before any treatment begins.'
     },
     {
       question: 'Will I definitely avoid surgery with non-surgical treatment?',
@@ -1094,5 +1122,11 @@ export const FAQ_BY_PATH = {
  */
 export function getFaqsForPath(path) {
   const normalized = path.toLowerCase().replace(/\/$/, '') || '/';
-  return FAQ_BY_PATH[normalized] || [];
+  const direct = FAQ_BY_PATH[normalized];
+  if (direct && direct.length) return direct;
+  // Base routes inherited FAQs from retired -delhi/-kolkata/-panchkula keys
+  for (const alias of getCitySuffixAliases(normalized)) {
+    if (FAQ_BY_PATH[alias]?.length) return FAQ_BY_PATH[alias];
+  }
+  return [];
 }

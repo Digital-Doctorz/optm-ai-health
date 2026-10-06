@@ -70,7 +70,7 @@ export default function AppointmentModal({ isOpen, onClose, defaultLocation = ""
         window.gtag('event', 'appointment_booked', {
           event_category: 'Appointment',
           event_label: formData.location,
-          value: 990
+          value: 1800
         });
       }
     } catch (error) {

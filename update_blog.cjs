@@ -47,7 +47,7 @@ if (blogs[0].id === 'ai-vs-traditional-pain-diagnosis') {
           <tr>
             <td class="px-6 py-4 font-bold text-gray-900">Diagnostic Accuracy</td>
             <td class="px-6 py-4">~60% (imaging alone)</td>
-            <td class="px-6 py-4 font-bold text-green-600">97% (AI + 40+ biomarkers) <a href="#ref-1">[1]</a></td>
+            <td class="px-6 py-4 font-bold text-green-600">97% (AI + 60+ biomarkers) <a href="#ref-1">[1]</a></td>
           </tr>
           <tr>
             <td class="px-6 py-4 font-bold text-gray-900">Root Cause Detection</td>
@@ -92,7 +92,7 @@ if (blogs[0].id === 'ai-vs-traditional-pain-diagnosis') {
 
     <h2>What Is AI-Based Biomarker Diagnostics? (And Why It's a Game-Changer)</h2>
 
-    <p>AI diagnostics at OPTM go far beyond reading X-rays. The platform cross-references <strong>40+ protein biomarkers</strong> against a database of <strong>100,000+ documented cases</strong> to identify the precise biochemical pathways driving your pain <a href="#ref-1">[1]</a>.</p>
+    <p>AI diagnostics at OPTM go far beyond reading X-rays. The platform cross-references <strong>60+ protein biomarkers</strong> against a database of <strong>100,000+ documented cases</strong> to identify the precise biochemical pathways driving your pain <a href="#ref-1">[1]</a>.</p>
 
     <h3>🔬 The Biomarker Panel Decoded:</h3>
 
@@ -171,7 +171,7 @@ if (blogs[0].id === 'ai-vs-traditional-pain-diagnosis') {
 
     <h3>✅ Step 1: AI Assessment (45 mins)</h3>
     <ul class="list-disc pl-6 mb-4">
-      <li>40+ biomarker blood analysis</li>
+      <li>60+ biomarker blood analysis</li>
       <li>Muscle Age determination via <a href="/BioMusculoIndex">Bio-Musculo Index</a> <a href="#ref-1">[1]</a></li>
       <li>Inflammation pattern mapping</li>
       <li>Metabolic dysfunction identification</li>

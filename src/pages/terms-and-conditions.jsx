@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { ShieldAlert, PhoneCall, HeartHandshake, AlertTriangle, Scale, Info } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
@@ -81,7 +81,7 @@ export default function TermsAndConditions() {
                 Our platform utilizes advanced Artificial Intelligence (AI) to organize, format, and present medical literature and protocols. Because of the vast amount of data processed, minor inaccuracies may occasionally occur. 
               </p>
               <ul className="list-disc pl-5 space-y-2">
-                <li>All specific treatment protocols (like the ₹990 Initial Assessment) are accurate as per our clinical guidelines, but broader educational content is AI-assisted.</li>
+                <li>All specific treatment protocols (like the Initial Assessment) are accurate as per our clinical guidelines, but broader educational content is AI-assisted.</li>
                 <li>Users are strictly advised to cross-verify any critical health information.</li>
                 <li>OPTM Healthcare holds no liability for actions taken based solely on the educational content of this website.</li>
               </ul>
@@ -129,3 +129,5 @@ export default function TermsAndConditions() {
     </div>
   );
 }
+
+

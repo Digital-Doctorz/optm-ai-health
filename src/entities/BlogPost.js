@@ -1,20 +1,68 @@
 import { base44 } from '@/api/base44Client';
-import blogData from '@/data/blog-posts.json';
+
+// Lazy-load blog data — only fetched when BlogPost methods are actually called
+let _blogDataPromise = null;
+function getBlogData() {
+  if (!_blogDataPromise) {
+    _blogDataPromise = import('@/data/blog-posts.json').then(m => m.default);
+  }
+  return _blogDataPromise;
+}
 
 // Unique content map keyed by post slug
 const CONTENT_MAP = {
+  'dr-ganguly-scientist-of-the-year': {
+    body: `Dr. Apurba Ganguly has been awarded \"Scientist of the Year\" in Biochemistry by Scientific Laurels for his pioneering research in biomarker discovery and non-surgical tissue regeneration. This recognition validates a career dedicated to transforming musculoskeletal care from structural interventions to biochemical precision. OPTM Healthcare's biomarker-led phytotherapy protocol has helped 100,000+ patients avoid surgery through molecular repair and targeted anti-inflammatory treatment.
+
+What makes this approach transformative is the shift from reacting to structural damage to understanding the body's biochemical signals. Traditional orthopedic diagnosis relies on structural imaging — MRI scans showing bone and cartilage wear. However, two patients with identical scans can have completely different pain levels, inflammation profiles, and recovery trajectories. Why? Because pain is not just structural — it is biochemical.
+
+OPTM's AI diagnostic platform analyses over 60+ specific protein biomarkers — including C-Reactive Protein (CRP), Interleukin-6 (IL-6), Aldolase-A, and joint-specific inflammatory enzymes — to build a molecular portrait of each patient's condition. Within 72 hours of initial assessment, the system generates a personalised treatment protocol calibrated to that individual's unique cellular environment. This is precision medicine at its most advanced — treating the root cause rather than masking symptoms.
+
+The clinical impact is profound. With over 25 years of research, 50+ peer-reviewed papers, and eight patent applications, Dr. Ganguly has created a clinical environment where outcomes are the primary metric of success. OPTM Health Care's data shows that this objective, biomarker-first approach allows over 89% of patients told they required surgery to avoid it entirely, proving that the future of medicine is hidden not in surgical suites, but within our own cells.
+
+What makes Dr. Ganguly's approach different from standard physiotherapy? Standard physical therapy usually focuses on movement mechanics. OPTM bridges this with molecular biochemistry, using blood-based biomarker testing to identify the inflammatory drivers of tissue decline before prescribing targeted nano-phytopharmaceuticals.
+
+Can biomarker diagnostics help early-stage arthritis? Yes. Because biomarker shifts occur at the cellular level long before structural changes appear on an X-ray, this approach is invaluable for early intervention and prevention.
+
+Are these protocols peer-reviewed? Absolutely. Dr. Ganguly's research has been published in numerous international journals, and his clinical methodologies are supported by meta-analyses confirming their efficacy in treating degenerative conditions.
+
+Ready to Start Your Pain-Free Journey?
+Book your AI biomarker diagnostic assessment today
+Call +91 99033 69903
+Book Appointment`,
+    tldr: [
+      "Dr. Apurba Ganguly awarded 'Scientist of the Year' in Biochemistry by Scientific Laurels.",
+      "His research proves chronic pain is chemical, not just structural, invalidating pure reliance on MRIs.",
+      "OPTM's biomarker-led phytotherapy protocol has helped 100,000+ patients avoid surgery.",
+      "Precision in diagnostics and molecular repair is replacing reactive care with data-backed resolution."
+    ],
+    faqs: [
+      {
+        "question": "What makes Dr. Ganguly's approach different from standard physiotherapy?",
+        "answer": "Standard physical therapy usually focuses on movement mechanics. OPTM bridges this with molecular biochemistry, using blood-based biomarker testing to identify the inflammatory drivers of tissue decline before prescribing targeted nano-phytopharmaceuticals."
+      },
+      {
+        "question": "Can biomarker diagnostics help early-stage arthritis?",
+        "answer": "Yes. Because biomarker shifts occur at the cellular level long before structural changes appear on an X-ray, this approach is invaluable for early intervention and prevention."
+      },
+      {
+        "question": "Are these protocols peer-reviewed?",
+        "answer": "Absolutely. Dr. Ganguly's research has been published in numerous international journals, and his clinical methodologies are supported by meta-analyses confirming their efficacy in treating degenerative conditions."
+      }
+    ]
+  },
   'revolutionizing-pain-management-ai': {
     body: `Artificial intelligence has entered the clinic — and for patients suffering from chronic joint and musculoskeletal pain, this is transformational news. At OPTM Healthcare, our AI-powered diagnostic platform does something no X-ray or MRI can: it reads the biochemical language your body is speaking right now.
 
 Traditional orthopedic diagnosis has long relied on structural imaging — looking at bones, discs, and cartilage under a scanner. But structure tells only half the story. Two patients with identical MRI findings can have completely different pain levels, different inflammation profiles, and different recovery trajectories. Why? Because pain is not just structural — it is biochemical.
 
-OPTM's AI system analyses over 14 specific protein biomarkers — including C-Reactive Protein (CRP), Interleukin-6 (IL-6), Aldolase-A, and joint-specific inflammatory enzymes — to build a molecular portrait of each patient's condition. Within 72 hours of initial assessment, the system generates a personalised treatment protocol calibrated to that individual's unique cellular environment.
+OPTM's AI system analyses over 60+ specific protein biomarkers — including C-Reactive Protein (CRP), Interleukin-6 (IL-6), Aldolase-A, and joint-specific inflammatory enzymes — to build a molecular portrait of each patient's condition. Within 72 hours of initial assessment, the system generates a personalised treatment protocol calibrated to that individual's unique cellular environment.
 
 What makes this approach clinically significant is its predictive capability. The AI can estimate recovery timelines, flag patients at risk of rapid cartilage degeneration, and dynamically adjust the treatment protocol as new biomarker data comes in. This is not guesswork — it is evidence-based precision medicine applied to the most common source of human suffering: musculoskeletal pain.
 
 At our clinics in Delhi, Kolkata, and Panchkula, this AI framework has helped over 1.2 lakh patients avoid surgery they were told was their only option. The future of orthopedics is not in the operating theatre — it is in the algorithm, the biomarker panel, and the personalised protocol.`,
     tldr: [
-      "AI analyses 14+ biomarkers to build a molecular diagnosis unique to each patient.",
+      "AI analyses 60+ biomarkers to build a molecular diagnosis unique to each patient.",
       "Predictive algorithms estimate recovery timelines and adjust protocols in real time.",
       "Over 1.2 lakh patients treated without surgery using AI-guided protocols.",
       "Bridges the gap between structural imaging and biochemical root-cause analysis."
@@ -104,13 +152,13 @@ Interleukin-6 (IL-6) is a pro-inflammatory cytokine directly implicated in carti
 
 Aldolase-A (Aldo-A) is a muscle enzyme that becomes elevated when muscle tissue is under metabolic stress or breakdown. In chronic musculoskeletal patients, elevated Aldo-A indicates that the supporting musculature around affected joints is under strain — a factor that dramatically accelerates joint degeneration. Normalising Aldo-A through targeted muscle metabolic support is a unique element of the OPTM protocol not seen in standard orthopedic care.
 
-Additional markers in our panel include TNF-alpha, Ferritin, ESR, Uric Acid, Vitamin D3, B12, and specific joint enzymes that vary by condition (knee, spine, shoulder). Together, this 14+ marker panel allows our AI system to construct a comprehensive biochemical map of each patient — and design a treatment protocol that addresses every measurable imbalance simultaneously.
+Additional markers in our panel include TNF-alpha, Ferritin, ESR, Uric Acid, Vitamin D3, B12, and specific joint enzymes that vary by condition (knee, spine, shoulder). Together, this 60+ marker panel allows our AI system to construct a comprehensive biochemical map of each patient — and design a treatment protocol that addresses every measurable imbalance simultaneously.
 
 Understanding your own biomarkers is empowering. It transforms the conversation from "your cartilage is worn" to "here is exactly what is happening at a cellular level, and here is the precise intervention to reverse it." This is the OPTM difference.`,
     tldr: [
       "CRP signals inflammation presence; IL-6 directly drives cartilage-breaking enzymes (MMPs).",
       "Elevated Aldo-A reveals muscle metabolic stress — a hidden accelerator of joint degeneration.",
-      "OPTM's 14+ biomarker panel builds a complete biochemical map unique to each patient.",
+      "OPTM's 60+ biomarker panel builds a complete biochemical map unique to each patient.",
       "Targeting specific biomarker normalisation is what makes OPTM treatment precise, not generic."
     ],
     faqs: [
@@ -121,7 +169,7 @@ Understanding your own biomarkers is empowering. It transforms the conversation 
     ]
   },
   'the-art-of-non-surgical-orthopedics': {
-    body: `There is a phrase that OPTM's founder, Dr. Apurba Ganguly, has used for three decades: "Symmetry is the silent language of a healthy body." When the body loses anatomical symmetry — through injury, posture, metabolic imbalance, or sedentary habits — it sends a very loud signal in return: pain.
+    body: `There is a phrase that OPTM's founder, Dr. Apurba Ganguly, has used for 35+ years: "Symmetry is the silent language of a healthy body." When the body loses anatomical symmetry — through injury, posture, metabolic imbalance, or sedentary habits — it sends a very loud signal in return: pain.
 
 Non-surgical orthopedics at OPTM is built on a dual-axis framework: biochemical restoration and anatomical symmetry correction. Most practitioners address one or the other. We address both simultaneously, because neither is sustainable without the other.
 
@@ -457,7 +505,7 @@ The surgical era of orthopedics is not ending tomorrow. But for any patient unde
     ],
     faqs: [
       { question: "Is stem cell therapy for joints available at OPTM currently?", answer: "OPTM's current protocol focuses on biochemical and phytomedicine-based regeneration, which achieves excellent outcomes for Grade 1–3 disease. Stem cell integration for Grade 4 cases is an area we are actively monitoring in the research literature, and our protocols evolve as evidence matures." },
-      { question: "What makes OPTM's patient database significant for AI development?", answer: "With over 1.2 lakh non-surgical musculoskeletal patients treated since 1989, OPTM has one of the largest longitudinal datasets of its kind in Asia. This dataset informs our AI's predictive models with real-world South Asian patient data — which is underrepresented in global orthopedic research dominated by Western populations." },
+      { question: "What makes OPTM's patient database significant for AI development?",       answer: "With over 1.2 lakh non-surgical musculoskeletal patients treated since 1999, OPTM has one of the largest longitudinal datasets of its kind in Asia. This dataset informs our AI's predictive models with real-world South Asian patient data — which is underrepresented in global orthopedic research dominated by Western populations." },
       { question: "Will joint replacements become completely obsolete?", answer: "Unlikely by 2030. For patients with catastrophic joint destruction, severe bone deformity, or failed regenerative treatment, surgical replacement will remain necessary. But the percentage of patients reaching that stage should dramatically reduce as early molecular diagnosis and prevention become standard." },
       { question: "What can I do now to future-proof my joints?", answer: "Get a biomarker assessment. Understand your current inflammatory status, Vitamin D3 levels, and bone remodelling markers. Address identified deficiencies early. Begin movement correction for any postural asymmetries before they translate to structural damage. Prevention at 40 is infinitely more effective than treatment at 60." }
     ]
@@ -528,29 +576,6 @@ Our phytomedicine protocol includes compounds with documented xanthine oxidase i
       { question: "How quickly does an acute gout attack resolve with OPTM treatment?", answer: "Acute attacks typically resolve within 5–7 days with appropriate anti-inflammatory intervention. OPTM's acute management uses targeted phytomedicine for rapid crystal-induced inflammation reduction. Preventing future attacks requires the longer-term metabolic correction protocol." },
       { question: "Can kidneys be damaged by chronic gout?", answer: "Yes. Chronic urate crystal deposition occurs not only in joints but also in the kidneys (urate nephropathy) and can cause progressive kidney damage. This is why long-term uric acid control — not just managing acute attacks — is medically important." }
     ]
-  },
-  'migraine-spinal-connection': {
-    body: `The International Headache Society classifies over 150 types of headache. But clinical practice suggests a significant proportion of patients diagnosed with migraine — particularly those with predominantly unilateral (one-sided) head pain, neck stiffness preceding headache onset, and pain that worsens with specific neck movements — are actually suffering from cervicogenic headache: headache originating from the cervical spine, not from intracranial vascular changes.
-
-This distinction matters enormously for treatment. Standard migraine medications (triptans, beta-blockers, topiramate) target vascular and neurochemical mechanisms in the brain. They do nothing for the cervical dysfunction driving the headache in cervicogenic cases. This explains why a substantial minority of "migraine" patients get only partial or inconsistent relief from standard migraine therapies — they are being treated for the wrong condition.
-
-The cervical connection to headache operates through the trigemino-cervical nucleus — a region in the upper cervical spinal cord where pain fibres from the trigeminal nerve (which supplies the face and head) converge with pain fibres from the upper three cervical nerve roots (C1, C2, C3). Inflammation or compression at these upper cervical levels can trigger referred pain in the head that is clinically indistinguishable from migraine to the casual clinician.
-
-The upper cervical spine is particularly vulnerable in the era of tech neck. C1-C2-C3 are the most mobile segments of the spine and are disproportionately stressed by sustained forward head posture. MRI often shows facet joint changes, disc dehydration, and periarticular inflammation at these levels in chronic "migraine" patients.
-
-At OPTM Healthcare, our cervical headache protocol begins with a comprehensive assessment to differentiate true migraine from cervicogenic headache — including cervical range-of-motion analysis, upper cervical joint provocation testing, and a biomarker panel that includes inflammatory markers specific to cervical facet inflammation. Where cervicogenic contribution is confirmed, targeted phytomedicine for cervical disc and facet inflammation, deep cervical flexor strengthening, and postural correction are prescribed — with the majority of patients experiencing dramatic reduction in headache frequency within 4–6 weeks.`,
-    tldr: [
-      "Many 'migraines' are actually cervicogenic headache driven by C1-C2-C3 inflammation.",
-      "The trigemino-cervical nucleus makes cervical pain clinically indistinguishable from migraine.",
-      "Tech neck selectively stresses C1-C2-C3 — the exact levels implicated in cervicogenic headache.",
-      "OPTM's cervical protocol reduces headache frequency in 4–6 weeks for confirmed cervicogenic cases."
-    ],
-    faqs: [
-      { question: "How do I know if my migraines are actually cervicogenic?", answer: "Key indicators include: headache that starts in the neck before moving to the head, pain that worsens with specific neck positions or movements, associated neck stiffness, one-sided head pain that corresponds to the side of neck pain, and suboptimal response to standard migraine medications. An OPTM cervical assessment can clarify this." },
-      { question: "Can treating my neck genuinely cure my headaches?", answer: "In confirmed cervicogenic cases, yes — treating the underlying cervical dysfunction dramatically reduces or eliminates headache. Some patients who have been on daily migraine medication for years become headache-free after effective cervical treatment. It is not a universal cure, but it is a profoundly undertreated cause." },
-      { question: "What is the trigemino-cervical nucleus?", answer: "A region of the upper cervical spinal cord where pain pathways from the trigeminal nerve (face/head) and upper cervical nerve roots (neck) converge. Inflammation in the upper cervical spine can activate this convergence zone, producing referred pain in the head that mimics migraine." },
-      { question: "Should I stop my migraine medication during OPTM cervical treatment?", answer: "No — never stop prescribed medication without specialist approval. Our protocol runs alongside existing medication. As cervical inflammation reduces and headache frequency drops, medication de-escalation is discussed in collaboration with your neurologist or GP." }
-    ]
   }
 };
 
@@ -568,7 +593,7 @@ function generateRichContent(post) {
   const categoryContent = {
     'AI in Healthcare': `Artificial intelligence is fundamentally changing how musculoskeletal conditions are diagnosed and treated. For patients dealing with ${title}, this technological shift offers something genuinely new: a diagnosis that goes beyond what imaging can show, into the molecular environment driving the condition.
 
-OPTM Healthcare's AI diagnostic platform analyses a panel of 14+ specific inflammatory biomarkers — including CRP, IL-6, Aldolase-A, MMP-3, and TNF-alpha — to construct a biochemical portrait of each patient's condition. This portrait guides a personalised treatment protocol calibrated to that individual's exact cellular and inflammatory profile, not a generic protocol designed for the average patient.
+OPTM Healthcare's AI diagnostic platform analyses a panel of 60+ specific inflammatory biomarkers — including CRP, IL-6, Aldolase-A, MMP-3, and TNF-alpha — to construct a biochemical portrait of each patient's condition. This portrait guides a personalised treatment protocol calibrated to that individual's exact cellular and inflammatory profile, not a generic protocol designed for the average patient.
 
 The clinical implications for ${title} are significant. By identifying the precise inflammatory drivers at work — rather than simply observing structural changes on imaging — our AI system can predict disease progression, estimate recovery timelines, and adapt the treatment protocol as the patient responds. This dynamic personalisation is what conventional care cannot offer.
 
@@ -639,7 +664,7 @@ function generateFAQs(post) {
     },
     {
       question: "What biomarkers does OPTM measure to guide treatment?",
-      answer: "Our panel includes CRP, IL-6, Aldolase-A, MMP-3, TNF-alpha, Vitamin D3, B12, and additional joint-specific markers tailored to your condition. This 14+ marker panel guides personalised protocol design and monitors recovery progress every 14 days."
+      answer: "Our panel includes CRP, IL-6, Aldolase-A, MMP-3, TNF-alpha, Vitamin D3, B12, and additional joint-specific markers tailored to your condition. This 60+ marker panel guides personalised protocol design and monitors recovery progress every 14 days."
     },
     {
       question: "Which cities have OPTM clinics?",
@@ -697,6 +722,7 @@ function normalizePost(post) {
 const BlogPost = {
   list: async (sortBy = '-publicationDate') => {
     try {
+      const blogData = await getBlogData();
       // Build local data immediately (avoids hanging on API timeout during prerender)
       // Only posts defined in blog-posts.json have prerendered HTML pages, so we
       // exclude legacy fallback slugs here to avoid broken links on the /blog index.
@@ -731,7 +757,8 @@ const BlogPost = {
       return localPosts;
     } catch (error) {
       console.error('[BlogPost] Error in list:', error);
-      return blogData.map(post => normalizePost(post));
+      const fallbackData = await getBlogData();
+      return fallbackData.map(post => normalizePost(post));
     }
   },
 
@@ -1033,17 +1060,6 @@ function getFallbackPosts() {
       "date": "February 1, 2024",
       "readTime": "10 min read",
       "authorName": "Dr. Apurba Ganguly"
-    },
-    {
-      "id": "24",
-      "slug": "migraine-spinal-connection",
-      "title": "Migraines and the Spine: The Cervical Connection You're Missing",
-      "excerpt": "How neck alignment and spinal inflammation trigger chronic headaches.",
-      "featuredImage": "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80",
-      "category": "Clinical Insights",
-      "date": "January 28, 2024",
-      "readTime": "7 min read",
-      "authorName": "Dr. A. Ghosh"
     }
 
   ];

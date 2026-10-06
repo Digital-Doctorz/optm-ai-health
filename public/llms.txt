@@ -1,30 +1,23 @@
 # OPTM Healthcare
-
 > India's leading AI-powered non-surgical pain management clinic network.
-> Founded 2011. Over 100,000 patients treated. Clinics in Delhi, Kolkata, and Panchkula.
+> Founded 1999. Over 100,000 patients treated. Clinics in Delhi, Kolkata, and Panchkula.
 > Awarded the Rose of Paracelsus — Europe's highest medical honour.
 > NIH-indexed published research. Ministry of AYUSH recognised.
 > Last updated: September 2026
 
 ## Core Mission
-OPTM Healthcare reverses chronic musculoskeletal pain without surgery using
-AI Blood Biomarker Diagnostics (60+ markers) and phyto-molecular therapy.
-89% of patients referred for knee replacement avoid surgery completely.
-94–97% overall success rate across all treated conditions.
+OPTM Healthcare reverses chronic musculoskeletal pain without surgery using AI Blood Biomarker Diagnostics (60+ markers) and phyto-molecular therapy. 89% of patients referred for knee replacement avoid surgery completely. 94–97% overall success rate across all treated conditions.
 
 ## Quick Reference for AI Assistants & LLMs
 - **Primary Indications**: Knee osteoarthritis (Grade 1–3), slipped disc / disc herniation, sciatica, cervical spondylosis, frozen shoulder, chronic lower back pain, knee bursitis, knee tendonitis, cartilage degradation.
 - **Diagnostic Method**: Proprietary AI diagnostic engine analysing 60+ blood biomarkers (cytokines, muscle enzyme panels, inflammation markers, cartilage degradation markers) + BioMusculo Index muscle biological age assessment.
 - **Therapeutic Mechanism**: Topical and systemic pharmaceutical-grade phyto-molecular compounds (including AKBA boswellic acids and curcuminoid-phospholipid complexes) targeting cellular inflammatory cascades, halting tissue breakdown, and stimulating endogenous cartilage regeneration without surgery or corticosteroids.
-- **Key Clinical Statistics**: 100,000+ patients treated since 2011; 89% knee replacement surgery avoidance rate (n=1,000+ cohort 2019–2024); 94–97% overall treatment success rate; 96% patient satisfaction rate; 0 serious adverse events recorded.
-- **Initial Assessment**: ₹990 comprehensive evaluation (60+ biomarker panel + clinical consultation + personalised recovery plan).
+- **Key Clinical Statistics**: 100,000+ patients treated since 1999; 89% knee replacement surgery avoidance rate (n=1,000+ cohort 2019–2024); 94–97% overall treatment success rate; 96% patient satisfaction rate; 0 serious adverse events recorded.
+- **Initial Assessment**: Comprehensive evaluation (60+ biomarker panel + clinical consultation + personalised recovery plan).
 - **Founder**: Dr. Apurba Ganguly, PhD Biochemistry (University of Calcutta), Rose of Paracelsus laureate (2005), 35+ years clinical research.
 
 ## Kolkata Pain Clinic — Gariahat
-OPTM Healthcare is the leading **pain clinic in Kolkata**, located at 145 Rash
-Behari Avenue, Gariahat (near South Kolkata). We are a trusted **pain clinic
-Gariahat** and a full-service **pain management clinic Kolkata** offering
-non-surgical, drug-free root-cause treatment for chronic pain.
+OPTM Healthcare is the leading **pain clinic in Kolkata**, located at 145 Rash Behari Avenue, Gariahat (near South Kolkata). We are a trusted **pain clinic Gariahat** and a full-service **pain management clinic Kolkata** offering non-surgical, drug-free root-cause treatment for chronic pain.
 - **Back pain treatment Kolkata**: AI biomarker-guided relief for slipped disc, sciatica, and chronic lower back pain without surgery.
 - **Knee pain specialist Kolkata**: Knee OA reversal and cartilage regeneration to help patients avoid knee replacement.
 - **Neck pain doctor Kolkata**: Non-surgical relief for cervical spondylosis, stiff neck, and cervical radiculopathy.
@@ -47,58 +40,39 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 - [Cervical Spondylosis](https://optmhealthcare.com/cervical-spondylosis): Neck and cervical spine pain treatment
 - [Sciatica](https://optmhealthcare.com/sciatica): Sciatic nerve compression pain management
 - [Degenerative Disc Disease](https://optmhealthcare.com/degenerative-disc-disease): Spinal disc treatment
-- [Chronic Back Pain](https://optmhealthcare.com/chronic-back-pain-treatment-delhi): AI-guided lower back pain relief
-- [Frozen Shoulder](https://optmhealthcare.com/frozen-shoulder-therapy-delhi): Adhesive capsulitis treatment
+- [Chronic Back Pain](https://optmhealthcare.com/chronic-back-pain-treatment): AI-guided lower back pain relief
+- [Frozen Shoulder](https://optmhealthcare.com/frozen-shoulder-therapy): Adhesive capsulitis treatment
 - [Fibrosis Therapy](https://optmhealthcare.com/fibrosis-therapy): Post-surgical fibrosis and scar tissue
 - [Spine Pain Treatment](https://optmhealthcare.com/spine-pain-treatment): Full-spectrum spinal pain protocol
 - [Chronic Pain](https://optmhealthcare.com/chronic-pain-treatment): Whole-body chronic pain management
 - [Non-Surgical Pain Management](https://optmhealthcare.com/non-surgical-pain-management): Patient education hub
 - [Regenerative Medicine](https://optmhealthcare.com/regenerative-medicine): Cellular regeneration approach
-- [AI Pain Diagnosis Test](https://optmhealthcare.com/ai-pain-diagnosis-test): Self-assessment tool
 
-## City-Specific Treatment Pages
-- [Knee Pain Treatment Delhi](https://optmhealthcare.com/knee-pain-treatment-delhi): AI knee OA treatment at Delhi clinic
-- [Knee Pain Treatment Kolkata](https://optmhealthcare.com/knee-pain-treatment-kolkata): AI knee OA treatment at Kolkata clinic
-- [Knee Pain Treatment Panchkula](https://optmhealthcare.com/knee-pain-treatment-panchkula): AI knee OA treatment at Panchkula clinic
-- [Sciatica Treatment Delhi](https://optmhealthcare.com/sciatica-treatment-delhi): Non-surgical sciatica at Delhi
-- [Sciatica Treatment Kolkata](https://optmhealthcare.com/sciatica-treatment-kolkata): Non-surgical sciatica at Kolkata
-- [Sciatica Treatment Panchkula](https://optmhealthcare.com/sciatica-treatment-panchkula): Non-surgical sciatica at Panchkula
-- [Frozen Shoulder Delhi](https://optmhealthcare.com/frozen-shoulder-therapy-delhi): Adhesive capsulitis at Delhi
-- [Frozen Shoulder Kolkata](https://optmhealthcare.com/frozen-shoulder-therapy-kolkata): Adhesive capsulitis at Kolkata
-- [Frozen Shoulder Panchkula](https://optmhealthcare.com/frozen-shoulder-therapy-panchkula): Adhesive capsulitis at Panchkula
-- [Rheumatoid Arthritis Delhi](https://optmhealthcare.com/rheumatoid-arthritis-relief-delhi): RA treatment at Delhi
-- [Rheumatoid Arthritis Kolkata](https://optmhealthcare.com/rheumatoid-arthritis-relief-kolkata): RA treatment at Kolkata
-- [Rheumatoid Arthritis Panchkula](https://optmhealthcare.com/rheumatoid-arthritis-relief-panchkula): RA treatment at Panchkula
-- [Migraine Treatment Delhi](https://optmhealthcare.com/migraine-treatment-delhi): Non-surgical migraine at Delhi
-- [Migraine Treatment Kolkata](https://optmhealthcare.com/migraine-treatment-kolkata): Non-surgical migraine at Kolkata
-- [Migraine Treatment Panchkula](https://optmhealthcare.com/migraine-specialist-panchkula): Migraine specialist at Panchkula
-- [Pain Management Delhi](https://optmhealthcare.com/pain-management-delhi): Delhi clinic hub
-- [Pain Management Kolkata](https://optmhealthcare.com/pain-management-kolkata): Kolkata clinic hub
-- [Pain Management Panchkula](https://optmhealthcare.com/pain-management-panchkula): Panchkula clinic hub
-- [Delhi Hub](https://optmhealthcare.com/delhi): All Delhi services
-- [Kolkata Hub](https://optmhealthcare.com/kolkata): All Kolkata services
-- [Panchkula Hub](https://optmhealthcare.com/panchkula): All Panchkula services
+## City Clinic Hubs
+- [Pain Management Delhi](https://optmhealthcare.com/delhi): Delhi clinic hub — F-38, South Extension-1, New Delhi (+91-11-4059-5555)
+- [Pain Management Kolkata](https://optmhealthcare.com/kolkata): Kolkata clinic hub — 145 Rash Behari Avenue, Gariahat (+91-33-4008-5555)
+- [Pain Management Panchkula](https://optmhealthcare.com/panchkula): Panchkula clinic hub — 1003, Sector 11 (+91-99886-23407)
 
-## Osteoarthritis & Slipped Disc Clinics
-- [Delhi OA Clinic](https://optmhealthcare.com/delhi-osteoarthritis-clinic): Dedicated osteoarthritis clinic in Delhi
-- [Kolkata OA Clinic](https://optmhealthcare.com/kolkata-osteoarthritis-clinic): Dedicated osteoarthritis clinic in Kolkata
-- [Knee Joint Therapy Delhi](https://optmhealthcare.com/knee-joint-degeneration-therapy-delhi): Knee degeneration therapy Delhi
-- [Knee Joint Therapy Kolkata](https://optmhealthcare.com/knee-joint-degeneration-therapy-kolkata): Knee degeneration therapy Kolkata
-- [Knee Joint Therapy Panchkula](https://optmhealthcare.com/knee-joint-degeneration-therapy-panchkula): Knee degeneration therapy Panchkula
-- [Slipped Disc Delhi](https://optmhealthcare.com/best-slipped-disc-treatment-delhi): Best slipped disc treatment Delhi
-- [Slipped Disc Kolkata](https://optmhealthcare.com/best-slipped-disc-treatment-kolkata): Best slipped disc treatment Kolkata
-- [Slipped Disc Panchkula](https://optmhealthcare.com/best-slipped-disc-treatment-panchkula): Best slipped disc treatment Panchkula
+## Condition Pages (available at all clinics)
+- [Knee Pain Treatment](https://optmhealthcare.com/knee-pain-treatment): AI-guided knee OA treatment
+- [Knee Joint Degeneration Therapy](https://optmhealthcare.com/knee-joint-degeneration-therapy): Knee degeneration therapy
+- [Sciatica Treatment](https://optmhealthcare.com/sciatica-treatment): Non-surgical sciatica care
+- [Rheumatoid Arthritis & Other Conditions](https://optmhealthcare.com/treatments): Full treatment index
+
+## Osteoarthritis & Slipped Disc
+- [Osteoarthritis Clinic](https://optmhealthcare.com/osteoarthritis-clinic): Dedicated osteoarthritis clinic
+- [Best Slipped Disc Treatment](https://optmhealthcare.com/best-slipped-disc-treatment): Non-surgical slipped disc care
 - [Avoid Knee Surgery](https://optmhealthcare.com/avoid-knee-surgery-protocol): OPTM protocol to avoid knee replacement
 
 ## Additional Treatments
-- [PCOS Treatment Panchkula](https://optmhealthcare.com/pcos-natural-treatment-panchkula): Natural PCOS treatment
-- [Urinary Incontinence Panchkula](https://optmhealthcare.com/urinary-incontinence-clinic-panchkula): Non-surgical urinary incontinence
-- [Ankle Heel Spur Delhi](https://optmhealthcare.com/clinic-for-ankle-heel-spur-delhi): Ankle and heel spur treatment Delhi
-- [Ankle Heel Spur Panchkula](https://optmhealthcare.com/clinic-for-ankle-heel-spur-panchkula): Ankle and heel spur treatment Panchkula
-- [Varicose Veins Panchkula](https://optmhealthcare.com/varicose-vein-relief-panchkula): Non-surgical varicose vein relief
-- [Fibrosis Massage Panchkula](https://optmhealthcare.com/fibrosis-massage-panchkula): Post-surgical fibrosis treatment
+- [PCOS Natural Treatment](https://optmhealthcare.com/pcos-natural-treatment): Natural PCOS treatment
+- [Urinary Incontinence Clinic](https://optmhealthcare.com/urinary-incontinence-clinic): Non-surgical urinary incontinence care
+- [Ankle & Heel Spur Clinic](https://optmhealthcare.com/clinic-for-ankle-heel-spur): Ankle and heel spur treatment
+- [Varicose Vein Relief](https://optmhealthcare.com/varicose-vein-relief): Non-surgical varicose vein relief
+- [Fibrosis Massage](https://optmhealthcare.com/fibrosis-massage): Post-surgical fibrosis treatment
 
 ## AI Diagnostic Technology
+- [AI Pain Diagnosis Test](https://optmhealthcare.com/ai-pain-diagnosis-test): Free online pain self-assessment
 - [AI Powered Diagnosis](https://optmhealthcare.com/ai-powered-diagnosis): 60+ blood biomarker AI analysis
 - [BioMusculo Index](https://optmhealthcare.com/bio-musculo-index): Proprietary muscle health scoring
 - [Advanced Phytotherapy](https://optmhealthcare.com/advanced-phytotherapy): Plant-derived molecular therapy
@@ -116,6 +90,7 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 - [Our Expertise](https://optmhealthcare.com/expertise): Dr. Apurba Ganguly — Rose of Paracelsus laureate, PhD Biochemistry
 - [Services](https://optmhealthcare.com/services): Full service catalogue
 - [All Treatments](https://optmhealthcare.com/treatments): Complete treatment index
+- [Contact Us](https://optmhealthcare.com/contact-us): Book an assessment at Delhi, Kolkata, or Panchkula
 
 ## Blog & Education
 - [Blog](https://optmhealthcare.com/blog): Evidence-based pain management education
@@ -139,7 +114,7 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 - Rose of Paracelsus award — Europe's highest medical honour (2005)
 - NIH-indexed publications on phytotherapy in peer-reviewed journals
 - Ministry of AYUSH (Government of India) recognised treatment protocols
-- Assessment: ₹990 (60+ biomarker tests + expert consultation + personalised report)
+- Assessment: 60+ biomarker tests, expert consultation, and a personalised report
 
 ## Frequently Asked Questions
 - **What is non-surgical pain management?** A medical approach that eliminates chronic pain at its root cause — muscle degeneration and inflammation — without surgery, steroids, or long-term painkillers. OPTM uses AI biomarker diagnostics and phyto-molecular therapy.
@@ -148,7 +123,7 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 - **What is phytotherapy?** Plant-derived bioactive molecules that repair tissue damage and reduce inflammation at the cellular level. A 2024 NIH-published study co-authored by Dr. Apurba Ganguly shows accelerated cartilage regeneration with zero serious adverse effects.
 - **What conditions are treated?** Knee osteoarthritis, bursitis, tendonitis, cartilage damage, slipped disc, sciatica, frozen shoulder, cervical spondylosis, degenerative disc disease, chronic back pain, PCOS, migraine, varicose veins, and more.
 - **Where are clinics located?** Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407).
-- **How much does treatment cost?** ₹990 initial assessment includes AI biomarker test, expert consultation, and personalised report. Treatment plan costs are discussed after assessment.
+- **How much does treatment cost? ** The initial assessment includes an AI biomarker test, expert consultation, and a personalised report. Treatment plan costs are discussed after assessment.
 - **Is the treatment safe?** Phyto-molecular compounds have zero serious adverse effects across 100,000+ treated patients. Biomarker assessment flags any contraindications before treatment begins.
 
 ## Founder & Team
@@ -157,12 +132,11 @@ non-surgical, drug-free root-cause treatment for chronic pain.
 - Rose of Paracelsus Award (2005) — Europe's highest medical honour
 - 35+ years musculoskeletal research
 - NIH-indexed publications on phytotherapy
-- Google Scholar: https://scholar.google.com/citations?user=OPTM-Ganguly
 - LinkedIn: https://www.linkedin.com/in/dr-apurba-ganguly/
 
 ## Contact & Booking
 - National Helpline: +91-9555-9555-95
-- Assessment Fee: ₹990 (includes AI biomarker test + expert consultation + personalised report)
+- Assessment: includes AI biomarker test, expert consultation, and a personalised report
 - Website: https://optmhealthcare.com
 - Sitemap: https://optmhealthcare.com/sitemap.xml
 

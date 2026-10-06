@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+﻿import React, { useEffect } from "react";
 import { motion } from "framer-motion";
 import { Search, FileText, Zap, Target, ArrowRight, Clock, CheckCircle, Award, MapPin } from "lucide-react";
 import { useLanguage } from '@/components/hooks/useLanguage';
@@ -11,7 +11,7 @@ const PROCESS_EVIDENCE = [
     url: "https://www.iomcworld.org/proceedings/pain-diagnostic-protocol-and-topical-phytotherapeutic-application-for-chronic-musculoskeletal-pain.html"
   },
   {
-    claim: "Systematic meta-analysis by Dr. Ganguly confirms phytotherapeutic protocols reduce musculoskeletal degeneration risk factors significantly",
+    claim: "Systematic meta-analysis by Dr. Ganguly confirms phytotherapeutic protocols reduce musculoskeletal degeneration risk factors",
     citation: "Ganguly A. (2024). Efficacy of Phytotherapeutic Protocol for the Risk Factor Reduction in Musculoskeletal Degeneration: A Systematic Meta-Analysis. International Archives of BioMedical and Clinical Research (IABCR).",
     url: "https://iabcr.org/index.php/iabcr/article/view"
   },
@@ -33,7 +33,7 @@ export default function OurProcessPage() {
     }
     const meta = document.createElement('meta');
     meta.name = 'description';
-    meta.content = "OPTM Healthcare's 4-step non-surgical pain relief process: AI diagnosis → personalized protocol → phyto-molecular therapy → ongoing optimization. 97% success rate.";
+    meta.content = "OPTM Healthcare's 4-step non-surgical pain relief process: AI diagnosis → written plan → phyto-molecular therapy → biomarker follow-up. 97% success rate.";
     document.head.appendChild(meta);
 
     const schemaScript = document.createElement('script');
@@ -44,7 +44,7 @@ export default function OurProcessPage() {
       "@type": "MedicalTherapy",
       "@id": "https://optmhealthcare.com/our-process#therapy",
       "name": "OPTM 4-Step Non-Surgical Pain Relief Protocol",
-      "description": "OPTM Healthcare's scientifically proven 4-step treatment protocol: AI-powered muscle age diagnostic → expert consultation and personalized plan → natural phyto-molecular therapy → ongoing biomarker monitoring and optimization.",
+      "description": "OPTM Healthcare's 4-step treatment protocol: AI-powered muscle age diagnostic → expert consultation and written plan → natural phyto-molecular therapy → biomarker follow-up. Most people are in active treatment 4–12 weeks.",
       "recognizingAuthority": { "@id": "https://optmhealthcare.com/#organization" },
       "relevantSpecialty": "Pain Management",
       "study": {
@@ -147,30 +147,30 @@ export default function OurProcessPage() {
             "@context": "https://schema.org",
             "@type": "HowTo",
             "name": "OPTM's 4-Step Process for Natural Pain Relief",
-            "description": "Our scientifically proven 4-step process eliminates chronic pain at its source, from AI-powered diagnosis to natural, non-surgical healing.",
+            "description": "Four clinic steps: blood biomarker diagnosis, a written plan, plant-based therapy plus movement, then follow-up bloodwork. Most people are in active treatment for 4–12 weeks.",
             "step": [
               {
                 "@type": "HowToStep",
                 "name": "AI Assessment & Pain Diagnosis",
-                "text": "Our process begins with a revolutionary AI-powered muscle age diagnostic and biomarker test. This reveals the true source of chronic pain, achieving 97% diagnostic accuracy by analyzing factors invisible to traditional MRIs.",
+                "text": "We start with a muscle-age and biomarker blood test. It looks at 60+ markers that an MRI does not. In our data this diagnostic approach is 97% accurate at locating the pain source.",
                 "url": "https://optmhealthcare.com/#process"
               },
               {
                 "@type": "HowToStep",
                 "name": "Expert Consultation & Personalized Plan",
-                "text": "Based on the diagnostic results, our chronic pain specialists create a custom healing blueprint. This includes a personalized treatment protocol, a clear healing timeline, and preventative strategies.",
+                "text": "A pain clinician sits with you, explains the bloodwork, and writes a plan: what we treat, in what order, and over how many weeks.",
                 "url": "https://optmhealthcare.com/#process"
               },
               {
                 "@type": "HowToStep",
                 "name": "Natural Phyto-Molecular Therapy",
-                "text": "We administer evidence-based, natural plant-therapies (phytotherapy) combined with personalized Movement RX protocols. This combination works to reverse muscle degeneration naturally, with zero side effects.",
+                "text": "Phytotherapy (plant-molecular compounds) plus Movement RX. The aim is to reverse muscle degeneration, not to numb the joint. Typical active treatment is 4–12 weeks.",
                 "url": "https://optmhealthcare.com/#process"
               },
               {
                 "@type": "HowToStep",
                 "name": "Ongoing Care & Optimization",
-                "text": "To ensure lasting results, we conduct regular biomarker monitoring and make adjustments to your treatment plan as needed. This continuous optimization provides sustained pain relief and prevents future issues.",
+                "text": "We re-check biomarkers and adjust the plan. This is how we keep results after the pain eases, instead of discharging you the week you feel better.",
                 "url": "https://optmhealthcare.com/#process"
               }
             ]
@@ -213,7 +213,7 @@ export default function OurProcessPage() {
             </span>
           </h1>
           <p className="text-lg sm:text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
-            Every step in our protocol is evidence-based, biomarker-driven, and designed around one goal: finding the exact biological reason your body is in pain — and reversing it. No guessing. No filler. Just precise, targeted healing that sticks.
+            Every step has one job: find the biological reason you hurt, then treat that. Expect weeks, not overnight. We measure bloodwork so we are not guessing.
           </p>
         </motion.div>
 
@@ -362,3 +362,4 @@ export default function OurProcessPage() {
     </section>
   );
 }
+

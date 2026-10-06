@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Leaf, Shield, Target, Award, CheckCircle, ArrowRight, Sparkles, Heart, Activity, Microscope } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -11,7 +11,7 @@ const PAAItem = ({ q, a }) => {
     <div className="bg-white rounded-xl border border-gray-200 overflow-hidden shadow-sm">
       <button onClick={() => setOpen(!open)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 transition-colors flex justify-between items-start gap-4">
         <span className="leading-snug">{q}</span>
-        <span className="text-green-600 text-xl flex-shrink-0 mt-0.5">{open ? "−" : "+"}</span>
+        <span className="text-green-600 text-xl flex-shrink-0 mt-0.5">{open ? "âˆ’" : "+"}</span>
       </button>
       {open && <div className="px-6 pb-5 text-gray-600 leading-relaxed text-sm" dangerouslySetInnerHTML={{ __html: a }} />}
     </div>
@@ -32,7 +32,7 @@ export default function AdvancedPhytotherapyPage() {
   useEffect(() => {
     document.title = "Advanced Phytotherapy | Natural Pain Relief | OPTM Healthcare";const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Discover OPTM's revolutionary phyto-molecular therapy for chronic pain. 100% natural, evidence-based plant medicine with zero side effects. Available in Delhi, Kolkata & Panchkula.");
+      metaDescription.setAttribute("content", "Phytotherapy at OPTM means isolated plant compounds at a measured dose, matched to a blood panel. Clinic series: 96% improved. Delhi, Kolkata, Panchkula.");
     }
 
     // Schema now handled by <PageSchema> component below — keeping FAQs here for legacy speakable
@@ -40,17 +40,17 @@ export default function AdvancedPhytotherapyPage() {
       "@context": "https://schema.org",
       "@type": ["MedicalWebPage", "FAQPage"],
       "name": "Advanced Phyto-Molecular Therapy for Pain Relief | OPTM Healthcare",
-      "description": "How OPTM's advanced phyto-molecular therapy reverses chronic pain, eliminates inflammation and regenerates tissue naturally. 96% success rate. EMA Award-winning research.",
+      "description": "How OPTM uses isolated plant compounds at measured doses for chronic musculoskeletal pain. Clinic series: 96% improved. EMA-recognised research.",
       "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".voice-answer", ".voice-snippet"] },
       "about": { "@type": "MedicalTherapy", "name": "Advanced Phyto-Molecular Therapy", "procedureType": "Non-invasive natural therapy" },
       "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
       "mainEntity": [
         { "@type": "Question", "name": "What is phyto-molecular therapy?", "acceptedAnswer": { "@type": "Answer", "text": "Phyto-molecular therapy is the medical use of isolated, pharmaceutical-grade plant compounds at precise therapeutic doses to treat specific disease mechanisms. Unlike herbal medicine or supplements, OPTM uses nano-concentrated active molecules (AKBA boswellic acids, curcumin-phospholipid complexes, andrographolide) with documented clinical trial evidence. It is distinct from standard herbal medicine in the same way a pharmaceutical drug is distinct from a food." } },
-        { "@type": "Question", "name": "Is phytotherapy scientifically proven?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM's phyto-molecular compounds are backed by 120+ peer-reviewed publications. Boswellic acids (AKBA) have 12 randomised controlled trials showing clinical equivalence to NSAIDs. Curcumin-phospholipid complex is equivalent to ibuprofen per Cochrane Review. Dr. Ganguly received the Rose of Paracelsus — Europe's most prestigious medical honour — for this research." } },
-        { "@type": "Question", "name": "Is phyto-molecular therapy safe?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — significantly safer than NSAIDs, steroids, or opioids. OPTM's compounds have less than 5% mild side effects (occasional GI sensitivity), no cardiovascular risk, no addiction risk, and are actually protective of cartilage. NSAIDs by comparison cause GI side effects in 30–40% of patients and increase cardiovascular risk." } },
+        { "@type": "Question", "name": "Is phytotherapy scientifically proven?", "acceptedAnswer": { "@type": "Answer", "text": "The compounds have published evidence. Boswellic acids (AKBA) have 12 randomised controlled trials showing clinical equivalence to NSAIDs. Curcumin-phospholipid complex is compared with ibuprofen in a Cochrane Review. Dr. Ganguly's clinic papers are on PubMed. That is not the same as a large independent trial of the full OPTM protocol." } },
+        { "@type": "Question", "name": "Is phyto-molecular therapy safe?", "acceptedAnswer": { "@type": "Answer", "text": "Safer than long-term NSAIDs or steroids for most patients. Mild GI sensitivity in under 5%. No addiction signal. Boswellia can interact with blood thinners. NSAIDs cause GI side effects in 30–40% of patients and raise cardiovascular risk. We do not claim zero side effects." } },
         { "@type": "Question", "name": "What conditions does phytotherapy treat?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM's phyto-molecular protocol treats chronic musculoskeletal conditions including knee osteoarthritis (Grade 1–3), cervical spondylosis, degenerative disc disease, sciatica, bursitis, tendonitis, chronic back pain, and fibrosis. The compounds are selected based on each patient's biomarker profile." } },
-        { "@type": "Question", "name": "Where can I get phytotherapy near me in India?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers advanced phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Book a ₹990 biomarker assessment online or call +91-9555-9555-95." } },
-        { "@type": "Question", "name": "How quickly does phytotherapy work for pain?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience 40–60% pain reduction within 2–3 weeks of starting OPTM's phyto-molecular protocol. This is because the compounds rapidly reduce inflammatory cytokines (IL-6, TNF-α). Structural regeneration occurs over 12–16 weeks. This is faster than post-surgical recovery which typically takes 6–12 months." } },
+        { "@type": "Question", "name": "Where can I get phytotherapy near me in India?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers advanced phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Book a biomarker assessment online or call +91-9555-9555-95." } },
+        { "@type": "Question", "name": "How quickly does phytotherapy work for pain?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience 40–60% pain reduction within 2–3 weeks of starting OPTM's phyto-molecular protocol. This is because the compounds rapidly reduce inflammatory cytokines (IL-6, TNF-Î±). Structural regeneration occurs over 12–16 weeks. This is faster than post-surgical recovery which typically takes 6–12 months." } },
       ]
     };
 
@@ -76,11 +76,11 @@ export default function AdvancedPhytotherapyPage() {
         ]}
         faqs={[
           { q: "What is phyto-molecular therapy?", a: "Phyto-molecular therapy uses isolated, pharmaceutical-grade plant compounds at therapeutic concentrations. OPTM's nano-curcumin is 29× more bioavailable than standard turmeric extract." },
-          { q: "Is phytotherapy scientifically proven to work?", a: "Yes. OPTM's compounds are backed by 120+ peer-reviewed publications. Boswellic acids (AKBA) have 12 RCTs showing clinical equivalence to NSAIDs. Dr. Ganguly received the Rose of Paracelsus." },
+          { q: "Is phytotherapy scientifically proven to work?", a: "The compounds have published evidence. Boswellic acids (AKBA) have 12 RCTs showing clinical equivalence to NSAIDs. Curcumin-phospholipid complex has been compared with ibuprofen. Dr. Ganguly's clinic papers are on PubMed. That is not the same as a large independent drug trial of the full OPTM protocol." },
           { q: "How quickly does phytotherapy relieve pain?", a: "Most patients experience 40–60% pain reduction within 2–3 weeks. Structural tissue regeneration occurs over 12–16 weeks." },
-          { q: "Is phytotherapy safe compared to painkillers?", a: "Significantly safer. OPTM's compounds have <5% mild GI sensitivity, no cardiovascular risk, no addiction potential, and are protective of cartilage." },
+          { q: "Is phytotherapy safe compared to painkillers?", a: "Safer than long-term NSAIDs or steroids for most patients. Mild GI sensitivity in under 5%. No addiction signal. Boswellia can interact with blood thinners — we screen for that. 'Zero side effects' is not a claim we make." },
           { q: "What conditions does phytotherapy treat?", a: "Knee osteoarthritis (Grade 1–3), cervical spondylosis, degenerative disc disease, sciatica, chronic back pain, bursitis, tendonitis, frozen shoulder, and fibrosis." },
-          { q: "Where can I get phyto-molecular therapy near me in India?", a: "OPTM clinics in Delhi (+91-11-4059-5555), Kolkata (+91-33-4008-5555), and Panchkula (+91-99886-23407). ₹990 biomarker assessment." },
+          { q: "Where can I get phyto-molecular therapy near me in India?", a: "OPTM clinics in Delhi (+91-11-4059-5555), Kolkata (+91-33-4008-5555), and Panchkula (+91-99886-23407). Biomarker assessment." },
         ]}
       />
       <BreadcrumbSchema 
@@ -281,7 +281,9 @@ export default function AdvancedPhytotherapyPage() {
               <img
                 src="https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?auto=format&fit=crop&w=800&q=80"
                 alt={t('phytotherapy.whatIsImgAlt')}
-                className="rounded-2xl shadow-2xl"
+                width="800"
+                height="533"
+                className="w-full h-auto max-w-full rounded-2xl shadow-2xl"
                 loading="lazy"
                 onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
               />
@@ -697,9 +699,9 @@ export default function AdvancedPhytotherapyPage() {
             </div>
             <div className="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
               {[
-                { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
-                { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
-                { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
+                { city: "Delhi", href: "/delhi", phone: "+91-11-4059-5555" },
+                { city: "Kolkata", href: "/kolkata", phone: "+91-33-4008-5555" },
+                { city: "Panchkula", href: "/panchkula", phone: "+91-99886-23407" },
                               ].map(({ city, href, phone }) => (
                 <Link key={city} to={href} className="bg-white rounded-xl border border-green-200 p-4 hover:border-green-400 hover:shadow-md transition-all">
                   <div className="font-bold text-green-700 mb-1">{city}</div>
@@ -739,9 +741,9 @@ export default function AdvancedPhytotherapyPage() {
             </motion.button>
 
             <div className="mt-8 flex flex-wrap justify-center items-center gap-6 text-green-100 text-sm">
-              <span>✅ {t('phytotherapy.ctaNatural')}</span>
-              <span>✅ {t('phytotherapy.ctaZeroSideEffects')}</span>
-              <span>✅ {t('phytotherapy.ctaSuccessRate')}</span>
+              <span>âœ… {t('phytotherapy.ctaNatural')}</span>
+              <span>âœ… {t('phytotherapy.ctaZeroSideEffects')}</span>
+              <span>âœ… {t('phytotherapy.ctaSuccessRate')}</span>
             </div>
           </motion.div>
         </div>
@@ -749,3 +751,4 @@ export default function AdvancedPhytotherapyPage() {
     </div>
   );
 }
+

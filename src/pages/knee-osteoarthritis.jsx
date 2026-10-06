@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle } from 'lucide-react';
@@ -37,7 +37,7 @@ export default function KneeOsteoarthritisPage() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Knee Osteoarthritis Treatment Without Surgery | OPTM Healthcare"
-        description="Reverse Grade 1–3 knee osteoarthritis naturally. AI biomarker diagnostics + phyto-molecular therapy. 89% of 50,000+ patients avoided surgery. Delhi, Kolkata, and Panchkula."
+        description="Reverse Grade 1–3 knee osteoarthritis naturally. AI biomarker diagnostics + phyto-molecular therapy. 89% of 10,000+ patients avoided surgery. Delhi, Kolkata, and Panchkula."
         keywords="knee osteoarthritis treatment, knee OA reversal, non-surgical knee treatment, knee cartilage regeneration, avoid knee replacement"
         schemaData={schema}
       />
@@ -57,11 +57,11 @@ export default function KneeOsteoarthritisPage() {
               Knee Osteoarthritis — Natural Reversal
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto mb-8">
-              89% of patients told they needed knee replacement surgery avoided it through OPTM's AI-guided phyto-molecular protocol. Find out if your knee qualifies.
+              Osteoarthritis is not just "wear and tear." It is inflammation eating cartilage. Grade 1–3 can still be turned around. 89% of patients who were booked for replacement did not need it after this protocol. Grade 4 bone-on-bone is a different conversation — we will have it honestly.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg">
-                Book ₹990 Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -92,12 +92,12 @@ export default function KneeOsteoarthritisPage() {
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-10">Why Knee Osteoarthritis Develops</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { title: "Chronic Low-Grade Inflammation", desc: "Unlike acute inflammation that heals, OA involves persistent, low-grade inflammatory signalling driven by cytokines (IL-1, TNF-α) that gradually degrade cartilage. OPTM's biomarker panel directly measures this inflammatory burden." },
-              { title: "Mechanical Overload & Malalignment", desc: "Excess body weight, bow-legged alignment, or prior meniscal injury increases joint contact forces by 3–6 times body weight — accelerating cartilage wear. Each kilogram of weight loss reduces knee load by 4 kilograms." },
-              { title: "Muscle Atrophy & Quadriceps Weakness", desc: "The quadriceps is the knee's primary shock absorber. When it weakens — from disuse, aging, or pain avoidance — the unprotected joint surface takes the full force of every step, accelerating cartilage loss." },
-              { title: "Metabolic Syndrome & Insulin Resistance", desc: "High blood sugar, abdominal obesity, and dyslipidemia create a pro-inflammatory state that directly damages cartilage. This 'metabolic OA' subtype is increasingly common and requires specific dietary and biomarker intervention." },
-              { title: "Oxidative Stress & Cellular Aging", desc: "Free radical damage accumulates in chondrocytes (cartilage cells) over decades, impairing their ability to maintain and repair the matrix. Antioxidant phyto-compounds can restore this cellular function." },
-              { title: "Genetic & Hormonal Factors", desc: "Women after menopause have significantly higher OA risk due to oestrogen's protective role in cartilage metabolism. Family history accounts for 50% of OA risk. Early identification allows targeted prevention." },
+              { title: "Chronic Low-Grade Inflammation", desc: "Not the swelling after a sprain. A slow drip of IL-1 and TNF-α that never switches off. Cartilage is digested month after month. We measure that load in blood." },
+              { title: "Mechanical Overload & Malalignment", desc: "Extra body weight, bow legs, or an old meniscus injury. Contact force at the joint can hit 3–6 times body weight. Each kilogram lost takes about 4 kilograms off the knee." },
+              { title: "Muscle Atrophy & Quadriceps Weakness", desc: "The quads are the shock absorber. Pain makes you use them less. They waste. Then every step hits cartilage instead of muscle." },
+              { title: "Metabolic Syndrome & Insulin Resistance", desc: "High sugar, abdominal fat, and abnormal lipids keep the joint inflamed. This 'metabolic OA' is common and will not reverse on physio alone." },
+              { title: "Oxidative Stress & Cellular Aging", desc: "Free radical damage piles up in chondrocytes. They stop maintaining the matrix. Antioxidant plant compounds can help those cells work again." },
+              { title: "Genetic & Hormonal Factors", desc: "After menopause, OA risk rises because oestrogen had been protecting cartilage. Family history accounts for about 50% of OA risk. Knowing that early changes what we watch." },
             ].map(({ title, desc }) => (
               <div key={title} className="bg-blue-50 rounded-xl p-6 border border-blue-100">
                 <h3 className="font-bold text-gray-900 mb-2">{title}</h3>
@@ -131,35 +131,35 @@ export default function KneeOsteoarthritisPage() {
       {/* Extended Content Section */}
       <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4 prose prose-blue lg:prose-lg text-gray-700">
-          <h2 className="text-3xl font-bold text-gray-900 mb-6">Rethinking Knee Osteoarthritis</h2>
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">OA Is Not Just a Worn-Out Hinge</h2>
           <p className="mb-4">
-            For decades, knee osteoarthritis (OA) has been described as a "wear and tear" disease—an inevitable consequence of aging where the cartilage simply grinds away over time. This mechanical view inevitably leads to a mechanical solution: cutting out the joint and replacing it with metal and plastic. 
+            For decades people were told knee osteoarthritis is "wear and tear" — an inevitable grind that ends in metal and plastic. That story sells replacements. It is also incomplete.
           </p>
           <p className="mb-4">
-            However, modern orthopaedic research has fundamentally shifted our understanding. We now know that osteoarthritis is primarily a <strong>biologically active, inflammatory disease</strong>. The "wear and tear" is actually the end result of a cascade of biochemical changes within the joint, driven by systemic inflammation, metabolic dysfunction, and cellular aging.
+            OA is an inflammatory disease. The grinding you feel is the last chapter. Before that, cytokines, metabolic strain, and weak muscle have been eating the cartilage from the inside. The NIH describes osteoarthritis as a joint disease involving the whole joint — cartilage, bone, and lining — not a simple scratch on the surface. See <a href="https://www.niams.nih.gov/health-topics/osteoarthritis" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">NIAMS on osteoarthritis</a>.
           </p>
 
-          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">The Inflammation-Degradation Cycle</h3>
+          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">The Cycle That Eats Cartilage</h3>
           <p className="mb-4">
-            In a healthy knee, there is a balance between cartilage breakdown and cartilage synthesis. In an osteoarthritic knee, this balance is lost. Inflammatory cytokines (like Interleukin-1 and TNF-alpha) flood the synovial fluid. These cytokines act as chemical messengers that instruct the cartilage cells (chondrocytes) to stop building new cartilage and instead release enzymes (MMPs) that actively destroy the existing cartilage matrix.
+            Healthy cartilage is a balance: some breakdown, some rebuild. In OA, Interleukin-1 and TNF-alpha flood the synovial fluid. They tell chondrocytes to stop building and to release MMPs — enzymes that chew the existing matrix.
           </p>
           <p className="mb-6">
-            As the cartilage matrix breaks down, it releases fragments into the joint space. The immune system detects these fragments as foreign debris, triggering <em>more</em> inflammation, which releases <em>more</em> destructive enzymes. Unless this cycle is chemically interrupted, the cartilage will continue to deteriorate until bone rubs on bone (Grade 4 OA).
+            Fragments of that matrix float in the joint. The immune system treats them as debris. More inflammation. More enzymes. Unless you interrupt that chemistry, you arrive at bone-on-bone. Grade 4.
           </p>
 
-          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">How OPTM Reverses the Cycle</h3>
+          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">How We Interrupt It</h3>
           <p className="mb-4">
-            Our treatment protocol does not just mask the pain with painkillers or temporarily cushion the joint with hyaluronic acid injections. We target the biological drivers of the disease:
+            Painkillers and gel injections do not do this. We do:
           </p>
           <ul className="list-disc pl-6 mb-6 space-y-3">
-            <li><strong>Identifying the Driver:</strong> Using a comprehensive panel of 60+ blood biomarkers, we identify exactly what is driving <em>your</em> osteoarthritis. Is it a high systemic inflammatory load? Is it insulin resistance driving metabolic OA? Is it severe muscular atrophy transferring excess load to the joint? We measure it all.</li>
-            <li><strong>Phyto-Molecular Downregulation:</strong> Once we know the drivers, we use highly targeted, concentrated plant-derived molecules (such as specific boswellic acids and curcumin-phospholipid complexes) to actively downregulate the production of destructive cytokines and enzymes. This halts the chemical destruction of your cartilage.</li>
-            <li><strong>Stimulating Repair:</strong> Simultaneously, we provide the specific metabolic precursors your chondrocytes need to shift back into a synthesis phase, enabling them to lay down new Type II collagen and proteoglycans, actively repairing Grade 1-3 damage.</li>
-            <li><strong>Mechanical Correction:</strong> Finally, our Movement RX programme corrects the muscular imbalances (often profound quadriceps weakness) that are placing abnormal mechanical stress on the healing joint.</li>
+            <li><strong>Find your driver.</strong> 60+ blood markers. High inflammatory load? Insulin resistance (metabolic OA)? Quads so weak the joint takes every step? We measure it. We do not guess from the X-ray alone.</li>
+            <li><strong>Turn the cytokines down.</strong> Concentrated boswellic acids and curcumin-phospholipid complexes. They reduce the chemical destruction of cartilage.</li>
+            <li><strong>Give chondrocytes something to build with.</strong> Metabolic precursors so those cells can lay Type II collagen and proteoglycans again. That is how Grade 1–3 damage can reverse.</li>
+            <li><strong>Rebuild the shock absorber.</strong> Profound quad weakness is common. Movement RX puts it back so the healing surface is not crushed on day one of walking.</li>
           </ul>
           
           <p className="mb-8">
-            This comprehensive, biologically-targeted approach is why 89% of our patients with Grade 1-3 osteoarthritis are able to successfully avoid knee replacement surgery.
+            89% of our Grade 1–3 patients avoided replacement. Grade 4 with severe bone-on-bone contact may still need a surgeon. We will tell you which group you are in at visit one.
           </p>
         </div>
       </section>
@@ -173,7 +173,7 @@ export default function KneeOsteoarthritisPage() {
               <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 transition-colors flex justify-between items-center">
                   {faq.q}
-                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed text-sm">{faq.a}</div>}
               </div>
@@ -195,7 +195,7 @@ export default function KneeOsteoarthritisPage() {
             {[
               { q: "Can knee osteoarthritis be reversed without surgery?", a: "Grade 1–3 knee OA can be reversed with the right protocol. OPTM's AI-guided phyto-molecular therapy targets the root causes — inflammation, metabolic dysfunction, and muscle weakness — with 89% of patients avoiding surgery. Grade 4 bone-on-bone typically requires surgical evaluation." },
               { q: "What is the fastest way to get relief from knee osteoarthritis pain?", a: "Pain relief begins within 2–3 weeks of starting OPTM's protocol through targeted anti-inflammatory compounds (curcumin-phospholipid, boswellic acids) and activity modification. Long-term reversal requires 12–16 weeks for structural repair to show on MRI." },
-              { q: "Where can I get non-surgical knee OA treatment near me?", a: "OPTM Healthcare offers non-surgical knee OA treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹990 assessment for full biomarker and imaging evaluation." },
+              { q: "Where can I get non-surgical knee OA treatment near me?", a: "OPTM Healthcare offers non-surgical knee OA treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book an assessment for full biomarker and imaging evaluation." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-blue-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-blue-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -205,9 +205,9 @@ export default function KneeOsteoarthritisPage() {
           </div>
           <div className="grid sm:grid-cols-4 gap-4 text-center">
             {[
-              { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
-              { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
-              { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
+              { city: "Delhi", href: "/delhi", phone: "+91-11-4059-5555" },
+              { city: "Kolkata", href: "/kolkata", phone: "+91-33-4008-5555" },
+              { city: "Panchkula", href: "/panchkula", phone: "+91-99886-23407" },
             ].map(({ city, href, phone }) => (
               <Link key={city} to={href} className="bg-white rounded-xl border border-blue-200 p-4 hover:border-blue-400 hover:shadow-md transition-all">
                 <div className="font-bold text-blue-700 mb-1">{city}</div>
@@ -236,8 +236,8 @@ export default function KneeOsteoarthritisPage() {
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-4">Before You Agree to Surgery, Get a Second Opinion</h2>
-          <p className="text-blue-100 mb-8">For ₹990 — 40+ biomarker tests + expert consultation + personalised report.</p>
+          <h2 className="text-3xl font-bold mb-4">Before You Agree to Replacement, Let Us Grade the Joint Properly</h2>
+          <p className="text-blue-100 mb-8">60+ biomarker tests, imaging review, and a written answer: reversible, or surgical.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-xl">
             Book My Assessment
           </button>
@@ -250,3 +250,4 @@ export default function KneeOsteoarthritisPage() {
     </div>
   );
 }
+

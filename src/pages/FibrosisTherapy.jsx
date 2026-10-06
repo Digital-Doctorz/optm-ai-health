@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { useLanguage } from '../components/hooks/useLanguage';
 import { Phone, CheckCircle, Activity, ShieldCheck} from 'lucide-react';
 import ImageOptimizer from '../components/ImageOptimizer';
@@ -25,7 +25,7 @@ export default function FibrosisTherapy() {
   const faqData = [
     {
       question: "What is muscle fibrosis?",
-      answer: "Muscle fibrosis is the formation of excess fibrous connective tissue (scar tissue) in muscle, leading to stiffness, pain, and reduced range of motion."
+      answer: "Extra scar laid down inside muscle. The muscle gets stiff, hurts, and will not lengthen. Stretching a rope of scar does not make it muscle again."
     },
     {
       question: "Can fibrosis be reversed naturally?",
@@ -199,12 +199,12 @@ export default function FibrosisTherapy() {
           <h2 className="text-3xl font-bold text-center mb-12">Conditions Treated with Fibrosis Therapy</h2>
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { title: "Frozen Shoulder", desc: "Adhesive capsulitis caused by fibrotic thickening of the shoulder joint capsule, restricting movement and causing chronic pain." },
-              { title: "Post-Surgical Scarring", desc: "Knee replacement, ACL repair, C-section, and other surgeries that produce adhesions limiting range of motion." },
-              { title: "Plantar Fasciitis", desc: "Fibrotic degeneration of the plantar fascia causing heel pain that resists conventional treatment." },
-              { title: "Chronic Back Pain", desc: "Muscle fibrosis in the para-spinal muscles leading to stiffness, reduced mobility, and persistent discomfort." },
-              { title: "Dupuytren's Contracture", desc: "Fibrotic thickening of the palmar fascia causing finger contractures that limit hand function." },
-              { title: "Sports Injuries", desc: "Repetitive strain and trauma-induced fibrosis in athletes that impairs performance and increases injury risk." }
+              { title: "Frozen Shoulder", desc: "The capsule around the shoulder has turned to scar. You cannot raise the arm. Sleeping on that side is over." },
+              { title: "Post-Surgical Scarring", desc: "Knee replacement, ACL, C-section. The incision closed. The layers underneath glued together. That is why it still will not bend." },
+              { title: "Plantar Fasciitis", desc: "The band under the foot has fibrotic spots. First step in the morning feels like a nail. Stretching it has not worked." },
+              { title: "Chronic Back Pain", desc: "Paraspinal muscle that has scarred. Stiff, sore, and it does not 'release' with a spa massage." },
+              { title: "Dupuytren's Contracture", desc: "Palmar fascia thickening until a finger will not straighten. Early cases respond. Late contracture may still need a hand surgeon." },
+              { title: "Sports Injuries", desc: "Repeated strain laying down scar in the muscle. Power drops. The next injury is waiting." },
             ].map((condition, i) => (
               <div key={i} className="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:shadow-md transition-shadow">
                 <h3 className="text-lg font-bold text-gray-900 mb-2">{condition.title}</h3>
@@ -221,10 +221,10 @@ export default function FibrosisTherapy() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold text-center mb-8">Why Early Fibrosis Treatment Matters</h2>
             <p className="text-lg text-gray-600 leading-relaxed mb-6">
-              Fibrosis is a progressive condition. When left untreated, scar tissue continues to accumulate and contract, pulling surrounding tissues out of alignment and creating a cascade of compensatory problems. A frozen shoulder can lead to neck pain, which causes headaches, which affects sleep — all because the original fibrotic process was never addressed.
+              Scar keeps laying down if you leave it. It contracts. Neighbouring tissue gets pulled. Frozen shoulder becomes neck pain becomes a headache becomes no sleep. The original scar was never treated.
             </p>
             <p className="text-lg text-gray-600 leading-relaxed mb-6">
-              The OPTM approach intervenes early by identifying fibrosis through AI biomarker analysis before it becomes clinically apparent. Our inflammatory markers and connective tissue turnover indicators can detect fibrotic activity months or years before stiffness and pain become severe, enabling preventive treatment that preserves mobility.
+              Inflammatory and connective-tissue turnover markers can flag fibrotic activity before you are locked. That is when this is easiest. Waiting until you cannot raise the arm is a harder version of the same job.
             </p>
             <div className="bg-white p-6 rounded-xl border border-green-200">
               <h3 className="text-xl font-bold text-gray-900 mb-3">Key Signs You May Have Fibrosis</h3>
@@ -249,7 +249,7 @@ export default function FibrosisTherapy() {
               <div key={i} className="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-100 transition-colors flex justify-between items-center">
                   {faq.question}
-                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed">{faq.answer}</div>}
               </div>
@@ -279,3 +279,4 @@ export default function FibrosisTherapy() {
     </>
   );
 }
+

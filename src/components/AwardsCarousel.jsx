@@ -2,6 +2,12 @@ import React from 'react';
 
 const awards = [
   {
+    logo: '/Scientist-of-the-year-Dr-Apurba-Ganguly.png',
+    quote: '"Best Scientist of the Year"',
+    source: 'Scientific Laurels',
+    alt: 'Best Scientist of the Year Award by Scientific Laurels for Dr. Apurba Ganguly',
+  },
+  {
     logo: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/28221562c_image.png',
     quote: '"Best Medical Practice"',
     source: 'European Medical Association',
@@ -34,12 +40,14 @@ export default function AwardsCarousel() {
       {/* Desktop View - Static Aligned Grid */}
       <div className="hidden lg:block">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8 items-center">
+          <div className="flex items-stretch justify-between gap-4 lg:gap-6">
             {awards.map((award, index) => (
-              <div key={index} className="flex flex-col items-center text-center space-y-4 group">
+              <div key={index} className="flex-1 basis-0 min-w-0 flex flex-col items-center text-center space-y-4 group">
                 <img 
                   src={award.logo} 
                   alt={award.alt}
+                  width="128"
+                  height="64"
                   className="h-16 w-auto object-contain filter grayscale group-hover:grayscale-0 transition-all duration-300"
                   loading="lazy"
                   onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
@@ -65,19 +73,21 @@ export default function AwardsCarousel() {
           style={{ WebkitOverflowScrolling: 'touch' }}
         >
           <div 
-            className="flex animate-scroll-fast"
+            className="flex animate-scroll-fast space-x-3"
           >
             {/* Duplicate for seamless loop */}
             {[...awards, ...awards].map((award, index) => (
-              <div key={index} className="flex-shrink-0 flex items-center space-x-4 mx-6 group min-w-[280px]">
+              <div key={index} className="flex-shrink-0 flex flex-col items-center text-center space-y-3 group min-w-0">
                 <img 
                   src={award.logo} 
                   alt={award.alt}
-                  className="h-12 w-16 object-contain filter grayscale group-hover:grayscale-0 transition-all duration-300 flex-shrink-0"
+                  width="64"
+                  height="48"
+                  className="h-12 w-auto object-contain filter grayscale group-hover:grayscale-0 transition-all duration-300"
                   loading="lazy"
                   onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
                 />
-                <div className="min-w-[240px]">
+                <div className="w-full">
                   <p className="font-semibold text-foreground text-sm leading-tight group-hover:text-primary transition-colors">
                     {award.quote}
                   </p>

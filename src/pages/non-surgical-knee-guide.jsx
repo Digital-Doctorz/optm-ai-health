@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Phone, Shield, Activity, Brain, Leaf } from 'lucide-react';
@@ -10,7 +10,7 @@ const schema = {
   "@context": "https://schema.org",
   "@type": ["MedicalWebPage", "FAQPage"],
   "name": "Ultimate Guide to Non-Surgical Knee Pain Relief – OPTM Healthcare",
-  "description": "Comprehensive guide to avoiding knee replacement surgery. Covers all knee conditions, non-surgical treatment options, regenerative medicine, and OPTM's AI-guided approach.",
+  "description": "Guide to avoiding knee replacement. Covers OA, bursitis, tendonitis, cartilage damage, and OPTM's non-surgical protocol.",
   "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".voice-answer", ".voice-snippet"] },
   "about": { "@type": "MedicalCondition", "name": "Knee Pain" },
   "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
@@ -26,7 +26,7 @@ const clusterPages = [
   { href: "/knee-oa-natural-treatment", title: "Can Knee OA Be Reversed Naturally?", desc: "Evidence that Grade 1–3 osteoarthritis can be reversed without surgery or steroids.", tag: "Most Popular" },
   { href: "/cartilage-regeneration-knee", title: "How to Regenerate Knee Cartilage", desc: "The science behind cartilage regrowth and the phyto-molecular compounds that trigger it.", tag: "Science Deep-Dive" },
   { href: "/avoid-knee-replacement", title: "5 Non-Surgical Alternatives to Knee Replacement", desc: "Real options backed by clinical research — beyond painkillers and physiotherapy.", tag: "Action Guide" },
-  { href: "/knee-pain-treatment-delhi", title: "Knee Pain Treatment Delhi", desc: "South Extension clinic: non-surgical protocols, AI diagnostics, same-week appointments.", tag: "Delhi" },
+  { href: "/knee-pain-treatment", title: "Knee Pain Treatment", desc: "South Extension clinic: non-surgical protocols, AI diagnostics, same-week appointments.", tag: "Delhi" },
   { href: "/phytotherapy-knee-pain", title: "Phytotherapy for Knee Pain", desc: "How plant-based compounds reverse inflammation, stimulate healing, and eliminate pain.", tag: "Natural Science" },
 ];
 
@@ -75,11 +75,11 @@ export default function NonSurgicalKneeGuide() {
               <span className="text-green-200">Non-Surgical Knee Pain Relief</span>
             </h1>
             <p className="text-xl text-green-100 max-w-3xl mx-auto mb-8">
-              Before agreeing to knee replacement surgery, read this. OPTM's 35-year clinical research has helped 50,000+ patients eliminate knee pain permanently — without going under the knife.
+              Read this before you agree to replacement. 10,000+ patients. 35 years. 89% of Grade 1–3 OA skipped the OT. Replacement still has a place — usually later, and for fewer people than are currently booked for it.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
-                Book ₹990 Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call +91-9555-9555-95
@@ -92,7 +92,7 @@ export default function NonSurgicalKneeGuide() {
       {/* Stats */}
       <div className="bg-green-50 border-b border-green-100">
         <div className="max-w-6xl mx-auto px-4 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-          {[["89%", "Surgery Avoided"], ["50,000+", "Patients Treated"], ["35 Years", "Clinical Research"], ["Grade 1–3", "OA Reversible"]].map(([val, label]) => (
+          {[["89%", "Surgery Avoided"], ["10,000+", "Patients Treated"], ["35 Years", "Clinical Research"], ["Grade 1–3", "OA Reversible"]].map(([val, label]) => (
             <div key={label}>
               <div className="text-2xl font-bold text-green-700">{val}</div>
               <div className="text-sm text-gray-600">{label}</div>
@@ -106,13 +106,13 @@ export default function NonSurgicalKneeGuide() {
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">Why Surgery Shouldn't Be Your First Answer</h2>
           <p className="text-gray-700 leading-relaxed mb-6 text-lg">
-            Knee replacement surgery (total knee arthroplasty) is one of the most performed orthopaedic procedures in India — yet studies show that up to <strong>34% of patients are dissatisfied with outcomes</strong> within 5 years. Common reasons include continued pain, limited range of motion, and the need for revision surgery.
+            Knee replacement is one of the most common orthopaedic operations in India. Up to <strong>34% of patients are unhappy with the result</strong> within 5 years. Pain still there. Stiff. Some need a revision.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
-            The deeper problem: <strong>surgery addresses the result of degeneration, not the cause</strong>. Without correcting the underlying metabolic dysfunction, inflammation pathways, and muscular imbalances, even a replaced joint will continue to degrade.
+            Surgery replaces the worn surface. It does not fix the inflammation, the metabolism, or the weak muscle that wore it. Leave those alone and the other knee, or the tissues around the implant, keep the same problem.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
-            OPTM's approach is different. We use 60+ biomarker diagnostics to find <em>why</em> your cartilage is breaking down, then deploy phyto-molecular compounds and movement protocols that reverse that process at the cellular level.
+            We run 60+ blood markers to find why the cartilage is breaking down, then treat that biology and rebuild the muscle. Replacement remains an option for Grade 4 with deformity. It should not be the opening bid for Grade 2.
           </p>
           <div className="grid sm:grid-cols-3 gap-5 mt-10">
             {[
@@ -219,7 +219,7 @@ export default function NonSurgicalKneeGuide() {
               <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 transition-colors flex justify-between items-center">
                   {faq.q}
-                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed text-sm">{faq.a}</div>}
               </div>
@@ -251,9 +251,9 @@ export default function NonSurgicalKneeGuide() {
           </div>
           <div className="grid sm:grid-cols-4 gap-4 text-center">
             {[
-              { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
-              { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
-              { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
+              { city: "Delhi", href: "/delhi", phone: "+91-11-4059-5555" },
+              { city: "Kolkata", href: "/kolkata", phone: "+91-33-4008-5555" },
+              { city: "Panchkula", href: "/panchkula", phone: "+91-99886-23407" },
                           ].map(({ city, href, phone }) => (
               <Link key={city} to={href} className="bg-white rounded-xl border border-green-200 p-4 hover:border-green-400 hover:shadow-md transition-all">
                 <div className="font-bold text-green-700 mb-1">{city}</div>
@@ -281,8 +281,8 @@ export default function NonSurgicalKneeGuide() {
       <section className="py-20 bg-gradient-to-r from-green-600 to-emerald-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <Shield className="w-14 h-14 mx-auto mb-5 text-green-200" />
-          <h2 className="text-3xl font-bold mb-4">Get Your Personalised Non-Surgical Knee Plan</h2>
-          <p className="text-green-100 mb-8 text-lg">₹990 includes 40+ biomarker tests, expert consultation, and a written treatment roadmap. Available at all 4 clinics.</p>
+          <h2 className="text-3xl font-bold mb-4">Get a Written Plan — Including If Surgery Is Still the Right Call</h2>
+          <p className="text-green-100 mb-8 text-lg">60+ biomarker tests, consultation, and a roadmap. Delhi, Kolkata, and Panchkula.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
             Book My Assessment
           </button>
@@ -295,3 +295,5 @@ export default function NonSurgicalKneeGuide() {
     </div>
   );
 }
+
+

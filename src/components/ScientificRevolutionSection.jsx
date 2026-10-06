@@ -40,7 +40,7 @@ export default function ScientificRevolutionSection() {
           },
           "image": {
             "@type": "ImageObject",
-            "url": "https://optmhealthcare.com/banner%201.jpeg",
+            "url": "https://optmhealthcare.com/banner-1.jpeg",
             "caption": "OPTM Healthcare — non-surgical knee pain treatment with AI biomarker diagnostics and phyto-molecular therapy by Dr. Apurba Ganguly",
             "width": 1200,
             "height": 630,
@@ -68,9 +68,9 @@ export default function ScientificRevolutionSection() {
           className="pt-8 mb-12"
         >
           <picture>
-            <source srcSet="/banner 1.jpeg" type="image/jpeg" />
+            <source srcSet="/banner-1.jpeg" type="image/jpeg" />
             <img
-              src="/banner 1.jpeg"
+              src="/banner-1.jpeg"
               alt="OPTM Healthcare — non-surgical knee pain treatment with AI biomarker diagnostics and phyto-molecular therapy by Dr. Apurba Ganguly"
               width="1200"
               height="630"
@@ -167,7 +167,7 @@ export default function ScientificRevolutionSection() {
                 Skeptical? Good. We'd Rather Prove It Than Pitch It.
               </h3>
               <p className="text-primary-fixed mb-10 text-lg md:text-xl max-w-4xl mx-auto leading-relaxed">
-                We don't ask you to believe us. We ask you to come in for ₹990, let our AI run 40+ biomarker tests on your blood, and see with your own eyes what's actually driving your pain. Then we'll talk. Most patients walk out of that first session understanding their body better than they have in years — and finally feeling hope.
+                We don't ask you to believe us. We ask you to come in for an assessment, let our AI run 60+ biomarker tests on your blood, and see with your own eyes what's actually driving your pain. Then we'll talk. Most patients walk out of that first session understanding their body better than they have in years — and finally feeling hope.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">

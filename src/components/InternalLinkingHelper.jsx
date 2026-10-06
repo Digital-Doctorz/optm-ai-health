@@ -19,22 +19,16 @@ export const keywordUrls = {
   "Our Treatment Process": "/our-process",
   
   // Location-based keywords
-  "Pain Management Delhi": "/pain-management-delhi",
-  "Pain Management Kolkata": "/pain-management-kolkata", 
+  "Pain Management": "/pain-management",
+  "Pain Management Delhi": "/pain-management",
+  "Pain Management Kolkata": "/pain-management",
+  "Pain Management Panchkula": "/pain-management",
   
-  // Condition-specific keywords - Delhi
-  "Osteoarthritis Treatment Delhi": "/delhi-osteoarthritis-clinic",
-  "Slipped Disc Treatment Delhi": "/best-slipped-disc-treatment-delhi",
-  "Knee Pain Treatment Delhi": "/knee-joint-degeneration-therapy-delhi",
-  "Migraine Treatment Delhi": "/migraine-specialist-delhi",
-  "Back Pain Treatment Delhi": "/chronic-back-pain-treatment-delhi",
-  
-  // Condition-specific keywords - Kolkata  
-  "Osteoarthritis Treatment Kolkata": "/kolkata-osteoarthritis-clinic",
-  "Slipped Disc Treatment Kolkata": "/best-slipped-disc-treatment-kolkata", 
-  "Knee Pain Treatment Kolkata": "/knee-joint-degeneration-therapy-kolkata",
-  "Migraine Treatment Kolkata": "/migraine-specialist-kolkata",
-  "Back Pain Treatment Kolkata": "/chronic-back-pain-treatment-kolkata",
+  // Condition-specific keywords - All cities
+  "Osteoarthritis Treatment": "/osteoarthritis-clinic",
+  "Slipped Disc Treatment": "/best-slipped-disc-treatment",
+  "Knee Pain Treatment": "/knee-joint-degeneration-therapy",
+  "Back Pain Treatment": "/chronic-back-pain-treatment",
   
   // Blog and content keywords
   "Health Blog": "/blog",

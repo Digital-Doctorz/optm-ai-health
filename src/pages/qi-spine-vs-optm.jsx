@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Phone, Shield, CheckCircle, Minus } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
@@ -14,7 +14,7 @@ const faqs = [
   { q: "Does QI Spine use AI diagnostics?", a: "QI Spine uses Digital Spine Analysis (DSA), a mechanical spine function test. OPTM uses AI-powered blood biomarker analysis testing 60+ markers — including cytokines, muscle age biomarkers, and metabolic indicators — which provides deeper biological insight than mechanical testing alone." },
   { q: "Does QI Spine offer phyto-molecular therapy?", a: "No. QI Spine's approach is based on mechanical rehabilitation, physiotherapy, and Frequency Specific Micro-currents. OPTM is the only clinic in India combining AI biomarker diagnostics with standardised phyto-molecular therapy using pharmaceutical-grade plant compounds." },
   { q: "Which clinic should I choose for knee pain — QI Spine or OPTM?", a: "QI Spine specialises in spine and neck conditions only. For knee pain, osteoarthritis, frozen shoulder, sciatica, or joint conditions, OPTM is the appropriate choice as we treat the full musculoskeletal system." },
-  { q: "Is OPTM or QI Spine more affordable?", a: "QI Spine's consultation fee is ₹500-1,000 with a free first appointment. OPTM's initial assessment is ₹990 including AI biomarker diagnostics. Full treatment costs depend on your condition; OPTM's phyto-molecular therapy typically costs ₹15,000-50,000 for a complete protocol." },
+  { q: "Is OPTM or QI Spine more affordable?", a: "QI Spine's consultation fee is ₹500-1,000 with a free first appointment. OPTM's initial assessment includes AI biomarker diagnostics. Full treatment costs depend on your condition; OPTM's phyto-molecular therapy typically costs ₹15,000-50,000 for a complete protocol." },
 ];
 
 export default function QiSpineVsOptm() {
@@ -73,7 +73,7 @@ export default function QiSpineVsOptm() {
               "@type": "MedicalBusiness",
               "name": "OPTM Healthcare",
               "description": "Full musculoskeletal pain management treating spine, knee, shoulder, joints, and sports injuries. Uses AI biomarker diagnostics (60+ markers) and phyto-molecular therapy for biological root-cause treatment.",
-              "foundingDate": "2011",
+              "foundingDate": "1999",
               "medicalSpecialty": "Non-Surgical Pain Management",
               "availableService": ["AI Biomarker Diagnostics", "Phyto-Molecular Therapy", "Movement RX", "BioMusculo Index"]
             }
@@ -90,14 +90,14 @@ export default function QiSpineVsOptm() {
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
               QI Spine vs OPTM Healthcare:{" "}
-              <span className="text-blue-200">Which Is Right for You?</span>
+              <span className="text-blue-200">Comparison of Non-Surgical Spine Clinics</span>
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto mb-8">
-              Both QI Spine and OPTM offer non-surgical pain treatment, but their approaches differ significantly. Here's an honest, side-by-side comparison to help you decide.
+              Both treat pain without an operation. QI Spine is a spine-rehab clinic with mechanical testing. OPTM is a full-musculoskeletal clinic that starts with a blood panel. Different tools. Different patients they fit.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg">
-                Book ₹990 Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -132,12 +132,12 @@ export default function QiSpineVsOptm() {
                 <h3 className="text-xl font-bold text-gray-900">OPTM Healthcare</h3>
               </div>
               <div className="space-y-3 text-sm text-gray-600">
-                <p><strong>Founded:</strong> 2011</p>
+                <p><strong>Founded:</strong> 1999</p>
                 <p><strong>Focus:</strong> Full musculoskeletal — spine, knee, shoulder, joints, chronic pain</p>
                 <p><strong>Clinics:</strong> Delhi, Kolkata, Panchkula</p>
                 <p><strong>Approach:</strong> AI biomarker diagnostics + phyto-molecular therapy + Movement RX</p>
                 <p><strong>Patients:</strong> 1,00,000+</p>
-                <p><strong>Assessment:</strong> ₹990 (includes AI biomarker test + consultation)</p>
+                <p><strong>Assessment:</strong> ₹ (includes AI biomarker test + consultation)</p>
               </div>
             </div>
           </div>
@@ -148,7 +148,7 @@ export default function QiSpineVsOptm() {
       <section className="py-16 bg-white">
         <div className="max-w-6xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-gray-900 mb-4">Detailed Comparison</h2>
-          <p className="text-gray-600 mb-10">How QI Spine and OPTM compare across key dimensions that matter for your recovery.</p>
+          <p className="text-gray-600 mb-10">Same city, different method. Read the row that matches the pain you actually have.</p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border border-gray-200 rounded-xl overflow-hidden">
               <thead>
@@ -169,7 +169,7 @@ export default function QiSpineVsOptm() {
                   { dim: "Bioavailable Compounds", qi: "None — no plant-based molecular therapy", optm: "Standardised pharmaceutical-grade compounds: 29x bioavailable curcumin, ≥30% AKBA boswellic acids", adv: "OPTM" },
                   { dim: "Surgery Recommendation", qi: "100% non-surgical; surgery only if necessary", optm: "100% non-surgical; never recommends surgery", adv: "Tie" },
                   { dim: "Clinic Network", qi: "22 clinics across 5 metro cities", optm: "3 clinics in Delhi, Kolkata, Panchkula", adv: "QI Spine" },
-                  { dim: "Consultation Cost", qi: "₹500-1,000 (free first visit)", optm: "₹990 (includes full AI biomarker test)", adv: "QI Spine" },
+                  { dim: "Consultation Cost", qi: "₹500-1,000 (free first visit)", optm: "₹ (includes full AI biomarker test)", adv: "QI Spine" },
                   { dim: "Evidence Base", qi: "95% success rate for spine conditions", optm: "94-97% success across all conditions; AI-validated outcomes; published research", adv: "Tie" },
                 ].map((row, i) => (
                   <tr key={i} className="border-t border-gray-100">
@@ -238,10 +238,10 @@ export default function QiSpineVsOptm() {
           <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">What OPTM Does That QI Spine Doesn't</h2>
           <div className="space-y-6">
             {[
-              { title: "AI Biomarker Diagnostics", desc: "QI Spine uses mechanical testing (spine flexibility and strength). OPTM tests 60+ blood biomarkers to identify exactly what is driving your pain — inflammation, muscle age, metabolic dysfunction, or immune response." },
-              { title: "Phyto-Molecular Therapy", desc: "No clinic in India besides OPTM uses standardised, pharmaceutical-grade phyto-molecular compounds. While QI Spine offers physiotherapy and micro-currents, OPTM delivers targeted plant compounds with proven bioavailability and clinical evidence." },
-              { title: "Full-Body Coverage", desc: "QI Spine treats spine conditions only. OPTM treats the entire musculoskeletal system — from cervical spine to ankle — making it the right choice for patients with multiple pain sites." },
-              { title: "Biomarker Monitoring", desc: "OPTM tracks your progress through repeat biomarker tests that objectively measure inflammation reduction, muscle age improvement, and metabolic correction. QI Spine relies on subjective pain scales and mechanical re-assessment." },
+              { title: "AI Biomarker Diagnostics", desc: "QI Spine measures how the spine moves. OPTM measures blood: 60+ markers for inflammation, muscle age, metabolism, immune activity. Mechanical testing and blood chemistry answer different questions. If your pain is mostly a movement problem, DSA is a fit. If the scan is 'normal' and you still hurt, the chemistry is the missing piece." },
+              { title: "Phyto-Molecular Therapy", desc: "QI Spine treats with physiotherapy and micro-currents. OPTM adds isolated plant compounds at a set dose (for example 29×-bioavailable curcumin, ≥30% AKBA boswellic acids). That is a drug-like plant fraction, not a kitchen herb, and not a substitute for good rehab." },
+              { title: "Full-Body Coverage", desc: "QI Spine is a spine and neck clinic. OPTM treats spine, knee, shoulder, joints, and sports injuries. If the only problem is a lumbar disc and you live near a QI clinic, that specialism is a feature. If the knee and the back are both involved, you need a clinic that will look at both." },
+              { title: "Biomarker Monitoring", desc: "OPTM repeats the blood panel to see whether inflammation and muscle age actually moved. QI Spine re-tests movement and pain scores. Both are legitimate follow-up. They measure different things." },
             ].map((item, i) => (
               <div key={i} className="bg-gray-50 rounded-xl p-6 border border-gray-200">
                 <div className="flex items-start gap-4">
@@ -266,7 +266,7 @@ export default function QiSpineVsOptm() {
               <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-100 transition-colors flex justify-between items-center">
                   {faq.q}
-                  <span className="text-blue-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                  <span className="text-blue-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed text-sm">{faq.a}</div>}
               </div>
@@ -279,8 +279,8 @@ export default function QiSpineVsOptm() {
       <section className="py-20 bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <Shield className="w-14 h-14 mx-auto mb-5 text-blue-200" />
-          <h2 className="text-3xl font-bold mb-4">Get an AI-Powered Second Opinion</h2>
-          <p className="text-blue-100 mb-8">₹990 includes 60+ biomarker tests + AI diagnostics + personalised treatment plan. No referral needed.</p>
+          <h2 className="text-3xl font-bold mb-4">Want the blood-panel version of a second opinion?</h2>
+          <p className="text-blue-100 mb-8">60+ marker tests, software analysis, a written plan. No referral. If QI Spine already fits you, stay there.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-xl">
             Book My Assessment
           </button>
@@ -291,3 +291,5 @@ export default function QiSpineVsOptm() {
     </div>
   );
 }
+
+

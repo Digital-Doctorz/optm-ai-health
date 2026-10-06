@@ -4,9 +4,9 @@ import { motion } from 'framer-motion';
 const STAT_SETS = {
   'AI in Healthcare': [
     { value: '97%', label: 'Diagnostic Accuracy', sub: 'vs 60% for imaging alone' },
-    { value: '14+', label: 'Biomarkers Analysed', sub: 'per patient profile' },
+    { value: '60+', label: 'Biomarkers Analysed', sub: 'per patient profile' },
     { value: '48hrs', label: 'Result Turnaround', sub: 'from blood draw to protocol' },
-    { value: '₹990', label: 'Initial Assessment', sub: 'Includes checkup, diagnosis, consultation & registration' },
+    { value: '1 Visit', label: 'Initial Assessment', sub: 'Includes checkup, diagnosis, consultation & registration' },
   ],
   'Treatment Guide': [
     { value: '94%', label: 'Success Rate', sub: 'Grade 3 OA — 42-day protocol' },
@@ -16,19 +16,19 @@ const STAT_SETS = {
   ],
   'Medical Research': [
     { value: '120+', label: 'Peer-Reviewed Papers', sub: 'international journals' },
-    { value: '35+', label: 'Years of Research', sub: 'clinical practice since 1989' },
+    { value: '35+', label: 'Years of Research', sub: 'clinical practice since 1999' },
     { value: '1.2L+', label: 'Patient Cases', sub: 'in longitudinal dataset' },
     { value: '25+', label: 'Expert Centres', sub: 'globally recognised' },
   ],
   'Patient Stories': [
-    { value: '1.2L+', label: 'Patients Restored', sub: 'since 1989' },
+    { value: '1.2L+', label: 'Patients Restored', sub: 'since 1999' },
     { value: '92.4%', label: 'Success Rate', sub: 'clinical audits' },
     { value: '89%', label: 'Avoid Surgery', sub: 'after OPTM protocol' },
-    { value: '₹990', label: 'First Step', sub: 'AI diagnostic assessment' },
+    { value: '1 Visit', label: 'First Step', sub: 'AI diagnostic assessment' },
   ],
   'Clinical Insights': [
     { value: '60%', label: 'Imaging Accuracy', sub: 'misses metabolic root cause' },
-    { value: '14+', label: 'Biomarkers', sub: 'reveal the real diagnosis' },
+    { value: '60+', label: 'Biomarkers', sub: 'reveal the real diagnosis' },
     { value: '37%', label: 'Diagnostic Gap', sub: 'conventional vs OPTM' },
     { value: '3x', label: 'Faster Recovery', sub: 'with precision diagnosis' },
   ],
@@ -36,7 +36,7 @@ const STAT_SETS = {
     { value: '3', label: 'Clinic Locations', sub: 'Delhi, Kolkata, Panchkula' },
     { value: '10K+', label: 'Local Patients', sub: 'per clinic annually' },
     { value: 'Same Week', label: 'Appointments', sub: 'all three clinics' },
-    { value: '₹990', label: 'Initial Assessment', sub: 'Includes checkup, diagnosis, consultation & registration' },
+    { value: '1 Visit', label: 'Initial Assessment', sub: 'Includes checkup, diagnosis, consultation & registration' },
   ],
   'Sports Medicine': [
     { value: '21 Days', label: 'Avg Return to Sport', sub: 'vs 6–8 weeks conventional' },

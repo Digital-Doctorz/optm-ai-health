@@ -1,23 +1,24 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Star, Quote, Phone } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import EvidenceBlock from '../components/EvidenceBlock';
 
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
   "name": "Patient Stories – OPTM Healthcare",
-  "description": "Real patient testimonials from OPTM Healthcare. Watch video stories of patients who avoided surgery and found lasting relief through our non-surgical protocols.",
+  "description": "Video stories from OPTM patients. People who skipped a replacement date and went through the non-surgical protocol instead.",
   "about": { "@type": "MedicalOrganization", "name": "OPTM Healthcare" }
 };
 
 const stories = [
   { id: "ppkCZRvpgvI", name: "Sri Sunil Shastri", age: "65", location: "Delhi", condition: "Knee Pain", category: "knee", quote: "Within 15 days, I felt five years younger. His therapy is nothing short of a blessing for those living with chronic pain." },
 
-  { id: "udzLFMiYb4Y", name: "Press Conference Patient", age: "55", location: "OPTM Clinic", condition: "Chronic Pain", category: "back", quote: "Watch the press conference where patients share their incredible recovery journeys with OPTM's natural treatment." },
+  { id: "udzLFMiYb4Y", name: "Press Conference Patient", age: "55", location: "OPTM Clinic", condition: "Chronic Pain", category: "back", quote: "Press conference footage: patients describing what changed after the non-surgical protocol." },
   { id: "hcDEnkWIn5E", name: "Susama Paul", age: "56", location: "Kolkata", condition: "Osteoarthritis", category: "knee", quote: "I was diagnosed with severe osteoarthritis. OPTM's non-surgical treatment helped me recover and get back to my normal life." },
   { id: "7lqhVo2wyB0", name: "Ms. Reenu", age: "50", location: "Delhi", condition: "Joint Pain & Knee Osteoarthritis", category: "knee", quote: "The joint pain and osteoarthritis were making daily tasks impossible. OPTM changed everything for me and restored my mobility." },
   { id: "4NmyRp7E-KU", name: "Ms. Ruchi", age: "45", location: "Delhi", condition: "Muscle Pain & Dystrophy", category: "back", quote: "Living with muscle pain and dystrophy was a constant struggle. Finding OPTM gave me a new lease on life." },
@@ -39,8 +40,8 @@ export default function PatientStoriesPage() {
   return (
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
-        title="Patient Stories — Real People, Real Results | OPTM Healthcare"
-        description="Watch real patient video testimonials from OPTM Healthcare. 50,000+ patients who avoided surgery, reversed osteoarthritis, and found lasting pain relief. Delhi, Kolkata, and Panchkula."
+        title="Patient Stories — In Their Own Words | OPTM Healthcare"
+        description="Video stories from OPTM patients. 10,000+ treated since 1999. 89% of a 2019–2024 knee cohort avoided replacement. Delhi, Kolkata, and Panchkula."
         keywords="OPTM patient stories, knee replacement avoided, back pain recovery, patient testimonials India, non-surgical recovery stories"
         schemaData={schema}
       />
@@ -51,14 +52,14 @@ export default function PatientStoriesPage() {
         <div className="max-w-6xl mx-auto px-4 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <div className="inline-flex items-center gap-2 bg-white/10 border border-white/20 px-5 py-2 rounded-full text-sm font-semibold mb-6">
-              <Star className="w-4 h-4 text-yellow-400 fill-current" /> Real Patients, Real Results
+              <Star className="w-4 h-4 text-yellow-400 fill-current" /> Patients, on camera, in their own words
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
-              Real Patients, Real Results
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-400 mt-2">Non-Surgical Recovery Journeys from Our Clinics</span>
+              Patient Success Stories: Real Results
+              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-400 mt-2">from Non-Surgical Pain Treatment</span>
             </h1>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto mb-8">
-              Watch real patient video testimonials from OPTM Healthcare. 50,000+ patients who avoided surgery, reversed osteoarthritis, and found lasting pain relief across Delhi, Kolkata, and Panchkula.
+              These are clinic patients, not actors. 10,000+ people treated since 1999. In a 2019–2024 knee cohort, 89% avoided replacement. Watch the videos. Then decide if the bloodwork visit is worth it.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               {filters.map(f => (
@@ -110,6 +111,33 @@ export default function PatientStoriesPage() {
         </div>
       </section>
 
+      {/* Outcomes */}
+      <section className="py-16 bg-white">
+        <div className="max-w-5xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-6">What these visits actually involved</h2>
+          <p className="text-lg text-gray-600 text-center max-w-3xl mx-auto mb-10">
+            Most of the people above had already been told to book a replacement. They did the same three things: a 60+ biomarker assessment, plant-molecular therapy for the biology we found, and Movement RX so the pain did not walk back in. That took weeks, not a weekend.
+          </p>
+          <div className="grid sm:grid-cols-3 gap-6">
+            {[
+              ["10,000+", "Patients treated since 1999"],
+              ["89%", "Avoided knee replacement surgery (2019–2024 cohort)"],
+              ["94–97%", "Reported treatment success (OPTM internal audit)"],
+            ].map(([val, label]) => (
+              <div key={label} className="bg-green-50 rounded-2xl p-6 text-center border border-green-100">
+                <div className="text-3xl font-bold text-green-700 mb-2">{val}</div>
+                <p className="text-sm text-gray-600">{label}</p>
+              </div>
+            ))}
+          </div>
+          <p className="text-xs text-gray-400 text-center mt-6">
+            Outcome figures are drawn from OPTM internal cohort and audit data. Individual results vary — see our{" "}
+            <Link to="/research" className="text-green-600 underline">research</Link> and{" "}
+            <Link to="/bio-musculo-index" className="text-green-600 underline">Bio-Musculo Index</Link> pages for methodology.
+          </p>
+        </div>
+      </section>
+
       {/* Silo Links */}
       <section className="py-12 bg-white text-center">
         <div className="max-w-4xl mx-auto px-4">
@@ -122,14 +150,16 @@ export default function PatientStoriesPage() {
         </div>
       </section>
 
+      <EvidenceBlock />
+
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-green-700 to-emerald-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-4">Your Story Could Be Next</h2>
-          <p className="text-green-100 mb-8 text-lg">Start your non-surgical recovery journey today — ₹990 assessment includes full AI biomarker diagnostics.</p>
+          <h2 className="text-3xl font-bold mb-4">If this sounds like your week, book the assessment</h2>
+          <p className="text-green-100 mb-8 text-lg">The first visit is bloodwork and a written plan. Not a surgery date. Assessment includes the 60+ biomarker panel.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
-              Book ₹990 Assessment
+              Book Assessment
             </button>
             <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
               <Phone className="w-5 h-5" /> Call Now
@@ -144,3 +174,4 @@ export default function PatientStoriesPage() {
     </div>
   );
 }
+

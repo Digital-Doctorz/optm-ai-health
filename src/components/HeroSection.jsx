@@ -22,7 +22,9 @@ const GoldAccent = () => (
   </svg>
 );
 
-export default function HeroSection() {
+const DEFAULT_SEO_H1_PREFIX = 'Non-Surgical Pain Management & Knee, Spine Relief India — ';
+
+export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX } = {}) {
   const { t } = useLanguage();
   const [activeSlide, setActiveSlide] = useState(0);
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -30,7 +32,7 @@ export default function HeroSection() {
   const slides = useMemo(() => [
     {
       eyebrow: "Non-Surgical Pain Management — Rose of Paracelsus Award",
-      headline: "Still In Pain After Years of Treatment?",
+      headline: "Non-Surgical Pain Management for Chronic Pain Relief",
       highlight: "There's a Reason —\nAnd a Fix.",
       subheadline: "Pills, injections, repeat visits — none fix the underlying muscle degeneration destroying your joints. We do. 100,000+ patients healed. 35 years of research. Zero surgery.",
       cta1: t('bookingButton.text'),
@@ -38,15 +40,15 @@ export default function HeroSection() {
     },
     {
       eyebrow: "AI Biomarker Testing — 60+ Markers Standard MRIs Miss",
-      headline: "Your MRI Is Normal But Your Pain Is a 9/10.",
+      headline: "Get a Non-Surgical Second Opinion First",
       highlight: "We Know Exactly Why.",
-      subheadline: "MRIs show structure. They don't show muscle age, cytokine levels, or inflammatory markers — the real drivers of chronic pain. Our AI reads 60+ biomarkers to find what's actually wrong, in one visit, for ₹990.",
+      subheadline: "MRIs show structure. They don't show muscle age, cytokine levels, or inflammatory markers — the real drivers of chronic pain. Our AI reads 60+ biomarkers to find what's actually wrong, in a single visit.",
       cta1: t('bookingButton.text'),
       cta2: t('hero.slide2.cta2')
     },
     {
       eyebrow: "Ministry of AYUSH Recognised — NIH-Published Research",
-      headline: "89% of Our Patients Were Told Surgery Was Their Only Option.",
+      headline: "Advanced Diagnostics That Find What MRI Misses",
       highlight: "They Were Wrong.",
       subheadline: "Plant-derived compounds. Cellular-level healing. No steroids, no scalpels, no side effects. Just your body doing what it was built to do — with the precise biological support it's been missing.",
       cta1: t('bookingButton.text'),
@@ -77,7 +79,7 @@ export default function HeroSection() {
         <div style={{padding:'2rem',color:'#fff',maxWidth:'900px',margin:'0 auto'}}>
           <h2>Non-Surgical Pain Management & Knee, Spine Relief in India</h2>
           <p>OPTM Healthcare: India's leading non-surgical pain management clinics. Rose of Paracelsus — Europe's highest medical honour. 100,000+ patients healed. 35 years of research. Zero surgery. AI biomarker testing — 60+ markers standard MRIs miss. 89% of patients told surgery was their only option avoided it completely.</p>
-          <p>₹990 initial assessment. Clinics in Delhi, Kolkata, and Panchkula.</p>
+          <p>Comprehensive AI biomarker assessment. Clinics in Delhi, Kolkata, and Panchkula.</p>
           <p>Call: <a href="tel:+919555955595" style={{color:'#6ee7b7'}}>+91-9555-9555-95</a></p>
         </div>
       </noscript>
@@ -116,7 +118,7 @@ export default function HeroSection() {
                 {/* Headline */}
                 <div className="space-y-2">
                   <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-4xl xl:text-5xl font-black text-white leading-[1.2] tracking-tight pb-1">
-                    <span className="sr-only">Non-Surgical Pain Management & Knee, Spine Relief India — </span>
+                    <span className="sr-only">{seoH1Prefix}</span>
                     {slides[activeSlide].headline}
                   </h1>
                   <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-4xl xl:text-5xl font-black leading-[1.2] tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-green-300 to-teal-300 whitespace-pre-line pb-1">

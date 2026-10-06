@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { useLanguage } from '../components/hooks/useLanguage';
 
 export default function LanguageTest() {
@@ -86,3 +86,4 @@ export default function LanguageTest() {
     </div>
   );
 }
+

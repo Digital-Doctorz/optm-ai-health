@@ -1,33 +1,34 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Phone, CheckCircle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import EvidenceBlock from '../components/EvidenceBlock';
 
 const conditions = [
   {
     title: "Knee Osteoarthritis",
-    desc: "Cartilage breakdown causing bone-on-bone friction, pain, and stiffness. Affects 22.7% of adults over 40.",
+    desc: "The cartilage that cushions the joint thins. Bone starts grinding on bone. Stairs, sitting down, getting up — all of it hurts. Affects 22.7% of adults over 40.",
     href: "/knee-osteoarthritis",
     color: "blue",
   },
   {
     title: "Knee Bursitis",
-    desc: "Inflammation of fluid-filled sacs (bursae) cushioning the knee joint, causing localised swelling and tenderness.",
+    desc: "A small fluid sac next to the joint swells. The kneecap looks puffy. Direct pressure — kneeling, even a bedsheet — can make you wince.",
     href: "/knee-bursitis",
     color: "purple",
   },
   {
     title: "Knee Tendonitis",
-    desc: "Overuse-related inflammation of the patellar or quadriceps tendon, commonly called 'Jumper's Knee'.",
+    desc: "The tendon below or above the kneecap is irritated from overuse. Often called jumper's knee. Rest alone rarely finishes the job.",
     href: "/knee-tendonitis",
     color: "orange",
   },
   {
     title: "Knee Cartilage Damage",
-    desc: "Focal or diffuse cartilage defects causing pain, locking, and long-term degeneration if untreated.",
+    desc: "A patch of cartilage is worn or torn. The knee can lock, catch, or swell after walking. Left alone, the defect usually widens.",
     href: "/knee-cartilage-damage",
     color: "red",
   },
@@ -37,19 +38,20 @@ const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
   "name": "Knee Pain Treatment – OPTM Healthcare",
-  "description": "Comprehensive non-surgical knee pain treatment hub covering osteoarthritis, bursitis, tendonitis, and cartilage damage. Expert care across Delhi, Kolkata, and Panchkula.",
+  "description": "Non-surgical knee pain treatment covering osteoarthritis, bursitis, tendonitis, and cartilage damage. Clinics in Delhi, Kolkata, and Panchkula.",
   "about": { "@type": "MedicalCondition", "name": "Knee Pain" },
   "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" }
 };
 
 export default function KneePainHub() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
+  const [openFaq, setOpenFaq] = useState(null);
 
   return (
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Knee Pain Treatment Without Surgery | OPTM Healthcare"
-        description="Find the right non-surgical knee pain solution — from osteoarthritis to cartilage damage. OPTM's AI-guided protocols have helped 50,000+ patients avoid surgery."
+        description="Knee pain is not one condition. We diagnose osteoarthritis, bursitis, tendonitis, and cartilage damage, then treat the one you actually have. 10,000+ patients treated without surgery."
         keywords="knee pain treatment, knee pain specialist, non-surgical knee treatment, knee osteoarthritis, knee bursitis, knee tendonitis, knee cartilage"
         schemaData={schema}
       />
@@ -66,15 +68,15 @@ export default function KneePainHub() {
               Knee Pain Doesn't Have to{' '}<br />
               <span className="text-blue-200">Mean Surgery</span>
             </h1>
-            <p className="text-xl text-blue-100 max-w-3xl mx-auto mb-8">
-              89% of our knee patients avoided surgery entirely. Discover which condition is causing your pain and how we treat it — naturally and permanently.
+<p className="text-xl text-blue-100 max-w-3xl mx-auto mb-8">
+              Knee pain is a symptom, not a diagnosis. Osteoarthritis, bursitis, tendonitis, and cartilage damage each need a different plan. 89% of our knee patients avoided surgery. We start by finding which of those four you actually have.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
                 className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg"
               >
-                Book ₹990 Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -87,7 +89,7 @@ export default function KneePainHub() {
       {/* Stats Bar */}
       <div className="bg-blue-50 border-b border-blue-100">
         <div className="max-w-6xl mx-auto px-4 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-          {[["89%", "Surgery Avoided"], ["50,000+", "Knee Patients"], ["35 Years", "Clinical Research"], ["3 Weeks", "Average Relief"]].map(([val, label]) => (
+          {[["89%", "Surgery Avoided"], ["10,000+", "Knee Patients"], ["35 Years", "Clinical Research"], ["3 Weeks", "Average Relief"]].map(([val, label]) => (
             <div key={label}>
               <div className="text-2xl font-bold text-blue-700">{val}</div>
               <div className="text-sm text-gray-600">{label}</div>
@@ -102,7 +104,7 @@ export default function KneePainHub() {
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">What's Causing Your Knee Pain?</h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Different knee conditions need different treatments. Select your condition to learn about symptoms, root causes, and our targeted protocol.
+              Painkillers treat all of these the same way. We don't. Pick the condition that matches what you feel — swelling, grinding, catching, or a sharp tug below the kneecap.
             </p>
           </div>
           <div className="grid sm:grid-cols-2 gap-6">
@@ -122,12 +124,12 @@ export default function KneePainHub() {
       {/* Why OPTM */}
       <section className="py-20 bg-gray-50">
         <div className="max-w-6xl mx-auto px-4">
-          <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">Why OPTM's Approach is Different</h2>
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">What We Actually Do Differently</h2>
           <div className="grid md:grid-cols-3 gap-8">
             {[
-              { title: "AI Biomarker Diagnostics", desc: "60+ biomarkers identify the true root cause — not just what an X-ray can show." },
-              { title: "Phyto-Molecular Therapy", desc: "Plant-based compounds that regenerate tissue and reduce inflammation without steroids." },
-              { title: "Movement RX", desc: "Personalised muscle-rebuilding protocols that restore joint stability permanently." }
+              { title: "AI Biomarker Diagnostics", desc: "A blood panel of 60+ markers. Inflammation, muscle age, cartilage breakdown. An X-ray cannot show any of that." },
+              { title: "Phyto-Molecular Therapy", desc: "Plant compounds at medical doses — not a turmeric capsule from a chemist. They calm joint inflammation without cortisone." },
+              { title: "Movement RX", desc: "The quads that should protect your knee are usually weak. We rebuild them so the joint is not taking every step alone." }
             ].map((item) => (
               <div key={item.title} className="bg-white rounded-xl p-6 shadow-md">
                 <CheckCircle className="w-8 h-8 text-green-500 mb-4" />
@@ -143,15 +145,15 @@ export default function KneePainHub() {
       <section className="py-16 bg-white">
         <div className="max-w-5xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-6">When to See a Knee Specialist</h2>
-          <p className="text-gray-600 text-center max-w-3xl mx-auto mb-10 text-lg">Not all knee pain requires professional care, but these signs indicate it's time for a thorough assessment.</p>
+          <p className="text-gray-600 text-center max-w-3xl mx-auto mb-10 text-lg">A niggle after a long walk can wait. These signs should not.</p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {[
-              { icon: "⚠", title: "Pain Lasting Over 2 Weeks", desc: "If rest, ice, and activity modification haven't resolved your pain within two weeks, the underlying cause likely needs professional diagnosis." },
-              { icon: "🛌", title: "Night Pain or Rest Pain", desc: "Pain that wakes you at night or hurts when you're not bearing weight suggests more than simple overuse — often cartilage damage or inflammatory arthritis." },
-              { icon: "🔒", title: "Knee Locking or Giving Way", desc: "Your knee buckling unexpectedly or catching/locking during movement indicates a mechanical problem — torn meniscus, loose body, or ligament instability." },
-              { icon: "📉", title: "Sudden Swelling After Injury", desc: "Rapid swelling (within hours) after a twist or fall often signals ligament damage, meniscal tear, or fracture and requires prompt imaging." },
-              { icon: "🚶", title: "Difficulty Walking Normally", desc: "Changing your gait to avoid pain creates secondary problems in your hips, back, and opposite knee. Early treatment prevents compensation patterns." },
-              { icon: "💊", title: "Relying on Painkillers Daily", desc: "Daily NSAID or paracetamol use for knee pain masks the underlying problem while it continues to progress. Biomarker testing identifies the true cause." },
+              { icon: "⚠", title: "Pain Lasting Over 2 Weeks", desc: "Ice and rest should settle a simple strain. If it hasn't in two weeks, something in the joint is still inflamed or damaged." },
+              { icon: "🛌", title: "Night Pain or Rest Pain", desc: "Waking at 3am with a throbbing knee is not 'overuse'. That pattern often points to cartilage damage or inflammatory arthritis." },
+              { icon: "🔒", title: "Knee Locking or Giving Way", desc: "If the knee catches, locks, or folds under you on stairs, that is mechanical. Meniscus, a loose fragment, or a ligament that is not holding." },
+              { icon: "📉", title: "Sudden Swelling After Injury", desc: "A knee that balloons within hours of a twist or fall needs imaging. Ligament, meniscus, or fracture until proven otherwise." },
+              { icon: "🚶", title: "Difficulty Walking Normally", desc: "Limping to spare the knee loads the other hip, the back, and the opposite knee. That compensation is how one sore joint becomes three." },
+              { icon: "💊", title: "Relying on Painkillers Daily", desc: "Daily NSAIDs quiet the alarm. They do not stop cartilage from thinning. A biomarker panel tells us what is actually driving the pain." },
             ].map(({ icon, title, desc }) => (
               <div key={title} className="bg-gray-50 rounded-xl p-5 border border-gray-200">
                 <div className="text-2xl mb-3">{icon}</div>
@@ -166,112 +168,123 @@ export default function KneePainHub() {
       {/* Extended Content Section */}
       <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4 prose prose-blue lg:prose-lg text-gray-700">
-          <h2 className="text-3xl font-bold text-gray-900 mb-6">Understanding the Root Causes of Knee Pain</h2>
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">Why Your Knee Hurts — and Why Painkillers Don't Fix It</h2>
           <p className="mb-4">
-            Knee pain is not a single condition; it is a symptom with multiple potential underlying causes. Unfortunately, the traditional medical approach often treats all chronic knee pain with a generic sequence: painkillers, corticosteroid injections, and eventually surgery. At OPTM Healthcare, we recognise that treating knee pain effectively requires precision diagnostics to uncover the exact biological or mechanical failure.
+            Knee pain is not one disease. It is a warning from cartilage, a bursa, a tendon, or the joint lining. Most clinics still run the same sequence anyway: NSAIDs, a cortisone shot, then a date for replacement. That sequence treats the alarm, not the fire.
           </p>
           <p className="mb-4">
-            The knee is a complex hinge joint, comprising bones (femur, tibia, patella), articular cartilage, menisci, ligaments (ACL, PCL, MCL, LCL), and tendons. Pain can originate from structural damage to any of these components or from systemic inflammatory conditions affecting the synovial fluid.
+            The knee is a hinge. Femur, tibia, kneecap. Cartilage and menisci in between. Four ligaments holding it. Tendons pulling it. Pain can start in any of those parts, or in the synovial fluid bathing them. Until you know which one, the treatment is a guess.
           </p>
 
-          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">The Dangers of Masking the Pain</h3>
+          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">What Happens When You Mute the Pain</h3>
           <p className="mb-4">
-            Relying on Non-Steroidal Anti-Inflammatory Drugs (NSAIDs) or paracetamol to manage knee pain creates a dangerous cycle. While these medications temporarily block pain signals to the brain, they do absolutely nothing to halt the underlying tissue degeneration. In fact, by muting the body's natural warning system, patients often overexert the damaged joint, accelerating cartilage breakdown or tendon micro-tears. 
+            NSAIDs and paracetamol block the signal that reaches your brain. They do not stop cartilage from thinning. Once the warning is quiet, people walk farther than the joint can handle. Micro-tears in the tendon keep accumulating. The X-ray six months later looks worse, not better.
           </p>
           <p className="mb-6">
-            Furthermore, long-term use of painkillers poses significant risks to gastrointestinal and cardiovascular health. Corticosteroid injections, while offering temporary relief by aggressively suppressing inflammation, have been shown in multiple clinical studies to actually accelerate cartilage loss over time.
+            Long-term painkillers also hit the stomach and the heart. Cortisone shots can feel like a miracle for a few weeks. They also speed cartilage loss. That is a poor trade if you still have a joint you want to keep.
           </p>
 
-          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">The OPTM Non-Surgical Protocol</h3>
+          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">How We Treat It Instead</h3>
           <p className="mb-4">
-            Our approach shifts the focus from managing symptoms to reversing the pathology. We achieve this through a three-pillared system:
+            We do three things, in order:
           </p>
           <ul className="list-disc pl-6 mb-6 space-y-3">
-            <li><strong>AI-Powered Biomarker Analysis:</strong> Before prescribing any treatment, we conduct a comprehensive assessment measuring over 40 distinct inflammatory and structural biomarkers. This allows us to pinpoint precisely whether your pain is driven by cartilage degradation, tendon inflammation, synovial toxicity, or mechanical overload.</li>
-            <li><strong>Targeted Phyto-Molecular Therapy:</strong> Based on your specific biomarker profile, we administer proprietary plant-derived compounds. These compounds are clinically proven to neutralise inflammatory cytokines (like IL-1β) within the joint capsule and stimulate the cellular repair processes for cartilage and soft tissue.</li>
-            <li><strong>Bio-Mechanical Restoration:</strong> Pain leads to altered movement patterns, which inevitably cause muscular atrophy (particularly in the quadriceps and VMO). Our targeted rehabilitation protocols rebuild joint stability, ensuring that once the tissue heals, the mechanical forces that caused the original injury are permanently corrected.</li>
+            <li><strong>Blood biomarkers first.</strong> Over 40 inflammatory and structural markers. Cartilage breakdown, tendon inflammation, synovial chemistry, mechanical overload — we measure which one is driving your pain before we prescribe anything.</li>
+            <li><strong>Phyto-molecular therapy next.</strong> Plant compounds matched to that profile. They lower inflammatory cytokines such as IL-1β inside the joint and give cartilage and tendon cells the raw material to repair.</li>
+            <li><strong>Then we rebuild the muscle.</strong> Pain changes how you walk. The quadriceps, especially the VMO, waste quickly. Movement RX puts that shock absorber back so the joint is not taking the full load once the tissue has calmed down.</li>
           </ul>
           
           <p className="mb-8">
-            This comprehensive, root-cause approach is why over 89% of our patients with severe knee conditions successfully avoid joint replacement surgery, returning to active, pain-free lives.
+            That is why over <span className="cited-stat">89%</span> <cite className="source-ref"><a href="https://optmhealthcare.com/research#cohort" target="_blank" rel="noopener noreferrer">[Source]</a></cite> of our patients with severe knee conditions skip joint replacement. Not everyone qualifies. Grade 4 bone-on-bone often still needs a surgeon. We will tell you that at the first visit.
           </p>
         </div>
       </section>
 
-      {/* Voice Search Q&A */}
-      <section className="py-16 bg-blue-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <div className="flex items-center gap-3 mb-8">
-            <div className="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center flex-shrink-0">
-              <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 15.2 14.47 17 12 17s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V21c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/></svg>
-            </div>
-            <h2 className="text-2xl font-bold text-gray-900">Quick Answers About Knee Pain</h2>
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">Our Treatment Approach Comparison</h2>
+          <div className="grid md:grid-cols-2 gap-8">
+            <figure className="bg-white rounded-xl p-6 shadow-md">
+              <figcaption className="text-center font-semibold text-gray-900 mb-4">Traditional Approach</figcaption>
+              <div className="space-y-3">
+                <div className="flex items-center gap-3">
+                  <div className="w-3 h-3 rounded-full bg-red-500"></div>
+                  <span className="text-sm text-gray-700">Painkillers (NSAIDs) — quiet the pain, do not heal the joint</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <div className="w-3 h-3 rounded-full bg-red-500"></div>
+                  <span className="text-sm text-gray-700">Corticosteroid injections — short relief, cartilage-loss risk</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <div className="w-3 h-3 rounded-full bg-red-500"></div>
+                  <span className="text-sm text-gray-700">Surgery — last option; 89% of our patients never needed it</span>
+                </div>
+              </div>
+            </figure>
+            <figure className="bg-green-50 rounded-xl p-6 shadow-md border border-green-200">
+              <figcaption className="text-center font-semibold text-gray-900 mb-4">OPTM Approach</figcaption>
+              <div className="space-y-3">
+                <div className="flex items-center gap-3">
+                  <div className="w-3 h-3 rounded-full bg-green-600"></div>
+                  <span className="text-sm text-gray-700">AI biomarker analysis — finds what the X-ray missed</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <div className="w-3 h-3 rounded-full bg-green-600"></div>
+                  <span className="text-sm text-gray-700">Phyto-molecular therapy — calms the joint lining</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <div className="w-3 h-3 rounded-full bg-green-600"></div>
+                  <span className="text-sm text-gray-700">Movement RX — rebuilds the muscle that should protect the joint</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <div className="w-3 h-3 rounded-full bg-green-600"></div>
+                  <span className="text-sm text-gray-700">89% of treated patients avoided replacement</span>
+                </div>
+              </div>
+            </figure>
           </div>
-          <div className="space-y-5 mb-8">
-            {[
-              { q: "What is the most common cause of knee pain?", a: "Knee osteoarthritis is the most common cause, affecting 22.7% of adults over 40. Other common causes include bursitis, tendonitis, cartilage damage, and meniscal tears. OPTM's AI biomarker analysis can identify the specific cause in a single assessment." },
-              { q: "When should I worry about knee pain?", a: "Worry if your pain persists beyond 2 weeks despite rest, occurs at night or while resting, causes knee locking or giving way, or requires daily painkillers. These signs suggest the problem won't resolve on its own and needs professional evaluation." },
-              { q: "Can knee pain go away without treatment?", a: "Mild knee pain from temporary overuse can resolve with rest and ice within 1-2 weeks. However, if the pain is caused by an underlying structural problem — cartilage damage, bursitis, or tendonitis — it typically recurs and worsens without targeted treatment." },
-            ].map(({ q, a }) => (
-              <div key={q} className="bg-white rounded-xl border border-blue-200 p-5 shadow-sm">
-                <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-blue-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
-                <p className="text-gray-700 text-sm leading-relaxed pl-6 voice-snippet">{a}</p>
+        </div>
+      </section>
+
+      <section className="py-16 bg-white">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">Frequently Asked Questions</h2>
+          <div className="space-y-4">
+            {faqs.map((faq, i) => (
+              <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
+                <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 flex justify-between items-center">
+                  {faq.q} <span className="text-blue-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                </button>
+                {openFaq === i && <div className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>}
               </div>
             ))}
           </div>
-          <div className="grid sm:grid-cols-4 gap-4 text-center">
-            {[
-              { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
-              { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
-              { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
-            ].map(({ city, href, phone }) => (
-              <Link key={city} to={href} className="bg-white rounded-xl border border-blue-200 p-4 hover:border-blue-400 hover:shadow-md transition-all">
-                <div className="font-bold text-blue-700 mb-1">{city}</div>
-                <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-blue-600 mt-2 font-medium">Knee Pain Clinic →</div>
-              </Link>
-            ))}
-          </div>
         </div>
       </section>
 
-      {/* Internal Silo Links */}
-      <section className="py-16 bg-white">
-        <div className="max-w-6xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-gray-900 mb-6 text-center">Related Treatment Approaches</h2>
-          <div className="flex flex-wrap justify-center gap-3">
-            {[
-              ["/non-surgical-knee-guide", "Ultimate Non-Surgical Knee Guide"],
-              ["/non-surgical-treatments", "Non-Surgical Treatments"],
-              ["/regenerative-medicine", "Regenerative Medicine"],
-              ["/patient-stories", "Patient Stories"],
-              ["/avoid-knee-surgery-protocol", "Avoid Knee Surgery Protocol"],
-              ["/avoid-knee-replacement", "5 Alternatives to Knee Replacement"],
-              ["/phytotherapy-knee-pain", "Phytotherapy for Knee Pain"],
-              ["/ai-powered-diagnosis", "AI-Powered Diagnosis"],
-            ].map(([href, label]) => (
-              <Link key={href} to={href} className="px-5 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-100 transition-colors border border-blue-200">
-                {label}
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
+      <EvidenceBlock />
 
-      {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-blue-600 to-blue-800 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-4">Get a ₹990 AI Knee Assessment</h2>
-          <p className="text-blue-100 mb-8 text-lg">Find out if your knee can heal without surgery — in a single visit.</p>
+          <h2 className="text-3xl font-bold mb-4">Find Out If Your Knee Can Heal Without Surgery</h2>
+          <p className="text-blue-100 mb-8 text-lg">One visit. Blood work, exam, and a straight answer — including if we are not the right clinic for you.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-xl">
             Book My Assessment
           </button>
         </div>
       </section>
 
-      
-
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>
   );
 }
+
+// Add FAQ constant for knee-pain.jsx
+const faqs = [
+  { q: "What is the most common cause of knee pain?", a: "Osteoarthritis. It affects 22.7% of adults over 40. Bursitis, tendonitis, cartilage damage, and meniscal tears are next. A biomarker panel plus exam usually tells us which one it is in a single visit." },
+  { q: "When should I worry about knee pain?", a: "If it lasts more than two weeks, wakes you at night, locks, gives way, or you need a painkiller every day. Those are not 'wait and see' signs." },
+  { q: "Can knee pain go away without treatment?", a: "A simple overuse ache can settle with rest and ice in 1–2 weeks. Cartilage damage, bursitis, and tendonitis usually come back and get louder if you only rest." },
+  { q: "How does OPTM diagnosis differ from an orthopaedic consult?", a: "Most consults start with an X-ray and how you describe the pain. We add 40+ blood markers for inflammation and tissue breakdown, so we are not treating a picture of bone while the biology is still on fire." },
+  { q: "Who is this not for?", a: "Grade 4 bone-on-bone with a badly deformed joint, an acute fracture, a locked knee from a bucket-handle meniscus tear, or an infected joint. Those need a surgeon or emergency care. We will say so." },
+];
+

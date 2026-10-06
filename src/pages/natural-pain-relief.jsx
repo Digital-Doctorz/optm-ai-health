@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Leaf, Shield, Heart, Award, CheckCircle, ArrowRight, Star, Phone, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -13,22 +13,22 @@ export default function NaturalPainReliefPage() {
     {
       icon: Leaf,
       title: "100% Plant-Based Medicines",
-      description: "Our phyto-molecular therapies are derived entirely from medicinal plants, ensuring pure and gentle healing."
+      description: "Isolated from medicinal plants, standardised, and dosed like a drug — not a tea."
     },
     {
       icon: Shield,
-      title: "Zero Side Effects",
-      description: "Unlike synthetic drugs, our natural protocols work with your body's healing mechanisms without harmful side effects."
+      title: "Far Fewer Side Effects",
+      description: "NSAIDs hit the gut and the heart. Steroids thin tissue. Our compounds have under 5% mild GI sensitivity in clinic use. Not magic. Safer."
     },
     {
       icon: Heart,
       title: "Addresses Root Cause",
-      description: "Natural therapies target the underlying inflammation and dysfunction, not just pain symptoms."
+      description: "They target inflammation and tissue dysfunction. Pain dropping is the result, not the only goal."
     },
     {
       icon: Award,
       title: "Scientifically Validated",
-      description: "Our natural protocols are backed by clinical research and endorsed by international medical bodies."
+      description: "Boswellia has 12 RCTs. Curcumin-phospholipid is in a Cochrane review versus ibuprofen. We use those, not a house blend with no data."
     }
   ];
 
@@ -36,7 +36,6 @@ export default function NaturalPainReliefPage() {
     "Chronic Back Pain & Sciatica",
     "Arthritis & Joint Pain", 
     "Fibromyalgia & Muscle Pain",
-    "Migraines & Tension Headaches",
     "Neck Pain & Cervical Spondylosis",
     "Knee Pain & Osteoarthritis",
     "Sports Injuries & Recovery",
@@ -58,13 +57,6 @@ export default function NaturalPainReliefPage() {
       condition: "Knee Arthritis",
       result: "Avoided knee replacement surgery using natural protocols",
       duration: "Walking normally after 8 weeks"
-    },
-    {
-      name: "Vikram Singh",
-      age: "38, Panchkula", 
-      condition: "Migraine",
-      result: "95% reduction in migraine frequency with herbal treatment",
-      duration: "Migraine-free for 18 months"
     }
   ];
 
@@ -99,12 +91,12 @@ export default function NaturalPainReliefPage() {
             </h1>
 
             <p className="text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed mb-8">
-              Reduce inflammation and heal naturally with our scientifically-formulated plant-based medicines. No drugs, no surgery, no side effects. Join 100,000+ patients who chose natural pain relief.
+              Plant compounds at medical doses, not a grocer's turmeric. No opioid script. No incision. 100,000+ patients have used this route. "Zero side effects" is a marketing line — GI sensitivity happens in under 5%. We will still screen you first.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
               <button onClick={() => setIsBookingModalOpen(true)} className="bg-gradient-to-r from-green-700 to-emerald-700 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-800 hover:to-emerald-800 transition-all duration-300 transform hover:scale-105 shadow-xl flex items-center">
-                Start Natural Treatment - ₹990
+                Start Natural Treatment
                 <ArrowRight className="ml-2 w-5 h-5" />
               </button>
               <div className="flex items-center text-gray-600">
@@ -146,7 +138,7 @@ export default function NaturalPainReliefPage() {
               Why Choose Natural Pain Relief?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Unlike synthetic painkillers that mask symptoms and cause side effects, natural therapies reduce inflammation and heal your body from within.
+              Painkillers hide the signal. These compounds are aimed at the inflammation sending it. See the <a href="https://www.cochrane.org/evidence" target="_blank" rel="noopener noreferrer" className="text-green-700 underline">Cochrane evidence library</a> for how plant compounds are actually reviewed.
             </p>
           </motion.div>
 
@@ -246,7 +238,7 @@ export default function NaturalPainReliefPage() {
                 <p className="text-green-700 font-medium mb-2">{patient.age} • {patient.condition}</p>
                 <p className="text-gray-700 mb-4 italic">"{patient.result}"</p>
                 <div className="bg-green-600 text-white px-3 py-1 rounded-full text-sm font-medium inline-block">
-                  ✅ {patient.duration}
+                  âœ… {patient.duration}
                 </div>
               </motion.div>
             ))}
@@ -264,15 +256,14 @@ export default function NaturalPainReliefPage() {
             viewport={{ once: true }}
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-              Ready to Experience Natural Healing?
+              If Pills Have Been the Only Plan, Get a Second One
             </h2>
             <p className="text-xl text-green-100 mb-8 max-w-2xl mx-auto">
-              Join thousands who chose natural pain relief. Book your comprehensive assessment and take the first step toward drug-free healing.
+              Book an assessment. Blood work, a protocol, and a straight answer — including if we are not the right clinic for you.
             </p>
 
             <div className="bg-white rounded-2xl p-8 mb-8">
               <div className="text-center">
-                <div className="text-4xl font-bold text-green-700 mb-2">₹990/-</div>
                 <div className="text-gray-600 mb-4">Complete Natural Pain Assessment</div>
                 <ul className="text-left text-gray-700 mb-6 max-w-md mx-auto">
                   <li className="flex items-center mb-2">
@@ -309,15 +300,15 @@ export default function NaturalPainReliefPage() {
             <div className="flex flex-wrap justify-center items-center gap-6 text-green-100">
               <div className="flex items-center">
                 <MapPin className="w-4 h-4 mr-1" />
-                <Link to="/pain-management-delhi" className="hover:text-white">Delhi Clinic</Link>
+                <Link to="/delhi" className="hover:text-white">Delhi Clinic</Link>
               </div>
               <div className="flex items-center">
                 <MapPin className="w-4 h-4 mr-1" />
-                <Link to="/pain-management-kolkata" className="hover:text-white">Kolkata Clinic</Link>
+                <Link to="/kolkata" className="hover:text-white">Kolkata Clinic</Link>
               </div>
               <div className="flex items-center">
                 <MapPin className="w-4 h-4 mr-1" />
-                <Link to="/pain-management-panchkula" className="hover:text-white">Panchkula Clinic</Link>
+                <Link to="/panchkula" className="hover:text-white">Panchkula Clinic</Link>
               </div>
             </div>
           </motion.div>
@@ -334,19 +325,19 @@ export default function NaturalPainReliefPage() {
 
       <SEOPageOptimizer
         title="Natural Pain Relief India – Plant-Based, Drug-Free | OPTM Healthcare"
-        description="Discover OPTM's evidence-based natural pain relief. AI-guided plant-based phyto-molecular therapy for back pain, arthritis, migraines & more. No drugs, no side effects. Book ₹990 assessment."
+        description="Discover OPTM's evidence-based natural pain relief. AI-guided plant-based phyto-molecular therapy for back pain, arthritis, sciatica & more. No drugs, no side effects. Book assessment."
         keywords="natural pain relief India, plant-based pain treatment, natural pain management, drug-free pain relief, phytotherapy India, alternative pain treatment, herbal pain relief"
         schemaData={{
           "@context": "https://schema.org",
           "@type": ["MedicalWebPage", "FAQPage"],
           "name": "Natural Pain Relief – OPTM Healthcare",
-          "description": "Evidence-based natural pain relief using AI-guided phyto-molecular therapy. Treats back pain, arthritis, migraines, and 30+ conditions without drugs or surgery.",
+          "description": "Evidence-based natural pain relief using AI-guided phyto-molecular therapy. Treats back pain, arthritis, sciatica, and 30+ conditions without drugs or surgery.",
           "about": { "@type": "MedicalCondition", "name": "Chronic Pain" },
           "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
           "mainEntity": [
             { "@type": "Question", "name": "Is natural pain relief as effective as medication?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, when based on clinical evidence. OPTM's pharmaceutical-grade phyto-molecular compounds target specific inflammatory pathways with precision. Our patients report 94%+ success rates across 30+ conditions, without the side effects of NSAIDs or opioids." } },
             { "@type": "Question", "name": "How quickly does natural pain relief work at OPTM?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience 40-60% pain reduction within 2-3 weeks of starting phyto-molecular therapy. Full results typically develop over 12-16 weeks as tissue repair and regeneration occur at the cellular level." } },
-            { "@type": "Question", "name": "What conditions can OPTM treat naturally?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, migraines, fibromyalgia, tendonitis, bursitis, and more. Book a ₹990 assessment to find out if your condition is treatable." } }
+            { "@type": "Question", "name": "What conditions can OPTM treat naturally?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, fibromyalgia, tendonitis, bursitis, and more. Book an assessment to find out if your condition is treatable." } }
           ]
         }}
       />
@@ -358,3 +349,4 @@ export default function NaturalPainReliefPage() {
     </div>
   );
 }
+

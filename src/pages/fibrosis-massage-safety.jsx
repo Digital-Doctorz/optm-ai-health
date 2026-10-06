@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { CheckCircle, AlertTriangle, Clock, ArrowRight, Activity } from 'lucide-react';
 import AppointmentModal from '@/components/AppointmentModal';
 import SEOOptimizer from '@/components/SEOOptimizer';
@@ -76,10 +76,10 @@ export default function FibrosisMassageSafety() {
             Patient Education & Safety
           </span>
           <h1 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-            Is Fibrosis Massage Safe After Surgery?
+            Fibrosis Massage Safety After Surgery: Healing Without Fluid Retention
           </h1>
           <p className="text-xl text-gray-600">
-            Everything you need to know about timeline, risks, and safe protocols for breaking down post-surgical scar tissue.
+            When it is safe to start, what happens if you start too early, and why a spa massage after surgery is a bad idea.
           </p>
         </header>
 
@@ -163,10 +163,10 @@ export default function FibrosisMassageSafety() {
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">The OPTM Safety Protocol</h2>
           <p>
-            At OPTM Healthcare, we use a <strong>Phyto-Molecular approach</strong> that is safer than manual force alone. Instead of just "breaking" tissue with force, we apply specialized plant-based oils that penetrate the skin to chemically soften the collagen matrix.
+            We do not just scrape scar. Plant oils go through the skin and soften the collagen chemically. Then the hands work. Less force. Less pain. Safer than Graston-style scraping on a surgical scar.
           </p>
           <p>
-            This allows us to remodel scar tissue with <strong>less force, less pain, and higher safety</strong> compared to traditional Graston or scraping techniques.
+            We still wait for the incision to close. Chemistry does not make week two safe.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Who Needs Fibrosis Massage?</h2>
@@ -236,15 +236,15 @@ export default function FibrosisMassageSafety() {
 
         {/* CTA */}
         <div className="mt-16 bg-gradient-to-r from-blue-600 to-indigo-700 rounded-2xl p-8 md:p-12 text-center text-white">
-          <h2 className="text-2xl md:text-3xl font-bold mb-4">Worried About Your Scar Tissue?</h2>
+          <h2 className="text-2xl md:text-3xl font-bold mb-4">If the Scar Still Pulls, Don't Guess the Timeline</h2>
           <p className="text-lg text-blue-100 mb-8 max-w-2xl mx-auto">
-            Don't guess with your recovery. Get a professional fibrosis assessment to determine the safest timeline for your therapy.
+            We will tell you whether you are in the high-risk window, the caution window, or the safe zone — and what to do in each.
           </p>
           <button
             onClick={() => window.location.href = 'tel:+919555955595'}
             className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg inline-flex items-center"
           >
-            Check My Fibrosis Safety - ₹990
+            Check My Fibrosis Safety
             <ArrowRight className="ml-2 w-5 h-5" />
           </button>
         </div>
@@ -257,3 +257,4 @@ export default function FibrosisMassageSafety() {
     </div>
   );
 }
+

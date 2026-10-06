@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { getPageTitle, getPageDescription, shouldIndexPage, normalizePath, SITE_BASE_URL } from '@/utils/seoConfig';
+import { getTitle as getPageTitle, getDescription as getPageDescription } from '@/seo/metadata';
+import { shouldIndexPage, normalizePath, SITE_BASE_URL } from '@/seo/constants';
 
 // Keywords lookup — titles & descriptions come from seoConfig.js
 const pageKeywords = {
@@ -32,8 +33,6 @@ const pageKeywords = {
   '/fibrosis-massage-delhi': { keywords: 'fibrosis massage delhi, scar tissue treatment delhi, fibrosis therapy delhi' },
   '/fibrosis-massage-kolkata': { keywords: 'fibrosis massage kolkata, scar tissue treatment kolkata, fibrosis therapy kolkata' },
   '/fibrosis-massage-safety': { keywords: 'fibrosis massage safety, fibrosis therapy guide, scar tissue massage safety' },
-  '/migraine-specialist-delhi': { keywords: 'migraine specialist delhi, chronic migraine treatment delhi, non drug migraine relief delhi' },
-  '/migraine-specialist-kolkata': { keywords: 'migraine specialist kolkata, chronic migraine treatment kolkata, migraine doctor kolkata' },
   '/varicose-vein-relief-delhi': { keywords: 'varicose vein treatment delhi, non surgical vein treatment delhi, vein specialist delhi' },
   '/varicose-vein-relief-kolkata': { keywords: 'varicose vein treatment kolkata, non surgical vein treatment kolkata, vein specialist kolkata' },
   '/pcos-natural-treatment-delhi': { keywords: 'pcos natural treatment delhi, pcos specialist delhi, hormone free pcos relief delhi, polycystic ovary delhi' },
@@ -74,7 +73,7 @@ const pageKeywords = {
   '/knee-oa-natural-treatment': { keywords: 'natural knee oa treatment, knee osteoarthritis natural, reverse knee arthritis naturally, phytotherapy knee oa' },
   '/cartilage-regeneration-knee': { keywords: 'cartilage regeneration knee, knee cartilage repair natural, rebuild knee cartilage, non surgical cartilage repair' },
   '/avoid-knee-replacement': { keywords: 'avoid knee replacement, knee replacement alternative, how to avoid knee surgery, non surgical knee replacement' },
-  '/knee-pain-treatment-delhi': { keywords: 'knee pain treatment delhi, knee specialist delhi, non surgical knee delhi, avoid knee surgery delhi' },
+  '/knee-pain-treatment': { keywords: 'knee pain treatment delhi, knee specialist delhi, non surgical knee delhi, avoid knee surgery delhi' },
   '/phytotherapy-knee-pain': { keywords: 'phytotherapy knee pain, boswellia knee pain, curcumin knee pain, plant based knee treatment' },
   '/knee-bursitis': { keywords: 'knee bursitis treatment, bursitis without surgery, prepatellar bursitis treatment india' },
   '/knee-tendonitis': { keywords: 'knee tendonitis treatment, patellar tendonitis non surgical, tendon pain knee india' },
@@ -155,8 +154,6 @@ export default function MetaTagsManager() {
       '/chronic-back-pain-treatment-delhi': 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=1200&h=630&q=80',
       '/chronic-back-pain-treatment-kolkata': 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=1200&h=630&q=80',
       '/chronic-back-pain-treatment-panchkula': 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/migraine-specialist-delhi': 'https://images.unsplash.com/photo-1541199249251-f713e6145474?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/migraine-specialist-kolkata': 'https://images.unsplash.com/photo-1541199249251-f713e6145474?auto=format&fit=crop&w=1200&h=630&q=80',
       '/varicose-vein-relief-delhi': 'https://images.unsplash.com/photo-1571772996211-2f02c9727629?auto=format&fit=crop&w=1200&h=630&q=80',
       '/varicose-vein-relief-kolkata': 'https://images.unsplash.com/photo-1571772996211-2f02c9727629?auto=format&fit=crop&w=1200&h=630&q=80',
       '/pcos-natural-treatment-delhi': 'https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&w=1200&h=630&q=80',
@@ -176,7 +173,7 @@ export default function MetaTagsManager() {
       '/knee-oa-natural-treatment': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
       '/cartilage-regeneration-knee': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
       '/avoid-knee-replacement': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/knee-pain-treatment-delhi': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/knee-pain-treatment': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
       '/phytotherapy-knee-pain': 'https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&h=630&q=80',
       '/knee-bursitis': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
       '/knee-tendonitis': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',

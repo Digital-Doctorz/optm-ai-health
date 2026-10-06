@@ -7,12 +7,12 @@ export default function ProblemSection() {
     {
       icon: Pill,
       title: "Painkillers & NSAIDs",
-      description: "You take them, the pain dulls for a few hours, then it's back — often worse. Meanwhile, your gut lining is paying the price. NSAIDs don't fix anything. They're a mute button on a smoke alarm."
+      description: "You take them, the pain dulls for a few hours, then it's back - often worse. Meanwhile, your gut lining is paying the price. NSAIDs don't fix anything. They're a mute button on a smoke alarm."
     },
     {
       icon: Syringe,
       title: "Cortisone Injections",
-      description: "The first shot feels like a miracle. The second, less so. By the third, you're back to square one — except now the cartilage has thinned further because corticosteroids accelerate tissue breakdown over time."
+      description: "The first shot feels like a miracle. The second, less so. By the third, you're back to square one - except now the cartilage has thinned further because corticosteroids accelerate tissue breakdown over time."
     },
     {
       icon: Hospital,
@@ -66,13 +66,13 @@ export default function ProblemSection() {
           <h2 className="text-4xl md:text-5xl font-extrabold text-foreground mb-6 leading-tight px-4">
             The System Is Designed to Keep You{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-destructive to-destructive/70">
-              Coming Back — Not Getting Better.
+              Coming Back - Not Getting Better.
             </span>
           </h2>
 
           <div className="max-w-4xl mx-auto px-4">
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-10">
-              Look, we're not here to bash doctors. Most are brilliant, hardworking people doing their best within a broken system. But here's the brutal truth: conventional medicine treats chronic pain like a plumbing problem — when the pipe leaks, they tape it. They don't ask <em>why</em> it's leaking. Painkillers. Injections. Surgery. Repeat. That's not a treatment plan. That's a subscription model for misery.
+              Look, we're not here to bash doctors. Most are brilliant, hardworking people doing their best within a broken system. But here's the brutal truth: conventional medicine treats chronic pain like a plumbing problem - when the pipe leaks, they tape it. They don't ask <em>why</em> it's leaking. Painkillers. Injections. Surgery. Repeat. That's not a treatment plan. That's a subscription model for misery.
             </p>
 
             <div className="bg-destructive/5 border-l-4 border-destructive p-6 sm:p-8 rounded-[16px] mb-12">
@@ -81,7 +81,7 @@ export default function ProblemSection() {
                 <div className="text-left">
                   <h3 className="text-xl sm:text-2xl font-bold text-foreground mb-3">The Number That Should Shock You</h3>
                   <p className="text-muted-foreground text-base sm:text-lg leading-relaxed">
-                    <a href="https://pubmed.ncbi.nlm.nih.gov/29762023/" target="_blank" rel="noopener noreferrer" className="font-bold underline hover:text-foreground">Published research in <em>Pain</em> journal</a> shows that <strong>60-70% of chronic pain patients</strong> receive fragmented, ineffective treatment — not because medicine doesn't have better answers, but because the better answers aren't profitable enough to mainstream. Meanwhile, you're being told the knife is your only option. It isn't.
+                    <a href="https://pubmed.ncbi.nlm.nih.gov/29762023/" target="_blank" rel="noopener noreferrer" className="font-bold underline hover:text-foreground">Published research in <em>Pain</em> journal</a> shows that <strong>60-70% of chronic pain patients</strong> receive fragmented, ineffective treatment - not because medicine doesn't have better answers, but because the better answers aren't profitable enough to mainstream. Meanwhile, you're being told the knife is your only option. It isn't.
                   </p>
                 </div>
               </div>
@@ -124,7 +124,7 @@ export default function ProblemSection() {
               The Real Villain? It's Not Your Joints.
             </h3>
             <p className="text-lg md:text-xl text-slate-300 max-w-4xl mx-auto leading-relaxed">
-              After 35+ years of research and 100,000+ patients, Dr. Apurba Ganguly's team discovered something conventional medicine keeps missing: your joints don't fail on their own. It's the muscles surrounding them that degenerate first — a condition called <strong className="text-white">MD-OADs (Muscular Dystrophy during Osteoarthritic Disorders)</strong>. When the muscles lose strength, they stop protecting your joints. The joint takes on abnormal load. Cartilage breaks down. Pain follows. Fix the muscle — and you fix the joint. It really is that logical.
+              After 35+ years of research and 100,000+ patients, Dr. Apurba Ganguly's team discovered something conventional medicine keeps missing: your joints don't fail on their own. It's the muscles surrounding them that degenerate first - a condition called <strong className="text-white">MD-OADs (Muscular Dystrophy during Osteoarthritic Disorders)</strong>. When the muscles lose strength, they stop protecting your joints. The joint takes on abnormal load. Cartilage breaks down. Pain follows. Fix the muscle - and you fix the joint. It really is that logical.
             </p>
           </div>
         </motion.div>

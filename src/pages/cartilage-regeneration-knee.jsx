@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle, Leaf } from 'lucide-react';
@@ -60,11 +60,11 @@ export default function CartilageRegenerationKnee() {
               <span className="text-emerald-200">Knee Cartilage Naturally</span>
             </h1>
             <p className="text-xl text-emerald-100 max-w-3xl mx-auto mb-8">
-              The molecular science behind cartilage repair — and how OPTM's phyto-molecular protocol triggers genuine regrowth without PRP, stem cells, or surgery.
+              Cartilage cells can rebuild matrix if the joint fluid is clean and the load is fair. That is the science. No PRP. No stem-cell invoice. No scalpel for Grade 1–3.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-emerald-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-emerald-50 transition-all shadow-lg">
-                Book ₹990 Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -97,17 +97,17 @@ export default function CartilageRegenerationKnee() {
             Unlike most tissues, cartilage has <strong>no direct blood supply</strong>. It receives nutrients via diffusion from synovial fluid — which is why synovial fluid quality is critical to both cartilage health and repair.
           </p>
           <p className="text-gray-700 leading-relaxed mb-8">
-            When inflammation is present (elevated IL-1β, TNF-α, IL-6), chondrocytes switch from matrix synthesis to matrix degradation. This is the core mechanism of OA progression — and the primary target of OPTM's phyto-molecular intervention.
+            When inflammation is present (elevated IL-1Î², TNF-Î±, IL-6), chondrocytes switch from matrix synthesis to matrix degradation. This is the core mechanism of OA progression — and the primary target of OPTM's phyto-molecular intervention.
           </p>
           <div className="bg-emerald-50 rounded-2xl p-7 border border-emerald-200">
             <h3 className="font-bold text-gray-900 mb-4 text-lg">Key Insight: Cartilage CAN Regenerate When:</h3>
             <div className="space-y-3">
               {[
-                "Inflammatory cytokines (IL-1β, TNF-α) are reduced below threshold levels",
+                "Inflammatory cytokines (IL-1Î², TNF-Î±) are reduced below threshold levels",
                 "Subchondral blood flow is restored to supply nutrients to chondrocytes",
                 "Mechanical load on the joint is balanced via muscle rehabilitation",
                 "Synovial fluid quality and quantity are restored",
-                "Fibroblast growth factor (FGF) and TGF-β signalling pathways are activated",
+                "Fibroblast growth factor (FGF) and TGF-Î² signalling pathways are activated",
               ].map(item => (
                 <div key={item} className="flex items-start gap-3">
                   <CheckCircle className="w-5 h-5 text-emerald-500 mt-0.5 flex-shrink-0" />
@@ -127,8 +127,8 @@ export default function CartilageRegenerationKnee() {
           <div className="space-y-5">
             {[
               { compound: "AKBA (Boswellic Acid)", source: "Boswellia serrata", mechanism: "Selective 5-LOX inhibitor — blocks leukotriene B4 to reduce synovial inflammation. Also inhibits MMP-3, protecting cartilage matrix.", evidence: "12 RCTs, 60–70% pain reduction vs placebo." },
-              { compound: "Curcumin-Phospholipid Complex", source: "Curcuma longa", mechanism: "NF-κB pathway inhibitor — reduces IL-1β and TNF-α gene expression. Phospholipid complex increases bioavailability 29x vs standard curcumin.", evidence: "Cochrane review: equivalent to ibuprofen for OA pain with no GI side effects." },
-              { compound: "Andrographolide", source: "Andrographis paniculata", mechanism: "Potent anti-inflammatory that also activates Wnt/β-catenin signalling — a key pathway for chondrocyte matrix synthesis and cartilage repair.", evidence: "Phase 2 clinical trial data from OPTM internal research." },
+              { compound: "Curcumin-Phospholipid Complex", source: "Curcuma longa", mechanism: "NF-ÎºB pathway inhibitor — reduces IL-1Î² and TNF-Î± gene expression. Phospholipid complex increases bioavailability 29x vs standard curcumin.", evidence: "Cochrane review: equivalent to ibuprofen for OA pain with no GI side effects." },
+              { compound: "Andrographolide", source: "Andrographis paniculata", mechanism: "Potent anti-inflammatory that also activates Wnt/Î²-catenin signalling — a key pathway for chondrocyte matrix synthesis and cartilage repair.", evidence: "Phase 2 clinical trial data from OPTM internal research." },
               { compound: "Willow Bark Extract (Salicin)", source: "Salix alba", mechanism: "COX-1/2 inhibitor reducing prostaglandin E2 — a key driver of cartilage matrix degradation in OA joints.", evidence: "ESCOP and WHO monograph approved for joint pain." },
             ].map(c => (
               <div key={c.compound} className="bg-white rounded-xl p-6 shadow-sm border border-gray-200">
@@ -182,7 +182,7 @@ export default function CartilageRegenerationKnee() {
               <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 transition-colors flex justify-between items-center">
                   {faq.q}
-                  <span className="text-emerald-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                  <span className="text-emerald-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed text-sm">{faq.a}</div>}
               </div>
@@ -204,7 +204,7 @@ export default function CartilageRegenerationKnee() {
             {[
               { q: "Can knee cartilage be repaired without surgery?", a: "Yes, for Grade 1–3 cartilage damage. OPTM Healthcare's phyto-molecular protocol uses clinically tested plant compounds (AKBA boswellic acids, curcumin-phospholipid complexes) to reduce inflammation and activate cartilage cell repair. MRI-visible results at 12–16 weeks. Call +91-9555-9555-95." },
               { q: "What is the fastest way to repair knee cartilage naturally?", a: "The fastest evidence-based approach is pharmaceutical-grade phyto-molecular therapy combined with biomarker-guided metabolic correction and targeted muscle rehabilitation. Pain relief begins in 2–3 weeks. Structural repair is MRI-visible by Week 12. OPTM offers this at clinics in Delhi, Kolkata, and Panchkula." },
-              { q: "Where can I get knee cartilage treatment near me?", a: "OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹990 assessment for full biomarker testing." },
+              { q: "Where can I get knee cartilage treatment near me?", a: "OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book an assessment for full biomarker testing." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-emerald-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-emerald-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -214,9 +214,9 @@ export default function CartilageRegenerationKnee() {
           </div>
           <div className="grid sm:grid-cols-4 gap-4 text-center">
             {[
-              { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
-              { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
-              { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
+              { city: "Delhi", href: "/delhi", phone: "+91-11-4059-5555" },
+              { city: "Kolkata", href: "/kolkata", phone: "+91-33-4008-5555" },
+              { city: "Panchkula", href: "/panchkula", phone: "+91-99886-23407" },
                           ].map(({ city, href, phone }) => (
               <Link key={city} to={href} className="bg-white rounded-xl border border-emerald-200 p-4 hover:border-emerald-400 hover:shadow-md transition-all">
                 <div className="font-bold text-emerald-700 mb-1">{city}</div>
@@ -250,8 +250,8 @@ export default function CartilageRegenerationKnee() {
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-emerald-600 to-teal-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-4">Start Your Cartilage Repair Journey</h2>
-          <p className="text-emerald-100 mb-8">₹990 includes 60+ biomarker tests, expert assessment, and a personalised phyto-molecular repair protocol.</p>
+          <h2 className="text-3xl font-bold mb-4">Start With Markers, Not a Stem-Cell Brochure</h2>
+          <p className="text-emerald-100 mb-8">60+ blood tests, exam, and a repair protocol — or a referral if the cartilage is already gone.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-emerald-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-emerald-50 transition-all shadow-xl">
             Book My Assessment
           </button>
@@ -264,3 +264,4 @@ export default function CartilageRegenerationKnee() {
     </div>
   );
 }
+

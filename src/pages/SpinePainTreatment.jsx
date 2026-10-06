@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { useLanguage } from '../components/hooks/useLanguage';
 import { Phone, CheckCircle } from 'lucide-react';
 import ImageOptimizer from '../components/ImageOptimizer';
@@ -25,7 +25,7 @@ export default function SpinePainTreatment() {
   const faqData = [
     {
       question: "Can slipped disc be cured without surgery?",
-      answer: "Yes. In 92% of cases, slipped discs can be treated non-surgically by strengthening the supporting spinal muscles and reducing inflammation through phytotherapy."
+      answer: "In 92% of our cases, yes. Strengthen the muscle holding the segment, drop the inflammation around the bulge. Progressive weakness, or bowel/bladder change, still belongs with a surgeon."
     },
     {
       question: "How does AI help in spine treatment?",
@@ -71,10 +71,10 @@ export default function SpinePainTreatment() {
                   Complete Spine Care
                 </div>
                 <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
-                  Can You Treat Spine Pain Without Surgery? <span className="text-blue-600">Yes, Here's How.</span>
+                  Non-Surgical Spine Pain Treatment: <span className="text-blue-600">Without Surgery or Injections</span>
                 </h1>
                 <p className="text-xl text-gray-600 mb-8 font-medium">
-                  At OPTM Healthcare, we specialize in non-surgical spine care for Slipped Disc, Sciatica, and Spondylosis. Our AI-driven protocol identifies the precise muscle imbalances causing your back pain and corrects them using advanced phytotherapy and physiotherapy — helping 92% of patients avoid surgery.
+                  Slipped disc, sciatica, spondylosis. We find which muscles are failing to hold the spine, calm the inflammation around the disc or nerve, then rebuild that support. 92% of our spine patients skipped surgery. Bowel or bladder loss is an emergency — not this page.
                 </p>
                 
                 <div className="flex flex-wrap gap-4 mt-6">
@@ -104,12 +104,12 @@ export default function SpinePainTreatment() {
               <h2 className="text-3xl font-bold text-center mb-12">Spine Conditions We Treat – Back Pain, Sciatica & Neck Pain</h2>
               <div className="grid md:grid-cols-3 gap-8">
                 {[
-                  { title: "Slipped Disc / Herniation", desc: "Natural healing of disc bulges without surgery." },
-                  { title: "Sciatica", desc: "Relief from radiating leg pain and numbness." },
-                  { title: "Cervical Spondylosis", desc: "Treatment for neck pain and stiffness." },
-                  { title: "Lumbar Spondylosis", desc: "Lower back pain management and strengthening." },
-                  { title: "Spinal Stenosis", desc: "Non-invasive relief for narrowed spinal canals." },
-                  { title: "Postural Back Pain", desc: "Correction of muscle imbalances causing pain." }
+                  { title: "Slipped Disc / Herniation", desc: "A bulge that is pinching a nerve. Most do not need a discectomy if we unload the segment and settle the inflammation." },
+                  { title: "Sciatica", desc: "Pain, tingling, or a dead feeling down one leg. The nerve is being sat on. We find by what." },
+                  { title: "Cervical Spondylosis", desc: "A stiff, grinding neck, sometimes with arm tingling. Desk necks, mostly." },
+                  { title: "Lumbar Spondylosis", desc: "Lower back that hates sitting and bending. Muscle first, then the joints." },
+                  { title: "Spinal Stenosis", desc: "A narrowed canal. Mild to moderate cases often settle when swelling around the canal drops and the support muscle works." },
+                  { title: "Postural Back Pain", desc: "The scan is 'fine.' The muscle pattern is not. That is still a real problem." },
                 ].map((item, i) => (
                   <div key={i} className="bg-white p-6 rounded-xl shadow-md border border-gray-100 hover:shadow-lg transition-shadow">
                     <CheckCircle className="w-8 h-8 text-blue-500 mb-4" />
@@ -173,9 +173,9 @@ export default function SpinePainTreatment() {
             <h2 className="text-3xl font-bold text-center mb-12">Our Non-Surgical Spine Treatment Protocol</h2>
             <div className="grid md:grid-cols-3 gap-8 mb-12">
               {[
-                { step: "01", title: "AI-Powered Diagnosis", desc: "We use biomarker analysis and AI-driven muscle symmetry assessment to identify exactly which spinal muscles are weak, tight, or imbalanced — something MRI alone cannot detect." },
-                { step: "02", title: "Phyto-Molecular Therapy", desc: "Concentrated plant-based compounds are applied to reduce inflammation around affected nerves and discs, creating the optimal environment for natural healing without drugs or injections." },
-                { step: "03", title: "Targeted Muscle Rehabilitation", desc: "A personalized movement protocol strengthens the specific muscles that support your spine, correcting postural imbalances and preventing recurrence of pain." }
+                { step: "01", title: "AI-Powered Diagnosis", desc: "Blood markers plus muscle-symmetry mapping. Which spinal muscles are weak, tight, or missing? MRI cannot answer that." },
+                { step: "02", title: "Phyto-Molecular Therapy", desc: "Plant compounds that drop inflammation around the disc and nerve. No epidural. No opioid script." },
+                { step: "03", title: "Targeted Muscle Rehabilitation", desc: "Strengthen the exact muscles that should be holding that segment. Generic 'core work' is not this." },
               ].map((item, i) => (
                 <div key={i} className="bg-blue-50 p-8 rounded-xl border border-blue-100 text-center">
                   <div className="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">{item.step}</div>
@@ -243,7 +243,7 @@ export default function SpinePainTreatment() {
               <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 transition-colors flex justify-between items-center">
                   {faq.question}
-                  <span className="text-blue-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                  <span className="text-blue-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed text-sm">{faq.answer}</div>}
               </div>
@@ -273,3 +273,4 @@ export default function SpinePainTreatment() {
     </>
   );
 }
+

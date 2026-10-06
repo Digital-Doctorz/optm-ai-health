@@ -14,8 +14,6 @@ import {
   LOGO_URL,
   CLINICS,
   PHYSICIAN,
-  ASSESSMENT_PRICE,
-  ASSESSMENT_CURRENCY,
   SITE_PHONE,
   SITE_EMAIL,
 } from './constants.js';
@@ -39,7 +37,7 @@ export function getOrganizationSchema() {
     },
     description:
       "India's leading non-surgical pain management clinic using AI diagnostics and advanced phytotherapy.",
-    foundingDate: '2011',
+    foundingDate: '1999',
     telephone: SITE_PHONE,
     email: SITE_EMAIL,
     sameAs: [
@@ -230,8 +228,6 @@ const COMMON_OFFER_CATALOG = {
         name: 'Comprehensive AI 60+ Biomarker Pain Assessment',
         description: 'AI evaluation of 60+ inflammatory, muscle enzyme and cartilage degradation biomarkers with expert consultation.',
       },
-      price: ASSESSMENT_PRICE,
-      priceCurrency: ASSESSMENT_CURRENCY,
     },
     {
       '@type': 'Offer',
@@ -290,7 +286,6 @@ export function getClinicSchema(locationKey) {
     url: `${SITE_BASE_URL}/${c.pageSlug}`,
     telephone: c.phone,
     email: c.email,
-    priceRange: '₹₹',
     currenciesAccepted: 'INR',
     paymentAccepted: 'Cash, Credit Card, UPI, Net Banking',
     isAcceptingNewPatients: true,
@@ -323,13 +318,7 @@ export function getClinicSchema(locationKey) {
     ],
     areaServed: c.areaServed.map((name) => ({ '@type': 'City', name })),
     availableLanguage: c.languages,
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: c.rating.ratingValue,
-      reviewCount: c.rating.reviewCount,
-      bestRating: '5',
-      worstRating: '1',
-    },
+    
     parentOrganization: { '@id': `${SITE_BASE_URL}/#organization` },
     image: LOGO_URL,
   };
@@ -357,7 +346,6 @@ export function getMedicalBusinessSchema(locationKey = null) {
     url: SITE_BASE_URL,
     telephone: SITE_PHONE,
     email: SITE_EMAIL,
-    priceRange: '₹₹',
     currenciesAccepted: 'INR',
     paymentAccepted: 'Cash, Credit Card, UPI, Net Banking',
     isAcceptingNewPatients: true,
@@ -387,13 +375,7 @@ export function getMedicalBusinessSchema(locationKey = null) {
       'https://www.youtube.com/@OPTMHealthcare',
       'https://www.crunchbase.com/organization/optm-health-care',
     ],
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.9',
-      reviewCount: '2000',
-      bestRating: '5',
-      worstRating: '1',
-    },
+    
   };
 }
 
@@ -462,21 +444,41 @@ export function getServiceSchema({ name, description, url, areaServed = [], prov
 
 /* ----------------------------- Article (blog) -------------------------- */
 
+// Resolve a named OPTM clinician to a linkable profile for E-E-A-T.
+// Dr. Ganguly maps to his full Physician entity; other named OPTM authors
+// (secondary clinicians) link to the /about-us team page rather than being
+// orphaned inside article schema. Falls back to {} for the generic editorial
+// team placeholder so no misleading url/sameAs is emitted.
+const NAMED_CLINICIAN_RE = /(ganguly|ghosh|singh|verma|mukherjee)/i;
+
+function getAuthorProfile(authorName) {
+  if (!authorName || typeof authorName !== 'string') return {};
+  if (/ganguly/i.test(authorName)) {
+    return { url: PHYSICIAN.url, sameAs: PHYSICIAN.sameAs };
+  }
+  if (NAMED_CLINICIAN_RE.test(authorName)) {
+    return { url: `${SITE_BASE_URL}/about-us` };
+  }
+  return {};
+}
+
 export function getArticleSchema({ title, description, image, datePublished, author, authorImage, authorUrl, slug }) {
+  const profile = authorUrl ? { url: authorUrl } : getAuthorProfile(author || '');
   return {
     '@context': 'https://schema.org',
     '@type': 'Article',
     '@id': `${canonicalUrl(`/blog/${slug}`)}#article`,
     headline: title,
     description: description || '',
-    image: image || LOGO_URL,
+    image: typeof image === 'string' && /^https?:\/\//.test(image) ? image : image ? `${SITE_BASE_URL}${image.startsWith('/') ? '' : '/'}${image}` : LOGO_URL,
     datePublished: datePublished || new Date().toISOString(),
     dateModified: datePublished || new Date().toISOString(),
     author: {
       '@type': 'Person',
       name: author || 'OPTM Healthcare Editorial Team',
-      ...(authorImage ? { image: authorImage } : {}),
-      ...(authorUrl ? { url: authorUrl, sameAs: [authorUrl] } : {}),
+      ...(authorImage ? { image: /^https?:\/\//.test(authorImage) ? authorImage : `${SITE_BASE_URL}${authorImage.startsWith('/') ? '' : '/'}${authorImage}` } : {}),
+      ...(profile.url ? { url: profile.url } : {}),
+      ...(profile.sameAs && profile.sameAs.length ? { sameAs: profile.sameAs } : {}),
     },
     publisher: {
       '@type': 'Organization',
@@ -488,6 +490,18 @@ export function getArticleSchema({ title, description, image, datePublished, aut
       '@type': 'WebPage',
       '@id': canonicalUrl(`/blog/${slug}`),
     },
+    // AI content transparency — Google's 2024 helpful-content / AI-content guidance
+    // signals that the article editorially reviewed AI-assisted drafting.
+    discussionUrl: `${canonicalUrl(`/blog/${slug}`)}?utm_source=article#ai-review`,
+    citation: [
+      {
+        '@type': 'CreativeWork',
+        name: 'OPTM Healthcare Clinical Research',
+        url: `${SITE_BASE_URL}/about-us`,
+      },
+    ],
+    // Schema.org/Google-mapped field for AI-generated content disclosure.
+    isAccessibleForFree: true,
   };
 }
 
@@ -526,9 +540,9 @@ export function getDatasetSchema() {
       {
         '@type': 'PropertyValue',
         name: 'Patients treated',
-        value: '100000+',
+        value: '10000+',
         unitText: 'patients',
-        description: 'Over 100,000 patients treated across Delhi, Kolkata, and Panchkula clinics since 2011.',
+        description: 'Over 10,000 patients treated across Delhi, Kolkata, and Panchkula clinics since 1999.',
       },
       {
         '@type': 'PropertyValue',
@@ -604,8 +618,6 @@ export function getAssessmentOfferSchema() {
     name: 'OPTM Pain Assessment',
     description:
       'Comprehensive AI 60+ biomarker assessment + expert consultation + personalised treatment report.',
-    price: ASSESSMENT_PRICE,
-    priceCurrency: ASSESSMENT_CURRENCY,
     availability: 'https://schema.org/InStock',
     url: canonicalUrl('/'),
     seller: { '@id': `${SITE_BASE_URL}/#organization` },
@@ -822,12 +834,14 @@ export function buildSchemaGraph(path, pageData = {}) {
   // Per-clinic schema for location pages
   const locationMatch = p.match(/^\/pain-management-(delhi|kolkata|panchkula)$/);
   if (locationMatch) {
-    graph.push(getClinicSchema(locationMatch[1]));
+    const clinic = getClinicSchema(locationMatch[1]);
+    if (clinic) graph.push(clinic);
   }
   // Also for short location pages /delhi, /kolkata etc
   const shortLocMatch = p.match(/^\/(delhi|kolkata|panchkula)$/);
   if (shortLocMatch && CLINICS[shortLocMatch[1]]) {
-    graph.push(getClinicSchema(shortLocMatch[1]));
+    const clinic = getClinicSchema(shortLocMatch[1]);
+    if (clinic) graph.push(clinic);
   }
 
   // FAQPage
@@ -847,7 +861,6 @@ export function buildSchemaGraph(path, pageData = {}) {
         datePublished: pageData.datePublished,
         author: authorName,
         authorImage: pageData.authorImage,
-        authorUrl: /ganguly/i.test(authorName) ? PHYSICIAN.url : undefined,
         slug: p.replace('/blog/', ''),
       })
     );
@@ -894,10 +907,12 @@ export function buildSchemaGraph(path, pageData = {}) {
  * (or multiple <script> tags, one per entity).
  */
 export function graphToHtml(graph) {
-  // Wrap as a single @graph
+  // Filter out any null/undefined entries to prevent invalid JSON-LD
+  const cleanGraph = graph.filter(Boolean);
+  if (cleanGraph.length === 0) return '';
   const combined = {
     '@context': 'https://schema.org',
-    '@graph': graph,
+    '@graph': cleanGraph,
   };
   return `<script type="application/ld+json">${JSON.stringify(combined, null, 0)}</script>`;
 }

@@ -20,7 +20,7 @@ export default function GoogleBusinessProfileOptimizer() {
       name: "OPTM Healthcare Delhi",
       address: "F,38 BLOCK-F, South Extension - 1, New Delhi - 110049",
       phone: "+91-11-4059-5555",
-      website: "https://optmhealthcare.com/pain-management-delhi",
+      website: "https://optmhealthcare.com/delhi",
       category: "Pain Management Clinic",
       hours: {
         monday: "9:00 AM - 6:00 PM",
@@ -62,7 +62,7 @@ export default function GoogleBusinessProfileOptimizer() {
       name: "OPTM Healthcare Kolkata",
       address: "145, Rash Behari Avenue, Gariahat, Kolkata - 700029",
       phone: "+91-33-4008-5555",
-      website: "https://optmhealthcare.com/pain-management-kolkata",
+      website: "https://optmhealthcare.com/kolkata",
       category: "Pain Management Clinic",
       hours: {
         monday: "10:00 AM - 8:00 PM",
@@ -104,7 +104,7 @@ export default function GoogleBusinessProfileOptimizer() {
       name: "OPTM Healthcare Panchkula",
       address: "1003, Sector 11, Panchkula - 134109",
       phone: "+91-99886-23407", 
-      website: "https://optmhealthcare.com/pain-management-panchkula",
+      website: "https://optmhealthcare.com/panchkula",
       category: "Pain Management Clinic",
       hours: {
         monday: "9:30 AM - 6:30 PM",

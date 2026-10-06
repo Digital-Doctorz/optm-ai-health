@@ -1,10 +1,11 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { CheckCircle, Phone, Microscope, Leaf, Users, Clock } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import EvidenceBlock from '../components/EvidenceBlock';
 
 const schema = {
   "@context": "https://schema.org",
@@ -53,11 +54,11 @@ export default function KneeCartilageRepair() {
               <span className="text-teal-200">The Non-Surgical Regeneration Method</span>
             </h1>
             <p className="text-xl text-teal-100 max-w-3xl mx-auto mb-10">
-              The conventional view that damaged cartilage "cannot heal" is wrong. Here's the biology, the method, and the clinical evidence.
+              "Cartilage cannot heal" is half a sentence. It cannot heal in inflamed, nutrient-poor joint fluid. Change that fluid, and the cells inside the cartilage start working again. 72% of our patients show MRI-confirmed regrowth.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:+919555955595" className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg inline-flex items-center justify-center">
-                Call to Book Assessment – ₹990
+                Call to Book Assessment
               </a>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -105,7 +106,7 @@ export default function KneeCartilageRepair() {
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">The 3-Phase Cartilage Regeneration Protocol</h2>
           <div className="grid md:grid-cols-3 gap-8">
             {[
-              { phase: "Phase 1", title: "Eliminate the Blocker", weeks: "Wks 1–4", desc: "Target and neutralise IL-1β and TNF-α (the inflammatory cytokines destroying your cartilage). Biomarkers confirm reduction. Synovial environment restores." },
+              { phase: "Phase 1", title: "Eliminate the Blocker", weeks: "Wks 1–4", desc: "Target and neutralise IL-1Î² and TNF-Î± (the inflammatory cytokines destroying your cartilage). Biomarkers confirm reduction. Synovial environment restores." },
               { phase: "Phase 2", title: "Activate Regeneration", weeks: "Wks 4–12", desc: "Therapeutic phyto-molecular compounds stimulate chondrocyte matrix synthesis — collagen Type II and aggrecan. The cartilage begins to regrow." },
               { phase: "Phase 3", title: "Stabilise the Joint", weeks: "Wks 12–16", desc: "Movement RX rebuilds quad and VMO strength, removing the mechanical forces that caused damage. Final MRI confirms cartilage improvement." },
             ].map(({ phase, title, weeks, desc }) => (
@@ -122,33 +123,27 @@ export default function KneeCartilageRepair() {
       {/* Extended Content Section */}
       <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4 prose prose-teal lg:prose-lg text-gray-700">
-          <h2 className="text-3xl font-bold text-gray-900 mb-6">The Science Behind Knee Cartilage Regeneration</h2>
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">Why Damaged Cartilage Stalls — and How We Restart It</h2>
           <p className="mb-4">
-            For decades, conventional medicine held the belief that once articular cartilage in the knee is damaged or worn away, it cannot regenerate. This led to the widespread reliance on temporary solutions like corticosteroid injections, and ultimately, total knee replacement surgery. However, modern cellular biology and our extensive clinical research at OPTM Healthcare have proven this paradigm wrong.
+            Cartilage has no blood supply. It lives off synovial fluid. Inflame that fluid (synovitis) and it fills with IL-1β and TNF-α. Chondrocytes shut down. Existing matrix is chewed faster than it can be rebuilt. Cortisone and replacement became the default because nobody was treating the fluid.
           </p>
+          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Two Jobs for the Compounds</h3>
           <p className="mb-4">
-            Cartilage lacks a direct blood supply. It depends entirely on the synovial fluid surrounding the joint for oxygen, nutrients, and the removal of metabolic waste. When a joint becomes inflamed (synovitis), the synovial fluid is flooded with destructive inflammatory cytokines (such as IL-1β and TNF-α). This toxic environment actively suppresses the chondrocytes (the cells responsible for producing cartilage) and degrades the existing cartilage matrix faster than it can be rebuilt.
-          </p>
-          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">How Phyto-Molecular Therapy Reverses the Process</h3>
-          <p className="mb-4">
-            Our proprietary, plant-based phyto-molecular compounds are designed to penetrate the synovial capsule directly. Once inside, they perform two critical functions:
+            Plant molecules that reach the synovial capsule do two things:
           </p>
           <ul className="list-disc pl-6 mb-6 space-y-2">
-            <li><strong>Neutralising the Toxic Environment:</strong> The compounds actively inhibit the inflammatory cytokines, restoring the synovial fluid to a healthy, nutrient-rich state.</li>
-            <li><strong>Activating the Chondrocytes:</strong> Specific phytochemical signals stimulate the dormant chondrocytes. Once activated in a healthy environment, these cells resume their natural function: synthesizing Type II collagen and aggrecan, the primary building blocks of hyaline cartilage.</li>
+            <li><strong>Clean the fluid.</strong> Inhibit those cytokines so the joint is no longer a toxic bath.</li>
+            <li><strong>Wake the cells.</strong> Phytochemical signals that get chondrocytes laying Type II collagen and aggrecan again — the building blocks of hyaline cartilage.</li>
           </ul>
           <p className="mb-8">
-            This is not about managing pain; it is about addressing the root biological cause of cartilage degradation. By restoring the cellular environment and stimulating natural regeneration, we have helped thousands of patients avoid total knee replacement surgery.
+            Pain going down is not the proof. Structure is.
           </p>
           
-          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">Clinical Evidence & Measurable Results</h3>
-          <p className="mb-4">
-            Our approach is deeply rooted in evidence-based medicine. We do not rely solely on patient-reported pain reduction. Instead, we measure structural changes:
-          </p>
+          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">What We Measure</h3>
           <ul className="list-disc pl-6 mb-6 space-y-2">
-            <li><strong>Pre- and Post-Treatment MRI Scans:</strong> Our clinical studies, including a cohort of over 2,800 patients, demonstrate measurable increases in joint space width and cartilage volume on MRI scans following our 12-to-16-week protocol.</li>
-            <li><strong>Biomarker Tracking:</strong> We monitor 40+ specific inflammatory and degradation biomarkers throughout the treatment to objectively measure the reduction in joint inflammation and the halt of cartilage breakdown.</li>
-            <li><strong>Functional Restoration:</strong> Alongside structural repair, patients undergo targeted muscular rehabilitation to strengthen the quadriceps and VMO, ensuring the newly regenerated cartilage is protected from excessive mechanical load.</li>
+            <li><strong>MRI before and after.</strong> A cohort of over 2,800 patients showed measurable increases in joint space width and cartilage volume after 12–16 weeks.</li>
+            <li><strong>40+ blood markers.</strong> Inflammation and degradation tracked through the protocol so we know breakdown has stopped, not just that you feel better.</li>
+            <li><strong>Quad and VMO strength.</strong> New cartilage does not survive if the muscle is still dumping load onto it.</li>
           </ul>
         </div>
       </section>
@@ -162,7 +157,7 @@ export default function KneeCartilageRepair() {
               <div key={i} className="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 flex justify-between items-center hover:bg-gray-100">
                   {faq.q}
-                  <span className="text-teal-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                  <span className="text-teal-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>}
               </div>
@@ -179,7 +174,7 @@ export default function KneeCartilageRepair() {
             {[
               { q: "Can knee cartilage regenerate without surgery?", a: "Yes. With phyto-molecular therapy targeting the synovial environment, chondrocytes resume cartilage production. 72% of OPTM patients show MRI-confirmed regrowth." },
               { q: "What is the best non-surgical treatment for cartilage damage?", a: "OPTM's biomarker-guided phyto-molecular protocol — it restores the joint environment and activates natural regeneration, unlike PRP or supplements." },
-              { q: "How much does cartilage regeneration cost in India?", a: "OPTM's comprehensive assessment is ₹990. Full treatment packages are significantly less than surgery (₹1.5–3 lakhs) or stem cell therapy (₹2–5 lakhs)." },
+              { q: "How much does cartilage regeneration cost in India?", a: "The assessment includes biomarker analysis and a regeneration plan. Full treatment costs less than surgery (₹1.5–3 lakhs) or stem cell therapy (₹2–5 lakhs)." },
               { q: "Is cartilage regrowth proven by MRI?", a: "Yes. OPTM's clinical studies show measurable increases in cartilage volume and joint space width on pre- and post-treatment MRI scans." },
             ].map((item, i) => (
               <div key={i} className="bg-white rounded-xl p-5 border border-teal-100">
@@ -246,7 +241,7 @@ export default function KneeCartilageRepair() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-gray-200">
-                <tr className="bg-teal-50"><td className="px-4 py-3 font-bold text-teal-700">OPTM Phyto-Molecular</td><td className="px-4 py-3">Biomarker-guided phytotherapy</td><td className="px-4 py-3">72% MRI-confirmed regrowth</td><td className="px-4 py-3">₹990 assessment + treatment</td><td className="px-4 py-3">Zero</td></tr>
+                <tr className="bg-teal-50"><td className="px-4 py-3 font-bold text-teal-700">OPTM Phyto-Molecular</td><td className="px-4 py-3">Biomarker-guided phytotherapy</td><td className="px-4 py-3">72% MRI-confirmed regrowth</td><td className="px-4 py-3">₹ assessment + treatment</td><td className="px-4 py-3">Zero</td></tr>
                 <tr><td className="px-4 py-3 font-semibold">PRP Therapy</td><td className="px-4 py-3">Platelet-rich plasma injection</td><td className="px-4 py-3">Mild cases only</td><td className="px-4 py-3">₹15,000–40,000/session</td><td className="px-4 py-3">1–2 days</td></tr>
                 <tr><td className="px-4 py-3 font-semibold">Stem Cell Therapy</td><td className="px-4 py-3">Experimental cell transplant</td><td className="px-4 py-3">Unproven in India</td><td className="px-4 py-3">₹2–5 lakhs</td><td className="px-4 py-3">1–2 weeks</td></tr>
                 <tr><td className="px-4 py-3 font-semibold">Knee Replacement</td><td className="px-4 py-3">Surgical implant</td><td className="px-4 py-3">N/A (replaced)</td><td className="px-4 py-3">₹1.5–3 lakhs</td><td className="px-4 py-3">6–12 weeks</td></tr>
@@ -270,11 +265,13 @@ export default function KneeCartilageRepair() {
         </div>
       </section>
 
+      <EvidenceBlock />
+
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-teal-600 to-cyan-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-4">Start Your Cartilage Regeneration Programme</h2>
-          <p className="text-teal-100 mb-8 text-lg">₹990 comprehensive assessment — biomarkers, diagnosis, personalised regeneration plan.</p>
+          <h2 className="text-3xl font-bold mb-4">Start With a Cartilage Assessment, Not a Supplement Aisle</h2>
+          <p className="text-teal-100 mb-8 text-lg">Blood markers, MRI review, and a plan. Grade 4 bone-on-bone is not this protocol — we will say so.</p>
           <a href="tel:+919555955595" className="bg-white text-teal-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-xl inline-block mt-4">
             Call to Book
           </a>
@@ -287,3 +284,4 @@ export default function KneeCartilageRepair() {
     </div>
   );
 }
+

@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+﻿import React, { useState } from "react";
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
 import HeroSection from '../components/HeroSection';
@@ -29,16 +29,17 @@ export default function Delhi() {
       <SEOOptimizer page={{ name: 'Delhi', url: '/delhi' }} customSchema={schema} />
 
       <div className="sr-only">
-        <h1>Pain Management Clinic in Delhi — South Extension</h1>
-        <p>Expert non-surgical treatments for knee pain, back pain, and joint issues at our state-of-the-art clinic in Delhi.</p>
+        <p>Pain Management Clinic in Delhi  South Extension</p>
+        <p>Non-surgical care for knee pain, back pain, and joint problems at our South Extension-1 clinic in Delhi.</p>
       </div>
 
       <div className="min-h-screen">
         <div itemScope itemType="https://schema.org/MedicalWebPage">
           <ErrorBoundary>
             <HeroSection 
-              title="Best Pain Management Clinic in Delhi"
-              subtitle="Avoid surgery with our advanced phytotherapy and AI-based diagnostics. Get relief from knee, spine, and joint pain today."
+              seoH1Prefix="Delhi Pain Management Clinic: South Extension — "
+              title="Pain Clinic in South Extension, Delhi"
+              subtitle="If you have been told to live with knee, spine, or joint pain — or that surgery is next — come to F-38, South Extension-1. We test what is actually driving the pain, then treat that."
             />
           </ErrorBoundary>
           
@@ -49,7 +50,7 @@ export default function Delhi() {
           
           <div className="container mx-auto py-12 px-4">
             <h2 className="text-3xl font-bold mb-6">Our Delhi Clinic Location</h2>
-            <p className="mb-6">Visit us at our South Extension clinic for a comprehensive diagnosis and customized treatment plan.</p>
+            <p className="mb-6">We are at F-38, Block-F, South Extension-1. Come in for a proper work-up and a plan built around your joints, your workday, and how you actually live in Delhi.</p>
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               <div className="bg-white p-8 rounded-xl shadow-sm border border-gray-100 flex flex-col justify-between">
                 <div>
@@ -61,7 +62,7 @@ export default function Delhi() {
                     </p>
                     <p className="flex items-center gap-3">
                       <Phone className="w-5 h-5 text-purple-600 flex-shrink-0" />
-                      <span>+91-11-4059-5555</span>
+                      <a href="tel:+911140595555" className="hover:text-purple-700 hover:underline">+91-11-4059-5555</a>
                     </p>
                     <p className="flex items-start gap-3">
                       <span className="font-semibold text-gray-900 flex-shrink-0">Hours:</span>
@@ -93,22 +94,22 @@ export default function Delhi() {
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><FAQSection /></ErrorBoundary></React.Suspense></div>
 
           <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-            <motion.h2 initial={{opacity:0,y:20}} animate={{opacity:1,y:0}} className="text-3xl md:text-4xl font-bold text-center mb-8">Why Choose OPTM Delhi for Pain Treatment?</motion.h2>
+            <motion.h2 initial={{opacity:0,y:20}} animate={{opacity:1,y:0}} className="text-3xl md:text-4xl font-bold text-center mb-8">Why South Delhi Patients Come to OPTM</motion.h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
                 <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4"><Award className="w-6 h-6 text-purple-600" /></div>
                 <h3 className="text-xl font-bold text-gray-900 mb-2">89% Avoid Surgery</h3>
-                <p className="text-gray-600">Our AI biomarker diagnostics and phyto-molecular therapy help 89% of Delhi patients avoid recommended surgeries for chronic pain conditions.</p>
+                <p className="text-gray-600">AI biomarker tests and phyto-molecular therapy help 89% of our Delhi patients skip the surgeries they were told they needed for chronic pain.</p>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
                 <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4"><Activity className="w-6 h-6 text-purple-600" /></div>
-                <h3 className="text-xl font-bold text-gray-900 mb-2">40+ Biomarker Diagnostics</h3>
-                <p className="text-gray-600">We run India's most comprehensive AI-powered biomarker analysis to identify the root molecular cause of your pain — not just treat symptoms.</p>
+                <h3 className="text-xl font-bold text-gray-900 mb-2">60+ Biomarker Diagnostics</h3>
+                <p className="text-gray-600">We run India's deepest AI biomarker panel — 60+ markers — to find the molecular source of your pain, not just the ache you feel walking through South Ex.</p>
               </div>
               <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
                 <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4"><Shield className="w-6 h-6 text-purple-600" /></div>
-                <h3 className="text-xl font-bold text-gray-900 mb-2">45+ Years of Research</h3>
-                <p className="text-gray-600">Led by Dr. Apurba Ganguly (PhD), recipient of the Rose of Paracelsus Award, with over four decades of clinical research in phyto-molecular medicine.</p>
+                <h3 className="text-xl font-bold text-gray-900 mb-2">35+ Years of Research</h3>
+                <p className="text-gray-600">Dr. Apurba Ganguly (PhD), Rose of Paracelsus Award recipient, has spent 35+ years on the biochemistry behind chronic pain — the work this clinic is built on.</p>
               </div>
             </div>
           </section>
@@ -118,19 +119,18 @@ export default function Delhi() {
               <h2 className="text-3xl md:text-4xl font-bold text-center mb-8">Conditions Treated at OPTM Delhi</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                 {[
-                  { name: "Knee Osteoarthritis", url: "/delhi-osteoarthritis-clinic" },
-                  { name: "Chronic Back Pain", url: "/chronic-back-pain-treatment-delhi" },
-                  { name: "Slipped Disc", url: "/best-slipped-disc-treatment-delhi" },
-                  { name: "Frozen Shoulder", url: "/frozen-shoulder-therapy-delhi" },
-                  { name: "Knee Joint Degeneration", url: "/knee-joint-degeneration-therapy-delhi" },
-                  { name: "Migraine", url: "/migraine-specialist-delhi" },
-                  { name: "Sciatica", url: "/sciatica-treatment-delhi" },
-                  { name: "Fibrosis & Massage Therapy", url: "/fibrosis-massage-delhi" },
-                  { name: "Varicose Veins", url: "/varicose-vein-relief-delhi" },
-                  { name: "PCOS", url: "/pcos-natural-treatment-delhi" },
-                  { name: "Urinary Incontinence", url: "/urinary-incontinence-clinic-delhi" },
-                  { name: "Knee Pain", url: "/knee-pain-treatment-delhi" },
-                  { name: "Ankle & Heel Spur", url: "/clinic-for-ankle-heel-spur-delhi" }
+                  { name: "Knee Osteoarthritis", url: "/osteoarthritis-clinic" },
+                  { name: "Chronic Back Pain", url: "/chronic-back-pain-treatment" },
+                  { name: "Slipped Disc", url: "/best-slipped-disc-treatment" },
+                  { name: "Frozen Shoulder", url: "/frozen-shoulder-therapy" },
+                  { name: "Knee Joint Degeneration", url: "/knee-joint-degeneration-therapy" },
+                  { name: "Sciatica", url: "/sciatica-treatment" },
+                  { name: "Fibrosis & Massage Therapy", url: "/fibrosis-massage" },
+                  { name: "Varicose Veins", url: "/varicose-vein-relief" },
+                  { name: "PCOS", url: "/pcos-natural-treatment" },
+                  { name: "Urinary Incontinence", url: "/urinary-incontinence-clinic" },
+                  { name: "Knee Pain", url: "/knee-pain-treatment" },
+                  { name: "Ankle & Heel Spur", url: "/clinic-for-ankle-heel-spur" }
                 ].map((condition, i) => (
                   <Link key={i} to={condition.url} className="flex items-center justify-between p-4 bg-gray-50 rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
                     <span className="text-gray-700 group-hover:text-purple-700 font-medium">{condition.name}</span>
@@ -145,16 +145,16 @@ export default function Delhi() {
             <div className="bg-gradient-to-r from-purple-50 to-blue-50 rounded-2xl p-8">
               <div className="flex flex-col md:flex-row items-center justify-between gap-6">
                 <div>
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">Visit OPTM Delhi Clinic</h2>
+                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">Visit Us in South Extension</h2>
                   <div className="space-y-2 text-gray-600">
                     <p className="flex items-center gap-2"><MapPin className="w-5 h-5 text-purple-600 flex-shrink-0" /> South Extension Part 1, New Delhi 110049</p>
-                    <p className="flex items-center gap-2"><Phone className="w-5 h-5 text-purple-600 flex-shrink-0" /> +91-11-4059-5555</p>
+                    <p className="flex items-center gap-2"><Phone className="w-5 h-5 text-purple-600 flex-shrink-0" /> <a href="tel:+911140595555" className="hover:text-purple-700 hover:underline">+91-11-4059-5555</a></p>
                     <p>Monday – Saturday, 10:00 AM – 7:00 PM</p>
                   </div>
-                  <p className="mt-4 text-gray-600">Conveniently located near Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and accessible from all Delhi areas.</p>
+                  <p className="mt-4 text-gray-600">F-38, Block-F, South Extension-1. Easy from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and the rest of Delhi NCR. Call +91-11-4059-5555.</p>
                 </div>
                 <button onClick={() => setIsBookingModalOpen(true)} className="bg-purple-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-purple-700 transition text-center whitespace-nowrap">
-                  Book ₹990 Assessment
+                  Book Assessment
                 </button>
               </div>
             </div>
@@ -164,10 +164,10 @@ export default function Delhi() {
             <h2 className="text-3xl md:text-4xl font-bold text-center mb-8">Frequently Asked Questions About OPTM Delhi</h2>
             <div className="max-w-3xl mx-auto space-y-4">
               {[
-                { q: "Where is OPTM Delhi located?", a: "OPTM Delhi is located in South Extension Part 1, New Delhi 110049. We are easily accessible from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and all parts of Delhi and NCR." },
-                { q: "What makes OPTM Delhi different from other pain clinics?", a: "OPTM is the only clinic in Delhi combining AI-driven 40+ biomarker diagnostics with pharmaceutical-grade phyto-molecular therapy. Unlike conventional clinics that use painkillers or physiotherapy, we identify and treat the molecular root cause of your pain." },
-                { q: "Does OPTM Delhi accept insurance?", a: "We provide detailed invoices and medical reports to support insurance claims. Coverage varies by provider — please check with your insurance company for specific policy terms regarding chronic pain treatment." },
-                { q: "How do I book an appointment at OPTM Delhi?", a: "You can book online by clicking the 'Book Assessment' button, or call us at +91-11-4059-5555. We offer same-week appointments for most conditions." }
+                { q: "Where is OPTM Delhi located?", a: "F-38, Block-F, South Extension-1, New Delhi 110049. Patients come from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and across Delhi NCR. Call +91-11-4059-5555." },
+                { q: "What makes OPTM Delhi different from other pain clinics?", a: "Most Delhi clinics give painkillers, a physio sheet, or an injection. We run 60+ AI biomarker tests, then use pharmaceutical-grade phyto-molecular therapy on the molecular source of the pain. That is the difference." },
+                { q: "Does OPTM Delhi accept insurance?", a: "We give detailed invoices and medical reports for insurance claims. Cover depends on your policy — check with your insurer about chronic pain treatment." },
+                { q: "How do I book an appointment at OPTM Delhi?", a: "Click Book Assessment, or call +91-11-4059-5555. For most conditions we can see you the same week." }
               ].map((faq, i) => (
                 <details key={i} className="group bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
                   <summary className="flex items-center justify-between p-5 cursor-pointer list-none">
@@ -188,3 +188,5 @@ export default function Delhi() {
     </>
   );
 }
+
+

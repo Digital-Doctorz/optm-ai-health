@@ -10,7 +10,7 @@
  *        c. Pull document.documentElement.outerHTML
  *        d. Replace replaceable <head> tags (title, meta, link) with route-specific
  *           values and inject the per-route JSON-LD schema
- *        e. Save to dist/{route}/index.html (or dist/index.html for '/')
+ *        e. Save to dist/{route}.html (or dist/index.html for '/')
  *   4. After all routes are saved, dist/ is ready to ship.
  *
  * Why replace in the head and not just before Puppeteer?
@@ -28,7 +28,7 @@ import { fileURLToPath } from 'node:url';
 import express from 'express';
 import puppeteer from 'puppeteer';
 
-import { getAllIndexableRoutes, summarize } from './src/seo/routes.js';
+import { getAllPrerenderRoutes, summarize } from './src/seo/routes.js';
 import {
   injectRouteMetadataIntoHtml,
   sanitizeStaticHtml,
@@ -39,9 +39,8 @@ import { normalizePath, toCanonicalPath } from './src/seo/constants.js';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const PORT = 5274;
+const PORT = Number(process.env.PRERENDER_PORT) || 5276;
 const BASE_URL = `http://localhost:${PORT}`;
-const RENDER_TIMEOUT_MS = 45000;
 const RENDER_SETTLE_MS = 3000; // Allow all lazy components + MetaTagsManager to complete
 const NETWORKIDLE_TIMEOUT_MS = 15000;
 
@@ -55,7 +54,7 @@ const NETWORKIDLE_TIMEOUT_MS = 15000;
  */
 function createServer(distDir) {
   const app = express();
-  // Static files first — pre-rendered dist/{route}/index.html is served here
+  // Static files first — pre-rendered dist/{route}.html is served here
   app.use(express.static(distDir, { index: 'index.html', extensions: ['html'] }));
   // SPA fallback for any GET that didn't match a static file.
   // Express 5 requires {*splat} or regex, not bare '*'.
@@ -85,9 +84,9 @@ async function prerender() {
   console.log(`  • ${summary.indexable} indexable (pre-render targets)`);
   console.log(`  • ${summary.nonIndexable} non-indexable (noindex)`);
 
-  const routes = getAllIndexableRoutes();
+  const routes = getAllPrerenderRoutes();
   if (routes.length === 0) {
-    console.warn('⚠ No indexable routes to prerender. Aborting.');
+    console.warn('⚠ No routes to prerender. Aborting.');
     return;
   }
 
@@ -101,9 +100,11 @@ async function prerender() {
       console.log(`✓ Local server: ${BASE_URL}`);
       resolve(s);
     });
+    s.keepAliveTimeout = 120000;
+    s.headersTimeout = 125000;
     s.on('error', (err) => {
       console.error(`✗ Express server error: ${err.message}`);
-      reject(err);
+      if (!s.listening) reject(err);
     });
   });
 
@@ -171,7 +172,7 @@ async function prerender() {
     process.exit(0);
   }
 
-  const CONCURRENCY = 5;
+  const CONCURRENCY = Number(process.env.PRERENDER_CONCURRENCY) || 2;
   const queue = [...routes];
 
   async function renderWorker(workerId) {
@@ -184,6 +185,8 @@ async function prerender() {
       const url = `${BASE_URL}${routePath === '/' ? '/' : routePath}`;
 
       let page;
+      const pageErrors = [];
+      const consoleErrors = [];
       try {
         const activeBrowser = await getBrowser();
         page = await activeBrowser.newPage();
@@ -194,10 +197,12 @@ async function prerender() {
 
         // Listen for console and page errors
         page.on('pageerror', (err) => {
+          pageErrors.push({ message: err.message, stack: err.stack });
           console.error(`  [Browser Error] [W${workerId}] ${routePath}:`, err.message);
         });
         page.on('console', (msg) => {
           if (msg.type() === 'error') {
+            consoleErrors.push(msg.text());
             console.error(`  [Browser Console Error] [W${workerId}] ${routePath}:`, msg.text());
           }
         });
@@ -209,27 +214,29 @@ async function prerender() {
         // Abort unneeded resources to optimize rendering speed
         await page.setRequestInterception(true);
         page.on('request', (request) => {
-          const type = request.resourceType();
-          const reqUrl = request.url();
+          if (request.isInterceptResolutionHandled()) return;
+          try {
+            const type = request.resourceType();
+            const reqUrl = request.url();
 
-          // Abort images and media to speed up rendering, but allow fonts
-          // (some UI needs fonts to render complete layout)
-          if (type === 'image' || type === 'media') {
-            return request.abort();
+            if (type === 'image' || type === 'media') {
+              return request.abort();
+            }
+
+            if (
+              reqUrl.includes('googletagmanager.com') ||
+              reqUrl.includes('google-analytics.com') ||
+              reqUrl.includes('facebook.net') ||
+              reqUrl.includes('connect.facebook.net') ||
+              reqUrl.includes('doubleclick.net')
+            ) {
+              return request.abort();
+            }
+
+            request.continue();
+          } catch {
+            // Request may already be resolved if the page navigated away.
           }
-
-          // Abort analytics / tracking scripts
-          if (
-            reqUrl.includes('googletagmanager.com') ||
-            reqUrl.includes('google-analytics.com') ||
-            reqUrl.includes('facebook.net') ||
-            reqUrl.includes('connect.facebook.net') ||
-            reqUrl.includes('doubleclick.net')
-          ) {
-            return request.abort();
-          }
-
-          request.continue();
         });
 
         // Navigate — wait for domcontentloaded
@@ -256,6 +263,37 @@ async function prerender() {
           };
         });
 
+        // A 0-char / 0-child page means React never mounted (boot failure).
+        // Retry once with extra settle time to rule out slow rendering; if
+        // still empty AND a pageerror was captured, this is a hard failure —
+        // fail the build loudly instead of shipping an empty page.
+        if (renderResult.contentLength === 0 && renderResult.mainChildren === 0) {
+          await new Promise((r) => setTimeout(r, 8000));
+          const retry = await page.evaluate(() => {
+            const root = document.getElementById('root');
+            const main = document.querySelector('main') || root;
+            const text = main ? main.textContent || '' : '';
+            return {
+              contentLength: text.trim().length,
+              mainChildren: main ? main.children.length : 0,
+            };
+          });
+          if (retry.contentLength === 0 && retry.mainChildren === 0) {
+            const detail = [
+              `══ BOOT FAILURE ${routePath} ══`,
+              `settled chars: ${renderResult.contentLength}, children: ${renderResult.mainChildren}`,
+            ];
+            for (const e of pageErrors) {
+              detail.push(`[pageerror] ${e.message}`);
+              if (e.stack) detail.push(e.stack.split('\n').slice(0, 8).map((l) => `    ${l}`).join('\n'));
+            }
+            for (const c of consoleErrors) detail.push(`[console error] ${c.slice(0, 300)}`);
+            throw new Error(detail.join('\n'));
+          }
+          renderResult.contentLength = retry.contentLength;
+          renderResult.mainChildren = retry.mainChildren;
+        }
+
         // Content validation — warn on thin pages but still write them
         if (renderResult.contentLength < 50) {
           console.warn(`  ⚠ [W${workerId}] ${routePath} — THIN PAGE (${renderResult.contentLength} chars, ${renderResult.mainChildren} children)`);
@@ -273,7 +311,7 @@ async function prerender() {
           filePath = path.resolve(distDir, 'index.html');
         } else {
           const canonicalPath = toCanonicalPath(routePath);
-          filePath = path.resolve(distDir, canonicalPath.replace(/^\//, ''), 'index.html');
+          filePath = path.resolve(distDir, `${canonicalPath.replace(/^\//, '')}.html`);
         }
 
         const dir = path.dirname(filePath);
@@ -290,6 +328,7 @@ async function prerender() {
         if (page) {
           await page.close().catch(() => {});
         }
+        await new Promise((r) => setTimeout(r, 150));
       }
     }
   }
@@ -316,7 +355,8 @@ async function prerender() {
   }
   console.log('═'.repeat(70));
 
-  if (errorCount > 0 && successCount === 0) {
+  if (errorCount > 0) {
+    console.error(`✗ ${errorCount} route(s) failed — exiting non-zero so the build fails loudly.`);
     process.exit(1);
   } else {
     process.exit(0);

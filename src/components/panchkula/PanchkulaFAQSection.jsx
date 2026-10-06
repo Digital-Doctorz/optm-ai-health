@@ -47,7 +47,7 @@ export default function PanchkulaFAQSection() {
     },
     {
       question: "Is OPTM treatment affordable for middle-class families in Panchkula?",
-      answer: "Yes. Our ₹990 comprehensive assessment is specifically priced for accessibility. Full treatment protocols (₹15,000-₹40,000) are significantly cheaper than knee replacement surgery (₹2-4 lakh) or years of ineffective painkillers. We offer payment plans and family packages. Many government employees, teachers, and small business owners from Panchkula, Kalka, and Pinjore areas choose OPTM as the cost-effective alternative to surgery.",
+      answer: "Yes. Our comprehensive assessment is accessible because the long-term investment is far lower than knee replacement surgery or years of ineffective painkillers. We offer payment plans and family packages. Many government employees, teachers, and small business owners from Panchkula, Kalka, and Pinjore areas choose OPTM as the non-surgical, cost-effective alternative to surgery.",
       keywords: ["affordable", "middle class", "payment plans"]
     }
   ];

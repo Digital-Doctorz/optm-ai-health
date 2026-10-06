@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+﻿import React, { useState } from "react";
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
 import HeroSection from '../components/HeroSection';
@@ -25,16 +25,16 @@ export default function ContactUs() {
       <SEOOptimizer page={{ name: 'Contact Us', url: '/contact-us' }} customSchema={schema} />
 
       <div className="sr-only">
-        <h1>Contact OPTM Healthcare</h1>
-        <p>Get in touch with OPTM Healthcare for non-surgical treatments.</p>
+        <p>Call or visit OPTM Healthcare in Delhi, Kolkata, or Panchkula for non-surgical pain care.</p>
       </div>
 
       <div className="min-h-screen">
         <div itemScope itemType="https://schema.org/ContactPage">
           <ErrorBoundary>
             <HeroSection 
+              seoH1Prefix="Contact OPTM Healthcare — "
               title="Contact Us"
-              subtitle="We're here to help you live a pain-free life without surgery."
+              subtitle="Three clinics. Same protocol. Call the one you can actually get to."
             />
           </ErrorBoundary>
           
@@ -44,6 +44,9 @@ export default function ContactUs() {
           ]} />
           
           <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <p className="text-center text-gray-600 max-w-2xl mx-auto mb-10">
+              If you have been told to “live with it” or to book a replacement, start here. After the bloodwork we will tell you whether we can help — and if we cannot, we will say so.
+            </p>
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
               {/* Delhi Clinic */}
               <div className="bg-white p-8 rounded-xl shadow-sm border border-gray-100 flex flex-col justify-between">
@@ -99,7 +102,7 @@ export default function ContactUs() {
 
             <div className="mt-12 text-center">
                <button onClick={() => setIsBookingModalOpen(true)} className="bg-purple-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-purple-700 transition text-center">
-                  Book ₹990 Assessment
+                  Book Assessment
                </button>
             </div>
           </section>
@@ -112,3 +115,5 @@ export default function ContactUs() {
     </>
   );
 }
+
+

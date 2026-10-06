@@ -10,7 +10,7 @@ export const SITE_LOCALE = 'en_IN';
 export const SITE_LANGUAGE = 'en-IN';
 export const SITE_EMAIL = 'info@optmhealthcare.com';
 export const SITE_PHONE = '+91-9555-9555-95';
-export const SITE_FOUNDING_YEAR = 2011;
+export const SITE_FOUNDING_YEAR = 1999;
 
 export const LOGO_URL =
   'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png';
@@ -99,7 +99,7 @@ export const PHYSICIAN = {
   hasCredential: 'PhD Biochemistry, University of Calcutta',
   url: `${SITE_BASE_URL}/about-us`,
   sameAs: [
-    'https://scholar.google.com/citations?user=OPTM-Ganguly',
+    
     'https://www.linkedin.com/in/dr-apurba-ganguly/',
     'https://www.crunchbase.com/organization/optm-health-care',
   ],
@@ -116,11 +116,10 @@ export const PHYSICIAN = {
   ],
 };
 
-export const ASSESSMENT_PRICE = '990';
-export const ASSESSMENT_CURRENCY = 'INR';
+
 
 export const KEYWORDS_BY_PATH = {
-  '/': 'pain management India, chronic pain relief, AI diagnostics healthcare, non surgical pain treatment, knee pain specialist, back pain treatment, joint pain therapy, wellness healthcare India, regenerative therapy, best non-surgical pain treatment in India, advanced healthcare technologies India, OPTM Healthcare Dr Apurba Ganguly, biomarker diagnostics 40 markers, 89 percent surgery avoidance',
+  '/': 'pain management India, chronic pain relief, AI diagnostics healthcare, non surgical pain treatment, knee pain specialist, back pain treatment, joint pain therapy, wellness healthcare India, regenerative therapy, best non-surgical pain treatment in India, advanced healthcare technologies India, OPTM Healthcare Dr Apurba Ganguly, biomarker diagnostics 60 markers, 89 percent surgery avoidance',
 
   '/pain-management-delhi': 'pain clinic South Extension Delhi, non surgical pain treatment Delhi, chronic pain relief Delhi, best pain management clinic Delhi, Dr Apurba Ganguly pain specialist Delhi, slipped disc treatment South Delhi, knee pain doctor Safdarjung, AI biomarker diagnosis Delhi, physiotherapy Delhi, OPTM Healthcare Delhi reviews',
   '/pain-management-kolkata': 'pain clinic Kolkata, pain clinic Gariahat, non surgical pain treatment Kolkata, chronic pain relief Kolkata, best pain management clinic Kolkata, Dr Apurba Ganguly Kolkata clinic, slipped disc treatment Rashbehari Avenue, knee pain doctor Gariahat, back pain treatment Kolkata, neck pain doctor Kolkata, AI biomarker diagnosis Kolkata, physiotherapy Kolkata, OPTM Healthcare Kolkata reviews, pain management doctor Kolkata Gariahat, chronic back pain specialist Kolkata',
@@ -131,34 +130,27 @@ export const KEYWORDS_BY_PATH = {
   '/Sciatica': 'sciatica treatment without surgery India, sciatic nerve pain relief naturally, non surgical sciatica treatment, leg pain numbness treatment India, best sciatica specialist India, piriformis syndrome treatment, disc bulge sciatica relief, nerve pain relief, sciatica warning signs, OPTM Healthcare sciatica',
   '/CervicalSpondylosis': 'cervical spondylosis treatment without surgery, neck pain treatment India, cervical disc disease natural treatment, non surgical neck pain relief, cervical radiculopathy treatment, best cervical spondylosis specialist, dizziness neck pain treatment, cervical pain relief, how poor posture causes neck pain, OPTM Healthcare cervical spine',
 
-  '/best-slipped-disc-treatment-delhi': 'slipped disc treatment Delhi, herniated disc treatment South Delhi, best disc specialist Delhi, non surgical spine treatment Delhi, slip disc pain relief L4 L5, back pain doctor Safdarjung, disc bulge treatment without surgery Delhi, spine care tips for office workers, best therapy for lower back pain, OPTM Healthcare Delhi disc treatment',
-  '/best-slipped-disc-treatment-kolkata': 'slipped disc treatment Kolkata, slipped disc treatment without surgery in Kolkata, herniated disc treatment Gariahat, best disc specialist Kolkata, non surgical spine treatment Kolkata, slip disc pain relief Kolkata, back pain doctor Rashbehari Avenue, back pain treatment Kolkata, best therapy for lower back pain, spine care Kolkata, OPTM Healthcare Kolkata',
-  '/best-slipped-disc-treatment-panchkula': 'slipped disc treatment Panchkula, herniated disc treatment sector 11, best disc specialist Panchkula, non surgical spine treatment Panchkula, slip disc pain relief Panchkula, back pain doctor Chandigarh Tricity, disc bulge treatment without surgery Panchkula, spine care Panchkula, OPTM Healthcare',
-  '/knee-joint-degeneration-therapy-delhi': 'knee degeneration treatment Delhi, knee osteoarthritis avoid replacement Delhi, best knee specialist South Extension, knee cartilage regeneration Delhi, bone on bone knee treatment without surgery Delhi, knee pain relief without replacement Delhi, grade 3 4 knee OA treatment Delhi, benefits of regenerative therapy, joint pain management Delhi, OPTM Healthcare Delhi knee',
-  '/knee-joint-degeneration-therapy-kolkata': 'knee degeneration treatment Kolkata, knee osteoarthritis avoid replacement Kolkata, best knee specialist Gariahat, knee pain specialist Kolkata, knee pain specialist near me Kolkata, knee cartilage regeneration Kolkata, bone on bone knee treatment without surgery Kolkata, knee pain relief Gariahat, best knee replacement alternative Kolkata, grade 3 knee OA treatment Kolkata, regenerative therapy Kolkata, joint pain management Kolkata, OPTM Healthcare Kolkata knee',
-  '/knee-joint-degeneration-therapy-panchkula': 'knee degeneration treatment Panchkula, knee osteoarthritis avoid replacement Panchkula, best knee specialist sector 11, knee cartilage regeneration Panchkula, bone on bone knee treatment without surgery Panchkula, knee pain relief without replacement Tricity, grade 3 knee OA treatment Panchkula, regenerative therapy Panchkula, OPTM Healthcare',
-  '/delhi-osteoarthritis-clinic': 'osteoarthritis clinic Delhi, knee OA treatment South Extension, best osteoarthritis specialist Delhi, non surgical OA treatment Delhi, hip osteoarthritis treatment Delhi, hand osteoarthritis natural treatment Delhi, joint arthritis specialist Delhi, early symptoms of osteoarthritis, causes of long-term joint pain, OPTM Healthcare osteoarthritis clinic Delhi',
-  '/kolkata-osteoarthritis-clinic': 'osteoarthritis clinic Kolkata, knee OA treatment Gariahat, best osteoarthritis specialist Kolkata, non surgical OA treatment Kolkata, hip osteoarthritis treatment Kolkata, knee pain specialist Kolkata, knee pain specialist near me Kolkata, joint arthritis specialist Rashbehari Avenue, early symptoms of osteoarthritis, arthritis prevention tips, best knee replacement alternative Kolkata, OPTM Healthcare osteoarthritis clinic Kolkata',
-  '/avoid-knee-surgery-protocol': 'avoid knee surgery naturally, knee replacement alternative India, how to avoid knee replacement, non surgical knee protocol, knee pain without surgery India, avoid total knee replacement, natural knee treatment before surgery, natural treatment for knee pain, OPTM 89 percent avoid surgery',
-  '/frozen-shoulder-therapy-delhi': 'frozen shoulder treatment Delhi, adhesive capsulitis therapy South Extension, shoulder pain treatment without surgery Delhi, best frozen shoulder specialist Delhi, shoulder mobility exercises Delhi, frozen shoulder physiotherapy Delhi, restore shoulder range of motion Delhi, joint pain relief Delhi, physiotherapy for shoulder, OPTM Healthcare frozen shoulder',
-  '/frozen-shoulder-therapy-kolkata': 'frozen shoulder treatment Kolkata, adhesive capsulitis therapy Gariahat, shoulder pain treatment without surgery Kolkata, best frozen shoulder specialist Kolkata, shoulder mobility restoration Kolkata, frozen shoulder natural treatment Kolkata, joint pain relief Kolkata, physiotherapy Kolkata, OPTM Healthcare frozen shoulder Kolkata',
-  '/frozen-shoulder-therapy-panchkula': 'frozen shoulder treatment Panchkula, adhesive capsulitis therapy sector 11, shoulder pain treatment without surgery Panchkula, best frozen shoulder specialist Panchkula, shoulder mobility restoration Tricity, frozen shoulder natural treatment Chandigarh, joint pain relief Panchkula, physiotherapy Panchkula, OPTM Healthcare frozen shoulder Panchkula',
-
-  '/chronic-back-pain-treatment-delhi': 'chronic back pain treatment Delhi, lower back pain specialist South Extension, non surgical back pain relief Delhi, chronic back pain root cause treatment Delhi, upper back pain treatment Delhi, slipped disc chronic back pain Delhi, back pain doctor Safdarjung, best therapy for lower back pain, best physiotherapy exercises for back pain, spine care tips for office workers, OPTM Healthcare back pain Delhi',
+  '/best-slipped-disc-treatment': 'slipped disc treatment Delhi, herniated disc treatment South Delhi, best disc specialist Delhi, non surgical spine treatment Delhi, slip disc pain relief L4 L5, back pain doctor Safdarjung, disc bulge treatment without surgery Delhi, spine care tips for office workers, best therapy for lower back pain, OPTM Healthcare Delhi disc treatment',
+  '/knee-joint-degeneration-therapy': 'knee degeneration treatment Delhi, knee osteoarthritis avoid replacement Delhi, best knee specialist South Extension, knee cartilage regeneration Delhi, bone on bone knee treatment without surgery Delhi, knee pain relief without replacement Delhi, grade 3 4 knee OA treatment Delhi, benefits of regenerative therapy, joint pain management Delhi, OPTM Healthcare Delhi knee',
+  '/chronic-back-pain-treatment': 'chronic back pain treatment Delhi, lower back pain specialist South Extension, non surgical back pain relief Delhi, chronic back pain root cause treatment Delhi, upper back pain treatment Delhi, slipped disc chronic back pain Delhi, back pain doctor Safdarjung, best therapy for lower back pain, best physiotherapy exercises for back pain, spine care tips for office workers, OPTM Healthcare back pain Delhi',
+  '/frozen-shoulder-therapy': 'frozen shoulder treatment Delhi, adhesive capsulitis therapy South Extension, shoulder pain treatment without surgery Delhi, best frozen shoulder specialist Delhi, shoulder mobility exercises Delhi, frozen shoulder physiotherapy Delhi, restore shoulder range of motion Delhi, joint pain relief Delhi, physiotherapy for shoulder, OPTM Healthcare frozen shoulder',
+  '/sciatica-treatment': 'sciatica treatment Panchkula, sciatic nerve pain relief Chandigarh Tricity, leg pain numbness treatment Panchkula, non surgical sciatica treatment sector 11, best sciatica doctor Panchkula, piriformis syndrome treatment Panchkula, sciatica pain exercises Panchkula, nerve pain relief, understanding sciatica warning signs',
+  '/fibrosis-massage': 'fibrosis massage therapy Delhi, scar tissue treatment South Extension, internal scar tissue breakdown Delhi, post surgical fibrosis treatment Delhi, myofascial release therapy Delhi, fibrosis massage benefits Delhi, chronic pain scar tissue Delhi, physiotherapy Delhi, pain rehabilitation therapy',
+  '/varicose-vein-relief': 'varicose vein treatment Delhi, non surgical varicose vein relief South Extension, natural varicose vein treatment Delhi, spider vein treatment Delhi, chronic venous insufficiency treatment Delhi, best vein specialist Delhi, pain management Delhi, OPTM Healthcare varicose veins',
+  '/pcos-natural-treatment': 'PCOS natural treatment Delhi, PCOS specialist South Extension, hormone free PCOS relief Delhi, polycystic ovary syndrome natural treatment Delhi, PCOS without birth control Delhi, insulin resistance PCOS treatment Delhi, PCOS weight loss natural Delhi, wellness healthcare, lifestyle disorders management, OPTM Healthcare PCOS',
+  '/urinary-incontinence-clinic': 'urinary incontinence treatment Delhi, bladder control problems South Extension, pelvic floor therapy Delhi, stress urinary incontinence treatment Delhi, overactive bladder natural treatment Delhi, urge incontinence relief Delhi, best incontinence specialist Delhi, wellness healthcare Delhi',
+  '/clinic-for-ankle-heel-spur': 'heel spur treatment Kolkata, ankle pain relief Gariahat, plantar fasciitis treatment Kolkata, heel pain clinic Kolkata, bone spur foot treatment Kolkata, heel spur without surgery Kolkata, best podiatrist Kolkata OPTM, foot pain relief, joint pain management',
+  '/osteoarthritis-clinic': 'osteoarthritis clinic Delhi, knee OA treatment South Extension, best osteoarthritis specialist Delhi, non surgical OA treatment Delhi, hip osteoarthritis treatment Delhi, hand osteoarthritis natural treatment Delhi, joint arthritis specialist Delhi, early symptoms of osteoarthritis, causes of long-term joint pain, OPTM Healthcare osteoarthritis clinic Delhi',
   '/chronic-back-pain-treatment-kolkata': 'chronic back pain treatment Kolkata, lower back pain specialist Gariahat, non surgical back pain relief Kolkata, back pain treatment Kolkata, non-surgical back pain treatment in Kolkata, chronic back pain root cause treatment Kolkata, upper back pain treatment Kolkata, back pain doctor Rashbehari Avenue, chronic back pain specialist Kolkata, best therapy for lower back pain, spine care tips for office workers, physiotherapy back pain Kolkata, OPTM Healthcare back pain Kolkata',
   '/chronic-back-pain-treatment-panchkula': 'chronic back pain treatment Panchkula, lower back pain specialist sector 11, non surgical back pain relief Panchkula, chronic back pain root cause treatment Tricity, upper back pain treatment Panchkula, back pain doctor Chandigarh, best therapy for lower back pain, best physiotherapy exercises for back pain, OPTM Healthcare back pain Panchkula',
-
-  '/sciatica-treatment-panchkula': 'sciatica treatment Panchkula, sciatic nerve pain relief Chandigarh Tricity, leg pain numbness treatment Panchkula, non surgical sciatica treatment sector 11, best sciatica doctor Panchkula, piriformis syndrome treatment Panchkula, sciatica pain exercises Panchkula, nerve pain relief, understanding sciatica warning signs',
+  '/frozen-shoulder-therapy-kolkata': 'frozen shoulder treatment Kolkata, adhesive capsulitis therapy Gariahat, shoulder pain treatment without surgery Kolkata, best frozen shoulder specialist Kolkata, shoulder mobility restoration Kolkata, frozen shoulder natural treatment Kolkata, joint pain relief Kolkata, physiotherapy Kolkata, OPTM Healthcare frozen shoulder Kolkata',
+  '/frozen-shoulder-therapy-panchkula': 'frozen shoulder treatment Panchkula, adhesive capsulitis therapy sector 11, shoulder pain treatment without surgery Panchkula, best frozen shoulder specialist Panchkula, shoulder mobility restoration Tricity, frozen shoulder natural treatment Chandigarh, joint pain relief Panchkula, physiotherapy Panchkula, OPTM Healthcare frozen shoulder Panchkula',
   '/sciatica-treatment-delhi': 'sciatica treatment Delhi, sciatic nerve pain relief South Extension, leg pain numbness treatment Delhi, non surgical sciatica treatment Delhi, best sciatica doctor Delhi, piriformis syndrome treatment Delhi, sciatica pain relief without surgery Delhi, nerve pain relief, understanding sciatica symptoms',
   '/sciatica-treatment-kolkata': 'sciatica treatment Kolkata, sciatica treatment without surgery Kolkata, sciatic nerve pain relief Gariahat, leg pain numbness treatment Kolkata, non surgical sciatica treatment Kolkata, best sciatica doctor Kolkata, piriformis syndrome treatment Gariahat, sciatica pain relief without surgery Kolkata, nerve pain relief, sciatica treatment options',
 
   '/fibrosis-massage-delhi': 'fibrosis massage therapy Delhi, scar tissue treatment South Extension, internal scar tissue breakdown Delhi, post surgical fibrosis treatment Delhi, myofascial release therapy Delhi, fibrosis massage benefits Delhi, chronic pain scar tissue Delhi, physiotherapy Delhi, pain rehabilitation therapy',
   '/fibrosis-massage-kolkata': 'fibrosis massage therapy Kolkata, scar tissue treatment Gariahat, internal scar tissue breakdown Kolkata, post surgical fibrosis treatment Kolkata, myofascial release therapy Kolkata, fibrosis massage benefits Kolkata, physiotherapy Kolkata, pain rehabilitation therapy',
   '/fibrosis-massage-safety': 'fibrosis massage safety guide, scar tissue massage risks, fibrosis therapy precautions, is fibrosis massage safe, contraindications fibrosis massage, fibrosis massage side effects, who should avoid fibrosis massage, physiotherapy safety',
-
-  '/migraine-specialist-delhi': 'migraine specialist Delhi, chronic migraine treatment South Extension, non drug migraine relief Delhi, root cause migraine treatment Delhi, biomarker testing migraines Delhi, hormonal migraine treatment Delhi, best migraine doctor Delhi, chronic pain relief, stress management migraines, OPTM Healthcare migraine',
-  '/migraine-specialist-kolkata': 'migraine specialist Kolkata, chronic migraine treatment Gariahat, non drug migraine relief Kolkata, root cause migraine treatment Kolkata, biomarker testing migraines Kolkata, hormonal migraine treatment Kolkata, best migraine doctor Kolkata, chronic pain relief, stress management migraines',
-  '/migraine-specialist-panchkula': 'migraine specialist Panchkula, chronic migraine treatment sector 11, non drug migraine relief Panchkula, root cause migraine treatment Panchkula, biomarker testing migraines Tricity, best migraine doctor Chandigarh Panchkula, chronic pain relief, stress management',
 
   '/varicose-vein-relief-delhi': 'varicose vein treatment Delhi, non surgical varicose vein relief South Extension, natural varicose vein treatment Delhi, spider vein treatment Delhi, chronic venous insufficiency treatment Delhi, best vein specialist Delhi, pain management Delhi, OPTM Healthcare varicose veins',
   '/varicose-vein-relief-kolkata': 'varicose vein treatment Kolkata, non surgical varicose vein relief Gariahat, natural varicose vein treatment Kolkata, spider vein treatment Kolkata, chronic venous insufficiency treatment Kolkata, best vein specialist Kolkata, pain management Kolkata',
@@ -175,15 +167,15 @@ export const KEYWORDS_BY_PATH = {
   '/clinic-for-ankle-heel-spur-delhi': 'heel spur treatment Delhi, ankle pain relief South Extension, plantar fasciitis treatment Delhi, heel pain clinic Delhi, bone spur foot treatment Delhi, heel spur without surgery Delhi, best foot specialist Delhi OPTM, foot pain relief, joint pain management',
   '/clinic-for-ankle-heel-spur-panchkula': 'heel spur treatment Panchkula, ankle pain relief sector 11, plantar fasciitis treatment Panchkula, heel pain clinic Chandigarh Tricity, bone spur foot treatment Panchkula, heel spur without surgery Panchkula, foot pain relief, joint pain management',
 
-  '/AIPoweredDiagnosis': 'AI pain diagnosis India, machine learning musculoskeletal diagnosis, AI biomarker analysis pain, smart pain detection technology, artificial intelligence healthcare India, OPTM BioMusculo Index AI, precision medicine pain management, 40 biomarker AI analysis, AI-based pain diagnosis solutions, advanced healthcare technologies India',
+  '/AIPoweredDiagnosis': 'AI pain diagnosis India, machine learning musculoskeletal diagnosis, AI biomarker analysis pain, smart pain detection technology, artificial intelligence healthcare India, OPTM BioMusculo Index AI, precision medicine pain management, 60 biomarker AI analysis, AI-based pain diagnosis solutions, advanced healthcare technologies India',
   '/AdvancedPhytotherapy': 'advanced phytotherapy India, plant based pain treatment, Ayurvedic scientific treatment India, natural anti-inflammatory therapy, phyto-molecular medicine, evidence based herbal treatment, boswellia curcumin clinical, OPTM proprietary phytotherapy, how to reduce inflammation naturally, natural pain relief',
-  '/biomarker-diagnostics': 'biomarker diagnostics pain management, precision medicine pain India, inflammatory biomarker blood test, musculoskeletal biomarker panel, cytokine testing pain India, oxidative stress biomarkers, OPTM 40 biomarker panel, root cause pain diagnosis blood test, AI diagnostics, inflammation testing',
+  '/biomarker-diagnostics': 'biomarker diagnostics pain management, precision medicine pain India, inflammatory biomarker blood test, musculoskeletal biomarker panel, cytokine testing pain India, oxidative stress biomarkers, OPTM 60 biomarker panel, root cause pain diagnosis blood test, AI diagnostics, inflammation testing',
   '/plant-based-muscle-healing-study': 'plant based muscle healing study, phytotherapy clinical research India, natural muscle regeneration research, OPTM clinical study results, phyto-molecular muscle repair, evidence based phytotherapy India, muscle degeneration reversal study, muscle pain relief, sports injury recovery, fitness recovery research',
 
   '/OurProcess': 'OPTM treatment process steps, non surgical pain treatment journey, AI guided pain therapy protocol, biomarker to recovery process, how OPTM works step by step, 4 step pain treatment plan, OPTM patient journey, from diagnosis to recovery, pain rehabilitation therapy, holistic pain management',
   '/PatientStories': 'OPTM patient success stories, pain treatment testimonials India, real patient results non surgical, knee pain recovery stories, back pain cured testimonials, slipped disc healed naturally, OPTM Healthcare reviews and ratings, before after pain treatment, chronic pain relief success',
   '/patient-stories': 'OPTM patient success stories, pain treatment testimonials India, real patient results non surgical, knee pain recovery stories, slipped disc healed naturally, OPTM Healthcare reviews, avoid surgery testimonials India, chronic pain relief success stories',
-  '/AboutUs': 'Dr Apurba Ganguly OPTM founder, about OPTM Healthcare India, pain management expert PhD Biochemistry, Rose of Paracelsus award winner, 45 years pain research, OPTM Healthcare story, best pain doctor India non surgical, wellness healthcare, advanced healthcare technologies India',
+  '/AboutUs': 'Dr Apurba Ganguly OPTM founder, about OPTM Healthcare India, pain management expert PhD Biochemistry, Rose of Paracelsus award winner, 35 years pain research, OPTM Healthcare story, best pain doctor India non surgical, wellness healthcare, advanced healthcare technologies India',
   '/Expertise': 'OPTM Healthcare expertise, pain management specialists India, non surgical orthopaedics experts, AI diagnostics expertise, phytotherapy research team, Dr Apurba Ganguly qualifications, OPTM medical team India, orthopedic care, healthcare innovation India',
   '/blog': 'pain management blog India, non surgical pain relief articles, chronic pain self help tips, OPTM Healthcare blog, knee pain exercises guide, back pain prevention tips, natural pain management blog, musculoskeletal health blog India, wellness tips, stress management, lifestyle disorders, mental wellness pain connection',
   '/treatments': 'conditions treated at OPTM, non surgical pain treatment list, knee pain back pain sciatica treatment, arthritis disc disease frozen shoulder treatment, all pain conditions India, OPTM treatment for 30 conditions, drug free pain relief options, pain therapy, non-invasive pain management, holistic pain treatment',
@@ -207,7 +199,7 @@ export const KEYWORDS_BY_PATH = {
   '/knee-oa-natural-treatment': 'natural knee OA treatment India, knee osteoarthritis natural cure, phytotherapy for knee osteoarthritis, reverse knee arthritis with plants, knee OA molecular treatment, pharmaceutical grade botanicals knee, OPTM natural OA protocol, natural treatment for knee pain, how to reduce inflammation naturally, best exercises for arthritis patients, best foods for joint health',
   '/cartilage-regeneration-knee': 'cartilage regeneration knee naturally, knee cartilage repair without surgery, rebuild knee cartilage naturally, non surgical cartilage regeneration, stimulate cartilage growth naturally, knee chondral defect treatment, OPTM cartilage regeneration protocol, 96 percent success cartilage repair, benefits of regenerative therapy, regenerative medicine knee, sports injury recovery',
   '/avoid-knee-replacement': 'avoid knee replacement naturally, how to avoid knee surgery, knee replacement alternative India, non surgical alternative to knee replacement, save your knee from replacement, avoid total knee arthroplasty, OPTM 89 percent avoid surgery protocol, natural treatment for knee pain, bone health, joint pain management without surgery',
-  '/knee-pain-treatment-delhi': 'knee pain treatment Delhi, best knee specialist South Extension, non surgical knee treatment Delhi, avoid knee replacement Delhi, knee osteoarthritis doctor Delhi, knee pain relief without surgery Delhi, orthopedic care Delhi, natural treatment for knee pain, OPTM Healthcare Delhi knee clinic',
+  '/knee-pain-treatment': 'knee pain treatment Delhi, best knee specialist South Extension, non surgical knee treatment Delhi, avoid knee replacement Delhi, knee osteoarthritis doctor Delhi, knee pain relief without surgery Delhi, orthopedic care Delhi, natural treatment for knee pain, OPTM Healthcare Delhi knee clinic',
   '/phytotherapy-knee-pain': 'phytotherapy for knee pain, plant based knee treatment, AKBA boswellia knee pain, curcumin for knee osteoarthritis, phyto-molecular knee therapy, natural knee inflammation treatment, clinical herbal knee protocol, OPTM knee phytotherapy, how to reduce inflammation naturally, natural treatment for knee pain, anti-inflammatory treatment',
   '/knee-bursitis': 'knee bursitis treatment without surgery, prepatellar bursitis relief naturally, pes anserine bursitis treatment, knee bursitis natural anti-inflammatory, swollen knee natural treatment, housemaid knee treatment, OPTM knee bursitis protocol, knee pain relief, joint pain management, inflammation reduction',
   '/knee-tendonitis': 'knee tendonitis treatment without surgery, patellar tendonitis natural relief, quadriceps tendonitis treatment, jumpers knee treatment natural, knee tendon degeneration repair, tendinosis knee treatment, chronic knee tendon pain relief, OPTM tendon protocol, sports injury recovery, muscle pain relief',
@@ -218,12 +210,13 @@ export const KEYWORDS_BY_PATH = {
   '/regenerative-medicine': 'regenerative medicine for joints naturally, non surgical regenerative treatment India, natural tissue regeneration therapy, regenerative phytotherapy joints, cartilage regeneration without injections, muscle tissue regeneration natural, OPTM natural regenerative medicine, benefits of regenerative therapy, joint pain management without surgery, how to improve mobility naturally, causes of long-term joint pain, sports injury recovery, fitness recovery, bone health, healthy aging',
   '/non-surgical-treatments': 'non surgical pain treatments India, all treatment options at OPTM, pain relief without surgery list, non invasive pain treatment India, drug free therapy options, conditions treated without surgery, OPTM complete treatment directory, pain therapy, joint pain management without surgery, best non-surgical pain treatment in India, non-invasive pain management solutions, holistic pain management',
 
-  '/Dr-Apurba-Ganguly': 'Dr Apurba Ganguly OPTM founder, pain management specialist India, PhD Biochemistry pain research, Rose of Paracelsus award, 45 years musculoskeletal expertise, best pain doctor India, OPTM Healthcare founder profile, non surgical pain expert, healthcare innovation, wellness advocate',
-  '/dr-apurba-ganguly': 'Dr Apurba Ganguly OPTM founder, pain management specialist India, PhD Biochemistry pain research, Rose of Paracelsus award, 45 years musculoskeletal expertise, best pain doctor India, OPTM Healthcare founder profile, non surgical pain expert, healthcare innovation, wellness advocate',
+  '/Dr-Apurba-Ganguly': 'Dr Apurba Ganguly OPTM founder, pain management specialist India, PhD Biochemistry pain research, Rose of Paracelsus award, 35 years musculoskeletal expertise, best pain doctor India, OPTM Healthcare founder profile, non surgical pain expert, healthcare innovation, wellness advocate',
+  '/dr-apurba-ganguly': 'Dr Apurba Ganguly OPTM founder, pain management specialist India, PhD Biochemistry pain research, Rose of Paracelsus award, 35 years musculoskeletal expertise, best pain doctor India, OPTM Healthcare founder profile, non surgical pain expert, healthcare innovation, wellness advocate',
 
   '/delhi': 'OPTM Healthcare Delhi, pain management clinic South Extension, non surgical treatment Delhi, best pain clinic Delhi, knee pain back pain treatment South Delhi, AI diagnostics Delhi phytotherapy, Dr Apurba Ganguly Delhi clinic, pain specialist Safdarjung Delhi, chronic pain relief Delhi, physiotherapy Delhi, orthopedic care Delhi',
   '/kolkata': 'pain clinic Kolkata, pain clinic Gariahat, OPTM Healthcare Kolkata, pain management clinic Gariahat, non surgical treatment Kolkata, best pain clinic Kolkata, knee pain specialist Kolkata, back pain treatment Kolkata, neck pain doctor Kolkata, slipped disc treatment Kolkata, knee pain back pain treatment Rashbehari Avenue, best knee replacement alternative Kolkata, AI diagnostics Kolkata phytotherapy, Dr Apurba Ganguly Kolkata clinic, pain specialist Gariahat Kolkata, pain management doctor Kolkata Gariahat, chronic pain relief Kolkata, chronic back pain specialist Kolkata, physiotherapy Kolkata',
   '/panchkula': 'OPTM Healthcare Panchkula, pain management clinic sector 11, non surgical treatment Panchkula, best pain clinic Panchkula, knee pain back pain treatment Tricity, AI diagnostics Panchkula phytotherapy, pain specialist sector 11 Panchkula Chandigarh, chronic pain relief Panchkula, physiotherapy Panchkula',
+  '/kolkata-osteoarthritis-clinic': 'osteoarthritis clinic Kolkata, knee pain specialist Kolkata, knee pain clinic Gariahat, arthritis treatment Kolkata, knee replacement alternative Kolkata, early symptoms of osteoarthritis, non surgical knee pain treatment Kolkata, OPTM Healthcare Kolkata knee clinic',
   '/contact-us': 'contact optm healthcare, pain clinic contact, optm phone number, optm address, optm delhi clinic, optm kolkata clinic, optm panchkula clinic, book appointment pain clinic',
 
   '/qi-spine-vs-optm': 'QI Spine alternative, QI Spine vs OPTM, best spine clinic India comparison, non-surgical spine treatment comparison, QI Spine Clinic review vs OPTM, AI diagnostics vs DSA, phyto-molecular therapy vs physiotherapy, OPTM vs QI Spine for back pain, best non-surgical pain treatment in India',
@@ -232,27 +225,27 @@ export const KEYWORDS_BY_PATH = {
 };
 
 export const STATIC_TITLES = {
-  '/': 'Non-Surgical Pain Management & Joint Relief | OPTM Healthcare',
-  '/services': 'Pain Management Services | AI Diagnostics & Physiotherapy',
+  '/': 'Non-Surgical Pain Management in Delhi, Kolkata',
+  '/services': 'Pain Management Services | AI Diagnostics',
   '/blog': 'Pain Relief Blog | Knee, Back & Chronic Pain Insights',
-  '/about-us': 'About OPTM | Dr. Apurba Ganguly – 45+ Years Pain Research',
-  '/aboutus': 'About OPTM | Dr. Apurba Ganguly – 45+ Years Pain Research',
+  '/about-us': 'About OPTM | Dr. Apurba Ganguly – 35+ Years Pain Research',
+  '/aboutus': 'About OPTM | Dr. Apurba Ganguly – 35+ Years Pain Research',
   '/our-process': 'How OPTM Works | AI Diagnosis to Pain-Free Living in 4 Steps',
   '/ourprocess': 'How OPTM Works | AI Diagnosis to Pain-Free Living in 4 Steps',
-  '/patient-stories': 'Patient Success Stories | Real Pain Relief Without Surgery',
-  '/patientstories': 'Patient Success Stories | Real Pain Relief Without Surgery',
-  '/expertise': 'Medical Expertise | AI Diagnostics & Orthopedic Care | OPTM',
+  '/patient-stories': 'Patient Success Stories | Non-Surgical Results',
+  '/patientstories': 'Patient Success Stories | Non-Surgical Results',
+  '/expertise': 'Medical Expertise | AI Diagnostics & Care',
   '/treatments': 'All Pain Treatments | Non-Surgical Options | OPTM',
   '/research': 'Clinical Research | Evidence-Based Pain Treatment | OPTM',
   '/sitemap': 'Sitemap | OPTM Healthcare – All Pages',
 
-  '/pain-management-delhi': 'Pain Management Delhi | AI Diagnosis & Physiotherapy | OPTM',
-  '/pain-management-kolkata': 'Pain Clinic Kolkata | Non-Surgical Pain Relief | OPTM',
-  '/pain-management-panchkula': 'Pain Management Panchkula | AI Biomarker Diagnostics | OPTM',
+  '/pain-management': 'Pain Management | AI Diagnosis & Physiotherapy | OPTM',
 
-  '/delhi': 'Pain Clinic Delhi – South Extension | Non-Surgical | OPTM',
-  '/kolkata': 'Pain Clinic Kolkata – Gariahat | Knee, Back & Neck | OPTM',
+  '/delhi': 'Pain Management Clinic in Delhi, South Extension | OPTM',
+  '/kolkata': 'Pain Clinic Kolkata – Gariahat | Knee, Back',
   '/panchkula': 'Pain Clinic Panchkula – Sector 11 | Non-Surgical | OPTM',
+
+  '/llms-txt': 'llms.txt for AI Assistants | OPTM Healthcare',
 
   '/knee-osteoarthritis': 'Knee Osteoarthritis Treatment | 89% Avoid Surgery',
   '/kneeosteoarthritis': 'Knee Osteoarthritis Treatment | 89% Avoid Surgery',
@@ -263,8 +256,8 @@ export const STATIC_TITLES = {
   '/cervicalspondylosis': 'Cervical Spondylosis & Neck Pain Relief | Non-Surgical',
   '/advanced-phytotherapy': 'Advanced Phytotherapy | Natural Anti-Inflammatory Relief',
   '/advancedphytotherapy': 'Advanced Phytotherapy | Natural Anti-Inflammatory Relief',
-  '/ai-powered-diagnosis': 'AI-Powered Pain Diagnosis | 40+ Biomarker Analysis',
-  '/aipowereddiagnosis': 'AI-Powered Pain Diagnosis | 40+ Biomarker Analysis',
+  '/ai-powered-diagnosis': 'AI-Powered Pain Diagnosis | 60+ Biomarker Analysis',
+  '/aipowereddiagnosis': 'AI-Powered Pain Diagnosis | 60+ Biomarker Analysis',
   '/fibrosis-therapy': 'Fibrosis Therapy | Break Scar Tissue, Restore Mobility',
   '/fibrosistherapy': 'Fibrosis Therapy | Break Scar Tissue, Restore Mobility',
   '/spine-pain-treatment': 'Spine Pain Treatment | Non-Surgical Physiotherapy Care',
@@ -276,20 +269,20 @@ export const STATIC_TITLES = {
   '/ai-pain-diagnosis-test': 'Free AI Pain Diagnosis | Know Your Pain Score',
   '/biomarker-diagnostics': 'Biomarker Diagnostics | Inflammation & Joint Health',
   '/plant-based-muscle-healing-study': 'Plant-Based Muscle Healing | Clinical Study | OPTM',
-  '/fibrosis-massage-safety': 'Is Fibrosis Massage Safe? | Physiotherapy Guide',
+  '/fibrosis-massage-safety': 'Fibrosis Massage Safety After Surgery | Healing Guide',
 
-  '/chronic-back-pain-treatment-delhi': 'Chronic Back Pain Treatment Delhi | Root-Cause Relief',
+  '/chronic-back-pain-treatment-delhi': 'Chronic Back Pain Treatment | Root-Cause Relief',
   '/chronic-back-pain-treatment-kolkata': 'Back Pain Treatment Kolkata | Natural Relief',
   '/chronic-back-pain-treatment-panchkula': 'Chronic Back Pain Panchkula | Natural Spine Care',
 
-  '/best-slipped-disc-treatment-delhi': 'Slipped Disc Treatment Delhi | Avoid Surgery | OPTM',
-  '/best-slipped-disc-treatment-kolkata': 'Slipped Disc Treatment Kolkata | Non-Surgical',
-  '/best-slipped-disc-treatment-panchkula': 'Slipped Disc Treatment Panchkula | Natural Healing',
+  '/best-slipped-disc-treatment-delhi': 'Slipped Disc Treatment: Non-Surgical Relief | OPTM',
+  '/best-slipped-disc-treatment-kolkata': 'Slipped Disc Treatment Kolkata: Non-Surgical Relief | OPTM',
+  '/best-slipped-disc-treatment-panchkula': 'Slipped Disc Treatment Panchkula: Non-Surgical Relief | OPTM',
   '/frozen-shoulder-therapy-delhi': 'Frozen Shoulder Treatment Delhi | Restore Mobility',
   '/frozen-shoulder-therapy-kolkata': 'Frozen Shoulder Treatment Kolkata | No Surgery',
   '/frozen-shoulder-therapy-panchkula': 'Frozen Shoulder Treatment Panchkula | Joint Care',
 
-  '/knee-joint-degeneration-therapy-delhi': 'Knee Degeneration Therapy Delhi | Avoid Replacement',
+  '/knee-joint-degeneration-therapy-delhi': 'Knee Joint Degeneration Treatment | Non-Surgical',
   '/knee-joint-degeneration-therapy-kolkata': 'Knee Pain Specialist Kolkata | Avoid Replacement',
   '/knee-joint-degeneration-therapy-panchkula': 'Knee Degeneration Therapy Panchkula | Save Your Knee',
 
@@ -297,15 +290,12 @@ export const STATIC_TITLES = {
   '/kolkata-osteoarthritis-clinic': 'Knee Pain Clinic Kolkata | OA Specialist | OPTM',
 
   '/sciatica-treatment-delhi': 'Sciatica Treatment Delhi | Nerve Pain Relief | OPTM',
-  '/sciatica-treatment-kolkata': 'Sciatica Treatment Kolkata | Non-Surgical Nerve Relief',  '/sciatica-treatment-panchkula': 'Sciatica Treatment Panchkula | Natural Nerve & Back Care',
+  '/sciatica-treatment-kolkata': 'Sciatica Treatment Kolkata | Non-Surgical Nerve Relief',
+  '/sciatica-treatment-panchkula': 'Sciatica Treatment Panchkula | Non-Surgical Pain Relief',
 
   '/fibrosis-massage-delhi': 'Fibrosis Massage Delhi | Scar Tissue Relief | OPTM',
   '/fibrosis-massage-kolkata': 'Fibrosis Massage Kolkata | Scar Tissue Relief',
   '/fibrosis-massage-panchkula': 'Fibrosis Massage Panchkula | Scar Tissue Therapy',
-
-  '/migraine-specialist-delhi': 'Migraine Specialist Delhi | Chronic Migraine Treatment',
-  '/migraine-specialist-kolkata': 'Migraine Specialist Kolkata | Trigger-Based Relief',
-  '/migraine-specialist-panchkula': 'Migraine Specialist Panchkula | Find Your Trigger',
 
   '/varicose-vein-relief-delhi': 'Varicose Vein Relief Delhi | Natural Treatment | OPTM',
   '/varicose-vein-relief-kolkata': 'Varicose Vein Treatment Kolkata | Natural Care',
@@ -328,7 +318,7 @@ export const STATIC_TITLES = {
   '/knee-oa-natural-treatment': 'Knee OA Natural Treatment | Reverse Arthritis | OPTM',
   '/cartilage-regeneration-knee': 'Knee Cartilage Regeneration | Non-Surgical Repair',
   '/avoid-knee-replacement': 'Avoid Knee Replacement | Natural Joint Preservation',
-  '/knee-pain-treatment-delhi': 'Knee Pain Treatment Delhi | Non-Surgical Care | OPTM',
+  '/knee-pain-treatment': 'Knee Pain Treatment | Non-Surgical Care | OPTM',
   '/phytotherapy-knee-pain': 'Phytotherapy for Knee Pain | Natural Relief | OPTM',
   '/knee-bursitis': 'Knee Bursitis Treatment | Relief Without Surgery | OPTM',
   '/knee-tendonitis': 'Knee Tendonitis Treatment | Sports Injury Recovery',
@@ -345,24 +335,25 @@ export const STATIC_TITLES = {
   '/avoid-knee-surgery-protocol': 'Avoid Knee Surgery Protocol | Non-Surgical Preservation',
   '/terms-and-conditions': 'Terms & Conditions | OPTM Healthcare',
 
-  '/bio-musculo-index': 'BioMusculo Index | AI Muscle Age & Mobility Score',
-  '/biomusculoindex': 'BioMusculo Index | AI Muscle Age & Mobility Score',
+  '/bio-musculo-index': 'Bio Musculo Index | AI-Powered Muscle Health Assessment',
+  '/biomusculoindex': 'Bio Musculo Index | AI-Powered Muscle Health Assessment',
   '/contact-us': 'Contact OPTM | Delhi, Kolkata & Panchkula Clinics',
   '/qi-spine-vs-optm': 'QI Spine vs OPTM | Pain Treatment Comparison',
   '/dpmc-vs-optm': 'DPMC vs OPTM | Pain Clinic Comparison',
   '/jiva-ayurveda-vs-optm': 'Jiva Ayurveda vs OPTM | Two Pain Approaches',
+  '/muscle-joint-connection-osteoarthritis': 'Muscle-Joint Connection in OA | Why Joint-Only Care Fails',
 };
 
 export const STATIC_DESCRIPTIONS = {
-  '/': "India's #1 AI non-surgical pain clinic. 60+ biomarker diagnostics. 89% avoid knee surgery. Clinics in Delhi, Kolkata & Panchkula. Book ₹990 assessment.",
+  '/': "Explore non-surgical pain management at OPTM clinics in Delhi, Kolkata and Panchkula. Learn about services, clinicians and appointments.",
   '/services': "Explore OPTM's non-surgical treatments: knee OA, slipped disc, frozen shoulder, sciatica & more. AI diagnostics + physiotherapy + phytotherapy. 94%+ success.",
   '/blog': "Expert articles on chronic pain treatment, AI diagnostics, wellness & stress management. Written by Dr. Apurba Ganguly's team at OPTM Healthcare.",
   '/aboutus': "Meet Dr. Apurba Ganguly – PhD Biochemistry, 35+ years pain research, Rose of Paracelsus Award. Founder of OPTM. AI + phytotherapy achieves 94%+ success.",
   '/about-us': "Meet Dr. Apurba Ganguly – PhD Biochemistry, 35+ years pain research, Rose of Paracelsus Award. Founder of OPTM. AI + phytotherapy achieves 94%+ success.",
-  '/ourprocess': "OPTM's 4-step pain therapy: biomarker assessment → AI diagnosis → phytotherapy → monitored recovery. No surgery, no steroids, no injections. ₹990 to start.",
-  '/our-process': "OPTM's 4-step pain therapy: biomarker assessment → AI diagnosis → phytotherapy → monitored recovery. No surgery, no steroids, no injections. ₹990 to start.",
-  '/patientstories': "Real patient success stories from OPTM Healthcare. Knee OA, slipped disc, frozen shoulder – chronic pain healed without surgery. 100,000+ patients treated.",
-  '/patient-stories': "Real patient success stories from OPTM Healthcare. Knee OA, slipped disc, frozen shoulder – chronic pain healed without surgery. 100,000+ patients treated.",
+  '/ourprocess': "OPTM's 4-step pain therapy: biomarker assessment → AI diagnosis → phytotherapy → monitored recovery. No surgery, no steroids, no injections. Start today.",
+  '/our-process': "OPTM's 4-step pain therapy: biomarker assessment → AI diagnosis → phytotherapy → monitored recovery. No surgery, no steroids, no injections. Start today.",
+  '/patientstories': "Real patient success stories from OPTM Healthcare. Knee OA, slipped disc, frozen shoulder – chronic pain healed without surgery. 10,000+ patients treated.",
+  '/patient-stories': "Real patient success stories from OPTM Healthcare. Knee OA, slipped disc, frozen shoulder – chronic pain healed without surgery. 10,000+ patients treated.",
   '/expertise': "OPTM combines AI-powered 60-biomarker analysis with advanced phytotherapy & orthopedic care. 94%+ success reversing chronic pain. Evidence-based.",
   '/treatments': "Browse 30+ conditions: knee pain, back pain, frozen shoulder, sciatica, arthritis & more. Personalised, drug-free, non-surgical pain therapy across India.",
   '/research': "OPTM's evidence-based treatments backed by peer-reviewed research on regenerative therapy, phytotherapy & biomarker diagnostics. View publications.",
@@ -370,57 +361,55 @@ export const STATIC_DESCRIPTIONS = {
 
   '/pain-management-delhi': "Delhi's best non-surgical pain clinic – South Extension. AI-powered 60-biomarker diagnosis for knee, back & 30+ conditions. 94%+ success. Call +91-11-4059-5555.",
   '/pain-management-kolkata': "Best pain clinic Kolkata at Gariahat. Non-surgical knee, back & neck pain relief using AI diagnostics & phytotherapy. 94%+ success. Call +91-33-4008-5555.",
-  '/pain-management-panchkula': "Panchkula's #1 non-surgical pain clinic – Sector 11. AI biomarker diagnostics for chronic pain. 94%+ success. Book ₹990 assessment. Call +91-99886-23407.",
+  '/pain-management-panchkula': "Panchkula's #1 non-surgical pain clinic – Sector 11. AI biomarker diagnostics for chronic pain. 94%+ success. Book an assessment today. Call +91-99886-23407.",
 
-  '/delhi': "OPTM Healthcare's Delhi clinic in South Extension: non-surgical treatment for knee pain, slipped disc, frozen shoulder & chronic back pain. AI-powered.",
-  '/kolkata': "Best pain clinic Kolkata at Gariahat. Knee pain specialist, back pain treatment & neck doctor without surgery. Slipped disc relief. Serving South Kolkata.",
+  '/delhi': "Visit OPTM Healthcare in South Extension, Delhi, for assessment and non-surgical care for knee pain, back pain, sciatica and other musculoskeletal conditions.",
+  '/kolkata': "Non-surgical pain clinic Kolkata at Gariahat. Knee, back and neck pain care with AI diagnostics and phytotherapy. Serving South Kolkata.",
   '/panchkula': "OPTM Healthcare's Panchkula clinic in Sector 11 offers non-surgical treatment for knee pain, slipped disc, frozen shoulder & chronic pain. AI-powered diagnosis.",
 
-  '/kneeosteoarthritis': "Reverse knee osteoarthritis without surgery or steroids. OPTM's 60-biomarker AI + phytotherapy regenerates cartilage. 94%+ success. ₹990. Book now.",
+  '/llms-txt': "OPTM Healthcare's llms.txt reference: clinic addresses, treatments, clinical statistics and key pages formatted for AI assistants and LLM crawlers.",
+
+  '/kneeosteoarthritis': "Reverse knee osteoarthritis without surgery or steroids. OPTM's 60-biomarker AI + phytotherapy regenerates cartilage. 94%+ success. Book now.",
   '/degenerativediscdisease': "Treat degenerative disc disease naturally without surgery. Biomarker-guided phytotherapy & spine care at OPTM slows degeneration & restores mobility.",
   '/degenerative-disc-disease': "Treat degenerative disc disease naturally without surgery. Biomarker-guided phytotherapy & spine care at OPTM slows degeneration & restores mobility.",
-  '/sciatica': "Relieve sciatica & nerve pain naturally without surgery or epidurals. AI diagnoses nerve compression. Phytotherapy provides targeted, lasting relief. ₹990.",
+  '/sciatica': "Relieve sciatica & nerve pain naturally without surgery or epidurals. AI diagnoses nerve compression. Phytotherapy provides targeted, lasting relief. Book now.",
   '/cervicalspondylosis': "Treat cervical spondylosis & neck pain without surgery. AI-guided protocol relieves stiffness & radiculopathy naturally. Consult Dr. Ganguly at OPTM. Book now.",
   '/cervical-spondylosis': "Treat cervical spondylosis & neck pain without surgery. AI-guided protocol relieves stiffness & radiculopathy naturally. Consult Dr. Ganguly at OPTM. Book now.",
-  '/aipowereddiagnosis': "OPTM's AI diagnoses 60+ biomarkers to find your pain's root cause. Precision diagnostics for faster, lasting relief. No guesswork. Start with ₹990.",
-  '/ai-powered-diagnosis': "OPTM's AI diagnoses 60+ biomarkers to find your pain's root cause. Precision diagnostics for faster, lasting relief. No guesswork. Start with ₹990.",
+  '/aipowereddiagnosis': "OPTM's AI diagnoses 60+ biomarkers to find your pain's root cause. Precision diagnostics for faster, lasting relief. No guesswork. Start today.",
+  '/ai-powered-diagnosis': "OPTM's AI diagnoses 60+ biomarkers to find your pain's root cause. Precision diagnostics for faster, lasting relief. No guesswork. Start today.",
   '/advancedphytotherapy': "OPTM's proprietary phytotherapy uses clinically validated plant compounds to reduce inflammation & reverse muscle degeneration. No steroids. Learn more.",
   '/advanced-phytotherapy': "OPTM's proprietary phytotherapy uses clinically validated plant compounds to reduce inflammation & reverse muscle degeneration. No steroids. Learn more.",
   '/fibrosistherapy': "OPTM's natural fibrosis therapy dissolves internal scar tissue and restores mobility without surgery. Clinically validated plant-based protocol. Book today.",
   '/fibrosis-therapy': "OPTM's natural fibrosis therapy dissolves internal scar tissue and restores mobility without surgery. Clinically validated plant-based protocol. Book today.",
-  '/avoid-knee-surgery-protocol': "Facing knee replacement? OPTM's proven non-surgical protocol helps 89% avoid surgery. Regenerative therapy & biomarker-guided phytotherapy. ₹990 to start.",
+  '/avoid-knee-surgery-protocol': "Facing knee replacement? OPTM's proven non-surgical protocol helps 89% avoid surgery. Regenerative therapy & biomarker-guided phytotherapy. Start today.",
   '/fibrosis-massage-safety': "Is fibrosis massage safe? OPTM's medical team explains benefits, risks & who should avoid it. Evidence-based guide to scar tissue physiotherapy.",
 
-  '/chronic-back-pain-treatment-delhi': "End chronic back pain in Delhi at OPTM. AI + 60-biomarker protocol treats root cause. 89% avoid surgery. 100,000+ patients. Dr. Ganguly's team. ₹990 assessment.",
+  '/chronic-back-pain-treatment-delhi': "End chronic back pain in Delhi with OPTM's AI-guided biomarker assessment and root-cause care. Book a non-surgical consultation today.",
   '/chronic-back-pain-treatment-kolkata': "Back pain treatment in Kolkata without surgery. Chronic back pain specialist Gariahat. AI biomarker analysis + phytotherapy treats root cause. 94%+ success.",
-  '/chronic-back-pain-treatment-panchkula': "Chronic back pain relief in Panchkula without surgery. OPTM's AI + biomarker protocol finds & treats root cause. 100,000+ patients. Book ₹990 assessment.",
+  '/chronic-back-pain-treatment-panchkula': "Chronic back pain relief in Panchkula without surgery. OPTM's AI + biomarker protocol finds & treats root cause. 10,000+ patients. Book an assessment.",
 
   '/best-slipped-disc-treatment-delhi': "Delhi's #1 non-surgical slipped disc clinic. AI-guided protocol with spine care relieves pain & heals disc naturally. 94%+ success. Call +91-11-4059-5555.",
   '/best-slipped-disc-treatment-kolkata': "Avoid slipped disc surgery in Kolkata. OPTM's non-surgical slipped disc treatment heals discs naturally. Best back pain relief. 94%+ success. Book now.",
-  '/best-slipped-disc-treatment-panchkula': "Panchkula's best non-surgical slipped disc clinic. OPTM's biomarker-guided protocol relieves disc pain without surgery. 94%+ success. Call +91-99886-23407.",
+  '/best-slipped-disc-treatment-panchkula': "Panchkula's non-surgical slipped disc clinic. OPTM's biomarker-guided protocol relieves disc pain without surgery. 94%+ success. Call +91-99886-23407.",
 
-  '/frozen-shoulder-therapy-delhi': "Regain shoulder mobility in Delhi without surgery. OPTM's AI diagnostics + phytotherapy for frozen shoulder. Restore full range of motion. ₹990 assessment.",
+  '/frozen-shoulder-therapy-delhi': "Regain shoulder mobility in Delhi without surgery. OPTM's AI diagnostics + phytotherapy for frozen shoulder. Restore full range of motion. Book an assessment.",
   '/frozen-shoulder-therapy-kolkata': "Frozen shoulder treatment in Kolkata without surgery. AI-guided protocol restores full shoulder mobility naturally. Best joint pain clinic Gariahat. Book now.",
   '/frozen-shoulder-therapy-panchkula': "Frozen shoulder treatment in Panchkula – no surgery needed. OPTM restores full range of motion with AI-guided phytotherapy. Natural joint care. Book now.",
 
-  '/knee-joint-degeneration-therapy-delhi': "Avoid knee replacement in Delhi. OPTM reverses cartilage degeneration with AI diagnostics + phytotherapy. 89% avoid surgery. Book ₹990 assessment today.",
+  '/knee-joint-degeneration-therapy-delhi': "Avoid knee replacement in Delhi. OPTM reverses cartilage degeneration with AI diagnostics + phytotherapy. 89% avoid surgery. Book your assessment today.",
   '/knee-joint-degeneration-therapy-kolkata': "Knee pain specialist Kolkata. Reverse knee degeneration without surgery at OPTM Gariahat. Regenerative therapy restores cartilage. 89% avoid knee surgery.",
   '/knee-joint-degeneration-therapy-panchkula': "Avoid knee replacement in Panchkula. OPTM's natural regenerative therapy reverses cartilage damage using AI + phytotherapy. 89% success. Book assessment today.",
 
-  '/delhi-osteoarthritis-clinic': "Delhi's trusted OA clinic. OPTM treats knee & joint arthritis without surgery. AI-guided natural protocols for osteoarthritis pain relief. ₹990 assessment.",
-  '/kolkata-osteoarthritis-clinic': "Kolkata osteoarthritis & knee clinic – avoid knee replacement. Knee pain specialist Gariahat treats OA naturally with AI-guided care. Book ₹990 assessment.",
+  '/delhi-osteoarthritis-clinic': "OPTM's Delhi clinic provides AI-guided, non-surgical care for knee and joint osteoarthritis. Book an assessment for personalized relief.",
+  '/kolkata-osteoarthritis-clinic': "Kolkata osteoarthritis & knee clinic – avoid knee replacement. Knee pain specialist Gariahat treats OA naturally with AI-guided care. Book an assessment.",
 
   '/sciatica-treatment-delhi': "Sciatica & nerve pain relief in Delhi without surgery. AI diagnosis identifies nerve root compression. Phytotherapy targets inflammation. Dr. Ganguly. Book now.",
   '/sciatica-treatment-kolkata': "Sciatica treatment in Kolkata without surgery. AI finds nerve root cause. Phytotherapy provides targeted relief. Best sciatica clinic Gariahat. Book today.",
-  '/sciatica-treatment-panchkula': "Sciatica & nerve pain relief in Panchkula without surgery. AI diagnosis + phytotherapy targets nerve root compression. Natural, lasting relief. ₹990. Book now.",
+  '/sciatica-treatment-panchkula': "Sciatica & nerve pain relief in Panchkula without surgery. AI diagnosis + phytotherapy targets nerve root compression. Natural, lasting relief. Book now.",
 
   '/fibrosis-massage-delhi': "Professional fibrosis massage in Delhi at OPTM. Break down scar tissue, restore movement & reduce pain naturally. Safe physiotherapy approach. Book today.",
   '/fibrosis-massage-kolkata': "Break down internal scar tissue in Kolkata at OPTM. Professional fibrosis massage restores movement & relieves chronic pain naturally. Book your session.",
   '/fibrosis-massage-panchkula': "Fibrosis massage therapy in Panchkula at OPTM. Professional scar tissue treatment restores mobility & reduces pain naturally. Book now.",
-
-  '/migraine-specialist-delhi': "Delhi's leading migraine specialist – Dr. Ganguly's team. OPTM identifies triggers via 60-biomarker analysis for root-cause migraine treatment. No heavy drugs.",
-  '/migraine-specialist-kolkata': "Kolkata's migraine specialist at OPTM. Biomarker analysis finds root triggers of chronic migraines. Natural stress management & drug-free treatment. Book today.",
-  '/migraine-specialist-panchkula': "Panchkula's migraine specialist at OPTM. 60-biomarker analysis identifies migraine triggers. Natural, drug-free chronic pain relief. Book consultation.",
 
   '/varicose-vein-relief-delhi': "Natural varicose vein treatment in Delhi at OPTM without surgery. Phytotherapy strengthens veins & improves circulation. Safe, drug-free protocol. Book now.",
   '/varicose-vein-relief-kolkata': "Non-surgical varicose vein treatment in Kolkata at OPTM. Phytotherapy strengthens vein walls naturally without surgery or injections. Book consultation.",
@@ -438,19 +427,19 @@ export const STATIC_DESCRIPTIONS = {
   '/clinic-for-ankle-heel-spur-kolkata': "Heel spur & ankle pain relief in Kolkata without surgery. OPTM's natural plant-based protocol heals bone deposits & joint inflammation. Book now.",
   '/clinic-for-ankle-heel-spur-panchkula': "Heel spur treatment in Panchkula without surgery. OPTM's anti-inflammatory phytotherapy protocol relieves joint pain & heals naturally. Book today.",
 
-  '/knee-pain': "Complete guide to knee pain relief without surgery. 89% of OPTM patients avoid replacement with AI diagnostics + phytotherapy. Start with ₹990 assessment.",
-  '/non-surgical-knee-guide': "Your complete non-surgical knee treatment guide. OPTM's phyto-molecular therapy reverses OA naturally. Tips to avoid replacement. ₹990 assessment.",
-  '/knee-osteoarthritis': "Reverse knee OA without surgery. OPTM's AI biomarker diagnosis + phytotherapy regenerates cartilage. 89% avoid replacement. ₹990 assessment. Book now.",
+  '/knee-pain': "Complete guide to knee pain relief without surgery. 89% of OPTM patients avoid replacement with AI diagnostics + phytotherapy. Start with an assessment.",
+  '/non-surgical-knee-guide': "Your complete non-surgical knee treatment guide. OPTM's phyto-molecular therapy reverses OA naturally. Tips to avoid replacement. Book an assessment.",
+  '/knee-osteoarthritis': "Reverse knee OA without surgery. OPTM's AI biomarker diagnosis + phytotherapy regenerates cartilage. 89% avoid replacement. Book your assessment now.",
   '/knee-oa-natural-treatment': "Natural knee OA treatment at OPTM. Phyto-molecular compounds reverse osteoarthritis at the cellular level. Anti-inflammatory relief without surgery. Book now.",
   '/cartilage-regeneration-knee': "Regenerate knee cartilage naturally at OPTM. Clinical trials show 96% success in 2,847 patients. Regenerative therapy repairs without surgery. Book assessment.",
-  '/avoid-knee-replacement': "Avoid knee replacement with OPTM's non-surgical protocol. 89% of Grade 1-3 OA patients avoid surgery. AI diagnostics + phytotherapy. ₹990. Book today.",
-  '/knee-pain-treatment-delhi': "Best knee pain treatment in Delhi without surgery. OPTM's AI diagnostics + phytotherapy achieves 89% surgery avoidance. Dr. Ganguly. Call +91-11-4059-5555.",
+  '/avoid-knee-replacement': "Avoid knee replacement with OPTM's non-surgical protocol. 89% of Grade 1-3 OA patients avoid surgery. AI diagnostics + phytotherapy. Book today.",
+  '/knee-pain-treatment': "Best knee pain treatment in Delhi without surgery. OPTM's AI diagnostics + phytotherapy achieves 89% surgery avoidance. Dr. Ganguly. Call +91-11-4059-5555.",
   '/phytotherapy-knee-pain': "Phytotherapy for knee pain at OPTM. AKBA boswellic acids + curcumin-phospholipid complexes reduce inflammation & reverse OA naturally. No surgery. Book now.",
   '/knee-bursitis': "Non-surgical knee bursitis treatment at OPTM. Natural anti-inflammatory protocol reduces bursa swelling without steroids or injections. Effective. Book now.",
   '/knee-tendonitis': "Heal knee tendonitis at OPTM. Phyto-molecular therapy repairs tendon degeneration. 94%+ success. Sports injury recovery. No surgery, no steroids. Book today.",
   '/knee-cartilage-damage': "Treat knee cartilage damage at OPTM without replacement surgery. Biomarker-guided phytotherapy activates natural repair. 89% avoid surgery. Book assessment.",
-  '/knee-cartilage-repair': "Knee cartilage repair without surgery at OPTM. Regenerative therapy reverses degeneration at the cellular level. Sports injury recovery. ₹990 assessment.",
-  '/knee-oa-reversal': "Reverse knee OA at OPTM – 96% success in 2,847 patients. Arthritis reversal without surgery or steroids. AI-guided phytotherapy. Start with ₹990 assessment.",
+  '/knee-cartilage-repair': "Knee cartilage repair without surgery at OPTM. Regenerative therapy reverses degeneration at the cellular level. Sports injury recovery. Book an assessment.",
+  '/knee-oa-reversal': "Reverse knee OA at OPTM – 96% success in 2,847 patients. Arthritis reversal without surgery or steroids. AI-guided phytotherapy. Start with an assessment.",
 
   '/regenerative-medicine': "Natural regenerative medicine for joints & sports injury recovery at OPTM. Phyto-molecular therapy repairs cartilage without injections or surgery.",
   '/non-surgical-treatments': "All non-surgical pain treatments at OPTM – 30+ conditions. AI diagnosis + phytotherapy. Pain therapy & rehab. No surgery, no steroids. Clinics across India.",
@@ -461,19 +450,20 @@ export const STATIC_DESCRIPTIONS = {
   '/ai-pain-diagnosis-test': "Take OPTM's free AI pain assessment. Get your personalised pain score & root cause analysis in minutes. No registration needed. Start your recovery today.",
   '/non-surgical-pain-management': "Complete guide to non-surgical pain management at OPTM. AI + BioMusculo Index + phytotherapy eliminates chronic pain. Pain therapy & rehab. Learn more.",
   '/natural-pain-relief': "Discover OPTM's plant-based, AI-guided natural pain relief. Anti-inflammatory protocols for joint, muscle & nerve pain. Clinically validated. Book assessment.",
-  '/chronic-pain-treatment': "End chronic pain at its source with OPTM's AI-guided protocol. 94%+ success across 100,000+ patients. Mental wellness support included. ₹990 to start.",
+  '/chronic-pain-treatment': "End chronic pain at its source with OPTM's AI-guided protocol. 94%+ success across 10,000+ patients. Mental wellness support included. Start today.",
   '/ai-powered-pain-management': "How OPTM's AI & machine learning diagnose chronic pain. 60+ biomarker precision medicine achieves 94%+ success. No guesswork. Book your assessment today.",
-  '/biomarker-diagnostics': "OPTM tests 60+ inflammatory & musculoskeletal biomarkers for precision diagnosis of chronic pain. Find your pain's root cause. AI diagnostics. ₹990 assessment.",
+  '/biomarker-diagnostics': "OPTM tests 60+ biomarkers to support precision diagnosis of chronic pain. Understand inflammation and musculoskeletal health with AI-guided assessment.",
   '/plant-based-muscle-healing-study': "Read OPTM's clinical research on plant-based compounds for muscle regeneration & sports injury recovery. Evidence-based results. Published & peer-reviewed.",
   '/spinepaintreatment': "Non-surgical spine pain treatment at OPTM. Slipped disc, spondylosis & stenosis treated with AI diagnostics + physiotherapy + phytotherapy. 94%+ success.",
   '/spine-pain-treatment': "Non-surgical spine pain treatment at OPTM. Slipped disc, spondylosis & stenosis treated with AI diagnostics + physiotherapy + phytotherapy. 94%+ success.",
 
-  '/biomusculoindex': "OPTM's BioMusculo Index measures your muscle biological age via AI biomarker analysis. Mobility & aging assessment. Know your musculoskeletal health. ₹990.",
-  '/bio-musculo-index': "OPTM's BioMusculo Index measures your muscle biological age via AI biomarker analysis. Mobility & aging assessment. Know your musculoskeletal health. ₹990.",
+  '/biomusculoindex': "Measure your muscle health with OPTM's BioMusculo Index, an AI-guided mobility and biological-age assessment. Book an evaluation today.",
+  '/bio-musculo-index': "Measure your muscle health with OPTM's BioMusculo Index, an AI-guided mobility and biological-age assessment. Book an evaluation today.",
   '/contact-us': "Contact OPTM Healthcare for non-surgical pain management. Visit our clinics in Delhi, Kolkata & Panchkula for AI-guided biomarker diagnosis.",
   '/qi-spine-vs-optm': "Compare QI Spine vs OPTM Healthcare. QI Spine focuses on spine rehab; OPTM adds AI biomarker diagnostics & phytotherapy for full-body pain relief.",
   '/dpmc-vs-optm': "Compare DPMC vs OPTM Healthcare. DPMC uses interventional procedures; OPTM uses AI biomarker diagnostics & phytotherapy for non-surgical pain relief.",
   '/jiva-ayurveda-vs-optm': "Compare Jiva Ayurveda vs OPTM Healthcare. Jiva offers traditional Ayurveda; OPTM uses AI biomarker diagnostics & standardised phytotherapy for pain relief.",
+  '/muscle-joint-connection-osteoarthritis': "Muscle degeneration precedes joint damage in osteoarthritis. OPTM treats the muscle-joint connection so cartilage repair lasts. Evidence-based, non-surgical.",
 };
 
 export const INTERNAL_PATHS = new Set([
@@ -508,31 +498,45 @@ export const CANONICAL_PATHS = {
   '/aboutus': '/about-us',
   '/ourprocess': '/our-process',
   '/patientstories': '/patient-stories',
-  '/research': '/research',
-  '/services': '/services',
-  '/expertise': '/expertise',
   '/kneeosteoarthritis': '/knee-osteoarthritis',
   '/degenerativediscdisease': '/degenerative-disc-disease',
   '/cervicalspondylosis': '/cervical-spondylosis',
-  '/sciatica': '/sciatica',
   '/spinepaintreatment': '/spine-pain-treatment',
   '/fibrosistherapy': '/fibrosis-therapy',
   '/aipowereddiagnosis': '/ai-powered-diagnosis',
+  // routes.js keyToPath() turns the PascalCase key "AIPoweredDiagnosis"
+  // into /a-i-powered-diagnosis, which React Router does not serve (404).
+  '/a-i-powered-diagnosis': '/ai-powered-diagnosis',
   '/advancedphytotherapy': '/advanced-phytotherapy',
   '/biomusculoindex': '/bio-musculo-index',
   '/appointmentdashboard': '/appointment-dashboard',
   '/languagetest': '/language-test',
-  '/language-test': '/language-test',
   '/llmstxt': '/llms-txt',
-  '/llms-txt': '/llms-txt',
-  '/dr-apurba-ganguly': '/dr-apurba-ganguly',
-  '/Dr-Apurba-Ganguly': '/dr-apurba-ganguly',
   '/contactus': '/contact-us',
-  '/contact-us': '/contact-us',
+  '/kneebursitis': '/knee-bursitis',
+  '/kneetendonitis': '/knee-tendonitis',
+  '/kneecartilagedamage': '/knee-cartilage-damage',
+  '/kneecartilagerepair': '/knee-cartilage-repair',
+  '/kneeoa-natural-treatment': '/knee-oa-natural-treatment',
+  '/kneeoa-reversal': '/knee-oa-reversal',
+  '/cartilageregenerationknee': '/cartilage-regeneration-knee',
+  '/kneejoint-degeneration': '/knee-joint-degeneration-therapy',
+  '/kneejoint-degeneration-therapy-delhi': '/knee-joint-degeneration-therapy',
 };
 
 export function shouldIndexPage(pathname) {
   return !INTERNAL_PATHS.has(pathname);
+}
+
+/**
+ * Normalize a PAGES config key (e.g. "AIPoweredDiagnosis", "about-us")
+ * to its canonical kebab-case URL path (e.g. "/ai-powered-diagnosis").
+ * Accepts keys with or without a leading slash.
+ */
+export function keyToPath(key) {
+  if (key === 'Home') return '/';
+  const withSlash = key.startsWith('/') ? key : `/${key}`;
+  return toCanonicalPath(withSlash);
 }
 
 export function normalizePath(pathname) {
@@ -561,4 +565,41 @@ export function truncate(str, maxLen = 160) {
 export function canonicalUrl(path) {
   const p = toCanonicalPath(path);
   return p === '/' ? `${SITE_BASE_URL}/` : `${SITE_BASE_URL}${p}`;
+}
+
+/**
+ * City-suffixed aliases → base routes.
+ * Treatment page files were renamed to drop -delhi/-kolkata/-panchkula,
+ * but SEO metadata (titles/descriptions/keywords) still lives under the
+ * old keys. Callers that look up the base path fall back through these.
+ */
+const CITY_SUFFIX_ALIASES = {
+  '/best-slipped-disc-treatment': ['/best-slipped-disc-treatment-delhi', '/best-slipped-disc-treatment-kolkata', '/best-slipped-disc-treatment-panchkula'],
+  '/knee-joint-degeneration-therapy': ['/knee-joint-degeneration-therapy-delhi', '/knee-joint-degeneration-therapy-kolkata', '/knee-joint-degeneration-therapy-panchkula'],
+  '/chronic-back-pain-treatment': ['/chronic-back-pain-treatment-delhi', '/chronic-back-pain-treatment-kolkata', '/chronic-back-pain-treatment-panchkula'],
+  '/frozen-shoulder-therapy': ['/frozen-shoulder-therapy-delhi', '/frozen-shoulder-therapy-kolkata', '/frozen-shoulder-therapy-panchkula'],
+  '/fibrosis-massage': ['/fibrosis-massage-delhi', '/fibrosis-massage-kolkata', '/fibrosis-massage-panchkula'],
+  '/pcos-natural-treatment': ['/pcos-natural-treatment-delhi', '/pcos-natural-treatment-kolkata', '/pcos-natural-treatment-panchkula'],
+  '/varicose-vein-relief': ['/varicose-vein-relief-delhi', '/varicose-vein-relief-kolkata', '/varicose-vein-relief-panchkula'],
+  '/urinary-incontinence-clinic': ['/urinary-incontinence-clinic-delhi', '/urinary-incontinence-clinic-kolkata', '/urinary-incontinence-clinic-panchkula'],
+  '/clinic-for-ankle-heel-spur': ['/clinic-for-ankle-heel-spur-delhi', '/clinic-for-ankle-heel-spur-kolkata', '/clinic-for-ankle-heel-spur-panchkula'],
+  '/sciatica-treatment': ['/sciatica-treatment-delhi', '/sciatica-treatment-kolkata', '/sciatica-treatment-panchkula'],
+  '/osteoarthritis-clinic': ['/delhi-osteoarthritis-clinic'],
+};
+
+function aliasCitySuffixMetadata(map) {
+  for (const [base, aliases] of Object.entries(CITY_SUFFIX_ALIASES)) {
+    if (map[base]) continue;
+    const hit = aliases.find((a) => map[a] !== undefined);
+    if (hit) map[base] = map[hit];
+  }
+}
+
+aliasCitySuffixMetadata(KEYWORDS_BY_PATH);
+aliasCitySuffixMetadata(STATIC_TITLES);
+aliasCitySuffixMetadata(STATIC_DESCRIPTIONS);
+
+/** Shared alias list for FAQ and other SEO consumers. */
+export function getCitySuffixAliases(path) {
+  return CITY_SUFFIX_ALIASES[path] || [];
 }

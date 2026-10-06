@@ -89,7 +89,6 @@ export function generateBaseSchemas() {
         "url": "https://optmhealthcare.com",
         "telephone": "+919555955595",
         "email": "info@optmhealthcare.com",
-        "priceRange": "₹₹",
         "currenciesAccepted": "INR",
         "medicalSpecialty": {
           "@type": "MedicalSpecialty",
@@ -126,14 +125,7 @@ export function generateBaseSchemas() {
           "https://www.linkedin.com/company/optm-health-care/",
           "https://www.instagram.com/optmhealthcare/",
           "https://www.youtube.com/@OPTMHealthcare"
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "320",
-          "bestRating": "5",
-          "worstRating": "1"
-        }
+        ]
       },
       {
         "@type": "Organization",

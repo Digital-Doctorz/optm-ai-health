@@ -1,0 +1,398 @@
+// SEO audit script for optm-ai-health/dist/
+// Expected: run from repo root (G:\\Personal Folder\\OPTM -Website\\optm-ai-health)
+
+const fs = require('fs');
+const path = require('path');
+const cheerio = require('cheerio');
+const xml2js = require('xml2js');
+
+const DIST_DIR = path.resolve(__dirname, '..', 'dist');
+const SITEMAP_PATH = path.join(DIST_DIR, 'sitemap.xml');
+const PUBLIC_ROBOTS = path.join(__dirname, '..', 'public', 'robots.txt');
+const PUBLIC_LLMS = path.join(__dirname, '..', 'public', 'llms.txt');
+const PUBLIC_REDIRECTS = path.join(DIST_DIR, '_redirects');
+
+function readFile(filepath) {
+  try { return fs.readFileSync(filepath, 'utf8'); } catch (e) { return null; }
+}
+
+function extractTitle(html) {
+  const $ = cheerio.load(html);
+  return $('title').text().trim();
+}
+function extractDescription(html) {
+  const $ = cheerio.load(html);
+  const content = $('meta[name="description"]').attr('content') || '';
+  return content.trim();
+}
+function extractCanonical(html) {
+  const $ = cheerio.load(html);
+  return $('link[rel="canonical"]').attr('href') || '';
+}
+function countH1(html) {
+  const $ = cheerio.load(html);
+  return $('h1').length;
+}
+function countJsonLd(html) {
+  const $ = cheerio.load(html);
+  return $('script[type="application/ld+json"]').length;
+}
+function extractOgTags(html) {
+  const $ = cheerio.load(html);
+  const og = {};
+  $('meta[property^="og:"]').each((_, el) => {
+    const prop = $(el).attr('property');
+    const content = $(el).attr('content');
+    if (prop && content) og[prop] = content;
+  });
+  return og;
+}
+function extractTwitterTags(html) {
+  const $ = cheerio.load(html);
+  const twitter = {};
+  $('meta[name^="twitter:"]').each((_, el) => {
+    const name = $(el).attr('name');
+    const content = $(el).attr('content');
+    if (name && content) twitter[name] = content;
+  });
+  return twitter;
+}
+function extractRobots(html) {
+  const $ = cheerio.load(html);
+  const content = $('meta[name="robots"]').attr('content') || '';
+  return content.trim();
+}
+function extractHreflang(html) {
+  const $ = cheerio.load(html);
+  const langs = [];
+  $('link[rel="alternate"][hreflang]').each((_, el) => {
+    langs.push({
+      hreflang: $(el).attr('hreflang'),
+      href: $(el).attr('href'),
+    });
+  });
+  return langs;
+}
+function parseSitemap(xml) {
+  const parser = new xml2js.Parser({ explicitArray: false });
+  return new Promise((resolve, reject) => {
+    parser.parseString(xml, (err, result) => {
+      if (err) reject(err);
+      else resolve(result.urlset.url || []);
+    });
+  });
+}
+
+function normalizeUrl(url) {
+  return url.replace(/^https?:\/\/(www\.)?optmhealthcare\.com/, '')
+    .replace(/\/index\.html$/, '/')
+    .replace(/\.html$/, '')
+    .replace(/\/$/, '');
+}
+
+async function main() {
+  console.log('=== OPTM Healthcare dist/ SEO Audit ===');
+
+  const allHtmlFiles = fs.readdirSync(DIST_DIR, { recursive: true })
+    .filter(f => f.endsWith('.html'))
+    .map(relPath => ({
+      relPath,
+      path: path.join(DIST_DIR, relPath),
+    }));
+  console.log(`Found ${allHtmlFiles.length} HTML files`);
+
+  const auditResults = [];
+  const errors = [];
+  const warningsOnly = [];
+  const ok = [];
+
+  const sitemapXml = readFile(SITEMAP_PATH);
+  let sitemapUrls = [];
+  if (sitemapXml) {
+    const parsed = await parseSitemap(sitemapXml);
+    if (Array.isArray(parsed)) sitemapUrls = parsed.map(u => (typeof u === 'object' && u.loc ? u.loc : u)).filter(Boolean);
+    console.log(`Sitemap contains ${sitemapUrls.length} URLs`);
+  }
+
+  const robotsTxt = readFile(PUBLIC_ROBOTS) || '';
+  const llmsTxt = readFile(PUBLIC_LLMS) || '';
+  const redirectsTxt = readFile(PUBLIC_REDIRECTS) || '';
+
+  const canonicalUrlMap = new Set();
+
+  for (const fileInfo of allHtmlFiles) {
+    const html = readFile(fileInfo.path);
+    if (!html) continue;
+
+    const $ = cheerio.load(html);
+    const filename = path.basename(fileInfo.path);
+    const relPath = fileInfo.relPath;
+    const rawPath = path.parse(fileInfo.path).name;
+
+    const relForUrl = relPath.startsWith('/') ? relPath : `/${relPath}`;
+    let canonical = extractCanonical(html);
+    if (!canonical && filename === 'index.html') canonical = `https://optmhealthcare.com/`;
+    else if (!canonical) canonical = `https://optmhealthcare.com${relForUrl}`;
+    const url = canonical.startsWith('http') ? canonical : `https://optmhealthcare.com${canonical}`;
+    canonicalUrlMap.add(url);
+
+    const result = {
+      relPath,
+      filename,
+      url,
+      title: extractTitle(html),
+      description: extractDescription(html),
+      canonical,
+      h1Count: countH1(html),
+      jsonLdCount: countJsonLd(html),
+      ogTags: extractOgTags(html),
+      twitterTags: extractTwitterTags(html),
+      robotsMeta: extractRobots(html),
+      hreflangs: extractHreflang(html),
+      internalLinks: [],
+    };
+
+    const pageIssues = [];
+    const pageWarnings = [];
+
+    const isNoindex = /noindex/i.test(result.robotsMeta || '');
+    result.noindex = isNoindex;
+
+    // Sitemap presence
+    const sitemapMatch = sitemapUrls.find(su => su === url || su === url.replace(/\/$/, ''));
+
+    if (isNoindex) {
+      // noindex utility pages (404.html, /llms-txt, dashboard, …): their
+      // content is intentionally not indexable — only enforce sitemap absence.
+      if (sitemapMatch) pageIssues.push('noindex page is listed in sitemap');
+    } else {
+      // Title length <=65
+      if (!result.title || result.title.length === 0) pageIssues.push('Missing title');
+      else if (result.title.length > 65) pageIssues.push(`Title length ${result.title.length} >65`);
+
+      // Description length <=160
+      if (!result.description || result.description.length === 0) pageIssues.push('Missing meta description');
+      else if (result.description.length > 160) pageIssues.push(`Description length ${result.description.length} >160`);
+
+      // Canonical must equal the page's own URL — compare as paths, since
+      // `canonical` is a full URL while `url` may be built from relPath.
+      const canonPath = normalizeUrl(canonical || '');
+      const expectedPath = normalizeUrl(url);
+      if (!canonical || !canonical.trim()) pageIssues.push('Missing canonical');
+      else if (canonPath !== expectedPath) pageWarnings.push(`Canonical mismatch: ${canonPath} (expected ${expectedPath})`);
+
+      // Exactly one H1
+      if (result.h1Count !== 1) pageIssues.push(`H1 count ${result.h1Count}`);
+
+      // Soft 404: the prerendered file actually contains the NotFound route
+      const h1Text = (($('h1').first().text()) || '').trim();
+      if (/^(404|page not found|oops|not found)\b/i.test(h1Text)) pageIssues.push(`Soft 404 (H1 = "${h1Text}")`);
+
+      // At least one JSON-LD
+      if (result.jsonLdCount === 0) pageIssues.push('No JSON-LD script');
+
+      // OG tags presence (for most pages)
+      if (Object.keys(result.ogTags).length === 0) pageWarnings.push('Missing OG tags');
+
+      if (!sitemapMatch) pageWarnings.push('Page not found in sitemap');
+    }
+
+    // Extract internal links (relative)
+    const internalLinks = [];
+    $('a[href^="/"]:not([href*="://"])').each((_, el) => {
+      internalLinks.push($(el).attr('href'));
+    });
+    result.internalLinks = internalLinks;
+
+    if (pageIssues.length) errors.push({ file: result.relPath, issues: pageIssues, warnings: pageWarnings, result });
+    else {
+      ok.push(result);
+      if (pageWarnings.length) warningsOnly.push({ file: result.relPath, warnings: pageWarnings });
+    }
+
+    auditResults.push(result);
+  }
+
+  // Dead / redirect-hop internal link detection.
+  // Links are validated against: rendered canonicals, real files on disk in
+  // dist/, and _redirects (a 301 source is not dead, but it IS a hop that
+  // should be fixed at the source).
+  const redirectSources = new Set();
+  for (const line of redirectsTxt.split(/\r?\n/)) {
+    const t = line.trim();
+    if (!t || t.startsWith('#')) continue;
+    const parts = t.split(/\s+/);
+    if (parts.length >= 3 && (parts[2] === '301' || parts[2] === '301!')) {
+      redirectSources.add(normalizeUrl(parts[0]));
+    }
+  }
+
+  let deadLinkCount = 0;
+  let hopLinkCount = 0;
+  const firstSeenDead = new Map();
+
+  for (const fileInfo of allHtmlFiles) {
+    const html = readFile(fileInfo.path);
+    if (!html) continue;
+    const $ = cheerio.load(html);
+    const internalLinks = $('a[href^="/"]:not([href*="://"])').map((_, el) => $(el).attr('href')).get();
+    for (const link of internalLinks) {
+      const clean = link.split(/[?#]/)[0];
+      if (!clean || clean === '/') continue;
+      const normalized = normalizeUrl(clean);
+      const hitCanonical =
+        canonicalUrlMap.has(`https://optmhealthcare.com${normalized}`) ||
+        canonicalUrlMap.has(`https://optmhealthcare.com${normalized}/`);
+      if (hitCanonical) continue;
+      const rel = normalized.replace(/^\//, '');
+      const onDisk =
+        fs.existsSync(path.join(DIST_DIR, rel)) ||
+        fs.existsSync(path.join(DIST_DIR, `${rel}.html`)) ||
+        fs.existsSync(path.join(DIST_DIR, rel, 'index.html'));
+      if (onDisk) continue;
+
+      const key = `${fileInfo.relPath} -> ${link}`;
+      if (firstSeenDead.has(key)) continue;
+      firstSeenDead.set(key, true);
+
+      if (redirectSources.has(normalized)) {
+        hopLinkCount++;
+        errors.push({ file: fileInfo.relPath, issues: [`Redirect-hop link: ${link}`], warnings: [], result: null, isLink: true });
+      } else {
+        deadLinkCount++;
+        errors.push({ file: fileInfo.relPath, issues: [`Dead internal link: ${link}`], warnings: [], result: null, isLink: true });
+      }
+    }
+  }
+
+  const pageErrors = errors.filter(e => !e.isLink);
+  const linkErrors = errors.filter(e => e.isLink);
+  const totalPageIssues = pageErrors.reduce((n, e) => n + (e.issues ? e.issues.length : 0), 0);
+  const totalPageWarnings = warningsOnly.reduce((n, w) => n + w.warnings.length, 0) +
+    pageErrors.reduce((n, e) => n + (e.warnings ? e.warnings.length : 0), 0);
+
+  console.log('\n=== Summary ===');
+  console.log(`Total HTML files: ${allHtmlFiles.length}`);
+  console.log(`Pages audited: ${auditResults.length}`);
+  console.log(`Clean pages (no issues, no warnings): ${ok.length - warningsOnly.length}`);
+  console.log(`Pages with warnings only: ${warningsOnly.length}`);
+  console.log(`Pages with errors: ${pageErrors.length}`);
+  console.log(`Total page issues: ${totalPageIssues}`);
+  console.log(`Total page warnings: ${totalPageWarnings}`);
+  console.log(`Dead internal links: ${deadLinkCount}`);
+  console.log(`Redirect-hop links (should be rewritten at source): ${hopLinkCount}`);
+
+  // Print errors and warnings
+  if (pageErrors.length) {
+    console.log('\n--- Page Errors / Issues ---');
+    pageErrors.forEach(e => {
+      const text = `${e.file}:\n  Issues: ${(e.issues || []).join(', ')}\n  Warnings: ${(e.warnings || []).join(', ')}`;
+      console.log(text);
+    });
+  }
+  if (warningsOnly.length) {
+    console.log('\n--- Warnings Only ---');
+    warningsOnly.forEach(w => console.log(`${w.file}:\n  ${w.warnings.join('\n  ')}`));
+  }
+  if (linkErrors.length) {
+    console.log('\n--- Link Problems ---');
+    const byLink = new Map();
+    linkErrors.forEach(e => {
+      const issue = e.issues[0];
+      if (!byLink.has(issue)) byLink.set(issue, new Set());
+      byLink.get(issue).add(e.file);
+    });
+    [...byLink.entries()].forEach(([issue, files]) => {
+      const list = [...files];
+      console.log(`${issue} — ${list.length} page(s): ${list.slice(0, 3).join(', ')}${list.length > 3 ? ', …' : ''}`);
+    });
+  }
+
+  // Save JSON for further analysis
+  fs.writeFileSync(path.join(path.resolve(__dirname, '..'), 'scripts', 'seo-audit-report.json'), JSON.stringify(auditResults, null, 2));
+  console.log('\nReport saved to scripts/seo-audit-report.json');
+
+  // Additional checks for technical SEO files
+  console.log('\n=== Technical SEO Files Check ===');
+  const techIssues = [];
+
+  // sitemap.xml exists and non-empty
+  if (fs.existsSync(SITEMAP_PATH)) {
+    const size = fs.statSync(SITEMAP_PATH).size;
+    console.log(`Sitemap.xml: exists, size ${size} bytes`);
+    if (size < 1000) techIssues.push('sitemap.xml suspiciously small');
+  } else {
+    console.log('Sitemap.xml: MISSING');
+    techIssues.push('sitemap.xml missing');
+  }
+
+  // robots.txt: declare sitemaps, block internal areas, permit AI crawlers
+  if (fs.existsSync(PUBLIC_ROBOTS)) {
+    const content = fs.readFileSync(PUBLIC_ROBOTS, 'utf8');
+    const hasSitemap = /^Sitemap:\s+https:\/\/optmhealthcare\.com\/sitemap\.xml\s*$/m.test(content);
+    const hasDisallow = /^Disallow: \/dashboard\s*$/m.test(content);
+    const aiBots = ['GPTBot', 'ClaudeBot', 'PerplexityBot', 'Google-Extended', 'Applebot'];
+    const missingBots = aiBots.filter(b => !content.includes(b));
+    console.log(`robots.txt: Sitemap line ${hasSitemap ? 'OK' : 'MISSING'}, internal Disallow ${hasDisallow ? 'OK' : 'MISSING'}, AI crawler groups ${missingBots.length ? `MISSING ${missingBots.join(', ')}` : 'OK'}`);
+    if (!hasSitemap) techIssues.push('robots.txt missing Sitemap line');
+    if (!hasDisallow) techIssues.push('robots.txt missing Disallow: /dashboard');
+    if (missingBots.length) techIssues.push(`robots.txt missing AI crawler groups: ${missingBots.join(', ')}`);
+  } else {
+    console.log('robots.txt: MISSING');
+    techIssues.push('robots.txt missing');
+  }
+
+  // llms.txt: must be a real AI-readable document (title, sections, self-reference)
+  if (fs.existsSync(PUBLIC_LLMS)) {
+    const content = fs.readFileSync(PUBLIC_LLMS, 'utf8');
+    const hasTitle = /^#\s+\S/m.test(content);
+    const hasSections = /^##\s+\S/m.test(content);
+    const hasDomain = content.includes('https://optmhealthcare.com');
+    console.log(`llms.txt: size ${Buffer.byteLength(content)} bytes, H1 ${hasTitle ? 'OK' : 'MISSING'}, sections ${hasSections ? 'OK' : 'MISSING'}, self-reference ${hasDomain ? 'OK' : 'MISSING'}`);
+    if (!hasTitle) techIssues.push('llms.txt missing H1 title');
+    if (!hasSections) techIssues.push('llms.txt missing ## sections');
+    if (!hasDomain) techIssues.push('llms.txt missing self-referencing URL');
+  } else {
+    console.log('llms.txt: MISSING');
+    techIssues.push('llms.txt missing');
+  }
+
+  // _redirects exists (should be present in dist after build)
+  if (fs.existsSync(PUBLIC_REDIRECTS)) {
+    const content = fs.readFileSync(PUBLIC_REDIRECTS, 'utf8');
+    const lineCount = content.split(/\r?\n/).length;
+    const hasCatchAll = content.split(/\r?\n/).some(l => /^\/\*\s+\/404\.html\s+404/.test(l.trim()));
+    console.log(`_redirects: exists, ${lineCount} lines, catch-all 404 ${hasCatchAll ? 'OK' : 'MISSING'}`);
+    if (!hasCatchAll) techIssues.push('_redirects missing catch-all 404');
+  } else {
+    console.log('_redirects: MISSING');
+    techIssues.push('_redirects missing');
+  }
+
+  // Every sitemap URL must resolve to a real file in dist/ (else it 404s live)
+  if (sitemapUrls.length) {
+    const missingSitemapFiles = [];
+    for (const su of sitemapUrls) {
+      const p = su.replace(/^https?:\/\/(www\.)?optmhealthcare\.com/, '').replace(/^\//, '');
+      if (!p) continue; // homepage -> dist/index.html
+      const okFile = /\.(txt|xml|json)$/.test(p)
+        ? fs.existsSync(path.join(DIST_DIR, p))
+        : fs.existsSync(path.join(DIST_DIR, `${p}.html`)) || fs.existsSync(path.join(DIST_DIR, p, 'index.html'));
+      if (!okFile) missingSitemapFiles.push(su);
+    }
+    console.log(`Sitemap URLs without a file in dist/: ${missingSitemapFiles.length}`);
+    missingSitemapFiles.forEach(u => console.log(`  - ${u}`));
+    if (missingSitemapFiles.length) techIssues.push(`${missingSitemapFiles.length} sitemap URL(s) have no file in dist/`);
+  }
+
+  const passed = pageErrors.length === 0 && deadLinkCount === 0 && hopLinkCount === 0 && techIssues.length === 0;
+  console.log(`Technical issues: ${techIssues.length}`);
+  techIssues.forEach(t => console.log(`  - ${t}`));
+  console.log(`\nRESULT: ${passed ? 'PASS' : 'FAIL'}`);
+  if (!passed) process.exitCode = 1;
+}
+
+main().catch(err => {
+  console.error('Audit failed:', err);
+  process.exit(1);
+});

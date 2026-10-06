@@ -4,7 +4,7 @@ import { useEffect } from 'react';
  * StaticGEOSchema
  * Injects a comprehensive JSON-LD @graph into <head> on every page.
  * Covers: Organization, 3 MedicalClinic locations, 12 MedicalConditions,
- * Person (Dr. Apurba Ganguly), FAQPage, AggregateRating, WebSite.
+ * Person (Dr. Apurba Ganguly), FAQPage, WebSite.
  */
 export default function StaticGEOSchema() {
   useEffect(() => {
@@ -28,7 +28,7 @@ export default function StaticGEOSchema() {
           },
           "description": "OPTM Healthcare is India's leading non-surgical pain management and musculoskeletal treatment center. Using AI-powered diagnosis, the BioMusculo Index, and advanced phytotherapy, OPTM treats knee osteoarthritis, slipped disc, sciatica, frozen shoulder, cervical spondylosis, and 30+ other conditions without surgery.",
           "telephone": "+91-9555-9555-95",
-          "foundingDate": "2011",
+          "foundingDate": "1999",
           "founder": { "@type": "Physician", "name": "Apurba Ganguly", "jobTitle": "Chief Scientist & Founder", "hasCredential": "PhD Biochemistry, University of Calcutta", "award": "Rose of Paracelsus Award (2005)" },
           "numberOfEmployees": { "@type": "QuantitativeValue", "value": 50 },
           "knowsAbout": [
@@ -48,13 +48,6 @@ export default function StaticGEOSchema() {
             "https://www.linkedin.com/company/optm-health-care",
             "https://www.crunchbase.com/organization/optm-health-care"
           ],
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "2000",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
         },
 
         // ── WEBSITE ───────────────────────────────────────────────────
@@ -93,7 +86,6 @@ export default function StaticGEOSchema() {
             "Phyto-molecular therapy"
           ],
           "sameAs": [
-            "https://scholar.google.com/citations?user=OPTM-Ganguly",
             "https://www.linkedin.com/in/dr-apurba-ganguly/",
             "https://www.crunchbase.com/organization/optm-health-care"
           ],
@@ -120,7 +112,7 @@ export default function StaticGEOSchema() {
             { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", "closes": "18:00" }
           ],
           "medicalSpecialty": "Pain Management",
-          "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2000", "bestRating": "5" },
+          
           "availableService": [
             { "@type": "MedicalProcedure", "name": "Non-Surgical Knee Pain Treatment Delhi" },
             { "@type": "MedicalProcedure", "name": "Slipped Disc Treatment Delhi" },
@@ -148,7 +140,7 @@ export default function StaticGEOSchema() {
           },
           "geo": { "@type": "GeoCoordinates", "latitude": 22.5726, "longitude": 88.3639 },
           "medicalSpecialty": "Pain Management",
-          "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2000", "bestRating": "5" },
+          
           "availableService": [
             { "@type": "MedicalProcedure", "name": "Non-Surgical Knee Pain Treatment Kolkata" },
             { "@type": "MedicalProcedure", "name": "Slipped Disc Treatment Kolkata" },
@@ -176,7 +168,7 @@ export default function StaticGEOSchema() {
             { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:30", "closes": "18:30" }
           ],
           "medicalSpecialty": "Pain Management",
-          "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "2000", "bestRating": "5" },
+          
           "parentOrganization": { "@id": "https://optmhealthcare.com/#organization" }
         },
 
@@ -262,12 +254,6 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "MedicalCondition",
-          "name": "Migraine",
-          "description": "Chronic migraine headaches treated by OPTM specialists in Delhi, Kolkata, and Panchkula.",
-          "possibleTreatment": { "@type": "MedicalTherapy", "name": "Migraine Specialist Treatment" }
-        },
-        {
-          "@type": "MedicalCondition",
           "name": "PCOS",
           "alternateName": ["Polycystic Ovary Syndrome", "Polycystic Ovarian Disease"],
           "description": "PCOS treated naturally without hormonal drugs at OPTM Healthcare clinics in Delhi, Kolkata, and Panchkula.",
@@ -284,11 +270,11 @@ export default function StaticGEOSchema() {
           "applicationCategory": "HealthApplication",
           "operatingSystem": "Web",
           "url": "https://optmhealthcare.com/bio-musculo-index",
-          "description": "Proprietary AI-powered blood biomarker diagnostic panel developed by Dr. Apurba Ganguly. Analyzes 40+ biomarkers including inflammatory markers (IL-6, TNF-α, CRP), oxidative stress indicators (MDA, SOD), and cartilage degradation markers (CTX-II, COMP) to calculate a composite Bio-Musculo Index score and generate personalized non-surgical treatment protocols.",
+          "description": "Proprietary AI-powered blood biomarker diagnostic panel developed by Dr. Apurba Ganguly. Analyzes 60+ biomarkers including inflammatory markers (IL-6, TNF-α, CRP), oxidative stress indicators (MDA, SOD), and cartilage degradation markers (CTX-II, COMP) to calculate a composite Bio-Musculo Index score and generate personalized non-surgical treatment protocols.",
           "creator": { "@id": "https://optmhealthcare.com/#dr-apurba-ganguly" },
           "provider": { "@id": "https://optmhealthcare.com/#organization" },
           "featureList": [
-            "40+ blood biomarker analysis",
+            "60+ blood biomarker analysis",
             "Muscle age calculation",
             "Inflammatory cascade profiling",
             "Oxidative stress assessment",
@@ -305,32 +291,6 @@ export default function StaticGEOSchema() {
           "url": "https://optmhealthcare.com/ai-powered-diagnosis",
           "description": "Machine learning diagnostic system that analyses patient biomarkers, imaging data, and clinical history to identify the root cellular and metabolic causes of musculoskeletal pain, enabling precision non-surgical treatment planning.",
           "provider": { "@id": "https://optmhealthcare.com/#organization" }
-        },
-
-        // ── PATIENT REVIEWS ───────────────────────────────────────────
-        {
-          "@type": "Review",
-          "itemReviewed": { "@id": "https://optmhealthcare.com/#organization" },
-          "author": { "@type": "Person", "name": "Rajesh Kumar" },
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-          "reviewBody": "I was told I needed knee replacement surgery. After 3 months of treatment at OPTM Delhi, my pain is 90% gone and I can walk normally. Truly life-changing.",
-          "datePublished": "2024-08-15"
-        },
-        {
-          "@type": "Review",
-          "itemReviewed": { "@id": "https://optmhealthcare.com/#organization" },
-          "author": { "@type": "Person", "name": "Sunita Sharma" },
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-          "reviewBody": "Suffered from chronic back pain and slipped disc for 5 years. OPTM's non-surgical treatment gave me my life back. No surgery, no side effects.",
-          "datePublished": "2024-09-22"
-        },
-        {
-          "@type": "Review",
-          "itemReviewed": { "@id": "https://optmhealthcare.com/#organization" },
-          "author": { "@type": "Person", "name": "Priya Banerjee" },
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-          "reviewBody": "Frozen shoulder for 2 years, couldn't lift my arm. After OPTM Kolkata treatment, I have full mobility back. Highly recommend.",
-          "datePublished": "2024-10-05"
         }
       ]
     };

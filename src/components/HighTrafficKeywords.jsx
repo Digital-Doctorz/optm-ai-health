@@ -82,7 +82,7 @@ export default function HighTrafficKeywords({ city = "Delhi" }) {
       </p>
       <p itemProp="address" itemScope itemType="https://schema.org/PostalAddress">
         Located at <span itemProp="streetAddress">{address}</span>.
-        Phone: <a href="tel:+919555955595" itemProp="telephone">{phone}</a>
+        Phone: <a href={`tel:${phone.replace(/[^+\d]/g, '')}`} itemProp="telephone">{phone}</a>
       </p>
       <h3>Conditions We Treat Non-Surgically in {city}</h3>
       <ul>
@@ -96,8 +96,8 @@ export default function HighTrafficKeywords({ city = "Delhi" }) {
         <li>Natural phytotherapy protocols eliminate chronic pain without surgery or injections</li>
         <li>96% of knee osteoarthritis patients avoid knee replacement surgery</li>
         <li>Treat 30+ conditions: knee OA, slipped disc, sciatica, frozen shoulder, sports injuries</li>
-        <li>Comprehensive ₹990 assessment includes AI diagnosis, biomarker analysis, and treatment plan</li>
-        <li>Founded by Dr. Apurba Ganguly with 45+ years of musculoskeletal medicine expertise</li>
+        <li>Comprehensive assessment includes AI diagnosis, biomarker analysis, and treatment plan</li>
+        <li>Founded by Dr. Apurba Ganguly with 35+ years of musculoskeletal medicine expertise</li>
       </ul>
     </section>
   );

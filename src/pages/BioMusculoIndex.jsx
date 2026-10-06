@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Brain, Target, TrendingUp, Award, CheckCircle, ArrowRight, Activity, Shield, Zap } from 'lucide-react';
 import AppointmentModal from '@/components/AppointmentModal';
@@ -10,16 +10,16 @@ export default function BioMusculoIndexPage() {
   const { t } = useLanguage();
 
   useEffect(() => {
-    document.title = "Bio-Musculo Index | AI-Powered Muscle Age Testing | OPTM Healthcare";const metaDescription = document.querySelector('meta[name="description"]');
+    document.title = "Bio-Musculo Index | Muscle Age Blood Testing | OPTM Healthcare";const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Discover your muscle age with OPTM's revolutionary Bio-Musculo Index (BMI). AI-powered biomarker testing reveals the true cause of chronic pain. Available in Delhi, Kolkata & Panchkula.");
+      metaDescription.setAttribute("content", "The Bio-Musculo Index estimates muscle biological age from a 60+ marker blood panel. Used to explain chronic pain that scans miss. Delhi, Kolkata and Panchkula.");
     }
 
     const schema = {
       "@context": "https://schema.org",
       "@type": "MedicalWebPage",
       "name": "Bio-Musculo Index - OPTM Healthcare",
-      "description": "Revolutionary biomarker testing system that determines muscle age and identifies root causes of chronic pain",
+      "description": "Blood-marker panel that estimates muscle biological age and flags metabolic drivers of chronic musculoskeletal pain",
       "mainEntity": {
         "@type": "MedicalTest",
         "name": "Bio-Musculo Index (BMI)",
@@ -171,6 +171,8 @@ export default function BioMusculoIndexPage() {
                 <img
                   src="/bio-musculo-dial.png"
                   alt={t('bioMusculo.bioMusculoDialAlt')}
+                  width="728"
+                  height="552"
                   className="w-full max-w-md mx-auto h-auto object-contain"
                   loading="lazy"
                 />
@@ -441,9 +443,9 @@ export default function BioMusculoIndexPage() {
             </motion.button>
 
             <div className="mt-8 flex flex-wrap justify-center items-center gap-6 text-blue-100 text-sm">
-              <span>✅ {t('bioMusculo.trust1')}</span>
-              <span>✅ {t('bioMusculo.trust2')}</span>
-              <span>✅ {t('bioMusculo.trust3')}</span>
+              <span>âœ… {t('bioMusculo.trust1')}</span>
+              <span>âœ… {t('bioMusculo.trust2')}</span>
+              <span>âœ… {t('bioMusculo.trust3')}</span>
             </div>
           </motion.div>
         </div>
@@ -451,3 +453,4 @@ export default function BioMusculoIndexPage() {
     </div>
   );
 }
+

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { ArrowRight, TrendingUp, CheckCircle, Calendar, Sparkles, Phone } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '@/components/hooks/useLanguage';
@@ -33,9 +33,9 @@ const BioMuscleIndexPage = () => {
     {
       name: 'Vascular & Angiogenic',
       code: 'VAF',
-      icon: '🛣️',
+      icon: '🛡️',
       description: 'Endothelial remodeling and extracellular matrix turnover — the integrity of blood highways delivering oxygen to the extremities.',
-      biomarkers: ['VEGF', 'MMP-9', 'TGF-β1'],
+      biomarkers: ['VEGF', 'MMP-9', 'TGF-Î²1'],
       strength: 'Vascular'
     },
     {
@@ -89,7 +89,7 @@ const BioMuscleIndexPage = () => {
     {
       title: 'Osteocalcin: Top Bone Marker',
       value: 'AUC 0.97 · p < 0.0001',
-      description: 'Bone metabolic biomarkers showed a significant negative pooled effect (REM SMD −3.11), with osteocalcin as the lead discriminator.'
+      description: 'Bone metabolic biomarkers showed a significant negative pooled effect (REM SMD âˆ’3.11), with osteocalcin as the lead discriminator.'
     },
     {
       title: 'Renal Filtration Significantly Different',
@@ -117,7 +117,7 @@ const BioMuscleIndexPage = () => {
     {
       step: '01',
       title: 'Biomarker Normalization',
-      description: 'All 24 biomarkers are standardized to z-scores using control-group means and pooled standard deviations, enabling cross-domain comparison.'
+      description: 'All 60+ biomarkers are standardized to z-scores using control-group means and pooled standard deviations, enabling cross-domain comparison.'
     },
     {
       step: '02',
@@ -142,7 +142,7 @@ const BioMuscleIndexPage = () => {
     {
       step: '06',
       title: 'Age-Equivalent Scaling',
-      description: 'Min–max normalization converts domain scores into age-equivalent units (Δ-years) using domain-specific coefficients (αd) from control cohort regression.'
+      description: 'Min–max normalization converts domain scores into age-equivalent units (Δ-years) using domain-specific coefficients (Î±d) from control cohort regression.'
     },
     {
       step: '07',
@@ -188,7 +188,7 @@ const BioMuscleIndexPage = () => {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
     "name": "BioMuscle Index - Biological Aging Assessment",
-    "description": "The BioLeg Clock measures the biological age of your lower limbs using 24 circulating biomarkers across 7 domains. Developed and validated in Kolkata, India and published in Aging (2026).",
+    "description": "The BioLeg Clock measures the biological age of your lower limbs using 60+ circulating biomarkers across 7 domains. Developed and validated in Kolkata, India and published in Aging (2026).",
     "about": {
       "@type": "MedicalCondition",
       "name": "Lower Limb Biological Aging",
@@ -206,11 +206,11 @@ const BioMuscleIndexPage = () => {
   const faqData = [
     {
       question: "What is the BioLeg Clock?",
-      answer: "The BioLeg Clock is a biological aging assessment tool that measures the age of your lower limbs using 24 circulating biomarkers. It provides a biological leg age compared to your chronological age, helping identify accelerated aging in the lower extremities."
+      answer: "The BioLeg Clock is a biological aging assessment tool that measures the age of your lower limbs using 60+ circulating biomarkers. It provides a biological leg age compared to your chronological age, helping identify accelerated aging in the lower extremities."
     },
     {
       question: "How is the test performed?",
-      answer: "The test uses a simple fasting blood draw to analyze 24 biomarkers across 7 physiological domains. No special preparation is needed beyond fasting for 8-12 hours prior to the test."
+      answer: "The test uses a simple fasting blood draw to analyze 60+ biomarkers across 7 physiological domains. No special preparation is needed beyond fasting for 8-12 hours prior to the test."
     },
     {
       question: "What does a higher biological age mean?",
@@ -239,7 +239,7 @@ const BioMuscleIndexPage = () => {
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-                Beyond the Birthday Cake
+                Bio Musculo Index: AI-Powered Muscle Health Assessment
               </h1>
 
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
@@ -258,7 +258,7 @@ const BioMuscleIndexPage = () => {
               <div className="flex flex-wrap justify-center gap-4 mt-8">
                 {patientReport.dominantDrivers.map((driver, i) => (
                   <div key={i} className="flex items-center gap-2 text-sm font-semibold text-gray-700">
-                    <span className={`text-xl ${i === 0 ? 'text-red-500' : i === 1 ? 'text-orange-500' : 'text-green-500'}`}>{driver.icon || (i === 0 ? '🔥' : i === 1 ? '🛣️' : '🔋')}</span>
+                    <span className={`text-xl ${i === 0 ? 'text-red-500' : i === 1 ? 'text-orange-500' : 'text-green-500'}`}>{driver.icon || (i === 0 ? '🔥' : i === 1 ? '🛡️' : '🔋')}</span>
                     {driver}
                   </div>
                 ))}
@@ -269,10 +269,10 @@ const BioMuscleIndexPage = () => {
                   onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-gradient-to-r from-green-600 to-emerald-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-green-700 hover:to-emerald-700 transition-all duration-300 transform hover:scale-105 shadow-xl inline-flex items-center"
                 >
-                  Get Your BioLeg Assessment - ₹990
+                  Get Your BioLeg Assessment
                   <ArrowRight className="ml-2 w-5 h-5" />
                 </button>
-                <p className="text-sm text-gray-500 mt-3">Includes comprehensive biomarker panel + expert consultation</p>
+                <p className="text-sm text-gray-500 mt-3">Includes the 60+ biomarker panel and a specialist consult</p>
               </div>
             </div>
 
@@ -283,8 +283,11 @@ const BioMuscleIndexPage = () => {
                 <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-gray-200">
                   <img
                     src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200&h=800&fit=crop"
-                    alt="BioLeg Clock - biological age assessment using 24 circulating biomarkers across 7 domains"
+                    alt="BioLeg Clock - biological age assessment using 60+ circulating biomarkers across 7 domains"
+                    width="1200"
+                    height="800"
                     className="w-full h-64 object-cover rounded-3xl"
+                    loading="lazy"
                   />
                   <div className="p-6 bg-white rounded-3xl">
                     <div className="flex items-center gap-4 mb-4">
@@ -404,7 +407,7 @@ const BioMuscleIndexPage = () => {
                       <tr className="border-b border-gray-200">
                         <th className="text-gray-500 font-semibold py-3 px-4">Domain</th>
                         <th className="text-gray-500 font-semibold py-3 px-4 text-center">Contribution (years)</th>
-                        <th className="text-gray-500 font-semibold py-3 px-4 text-center">α (Alpha)</th>
+                        <th className="text-gray-500 font-semibold py-3 px-4 text-center">Î± (Alpha)</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-gray-200">
@@ -505,7 +508,7 @@ const BioMuscleIndexPage = () => {
               className="bg-white text-green-700 px-10 py-5 rounded-full font-bold text-xl hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-2xl inline-flex items-center"
             >
               <Calendar className="mr-3 w-5 h-5" />
-              Book My ₹990 BioLeg Assessment
+              Book My BioLeg Assessment
             </button>
             <a
               href="tel:+919555955595"
@@ -523,7 +526,7 @@ const BioMuscleIndexPage = () => {
             </div>
             <div className="flex items-center justify-center gap-2">
               <CheckCircle className="w-5 h-5" />
-              <span>40+ Biomarkers Analyzed</span>
+              <span>60+ Biomarkers Analyzed</span>
             </div>
             <div className="flex items-center justify-center gap-2">
               <CheckCircle className="w-5 h-5" />
@@ -544,3 +547,4 @@ const BioMuscleIndexPage = () => {
 }
 
 export default BioMuscleIndexPage;
+

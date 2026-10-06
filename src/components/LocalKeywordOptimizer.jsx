@@ -118,7 +118,7 @@ export default function LocalKeywordOptimizer({ city }) {
           <div itemProp="hasOfferCatalog">
             <h3>Complete Service Catalog for {city} Patients:</h3>
             <ul>
-              <li>AI-Powered Pain Diagnosis (₹990 comprehensive assessment)</li>
+              <li>AI-Powered Pain Diagnosis (comprehensive assessment)</li>
               <li>Biomarker Testing & Muscle Age Analysis</li>
               <li>Phytomolecular Therapy Protocols</li>
               <li>Movement RX Rehabilitation</li>

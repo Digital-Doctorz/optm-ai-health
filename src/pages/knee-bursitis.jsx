@@ -1,10 +1,11 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import EvidenceBlock from '../components/EvidenceBlock';
 
 const schema = {
   "@context": "https://schema.org",
@@ -15,12 +16,12 @@ const schema = {
 };
 
 const faqs = [
-  { q: "How is knee bursitis diagnosed at OPTM?", a: "We combine clinical examination with AI-guided biomarker analysis to assess inflammation markers (CRP, IL-6) and rule out septic bursitis or underlying OA." },
-  { q: "Do you drain the bursa (aspiration)?", a: "Aspiration is reserved for cases of suspected septic bursitis. In most cases our anti-inflammatory phyto-molecular protocol resolves effusion without needles." },
-  { q: "How long does recovery take?", a: "Acute bursitis typically improves within 2–4 weeks. Chronic or recurrent cases may take 6–10 weeks with the full protocol." },
-  { q: "Can knee bursitis come back after treatment?", a: "Recurrence is possible if the underlying cause — repetitive pressure, muscle imbalance, or biomechanical issues — is not addressed. OPTM's Movement RX protocol identifies and corrects these root factors to minimise recurrence risk." },
-  { q: "What activities should I avoid with knee bursitis?", a: "Avoid direct kneeling, deep squatting, and high-impact activities like jumping or running until inflammation subsides. Our relative rest approach keeps you active by substituting low-load movements (swimming, cycling with low resistance) that don't aggravate the bursa." },
-  { q: "Is knee bursitis the same as osteoarthritis?", a: "No, but they can coexist. Bursitis is inflammation of the bursa sac, not the joint itself. OA involves cartilage breakdown within the joint. However, chronic bursitis can accelerate joint issues if left untreated, which is why early intervention is important." },
+  { q: "How is knee bursitis diagnosed at OPTM?", a: "Exam plus blood markers (CRP, IL-6). We also check whether this is septic bursitis or OA spilling inflammation into the bursa. Those two look similar and are not treated the same." },
+  { q: "Do you drain the bursa (aspiration)?", a: "Only if we suspect infection. Most non-infected bursae reabsorb the fluid once inflammation is down. Needles are not the default." },
+  { q: "How long does recovery take?", a: "Acute bursitis: 2–4 weeks for most people. Chronic or recurrent: 6–10 weeks, because we also have to stop whatever was rubbing the sac." },
+  { q: "Can knee bursitis come back after treatment?", a: "Yes, if you go straight back to kneeling or the kneecap still tracks poorly. We correct the muscle pattern so the sac is not being compressed again." },
+  { q: "What activities should I avoid with knee bursitis?", a: "Kneeling, deep squats, jumping, and hard running until the swelling is down. Swim or cycle with light resistance instead. We will tell you when to add load back." },
+  { q: "Is knee bursitis the same as osteoarthritis?", a: "No. Bursitis is the sac. OA is the cartilage inside the joint. They can sit together. Untreated bursitis keeps the whole area inflamed, which is unkind to nearby cartilage." },
 ];
 
 export default function KneeBursitisPage() {
@@ -31,7 +32,7 @@ export default function KneeBursitisPage() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Knee Bursitis Treatment Without Steroids | OPTM Healthcare"
-        description="Natural non-surgical treatment for prepatellar, infrapatellar, and pes anserine bursitis. Plant-based anti-inflammatory therapy without cortisone injections."
+        description="Swollen, tender knee that will not settle? Prepatellar, infrapatellar, and pes anserine bursitis treated without cortisone, aspiration, or surgery."
         keywords="knee bursitis treatment, prepatellar bursitis, infrapatellar bursitis, pes anserine bursitis, knee bursitis natural treatment"
         schemaData={schema}
       />
@@ -52,11 +53,11 @@ export default function KneeBursitisPage() {
               <span className="text-purple-200">Treated Naturally</span>
             </h1>
             <p className="text-xl text-purple-100 max-w-3xl mx-auto mb-8">
-              Swollen, tender knee that doesn't improve? Bursitis responds exceptionally well to targeted phyto-molecular anti-inflammatory therapy — no cortisone required.
+              A bursa is a small fluid cushion. When it inflames, the kneecap looks puffy and hurts to touch. Most cases settle without a needle or a steroid shot — if we shut down the inflammation and stop whatever is rubbing on it.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-purple-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-purple-50 transition-all shadow-lg">
-                Book ₹990 Assessment
+                Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
                 <Phone className="w-5 h-5" /> Call Now
@@ -73,10 +74,10 @@ export default function KneeBursitisPage() {
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-5">What is Knee Bursitis?</h2>
               <p className="text-gray-600 leading-relaxed mb-4">
-                Bursae are small fluid-filled sacs that cushion bones, tendons, and muscles around your joints. When they become inflamed — due to repetitive pressure, trauma, or infection — the result is bursitis: localised swelling, warmth, and often disabling pain.
+                Bursae are tiny sacs of fluid that sit between bone, tendon, and skin so those layers can glide. Kneel too much, take a knock, or pick up an infection through a scratch, and the sac fills like a water balloon. That is bursitis: a puffy, warm, tender lump that makes kneeling and stairs miserable.
               </p>
               <p className="text-gray-600 leading-relaxed">
-                The most common types affecting the knee are prepatellar (kneecap), infrapatellar (below kneecap), and pes anserine (inner side) bursitis. Each has a distinct root cause that our diagnostic protocol identifies.
+                Three types show up most at the knee: prepatellar (on the kneecap), infrapatellar (just below it), and pes anserine (inner side). They look similar. They are not caused by the same thing, so we do not treat them the same.
               </p>
             </div>
             <div>
@@ -100,12 +101,12 @@ export default function KneeBursitisPage() {
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-10">What Causes Knee Bursitis?</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { title: "Repetitive Pressure or Kneeling", desc: "Occupations requiring prolonged kneeling (floor work, plumbing, gardening) or sports involving frequent kneeling create sustained compression of the bursa, triggering inflammation." },
-              { title: "Direct Trauma or Impact", desc: "A fall onto the knee, a direct blow during contact sports, or minor repetitive impacts can inflame the bursa's lining, causing fluid accumulation and swelling." },
-              { title: "Underlying Joint Conditions", desc: "Pre-existing knee osteoarthritis or gout can predispose the bursa to inflammation. OPTM's biomarker panel distinguishes primary bursitis from secondary involvement." },
-              { title: "Infection (Septic Bursitis)", desc: "Bacteria entering through a small skin abrasion can infect the bursa, causing severe inflammation with fever. OPTM's assessment immediately rules out infection before beginning any protocol." },
-              { title: "Muscle Imbalances", desc: "Weak quadriceps or tight hamstrings alter knee mechanics, concentrating pressure on the bursa. Our Bio-Musculo Index identifies these patterns for targeted correction." },
-              { title: "Overuse Without Recovery", desc: "Sudden increases in walking, running, or cycling volume without adequate recovery time can overload the bursa, especially in deconditioned individuals." },
+              { title: "Repetitive Pressure or Kneeling", desc: "Floor work, plumbing, gardening, or a sport that puts you on your knees. The bursa is being squashed for hours. It inflames." },
+              { title: "Direct Trauma or Impact", desc: "A fall onto the kneecap, a tackle, even repeated small knocks. The lining of the sac swells and fills with fluid." },
+              { title: "An Already Irritated Joint", desc: "Osteoarthritis or gout next door can spill inflammation into the bursa. Blood markers tell us if this is primary bursitis or a side effect of OA." },
+              { title: "Infection (Septic Bursitis)", desc: "A small scratch can let bacteria in. Fever, heat, and a rapidly swelling lump. We rule this out first. Infected bursae need antibiotics, not phytotherapy." },
+              { title: "Muscle Imbalances", desc: "Weak quads or tight hamstrings change how the kneecap tracks. Extra friction over the bursa. We measure that pattern and correct it." },
+              { title: "A Sudden Jump in Load", desc: "You doubled your walking or started cycling after months off. The bursa did not get a vote. It swells." },
             ].map(({ title, desc }) => (
               <div key={title} className="bg-purple-50 rounded-xl p-6 border border-purple-100">
                 <h3 className="font-bold text-gray-900 mb-2">{title}</h3>
@@ -122,9 +123,9 @@ export default function KneeBursitisPage() {
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">Our Non-Surgical Bursitis Protocol</h2>
           <div className="grid md:grid-cols-3 gap-8">
             {[
-              { step: "01", title: "Inflammation Profiling", desc: "Blood biomarkers (CRP, ESR, IL-6) precisely grade the level of bursal inflammation and rule out infection." },
-              { step: "02", title: "Anti-Inflammatory Phyto Therapy", desc: "Curcumin, boswellia, and proteolytic enzyme compounds shown to reduce bursal effusion without steroid side effects." },
-              { step: "03", title: "Load Management & Rehab", desc: "Activity modification guidance and progressive strengthening to prevent recurrence and protect surrounding structures." },
+              { step: "01", title: "Inflammation Profiling", desc: "CRP, ESR, IL-6. How angry is the bursa, and is there infection? We do not start treatment until that is clear." },
+              { step: "02", title: "Anti-Inflammatory Phyto Therapy", desc: "Curcumin, boswellia, and enzyme compounds that reduce the fluid in the sac. No cortisone. No needle in most cases." },
+              { step: "03", title: "Stop What Is Rubbing It", desc: "Relative rest, then strength work so the kneecap tracks cleanly. If the friction stays, the bursa refills." },
             ].map(({ step, title, desc }) => (
               <div key={step} className="bg-purple-50 rounded-2xl p-8 border border-purple-100">
                 <div className="w-12 h-12 rounded-full bg-purple-600 text-white font-bold text-lg flex items-center justify-center mb-5">{step}</div>
@@ -139,26 +140,26 @@ export default function KneeBursitisPage() {
       {/* Extended Content Section */}
       <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4 prose prose-purple lg:prose-lg text-gray-700">
-          <h2 className="text-3xl font-bold text-gray-900 mb-6">A Deeper Look at Knee Bursitis</h2>
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">Why Draining It Rarely Ends It</h2>
           <p className="mb-4">
-            Bursitis is fundamentally an issue of friction and pressure. The bursae in your knee are designed to be friction-reducing glide planes. When they are subjected to repetitive mechanical stress, the synovial lining inside the bursa responds by producing excess fluid. This is an inflammatory cascade: the sac fills with fluid containing white blood cells and inflammatory cytokines, causing it to swell like a water balloon.
+            Think of the bursa as a small water balloon sitting where bone and tendon would otherwise rub. Repeat the rub, and the lining inside pours extra fluid. White cells and inflammatory cytokines follow. The balloon gets tight. That is the lump you can see.
           </p>
           <p className="mb-4">
-            While draining the fluid (aspiration) may seem like a logical quick fix, it only addresses the symptom, not the underlying biological response. If the inflammatory cascade isn't shut down, the bursa will simply refill with fluid, often within weeks. Furthermore, repeated aspiration or corticosteroid injections carry a significant risk of introducing infection into the bursa (septic bursitis) or causing local tissue atrophy.
+            Aspiration looks like the obvious fix. Empty the balloon. The problem is the lining is still angry, so it refills — often within weeks. Repeat needles and cortisone also raise the chance of introducing bacteria, and they can thin the tissue around the sac.
           </p>
 
-          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">The OPTM Anti-Inflammatory Approach</h3>
+          <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">How We Get the Fluid to Reabsorb</h3>
           <p className="mb-4">
-            Our treatment protocol targets the biological mechanism of the swelling, allowing the body to naturally reabsorb the excess fluid without invasive procedures:
+            We treat the lining, not the lump:
           </p>
           <ul className="list-disc pl-6 mb-6 space-y-3">
-            <li><strong>Biomarker Validation:</strong> We first run a blood panel to measure your systemic inflammatory load (CRP, ESR) and local markers (like IL-6). This tells us exactly how aggressively the bursa is inflamed and ensures we are not dealing with a bacterial infection.</li>
-            <li><strong>Phyto-Molecular Downregulation:</strong> Instead of synthetic steroids, we use highly concentrated, plant-derived anti-inflammatory molecules (such as specifically formulated boswellic acids and curcumin-phospholipid complexes). These compounds penetrate the bursal sac and actively downregulate the production of inflammatory cytokines. As the inflammation drops, the synovial lining stops producing excess fluid, and the swelling naturally subsides.</li>
-            <li><strong>Bio-Mechanical Correction:</strong> A bursa rarely inflames for no reason. Often, an imbalance in the quadriceps or hamstrings is altering the tracking of your patella (kneecap), creating abnormal friction over the bursa. Our Movement RX programme identifies and corrects these muscular imbalances, ensuring the bursa is no longer subjected to the stress that caused the problem in the first place.</li>
+            <li><strong>Blood first.</strong> CRP, ESR, IL-6. How high is the inflammatory load, and is this infection? We will not treat a septic bursa with plant compounds.</li>
+            <li><strong>Then the compounds.</strong> Concentrated boswellic acids and curcumin-phospholipid complexes. They turn down cytokine production inside the sac. Once the lining stops overproducing fluid, the swelling goes down on its own.</li>
+            <li><strong>Then the tracking.</strong> A bursa almost never inflames for no reason. Weak quads or tight hamstrings often pull the kneecap off line. Movement RX fixes that so the sac is not being ground on every step.</li>
           </ul>
           
           <p className="mb-8">
-            This comprehensive approach not only resolves the painful swelling of the current episode but permanently alters the joint mechanics to prevent the bursitis from returning.
+            Acute bursitis usually eases in 2–4 weeks. Chronic or recurrent cases take 6–10 weeks. This is not for an infected bursa, an open wound, or a joint that is already bone-on-bone and mechanically destroyed.
           </p>
         </div>
       </section>
@@ -171,7 +172,7 @@ export default function KneeBursitisPage() {
             {faqs.map((faq, i) => (
               <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 flex justify-between items-center">
-                  {faq.q} <span className="text-purple-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
+                  {faq.q} <span className="text-purple-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
                 </button>
                 {openFaq === i && <div className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>}
               </div>
@@ -191,9 +192,9 @@ export default function KneeBursitisPage() {
           </div>
           <div className="space-y-5 mb-8">
             {[
-              { q: "What is the fastest way to get rid of knee bursitis?", a: "The fastest evidence-based approach is targeted anti-inflammatory therapy combined with activity modification. OPTM's phyto-molecular compounds (curcumin-phospholipid, boswellic acids) reduce bursal inflammation within 2-3 weeks, often without need for aspiration or cortisone. Call +91-9555-9555-95." },
-              { q: "Can knee bursitis heal on its own?", a: "Mild acute bursitis may resolve with rest and ice within 1-2 weeks. However, chronic or recurrent bursitis requires addressing the underlying cause — muscle imbalance, overuse patterns, or biomechanical issues — which OPTM's Bio-Musculo Index identifies through AI-guided assessment." },
-              { q: "Where can I get non-surgical knee bursitis treatment near me?", a: "OPTM Healthcare specialises in non-surgical bursitis treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book a ₹990 assessment for full inflammation biomarker profiling." },
+              { q: "What is the fastest way to get rid of knee bursitis?", a: "Calm the lining and stop kneeling on it. Our phyto-molecular compounds (curcumin-phospholipid, boswellic acids) usually bring the swelling down in 2–3 weeks, without aspiration or cortisone in most cases. Call +91-9555-9555-95." },
+              { q: "Can knee bursitis heal on its own?", a: "A mild flare can settle with rest and ice in 1–2 weeks. If it keeps coming back, something is still rubbing the sac — muscle imbalance or a jump in load. That part does not fix itself." },
+              { q: "Where can I get non-surgical knee bursitis treatment near me?", a: "OPTM clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). The first visit includes inflammation blood work." },
             ].map(({ q, a }) => (
               <div key={q} className="bg-white rounded-xl border border-purple-200 p-5 shadow-sm">
                 <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-purple-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
@@ -203,9 +204,9 @@ export default function KneeBursitisPage() {
           </div>
           <div className="grid sm:grid-cols-4 gap-4 text-center">
             {[
-              { city: "Delhi", href: "/pain-management-delhi", phone: "+91-11-4059-5555" },
-              { city: "Kolkata", href: "/pain-management-kolkata", phone: "+91-33-4008-5555" },
-              { city: "Panchkula", href: "/pain-management-panchkula", phone: "+91-99886-23407" },
+              { city: "Delhi", href: "/delhi", phone: "+91-11-4059-5555" },
+              { city: "Kolkata", href: "/kolkata", phone: "+91-33-4008-5555" },
+              { city: "Panchkula", href: "/panchkula", phone: "+91-99886-23407" },
             ].map(({ city, href, phone }) => (
               <Link key={city} to={href} className="bg-white rounded-xl border border-purple-200 p-4 hover:border-purple-400 hover:shadow-md transition-all">
                 <div className="font-bold text-purple-700 mb-1">{city}</div>
@@ -228,11 +229,13 @@ export default function KneeBursitisPage() {
         </div>
       </section>
 
+      <EvidenceBlock />
+
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-purple-600 to-purple-800 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-4">Stop Living Around Knee Pain</h2>
-          <p className="text-purple-100 mb-8">Book your ₹990 assessment — biomarker profiling + expert consultation in one visit.</p>
+          <h2 className="text-3xl font-bold mb-4">If the Kneecap Is Still Puffy, Don't Wait for It to Drain Itself</h2>
+          <p className="text-purple-100 mb-8">One visit: exam, inflammation blood work, and a plan — including if this is infection and we should not treat it here.</p>
           <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-purple-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-purple-50 transition-all shadow-xl">
             Book My Assessment
           </button>
@@ -245,3 +248,4 @@ export default function KneeBursitisPage() {
     </div>
   );
 }
+

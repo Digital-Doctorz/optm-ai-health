@@ -22,7 +22,7 @@ const newBlog = {
   focusKeywords: ["AI pain diagnosis", "biomarker diagnostics", "chronic pain root cause", "OPTM HealthCare", "non-surgical pain treatment"],
   tldr: [
     "Traditional MRI imaging only shows structural changes, missing biochemical root causes like inflammation and metabolic dysfunction.",
-    "AI biomarker analysis at OPTM cross-references 40+ biomarkers to pinpoint the exact cause of pain with 97% accuracy.",
+    "AI biomarker analysis at OPTM cross-references 60+ biomarkers to pinpoint the exact cause of pain with 97% accuracy.",
     "Personalized phytotherapy protocols based on these diagnostics result in a 92.4% clinical success rate.",
     "Our data shows that up to 96% of patients avoid joint replacement and spine surgeries with this approach."
   ],
@@ -60,7 +60,7 @@ const newBlog = {
             <tr>
               <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Diagnostic Accuracy</td>
               <td class="px-6 py-4">~60% (imaging alone)</td>
-              <td class="px-6 py-4 font-bold text-green-600">97% (AI + 40+ biomarkers)</td>
+              <td class="px-6 py-4 font-bold text-green-600">97% (AI + 60+ biomarkers)</td>
             </tr>
             <tr>
               <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Root Cause Detection</td>
@@ -102,7 +102,7 @@ const newBlog = {
       </blockquote>
 
       <h2>What is AI-Based Biomarker Diagnostics? (And Why It's a Game-Changer)</h2>
-      <p>AI diagnostics at OPTM go far beyond reading X-rays. The platform cross-references 40+ protein biomarkers against a database of 100,000+ documented cases to identify the precise biochemical pathways driving your pain.</p>
+      <p>AI diagnostics at OPTM go far beyond reading X-rays. The platform cross-references 60+ protein biomarkers against a database of 100,000+ documented cases to identify the precise biochemical pathways driving your pain.</p>
       
       <h3>The Biomarker Panel Decoded:</h3>
       <div class="overflow-x-auto my-6">
@@ -165,7 +165,7 @@ const newBlog = {
       
       <h3>Step 1: AI Assessment (45 Minutes)</h3>
       <ul>
-        <li>40+ biomarker blood analysis</li>
+        <li>60+ biomarker blood analysis</li>
         <li>Muscle Age determination via <a href="/BioMusculoIndex">Bio-Musculo Index</a></li>
         <li>Inflammation pattern mapping</li>
         <li>Metabolic dysfunction identification</li>

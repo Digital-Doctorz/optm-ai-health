@@ -1,7 +1,6 @@
 import React, { createContext, useState, useContext, useEffect } from 'react';
 import { base44 } from '@/api/base44Client';
 import { appParams } from '@/lib/app-params';
-import { createAxiosClient } from '@base44/sdk/dist/utils/axios-client';
 
 const AuthContext = createContext();
 
@@ -9,21 +8,15 @@ export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [isLoadingAuth, setIsLoadingAuth] = useState(false);
-  const [isLoadingPublicSettings, setIsLoadingPublicSettings] = useState(false);
   const [authError, setAuthError] = useState(null);
-  const [appPublicSettings, setAppPublicSettings] = useState(null);
 
   useEffect(() => {
-    checkAppState();
+    // Non-blocking auth check — content renders immediately
+    checkUserAuth();
   }, []);
 
-  const checkAppState = async () => {
-    // Check user authentication status on app start
-    await checkUserAuth();
-    setIsLoadingPublicSettings(false);
-  };
-
   const checkUserAuth = async () => {
+    // Skip auth for crawlers/prerenderer
     if (typeof navigator !== 'undefined' && navigator.userAgent && navigator.userAgent.includes('OPTCrawler')) {
       setUser(null);
       setIsAuthenticated(false);
@@ -40,10 +33,8 @@ export const AuthProvider = ({ children }) => {
         setUser(null);
         setIsAuthenticated(false);
       }
-      setIsLoadingAuth(false);
     } catch (error) {
-      console.error('User auth check failed:', error);
-      setIsLoadingAuth(false);
+      console.warn('[Auth] Auth check failed (non-blocking):', error.message);
       setIsAuthenticated(false);
       if (error.status !== 401 && error.status !== 403) {
         setAuthError({
@@ -51,6 +42,8 @@ export const AuthProvider = ({ children }) => {
           message: error.message || 'An unexpected error occurred'
         });
       }
+    } finally {
+      setIsLoadingAuth(false);
     }
   };
 
@@ -73,12 +66,10 @@ export const AuthProvider = ({ children }) => {
       user, 
       isAuthenticated, 
       isLoadingAuth,
-      isLoadingPublicSettings,
       authError,
-      appPublicSettings,
       logout,
       navigateToLogin,
-      checkAppState
+      checkAppState: checkUserAuth
     }}>
       {children}
     </AuthContext.Provider>

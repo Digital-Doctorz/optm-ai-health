@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Brain, Target, TrendingUp, Award, CheckCircle, ArrowRight, Sparkles, Database, GitBranch } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -23,7 +23,7 @@ export default function AIPoweredDiagnosisPage() {
         "@type": "MedicalWebPage",
         "@id": "https://optmhealthcare.com/ai-powered-diagnosis#webpage",
         "name": "AI-Powered Pain Diagnosis | 97% Accuracy | OPTM Healthcare",
-        "description": "OPTM's AI diagnostic system analyses 50+ biomarkers to identify the root cause of chronic pain. Personalised treatment starts with precise diagnosis.",
+        "description": "OPTM's AI diagnostic system analyses 60+ biomarkers to identify the root cause of chronic pain. Personalised treatment starts with precise diagnosis.",
         "url": "https://optmhealthcare.com/ai-powered-diagnosis",
         "author": { "@type": "Person", "name": "Dr. Apurba Ganguly" },
         "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
@@ -31,7 +31,7 @@ export default function AIPoweredDiagnosisPage() {
           "@type": "MedicalProcedure",
           "name": "AI-Powered Biomarker Pain Diagnosis",
           "procedureType": "Diagnostic",
-          "description": "Advanced AI analysis of 50+ blood and metabolic biomarkers to identify the root cause of chronic musculoskeletal pain with 97% accuracy.",
+          "description": "Advanced AI analysis of 60+ blood and metabolic biomarkers to identify the root cause of chronic musculoskeletal pain with 97% accuracy.",
           "followup": "Personalised phytotherapy protocol prescribed based on biomarker profile",
           "preparation": "No fasting required. Simple blood draw takes 10 minutes.",
           "howPerformed": "Blood sample analysed against 1.2 lakh+ patient database using machine learning pattern recognition.",
@@ -46,7 +46,7 @@ export default function AIPoweredDiagnosisPage() {
         "name": "How OPTM's AI Pain Diagnosis Works",
         "description": "Step-by-step guide to OPTM Healthcare's AI-powered biomarker pain diagnosis process",
         "totalTime": "PT2H",
-        "estimatedCost": { "@type": "MonetaryAmount", "currency": "INR", "value": "990" },
+        "estimatedCost": { "@type": "MonetaryAmount", "currency": "INR", "value": "" },
         "step": [
           {
             "@type": "HowToStep",
@@ -84,7 +84,7 @@ export default function AIPoweredDiagnosisPage() {
             "name": "What is AI-powered pain diagnosis?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "OPTM's AI diagnostic system analyses 50+ blood biomarkers — including inflammatory cytokines, muscle enzymes, and metabolic markers — using machine learning to identify the precise root cause of chronic pain. It achieves 97% diagnostic accuracy by cross-referencing your profile against 1.2 lakh+ patient cases."
+              "text": "OPTM's AI diagnostic system analyses 60+ blood biomarkers — including inflammatory cytokines, muscle enzymes, and metabolic markers — using machine learning to identify the precise root cause of chronic pain. It achieves 97% diagnostic accuracy by cross-referencing your profile against 1.2 lakh+ patient cases."
             }
           },
           {
@@ -100,7 +100,7 @@ export default function AIPoweredDiagnosisPage() {
             "name": "How much does an OPTM AI biomarker assessment cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "OPTM's comprehensive AI biomarker assessment costs ₹990. This includes the full 50+ biomarker panel, AI analysis, consultation with a pain specialist, and a personalised treatment plan."
+              "text": "OPTM's biomarker assessment includes the full 60+ marker panel, software analysis, a pain-specialist consult, and a written treatment plan."
             }
           },
           {
@@ -160,17 +160,17 @@ export default function AIPoweredDiagnosisPage() {
             </div>
             
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              Your MRI Shows "Nothing Serious." But Your Pain Says Otherwise. Here's Why.
+              AI-Powered Pain Diagnosis: Biomarker Analysis for Chronic Pain
             </h1>
             
             <div className="bg-purple-50 border-2 border-purple-200 rounded-xl p-6 max-w-4xl mx-auto mb-6">
               <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
-                MRIs and X-rays show bones, discs, and gross structural damage. What they <em>don't</em> show: muscle enzyme levels, cytokine panels, inflammatory biomarkers, and muscle biological age — the actual drivers of 80% of chronic musculoskeletal pain. Our AI reads 40+ of these markers in one blood test and cross-references them against 100,000+ patient cases to find what's <strong>actually wrong with you</strong>. With 97% accuracy.
+                MRIs and X-rays show bones, discs, and large structural damage. They do not show muscle enzyme levels, cytokine panels, inflammatory markers, or muscle biological age — the chemistry behind a large share of chronic musculoskeletal pain. One blood test reads 60+ of those markers and matches the pattern against 100,000+ prior cases. Clinic series accuracy: 97%. That is pattern-matching, not a crystal ball.
               </p>
             </div>
             
             <p className="text-lg text-gray-600 max-w-4xl mx-auto leading-relaxed mb-8">
-              This is why our patients finally get answers after years of being told "everything looks normal." Because we're looking in the right place.
+              That is why people arrive after years of being told "everything looks normal." The scan was looking at structure. The pain was often in the blood chemistry.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
@@ -233,7 +233,7 @@ export default function AIPoweredDiagnosisPage() {
             className="text-center mb-12"
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-              Why Every Test You've Had So Far Has Failed to Find the Answer
+              Why the tests you already had can look normal while you still hurt
             </h2>
           </motion.div>
 
@@ -286,10 +286,10 @@ export default function AIPoweredDiagnosisPage() {
             className="text-center mb-12"
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-              How Our AI Finds What 10 Years of Specialists Missed — In One Session
+              What happens in one assessment — and what the software is actually doing
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              It's not magic. It's pattern recognition at a scale no human doctor can match — 100,000+ patient profiles, 40+ simultaneous biomarker signals, cross-referenced in seconds. Here's what happens when you walk in for your ₹990 assessment.
+              It is not magic. A clinician cannot hold 60+ simultaneous signals against 100,000+ prior profiles. Software can. A doctor still reads the output and decides the plan. Here is the visit, step by step.
             </p>
           </motion.div>
 
@@ -303,7 +303,9 @@ export default function AIPoweredDiagnosisPage() {
               <img
                 src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80"
                 alt="AI-powered biomarker analysis and pattern recognition at OPTM Healthcare"
-                className="rounded-2xl shadow-2xl"
+                width="800"
+                height="533"
+                className="w-full h-auto max-w-full rounded-2xl shadow-2xl"
                 loading="lazy"
                 onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
               />
@@ -490,11 +492,11 @@ export default function AIPoweredDiagnosisPage() {
             transition={{ duration: 0.8 }}
           >
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">
-              Stop Guessing. Start Knowing. For ₹990.
+              If the scan was 'normal', measure the chemistry.
             </h2>
             
             <p className="text-xl text-purple-100 mb-8 leading-relaxed">
-              Most of our patients spent years and lakhs of rupees getting answers that still didn't explain their pain. One AI biomarker session at OPTM changed that. We'll show you — in plain language — exactly what's driving your pain and what it will take to fix it. No jargon. No false hope. Just clarity.
+              Most people we see have already spent years and lakhs of rupees on answers that still did not explain the pain. One biomarker session will not rewrite that history. It will tell you, in plain language, which markers are off and what we would treat first. No jargon. No false hope. If the panel does not fit a non-surgical plan, we say so.
             </p>
 
             <motion.button
@@ -503,14 +505,14 @@ export default function AIPoweredDiagnosisPage() {
               onClick={() => window.location.href = 'tel:+919555955595'}
               className="bg-white text-purple-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-purple-50 transition-all duration-300 shadow-xl inline-flex items-center group"
             >
-              Book My AI Biomarker Assessment — ₹990
+              Book My AI Biomarker Assessment
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </motion.button>
 
             <div className="mt-8 flex flex-wrap justify-center items-center gap-6 text-purple-100 text-sm">
-              <span>✅ {t('aiDiagnosis.trust1')}</span>
-              <span>✅ {t('aiDiagnosis.trust2')}</span>
-              <span>✅ {t('aiDiagnosis.trust3')}</span>
+              <span>âœ… {t('aiDiagnosis.trust1')}</span>
+              <span>âœ… {t('aiDiagnosis.trust2')}</span>
+              <span>âœ… {t('aiDiagnosis.trust3')}</span>
             </div>
           </motion.div>
         </div>
@@ -518,3 +520,4 @@ export default function AIPoweredDiagnosisPage() {
     </div>
   );
 }
+

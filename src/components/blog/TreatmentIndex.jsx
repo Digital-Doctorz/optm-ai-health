@@ -23,7 +23,7 @@ const TreatmentIndex = () => {
         { name: "Degenerative Disc Disease", href: "/degenerative-disc-disease" },
         { name: "Sciatica Treatment", href: "/sciatica" },
         { name: "Spine Pain Treatment", href: "/spine-pain-treatment" },
-        { name: "Best Slipped Disc Delhi", href: "/best-slipped-disc-treatment-delhi" }
+        { name: "Best Slipped Disc Delhi", href: "/best-slipped-disc-treatment" }
       ]
     },
     {
@@ -32,20 +32,19 @@ const TreatmentIndex = () => {
       links: [
         { name: "Knee Osteoarthritis", href: "/knee-osteoarthritis" },
         { name: "Avoid Knee Surgery", href: "/avoid-knee-surgery-protocol" },
-        { name: "Frozen Shoulder Therapy", href: "/frozen-shoulder-therapy-delhi" },
-        { name: "Ankle Heel Spur Clinic", href: "/clinic-for-ankle-heel-spur-kolkata" },
-        { name: "Varicose Vein Relief", href: "/varicose-vein-relief-delhi" }
+        { name: "Frozen Shoulder Therapy", href: "/frozen-shoulder-therapy" },
+        { name: "Ankle Heel Spur Clinic", href: "/clinic-for-ankle-heel-spur" },
+        { name: "Varicose Vein Relief", href: "/varicose-vein-relief" }
       ]
     },
     {
       title: "Specialized Care",
       icon: <Brain className="w-5 h-5 text-purple-600" />,
       links: [
-        { name: "Migraine Specialist", href: "/migraine-specialist-delhi" },
-        { name: "PCOS Natural Treatment", href: "/pcos-natural-treatment-delhi" },
-        { name: "Urinary Incontinence", href: "/urinary-incontinence-clinic-delhi" },
+        { name: "PCOS Natural Treatment", href: "/pcos-natural-treatment" },
+        { name: "Urinary Incontinence", href: "/urinary-incontinence-clinic" },
         { name: "Fibrosis Therapy", href: "/fibrosis-therapy" },
-        { name: "Pelvic Floor Rehabilitation", href: "/urinary-incontinence-clinic-delhi" }
+        { name: "Pelvic Floor Rehabilitation", href: "/urinary-incontinence-clinic" }
       ]
     }
   ];

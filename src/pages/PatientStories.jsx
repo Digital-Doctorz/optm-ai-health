@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+﻿import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Star, Quote } from 'lucide-react';
 import { useLanguage } from '../components/hooks/useLanguage';
@@ -37,7 +37,7 @@ export default function PatientStories() {
       condition: "Chronic Pain",
       result: t('patientStories.result'),
       category: "back",
-      quote: "Watch the press conference where patients share their incredible recovery journeys with OPTM's natural treatment."
+      quote: "Press conference footage: patients describing what changed after the non-surgical protocol."
     },
     {
       id: "hcDEnkWIn5E",
@@ -106,7 +106,7 @@ export default function PatientStories() {
             </h1>
             
             <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
-              Read real patients — in their own words — describe what years of pain, failed treatments, and nearly giving up felt like. And then what happened when they found us. Warning: these are not polished ads. They're real stories.
+              Years of pain, physio that did not stick, and a replacement date on the table. These patients say what that felt like, then what changed after the protocol. Unscripted videos. Not a polished ad.
             </p>
 
             {/* Filter Buttons */}
@@ -199,19 +199,19 @@ export default function PatientStories() {
 
               <div className="relative z-10">
                 <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-                  Their Story Could Be Yours Next.
+                  Same first visit they had: bloodwork, then a plan.
                 </h2>
                 <p className="text-green-100 mb-8 text-lg max-w-2xl mx-auto">
-                  Every person in these stories came to us frustrated, exhausted, and out of options. Most had tried physio, injections, and multiple consultations. For ₹990, they finally got their answer. You can too.
+                  Most of these people had already done physio, injections, and more than one specialist. The missing piece was measuring the biology. That is the assessment.
                 </p>
 
                 <button
                   onClick={() => window.location.href = 'tel:+919555955595'}
                   className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 transform hover:scale-105 shadow-xl"
                 >
-                  Book My ₹990 Assessment — Start My Story
+                  Book my assessment
                 </button>
-                <p className="text-green-200 text-sm mt-3">AI Diagnosis + Expert Consult + Personalised Report</p>
+                <p className="text-green-200 text-sm mt-3">AI diagnosis, a clinician consult, and a written report</p>
               </div>
             </div>
           </motion.div>
@@ -225,3 +225,4 @@ export default function PatientStories() {
     </div>
   );
 }
+

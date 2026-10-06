@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, TrendingDown, Brain, Leaf, Activity, DollarSign, Clock, AlertTriangle, Award, ArrowRight } from 'lucide-react';
 
@@ -11,7 +11,7 @@ export default function AvoidKneeSurgeryProtocol() {
   useEffect(() => {
     document.title = "Avoid Knee Surgery: AI-Powered Non-Surgical Protocol Proves Doctors Wrong | OPTM Healthcare";const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Discover the revolutionary non-surgical knee protocol that uses AI diagnostics and phytotherapy to heal osteoarthritis with 85% accuracy. Avoid costly surgery with proven biomarker results.");
+      metaDescription.setAttribute("content", "Non-surgical knee protocol using AI diagnostics and phytotherapy. 85% diagnostic accuracy on structural findings. Biomarker tracking (CRP, CK-MM, AldoA) to show whether the joint is actually healing.");
     }
 
     // Add Open Graph tags
@@ -25,7 +25,7 @@ export default function AvoidKneeSurgeryProtocol() {
       tag.setAttribute('content', content);
     };
 
-    createMetaTag('og:title', 'Knee Surgery a Lie? Non-Surgical Protocol Proves Doctors Wrong');
+    createMetaTag('og:title', 'How to Avoid Knee Surgery: Non-Surgical Protocol for Knee Pain');
     createMetaTag('og:description', 'AI-powered diagnostics + proven phytotherapy = measurable results. See how biomarker tracking proves healing without surgery.');
     createMetaTag('og:type', 'article');
 
@@ -33,8 +33,8 @@ export default function AvoidKneeSurgeryProtocol() {
     const schema = {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "Knee Surgery a Lie? How This Non-Surgical Protocol is Proving Doctors Wrong with Hard Data",
-      "description": "Revolutionary non-surgical osteoarthritis protocol using AI diagnostics and phytotherapy, backed by biomarker proof",
+      "headline": "How to Avoid Knee Surgery: Non-Surgical Protocol for Knee Pain",
+      "description": "Non-surgical osteoarthritis protocol using AI diagnostics and phytotherapy, tracked with blood biomarkers",
       "author": {
         "@type": "Person",
         "name": "Dr. Apurba Ganguly"
@@ -92,7 +92,7 @@ export default function AvoidKneeSurgeryProtocol() {
               </div>
               
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight mb-6">
-                Knee Surgery a <span className="text-yellow-300">Lie</span>? How This Non-Surgical Protocol is Proving Doctors Wrong
+                How to Avoid Knee Surgery: Non-Surgical Protocol for Knee Pain
               </h1>
               
               <p className="text-xl sm:text-2xl mb-8 text-red-100 font-semibold">
@@ -157,7 +157,7 @@ export default function AvoidKneeSurgeryProtocol() {
                   Download Free Guide Now
                 </button>
                 {showSuccess && (
-                  <p className="text-green-600 font-semibold text-center">✅ Success! Check your email.</p>
+                  <p className="text-green-600 font-semibold text-center">âœ… Success! Check your email.</p>
                 )}
               </form>
 
@@ -257,7 +257,7 @@ export default function AvoidKneeSurgeryProtocol() {
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-3">Generic Treatments</h3>
               <p className="text-gray-700">
-                Based on this guess, you get standard NSAIDs. Like putting a bucket under a leak instead of <strong>fixing the broken pipe</strong>.
+                Based on this guess, you get standard NSAIDs. The pain quiets. The joint keeps breaking down. You have bought time, not a repair.
               </p>
             </div>
 
@@ -588,7 +588,7 @@ export default function AvoidKneeSurgeryProtocol() {
 
               <div className="bg-green-100 rounded-xl p-6 border-2 border-green-300">
                 <p className="text-lg font-bold text-green-900 text-center">
-                  ✅ When your AldoA levels drop from a pathological 8.09 U/L to under 7.6 U/L, it's not a placebo. It's objective, measurable proof that your body is fundamentally healing.
+                  âœ… When your AldoA levels drop from a pathological 8.09 U/L to under 7.6 U/L, it's not a placebo. It's objective, measurable proof that your body is fundamentally healing.
                 </p>
               </div>
             </div>
@@ -720,11 +720,11 @@ export default function AvoidKneeSurgeryProtocol() {
             </p>
             <div className="grid md:grid-cols-2 gap-6 text-left">
               <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6">
-                <p className="text-xl font-semibold mb-2">❌ Option 1:</p>
+                <p className="text-xl font-semibold mb-2">âŒ Option 1:</p>
                 <p>A lifetime of managing symptoms and facing a risky surgery</p>
               </div>
               <div className="bg-white/20 backdrop-blur-sm rounded-xl p-6 border-2 border-yellow-400">
-                <p className="text-xl font-semibold mb-2 text-yellow-300">✅ Option 2:</p>
+                <p className="text-xl font-semibold mb-2 text-yellow-300">âœ… Option 2:</p>
                 <p>13 weeks of a systematic, proven protocol to reclaim your life</p>
               </div>
             </div>
@@ -760,3 +760,4 @@ export default function AvoidKneeSurgeryProtocol() {
     </div>
   );
 }
+
