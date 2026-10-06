@@ -89,6 +89,7 @@ export const CLINICS = {
     rating: { ratingValue: '4.9', reviewCount: '2000' },
     areaServed: ['Panchkula', 'Chandigarh', 'Zirakpur', 'Ambala'],
     languages: ['Punjabi', 'Hindi', 'English'],
+    pageSlug: 'panchkula',
   },
 };
 

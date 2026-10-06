@@ -74,5 +74,13 @@
 /urinary-incontinence-clinic-mohali        /urinary-incontinence-clinic-panchkula    301!
 /varicose-vein-relief-mohali               /varicose-vein-relief-panchkula           301!
 
+# Mohali hub retired → Panchkula (all case variants; Netlify matching is case-sensitive)
+/mohali                                    /panchkula                                 301!
+/mohali/                                   /panchkula                                 301!
+/Mohali                                    /panchkula                                 301!
+/Mohali/                                   /panchkula                                 301!
+/MOHALI                                    /panchkula                                 301!
+/MOHALI/                                   /panchkula                                 301!
+
 # ── SPA fallback — must be LAST ───────────────────────────────────────────────
 /*    /index.html   200
