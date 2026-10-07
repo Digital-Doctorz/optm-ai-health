@@ -225,7 +225,7 @@ export const KEYWORDS_BY_PATH = {
 };
 
 export const STATIC_TITLES = {
-  '/': 'Non-Surgical Pain Management in Delhi, Kolkata',
+  '/': 'Non-Surgical Pain Management in India',
   '/services': 'Pain Management Services | AI Diagnostics',
   '/blog': 'Pain Relief Blog | Knee, Back & Chronic Pain Insights',
   '/about-us': 'About OPTM | Dr. Apurba Ganguly – 35+ Years Pain Research',
@@ -247,8 +247,8 @@ export const STATIC_TITLES = {
 
   '/llms-txt': 'llms.txt for AI Assistants | OPTM Healthcare',
 
-  '/knee-osteoarthritis': 'Knee Osteoarthritis Treatment | 89% Avoid Surgery',
-  '/kneeosteoarthritis': 'Knee Osteoarthritis Treatment | 89% Avoid Surgery',
+  '/knee-osteoarthritis': 'Knee Osteoarthritis Treatment | Avoid Knee Surgery',
+  '/kneeosteoarthritis': 'Knee Osteoarthritis Treatment | Avoid Knee Surgery',
   '/degenerative-disc-disease': 'Degenerative Disc Disease | Non-Surgical Spine Care',
   '/degenerativediscdisease': 'Degenerative Disc Disease | Non-Surgical Spine Care',
   '/sciatica': 'Sciatica & Nerve Pain Treatment | Root-Cause Relief',
@@ -318,7 +318,7 @@ export const STATIC_TITLES = {
   '/knee-oa-natural-treatment': 'Knee OA Natural Treatment | Reverse Arthritis | OPTM',
   '/cartilage-regeneration-knee': 'Knee Cartilage Regeneration | Non-Surgical Repair',
   '/avoid-knee-replacement': 'Avoid Knee Replacement | Natural Joint Preservation',
-  '/knee-pain-treatment': 'Knee Pain Treatment | Non-Surgical Care | OPTM',
+  '/knee-pain-treatment': 'Knee Pain Treatment | Avoid Knee Surgery | OPTM',
   '/phytotherapy-knee-pain': 'Phytotherapy for Knee Pain | Natural Relief | OPTM',
   '/knee-bursitis': 'Knee Bursitis Treatment | Relief Without Surgery | OPTM',
   '/knee-tendonitis': 'Knee Tendonitis Treatment | Sports Injury Recovery',
@@ -377,8 +377,8 @@ export const STATIC_DESCRIPTIONS = {
   '/cervical-spondylosis': "Treat cervical spondylosis & neck pain without surgery. AI-guided protocol relieves stiffness & radiculopathy naturally. Consult Dr. Ganguly at OPTM. Book now.",
   '/aipowereddiagnosis': "OPTM's AI diagnoses 60+ biomarkers to find your pain's root cause. Precision diagnostics for faster, lasting relief. No guesswork. Start today.",
   '/ai-powered-diagnosis': "OPTM's AI diagnoses 60+ biomarkers to find your pain's root cause. Precision diagnostics for faster, lasting relief. No guesswork. Start today.",
-  '/advancedphytotherapy': "OPTM's proprietary phytotherapy uses clinically validated plant compounds to reduce inflammation & reverse muscle degeneration. No steroids. Learn more.",
-  '/advanced-phytotherapy': "OPTM's proprietary phytotherapy uses clinically validated plant compounds to reduce inflammation & reverse muscle degeneration. No steroids. Learn more.",
+  '/advancedphytotherapy': "OPTM's phytotherapy uses clinically validated plant compounds to reduce inflammation, reverse muscle degeneration. No steroids. Learn more.",
+  '/advanced-phytotherapy': "OPTM's phytotherapy uses clinically validated plant compounds to reduce inflammation, reverse muscle degeneration. No steroids. Learn more.",
   '/fibrosistherapy': "OPTM's natural fibrosis therapy dissolves internal scar tissue and restores mobility without surgery. Clinically validated plant-based protocol. Book today.",
   '/fibrosis-therapy': "OPTM's natural fibrosis therapy dissolves internal scar tissue and restores mobility without surgery. Clinically validated plant-based protocol. Book today.",
   '/avoid-knee-surgery-protocol': "Facing knee replacement? OPTM's proven non-surgical protocol helps 89% avoid surgery. Regenerative therapy & biomarker-guided phytotherapy. Start today.",

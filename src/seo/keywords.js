@@ -51,6 +51,10 @@ export const SHORT_TAIL_KEYWORDS = [
   { keyword: 'Knee Pain Specialist Kolkata', slug: 'knee-pain-specialist-kolkata', blogIdea: 'Finding the Best Knee Pain Specialist in Kolkata Without Surgery', primaryPages: ['/kolkata', '/knee-joint-degeneration-therapy-kolkata', '/kolkata-osteoarthritis-clinic'] },
   { keyword: 'Neck Pain Doctor Kolkata', slug: 'neck-pain-doctor-kolkata', blogIdea: 'Best Neck Pain Treatment in Kolkata — Non-Surgical Options', primaryPages: ['/kolkata', '/cervical-spondylosis', '/pain-management-kolkata'] },
   { keyword: 'Slipped Disc Treatment Kolkata', slug: 'slipped-disc-treatment-kolkata', blogIdea: 'How to Treat Slipped Disc in Kolkata Without Surgery', primaryPages: ['/best-slipped-disc-treatment-kolkata', '/kolkata', '/chronic-back-pain-treatment-kolkata'] },
+  { keyword: 'Knee Pain Treatment', slug: 'knee-pain-treatment', blogIdea: 'Top Knee Pain Treatments Reviewed', primaryPages: ['/knee-pain-treatment', '/knee-pain'] },
+  { keyword: 'Knee Pain Surgery', slug: 'knee-pain-surgery', blogIdea: 'Knee Pain Surgery Options', primaryPages: [] },
+  { keyword: 'Avoid Knee Surgery', slug: 'avoid-knee-surgery', blogIdea: 'How to Avoid Knee Surgery', primaryPages: ['/avoid-knee-surgery-protocol'] },
+  { keyword: 'Orthopedic Doctors Near Me', slug: 'orthopedic-doctors-near-me', blogIdea: 'Find Orthopedic Doctors Near You', primaryPages: [] },
 ];
 
 export const LONG_TAIL_KEYWORDS = [
