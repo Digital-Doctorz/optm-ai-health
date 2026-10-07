@@ -6,6 +6,7 @@ import viteImagemin from 'vite-plugin-imagemin'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/',
   plugins: [
     react(),
     compression({
@@ -47,9 +48,9 @@ export default defineConfig({
         manualChunks(id) {
           if (id.includes('node_modules')) {
             // React core + scheduler (react-dom's runtime dep). Match the
-            // exact package paths — the naive '/react-dom/' also catches
+            // exact package paths ??" the naive '/react-dom/' also catches
             // @floating-ui/react-dom, which pulls that package's deps
-            // (@floating-ui/dom, core, utils → 'vendor') back into
+            // (@floating-ui/dom, core, utils ?+' 'vendor') back into
             // 'react-vendor', recreating a react-vendor <-> vendor cycle
             // that breaks chunk evaluation order at boot.
             if (
@@ -94,4 +95,4 @@ export default defineConfig({
       },
     },
   },
-});
+})
