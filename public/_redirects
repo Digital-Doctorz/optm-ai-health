@@ -61,6 +61,13 @@
 # Bare Mohali city hub (was 404) → Panchkula clinic
 /mohali /panchkula 301!
 /mohali/ /panchkula 301!
+# Case variants (Netlify matching is case-sensitive; /Mohali was 404)
+/Mohali /panchkula 301!
+/Mohali/ /panchkula 301!
+/MOHALI /panchkula 301!
+/MOHALI/ /panchkula 301!
+/pain-management-Mohali /panchkula 301!
+/pain-management-MOHALI /panchkula 301!
 
 # Mohali to base treatment routes (city-suffixed files were renamed away)
 /adhesive-capsulitis-treatment-mohali /frozen-shoulder-therapy 301!
