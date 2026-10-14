@@ -113,7 +113,7 @@ export default function AvoidKneeReplacement() {
       <PageSchema
         type="MedicalWebPage"
         datePublished="2024-03-01"
-        dateModified="2026-05-18"
+         dateModified=""
         breadcrumbs={[
           { name: "Knee Pain", url: "/knee-pain" },
           { name: "Non-Surgical Guide", url: "/non-surgical-knee-guide" },
