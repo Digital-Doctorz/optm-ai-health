@@ -18,7 +18,7 @@ import { STATIC_TITLES, STATIC_DESCRIPTIONS } from '@/seo/constants';
 export default function PageSchema({
   type = 'MedicalWebPage',
   datePublished = '2024-01-01',
-  dateModified = '2026-05-18',
+  dateModified = '',
   faqs = [],
   breadcrumbs = [],
   extra = {},

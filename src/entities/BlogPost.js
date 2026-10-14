@@ -575,9 +575,9 @@ Our phytomedicine protocol includes compounds with documented xanthine oxidase i
       { question: "Is gout only a disease of overweight or heavy-drinking men?", answer: "This stereotype is outdated. While excess weight, alcohol (particularly beer), and certain dietary patterns increase uric acid, gout occurs in normal-weight individuals, women (especially post-menopause), and patients with kidney disease or diuretic use. OPTM's assessment identifies all contributing factors." },
       { question: "How quickly does an acute gout attack resolve with OPTM treatment?", answer: "Acute attacks typically resolve within 5–7 days with appropriate anti-inflammatory intervention. OPTM's acute management uses targeted phytomedicine for rapid crystal-induced inflammation reduction. Preventing future attacks requires the longer-term metabolic correction protocol." },
       { question: "Can kidneys be damaged by chronic gout?", answer: "Yes. Chronic urate crystal deposition occurs not only in joints but also in the kidneys (urate nephropathy) and can cause progressive kidney damage. This is why long-term uric acid control — not just managing acute attacks — is medically important." }
-    ]
-  }
-};
+     ]
+   },
+ };
 
 function generateRichContent(post) {
   const slug = post.slug || '';

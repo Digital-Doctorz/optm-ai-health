@@ -6,6 +6,7 @@ import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import EvidenceBlock from '../components/EvidenceBlock';
+import MedicalSafetyDisclaimer from '@/components/MedicalSafetyDisclaimer';
 import PageSchema from '../components/PageSchema';
 
 const PAAItem = ({ q, a, color = "green" }) => {
@@ -65,7 +66,7 @@ export default function KneeOANaturalTreatment() {
       <PageSchema
         type="MedicalWebPage"
         datePublished="2024-02-01"
-        dateModified="2026-05-18"
+         dateModified=""
         breadcrumbs={[
           { name: "Knee Pain", url: "/knee-pain" },
           { name: "Non-Surgical Guide", url: "/non-surgical-knee-guide" },
@@ -306,9 +307,31 @@ export default function KneeOANaturalTreatment() {
         </div>
       </section>
 
-      <EvidenceBlock />
+       <EvidenceBlock />
 
-      {/* CTA */}
+       <MedicalSafetyDisclaimer 
+         condition="knee osteoarthritis"
+         emergencySymptoms={[
+           "Sudden inability to bear weight or severe trauma",
+           "Signs of infection (fever, redness, warmth, swelling with red streaks)",
+           "Sudden onset severe pain with numbness or tingling",
+           "Loss of bladder or bowel control (immediate emergency)"
+         ]}
+         surgeryIndications={[
+           "Grade 4 osteoarthritis with severe structural deformity",
+           "Complete ligament tears requiring reconstruction",
+           "Acute fractures or dislocations",
+           "Severe nerve compression with progressive neurological deficits"
+         ]}
+         contraindications={[
+           "Active pregnancy (first trimester - consult required)",
+           "Blood thinning medications (warfarin, clopidogrel - disclosure mandatory)",
+           "Severe uncontrolled diabetes (HbA1c > 9% - pre-treatment stabilization needed)",
+           "Active cancer or immunosuppressive therapy"
+         ]}
+       />
+
+       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Find Out If Your OA Can Be Reversed</h2>

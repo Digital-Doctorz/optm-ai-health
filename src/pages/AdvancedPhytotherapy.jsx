@@ -69,7 +69,7 @@ export default function AdvancedPhytotherapyPage() {
       <PageSchema
         type="MedicalWebPage"
         datePublished="2022-06-01"
-        dateModified="2026-05-18"
+         dateModified=""
         breadcrumbs={[
           { name: "Our Science", url: "/treatments" },
           { name: "Advanced Phytotherapy", url: "/advanced-phytotherapy" }
