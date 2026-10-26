@@ -13,7 +13,7 @@ const newBlog = {
   category: "Clinical Insights",
   authorName: "Dr. Apurba Ganguly",
   authorTitle: "Founder & Chief Research Officer, OPTM HealthCare",
-  authorImage: "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
+  authorImage: "https://optmhealthcare.com/images/brand/7538caff5_dadpic.png",
   excerpt: "Discover why AI-powered biomarker diagnostics offers 97% accuracy in identifying the root biochemical causes of chronic pain compared to traditional MRI imaging.",
   featuredImage: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
   readTime: "10 min read",
@@ -334,7 +334,7 @@ const newBlog = {
     { label: "Knee Osteoarthritis", href: "/KneeOsteoarthritis" }
   ],
   diagramUrl: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
-  doctorImageUrl: "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
+  doctorImageUrl: "https://optmhealthcare.com/images/brand/7538caff5_dadpic.png",
   patientImageUrl: "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80"
 };
 

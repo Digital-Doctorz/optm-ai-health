@@ -27,6 +27,7 @@ export default function AppointmentModal({ isOpen, onClose, defaultLocation = ""
   const [errors, setErrors] = useState({});
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
+  const [whatsappUrl, setWhatsappUrl] = useState('');
 
   useEffect(() => {
     if (defaultLocation) {
@@ -56,13 +57,14 @@ export default function AppointmentModal({ isOpen, onClose, defaultLocation = ""
       const appointmentDateTime = `${format(formData.appointmentDate, 'yyyy-MM-dd')}T${formData.preferredTime}`;
       const appointmentId = `APPT-${Date.now()}`;
 
-      await Appointment.create({ 
+      const result = await Appointment.create({ 
         ...formData, 
         appointmentId,
         appointmentDate: format(formData.appointmentDate, 'yyyy-MM-dd'),
         appointmentDateTime
       });
 
+      setWhatsappUrl(result?.whatsappUrl || '');
       setIsSuccess(true);
 
       // Track successful booking
@@ -83,6 +85,7 @@ export default function AppointmentModal({ isOpen, onClose, defaultLocation = ""
 
   const handleClose = () => {
     setIsSuccess(false);
+    setWhatsappUrl('');
     setFormData({
       name: '',
       age: '',
@@ -139,6 +142,18 @@ export default function AppointmentModal({ isOpen, onClose, defaultLocation = ""
                 <p className="text-gray-600 mb-6 max-w-md">
                   {t('appointmentModal.confirmationMessage', { date: format(formData.appointmentDate, 'PPP'), time: formData.preferredTime })}
                 </p>
+                {whatsappUrl && (
+                  <a
+                    href={whatsappUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-testid="whatsapp-booking-link"
+                    className="mb-4 inline-flex items-center justify-center px-5 py-3 rounded-lg bg-green-600 text-white font-semibold hover:bg-green-700"
+                  >
+                    Send booking on WhatsApp
+                  </a>
+                )}
+                <p className="text-sm text-gray-500 mb-4">If WhatsApp did not open, tap the button above to send your booking details.</p>
                 <Button onClick={handleClose} className="w-full sm:w-auto">
                   {t('common.done')}
                 </Button>

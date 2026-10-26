@@ -17,7 +17,7 @@ export default function AboutUs() {
     "@type": "Person",
     "name": "Dr. Apurba Ganguly",
     "jobTitle": "Founder & Chief Scientist",
-    "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
+    "image": "https://optmhealthcare.com/images/brand/7538caff5_dadpic.png",
     "description": "Biochemist and founder of OPTM Healthcare. 35+ years of research in pain biochemistry, phytomedicine, and AI diagnostics.",
     "affiliation": {
       "@type": "Organization",
@@ -183,7 +183,7 @@ export default function AboutUs() {
             <div className="grid lg:grid-cols-2">
               <div className="relative h-[400px] lg:h-auto">
                 <ImageOptimizer 
-                  src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png" 
+                  src="/images/brand/7538caff5_dadpic.png" 
                   alt="Dr. Apurba Ganguly"
                   width={600}
                   height={800}

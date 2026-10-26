@@ -13,7 +13,7 @@ export const SITE_PHONE = '+91-9555-9555-95';
 export const SITE_FOUNDING_YEAR = 1999;
 
 export const LOGO_URL =
-  'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png';
+  'https://optmhealthcare.com/images/brand/386566375_image.png';
 
 export const DEFAULT_OG_IMAGE = LOGO_URL;
 export const DEFAULT_OG_IMAGE_ALT =

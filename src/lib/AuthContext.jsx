@@ -1,85 +1,24 @@
-import React, { createContext, useState, useContext, useEffect } from 'react';
-import { base44 } from '@/api/base44Client';
-import { appParams } from '@/lib/app-params';
+import React, { createContext, useContext } from 'react';
 
-const AuthContext = createContext();
-
-export const AuthProvider = ({ children }) => {
-  const [user, setUser] = useState(null);
-  const [isAuthenticated, setIsAuthenticated] = useState(false);
-  const [isLoadingAuth, setIsLoadingAuth] = useState(false);
-  const [authError, setAuthError] = useState(null);
-
-  useEffect(() => {
-    // Non-blocking auth check — content renders immediately
-    checkUserAuth();
-  }, []);
-
-  const checkUserAuth = async () => {
-    // Skip auth for crawlers/prerenderer
-    if (typeof navigator !== 'undefined' && navigator.userAgent && navigator.userAgent.includes('OPTCrawler')) {
-      setUser(null);
-      setIsAuthenticated(false);
-      setIsLoadingAuth(false);
-      return;
-    }
-    try {
-      setIsLoadingAuth(true);
-      const currentUser = await base44.auth.me();
-      if (currentUser) {
-        setUser(currentUser);
-        setIsAuthenticated(true);
-      } else {
-        setUser(null);
-        setIsAuthenticated(false);
-      }
-    } catch (error) {
-      console.warn('[Auth] Auth check failed (non-blocking):', error.message);
-      setIsAuthenticated(false);
-      if (error.status !== 401 && error.status !== 403) {
-        setAuthError({
-          type: 'unknown',
-          message: error.message || 'An unexpected error occurred'
-        });
-      }
-    } finally {
-      setIsLoadingAuth(false);
-    }
-  };
-
-  const logout = (shouldRedirect = true) => {
-    setUser(null);
-    setIsAuthenticated(false);
-    if (shouldRedirect) {
-      base44.auth.logout(window.location.href);
-    } else {
-      base44.auth.logout();
-    }
-  };
-
-  const navigateToLogin = () => {
-    base44.auth.redirectToLogin(window.location.href);
-  };
-
-  return (
-    <AuthContext.Provider value={{ 
-      user, 
-      isAuthenticated, 
-      isLoadingAuth,
-      authError,
-      logout,
-      navigateToLogin,
-      checkAppState: checkUserAuth
-    }}>
-      {children}
-    </AuthContext.Provider>
-  );
+// Static auth context. Base44 auth was removed (see /deprecated/base44).
+// The public site has no logged-in users, so this always reports "signed out".
+const AUTH_VALUE = {
+  user: null,
+  isAuthenticated: false,
+  isLoadingAuth: false,
+  isLoadingPublicSettings: false,
+  authError: null,
+  logout: () => {},
+  navigateToLogin: () => {},
+  checkAppState: () => {},
+  checkUserAuth: () => {},
+  authChecked: true,
 };
 
-export const useAuth = () => {
-  const context = useContext(AuthContext);
-  if (!context) {
-    throw new Error('useAuth must be used within an AuthProvider');
-  }
-  return context;
-};
+const AuthContext = createContext(AUTH_VALUE);
+
+export const AuthProvider = ({ children }) => (
+  <AuthContext.Provider value={AUTH_VALUE}>{children}</AuthContext.Provider>
+);
+
+export const useAuth = () => useContext(AuthContext);
