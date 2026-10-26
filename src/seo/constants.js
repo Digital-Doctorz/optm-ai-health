@@ -449,9 +449,9 @@ export const STATIC_DESCRIPTIONS = {
   '/Dr-Apurba-Ganguly': "Dr. Apurba Ganguly – PhD Biochemistry, 35+ years pain research, 120+ publications, Rose of Paracelsus Award. Founder of OPTM Healthcare. Pain pioneer.",
 
   '/ai-pain-diagnosis-test': "Take OPTM's free AI pain assessment. Get your personalised pain score & root cause analysis in minutes. No registration needed. Start your recovery today.",
-   '/non-surgical-pain-management': "Explore OPTM's comprehensive non-surgical pain management programs combining AI diagnostics, phytotherapy, and rehabilitation therapy for lasting relief from joint, muscle, and nerve pain.",
-   '/natural-pain-relief': "Discover OPTM's evidence-based natural pain relief approach using clinically validated plant compounds and AI-guided protocols to reduce inflammation and promote healing without drugs or surgery.",
-   '/chronic-pain-treatment': "Learn how OPTM's specialized chronic pain treatment program addresses persistent pain conditions through advanced biomarker testing, personalized phytotherapy protocols, and ongoing support for long-term pain management.",
+  '/non-surgical-pain-management': "Non-surgical pain management at OPTM: AI diagnostics, phytotherapy and rehab for joint, muscle and nerve pain. Clinics in Delhi, Kolkata & Panchkula.",
+  '/natural-pain-relief': "Natural pain relief at OPTM: plant-based compounds and AI-guided protocols to reduce inflammation without drugs or surgery. Book an assessment.",
+  '/chronic-pain-treatment': "OPTM's chronic pain treatment combines biomarker testing, personalised phytotherapy and ongoing support for long-term relief. Book an assessment.",
   '/ai-powered-pain-management': "How OPTM's AI & machine learning diagnose chronic pain. 60+ biomarker precision medicine achieves 94%+ success. No guesswork. Book your assessment today.",
   '/biomarker-diagnostics': "OPTM tests 60+ biomarkers to support precision diagnosis of chronic pain. Understand inflammation and musculoskeletal health with AI-guided assessment.",
   '/plant-based-muscle-healing-study': "Read OPTM's clinical research on plant-based compounds for muscle regeneration & sports injury recovery. Evidence-based results. Published & peer-reviewed.",
