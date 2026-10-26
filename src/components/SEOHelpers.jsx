@@ -64,7 +64,7 @@ export const SitemapXmlContent = () => {
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png</image:loc>
+      <image:loc>https://optmhealthcare.com/images/brand/7538caff5_dadpic.png</image:loc>
       <image:title>Dr. Apurba Ganguly - Leading Pain Management Specialist</image:title>
     </image:image>
   </url>

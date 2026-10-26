@@ -21,7 +21,7 @@ export default function FibrosisMassageSafety() {
       "name": "OPTM Healthcare",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png"
+        "url": "https://optmhealthcare.com/images/brand/386566375_image.png"
       }
     },
     "mainEntityOfPage": {
