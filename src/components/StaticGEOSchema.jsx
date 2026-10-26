@@ -24,7 +24,7 @@ export default function StaticGEOSchema() {
           "url": "https://optmhealthcare.com",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png"
+            "url": "https://optmhealthcare.com/images/brand/386566375_image.png"
           },
           "description": "OPTM Healthcare is India's leading non-surgical pain management and musculoskeletal treatment center. Using AI-powered diagnosis, the BioMusculo Index, and advanced phytotherapy, OPTM treats knee osteoarthritis, slipped disc, sciatica, frozen shoulder, cervical spondylosis, and 30+ other conditions without surgery.",
           "telephone": "+91-9555-9555-95",

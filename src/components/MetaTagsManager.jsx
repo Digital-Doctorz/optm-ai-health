@@ -119,7 +119,7 @@ export default function MetaTagsManager() {
 
     // Per-page OG images — each diagnostic/condition page gets a relevant visual
     const ogImageMap = {
-      '/': 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png',
+      '/': 'https://optmhealthcare.com/images/brand/386566375_image.png',
       '/aipowereddiagnosis': 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&h=630&q=80',
       '/biomarker-diagnostics': 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&h=630&q=80',
       '/ai-powered-pain-management': 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&h=630&q=80',

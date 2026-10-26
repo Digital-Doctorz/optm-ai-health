@@ -14,8 +14,8 @@ export default function SitemapPage() {
 
     const fetchBlogPosts = async () => {
       try {
-        const { base44 } = await import('@/api/base44Client');
-        const posts = await base44.entities.BlogPost.list('-publicationDate', 50);
+        const { BlogPost } = await import('@/entities/BlogPost');
+        const posts = (await BlogPost.list('-publicationDate')).slice(0, 50);
         setBlogPosts(posts || []);
       } catch (error) {
         console.error('Error fetching blog posts:', error);

@@ -5,11 +5,10 @@ export default function LCPOptimizer() {
     // LCP optimization is managed via component-level priority props
     // Global manual preloads removed to prevent redundant network requests and console warnings
 
-    // Add supabase preconnect
+    // Font DNS hints
     const hints = [
       { rel: 'dns-prefetch', href: 'https://fonts.googleapis.com' },
       { rel: 'dns-prefetch', href: 'https://fonts.gstatic.com' },
-      { rel: 'preconnect', href: 'https://qtrypzzcjebvfcihiynt.supabase.co', crossOrigin: 'anonymous' }
     ];
 
     hints.forEach(hint => {

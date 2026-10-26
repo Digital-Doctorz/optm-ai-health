@@ -51,7 +51,6 @@ import React from 'react';
 const AIPoweredDiagnosis = React.lazy(() => import('./pages/AIPoweredDiagnosis'));
 const AboutUs = React.lazy(() => import('./pages/AboutUs'));
 const AdvancedPhytotherapy = React.lazy(() => import('./pages/AdvancedPhytotherapy'));
-const AppointmentDashboard = React.lazy(() => import('./pages/AppointmentDashboard'));
 const BioMusculoIndex = React.lazy(() => import('./pages/BioMusculoIndex'));
 const CervicalSpondylosis = React.lazy(() => import('./pages/CervicalSpondylosis'));
 const ContactUs = React.lazy(() => import('./pages/ContactUs'));
@@ -89,7 +88,6 @@ const frozenShoulderTherapy = React.lazy(() => import('./pages/frozen-shoulder-t
 const googleBusinessSetup = React.lazy(() => import('./pages/google-business-setup'));
 const kneeJointDegenerationTherapy = React.lazy(() => import('./pages/knee-joint-degeneration-therapy'));
 const kolkataOsteoarthritisClinic = React.lazy(() => import('./pages/kolkata-osteoarthritis-clinic'));
-const localSeoDashboard = React.lazy(() => import('./pages/local-seo-dashboard'));
 const naturalPainRelief = React.lazy(() => import('./pages/natural-pain-relief'));
 const nonSurgicalPainManagement = React.lazy(() => import('./pages/non-surgical-pain-management'));
 const painManagement = React.lazy(() => import('./pages/pain-management'));
@@ -136,7 +134,6 @@ export const PAGES = {
     "about-us": AboutUs,
     "AdvancedPhytotherapy": AdvancedPhytotherapy,
     "advanced-phytotherapy": AdvancedPhytotherapy,
-    "dashboard": AppointmentDashboard,
     "BioMusculoIndex": BioMusculoIndex,
     "bio-musculo-index": BioMusculoIndex,
     "CervicalSpondylosis": CervicalSpondylosis,
@@ -186,7 +183,6 @@ export const PAGES = {
     "frozen-shoulder-therapy": frozenShoulderTherapy,
     "google-business-setup": googleBusinessSetup,
     "knee-joint-degeneration-therapy": kneeJointDegenerationTherapy,
-    "local-seo-dashboard": localSeoDashboard,
     "natural-pain-relief": naturalPainRelief,
     "non-surgical-pain-management": nonSurgicalPainManagement,
     "pain-management": painManagement,
