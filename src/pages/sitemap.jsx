@@ -1,6 +1,7 @@
 ﻿import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { FileText, MapPin, Stethoscope, BookOpen, Building2, FlaskConical, Leaf } from 'lucide-react';
+import { BlogPost } from '@/entities/BlogPost';
 
 export default function SitemapPage() {
   const [blogPosts, setBlogPosts] = useState([]);
@@ -12,16 +13,19 @@ export default function SitemapPage() {
       metaDescription.setAttribute("content", "Complete sitemap of OPTM Healthcare website. Find all our pages including clinic locations, treatments, services, blog articles, and patient resources across Delhi, Kolkata, and Panchkula.");
     }
 
-    const fetchBlogPosts = async () => {
-      try {
-        const { base44 } = await import('@/api/base44Client');
-        const posts = await base44.entities.BlogPost.list('-publicationDate', 50);
-        setBlogPosts(posts || []);
-      } catch (error) {
-        console.error('Error fetching blog posts:', error);
-      }
+    // Local JSON is the blog source of truth (the Base44 API is retired).
+    let cancelled = false;
+    BlogPost.list()
+      .then((posts) => {
+        if (!cancelled) setBlogPosts(posts || []);
+      })
+      .catch((error) => {
+        console.error('Error loading blog posts:', error);
+      });
+
+    return () => {
+      cancelled = true;
     };
-    fetchBlogPosts();
   }, []);
 
   const sitemapSections = [

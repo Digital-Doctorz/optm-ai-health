@@ -44,6 +44,53 @@ const BASE_URL = `http://localhost:${PORT}`;
 const RENDER_SETTLE_MS = 3000; // Allow all lazy components + MetaTagsManager to complete
 const NETWORKIDLE_TIMEOUT_MS = 15000;
 
+/* ----------------------- Browser resolution ----------------------- */
+
+function firstExisting(candidates) {
+  for (const candidate of candidates) {
+    if (candidate && fs.existsSync(candidate)) return candidate;
+  }
+  return null;
+}
+
+/**
+ * Locate a Chromium executable. Puppeteer's bundled Chrome is preferred, but
+ * on dev machines and CI images it is often missing — in that case fall back
+ * to an installed Chrome/Edge so the pre-render step cannot silently produce
+ * a site with no static pages (see the pre-flight check below).
+ */
+function resolveBrowserExecutable() {
+  if (process.env.PUPPETEER_EXECUTABLE_PATH) {
+    return process.env.PUPPETEER_EXECUTABLE_PATH;
+  }
+
+  const candidates =
+    {
+      win32: [
+        'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+        'C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe',
+        path.join(process.env.LOCALAPPDATA || '', 'Google', 'Chrome', 'Application', 'chrome.exe'),
+        'C:\\Program Files\\Microsoft\\Edge\\Application\\msedge.exe',
+        'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
+      ],
+      darwin: [
+        '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+        '/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge',
+        '/Applications/Chromium.app/Contents/MacOS/Chromium',
+      ],
+      linux: [
+        '/usr/bin/google-chrome',
+        '/usr/bin/google-chrome-stable',
+        '/usr/bin/chromium-browser',
+        '/usr/bin/chromium',
+        '/usr/bin/microsoft-edge',
+        '/usr/bin/microsoft-edge-stable',
+      ],
+    }[process.platform] || [];
+
+  return firstExisting(candidates);
+}
+
 /* ----------------------- Static asset handling ----------------------- */
 
 /**
@@ -108,37 +155,70 @@ async function prerender() {
     });
   });
 
-  const launchOptions = {
-    headless: true,
-    timeout: 90000,
-    protocolTimeout: 90000,
-    args: [
-      '--no-sandbox',
-      '--disable-setuid-sandbox',
-      '--disable-dev-shm-usage',
-      '--disable-gpu',
-      '--disable-software-rasterizer',
-      '--disable-extensions',
-      '--no-first-run',
-      '--no-default-browser-check',
-      '--disable-background-networking',
-      '--disable-default-apps',
-      '--disable-sync',
-      '--disable-translate',
-      '--hide-scrollbars',
-      '--mute-audio',
-    ],
-  };
+  const launchArgs = [
+    '--no-sandbox',
+    '--disable-setuid-sandbox',
+    '--disable-dev-shm-usage',
+    '--disable-gpu',
+    '--disable-software-rasterizer',
+    '--disable-extensions',
+    '--no-first-run',
+    '--no-default-browser-check',
+    '--disable-background-networking',
+    '--disable-default-apps',
+    '--disable-sync',
+    '--disable-translate',
+    '--hide-scrollbars',
+    '--mute-audio',
+  ];
+
+  const resolvedExecutable = resolveBrowserExecutable();
+
+  /**
+   * Try the discovered executable first, then Puppeteer's bundled Chrome,
+   * then the platform channels. Returns the first browser that launches.
+   */
+  async function launchBrowser() {
+    const attempts = [];
+    if (resolvedExecutable) {
+      attempts.push({ label: resolvedExecutable, options: { executablePath: resolvedExecutable } });
+    }
+    attempts.push({ label: 'puppeteer bundled Chrome', options: {} });
+    attempts.push({ label: 'channel=chrome', options: { channel: 'chrome' } });
+    if (process.platform !== 'linux') {
+      attempts.push({ label: 'channel=msedge', options: { channel: 'msedge' } });
+    }
+
+    const failures = [];
+    for (const attempt of attempts) {
+      try {
+        const launched = await puppeteer.launch({
+          headless: true,
+          timeout: 90000,
+          protocolTimeout: 90000,
+          args: launchArgs,
+          ...attempt.options,
+        });
+        console.log(`✓ Browser: ${attempt.label}`);
+        return launched;
+      } catch (err) {
+        failures.push(`${attempt.label}: ${err.message.split('\n')[0]}`);
+      }
+    }
+
+    const error = new Error(`No usable Chromium browser found.\n  ${failures.join('\n  ')}`);
+    error.attempts = failures;
+    throw error;
+  }
 
   let browser;
   let browserPromise = null;
   let successCount = 0;
   let errorCount = 0;
-  let chromeAvailable = true;
   const errors = [];
+  const writtenFiles = new Set();
 
   async function getBrowser() {
-    if (!chromeAvailable) return null;
     if (browserPromise && browser && browser.connected) {
       return browser;
     }
@@ -147,33 +227,50 @@ async function prerender() {
         try {
           if (browser) await browser.close().catch(() => {});
         } catch (e) {}
-        browser = await puppeteer.launch(launchOptions);
+        browser = await launchBrowser();
         return browser;
       })();
     }
     return browserPromise;
   }
 
-  // Pre-flight: verify Chrome is available before spawning workers.
-  // If Chrome isn't installed (e.g. local/dev build environments without
-  // `puppeteer browsers install chrome`), skip prerendering gracefully
-  // instead of failing every route and breaking the build.
+  // Pre-flight: a browser must be available before workers start. Shipping a
+  // site with zero static pages is a silent, severe SEO regression, so this
+  // is a hard failure unless the operator explicitly opts out.
   try {
     await getBrowser();
   } catch (err) {
-    chromeAvailable = false;
-    console.warn('⚠ Chrome not available — skipping pre-render step.');
-    console.warn(`  ${err.message}`);
-    console.warn('  To enable pre-rendering, run: npx puppeteer browsers install chrome');
+    console.error('═'.repeat(70));
+    console.error('✗ Pre-render impossible — no usable Chromium browser.');
+    console.error(`  ${String(err.message).split('\n').join('\n  ')}`);
+    console.error('  Install one with: npx puppeteer browsers install chrome');
+    console.error('  Or point PUPPETEER_EXECUTABLE_PATH at an installed Chrome/Edge.');
+    console.error('═'.repeat(70));
     server.close();
-    console.log('═'.repeat(70));
-    console.log('Pre-render skipped (Chrome not installed). Build continues with SPA fallback.');
-    console.log('═'.repeat(70));
-    process.exit(0);
+    if (process.env.ALLOW_PRERENDER_SKIP === '1') {
+      console.warn('⚠ ALLOW_PRERENDER_SKIP=1 — continuing WITHOUT pre-rendered pages.');
+      process.exit(0);
+    }
+    process.exit(1);
   }
 
   const CONCURRENCY = Number(process.env.PRERENDER_CONCURRENCY) || 2;
-  const queue = [...routes];
+
+  // Several pages.config keys can map to the same canonical URL (legacy
+  // PascalCase duplicates). Render each canonical URL exactly once.
+  const queue = [];
+  const queuedPaths = new Set();
+  for (const route of routes) {
+    const canonical = route.path === '/' ? '/' : toCanonicalPath(normalizePath(route.path));
+    if (queuedPaths.has(canonical)) continue;
+    queuedPaths.add(canonical);
+    if (canonical !== normalizePath(route.path)) {
+      queue.push({ ...route, path: canonical });
+    } else {
+      queue.push(route);
+    }
+  }
+  const expectedFileCount = queue.length;
 
   async function renderWorker(workerId) {
     while (queue.length > 0) {
@@ -318,6 +415,7 @@ async function prerender() {
         if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
 
         fs.writeFileSync(filePath, sanitized, 'utf8');
+        writtenFiles.add(filePath);
         successCount += 1;
 
       } catch (err) {
@@ -355,12 +453,31 @@ async function prerender() {
   }
   console.log('═'.repeat(70));
 
-  if (errorCount > 0) {
-    console.error(`✗ ${errorCount} route(s) failed — exiting non-zero so the build fails loudly.`);
-    process.exit(1);
-  } else {
-    process.exit(0);
+  // Guard against a partial run shipping: every expected page must exist on
+  // disk and the written-file set must cover the full canonical route list.
+  const missingFiles = queue
+    .map((r) => {
+      const p = normalizePath(r.path);
+      return p === '/' ? path.resolve(distDir, 'index.html') : path.resolve(distDir, `${toCanonicalPath(p).replace(/^\//, '')}.html`);
+    })
+    .filter((f) => !fs.existsSync(f));
+
+  if (missingFiles.length) {
+    console.error(`✗ ${missingFiles.length} expected page file(s) missing from dist/:`);
+    for (const f of missingFiles.slice(0, 20)) console.error(`  • ${path.relative(distDir, f)}`);
+    if (missingFiles.length > 20) console.error(`  …and ${missingFiles.length - 20} more`);
   }
+
+  if (errorCount > 0 || missingFiles.length > 0 || writtenFiles.size < expectedFileCount) {
+    console.error(
+      `✗ Pre-render incomplete — ${writtenFiles.size}/${expectedFileCount} expected files written, ` +
+        `${errorCount} route error(s), ${missingFiles.length} missing file(s).`
+    );
+    process.exit(1);
+  }
+
+  console.log(`✓ ${writtenFiles.size} static page file(s) written.`);
+  process.exit(0);
 }
 
 prerender();

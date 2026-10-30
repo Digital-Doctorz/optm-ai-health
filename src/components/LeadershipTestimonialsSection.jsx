@@ -16,42 +16,42 @@ export default function LeadershipTestimonialsSection() {
       name: "Mr. Ganguly",
       title: "Former Chairman, Exide Industries",
       text: "I first heard of Dr. Ganguly through Art of Living. His scientific approach borders on miraculous. His treatment not only relieved my chronic knee pain, but also earned the trust of global dignitaries, including followers of Sri Sri Ravi Shankar.",
-      image: "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/f6870e8d4_image.png"
+      image: "https://optmhealthcare.com/media/f6870e8d4_image-6da3a3b3.png"
     },
     {
       id: 2,
       name: "Late Priyamvada Devi Birla",
       title: "Former Chairperson, MP Birla Group",
       text: "Dr. Ganguly's protocol is the gold standard in pain care. I place my trust in him and he delivered.",
-      image: "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/4a3f0ca89_image.png"
+      image: "https://optmhealthcare.com/media/4a3f0ca89_image-3d8b749a.png"
     },
     {
       id: 3,
       name: "Mr. N.G. Khaitan",
       title: "Senior Partner, Khaitan & Co",
       text: "I experienced minor knee trouble, and I must commend Dr. Ganguly's OPTM protocol. He is precise, effective, and truly outstanding.",
-      image: "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/4c135a25c_image.png"
+      image: "https://optmhealthcare.com/media/4c135a25c_image-0001bf0f.png"
     },
     {
       id: 4,
       name: "Mr. Avash Saxeria",
       title: "Industrialist",
       text: "I was referred to Dr. Ganguly's protocol by Mr. B.M. Khaitan. It reversed my Knee Arthritis completely. Ten years since the treatment and I've never had a relapse.",
-      image: "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/aee79a473_image.png"
+      image: "https://optmhealthcare.com/media/aee79a473_image-957fe850.png"
     },
     {
       id: 5,
       name: "Late B.M. Khaitan",
       title: "Patriarch, Williamson Magor Group",
       text: "I witnessed his dedication firsthand. Dr. Ganguly gives his all to every patient, and within our community, his treatment's effectiveness is widely praised.",
-      image: "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/b6e593de7_2F95038F-0903-465B-A0F4-CB9987748C4A.png"
+      image: "https://optmhealthcare.com/media/b6e593de7_2F95038F-0903-465B-A0F4-CB9987748C4A-1a11ce9e.png"
     },
     {
       id: 6,
       name: "Shri Sunil Shastri",
       title: "Son of India's 2nd Prime Minister Lal Bahadur Shastri",
       text: "I underwent treatment under Dr. Ganguly's guidance at OPTM for knee pain. Within 15 days, I felt five years younger. His therapy is nothing short of a blessing for those living with chronic pain.",
-      image: "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/4c135a25c_image.png"
+      image: "https://optmhealthcare.com/media/4c135a25c_image-0001bf0f.png"
     }
   ];
 

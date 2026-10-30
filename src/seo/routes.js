@@ -60,20 +60,13 @@ function extractBlogPosts() {
 
 /**
  * Convert a PAGES key to a URL pathname.
- * PascalCase keys like "KneeOsteoarthritis" become "/knee-osteoarthritis"
- * to match how the React Router is configured. Lowercase kebab keys pass
- * through unchanged. Remove any city suffix (-delhi, -kolkata, -panchkula).
+ * Lowercase kebab keys pass through unchanged; PascalCase keys (which only
+ * survive as legacy components) are converted to kebab-case so they resolve
+ * through the same canonical URLs as the current keys.
  */
 function keyToPath(key) {
   if (key === 'Home') return '/';
-  let path = key;
-  // Remove city suffix if present (files were renamed to remove city suffixes).
-  // NOTE: slice lengths include the leading hyphen — '-delhi' is 6 chars.
-  if (path.endsWith('-delhi')) path = path.slice(0, -6);
-  if (path.endsWith('-kolkata')) path = path.slice(0, -8);
-  if (path.endsWith('-panchkula')) path = path.slice(0, -10);
-  // Convert PascalCase to kebab-case
-  const kebab = `/${path.replace(/([A-Z])/g, '-$1').toLowerCase().replace(/^[-]/, '')}`;
+  const kebab = `/${key.replace(/([A-Z])/g, '-$1').toLowerCase().replace(/^[-]/, '')}`;
   // PascalCase conversion is naive (AIPoweredDiagnosis -> /a-i-powered-diagnosis).
   // Resolve through CANONICAL_PATHS so the prerender path always matches a
   // route that React Router actually serves (otherwise the prerendered file
@@ -95,7 +88,7 @@ const PER_ROUTE_PAGE_DATA = {
       embedUrl: 'https://www.youtube.com/embed/ppkCZRvpgvI',
       uploadDate: '2020-01-01',
       duration: 'PT5M',
-      thumbnailUrl: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png',
+      thumbnailUrl: 'https://optmhealthcare.com/media/386566375_image-c049a694.png',
     },
   },
   '/patient-stories': {
@@ -106,7 +99,7 @@ const PER_ROUTE_PAGE_DATA = {
       embedUrl: 'https://www.youtube.com/embed/ppkCZRvpgvI',
       uploadDate: '2024-01-01',
       duration: 'PT3M',
-      thumbnailUrl: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png',
+      thumbnailUrl: 'https://optmhealthcare.com/media/386566375_image-c049a694.png',
     },
   },
   '/patientstories': {
@@ -117,29 +110,38 @@ const PER_ROUTE_PAGE_DATA = {
       embedUrl: 'https://www.youtube.com/embed/ppkCZRvpgvI',
       uploadDate: '2024-01-01',
       duration: 'PT3M',
-      thumbnailUrl: 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png',
+      thumbnailUrl: 'https://optmhealthcare.com/media/386566375_image-c049a694.png',
     },
   },
 };
 
 export function getAllStaticRoutes() {
   const keys = extractRoutesFromPagesConfig();
-  return keys.map((k) => {
-    const path = keyToPath(k);
-    const faqs = getFaqsForPath(path);
+  // Deduplicate by canonical path: several PAGES keys historically mapped to
+  // the same URL (PascalCase + kebab duplicates, city suffixes), which produced
+  // redundant pre-renders of the same file.
+  const seen = new Set();
+  const routes = [];
+  for (const key of keys) {
+    const path = keyToPath(key);
     const canon = toCanonicalPath(path);
+    if (seen.has(canon)) continue;
+    seen.add(canon);
+
+    const faqs = getFaqsForPath(canon);
     const perRoute = PER_ROUTE_PAGE_DATA[path] || PER_ROUTE_PAGE_DATA[canon] || {};
     const pageData = { ...perRoute };
     if (faqs.length) {
       pageData.faqs = faqs;
     }
-    return {
-      key: k,
-      path,
+    routes.push({
+      key,
+      path: canon,
       source: 'pages',
       pageData,
-    };
-  });
+    });
+  }
+  return routes;
 }
 
 /**
@@ -227,13 +229,13 @@ export function getSitemapRoutes() {
     if (r.path === '/') {
       priority = 1.0;
       changefreq = 'weekly';
-    } else if (/^\/pain-management-/.test(r.path) || /^\/(delhi|kolkata|panchkula)$/.test(r.path)) {
+    } else if (/^\/pain-management$/.test(r.path) || /^\/(delhi|kolkata|panchkula)$/.test(r.path)) {
       priority = 0.9;
       changefreq = 'weekly';
     } else if (r.path.startsWith('/blog/')) {
       priority = 0.6;
       changefreq = 'monthly';
-    } else if (r.path.startsWith('/Knee') || /knee/.test(r.path) || /sciatica|slipped|disc|osteoarthritis/i.test(r.path)) {
+    } else if (/knee|sciatica|slipped|disc|osteoarthritis|frozen-shoulder/.test(r.path)) {
       priority = 0.8;
       changefreq = 'monthly';
     }

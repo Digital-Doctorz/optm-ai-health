@@ -1,5 +1,5 @@
 ﻿import React, { useState, useEffect } from "react";
-import { motion, useScroll, useTransform, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import {
   MapPin,
   Phone,
@@ -20,7 +20,6 @@ import {
   Activity,
   TrendingUp
 } from "lucide-react";
-import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '../components/AppointmentModal';
 import SEOOptimizer from '../components/SEOOptimizer';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
@@ -39,13 +38,10 @@ const staggerContainer = {
 };
 
 export default function Panchkula() {
-  const { t } = useLanguage();
   const [expandedFAQ, setExpandedFAQ] = useState(null);
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [activeSlide, setActiveSlide] = useState(0);
   const [activeTab, setActiveTab] = useState('conditions');
-  const { scrollYProgress } = useScroll();
-  const y = useTransform(scrollYProgress, [0, 1], [0, -50]);
 
   const locationDetails = {
     name: "OPTM Healthcare - Panchkula",
@@ -161,10 +157,6 @@ export default function Panchkula() {
     }
   ];
 
-  const halfIndex = Math.ceil(specialtyConditions.length / 2);
-  const topRowConditions = [...specialtyConditions.slice(0, halfIndex), ...specialtyConditions.slice(0, halfIndex)];
-  const bottomRowConditions = [...specialtyConditions.slice(halfIndex), ...specialtyConditions.slice(halfIndex)];
-
   const faqs = [
     {
       question: "What makes OPTM Panchkula different from other pain clinics in Tricity?",
@@ -203,7 +195,7 @@ export default function Panchkula() {
           "@id": "https://optmhealthcare.com/panchkula#clinic",
           "name": "OPTM Healthcare - Panchkula",
           "description": "Pain clinic in Sector 11, Panchkula. AI biomarker diagnosis, phytotherapy, and non-surgical care for Tricity — Chandigarh, Zirakpur, and nearby towns.",
-          "image": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
+          "image": "https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png",
           "telephone": "+91-99886-23407",
           "address": {
             "@type": "PostalAddress",
@@ -356,7 +348,7 @@ export default function Panchkula() {
                   <div className="absolute inset-0 bg-gradient-to-br from-green-200/30 to-teal-200/30 rounded-3xl translate-x-2 translate-y-2 blur-sm"></div>
                   <div className="relative bg-gradient-to-br from-white to-green-50/50 rounded-3xl p-6 shadow-2xl hover:-translate-y-2 transition-all duration-500">
                     <img
-                      src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png"
+                      src="https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
                       alt="Dr. Apurba Ganguly - Pain Management Specialist Panchkula"
                       className="relative w-full max-w-lg mx-auto rounded-2xl"
                       loading="eager"
@@ -785,16 +777,17 @@ export default function Panchkula() {
                       <ChevronDown className="w-5 h-5 text-green-600 flex-shrink-0" />
                     )}
                   </button>
-                  {expandedFAQ === index && (
-                    <motion.div
-                      initial={{ opacity: 0, height: 0 }}
-                      animate={{ opacity: 1, height: 'auto' }}
-                      transition={{ duration: 0.3 }}
-                      className="px-6 pb-4"
-                    >
-                      <p className="text-gray-600 leading-relaxed">{faq.answer}</p>
-                    </motion.div>
-                  )}
+                  {/* Always rendered (collapsed via animation) so the
+                      prerendered HTML includes the answers. */}
+                  <motion.div
+                    initial={false}
+                    animate={expandedFAQ === index ? { opacity: 1, height: 'auto' } : { opacity: 0, height: 0 }}
+                    transition={{ duration: 0.3 }}
+                    aria-hidden={expandedFAQ !== index}
+                    className="px-6 pb-4 overflow-hidden"
+                  >
+                    <p className="text-gray-600 leading-relaxed">{faq.answer}</p>
+                  </motion.div>
                 </motion.div>
               ))}
             </div>

@@ -13,7 +13,7 @@ export const SITE_PHONE = '+91-9555-9555-95';
 export const SITE_FOUNDING_YEAR = 1999;
 
 export const LOGO_URL =
-  'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png';
+  'https://optmhealthcare.com/media/386566375_image-c049a694.png';
 
 export const DEFAULT_OG_IMAGE = LOGO_URL;
 export const DEFAULT_OG_IMAGE_ALT =
@@ -47,7 +47,7 @@ export const CLINICS = {
     rating: { ratingValue: '4.9', reviewCount: '2000' },
     areaServed: ['New Delhi', 'Gurgaon', 'Noida', 'Faridabad'],
     languages: ['Hindi', 'English', 'Bengali'],
-    pageSlug: 'pain-management-delhi',
+    pageSlug: 'delhi',
   },
   kolkata: {
     key: 'kolkata',
@@ -68,7 +68,7 @@ export const CLINICS = {
     rating: { ratingValue: '4.9', reviewCount: '2000' },
     areaServed: ['Kolkata', 'Howrah', 'Ballygunge', 'Dhakuria', 'Tollygunge', 'Jadavpur', 'Lake Gardens'],
     languages: ['Bengali', 'Hindi', 'English'],
-    pageSlug: 'pain-management-kolkata',
+    pageSlug: 'kolkata',
   },
   panchkula: {
     key: 'panchkula',
@@ -120,7 +120,8 @@ export const PHYSICIAN = {
 
 
 export const KEYWORDS_BY_PATH = {
-  '/': 'pain management India, chronic pain relief, AI diagnostics healthcare, non surgical pain treatment, knee pain specialist, back pain treatment, joint pain therapy, wellness healthcare India, regenerative therapy, best non-surgical pain treatment in India, advanced healthcare technologies India, OPTM Healthcare Dr Apurba Ganguly, biomarker diagnostics 60 markers, 89 percent surgery avoidance',
+    '/pain-management': "pain management India, non surgical pain treatment, chronic pain relief, AI diagnostics, joint pain management without surgery, chronic pain treatment options, non-invasive pain management, best non-surgical pain treatment in India",
+'/': 'pain management India, chronic pain relief, AI diagnostics healthcare, non surgical pain treatment, knee pain specialist, back pain treatment, joint pain therapy, wellness healthcare India, regenerative therapy, best non-surgical pain treatment in India, advanced healthcare technologies India, OPTM Healthcare Dr Apurba Ganguly, biomarker diagnostics 60 markers, 89 percent surgery avoidance',
 
   '/pain-management-delhi': 'pain clinic South Extension Delhi, non surgical pain treatment Delhi, chronic pain relief Delhi, best pain management clinic Delhi, Dr Apurba Ganguly pain specialist Delhi, slipped disc treatment South Delhi, knee pain doctor Safdarjung, AI biomarker diagnosis Delhi, physiotherapy Delhi, OPTM Healthcare Delhi reviews',
   '/pain-management-kolkata': 'pain clinic Kolkata, pain clinic Gariahat, non surgical pain treatment Kolkata, chronic pain relief Kolkata, best pain management clinic Kolkata, Dr Apurba Ganguly Kolkata clinic, slipped disc treatment Rashbehari Avenue, knee pain doctor Gariahat, back pain treatment Kolkata, neck pain doctor Kolkata, AI biomarker diagnosis Kolkata, physiotherapy Kolkata, OPTM Healthcare Kolkata reviews, pain management doctor Kolkata Gariahat, chronic back pain specialist Kolkata',
@@ -346,7 +347,8 @@ export const STATIC_TITLES = {
 };
 
 export const STATIC_DESCRIPTIONS = {
-  '/': "Explore non-surgical pain management at OPTM clinics in Delhi, Kolkata and Panchkula. Learn about services, clinicians and appointments.",
+    '/pain-management': "Non-surgical pain management across India. AI biomarker diagnostics and phytotherapy treat the root cause of knee, back and chronic pain across our clinics.",
+'/': "Explore non-surgical pain management at OPTM clinics in Delhi, Kolkata and Panchkula. Learn about services, clinicians and appointments.",
   '/services': "Explore OPTM's non-surgical treatments: knee OA, slipped disc, frozen shoulder, sciatica & more. AI diagnostics + physiotherapy + phytotherapy. 94%+ success.",
   '/blog': "Expert articles on chronic pain treatment, AI diagnostics, wellness & stress management. Written by Dr. Apurba Ganguly's team at OPTM Healthcare.",
   '/aboutus': "Meet Dr. Apurba Ganguly – PhD Biochemistry, 35+ years pain research, Rose of Paracelsus Award. Founder of OPTM. AI + phytotherapy achieves 94%+ success.",
@@ -449,9 +451,9 @@ export const STATIC_DESCRIPTIONS = {
   '/Dr-Apurba-Ganguly': "Dr. Apurba Ganguly – PhD Biochemistry, 35+ years pain research, 120+ publications, Rose of Paracelsus Award. Founder of OPTM Healthcare. Pain pioneer.",
 
   '/ai-pain-diagnosis-test': "Take OPTM's free AI pain assessment. Get your personalised pain score & root cause analysis in minutes. No registration needed. Start your recovery today.",
-   '/non-surgical-pain-management': "Explore OPTM's comprehensive non-surgical pain management programs combining AI diagnostics, phytotherapy, and rehabilitation therapy for lasting relief from joint, muscle, and nerve pain.",
-   '/natural-pain-relief': "Discover OPTM's evidence-based natural pain relief approach using clinically validated plant compounds and AI-guided protocols to reduce inflammation and promote healing without drugs or surgery.",
-   '/chronic-pain-treatment': "Learn how OPTM's specialized chronic pain treatment program addresses persistent pain conditions through advanced biomarker testing, personalized phytotherapy protocols, and ongoing support for long-term pain management.",
+   '/non-surgical-pain-management': "OPTM's non-surgical pain management programs combine AI diagnostics, phytotherapy and rehabilitation for lasting relief from joint, muscle and nerve pain.",
+   '/natural-pain-relief': "OPTM's evidence-based natural pain relief uses clinically validated plant compounds and AI-guided protocols to reduce inflammation without drugs or surgery.",
+   '/chronic-pain-treatment': "OPTM's chronic pain treatment program addresses persistent pain through advanced biomarker testing, personalised phytotherapy protocols and ongoing support.",
   '/ai-powered-pain-management': "How OPTM's AI & machine learning diagnose chronic pain. 60+ biomarker precision medicine achieves 94%+ success. No guesswork. Book your assessment today.",
   '/biomarker-diagnostics': "OPTM tests 60+ biomarkers to support precision diagnosis of chronic pain. Understand inflammation and musculoskeletal health with AI-guided assessment.",
   '/plant-based-muscle-healing-study': "Read OPTM's clinical research on plant-based compounds for muscle regeneration & sports injury recovery. Evidence-based results. Published & peer-reviewed.",

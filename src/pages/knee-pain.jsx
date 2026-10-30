@@ -255,7 +255,7 @@ export default function KneePainHub() {
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 flex justify-between items-center">
                   {faq.q} <span className="text-blue-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
                 </button>
-                {openFaq === i && <div className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>}
+                <div hidden={openFaq !== i} className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>
               </div>
             ))}
           </div>

@@ -7,23 +7,32 @@ export function LanguageProvider({ children }) {
   // Get initial language from localStorage or default to 'en'
   const [language, setLanguage] = useState(() => {
     if (typeof window !== 'undefined') {
-      const savedLang = localStorage.getItem('optm_language');
-      // Validate saved language is one of supported languages
-      if (savedLang && ['en', 'hi', 'bn', 'pa'].includes(savedLang)) {
-        return savedLang;
+      try {
+        const savedLang = window.localStorage.getItem('optm_language');
+        // Validate saved language is one of supported languages
+        if (savedLang && ['en', 'hi', 'bn', 'pa'].includes(savedLang)) {
+          return savedLang;
+        }
+      } catch {
+        // Storage unavailable (private mode / disabled cookies) - use the default.
       }
     }
     return 'en';
   });
 
-  // Save language preference to localStorage whenever it changes
+  // Persist language preference whenever it changes
   useEffect(() => {
     if (typeof window !== 'undefined') {
-      localStorage.setItem('optm_language', language);
+      try {
+        window.localStorage.setItem('optm_language', language);
+      } catch {
+        // Preference simply will not persist; do not break rendering.
+      }
       // Set HTML lang attribute for better SEO and accessibility
       document.documentElement.lang = language;
     }
   }, [language]);
+
 
   const t = useMemo(() => {
     const translate = (keys, params = {}) => {

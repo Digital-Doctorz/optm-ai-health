@@ -159,7 +159,7 @@ export default function KneeCartilageRepair() {
                   {faq.q}
                   <span className="text-teal-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
                 </button>
-                {openFaq === i && <div className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>}
+                <div hidden={openFaq !== i} className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>
               </div>
             ))}
           </div>

@@ -51,7 +51,6 @@ import React from 'react';
 const AIPoweredDiagnosis = React.lazy(() => import('./pages/AIPoweredDiagnosis'));
 const AboutUs = React.lazy(() => import('./pages/AboutUs'));
 const AdvancedPhytotherapy = React.lazy(() => import('./pages/AdvancedPhytotherapy'));
-const AppointmentDashboard = React.lazy(() => import('./pages/AppointmentDashboard'));
 const BioMusculoIndex = React.lazy(() => import('./pages/BioMusculoIndex'));
 const CervicalSpondylosis = React.lazy(() => import('./pages/CervicalSpondylosis'));
 const ContactUs = React.lazy(() => import('./pages/ContactUs'));
@@ -60,13 +59,11 @@ const Delhi = React.lazy(() => import('./pages/Delhi'));
 const Expertise = React.lazy(() => import('./pages/Expertise'));
 const FibrosisTherapy = React.lazy(() => import('./pages/FibrosisTherapy'));
 const Home = React.lazy(() => import('./pages/Home'));
-const KneeOsteoarthritis = React.lazy(() => import('./pages/KneeOsteoarthritis'));
 const Kolkata = React.lazy(() => import('./pages/Kolkata'));
 const Panchkula = React.lazy(() => import('./pages/Panchkula'));
 const LanguageTest = React.lazy(() => import('./pages/LanguageTest'));
 const LlmsTxt = React.lazy(() => import('./pages/LlmsTxt'));
 const OurProcess = React.lazy(() => import('./pages/OurProcess'));
-const PatientStories = React.lazy(() => import('./pages/PatientStories'));
 const Research = React.lazy(() => import('./pages/Research'));
 const Sciatica = React.lazy(() => import('./pages/Sciatica'));
 const Services = React.lazy(() => import('./pages/Services'));
@@ -89,13 +86,9 @@ const frozenShoulderTherapy = React.lazy(() => import('./pages/frozen-shoulder-t
 const googleBusinessSetup = React.lazy(() => import('./pages/google-business-setup'));
 const kneeJointDegenerationTherapy = React.lazy(() => import('./pages/knee-joint-degeneration-therapy'));
 const kolkataOsteoarthritisClinic = React.lazy(() => import('./pages/kolkata-osteoarthritis-clinic'));
-const localSeoDashboard = React.lazy(() => import('./pages/local-seo-dashboard'));
 const naturalPainRelief = React.lazy(() => import('./pages/natural-pain-relief'));
 const nonSurgicalPainManagement = React.lazy(() => import('./pages/non-surgical-pain-management'));
 const painManagement = React.lazy(() => import('./pages/pain-management'));
-const painManagementDelhi = React.lazy(() => import('./pages/pain-management-delhi'));
-const painManagementKolkata = React.lazy(() => import('./pages/pain-management-kolkata'));
-const painManagementPanchkula = React.lazy(() => import('./pages/pain-management-panchkula'));
 const pcosNaturalTreatment = React.lazy(() => import('./pages/pcos-natural-treatment'));
 const plantBasedMuscleHealingStudy = React.lazy(() => import('./pages/plant-based-muscle-healing-study'));
 
@@ -129,45 +122,36 @@ import __Layout from './Layout.jsx';
 
 
 
+/**
+ * Route registry.
+ *
+ * Keys are canonical kebab-case URL segments (the only exceptions are "Home",
+ * which maps to "/", and the pre-existing kebab keys). The historical
+ * PascalCase duplicate keys have been removed: they pointed at the same
+ * components, produced duplicate pre-renders, and every non-kebab URL is
+ * already covered by a 301 in public/_redirects.
+ */
 export const PAGES = {
-    "AIPoweredDiagnosis": AIPoweredDiagnosis,
     "ai-powered-diagnosis": AIPoweredDiagnosis,
-    "AboutUs": AboutUs,
     "about-us": AboutUs,
-    "AdvancedPhytotherapy": AdvancedPhytotherapy,
     "advanced-phytotherapy": AdvancedPhytotherapy,
-    "dashboard": AppointmentDashboard,
-    "BioMusculoIndex": BioMusculoIndex,
     "bio-musculo-index": BioMusculoIndex,
-    "CervicalSpondylosis": CervicalSpondylosis,
     "cervical-spondylosis": CervicalSpondylosis,
-    "DegenerativeDiscDisease": DegenerativeDiscDisease,
     "degenerative-disc-disease": DegenerativeDiscDisease,
     "delhi": Delhi,
-    "ContactUs": ContactUs,
     "contact-us": ContactUs,
-    "Expertise": Expertise,
     "expertise": Expertise,
-    "FibrosisTherapy": FibrosisTherapy,
     "fibrosis-therapy": FibrosisTherapy,
     "Home": Home,
     "kolkata": Kolkata,
     "kolkata-osteoarthritis-clinic": kolkataOsteoarthritisClinic,
     "panchkula": Panchkula,
-    "LanguageTest": LanguageTest,
     "language-test": LanguageTest,
-    "LlmsTxt": LlmsTxt,
     "llms-txt": LlmsTxt,
-    "OurProcess": OurProcess,
     "our-process": OurProcess,
-    "PatientStories": patientStoriesSilo,
-    "Research": Research,
     "research": Research,
-    "Sciatica": Sciatica,
     "sciatica": Sciatica,
-    "Services": Services,
     "services": Services,
-    "SpinePainTreatment": SpinePainTreatment,
     "spine-pain-treatment": SpinePainTreatment,
     "ai-pain-diagnosis-test": aiPainDiagnosisTest,
     "ai-powered-pain-management": aiPoweredPainManagement,
@@ -186,13 +170,9 @@ export const PAGES = {
     "frozen-shoulder-therapy": frozenShoulderTherapy,
     "google-business-setup": googleBusinessSetup,
     "knee-joint-degeneration-therapy": kneeJointDegenerationTherapy,
-    "local-seo-dashboard": localSeoDashboard,
     "natural-pain-relief": naturalPainRelief,
     "non-surgical-pain-management": nonSurgicalPainManagement,
     "pain-management": painManagement,
-    "pain-management-delhi": painManagementDelhi,
-    "pain-management-kolkata": painManagementKolkata,
-    "pain-management-panchkula": painManagementPanchkula,
     "pcos-natural-treatment": pcosNaturalTreatment,
     "plant-based-muscle-healing-study": plantBasedMuscleHealingStudy,
 

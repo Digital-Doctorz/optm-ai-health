@@ -5,10 +5,7 @@
 User-agent: *
 Allow: /
 Disallow: /dashboard
-Disallow: /AppointmentDashboard
-Disallow: /LanguageTest
 Disallow: /language-test
-Disallow: /local-seo-dashboard
 Disallow: /directory-submission
 Disallow: /google-business-setup
 

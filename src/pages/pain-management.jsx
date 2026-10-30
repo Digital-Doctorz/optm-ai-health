@@ -12,51 +12,55 @@ import {
   Heart,
   Target,
   Brain,
-  Activity
+  Activity,
+  MapPin
 } from "lucide-react";
-import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '../components/AppointmentModal';
 import SEOOptimizer from '../components/SEOOptimizer';
-import DelhiSEOSection from '../components/delhi/DelhiSEOSection';
 import LeadershipTestimonialsSection from '../components/LeadershipTestimonialsSection';
 import RelatedLinksSection from '../components/RelatedLinksSection';
-import HighTrafficKeywords from '../components/HighTrafficKeywords';
-import DelhiFAQSection from '../components/delhi/DelhiFAQSection';
-import LocalKeywordOptimizer from '../components/LocalKeywordOptimizer';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalBusinessSchema from '../components/MedicalBusinessSchema';
 import ServiceSchema from '../components/ServiceSchema';
 
-export default function PainManagementDelhiPage() {
-  const { t } = useLanguage();
-  const [activeTab, setActiveTab] = useState('conditions');
+export default function PainManagementNationalPage() {
   const [expandedFAQ, setExpandedFAQ] = useState(null);
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [activeSlide, setActiveSlide] = useState(0);
 
-  const locationDetails = {
-    name: "OPTM AI Health - Delhi",
-    address: {
-      street: "South Extension Part 1",
-      area: "New Delhi",
-      city: "Delhi 110049"
+  const clinics = [
+    {
+      key: "delhi",
+      name: "Delhi",
+      area: "South Extension",
+      address: "F-38, Block-F, South Extension-1, New Delhi 110049",
+      href: "/delhi"
     },
-    phone: "+91 8420253297",
-    hours: "Mon-Sat 9:00 AM - 6:00 PM",
-    geo: { lat: 28.5729, lng: 77.2295 },
-    googleMapsLink: "https://share.google/iEdIyA7NH2Uudqayp"
-  };
+    {
+      key: "kolkata",
+      name: "Kolkata",
+      area: "Gariahat",
+      address: "145, Rash Behari Avenue, Gariahat, Kolkata 700029",
+      href: "/kolkata"
+    },
+    {
+      key: "panchkula",
+      name: "Panchkula",
+      area: "Sector 11",
+      address: "1003, Sector 11, Panchkula 134109",
+      href: "/panchkula"
+    }
+  ];
 
   const heroSlides = [
     {
-      badge: "🏆 Delhi's First AI-Powered Pain Clinic — South Extension",
+      badge: "🏆 India's First AI-Powered Non-Surgical Pain Clinic",
       title: {
         main: "Pain Management",
-        highlight: "Clinic in South Extension,",
-        location: "Delhi"
+        highlight: "Without Surgery,",
+        location: "Across India"
       },
-      description: "Most Delhi pain clinics treat the ache. We find what is driving it — 60+ biomarker tests your last doctor never ran. One visit at F-38, South Extension-1. A real answer.",
-      stats: { value: "5,000+", label: "Delhi Patients Healed" },
+      description: "Most pain clinics treat the ache. We find what is driving it — 60+ biomarker tests your last doctor never ran. One visit at any OPTM clinic. A real answer.",
+      stats: { value: "100,000+", label: "Patients Treated" },
       icon: Award
     },
     {
@@ -77,7 +81,7 @@ export default function PainManagementDelhiPage() {
         highlight: "Get a Second Opinion",
         location: "First"
       },
-      description: "89% of our Delhi patients who were told surgery was inevitable skipped it. Phytomolecular therapy works at the cellular level. No scalpel.",
+      description: "89% of our patients who were told surgery was inevitable skipped it. Phytomolecular therapy works at the cellular level. No scalpel.",
       stats: { value: "89%", label: "Avoided Surgery" },
       icon: CheckCircle
     }
@@ -96,7 +100,7 @@ export default function PainManagementDelhiPage() {
     {
       icon: <Stethoscope className="w-8 h-8 text-blue-600 mb-2" />,
       title: "AI Biomarker Diagnosis",
-      description: "AI reads 60+ blood biomarkers to pin down the cellular problem driving your pain — muscle enzyme panels, inflammatory cytokines, cartilage breakdown markers that a standard Delhi lab panel never includes.",
+      description: "AI reads 60+ blood biomarkers to pin down the cellular problem driving your pain — muscle enzyme panels, inflammatory cytokines, cartilage breakdown markers that a standard lab panel never includes.",
       keywords: ["AI Diagnostics", "60+ Biomarkers"]
     },
     {
@@ -120,7 +124,7 @@ export default function PainManagementDelhiPage() {
     {
       icon: <Activity className="w-8 h-8 text-blue-600 mb-2" />,
       title: "Movement RX Protocol",
-      description: "Movement RX rebuilds the specific muscles that have given up against gravity and years of sitting in Delhi traffic. Not generic physio. Neuromuscular work based on your biomarker data.",
+      description: "Movement RX rebuilds the specific muscles that have given up against gravity and years of sitting at a desk. Not generic physio. Neuromuscular work based on your biomarker data.",
       keywords: ["Movement Therapy", "Muscle Rebuilding"]
     },
     {
@@ -131,41 +135,22 @@ export default function PainManagementDelhiPage() {
     }
   ];
 
-  const patientReviews = [
-    {
-      name: "Rajesh Kumar",
-      location: "Lajpat Nagar",
-      rating: 5,
-      review: "My chronic back pain is gone after 3 months of treatment. Dr. Ganguly looked at why my back was failing, not just the pain.",
-      condition: "Chronic Back Pain",
-      treatment: "3 months",
-      beforeAfter: { 
-        before: "Severe pain, couldn't walk", 
-        after: "Pain-free, active lifestyle" 
-      }
-    },
-    {
-      name: "Priya Sharma",
-      location: "Greater Kailash",
-      rating: 5,
-      review: "I avoided knee surgery. The AI diagnostics found the exact problem my earlier scans never explained.",
-      condition: "Knee Arthritis",
-      treatment: "4 months",
-      beforeAfter: { 
-        before: "Scheduled for surgery", 
-        after: "No surgery needed" 
-      }
-    }
-  ];
-
   const faqs = [
     {
-      question: "What makes OPTM AI Health different from other pain clinics in Delhi?",
-      answer: "We use AI muscle testing and 60+ biomarker analysis to find why you hurt, not just to dull it. That work has helped over 5,000 patients skip surgery. The clinic is at F-38, Block-F, South Extension-1."
+      question: "What makes OPTM different from other pain clinics in India?",
+      answer: "We use AI muscle testing and 60+ biomarker analysis to find why you hurt, not just to dull it. That work has helped over 100,000 patients, and 89% of those told surgery was their only option skip it."
     },
     {
       question: "How effective is the treatment for chronic conditions?",
       answer: "97% for chronic back pain, 95% for knee arthritis. We treat the biology underneath the pain — not another round of pills."
+    },
+    {
+      question: "Where are OPTM clinics located in India?",
+      answer: "Three clinics: Delhi (F-38, Block-F, South Extension-1), Kolkata (145, Rash Behari Avenue, Gariahat) and Panchkula (1003, Sector 11). The same protocol is available at all three."
+    },
+    {
+      question: "Do you offer consultations for back pain?",
+      answer: "Yes, we specialise in non-surgical back pain treatment using AI diagnostics and phytotherapy."
     }
   ];
 
@@ -191,39 +176,20 @@ export default function PainManagementDelhiPage() {
 
   return (
     <>
-      <BreadcrumbSchema 
+      <BreadcrumbSchema
         breadcrumbs={[{ name: "Pain Management Clinic", url: "/pain-management" }]}
       />
-      <MedicalBusinessSchema location="delhi" />
       <ServiceSchema
-        name="Pain Management – Delhi"
-        description="AI-powered non-surgical pain treatment at South Extension, New Delhi. Covers knee osteoarthritis, back pain, sciatica, frozen shoulder, and more."
+        name="Pain Management – India"
+        description="AI-powered non-surgical pain management across India. AI biomarker diagnostics and phytotherapy for knee osteoarthritis, back pain, sciatica, frozen shoulder and chronic pain, at OPTM clinics in Delhi, Kolkata and Panchkula."
         url="/pain-management"
         conditions={["Knee Osteoarthritis","Chronic Back Pain","Sciatica","Cervical Spondylosis","Frozen Shoulder"]}
-        locations={["delhi"]}
+        locations={["delhi", "kolkata", "panchkula"]}
         successRate={89}
       />
-      <HighTrafficKeywords city="Delhi" />
       <SEOOptimizer
         page={{ name: 'Pain Management', url: '/pain-management' }}
-        faqData={[
-          {
-            question: "What makes OPTM AI Health different from other pain clinics in Delhi?",
-            answer: "We use advanced AI-powered muscle testing and biomarker analysis to identify the root cause of pain, not just treat symptoms. Our approach has helped over 5,000 patients avoid surgery."
-          },
-          {
-            question: "How effective is the treatment for chronic conditions?",
-            answer: "Our success rates are exceptional - 97% for chronic back pain, 95% for knee arthritis. We focus on natural healing methods that address underlying causes."
-          },
-          {
-            question: "Where is the OPTM clinic located in Delhi?",
-            answer: "Our Delhi clinic is conveniently located in South Extension Part 1, New Delhi 110049."
-          },
-          {
-            question: "Do you offer consultations for back pain in Delhi?",
-            answer: "Yes, we specialize in non-surgical back pain treatment using AI diagnostics and phytotherapy."
-          }
-        ]}
+        faqData={faqs}
       />
 
       <div className="min-h-screen bg-gray-50">
@@ -283,7 +249,7 @@ export default function PainManagementDelhiPage() {
                       className="inline-flex items-center justify-center px-4 sm:px-6 py-3 sm:py-4 border-2 border-blue-600 text-blue-600 font-bold rounded-full text-sm sm:text-base hover:bg-blue-50 transition-all shadow-lg hover:shadow-xl w-full sm:w-auto"
                     >
                       <Phone className="w-4 h-4 mr-2" />
-                      Call Delhi Clinic
+                      Call OPTM Clinic
                     </a>
                   </motion.div>
                 </motion.div>
@@ -300,8 +266,8 @@ export default function PainManagementDelhiPage() {
                   <div className="absolute inset-0 bg-gradient-to-br from-blue-200/30 to-indigo-200/30 rounded-3xl transform translate-x-2 translate-y-2 blur-sm"></div>
                   <div className="relative bg-gradient-to-br from-white to-blue-50/50 rounded-3xl p-6 shadow-2xl transform hover:-translate-y-2 transition-all duration-500">
                     <img
-                      src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png"
-                      alt="Dr. Apurba Ganguly - Pain Management Specialist Delhi"
+                      src="https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
+                      alt="Dr. Apurba Ganguly, founder of OPTM Healthcare"
                       className="relative w-full max-w-lg mx-auto rounded-2xl"
                       loading="eager"
                       width="500"
@@ -344,12 +310,33 @@ export default function PainManagementDelhiPage() {
               className="text-center mb-12"
             >
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-                What Happens When You Walk Into South Extension
+                What Happens at an OPTM Visit
               </h2>
               <p className="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto">
-                No 45-minute wait for a five-minute consult. No generic advice. We run the tests, read your biology, and give you a specific, honest plan — in one session at F-38, Block-F, South Extension-1.
+                No 45-minute wait for a five-minute consult. No generic advice. We run the tests, read your biology, and give you a specific, honest plan — in one session at any OPTM clinic.
               </p>
             </motion.div>
+
+            {/* Clinic locations */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+              {clinics.map((clinic) => (
+                <a
+                  key={clinic.key}
+                  href={clinic.href}
+                  className="block bg-white rounded-2xl p-6 shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
+                >
+                  <div className="flex items-center gap-2 mb-2">
+                    <MapPin className="w-5 h-5 text-blue-600" />
+                    <h3 className="text-lg font-bold text-gray-900">{clinic.name} Clinic</h3>
+                  </div>
+                  <p className="text-sm text-gray-600 leading-relaxed">{clinic.address}</p>
+                  <span className="mt-3 inline-flex items-center text-sm font-semibold text-blue-600">
+                    Visit the {clinic.name} clinic
+                    <ArrowRight className="w-4 h-4 ml-1" />
+                  </span>
+                </a>
+              ))}
+            </div>
 
             <motion.div
               variants={staggerContainer}
@@ -383,17 +370,89 @@ export default function PainManagementDelhiPage() {
                 </motion.div>
               ))}
             </motion.div>
+
+            {/* Published success rates by condition */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.6 }}
+              className="mt-16"
+            >
+              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3 text-center">
+                Success Rates by Condition
+              </h2>
+              <p className="text-base text-gray-600 max-w-3xl mx-auto text-center mb-8">
+                Outcomes recorded across our patient cohorts. Figures reflect patients who completed the
+                full protocol at an OPTM clinic.
+              </p>
+              <div className="overflow-x-auto">
+                <table className="w-full text-left border-collapse bg-white rounded-2xl shadow-lg border border-gray-100">
+                  <caption className="sr-only">
+                    Non-surgical pain treatment success rates by condition at OPTM Healthcare
+                  </caption>
+                  <thead>
+                    <tr className="bg-gray-50 border-b border-gray-200">
+                      <th scope="col" className="px-5 py-4 text-sm font-bold text-gray-900">Condition</th>
+                      <th scope="col" className="px-5 py-4 text-sm font-bold text-gray-900">Success Rate</th>
+                      <th scope="col" className="px-5 py-4 text-sm font-bold text-gray-900">Patients Treated</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {specialtyConditions.map((row) => (
+                      <tr key={row.condition} className="border-b border-gray-100 last:border-0">
+                        <th scope="row" className="px-5 py-4 text-sm font-semibold text-gray-900 text-left">
+                          <span aria-hidden="true" className="mr-2">{row.icon}</span>
+                          {row.condition}
+                        </th>
+                        <td className="px-5 py-4 text-sm font-bold text-blue-700">{row.success}</td>
+                        <td className="px-5 py-4 text-sm text-gray-600">{row.patients}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </motion.div>
           </div>
         </section>
 
         <LeadershipTestimonialsSection />
-        <DelhiFAQSection />
-        <LocalKeywordOptimizer city="Delhi" />
-        <DelhiSEOSection />
-        <RelatedLinksSection currentPage="delhi" location="Delhi" />
+        <section className="py-16 sm:py-20 bg-white">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8 text-center">
+              Common Questions About Pain Management
+            </h2>
+            <div className="space-y-4">
+              {faqs.map((faq, index) => (
+                <div key={index} className="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
+                  <button
+                    type="button"
+                    onClick={() => setExpandedFAQ(expandedFAQ === index ? null : index)}
+                    className="w-full flex items-center justify-between p-5 text-left"
+                    aria-expanded={expandedFAQ === index}
+                  >
+                    <span className="font-semibold text-gray-900 pr-4">{faq.question}</span>
+                    <span className="flex-shrink-0 text-blue-600 text-xl leading-none">
+                      {expandedFAQ === index ? '−' : '+'}
+                    </span>
+                  </button>
+                  {/* Always rendered, collapsed via `hidden`, so the static
+                      HTML carries the answers for search engines and LLMs. */}
+                  <div
+                    hidden={expandedFAQ !== index}
+                    className="px-5 pb-5 text-gray-600 leading-relaxed"
+                  >
+                    {faq.answer}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+        <RelatedLinksSection currentPage="pain-management" />
       </div>
 
-      
+
 
       <AppointmentModal
         isOpen={isBookingModalOpen}

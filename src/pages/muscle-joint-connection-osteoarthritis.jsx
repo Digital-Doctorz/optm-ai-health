@@ -90,7 +90,7 @@ export default function MuscleJointConnectionOsteoarthritis() {
       />
       <BreadcrumbSchema breadcrumbs={[
         { name: "Knee Pain", url: "/knee-pain" },
-        { name: "Understanding Osteoarthritis", url: "/understanding-osteoarthritis" },
+        { name: "Understanding Osteoarthritis", url: "/knee-osteoarthritis" },
         { name: "Muscle-Joint Connection in OA", url: "/muscle-joint-connection-osteoarthritis" }
       ]} />
       <PageSchema
@@ -99,7 +99,7 @@ export default function MuscleJointConnectionOsteoarthritis() {
         dateModified="2026-09-13"
         breadcrumbs={[
           { name: "Pain Management", url: "/treatments" },
-          { name: "Understanding Conditions", url: "/conditions" },
+          { name: "Understanding Conditions", url: "/treatments" },
           { name: "Muscle-Joint Connection in Osteoarthritis", url: "/muscle-joint-connection-osteoarthritis" }
         ]}
         faqs={faqs.map(f => ({ q: f.q, a: f.a }))}
@@ -559,7 +559,7 @@ export default function MuscleJointConnectionOsteoarthritis() {
                   {faq.q}
                   <span className="text-green-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
                 </button>
-                {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed text-sm">{faq.a}</div>}
+                <div hidden={openFaq !== i} className="px-6 pb-5 text-gray-600 leading-relaxed text-sm">{faq.a}</div>
               </div>
             ))}
           </div>

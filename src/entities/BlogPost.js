@@ -1,5 +1,3 @@
-import { base44 } from '@/api/base44Client';
-
 // Lazy-load blog data — only fetched when BlogPost methods are actually called
 let _blogDataPromise = null;
 function getBlogData() {
@@ -691,7 +689,7 @@ function normalizePost(post) {
     authorTitle: post.authorTitle || 'Chief Scientist & Founder, OPTM Healthcare',
     authorImage: post.authorImage || (
       (post.authorName || '').includes('Apurba Ganguly')
-        ? 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png'
+        ? 'https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png'
         : 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&q=80'
     ),
     tldr: post.tldr || (CONTENT_MAP[post.slug]?.tldr) || [
@@ -713,52 +711,29 @@ function normalizePost(post) {
     ],
     // High-authority visuals
     diagramUrl: post.diagramUrl || 'https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80',
-    doctorImageUrl: post.doctorImageUrl || 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png',
+    doctorImageUrl: post.doctorImageUrl || 'https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png',
     patientImageUrl: post.patientImageUrl || 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'
   };
   return normalized;
 }
 
 const BlogPost = {
-  list: async (sortBy = '-publicationDate') => {
+  /**
+   * Returns every post from the local JSON source.
+   *
+   * This used to race `base44.entities.BlogPost.list()` against a 1s timeout.
+   * That backend is retired (404), so the call only ever produced a failed
+   * request per page load; the local JSON is now the single source of truth.
+   */
+  list: async () => {
     try {
       const blogData = await getBlogData();
-      // Build local data immediately (avoids hanging on API timeout during prerender)
-      // Only posts defined in blog-posts.json have prerendered HTML pages, so we
-      // exclude legacy fallback slugs here to avoid broken links on the /blog index.
-      const localPosts = blogData.map(post => normalizePost(post));
+      const localPosts = blogData.map((post) => normalizePost(post));
       localPosts.sort((a, b) => b.publicationDate - a.publicationDate);
-
-      // Try API call with 1-second timeout; fall back to local data if it hangs
-      try {
-        if (base44?.entities?.BlogPost) {
-          const apiPosts = await Promise.race([
-            base44.entities.BlogPost.list(sortBy),
-            new Promise((_, reject) => setTimeout(() => reject(new Error('API timeout')), 1000))
-          ]);
-          if (apiPosts && apiPosts.length > 0) {
-            const localSlugs = new Set(blogData.map(p => p.slug));
-            const normalizedApi = apiPosts
-              .map(post => normalizePost(post))
-              .filter(p => localSlugs.has(p.slug));
-            const merged = [...localPosts];
-            normalizedApi.forEach(ap => {
-              if (!merged.find(m => m.slug === ap.slug)) {
-                merged.push(ap);
-              }
-            });
-            return merged.sort((a, b) => b.publicationDate - a.publicationDate);
-          }
-        }
-      } catch (e) {
-        console.warn('[BlogPost] API fetch failed/expired, using local data:', e.message);
-      }
-
       return localPosts;
     } catch (error) {
       console.error('[BlogPost] Error in list:', error);
-      const fallbackData = await getBlogData();
-      return fallbackData.map(post => normalizePost(post));
+      return [];
     }
   },
 
@@ -805,7 +780,7 @@ function getFallbackPosts() {
       "readTime": "10 min read",
       "authorName": "Dr. Apurba Ganguly",
       "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
-      "authorImage": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png"
+      "authorImage": "https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
     },
     {
       "id": "2",
@@ -818,7 +793,7 @@ function getFallbackPosts() {
       "readTime": "12 min read",
       "authorName": "Dr. Apurba Ganguly",
       "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
-      "authorImage": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png"
+      "authorImage": "https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
     },
     {
       "id": "3",
@@ -844,7 +819,7 @@ function getFallbackPosts() {
       "readTime": "15 min read",
       "authorName": "Dr. Apurba Ganguly",
       "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
-      "authorImage": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png"
+      "authorImage": "https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
     },
     {
       "id": "5",
@@ -870,7 +845,7 @@ function getFallbackPosts() {
       "readTime": "11 min read",
       "authorName": "Dr. Apurba Ganguly",
       "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
-      "authorImage": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png"
+      "authorImage": "https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
     },
     {
       "id": "7",
@@ -922,7 +897,7 @@ function getFallbackPosts() {
       "readTime": "18 min read",
       "authorName": "Dr. Apurba Ganguly",
       "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
-      "authorImage": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png"
+      "authorImage": "https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
     },
     {
       "id": "11",

@@ -21,32 +21,37 @@ export default function EmailCaptureForm({
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
+  const [submitError, setSubmitError] = useState(null);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     setIsSubmitting(true);
 
-    // FormSubmit.co integration
+    // FormSubmit.co integration. NOTE: posts lead PII (name, email, phone,
+    // city) to a third-party relay — the endpoint is the existing one and is
+    // intentionally unchanged here, but it should move to a first-party
+    // backend before this form handles regulated health data.
     const form = e.target;
-    const formData = new FormData(form);
-    
+    const payload = new FormData(form);
+
     try {
-      await fetch(form.action, {
+      const response = await fetch(form.action, {
         method: 'POST',
-        body: formData,
-        headers: { 'Accept': 'application/json' }
+        body: payload,
+        headers: { 'Accept': 'application/json' },
       });
-      
+
+      if (!response.ok) {
+        throw new Error(`Lead form failed with HTTP ${response.status}`);
+      }
+
       setIsSuccess(true);
       setFormData({ name: '', email: '', phone: '', city: '', condition: '', consent: false });
-      
-      // Redirect after 2 seconds
-      setTimeout(() => {
-        window.location.href = form._next || '/blog';
-      }, 2000);
     } catch (error) {
+      // A network error still means the browser may have completed the POST
+      // after a redirect; report it as unknown rather than claiming success.
       console.error('Form submission error:', error);
-      alert('There was an error submitting the form. Please try again.');
+      setSubmitError('We could not submit that. Please try again, or call +91-9555-9555-95.');
     } finally {
       setIsSubmitting(false);
     }
@@ -67,7 +72,7 @@ export default function EmailCaptureForm({
           <Download className="w-8 h-8 text-white" />
         </div>
         <h3 className="text-2xl font-bold text-gray-900 mb-2">Thank You!</h3>
-        <p className="text-gray-700 mb-4">Your guide is being prepared. Redirecting you now...</p>
+        <p className="text-gray-700 mb-4">Your guide is being prepared and sent to your inbox shortly.</p>
       </div>
     );
   }
@@ -86,8 +91,14 @@ export default function EmailCaptureForm({
         </p>
       </div>
 
-      <form 
-        action="https://formsubmit.co/digitaldoctors.sales@gmail.com" 
+      {submitError && (
+        <div role="alert" className="mb-4 rounded-lg border border-red-200 bg-red-50 p-3 text-sm text-red-700">
+          {submitError}
+        </div>
+      )}
+
+      <form
+        action="https://formsubmit.co/digitaldoctors.sales@gmail.com"
         method="POST"
         onSubmit={handleSubmit}
         className="space-y-4"

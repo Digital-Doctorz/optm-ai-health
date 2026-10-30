@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ChevronDown, MessageCircleQuestion } from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 
 /**
  * FAQ Accordion Component with Schema Support
@@ -70,24 +70,22 @@ export default function BlogFAQAccordion({ faqs = [] }) {
                 </div>
               </button>
               
-              <AnimatePresence>
-                {openIndex === index && (
-                  <motion.div
-                    initial={{ height: 0, opacity: 0 }}
-                    animate={{ height: 'auto', opacity: 1 }}
-                    exit={{ height: 0, opacity: 0 }}
-                    transition={{ duration: 0.3, ease: 'easeInOut' }}
-                    className="overflow-hidden"
-                  >
-                    <div className="px-5 md:px-6 pb-6 pt-1">
-                      <div className="w-10 h-1 bg-green-200 rounded-full mb-4" />
-                      <p className="text-slate-600 font-medium text-base md:text-lg leading-relaxed">
-                        {faq.answer}
-                      </p>
-                    </div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
+              {/* Answer stays in the DOM when collapsed so the prerendered
+                  HTML contains the full Q&A for search engines and LLMs. */}
+              <motion.div
+                initial={false}
+                animate={openIndex === index ? { height: 'auto', opacity: 1 } : { height: 0, opacity: 0 }}
+                transition={{ duration: 0.3, ease: 'easeInOut' }}
+                aria-hidden={openIndex !== index}
+                className="overflow-hidden"
+              >
+                <div className="px-5 md:px-6 pb-6 pt-1">
+                  <div className="w-10 h-1 bg-green-200 rounded-full mb-4" />
+                  <p className="text-slate-600 font-medium text-base md:text-lg leading-relaxed">
+                    {faq.answer}
+                  </p>
+                </div>
+              </motion.div>
             </motion.div>
           ))}
         </div>

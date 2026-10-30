@@ -11,6 +11,24 @@ import { getCitySuffixAliases } from './constants.js';
 
 /** @type {Record<string, {question: string, answer: string}[]>} */
 export const FAQ_BY_PATH = {
+  '/pain-management': [
+    {
+      question: 'What makes OPTM different from other pain clinics in India?',
+      answer: 'We use AI muscle testing and 60+ biomarker analysis to find why you hurt, not just to dull it. That work has helped over 100,000 patients, and 89% of those told surgery was their only option skip it.',
+    },
+    {
+      question: 'How effective is the treatment for chronic conditions?',
+      answer: '97% for chronic back pain, 95% for knee arthritis. We treat the biology underneath the pain — not another round of pills.',
+    },
+    {
+      question: 'Where are OPTM clinics located in India?',
+      answer: 'Three clinics: Delhi (F-38, Block-F, South Extension-1), Kolkata (145, Rash Behari Avenue, Gariahat) and Panchkula (1003, Sector 11). The same protocol is available at all three.',
+    },
+    {
+      question: 'Do you offer consultations for back pain?',
+      answer: 'Yes, we specialise in non-surgical back pain treatment using AI diagnostics and phytotherapy.',
+    },
+  ],
   '/': [
     {
       question: 'What is non-surgical pain management?',
