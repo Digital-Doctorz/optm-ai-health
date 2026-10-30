@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { Plus, Minus, HelpCircle } from 'lucide-react';
 
 export default function FAQSection() {
@@ -71,23 +71,23 @@ export default function FAQSection() {
                 )}
               </button>
               
-              <AnimatePresence>
-                {activeIndex === index && (
-                  <motion.div
-                    initial={{ height: 0, opacity: 0 }}
-                    animate={{ height: "auto", opacity: 1 }}
-                    exit={{ height: 0, opacity: 0 }}
-                    transition={{ duration: 0.3 }}
-                    itemScope
-                    itemProp="acceptedAnswer"
-                    itemType="https://schema.org/Answer"
-                  >
-                    <div className="px-6 pb-6 pt-0 text-muted-foreground leading-relaxed border-t border-border/50 mt-2">
-                      <div itemProp="text" className="pt-4 text-sm sm:text-base prose prose-sm sm:prose-base dark:prose-invert voice-answer speakable" dangerouslySetInnerHTML={{ __html: faq.answer }} />
-                    </div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
+              {/* Answers stay in the DOM when collapsed (height 0) so the
+                  prerendered HTML carries the full Q&A — not just questions —
+                  for search engines and LLM crawlers. */}
+              <motion.div
+                initial={false}
+                animate={activeIndex === index ? { height: "auto", opacity: 1 } : { height: 0, opacity: 0 }}
+                transition={{ duration: 0.3 }}
+                aria-hidden={activeIndex !== index}
+                className="overflow-hidden"
+                itemScope
+                itemProp="acceptedAnswer"
+                itemType="https://schema.org/Answer"
+              >
+                <div className="px-6 pb-6 pt-0 text-muted-foreground leading-relaxed border-t border-border/50 mt-2">
+                  <div itemProp="text" className="pt-4 text-sm sm:text-base prose prose-sm sm:prose-base dark:prose-invert voice-answer speakable" dangerouslySetInnerHTML={{ __html: faq.answer }} />
+                </div>
+              </motion.div>
             </div>
           ))}
         </div>

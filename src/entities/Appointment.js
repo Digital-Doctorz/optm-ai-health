@@ -1,110 +1,76 @@
-import { base44 } from '../api/base44Client';
+/**
+ * Appointment — local storage repository.
+ *
+ * The Base44 entity API this used to call is retired (404). Appointments are
+ * now persisted in the browser only. This is not a booking backend: it exists
+ * so the (now removed) admin dashboard and any local form flow can round-trip
+ * data without a server.
+ */
 
-// Helper for localStorage fallback
 const STORAGE_KEY = 'optm_appointments';
 
-const getLocalAppointments = () => {
-  const data = localStorage.getItem(STORAGE_KEY);
-  return data ? JSON.parse(data) : [];
-};
+function readStore() {
+  try {
+    const raw = typeof window !== 'undefined' ? window.localStorage.getItem(STORAGE_KEY) : null;
+    const parsed = raw ? JSON.parse(raw) : [];
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
 
-const saveLocalAppointments = (appointments) => {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(appointments));
-};
+function writeStore(appointments) {
+  try {
+    if (typeof window !== 'undefined') {
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(appointments));
+    }
+  } catch {
+    // Storage may be unavailable (private mode / quota). Nothing to do.
+  }
+}
+
+function recordDate(record) {
+  return new Date(record.created_date || record.appointmentDate || 0).getTime() || 0;
+}
 
 const Appointment = {
-  list: async (sort = '-created_date') => {
-    try {
-      // Prioritize Base44 if entities are available
-      if (base44.entities && base44.entities.Appointment) {
-        // If user is admin, they might need service role access to see all
-        const client = base44.asServiceRole || base44;
-        return await client.entities.Appointment.list({ sort });
-      }
-    } catch (e) {
-      console.warn('Base44 Appointment.list failed, using local storage:', e.message);
-    }
-    
-    // Fallback to localStorage
-    const local = getLocalAppointments();
-    return local.sort((a, b) => new Date(b.created_date || b.appointmentDate) - new Date(a.created_date || a.appointmentDate));
+  list: async () => {
+    const local = readStore();
+    return local.sort((a, b) => recordDate(b) - recordDate(a));
   },
 
   create: async (data) => {
-    const newRecord = {
+    const local = readStore();
+    const record = {
       ...data,
+      id: data.id || `local-${Date.now()}`,
       status: data.status || 'Pending',
-      created_date: new Date().toISOString(),
+      created_date: data.created_date || new Date().toISOString(),
     };
-
-    try {
-      if (base44.entities && base44.entities.Appointment) {
-        return await base44.entities.Appointment.create(newRecord);
-      }
-    } catch (e) {
-      console.warn('Base44 Appointment.create failed, saving locally:', e.message);
-    }
-
-    // Fallback to localStorage
-    const local = getLocalAppointments();
-    const withId = { ...newRecord, id: newRecord.id || `local-${Date.now()}` };
-    local.push(withId);
-    saveLocalAppointments(local);
-    return withId;
+    local.push(record);
+    writeStore(local);
+    return record;
   },
 
   update: async (id, data) => {
-    try {
-      if (base44.entities && base44.entities.Appointment) {
-        const client = base44.asServiceRole || base44;
-        return await client.entities.Appointment.update(id, data);
-      }
-    } catch (e) {
-      console.warn('Base44 Appointment.update failed, updating locally:', e.message);
-    }
-
-    // Fallback to localStorage
-    const local = getLocalAppointments();
-    const index = local.findIndex(a => (a.id === id || a.appointmentId === id));
-    if (index !== -1) {
-      local[index] = { ...local[index], ...data, updated_date: new Date().toISOString() };
-      saveLocalAppointments(local);
-      return local[index];
-    }
-    return null;
+    const local = readStore();
+    const index = local.findIndex((a) => a.id === id || a.appointmentId === id);
+    if (index === -1) return null;
+    local[index] = { ...local[index], ...data, updated_date: new Date().toISOString() };
+    writeStore(local);
+    return local[index];
   },
 
   delete: async (id) => {
-    try {
-      if (base44.entities && base44.entities.Appointment) {
-        const client = base44.asServiceRole || base44;
-        await client.entities.Appointment.delete(id);
-        return;
-      }
-    } catch (e) {
-      console.warn('Base44 Appointment.delete failed, deleting locally:', e.message);
-    }
-
-    // Fallback to localStorage
-    const local = getLocalAppointments();
-    const filtered = local.filter(a => (a.id !== id && a.appointmentId !== id));
-    saveLocalAppointments(filtered);
+    const local = readStore();
+    writeStore(local.filter((a) => a.id !== id && a.appointmentId !== id));
   },
 
   get: async (id) => {
-    try {
-      if (base44.entities && base44.entities.Appointment) {
-        return await base44.entities.Appointment.get(id);
-      }
-    } catch (e) {
-      console.warn('Base44 Appointment.get failed, fetching locally:', e.message);
-    }
-
-    const local = getLocalAppointments();
-    return local.find(a => (a.id === id || a.appointmentId === id)) || null;
-  }
+    const local = readStore();
+    return local.find((a) => a.id === id || a.appointmentId === id) || null;
+  },
 };
 
 export { Appointment };
 export default Appointment;
-

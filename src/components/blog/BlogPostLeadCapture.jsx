@@ -12,22 +12,29 @@ export default function BlogPostLeadCapture({ articleTitle, slug }) {
     condition: ''
   });
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [submitError, setSubmitError] = useState(null);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    
+    setSubmitError(null);
+
     // Submit to FormSubmit.co
     const form = e.target;
     const data = new FormData(form);
-    
+
     try {
-      await fetch('https://formsubmit.co/digitaldoctors.sales@gmail.com', {
+      const response = await fetch('https://formsubmit.co/digitaldoctors.sales@gmail.com', {
         method: 'POST',
-        body: data
+        body: data,
+        headers: { 'Accept': 'application/json' },
       });
-      
+
+      if (!response.ok) {
+        throw new Error(`Lead form failed with HTTP ${response.status}`);
+      }
+
       setIsSubmitted(true);
-      
+
       // Track conversion
       if (window.gtag) {
         window.gtag('event', 'lead_capture', {
@@ -37,6 +44,7 @@ export default function BlogPostLeadCapture({ articleTitle, slug }) {
       }
     } catch (error) {
       console.error('Form submission error:', error);
+      setSubmitError('We could not submit that. Please try again, or call +91-9555-9555-95.');
     }
   };
 
@@ -58,6 +66,12 @@ export default function BlogPostLeadCapture({ articleTitle, slug }) {
           <h2 className="text-3xl font-bold mb-2">Download Complete Guide (FREE)</h2>
           <p className="text-blue-100">Get the full treatment protocol, timeline, and patient success stories sent to your email.</p>
         </div>
+
+        {submitError && (
+          <div role="alert" className="mb-4 rounded-lg border border-white/40 bg-white/15 p-3 text-sm text-white">
+            {submitError}
+          </div>
+        )}
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <input type="hidden" name="_subject" value={`New Lead: ${articleTitle}`} />

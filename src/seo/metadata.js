@@ -23,9 +23,11 @@ import {
   shouldIndexPage as _shouldIndex,
   normalizePath,
   toCanonicalPath,
+  getCitySuffixAliases,
   truncate,
   canonicalUrl,
 } from './constants.js';
+import { PAGE_KEYWORD_MAP } from './keywords.js';
 
 const DEFAULT_TITLE = `${SITE_NAME} | Non-Surgical Pain Management Clinics in India`;
 const DEFAULT_DESCRIPTION =
@@ -46,12 +48,24 @@ export function getTitle(path, pageData = {}) {
   if (STATIC_TITLES[canonicalKey]) return STATIC_TITLES[canonicalKey];
   if (STATIC_TITLES[p]) return STATIC_TITLES[p];
   if (pageData.title) {
-    const suffix = ` — ${SITE_NAME}`;
-    const composed = `${pageData.title}${suffix}`;
-    if (composed.length <= MAX_TITLE) return composed;
-    // Truncate the title part so the suffix is always intact
-    const maxTitlePart = MAX_TITLE - suffix.length - 1;
-    return pageData.title.slice(0, maxTitlePart).trimEnd() + '…' + suffix;
+    // pageData titles (blog posts) already carry their own branding: only
+    // append the site name when it is missing, and never slice mid-word.
+    const raw = String(pageData.title).trim();
+    if (raw.length === 0) return DEFAULT_TITLE;
+    if (raw.includes(SITE_NAME)) {
+      if (raw.length <= MAX_TITLE) return raw;
+      const keep = raw.lastIndexOf(SITE_NAME);
+      const trimmed = raw.slice(0, keep).trimEnd().replace(/[,:;\u2013\u2014|-]+$/, '');
+      return trimmed + ' \u2014 ' + SITE_NAME;
+    }
+    const suffix = ' \u2014 ' + SITE_NAME;
+    if (raw.length + suffix.length <= MAX_TITLE) return raw + suffix;
+    if (raw.length <= MAX_TITLE) return raw;
+    const budget = MAX_TITLE - suffix.length - 1;
+    let cut = raw.slice(0, budget);
+    const lastSpace = cut.lastIndexOf(' ');
+    if (lastSpace > Math.floor(budget * 0.6)) cut = cut.slice(0, lastSpace);
+    return cut.replace(/[,:;\u2013\u2014-]+$/, '') + '\u2026' + suffix;
   }
   return DEFAULT_TITLE;
 }
@@ -70,11 +84,31 @@ export function getDescription(path, pageData = {}) {
 
 /**
  * Return the per-route keywords string.
+ *
+ * Resolution order:
+ *   1. KEYWORDS_BY_PATH at the canonical path
+ *   2. KEYWORDS_BY_PATH at a legacy city-suffixed alias of the path
+ *   3. PAGE_KEYWORD_MAP (the centralized keyword reference in keywords.js)
+ *   4. the site-wide fallback list
+ *
+ * Every lookup is canonicalised first — the raw pathname can be a legacy
+ * PascalCase or city-suffixed URL, while the keys in these maps use either the
+ * current canonical path or one of its aliases.
  */
 export function getKeywords(path, pageData = {}) {
-  const p = normalizePath(path);
-  if (KEYWORDS_BY_PATH[p]) return KEYWORDS_BY_PATH[p];
+  const canonical = toCanonicalPath(path);
+
+  if (KEYWORDS_BY_PATH[canonical]) return KEYWORDS_BY_PATH[canonical];
+
+  for (const alias of getCitySuffixAliases(canonical)) {
+    if (KEYWORDS_BY_PATH[alias]) return KEYWORDS_BY_PATH[alias];
+  }
+
   if (pageData.keywords) return pageData.keywords;
+
+  const mapped = PAGE_KEYWORD_MAP[canonical];
+  if (mapped && mapped.length) return mapped.join(', ');
+
   return DEFAULT_KEYWORDS;
 }
 

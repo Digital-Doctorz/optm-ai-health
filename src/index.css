@@ -122,6 +122,8 @@ button:focus-visible {
     --popover-foreground: 155 40% 10%;
     --primary: 158 100% 29%;
     --primary-foreground: 0 0% 100%;
+    --primary-fixed: 158 72% 88%;
+    --primary-container: 158 100% 24%;
     --secondary: 160 84% 39%;
     --secondary-foreground: 0 0% 100%;
     --muted: 150 20% 92%;
@@ -157,6 +159,8 @@ button:focus-visible {
     --popover-foreground: 0 0% 98%;
     --primary: 160 84% 39%;
     --primary-foreground: 0 0% 100%;
+    --primary-fixed: 158 72% 90%;
+    --primary-container: 160 84% 28%;
     --secondary: 158 64% 52%;
     --secondary-foreground: 0 0% 100%;
     --muted: 145 20% 20%;

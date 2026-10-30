@@ -623,11 +623,14 @@ export default function SciaticaTreatmentDelhi() {
                     )}
                   </button>
                   
-                  {expandedFaq === index && (
-                    <div className="px-6 py-4 bg-indigo-50 border-t border-gray-200">
-                      <p className="text-gray-700 leading-relaxed">{faq.answer}</p>
-                    </div>
-                  )}
+                  {/* Always rendered, collapsed via `hidden`, so the static
+                      HTML carries the answers for search engines and LLMs. */}
+                  <div
+                    hidden={expandedFaq !== index}
+                    className="px-6 py-4 bg-indigo-50 border-t border-gray-200"
+                  >
+                    <p className="text-gray-700 leading-relaxed">{faq.answer}</p>
+                  </div>
                 </motion.div>
               ))}
             </div>

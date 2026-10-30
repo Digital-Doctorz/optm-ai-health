@@ -188,7 +188,7 @@ export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX } = {}
 
             <div className="relative z-10 h-full w-full">
               <img
-                src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png"
+                src="https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
                 alt="Dr. Apurba Ganguly, Founder of OPTM Healthcare"
                 width={600}
                 height={580}

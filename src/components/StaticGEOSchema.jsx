@@ -24,7 +24,7 @@ export default function StaticGEOSchema() {
           "url": "https://optmhealthcare.com",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png"
+            "url": "https://optmhealthcare.com/media/386566375_image-c049a694.png"
           },
           "description": "OPTM Healthcare is India's leading non-surgical pain management and musculoskeletal treatment center. Using AI-powered diagnosis, the BioMusculo Index, and advanced phytotherapy, OPTM treats knee osteoarthritis, slipped disc, sciatica, frozen shoulder, cervical spondylosis, and 30+ other conditions without surgery.",
           "telephone": "+91-9555-9555-95",
@@ -95,9 +95,9 @@ export default function StaticGEOSchema() {
         // ── MEDICAL CLINICS ───────────────────────────────────────────
         {
           "@type": "MedicalClinic",
-          "@id": "https://optmhealthcare.com/pain-management-delhi#clinic",
+          "@id": "https://optmhealthcare.com/delhi#clinic",
           "name": "OPTM Healthcare - Delhi",
-          "url": "https://optmhealthcare.com/pain-management-delhi",
+          "url": "https://optmhealthcare.com/delhi",
           "telephone": "+91-11-4059-5555",
           "address": {
             "@type": "PostalAddress",
@@ -126,9 +126,9 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "MedicalClinic",
-          "@id": "https://optmhealthcare.com/pain-management-kolkata#clinic",
+          "@id": "https://optmhealthcare.com/kolkata#clinic",
           "name": "OPTM Healthcare - Kolkata",
-          "url": "https://optmhealthcare.com/pain-management-kolkata",
+          "url": "https://optmhealthcare.com/kolkata",
           "telephone": "+91-33-4008-5555",
           "address": {
             "@type": "PostalAddress",
@@ -151,9 +151,9 @@ export default function StaticGEOSchema() {
         },
         {
           "@type": "MedicalClinic",
-          "@id": "https://optmhealthcare.com/pain-management-panchkula#clinic",
+          "@id": "https://optmhealthcare.com/panchkula#clinic",
           "name": "OPTM Healthcare - Panchkula",
-          "url": "https://optmhealthcare.com/pain-management-panchkula",
+          "url": "https://optmhealthcare.com/panchkula",
           "telephone": "+91-99886-23407",
           "address": {
             "@type": "PostalAddress",

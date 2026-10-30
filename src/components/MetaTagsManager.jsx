@@ -1,47 +1,24 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { getTitle as getPageTitle, getDescription as getPageDescription } from '@/seo/metadata';
-import { shouldIndexPage, normalizePath, SITE_BASE_URL } from '@/seo/constants';
+import { getTitle as getPageTitle, getDescription as getPageDescription, getKeywords as getPageKeywords } from '@/seo/metadata';
+import { shouldIndexPage, normalizePath, canonicalUrl as canonicalUrlFor } from '@/seo/constants';
 
-// Keywords lookup — titles & descriptions come from seoConfig.js
+/**
+ * Keywords lookup — titles, descriptions and keywords resolve through
+ * src/seo/metadata.js so the client-side tags always match the pre-rendered
+ * ones. This map only covers routes whose canonical keyword set differs from
+ * the shared KEYWORDS_BY_PATH / PAGE_KEYWORD_MAP sources.
+ */
 const pageKeywords = {
   '/': { keywords: 'ai pain management, chronic pain treatment india, natural pain relief, biomarker diagnostics, non surgical pain management, back pain treatment, knee pain specialist' },
 
-  '/pain-management-delhi': { keywords: 'pain management delhi, pain clinic safdarjung, non surgical treatment delhi, knee pain delhi, slipped disc delhi' },
-  '/pain-management-kolkata': { keywords: 'pain management kolkata, pain clinic gariahat, non surgical treatment kolkata, knee pain kolkata, slipped disc kolkata' },
-  '/pain-management-panchkula': { keywords: 'pain management panchkula, pain clinic panchkula, chronic pain treatment panchkula, knee pain specialist panchkula, chandigarh pain clinic' },
   '/degenerative-disc-disease': { keywords: 'degenerative disc disease treatment, slipped disc treatment india, herniated disc non surgical, disc disease specialist india' },
   '/sciatica': { keywords: 'sciatica treatment india, sciatic nerve pain relief, non surgical sciatica, leg pain numbness treatment' },
   '/cervical-spondylosis': { keywords: 'cervical spondylosis treatment, neck pain treatment india, cervical disc disease, non surgical neck treatment' },
-  '/chronic-back-pain-treatment-delhi': { keywords: 'chronic back pain treatment delhi, back pain specialist delhi, lower back pain delhi, non surgical back treatment delhi' },
   '/fibrosis-therapy': { keywords: 'fibrosis therapy, soft tissue fibrosis treatment, scar tissue treatment india' },
-  '/best-slipped-disc-treatment-delhi': { keywords: 'slipped disc treatment delhi, herniated disc delhi, best disc treatment delhi, non surgical disc delhi' },
-  '/best-slipped-disc-treatment-kolkata': { keywords: 'slipped disc treatment kolkata, herniated disc kolkata, disc treatment gariahat, non surgical spine kolkata' },
-  '/best-slipped-disc-treatment-panchkula': { keywords: 'slipped disc treatment panchkula, herniated disc panchkula, back pain specialist panchkula, non surgical disc treatment' },
-  '/knee-joint-degeneration-therapy-delhi': { keywords: 'knee degeneration therapy delhi, knee osteoarthritis delhi, avoid knee replacement delhi, knee pain specialist delhi' },
-  '/knee-joint-degeneration-therapy-kolkata': { keywords: 'knee degeneration therapy kolkata, knee osteoarthritis kolkata, knee pain treatment kolkata, avoid knee surgery kolkata' },
-  '/knee-joint-degeneration-therapy-panchkula': { keywords: 'knee treatment panchkula, knee osteoarthritis panchkula, joint pain panchkula, knee specialist panchkula' },
-  '/delhi-osteoarthritis-clinic': { keywords: 'osteoarthritis clinic delhi, knee oa treatment delhi, best osteoarthritis specialist delhi, non surgical oa delhi' },
-  '/kolkata-osteoarthritis-clinic': { keywords: 'osteoarthritis clinic kolkata, knee oa treatment kolkata, best osteoarthritis specialist kolkata' },
   '/avoid-knee-surgery-protocol': { keywords: 'avoid knee surgery, knee replacement alternative, non surgical knee protocol, knee pain without surgery india' },
-  '/frozen-shoulder-therapy-delhi': { keywords: 'frozen shoulder therapy delhi, adhesive capsulitis delhi, shoulder pain treatment delhi, shoulder mobility delhi' },
-  '/frozen-shoulder-therapy-kolkata': { keywords: 'frozen shoulder therapy kolkata, adhesive capsulitis kolkata, shoulder pain kolkata, shoulder specialist kolkata' },
-  '/frozen-shoulder-therapy-panchkula': { keywords: 'frozen shoulder panchkula, adhesive capsulitis panchkula, shoulder pain panchkula' },
-  '/chronic-back-pain-treatment-kolkata': { keywords: 'chronic back pain treatment kolkata, back pain specialist kolkata, lower back pain kolkata' },
-  '/chronic-back-pain-treatment-panchkula': { keywords: 'back pain treatment panchkula, chronic back pain panchkula, spine specialist panchkula' },
-  '/sciatica-treatment-panchkula': { keywords: 'sciatica treatment panchkula, sciatic nerve pain panchkula, leg pain panchkula' },
-  '/fibrosis-massage-delhi': { keywords: 'fibrosis massage delhi, scar tissue treatment delhi, fibrosis therapy delhi' },
-  '/fibrosis-massage-kolkata': { keywords: 'fibrosis massage kolkata, scar tissue treatment kolkata, fibrosis therapy kolkata' },
-  '/fibrosis-massage-safety': { keywords: 'fibrosis massage safety, fibrosis therapy guide, scar tissue massage safety' },
-  '/varicose-vein-relief-delhi': { keywords: 'varicose vein treatment delhi, non surgical vein treatment delhi, vein specialist delhi' },
-  '/varicose-vein-relief-kolkata': { keywords: 'varicose vein treatment kolkata, non surgical vein treatment kolkata, vein specialist kolkata' },
-  '/pcos-natural-treatment-delhi': { keywords: 'pcos natural treatment delhi, pcos specialist delhi, hormone free pcos relief delhi, polycystic ovary delhi' },
-  '/pcos-natural-treatment-kolkata': { keywords: 'pcos natural treatment kolkata, pcos specialist kolkata, hormone free pcos kolkata' },
-  '/urinary-incontinence-clinic-delhi': { keywords: 'urinary incontinence delhi, bladder control treatment delhi, pelvic floor therapy delhi' },
-  '/urinary-incontinence-clinic-kolkata': { keywords: 'urinary incontinence kolkata, bladder control treatment kolkata, pelvic floor therapy kolkata' },
-  '/clinic-for-ankle-heel-spur-kolkata': { keywords: 'heel spur treatment kolkata, ankle pain kolkata, plantar fasciitis kolkata, heel spur clinic kolkata' },
   '/ai-powered-diagnosis': { keywords: 'ai pain diagnosis, machine learning musculoskeletal, ai medical diagnosis india, smart pain diagnosis' },
-  '/advanced-phytotherapy': { keywords: 'advanced phytotherapy, plant based pain treatment, phytotherapy india, natural anti-inflammatory therapy' },
+  '/advanced-phytotherapy': { keywords: 'advanced phytotherapy, plant based pain treatment, phytotherapy india, natural anti inflammatory therapy' },
   '/biomarker-diagnostics': { keywords: 'biomarker diagnostics pain, precision medicine pain, inflammatory biomarkers, pain blood tests india' },
   '/plant-based-muscle-healing-study': { keywords: 'plant based muscle healing, phytotherapy clinical study, natural muscle healing research, optm research' },
   '/our-process': { keywords: 'optm treatment process, non surgical treatment steps, ai guided pain treatment, how optm works' },
@@ -59,13 +36,8 @@ const pageKeywords = {
   '/ai-powered-pain-management': { keywords: 'ai powered pain management, machine learning pain treatment, smart pain diagnosis india' },
   '/ai-pain-diagnosis-test': { keywords: 'free pain diagnosis test, ai pain test, identify pain cause, online pain assessment india' },
   '/sitemap': { keywords: 'optm healthcare sitemap, all pages optm' },
-  '/local-seo-dashboard': { keywords: '' },
-  '/AppointmentDashboard': { keywords: '' },
-  '/LanguageTest': { keywords: '' },
-  '/LlmsTxt': { keywords: '' },
-  '/directory-submission': { keywords: '' },
-  '/google-business-setup': { keywords: '' },
   '/bio-musculo-index': { keywords: 'biomusculo index, bmi optm, ai musculoskeletal diagnosis' },
+
   // Knee cluster
   '/knee-pain': { keywords: 'knee pain treatment india, knee pain without surgery, knee pain specialist, knee pain doctor india' },
   '/non-surgical-knee-guide': { keywords: 'non surgical knee guide, avoid knee surgery india, knee replacement alternative, knee treatment guide' },
@@ -82,8 +54,13 @@ const pageKeywords = {
   '/knee-oa-reversal': { keywords: 'knee oa reversal protocol, reverse knee osteoarthritis, clinical knee oa treatment, avoid knee surgery' },
   '/regenerative-medicine': { keywords: 'regenerative medicine pain, natural tissue regeneration, non surgical regenerative treatment india' },
   '/non-surgical-treatments': { keywords: 'non surgical pain treatments india, all pain treatment options, pain treatment without surgery india' },
-  '/Dr-Apurba-Ganguly': { keywords: 'dr apurba ganguly, optm founder, pain management specialist india, rose of paracelsus' },
   '/dr-apurba-ganguly': { keywords: 'dr apurba ganguly, optm founder, pain management specialist india, rose of paracelsus' },
+
+  // Internal tool pages — no keywords, noindex
+  '/directory-submission': { keywords: '' },
+  '/google-business-setup': { keywords: '' },
+  '/language-test': { keywords: '' },
+  '/llms-txt': { keywords: '' },
 };
 
 export default function MetaTagsManager() {
@@ -111,15 +88,34 @@ export default function MetaTagsManager() {
 
   useEffect(() => {
     const currentPath = normalizePath(location.pathname);
+
+    // Blog posts carry their own title/description/canonical/OG from
+    // src/data/blog-posts.json. Those values live ONLY in the pre-rendered
+    // HTML: this component has no post data, so running the generic lookup
+    // here would overwrite every blog post with the site-wide default title
+    // after hydration. Leave the static values untouched.
+    if (currentPath.startsWith('/blog/')) {
+      let robotsMeta = document.getElementById('global-robots-meta');
+      if (!robotsMeta) {
+        robotsMeta = document.createElement('meta');
+        robotsMeta.id = 'global-robots-meta';
+        robotsMeta.name = 'robots';
+        document.head.appendChild(robotsMeta);
+      }
+      robotsMeta.content = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+      return;
+    }
+
     const title = getPageTitle(currentPath);
     const description = getPageDescription(currentPath);
-    const keywords = (pageKeywords[location.pathname] || pageKeywords[currentPath] || {}).keywords || '';
-    const canonicalUrl = `${SITE_BASE_URL}${currentPath === '/' ? '' : currentPath}`;
-    const indexable = shouldIndexPage(location.pathname);
+    const keywords = (pageKeywords[location.pathname] || pageKeywords[currentPath] || {}).keywords
+      || getPageKeywords(currentPath);
+    const canonicalUrl = canonicalUrlFor(currentPath);
+    const indexable = shouldIndexPage(currentPath);
 
     // Per-page OG images — each diagnostic/condition page gets a relevant visual
     const ogImageMap = {
-      '/': 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png',
+      '/': 'https://optmhealthcare.com/media/386566375_image-c049a694.png',
       '/aipowereddiagnosis': 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&h=630&q=80',
       '/biomarker-diagnostics': 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&h=630&q=80',
       '/ai-powered-pain-management': 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&h=630&q=80',

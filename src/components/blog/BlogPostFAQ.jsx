@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 
-export default function BlogPostFAQ({ faqs, slug }) {
+export default function BlogPostFAQ({ faqs }) {
   const [openIndex, setOpenIndex] = useState(null);
 
   // FAQ schema is handled by BlogArticleSchema — no duplicate injection here
@@ -26,11 +26,11 @@ export default function BlogPostFAQ({ faqs, slug }) {
                 }`}
               />
             </button>
-            {openIndex === index && (
-              <div className="px-4 pb-4 text-gray-700 leading-relaxed">
-                {faq.answer}
-              </div>
-            )}
+            {/* Always rendered, collapsed via `hidden`, so prerendered blog
+                HTML contains the answers rather than questions alone. */}
+            <div hidden={openIndex !== index} className="px-4 pb-4 text-gray-700 leading-relaxed">
+              {faq.answer}
+            </div>
           </div>
         ))}
       </div>

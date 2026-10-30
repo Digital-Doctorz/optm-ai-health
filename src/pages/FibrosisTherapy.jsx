@@ -251,7 +251,7 @@ export default function FibrosisTherapy() {
                   {faq.question}
                   <span className="text-green-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
                 </button>
-                {openFaq === i && <div className="px-6 pb-5 text-gray-600 leading-relaxed">{faq.answer}</div>}
+                <div hidden={openFaq !== i} className="px-6 pb-5 text-gray-600 leading-relaxed">{faq.answer}</div>
               </div>
             ))}
           </div>

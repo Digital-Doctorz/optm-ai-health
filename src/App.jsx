@@ -7,8 +7,7 @@ import { pagesConfig } from './pages.config'
 import { keyToPath } from './seo/constants'
 import { BrowserRouter as Router, Route, Routes, Navigate } from 'react-router-dom';
 import PageNotFound from './lib/PageNotFound';
-import { AuthProvider, useAuth } from '@/lib/AuthContext';
-import UserNotRegisteredError from '@/components/UserNotRegisteredError';
+import { AuthProvider } from '@/lib/AuthContext';
 import ErrorBoundary from '@/components/ErrorBoundary';
 
 const VisualEditAgent = React.lazy(() => import('@/lib/VisualEditAgent'));
@@ -43,38 +42,7 @@ const LayoutWrapper = ({ children, currentPageName }) => {
     : <>{content}</>;
 };
 
-const ProtectedRoute = ({ children, requiredRole }) => {
-  const { user, isAuthenticated, isLoadingAuth } = useAuth();
-
-  if (isLoadingAuth) {
-    return (
-      <div className="fixed inset-0 flex items-center justify-center">
-        <div className="w-8 h-8 border-4 border-slate-200 border-t-slate-800 rounded-full animate-spin"></div>
-      </div>
-    );
-  }
-
-  if (!isAuthenticated) {
-    return <Navigate to="/" replace />;
-  }
-
-  if (requiredRole && user?.role !== requiredRole) {
-    return <Navigate to="/" replace />;
-  }
-
-  return children;
-};
-
 const AuthenticatedApp = () => {
-  const { authError } = useAuth();
-
-  // Handle authentication errors
-  if (authError) {
-    if (authError.type === 'user_not_registered') {
-      return <UserNotRegisteredError />;
-    }
-  }
-
   // Dedupe: pages.config holds both PascalCase + kebab-case keys for the
   // same page (e.g. "AIPoweredDiagnosis" + "ai-powered-diagnosis").
   // Register each canonical path once so React Router has no duplicates.

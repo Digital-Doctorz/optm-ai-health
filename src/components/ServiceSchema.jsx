@@ -21,7 +21,7 @@ import { useEffect } from 'react';
  */
 
 const BASE_URL = 'https://optmhealthcare.com';
-const LOGO_URL = 'https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/386566375_image.png';
+const LOGO_URL = 'https://optmhealthcare.com/media/386566375_image-c049a694.png';
 
 const LOCATION_META = {
   delhi:     { name: "New Delhi",   city: "New Delhi",  region: "Delhi",       phone: "+91-11-4059-5555" },
