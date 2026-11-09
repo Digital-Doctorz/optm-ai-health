@@ -4,6 +4,7 @@ import { CheckCircle, ArrowRight, Phone, AlertTriangle, Zap, Award, Shield, Cale
 import AppointmentModal from '../components/AppointmentModal';
 import SEOOptimizer from '../components/SEOOptimizer';
 import SpeakableSchema, { VoiceSearchQA } from '../components/SpeakableSchema';
+import { getFaqsForPath } from '@/seo/faq-data';
 
 export default function SciaticaTreatmentDelhi() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -214,7 +215,10 @@ export default function SciaticaTreatmentDelhi() {
     {
       question: "How do I know if I need emergency care?",
       answer: "Go to emergency care now if you lose bowel or bladder control, go numb in the groin or buttocks (saddle anaesthesia), or both legs weaken fast. That can be cauda equina — a surgical emergency. For the usual one-sided leg pain, call +91-11-4059-5555 and we will say how urgent it is."
-    }
+    },
+
+    // Questions carried in the FAQPage schema for this route (src/seo/faq-data.js).
+    ...getFaqsForPath('/sciatica-treatment').map((f) => ({ question: f.question, answer: f.answer })),
   ];
 
   return (

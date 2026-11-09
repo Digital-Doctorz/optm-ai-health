@@ -8,6 +8,7 @@ import SEOOptimizer from '../components/SEOOptimizer';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { Link } from 'react-router-dom';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getFaqsForPath } from '@/seo/faq-data';
 export default function NonSurgicalPainManagementPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
@@ -41,6 +42,9 @@ export default function NonSurgicalPainManagementPage() {
     { question: "Will I need to take time off work for treatment?", answer: "Most treatments require minimal downtime. Phyto-molecular therapy sessions are typically 45-60 minutes and can be scheduled around your work day. Some patients benefit from 1-2 days of light activity after intensive sessions, but most resume normal activities immediately." },
     { question: "What if non-surgical treatment doesn't work for me?", answer: "Our AI diagnostic system achieves 97% accuracy in identifying the root cause, so treatment failure is rare. If you do not respond to the initial protocol, we reassess your biomarkers and adjust the approach. Surgery remains an option, but we exhaust all non-surgical avenues first." },
     { question: "Are the results of non-surgical treatment permanent?", answer: "For most patients, yes. Because we treat the underlying biological cause — not just symptoms — the results are lasting. We provide maintenance protocols and periodic monitoring to prevent recurrence and keep your biomarkers in the healthy range." },
+
+    // Questions carried in the FAQPage schema for this route (src/seo/faq-data.js).
+    ...getFaqsForPath('/non-surgical-pain-management').map((f) => ({ question: f.question, answer: f.answer })),
   ];
 
   return (

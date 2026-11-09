@@ -7,6 +7,7 @@ import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getColorClasses } from '../lib/color-classes';
+import { getFaqsForPath } from '@/seo/faq-data';
 const schema = {
   "@context": "https://schema.org",
   "@type": ["MedicalWebPage", "FAQPage"],
@@ -22,14 +23,8 @@ const schema = {
   ]
 };
 
-const faqs = [
-  { q: "Can knee cartilage grow back naturally?", a: "Yes. Grade 1–3 cartilage defects can regenerate when inflammatory cytokines are reduced and synovial fluid quality is restored. OPTM's phyto-molecular protocol activates chondrocyte matrix synthesis — the cell process that rebuilds cartilage. MRI-visible results at 12–16 weeks." },
-  { q: "How can I repair knee cartilage without surgery?", a: "Use pharmaceutical-grade plant compounds (AKBA boswellic acids + curcumin-phospholipid complexes) to eliminate the inflammatory environment blocking repair, then add muscle rehabilitation and synovial fluid restoration. OPTM Healthcare's protocol combines all of these with biomarker guidance." },
-  { q: "How long does cartilage regeneration take?", a: "Measurable improvements in cartilage thickness and joint space are typically visible on MRI after 12–16 weeks of OPTM's phyto-molecular protocol. Symptomatic relief usually begins within 3 weeks." },
-  { q: "Can cartilage grow back once it's gone?", a: "Partial cartilage defects (not full-thickness Grade 4 damage) can regenerate with the right biological conditions. Our protocol creates those conditions at the cellular level." },
-  { q: "Is this different from PRP or stem cell treatment?", a: "Yes. PRP provides growth factors but doesn't address the metabolic environment. Stem cell therapy is expensive and unproven for OA reversal. Our phyto-molecular approach systematically restores the biology needed for the body's own cartilage cells to regenerate." },
-  { q: "What supplements help cartilage regenerate?", a: "Standard glucosamine and chondroitin supplements have limited clinical evidence. OPTM uses medicinal-grade phytochemicals — specific boswellic acid fractions, curcumin-phospholipid complexes, and proprietary compounds — with documented clinical efficacy." },
-];
+// Single source of truth: src/seo/faq-data.js (also feeds the FAQPage schema).
+const faqs = getFaqsForPath('/cartilage-regeneration-knee').map((f) => ({ q: f.question, a: f.answer }));
 
 export default function CartilageRegenerationKnee() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);

@@ -177,6 +177,10 @@ export default function Panchkula() {
     {
       question: "Do you have Sunday appointments available?",
       answer: "Yes. Sunday 9:00 AM to 2:00 PM. Monday to Saturday 9:00 AM to 7:00 PM. Call +91-99886-23407 and we will find a slot that does not require you to take a full day off."
+    },
+    {
+      question: "Is there a knee pain specialist in Chandigarh Tricity who does not operate?",
+      answer: "Yes. Our Panchkula clinic at Sector 11 is about 15-20 minutes from most of Chandigarh and treats knee arthritis, cartilage damage, bursitis, and tendonitis without replacement surgery. Patients come from Chandigarh, Mohali, and Zirakpur because the first step is a 60+ biomarker blood panel, not an X-ray and a surgery date."
     }
   ];
 

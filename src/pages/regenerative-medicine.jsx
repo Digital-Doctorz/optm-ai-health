@@ -7,6 +7,7 @@ import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { QuickAnswerBlock, SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getFaqsForPath } from '@/seo/faq-data';
 const schema = {
   "@context": "https://schema.org",
   "@type": ["MedicalWebPage", "FAQPage"],
@@ -35,6 +36,9 @@ const faqs2 = [
   { q: "How quickly does regenerative medicine work?", a: "Most patients experience initial improvement within 3-4 weeks. True tissue regeneration takes 3-6 months. Unlike surgery which has a fixed recovery timeline, regenerative healing continues to improve for 12+ months." },
   { q: "Who is a good candidate for regenerative medicine?", a: "Good candidates include patients with Grade 1-3 osteoarthritis, tendon degeneration, disc degeneration, and those wanting to avoid surgery. We evaluate each patient's regenerative potential through our AI biomarker panel." },
   { q: "Are there any side effects of phyto-molecular therapy?", a: "Side effects are extremely rare and mild when they occur — typically minor digestive sensitivity that resolves quickly. Unlike NSAIDs, steroids, or surgery, there are no significant risks." },
+
+  // Questions carried in the FAQPage schema for this route (src/seo/faq-data.js).
+  ...getFaqsForPath('/regenerative-medicine').map((f) => ({ q: f.question, a: f.answer })),
 ];
 
 const faqs = [

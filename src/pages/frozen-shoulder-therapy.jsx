@@ -7,6 +7,7 @@ import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart
 } from 'lucide-react';
 import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getFaqsForPath } from '@/seo/faq-data';
 export default function FrozenShoulderTherapyDelhi() {
   const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -40,7 +41,10 @@ export default function FrozenShoulderTherapyDelhi() {
     {
       question: "Can you treat frozen shoulder at any stage?",
       answer: "Yes — freezing (painful), frozen (stiff), or thawing. Early is faster. Long-standing stiffness still responds. Bring the arm in, even if this has gone on for a year."
-    }
+    },
+
+    // Questions carried in the FAQPage schema for this route (src/seo/faq-data.js).
+    ...getFaqsForPath('/frozen-shoulder-therapy').map((f) => ({ question: f.question, answer: f.answer })),
   ];
 
   const symptoms = [

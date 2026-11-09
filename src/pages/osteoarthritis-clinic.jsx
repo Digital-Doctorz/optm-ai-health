@@ -8,6 +8,7 @@ import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Users, Heart, AlertTriangle, ArrowRight
 } from 'lucide-react';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getFaqsForPath } from '@/seo/faq-data';
 export default function DelhiOsteoarthritisClinic() {
   const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -326,6 +327,13 @@ export default function DelhiOsteoarthritisClinic() {
                   <h3 className="font-bold text-gray-900 mb-2">Do I need to come to the clinic every week?</h3>
                   <p className="text-gray-700 leading-relaxed">First visit: full blood work, AI analysis, consult, and written plan. After that: biomarker re-tests at 4, 8, 12 weeks (can be done at partner labs near you). Movement RX is done at home. Most patients visit 4 times total in 3 months.</p>
                 </div>
+                {/* Questions carried in the FAQPage schema for this route (src/seo/faq-data.js). */}
+                {getFaqsForPath('/osteoarthritis-clinic').map((faq, i) => (
+                  <div key={i} className="bg-gray-50 rounded-lg p-5 border border-gray-200">
+                    <h3 className="font-bold text-gray-900 mb-2">{faq.question}</h3>
+                    <p className="text-gray-700 leading-relaxed">{faq.answer}</p>
+                  </div>
+                ))}
               </div>
             </motion.section>
 

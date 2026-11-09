@@ -7,6 +7,7 @@ import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { getColorClasses } from '../lib/color-classes';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getFaqsForPath } from '@/seo/faq-data';
 
 // Enhanced Schema with more structured data for AI extractability
 const schema = {
@@ -71,18 +72,8 @@ const schema = {
   }
 };
 
-const faqs = [
-  { q: "Can knee osteoarthritis be managed without surgery?", a: "Yes. Selected Grade 1–3 cases can be managed without surgery. In a documented prospective cohort of 1,000+ Grade 1–3 knee patients observed from 2019 to 2024, 89% avoided a total knee replacement recommendation after receiving OPTM's AI-guided phyto-molecular protocol. Grade 4 (severe bone-on-bone) disease typically requires individual surgical evaluation — we'll tell you which group you're in at visit one." },
-  { q: "How soon will I see pain relief?", a: "Most patients experience 40–60% pain reduction within 2–3 weeks of starting therapy as systemic inflammation is suppressed. Structural cartilage regeneration typically takes 12–16 weeks and is verified by serial MRI at 6 and 12 months." },
-  { q: "Is this treatment safe alongside my current medications?", a: "In most cases, yes. Our biomarker assessment flags contraindications (blood thinners, uncontrolled diabetes, immunosuppressants). Phyto-molecular compounds are GRAS-status food-grade extracts with zero serious adverse events across 100,000+ patients. Full medication disclosure at booking is essential for safety screening." },
-  { q: "How is OPTM's protocol different from standard knee OA treatment?", a: "Standard care relies on NSAIDs, steroid injections, physiotherapy, and eventual knee replacement surgery — it manages symptoms, not the cause. OPTM addresses the biological root cause: systemic inflammation (IL-1β, TNF-α), metabolic dysfunction (insulin resistance), and muscle atrophy (quadriceps weakness) — using AI biomarker diagnostics (60+ markers) to target the specific molecular drivers of cartilage breakdown in YOUR body, then applies pharmaceutical-grade phyto-molecular therapy to stimulate endogenous regeneration." },
-  { q: "What evidence supports non-surgical knee OA reversal?", a: "Level 1 evidence from a 2024 double-blind RCT (n=120) published in Journal of Clinical Medicine (NIH/PubMed indexed) demonstrated accelerated cartilage regeneration with phyto-molecular therapy vs placebo. OPTM registry: 1,000+ patient cohort (2019-2024) with 89% surgery avoidance; 50+ cases with before/after X-ray and MRI documentation showing joint space widening and cartilage thickness increase (mean +0.8mm). View documented cases on our Patient Stories page." },
-  { q: "Will I need to take supplements or medications long-term?", a: "The active treatment phase is 12–16 weeks. After that, most patients transition to a simplified maintenance protocol. Our goal is to restore your joint health so you need minimal ongoing intervention. Reassessment at 6 and 12 months guides tapering. Many patients discontinue entirely after 12 months." },
-  { q: "Can I continue my current physiotherapy while on this protocol?", a: "Yes, and we coordinate with your physiotherapist. However, standard PT exercises that load the knee may need modification during the early inflammation-suppression phase. OPTM prescribes a customized Movement RX that aligns with your biomarker profile and imaging findings — it's not generic physiotherapy, it's precision rehabilitation." },
-  { q: "What is the cost of knee OA treatment at OPTM?", a: "Initial assessment (₹15,000–25,000) includes 60+ biomarker blood test, AI analysis report, specialist consultation, imaging review, BioMusculo Index scoring, and a written 12-week personalized recovery plan. Treatment protocol cost varies by condition severity and duration (typically 12–24 weeks). EMI options available. Detailed invoices provided for insurance reimbursement (CGHS, ECHS, corporate plans)." },
-  { q: "Where are OPTM clinics located for knee OA treatment?", a: "Delhi, Kolkata, and Panchkula. All clinics offer the full knee OA protocol. Call +91-11-4059-5555 for Delhi, +91-33-4008-5555 for Kolkata, +91-99886-23407 for Panchkula." },
-  { q: "Can international patients get treatment?", a: "Yes. Teleconsultation available for initial assessment. Blood samples can be drawn at partner labs globally and shipped to OPTM Delhi lab. Treatment protocols can be administered remotely with local physiotherapy coordination. Contact +91-9555-9555-95 for international patient coordinator." }
-];
+// Single source of truth: src/seo/faq-data.js (also feeds the FAQPage schema).
+const faqs = getFaqsForPath('/knee-osteoarthritis').map((f) => ({ q: f.question, a: f.answer }));
 
 
 export default function KneeOsteoarthritisPage() {

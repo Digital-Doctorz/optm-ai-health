@@ -6,6 +6,7 @@ import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import AppointmentModal from '../components/AppointmentModal';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getFaqsForPath } from '@/seo/faq-data';
 export default function NaturalPainReliefPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
@@ -76,7 +77,9 @@ export default function NaturalPainReliefPage() {
                 { question: "Is phytotherapy safer than painkillers?", answer: "Yes. NSAIDs cause GI side effects in 30–40% of patients and may accelerate cartilage damage. OPTM's phyto-molecular compounds have less than 5% mild GI sensitivity, no cardiovascular risk, and are actually protective of cartilage rather than damaging to it." },
                 { question: "What is phytotherapy for pain?", answer: "Phytotherapy uses isolated, medicinal-grade plant compounds — like boswellic acids (AKBA) from Boswellia serrata and curcumin-phospholipid complexes from turmeric — to reduce inflammation and stimulate tissue repair. This is distinct from herbal supplements: OPTM uses pharmaceutical-grade doses with documented clinical mechanisms." },
                 { question: "How long does natural pain relief take to work?", answer: "Most patients feel 40–60% pain relief within 2–3 weeks. Full recovery typically takes 12–16 weeks of consistent therapy." },
-                { question: "Can natural treatment avoid surgery?", answer: "89% of OPTM patients told surgery was their only option recovered without it. We treat the biology driving the pain — inflammation, nerve, tissue, metabolism — not just the structure." }
+                { question: "Can natural treatment avoid surgery?", answer: "89% of OPTM patients told surgery was their only option recovered without it. We treat the biology driving the pain - inflammation, nerve, tissue, metabolism - not just the structure." },
+                // Questions carried in the FAQPage schema for this route (src/seo/faq-data.js).
+                ...getFaqsForPath('/natural-pain-relief')
               ]}
             />
           </div>

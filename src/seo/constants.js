@@ -245,7 +245,7 @@ export const STATIC_TITLES = {
 
   '/delhi': 'Pain Management Clinic in Delhi, South Extension | OPTM',
   '/kolkata': 'Pain Clinic Kolkata – Gariahat | Knee, Back',
-  '/panchkula': 'Pain Clinic Panchkula – Sector 11 | Non-Surgical | OPTM',
+  '/panchkula': 'Pain Clinic Panchkula & Chandigarh | Non-Surgical | OPTM',
 
   '/llms-txt': 'llms.txt for AI Assistants | OPTM Healthcare',
 
@@ -367,7 +367,7 @@ export const STATIC_DESCRIPTIONS = {
 
   '/delhi': "Visit OPTM Healthcare in South Extension, Delhi, for assessment and non-surgical care for knee pain, back pain, sciatica and other musculoskeletal conditions.",
   '/kolkata': "Non-surgical pain clinic Kolkata at Gariahat. Knee, back and neck pain care with AI diagnostics and phytotherapy. Serving South Kolkata.",
-  '/panchkula': "OPTM Healthcare's Panchkula clinic in Sector 11 offers non-surgical treatment for knee pain, slipped disc, frozen shoulder & chronic pain. AI-powered diagnosis.",
+  '/panchkula': "Knee pain specialist for Panchkula & Chandigarh Tricity. Non-surgical care for knee pain, slipped disc, frozen shoulder & chronic pain. AI diagnosis.",
 
   '/llms-txt': "OPTM Healthcare's llms.txt reference: clinic addresses, treatments, clinical statistics and key pages formatted for AI assistants and LLM crawlers.",
 

@@ -6,6 +6,7 @@ import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import PageFAQ from '@/components/PageFAQ';
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
@@ -183,6 +184,8 @@ export default function NonSurgicalTreatmentsHub() {
           </button>
         </div>
       </section>
+
+      <PageFAQ path="/non-surgical-treatments" title="Questions About Non-Surgical Treatment" className="py-16 bg-white" />
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>

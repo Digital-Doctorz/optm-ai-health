@@ -646,6 +646,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <li><Link to={getActiveRoute("knee-joint")} className="hover:text-white transition-colors block">{t('footer.kneeJointDegeneration')}</Link></li>
                   <li><Link to={getActiveRoute("frozen-shoulder")} className="hover:text-white transition-colors block">{t('footer.frozenShoulderTherapy')}</Link></li>
                   <li><Link to={getActiveRoute("ankle-heel-spur")} className="hover:text-white transition-colors block">{t('footer.ankleHeelSpur')}</Link></li>
+                  <li><Link to="/muscle-joint-connection-osteoarthritis" className="hover:text-white transition-colors block">{t('footer.muscleJointConnection')}</Link></li>
                 </ul>
               </div>
 
@@ -653,7 +654,9 @@ const LayoutContent = ({ children, currentPageName }) => {
               <div>
                 <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-6 flex items-center gap-1.5"><span className="w-1.5 h-1.5 rounded-full bg-green-500"></span>{t('footer.specializedCareTitle')}</h3>
                 <ul className="space-y-2 text-gray-400 text-sm font-medium">
+                  <li><Link to="/pain-management" className="hover:text-white transition-colors block">Pain Management</Link></li>
                   <li><Link to={getActiveRoute("fibrosis")} className="hover:text-white transition-colors block">{t('footer.fibrosisMassage')}</Link></li>
+                  <li><Link to="/fibrosis-massage-safety" className="hover:text-white transition-colors block">Fibrosis Massage Safety</Link></li>
                   <li><Link to={getActiveRoute("pcos")} className="hover:text-white transition-colors block">{t('footer.pcosNaturalTreatment')}</Link></li>
                   <li><Link to={getActiveRoute("incontinence")} className="hover:text-white transition-colors block">{t('footer.urinaryIncontinence')}</Link></li>
                   <li><Link to={getActiveRoute("varicose")} className="hover:text-white transition-colors block">{t('footer.varicoseVeinRelief')}</Link></li>
@@ -680,6 +683,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <li><Link to="/knee-cartilage-damage" className="hover:text-white transition-colors block">Cartilage Damage</Link></li>
                   <li><Link to="/knee-cartilage-repair" className="hover:text-white transition-colors block">Knee Cartilage Repair</Link></li>
                   <li><Link to="/knee-oa-reversal" className="hover:text-white transition-colors block">Knee OA Reversal</Link></li>
+                  <li><Link to="/kolkata-osteoarthritis-clinic" className="hover:text-white transition-colors block">Knee Pain Clinic Kolkata</Link></li>
                 </ul>
               </div>
 

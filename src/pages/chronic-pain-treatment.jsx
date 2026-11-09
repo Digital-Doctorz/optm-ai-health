@@ -8,6 +8,7 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 import ServiceSchema from '../components/ServiceSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getFaqsForPath } from '@/seo/faq-data';
 export default function ChronicPainTreatmentPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
@@ -19,7 +20,10 @@ export default function ChronicPainTreatmentPage() {
     { q: "What is the cost of chronic pain treatment at OPTM?", a: "OPTM offers transparent pricing. Start with a biomarker assessment that includes consultation and diagnostic tests. Treatment costs vary by condition and protocol. Contact us for a personalized quote." },
     { q: "What types of chronic pain does OPTM treat?", a: "OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, fibromyalgia, neuropathy, tendonitis, and plantar fasciitis. Each patient receives a personalised protocol based on their biomarker profile." },
     { q: "How is OPTM's chronic pain treatment different from painkillers?", a: "Painkillers only mask symptoms temporarily and can cause side effects like GI bleeding, liver damage, and addiction. OPTM's phyto-molecular therapy targets the root molecular cause of pain—inflammation, nerve damage, or tissue degeneration—for lasting relief without side effects or dependency." },
-    { q: "Does OPTM treat chronic pain at all clinic locations?", a: "Yes, OPTM provides chronic pain treatment at all clinics — Delhi, Kolkata, and Panchkula. All locations use the same advanced AI diagnostics and phyto-molecular protocol." }
+    { q: "Does OPTM treat chronic pain at all clinic locations?", a: "Yes, OPTM provides chronic pain treatment at all clinics — Delhi, Kolkata, and Panchkula. All locations use the same advanced AI diagnostics and phyto-molecular protocol." },
+
+    // Questions carried in the FAQPage schema for this route (src/seo/faq-data.js).
+    ...getFaqsForPath('/chronic-pain-treatment').map((f) => ({ q: f.question, a: f.answer })),
   ];
 
   return (

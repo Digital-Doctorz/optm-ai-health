@@ -6,6 +6,7 @@ import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getFaqsForPath } from '@/seo/faq-data';
 const conditions = [
   {
     title: "Knee Osteoarthritis",
@@ -286,11 +287,7 @@ export default function KneePainHub() {
 }
 
 // Add FAQ constant for knee-pain.jsx
-const faqs = [
-  { q: "What is the most common cause of knee pain?", a: "Osteoarthritis. It affects 22.7% of adults over 40. Bursitis, tendonitis, cartilage damage, and meniscal tears are next. A biomarker panel plus exam usually tells us which one it is in a single visit." },
-  { q: "When should I worry about knee pain?", a: "If it lasts more than two weeks, wakes you at night, locks, gives way, or you need a painkiller every day. Those are not 'wait and see' signs." },
-  { q: "Can knee pain go away without treatment?", a: "A simple overuse ache can settle with rest and ice in 1–2 weeks. Cartilage damage, bursitis, and tendonitis usually come back and get louder if you only rest." },
-  { q: "How does OPTM diagnosis differ from an orthopaedic consult?", a: "Most consults start with an X-ray and how you describe the pain. We add 40+ blood markers for inflammation and tissue breakdown, so we are not treating a picture of bone while the biology is still on fire." },
-  { q: "Who is this not for?", a: "Grade 4 bone-on-bone with a badly deformed joint, an acute fracture, a locked knee from a bucket-handle meniscus tear, or an infected joint. Those need a surgeon or emergency care. We will say so." },
-];
+// Single source of truth: src/seo/faq-data.js (also feeds the FAQPage schema).
+// Keep these in sync by editing faq-data, not here.
+const faqs = getFaqsForPath('/knee-pain').map((f) => ({ q: f.question, a: f.answer }));
 

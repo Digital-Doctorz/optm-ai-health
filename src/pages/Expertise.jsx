@@ -2,6 +2,7 @@
 import { motion } from "framer-motion";
 import { Award, BookOpen, Users, Microscope, Brain, Target, Zap, CheckCircle, Star } from "lucide-react";
 import { useLanguage } from '@/components/hooks/useLanguage';
+import PageFAQ from '@/components/PageFAQ';
 
 export default function ExpertisePage() {
   const { t } = useLanguage();
@@ -493,6 +494,8 @@ export default function ExpertisePage() {
           animation-delay: 4s;
         }
       `}</style>
+
+      <PageFAQ path="/expertise" title="Questions About OPTM's Expertise" className="py-16 bg-white" />
     </section>
   );
 }

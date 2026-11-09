@@ -7,6 +7,7 @@ import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import { SEOPageOptimizer } from '@/components/SEOHelpers';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getFaqsForPath } from '@/seo/faq-data';
 export default function ChronicBackPainTreatment() {
   const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -485,7 +486,9 @@ export default function ChronicBackPainTreatment() {
             <VoiceSearchQA
               questions={[
                 { question: "How is OPTM different from a physiotherapy clinic for back pain?", answer: "Physiotherapy manages symptoms through exercise and massage. OPTM runs 60+ biomarker diagnostics to identify the molecular root cause of your back pain, then uses pharmaceutical-grade phyto-molecular compounds to reverse tissue damage at the cellular level. We treat the cause, not just the symptoms." },
-                { question: "What causes chronic back pain that doesn't go away?", answer: "Chronic back pain is usually caused by deep spinal support muscle failure that MRI and X-ray cannot measure. Age, metabolism, and inflammation silently weaken these muscles, causing discs to take loads they were not built for. Pills never address this muscle failure." }
+                { question: "What causes chronic back pain that doesn't go away?", answer: "Chronic back pain is usually caused by deep spinal support muscle failure that MRI and X-ray cannot measure. Age, metabolism, and inflammation silently weaken these muscles, causing discs to take loads they were not built for. Pills never address this muscle failure." },
+                // Questions carried in the FAQPage schema for this route (src/seo/faq-data.js).
+                ...getFaqsForPath('/chronic-back-pain-treatment')
               ]}
             />
 

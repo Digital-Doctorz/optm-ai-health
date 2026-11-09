@@ -6,6 +6,7 @@ import AppointmentModal from '../components/AppointmentModal';
 import SEOOptimizer from '../components/SEOOptimizer';
 import ImageOptimizer from '../components/ImageOptimizer';
 import PublishedJournalsSection from '../components/PublishedJournalsSection';
+import PageFAQ from '../components/PageFAQ';
 
 export default function AboutUs() {
   const { t } = useLanguage();
@@ -326,6 +327,8 @@ export default function AboutUs() {
           </div>
         </div>
       </section>
+
+      <PageFAQ path="/about-us" title="Questions About OPTM Healthcare" className="py-16 bg-white" />
 
       <React.Suspense fallback={null}>
         <AppointmentModal

@@ -1,6 +1,7 @@
 ﻿import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/components/hooks/useLanguage';
+import { getFaqsForPath } from '@/seo/faq-data';
 import AppointmentModal from '@/components/AppointmentModal';
 import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle
 } from 'lucide-react';
@@ -282,26 +283,12 @@ export default function KneeJointDegenerationTherapyDelhi() {
                 <h2 className="text-2xl font-bold text-gray-900">Questions People Actually Ask About Knee Degeneration</h2>
               </div>
               <div className="space-y-4">
-                <div className="bg-gray-50 rounded-lg p-5 border border-gray-200">
-                  <h3 className="font-bold text-gray-900 mb-2">Can knee degeneration really be fixed without replacement?</h3>
-                  <p className="text-gray-700 leading-relaxed">Yes. 96% of our patients avoid replacement. The key is treating the muscle failure that overloads the cartilage — not the cartilage itself. When muscles share the load, cartilage stops wearing down.</p>
-                </div>
-                <div className="bg-gray-50 rounded-lg p-5 border border-gray-200">
-                  <h3 className="font-bold text-gray-900 mb-2">How long until I feel better?</h3>
-                  <p className="text-gray-700 leading-relaxed">Most people feel 40–50% less pain by week 4. Stairs get easier by week 8. By week 12, function is near-normal. We track your biomarkers every 4 weeks — you see the proof in numbers, not just feelings.</p>
-                </div>
-                <div className="bg-gray-50 rounded-lg p-5 border border-gray-200">
-                  <h3 className="font-bold text-gray-900 mb-2">Is this just supplements and exercise?</h3>
-                  <p className="text-gray-700 leading-relaxed">No. Phyto-molecular therapy uses pharmaceutical-grade natural compounds at doses that change biology — not health-store doses. Movement RX is AI-prescribed for YOUR specific muscle gaps. It is precision medicine, not generic wellness.</p>
-                </div>
-                <div className="bg-gray-50 rounded-lg p-5 border border-gray-200">
-                  <h3 className="font-bold text-gray-900 mb-2">What if I am 75? Can muscles still rebuild?</h3>
-                  <p className="text-gray-700 leading-relaxed">Yes. Research shows muscle rebuilds at any age with the right signal. Our oldest knee patient was 88 — she climbs her temple stairs daily now. Age changes the timeline, not the possibility.</p>
-                </div>
-                <div className="bg-gray-50 rounded-lg p-5 border border-gray-200">
-                  <h3 className="font-bold text-gray-900 mb-2">Do I need to come to the clinic every week?</h3>
-                  <p className="text-gray-700 leading-relaxed">First visit: full blood work, AI analysis, consult, and written plan. After that: biomarker re-tests at 4, 8, 12 weeks (can be done at partner labs near you). Movement RX is done at home. Most patients visit 4 times total in 3 months.</p>
-                </div>
+                {getFaqsForPath('/knee-joint-degeneration-therapy').map((faq, i) => (
+                  <div key={i} className="bg-gray-50 rounded-lg p-5 border border-gray-200">
+                    <h3 className="font-bold text-gray-900 mb-2">{faq.question}</h3>
+                    <p className="text-gray-700 leading-relaxed">{faq.answer}</p>
+                  </div>
+                ))}
               </div>
             </motion.section>
 
