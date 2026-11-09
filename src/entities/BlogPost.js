@@ -736,7 +736,7 @@ function normalizePost(post) {
     authorTitle: post.authorTitle || 'Chief Scientist & Founder, OPTM Healthcare',
     authorImage: post.authorImage || (
       (post.authorName || '').includes('Apurba Ganguly')
-        ? '/media/7538caff5_dadpic-7fd6c283.png'
+        ? '/images/brand/7538caff5_dadpic.png'
         : 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&q=80'
     ),
     tldr: post.tldr || (CONTENT_MAP[post.slug]?.tldr) || [
@@ -758,7 +758,7 @@ function normalizePost(post) {
     ],
     // High-authority visuals
     diagramUrl: post.diagramUrl || 'https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80',
-    doctorImageUrl: post.doctorImageUrl || '/media/7538caff5_dadpic-7fd6c283.png',
+    doctorImageUrl: post.doctorImageUrl || '/images/brand/7538caff5_dadpic.png',
     patientImageUrl: post.patientImageUrl || 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'
   };
   return normalized;
@@ -827,7 +827,7 @@ function getFallbackPosts() {
       "readTime": "10 min read",
       "authorName": "Dr. Apurba Ganguly",
       "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
-      "authorImage": "/media/7538caff5_dadpic-7fd6c283.png"
+      "authorImage": "/images/brand/7538caff5_dadpic.png"
     },
     {
       "id": "2",
@@ -840,7 +840,7 @@ function getFallbackPosts() {
       "readTime": "12 min read",
       "authorName": "Dr. Apurba Ganguly",
       "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
-      "authorImage": "/media/7538caff5_dadpic-7fd6c283.png"
+      "authorImage": "/images/brand/7538caff5_dadpic.png"
     },
     {
       "id": "3",
@@ -866,7 +866,7 @@ function getFallbackPosts() {
       "readTime": "15 min read",
       "authorName": "Dr. Apurba Ganguly",
       "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
-      "authorImage": "/media/7538caff5_dadpic-7fd6c283.png"
+      "authorImage": "/images/brand/7538caff5_dadpic.png"
     },
     {
       "id": "5",
@@ -892,7 +892,7 @@ function getFallbackPosts() {
       "readTime": "11 min read",
       "authorName": "Dr. Apurba Ganguly",
       "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
-      "authorImage": "/media/7538caff5_dadpic-7fd6c283.png"
+      "authorImage": "/images/brand/7538caff5_dadpic.png"
     },
     {
       "id": "7",
@@ -944,7 +944,7 @@ function getFallbackPosts() {
       "readTime": "18 min read",
       "authorName": "Dr. Apurba Ganguly",
       "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
-      "authorImage": "/media/7538caff5_dadpic-7fd6c283.png"
+      "authorImage": "/images/brand/7538caff5_dadpic.png"
     },
     {
       "id": "11",

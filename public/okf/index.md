@@ -8,7 +8,7 @@ foundingDate: 1999
 url: https://optmhealthcare.com
 telephone: +91-9555-9555-95
 email: info@optmhealthcare.com
-logo: https://optmhealthcare.com/media/386566375_image-c049a694.png
+logo: https://optmhealthcare.com/images/brand/386566375_image.png
 sameAs:
   - https://www.facebook.com/OPTMHealthCare/
   - https://www.linkedin.com/company/optm-health-care/

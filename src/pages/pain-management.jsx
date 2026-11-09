@@ -265,7 +265,7 @@ export default function PainManagementNationalPage() {
                   <div className="absolute inset-0 bg-gradient-to-br from-blue-200/30 to-indigo-200/30 rounded-3xl transform translate-x-2 translate-y-2 blur-sm"></div>
                   <div className="relative bg-gradient-to-br from-white to-blue-50/50 rounded-3xl p-6 shadow-2xl transform hover:-translate-y-2 transition-all duration-500">
                     <img
-                      src="/media/7538caff5_dadpic-7fd6c283.png"
+                      src="/images/brand/7538caff5_dadpic.png"
                       alt="Dr. Apurba Ganguly, founder of OPTM Healthcare"
                       className="relative w-full max-w-lg mx-auto rounded-2xl"
                       loading="eager"
