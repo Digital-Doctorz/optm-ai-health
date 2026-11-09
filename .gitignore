@@ -55,6 +55,8 @@ scripts/seo-audit-report.json
 
 # Verification build copies
 dist-verify/
+dist_old/
+dist_backup/
 
 # Freshness report artifacts
 scripts/content-freshness-report-*.json

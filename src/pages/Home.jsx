@@ -107,7 +107,8 @@ export default function Home() {
 
 
           <section className="bg-primary py-12 relative overflow-hidden">
-            <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10 mix-blend-overlay"></div>
+            {/* Replaced external texture with CSS gradient for performance */}
+            <div className="absolute inset-0 bg-[linear-gradient(45deg,transparent_48%,rgba(255,255,255,.03)_50%,transparent_52%)_[--size:4px]_0_0] opacity-10 mix-blend-overlay" style={{backgroundSize: '4px 4px'}}></div>
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
               <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
                 <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }}>

@@ -2,8 +2,9 @@
 // Base44 SDK client - NOW CONFIGURED with API key
 import { createClient } from '@base44/sdk';
 
-// Initialize with environment variables
-const API_KEY = import.meta.env.VITE_BASE44_API_KEY || 'REDACTED_BASE44_KEY';
+// Initialize with environment variables. No hardcoded fallback key — this file
+// is deprecated and kept only for reference.
+const API_KEY = import.meta.env.VITE_BASE44_API_KEY || '';
 const SERVER_URL = import.meta.env.VITE_BASE44_APP_BASE_URL || 'https://base44.app';
 const APP_ID = import.meta.env.VITE_BASE44_APP_ID || 'optm-healthcare';
 

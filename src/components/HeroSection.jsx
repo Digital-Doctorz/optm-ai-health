@@ -179,14 +179,16 @@ export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX } = {}
           {/* ── RIGHT: Doctor Image ── */}
           <div className="relative order-2 hidden lg:flex items-end justify-center h-[580px]">
             {/* Decorative ring behind doctor */}
-            <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[420px] h-[420px] rounded-full border border-emerald-500/15" />
-            <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[340px] h-[340px] rounded-full border border-emerald-400/10" />
-            <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[500px] h-[500px] rounded-full bg-gradient-to-t from-emerald-900/40 to-transparent" />
+            <div aria-hidden="true" className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[420px] h-[420px] rounded-full border border-emerald-500/15" />
+            <div aria-hidden="true" className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[340px] h-[340px] rounded-full border border-emerald-400/10" />
+            <div aria-hidden="true" className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[500px] h-[500px] rounded-full bg-gradient-to-t from-emerald-900/40 to-transparent" />
 
             {/* Glow beneath feet */}
-            <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-72 h-24 bg-emerald-500/20 blur-2xl rounded-full" />
+            <div aria-hidden="true" className="absolute bottom-0 left-1/2 -translate-x-1/2 w-72 h-24 bg-emerald-500/20 blur-2xl rounded-full" />
 
             <div className="relative z-10 h-full w-full">
+              {/* Above-the-fold LCP image: eager + high priority, meaningful alt for
+                  image SEO and screen readers. Do not lazy-load this one. */}
               <img
                 src="/images/brand/7538caff5_dadpic.png"
                 alt="Dr. Apurba Ganguly, Founder of OPTM Healthcare"
