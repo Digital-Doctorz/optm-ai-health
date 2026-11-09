@@ -4,6 +4,7 @@ import ConditionPageLayout from '../components/kolkata/ConditionPageLayout';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getFaqsForPath } from '@/seo/faq-data';
 export default function KolkataOsteoarthritisClinic() {
   const pageData = {
     schema: {
@@ -81,7 +82,9 @@ export default function KolkataOsteoarthritisClinic() {
         { 
           q: "How long does the treatment protocol take?", 
           a: "The full cycle is 12 weeks. Most patients notice less joint pain, swelling, and morning stiffness in the first 2 to 3 weeks." 
-        }
+        },
+        // Questions carried in the FAQPage schema for this route (src/seo/faq-data.js).
+        ...getFaqsForPath('/kolkata-osteoarthritis-clinic').map((f) => ({ q: f.question, a: f.answer }))
       ]
     },
     caseStudy: {

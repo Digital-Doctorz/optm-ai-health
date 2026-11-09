@@ -2,6 +2,7 @@
 import { motion } from "framer-motion";
 import { Search, FileText, Zap, Target, ArrowRight, Clock, CheckCircle, Award, MapPin } from "lucide-react";
 import { useLanguage } from '@/components/hooks/useLanguage';
+import { getFaqsForPath } from '@/seo/faq-data';
 
 export default function OurProcessPage() {
   const { t } = useLanguage();
@@ -345,8 +346,16 @@ export default function OurProcessPage() {
             </div>
             <div className="bg-white rounded-xl border border-green-100 p-5">
               <p className="font-semibold text-gray-900 mb-1">What if the markers say I am not a candidate?</p>
-              <p>Then we tell you. Roughly one in ten cases we see is better served by imaging review with a surgeon — for example Grade 4 bone-on-bone disease with significant deformity. An honest “this is not for us” is still a useful outcome from one visit. You will leave with a written report either way, and you keep every page of it for your next consultation.</p>
+              <p>Then we tell you. Roughly one in ten cases we see is better served by imaging review with a surgeon - for example Grade 4 bone-on-bone disease with significant deformity. An honest "this is not for us" is still a useful outcome from one visit. You will leave with a written report either way, and you keep every page of it for your next consultation.</p>
             </div>
+            {/* Questions carried in the FAQPage schema for this route — rendered
+                here so the marked-up questions are visible on the page. */}
+            {getFaqsForPath('/our-process').map((faq, i) => (
+              <div key={i} className="bg-white rounded-xl border border-green-100 p-5">
+                <p className="font-semibold text-gray-900 mb-1">{faq.question}</p>
+                <p>{faq.answer}</p>
+              </div>
+            ))}
           </div>
         </div>
       </div>

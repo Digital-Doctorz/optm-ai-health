@@ -5,6 +5,7 @@ import { Star, Quote, Phone } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
+import PageFAQ from '../components/PageFAQ';
 
 const schema = {
   "@context": "https://schema.org",
@@ -190,7 +191,7 @@ export default function PatientStoriesPage() {
         </div>
       </section>
 
-      
+      <PageFAQ path="/patient-stories" title="Questions About Our Patient Stories" className="py-16 bg-white" />
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>

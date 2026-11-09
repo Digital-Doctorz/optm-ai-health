@@ -107,6 +107,47 @@ function visibleMainText(html) {
   const node = root.length ? root : $('body');
   return (node.text() || '').replace(/\s+/g, ' ').trim();
 }
+
+// Google's FAQPage guidelines require every marked-up question to be visible
+// on the page. Prerendered FAQ schema is generated from src/seo/faq-data.js
+// while the visible accordion is often a separate local list, so drift is
+// possible. Compare the two in a normalised form.
+function normalizeQuestionText(value) {
+  return (value || '')
+    .toLowerCase()
+    .replace(/&amp;/g, '&')
+    .replace(/&#39;|&rsquo;|&lsquo;|\u2019|\u2018/g, "'")
+    .replace(/&quot;|&ldquo;|&rdquo;|\u201c|\u201d/g, '"')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+function pageVisibleText(html) {
+  const $ = cheerio.load(html);
+  $('script, style, noscript, template').remove();
+  return normalizeQuestionText($('body').text());
+}
+
+function faqQuestionsFromJsonLd(entries) {
+  const questions = [];
+  const walk = (node) => {
+    if (!node || typeof node !== 'object') return;
+    if (Array.isArray(node)) {
+      node.forEach(walk);
+      return;
+    }
+    const types = Array.isArray(node['@type']) ? node['@type'] : [node['@type']];
+    if (types.includes('FAQPage') && Array.isArray(node.mainEntity)) {
+      node.mainEntity.forEach(item => {
+        const q = item && (item.name || (item.acceptedAnswer && item.acceptedAnswer.name));
+        if (typeof q === 'string' && q.trim()) questions.push(q.trim());
+      });
+    }
+    Object.values(node).forEach(walk);
+  };
+  entries.filter(e => e.valid).forEach(e => walk(e.data));
+  return [...new Set(questions)];
+}
 function parseSitemap(xml) {
   const parser = new xml2js.Parser({ explicitArray: false });
   return new Promise((resolve, reject) => {
@@ -304,11 +345,14 @@ async function main() {
   let deadLinkCount = 0;
   let hopLinkCount = 0;
   const firstSeenDead = new Map();
+  const inboundSources = new Map();
 
   for (const fileInfo of allHtmlFiles) {
     const html = readFile(fileInfo.path);
     if (!html) continue;
     const $ = cheerio.load(html);
+    const relForUrl = fileInfo.relPath.startsWith('/') ? fileInfo.relPath : `/${fileInfo.relPath}`;
+    const sourcePath = normalizeUrl(relForUrl) || '/';
     const internalLinks = $('a[href]')
       .map((_, el) => $(el).attr('href'))
       .get()
@@ -322,6 +366,10 @@ async function main() {
         .replace(/^https?:\/\/(www\.)?optmhealthcare\.com/i, '');
       if (!clean || clean === '/') continue;
       const normalized = normalizeUrl(clean);
+      if (normalized !== sourcePath) {
+        if (!inboundSources.has(normalized)) inboundSources.set(normalized, new Set());
+        inboundSources.get(normalized).add(sourcePath);
+      }
       const hitCanonical =
         canonicalUrlMap.has(`https://optmhealthcare.com${normalized}`) ||
         canonicalUrlMap.has(`https://optmhealthcare.com${normalized}/`);
@@ -466,6 +514,51 @@ async function main() {
     missingSitemapFiles.forEach(u => console.log(`  - ${u}`));
     if (missingSitemapFiles.length) techIssues.push(`${missingSitemapFiles.length} sitemap URL(s) have no file in dist/`);
   }
+
+  // --- Advisory checks (reported, do not fail the gate) -------------------
+  console.log('\n=== Advisory Checks ===');
+
+  // 1. FAQPage schema questions that are not visible on the page.
+  let faqTotal = 0;
+  let faqInvisible = 0;
+  const faqOffenders = [];
+  for (const fileInfo of allHtmlFiles) {
+    const html = readFile(fileInfo.path);
+    if (!html) continue;
+    const questions = faqQuestionsFromJsonLd(extractJsonLd(html));
+    if (!questions.length) continue;
+    const text = pageVisibleText(html);
+    const missing = questions.filter(q => !text.includes(normalizeQuestionText(q)));
+    faqTotal += questions.length;
+    faqInvisible += missing.length;
+    if (missing.length) faqOffenders.push({ file: fileInfo.relPath, total: questions.length, missing });
+  }
+  console.log(`FAQPage questions: ${faqTotal} · not visible on their page: ${faqInvisible} · routes affected: ${faqOffenders.length}`);
+  faqOffenders
+    .sort((a, b) => b.missing.length - a.missing.length)
+    .slice(0, 12)
+    .forEach(o => console.log(`  - ${o.file}: ${o.missing.length}/${o.total} not visible (e.g. "${o.missing[0].slice(0, 70)}")`));
+  if (faqOffenders.length > 12) console.log(`  … and ${faqOffenders.length - 12} more route(s)`);
+
+  // 2. Orphan pages: no inbound internal link from any other page.
+  const orphans = auditResults
+    .map(r => ({ route: normalizeUrl(r.url) || '/', noindex: r.noindex }))
+    .filter(r => r.route !== '/' && r.route !== '/404' && !r.noindex)
+    .filter(r => !inboundSources.has(r.route) || inboundSources.get(r.route).size === 0)
+    .map(r => r.route)
+    .sort();
+  console.log(`Orphan pages (0 inbound internal links): ${orphans.length}`);
+  orphans.forEach(r => console.log(`  - ${r}`));
+
+  // 3. Thin inbound linking (1-2 distinct source pages) on non-blog routes.
+  const thinInbound = auditResults
+    .map(r => ({ route: normalizeUrl(r.url) || '/', noindex: r.noindex }))
+    .filter(r => r.route !== '/' && !r.noindex && !r.route.startsWith('/blog/'))
+    .map(r => ({ route: r.route, sources: inboundSources.has(r.route) ? inboundSources.get(r.route).size : 0 }))
+    .filter(r => r.sources > 0 && r.sources <= 2)
+    .sort((a, b) => a.sources - b.sources);
+  console.log(`Thinly linked non-blog pages (1-2 inbound sources): ${thinInbound.length}`);
+  thinInbound.forEach(r => console.log(`  - ${r.route} (${r.sources})`));
 
   const passed = pageErrors.length === 0 && deadLinkCount === 0 && hopLinkCount === 0 && techIssues.length === 0;
   console.log(`Technical issues: ${techIssues.length}`);

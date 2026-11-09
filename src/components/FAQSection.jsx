@@ -1,11 +1,19 @@
 import React, { useState } from 'react';
+import { useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Plus, Minus, HelpCircle } from 'lucide-react';
+import { getFaqsForPath } from '@/seo/faq-data';
 
 export default function FAQSection() {
   const [activeIndex, setActiveIndex] = useState(null);
+  const { pathname } = useLocation();
 
-  const faqs = [
+  // The prerender pipeline builds FAQPage JSON-LD from src/seo/faq-data.js.
+  // Render the same questions here so the visible FAQ matches the schema —
+  // Google requires every marked-up question to appear on the page.
+  const routeFaqs = getFaqsForPath(pathname);
+
+  const defaultFaqs = [
     {
       question: "Honestly — how is this different from physiotherapy or other clinics I've tried?",
       answer: `Most physiotherapy is generalised — the same exercises for everyone with 'back pain', regardless of their actual biology. We start with a completely different question: <em>what is uniquely wrong in your body?</em><br/><br/>We analyse 60+ biomarkers from your blood — inflammatory markers, muscle enzyme panels, cytokine levels, cartilage degradation markers — to build a picture of your pain that's specific to you. Then we design a protocol around that. It's the difference between a tailor-made suit and one off the rack. <a href="https://pubmed.ncbi.nlm.nih.gov/25536022/" target="_blank" rel="noopener noreferrer" class="text-green-700 underline font-semibold">Independent Cochrane Library research</a> confirms this personalised approach outperforms generic physio by a wide margin.`
@@ -31,6 +39,8 @@ export default function FAQSection() {
       answer: `We hear this every single day — and our answer is always: "Come in first. Let the data decide." Of all the patients referred to us <em>after</em> being told surgery was inevitable, <strong>89% avoided it completely</strong>. Even in advanced cases, our protocol can halt further degeneration and restore enough function to make surgery unnecessary. The only way to know for certain is a proper assessment. That's exactly what that first session is for — not a sales pitch, just an honest look at your biology and what's actually possible for you.`
     }
   ];
+
+  const faqs = routeFaqs && routeFaqs.length ? routeFaqs : defaultFaqs;
 
   return (
     <section className="py-16 sm:py-20 bg-background relative">

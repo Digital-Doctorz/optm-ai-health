@@ -7,6 +7,7 @@ import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getColorClasses } from '../lib/color-classes';
+import { getFaqsForPath } from '@/seo/faq-data';
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
@@ -16,14 +17,8 @@ const schema = {
   "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" }
 };
 
-const faqs = [
-  { q: "What grade of OA can be reversed naturally?", a: "Grade 1, 2, and most Grade 3 cases respond well to phyto-molecular therapy. Grade 4 (severe bone-on-bone) may still require surgical evaluation — we assess this at your first visit." },
-  { q: "How long does reversal take?", a: "Most patients see 40–60% pain relief in 2–4 weeks. Cartilage regeneration and full functional recovery takes 12–16 weeks on average." },
-  { q: "What makes OPTM's treatment different from physiotherapy?", a: "Physiotherapy rebuilds muscle around a damaged joint. Our protocol simultaneously rebuilds the cartilage tissue itself using phyto-molecular compounds — physiotherapy cannot do this." },
-  { q: "Is the treatment permanent?", a: "Yes, for the vast majority. Once cartilage regenerates and muscle support is restored, the underlying cause is gone. We also give you a maintenance protocol to prevent recurrence." },
-  { q: "Can I avoid knee replacement surgery?", a: "Yes — 89% of OPTM patients with Grade 1–3 OA avoid surgery entirely. Our protocol addresses the biological root cause, making replacement unnecessary for most patients." },
-  { q: "How does OPTM compare to stem cell therapy for OA?", a: "Stem cell therapy for knee OA is experimental and unregulated in India, costing ₹2–5 lakhs with uncertain outcomes. OPTM's documented Grade 1–3 knee cohort (1,000+ patients, 2019–2024) reported an 89% knee-replacement avoidance rate." },
-];
+// Single source of truth: src/seo/faq-data.js (also feeds the FAQPage schema).
+const faqs = getFaqsForPath('/knee-oa-reversal').map((f) => ({ q: f.question, a: f.answer }));
 
 export default function KneeOAReversal() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);

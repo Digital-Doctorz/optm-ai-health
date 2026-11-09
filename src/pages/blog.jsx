@@ -7,6 +7,7 @@ import { Search, SlidersHorizontal, Activity, Award, ChevronRight } from 'lucide
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import BlogCard from '../components/blog/BlogCard';
+import PageFAQ from '../components/PageFAQ';
 import { Link } from 'react-router-dom';
 
 export default function BlogPage() {
@@ -274,6 +275,8 @@ export default function BlogPage() {
           </motion.div>
         </div>
       </section>
+
+      <PageFAQ path="/blog" title="Questions About the OPTM Blog" className="py-16 bg-white" />
     </div>
 
   );

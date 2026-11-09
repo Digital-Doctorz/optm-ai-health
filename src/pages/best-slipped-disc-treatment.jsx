@@ -6,6 +6,7 @@ import ServiceSchema from '@/components/ServiceSchema';
 import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle, Bone, ChevronDown } from 'lucide-react';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getFaqsForPath } from '@/seo/faq-data';
 
 export default function BestSlippedDiscTreatmentDelhi() {
   const { t } = useLanguage();
@@ -77,7 +78,10 @@ export default function BestSlippedDiscTreatmentDelhi() {
     {
       question: "What types of slipped discs do you treat?",
       answer: "Lumbar, cervical, thoracic, disc prolapse, and degenerative disc disease. Single-level and multi-level. Call +91-9555-9555-95 if you are unsure whether your MRI belongs here."
-    }
+    },
+
+    // Questions carried in the FAQPage schema for this route (src/seo/faq-data.js).
+    ...getFaqsForPath('/best-slipped-disc-treatment').map((f) => ({ question: f.question, answer: f.answer })),
   ];
 
   const preventionTips = [

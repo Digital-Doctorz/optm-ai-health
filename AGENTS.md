@@ -148,6 +148,20 @@
   - **Report hardening**: distinct-brand top-3 (Google returns multiple URLs per host via sitelinks), `n/a` (not HTML-sampled) vs `none` (sampled and absent), explicit "no organic results in this snapshot" labelling + a data-gap caveat, apex/www + trailing-slash URL dedupe, and a note that H1 counts come from server HTML only (Pain Medics injects its `<h1>` via JS, so it legitimately counts as missing).
   - Verification: `npm run build` **105 pages prerendered, 0 failed** (106 HTML files); `seo-audit.cjs` **PASS** (106/106 clean, 0 dead links, 0 sitemap gaps); `verify-evidence-sections.cjs` **ALL CHECKS PASS** (105 pages); `tsc` clean; eslint **0 errors** (40 pre-existing warnings).
 
+- **FAQ schema ↔ visible-content consistency, finished (session 2026-11-09, latest)**:
+  - **Problem**: the prerender pipeline builds `FAQPage` JSON-LD from `src/seo/faq-data.js`, while each page rendered its own hand-written FAQ list. Google's FAQPage guidelines require every marked-up question to be visible on the page. Measured drift was **68 invisible questions across 52 routes**.
+  - **`src/components/PageFAQ.jsx` (new)**: route-aware FAQ block that renders `getFaqsForPath()` using native `<details>/<summary>` (so answers are in the static HTML before hydration, no client state). Accepts `path`, `title`, `className`, `intro`.
+  - **Added `PageFAQ` to the 4 pages that had no visible FAQ at all**: `/expertise`, `/non-surgical-treatments`, `/patient-stories`, `/fibrosis-massage`, plus `/blog`, `/about-us`, `/avoid-knee-surgery-protocol`.
+  - **Appended `...getFaqsForPath('<route>')` to the existing visible FAQ arrays** on: `sciatica-treatment`, `treatments`, `best-slipped-disc-treatment`, `chronic-pain-treatment`, `fibrosis-massage-safety`, `frozen-shoulder-therapy`, `non-surgical-pain-management`, `SpinePainTreatment` (`/spine-pain-treatment`), `regenerative-medicine`, `ai-powered-pain-management`, `kolkata-osteoarthritis-clinic`, `osteoarthritis-clinic`, `chronic-back-pain-treatment`, `natural-pain-relief` (VoiceSearchQA), `OurProcess`.
+  - **Rewired to the single source** (local list moved into `faq-data.js`, page now renders from it): `knee-pain`, `knee-osteoarthritis`, `knee-oa-reversal`, `cartilage-regeneration-knee`, `biomarker-diagnostics`, `knee-joint-degeneration-therapy`.
+  - **`src/components/FAQSection.jsx`** now uses `useLocation()` + `getFaqsForPath(pathname)` (falls back to the 6 generic FAQs), which fixes `/`, `/delhi`, `/kolkata`, `/contact-us` at once.
+  - **Fixed city-suffix FAQ leakage on consolidated base routes** — added direct `faq-data.js` entries (city-neutral wording) for `/osteoarthritis-clinic`, `/sciatica-treatment`, `/best-slipped-disc-treatment`, `/fibrosis-massage`, `/frozen-shoulder-therapy`, `/chronic-back-pain-treatment`. Before this, `getFaqsForPath()` fell through to `-delhi` / `-kolkata` aliases, so e.g. `/frozen-shoulder-therapy` was marking up "What is the success rate of frozen shoulder treatment at OPTM **Delhi**?" on a city-neutral page.
+  - **`/knee-joint-degeneration-therapy`**: was inheriting `-panchkula` FAQs ("What makes this clinic unique in Panchkula?"). Now has its own 5-question entry. Also corrected the page's claim from **96% → 89%** surgery avoidance to match the canonical 1,000+ patient cohort figure.
+  - **`scripts/seo-audit.cjs` advisory checks** (reported, do not fail the gate): FAQPage questions not visible on their page (`normalizeQuestionText` / `pageVisibleText` / `faqQuestionsFromJsonLd`), orphan pages (0 inbound internal links), thinly linked non-blog pages (1–2 inbound sources). `inboundSources` Map is built inside the existing link-detection loop.
+  - **Result**: FAQPage questions **386 total, 0 not visible, 0 routes affected** (was 68/52). Orphans **0**, thin inbound **0**.
+  - Verification: `npm run build` **105 pages prerendered, 0 failed**; `npm run verify` **PASS** (106 files, 105 unique titles); `seo-audit.cjs` **PASS** (106/106 clean, 0 dead links, 0 redirect-hop links, 0 sitemap gaps); `verify-evidence-sections.cjs` **ALL CHECKS PASS** (105 pages); `tsc` clean; eslint **0 errors / 40 pre-existing warnings**; `npm run audit:secrets` **0 findings**.
+  - **Related on-page/term fixes in the same pass**: footer links added in `src/Layout.jsx` for `/muscle-joint-connection-osteoarthritis`, `/pain-management`, `/fibrosis-massage-safety`, `/kolkata-osteoarthritis-clinic` (all 4 were orphaned — `navCategories` is state-gated and never reaches static HTML, so the footer grid is the only reliable place); `/ai-pain-diagnosis-test` hero now says "blood test for the root cause of chronic pain — 60+ markers"; `/advanced-phytotherapy` H1 (via `translations.jsx` `phytotherapy.heroTitle`/`heroTitleAccent`, all 4 languages) is now "Advanced Phytotherapy for Arthritis and Chronic Pain / Plant Chemistry, Dosed Properly"; `/panchkula` title → "Pain Clinic Panchkula & Chandigarh | Non-Surgical | OPTM", description leads "Knee pain specialist for Panchkula & Chandigarh Tricity…", plus a new visible FAQ "Is there a knee pain specialist in Chandigarh Tricity who does not operate?".
+
 - **Security + build-stability pass (session 2026-11-09, later)**:
   - **Build was broken, now fixed.** `vite.config.js` had `minify: 'terser'` but `terser` was not a dependency → `[vite:terser] terser not found`. Added `terser@^5.51.2` as a devDependency. The custom `chunkFileNames`/`entryFileNames`/`assetFileNames` block also broke `vite-plugin-compression` v0.5.1 (`ENOENT … .br`); it now resolves correctly (117 `.br` + 117 `.gz` files written). Cosmetic only: the plugin logs paths as `dist/G:/…` because it string-replaces the relative `outDir` prefix out of an absolute path — `dist/G:` does not exist on disk.
   - **Hardcoded Base44 API key removed from the working tree**: `deprecated/base44/fetch-blogs.js` now reads `process.env.BASE44_API_KEY` and exits with a clear message if unset; `deprecated/base44/src/api/base44Client.js` no longer has a literal fallback (`import.meta.env.VITE_BASE44_API_KEY || ''`). Both files are deprecated/unreferenced.
@@ -187,12 +201,11 @@
 - City hub links added to nav/footer with secondary visual treatment (grey dots vs green dots, secondary text styling) to distinguish from primary clinic pages
 
 ## Next Steps
-1. Commit + push the 2026-09-28 SEO session (49 modified files + new `scripts/seo-audit.cjs`; sitemap regenerated) for Netlify auto-deploy — **needs user go-ahead, do not commit unasked**
-2. **Rotate the leaked Apify token** (see Known Non-Critical Issues), then re-run `npm run apify:audit` to confirm the new token works end-to-end
-3. User action (from IMPLEMENTATION-ROADMAP Phase 1): grant GSC + GA4 (with events) access; verify Google Business Profile for all 3 clinics (esp. Panchkula lead play)
-4. Expand thin content on 7 knee/info pages to ≥800 words (see docs/seo/CONTENT-CALENDAR.md) — content approval needed from Dr. Ganguly
-5. Act on `docs/seo/SERP-GAP-ANALYSIS.md` §6: 21 of 25 tested queries have a page that exists but does not rank (on-page/internal-link work, not new pages); feed §5 PAA questions into `src/seo/faq-data.js`
-6. Optional: clear the 40 pre-existing `unused-imports/no-unused-vars` eslint warnings (cosmetic; 0 errors today)
+1. **Rotate the leaked Apify token** (see Known Non-Critical Issues), then re-run `npm run apify:audit` to confirm the new token works end-to-end
+2. User action (from IMPLEMENTATION-ROADMAP Phase 1): grant GSC + GA4 (with events) access; verify Google Business Profile for all 3 clinics (esp. Panchkula lead play)
+3. Expand thin content on 7 knee/info pages to ≥800 words (see docs/seo/CONTENT-CALENDAR.md) — content approval needed from Dr. Ganguly
+4. Act on `docs/seo/SERP-GAP-ANALYSIS.md` §6: 21 of 25 tested queries have a page that exists but does not rank (on-page/internal-link work, not new pages); feed §5 PAA questions into `src/seo/faq-data.js`
+5. Optional: clear the 40 pre-existing `unused-imports/no-unused-vars` eslint warnings (cosmetic; 0 errors today)
 
 ## Critical Context
 - Root cause of duplicate H1: `index.html` `<noscript><main><h1>...</h1></main></noscript>` fallback block appearing before real H1 in prerendered HTML
@@ -216,7 +229,8 @@
 - `src/seo/constants.js`: STATIC_TITLES, STATIC_DESCRIPTIONS, KEYWORDS_BY_PATH, CLINICS — CRITICAL for all on-page metadata
 - `src/seo/keywords.js`: centralized keyword reference with all 60 keywords, per-page keyword map, keyword helpers — ALWAYS reference before writing new content
 - `src/seo/routes.js`: getAllStaticRoutes(), getSitemapRoutes(), getBlogRoutes() — central route generation
-- `src/seo/faq-data.js`: centralized FAQ data for 70+ routes
+- `src/seo/faq-data.js`: **single source of truth for FAQ content** — feeds both the `FAQPage` JSON-LD and the visible FAQ on every page
+- `src/components/PageFAQ.jsx`: route-aware visible FAQ block (`getFaqsForPath()` + native `<details>`); use this instead of hand-written FAQ lists so schema and page copy cannot drift
 - `src/seo/schema.js`: getWebPageSchema(), buildSchemaGraph(), getVideoSchema() — schema generation pipeline
 - `src/seo/prerender-helpers.js`: sanitizeStaticHtml() — post-processing of prerendered output
 - `prerender.js`: settle time, font handling, file save via toCanonicalPath()

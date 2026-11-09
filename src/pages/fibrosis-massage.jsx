@@ -4,6 +4,7 @@ import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
 import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle } from 'lucide-react';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import PageFAQ from '@/components/PageFAQ';
 
 const PAGE_SCHEMA = {
   "@context": "https://schema.org",
@@ -400,6 +401,8 @@ export default function FibrosisMassageKolkata() {
           </div>
         </div>
       </div>
+
+      <PageFAQ path="/fibrosis-massage" title="Questions About Fibrosis Massage" className="py-16 bg-gray-50" />
 
       <AppointmentModal
         isOpen={isBookingModalOpen}

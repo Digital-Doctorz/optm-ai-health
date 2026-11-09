@@ -7,6 +7,7 @@ import DataVisualization from '../components/DataVisualization';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { Link } from 'react-router-dom';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getFaqsForPath } from '@/seo/faq-data';
 export default function SpinePainTreatment() {
   const { t } = useLanguage();
   const [openFaq, setOpenFaq] = useState(null);
@@ -46,7 +47,10 @@ export default function SpinePainTreatment() {
     {
       question: "Can spinal stenosis be treated without surgery?",
       answer: "Yes. While severe stenosis with neurological deficits may require surgery, mild to moderate cases respond well to non-surgical treatment. Our protocol reduces inflammation around the narrowed canal and strengthens the supporting musculature to improve function and reduce pain."
-    }
+    },
+
+    // Questions carried in the FAQPage schema for this route (src/seo/faq-data.js).
+    ...getFaqsForPath('/spine-pain-treatment').map((f) => ({ question: f.question, answer: f.answer })),
   ];
 
   return (

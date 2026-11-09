@@ -2049,16 +2049,16 @@ export const translations = {
         pa: "Ministry of AYUSH Recognized | EMA Award Winner"
       },
       heroTitle: {
-        en: "Plants Have Been Healing Human Bodies for Thousands of Years. We Just Finally Figured Out",
-        hi: "Plants Have Been Healing Human Bodies for Thousands of Years. We Just Finally Figured Out",
-        bn: "Plants Have Been Healing Human Bodies for Thousands of Years. We Just Finally Figured Out",
-        pa: "Plants Have Been Healing Human Bodies for Thousands of Years. We Just Finally Figured Out"
+        en: "Advanced Phytotherapy for Arthritis and Chronic Pain",
+        hi: "Advanced Phytotherapy for Arthritis and Chronic Pain",
+        bn: "Advanced Phytotherapy for Arthritis and Chronic Pain",
+        pa: "Advanced Phytotherapy for Arthritis and Chronic Pain"
       },
       heroTitleAccent: {
-        en: "Exactly How.",
-        hi: "Exactly How.",
-        bn: "Exactly How.",
-        pa: "Exactly How."
+        en: "Plant Chemistry, Dosed Properly",
+        hi: "Plant Chemistry, Dosed Properly",
+        bn: "Plant Chemistry, Dosed Properly",
+        pa: "Plant Chemistry, Dosed Properly"
       },
       heroDesc1: {
         en: "Concentrated Boswellia, curcumin, and ashwagandha are not kitchen herbs. They are isolated plant molecules used at measured doses. They can lower inflammatory cytokines (IL-6, TNF-alpha) and support muscle and cartilage repair. Mild stomach sensitivity shows up in under 5% of patients — not 'zero side effects', and not an NSAID.",

@@ -5,6 +5,7 @@ import { CheckCircle, Brain, Target, BarChart2, XCircle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getFaqsForPath } from '@/seo/faq-data';
 export default function AIPoweredPainManagementPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
@@ -183,7 +184,9 @@ export default function AIPoweredPainManagementPage() {
               { q: "How is AI-powered pain diagnosis different from a standard doctor visit?", a: "A standard visit is your story plus an exam, then often a scan. This workup adds blood chemistry — inflammation, muscle enzymes, cellular stress — that you cannot feel or describe. It does not replace the clinician. It gives them numbers they did not have." },
               { q: "Do I need to stop my current medications before the test?", a: "Most medications do not interfere with biomarker analysis, but certain anti-inflammatory drugs can temporarily alter inflammatory markers. Our team will advise you on any necessary adjustments when you book your assessment." },
               { q: "How long does it take to get AI diagnostic results?", a: "Your blood sample is processed within 24-48 hours. The AI analysis and personalized report are typically ready within 3-5 business days, and our specialists review the results with you in a follow-up consultation." },
-              { q: "Can AI diagnostics detect conditions that don't show up on MRI?", a: "Often, yes. Muscle fibrosis, low-grade metabolic inflammation, and early nerve irritation frequently do not show on MRI or X-ray. Blood markers can flag those. Imaging still matters for fractures, tumours, and surgical anatomy — this is an extra layer, not a replacement scan." }
+              { q: "Can AI diagnostics detect conditions that don't show up on MRI?", a: "Often, yes. Muscle fibrosis, low-grade metabolic inflammation, and early nerve irritation frequently do not show on MRI or X-ray. Blood markers can flag those. Imaging still matters for fractures, tumours, and surgical anatomy - this is an extra layer, not a replacement scan." },
+              // Questions carried in the FAQPage schema for this route (src/seo/faq-data.js).
+              ...getFaqsForPath('/ai-powered-pain-management').map((f) => ({ q: f.question, a: f.answer })),
             ].map((faq, i) => (
               <details key={i} className="bg-gray-50 rounded-xl border border-gray-200 group">
                 <summary className="px-6 py-5 font-semibold text-gray-900 cursor-pointer hover:bg-gray-100 transition-colors rounded-xl list-none flex justify-between items-center">

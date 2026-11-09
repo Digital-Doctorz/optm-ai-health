@@ -102,7 +102,7 @@ export default function AIPainDiagnosisTest() {
             </h1>
             
             <p className="text-lg md:text-xl lg:text-2xl text-blue-100 max-w-4xl mx-auto mb-10 leading-relaxed">
-              A blood-marker test for chronic pain, read against a large patient set. Clinics in <span className="font-bold text-white">Delhi, Kolkata, and Panchkula</span>.
+              A blood test for the root cause of chronic pain — 60+ markers read against a large patient set. Clinics in <span className="font-bold text-white">Delhi, Kolkata, and Panchkula</span>.
             </p>
 
             {/* Email Capture Form */}

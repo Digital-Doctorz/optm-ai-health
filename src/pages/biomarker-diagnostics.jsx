@@ -4,6 +4,10 @@ import { TestTube2, BrainCircuit, FileText, CheckCircle, ArrowRight } from "luci
 import AppointmentModal from '../components/AppointmentModal';
 import { useLanguage } from '../components/hooks/useLanguage';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getFaqsForPath } from '@/seo/faq-data';
+
+// Single source of truth: src/seo/faq-data.js (also feeds the FAQPage schema).
+const biomarkerFaqs = getFaqsForPath('/biomarker-diagnostics').map((f) => ({ q: f.question, a: f.answer }));
 
 export default function BiomarkerDiagnosticsPage() {
   const { t } = useLanguage();
@@ -206,13 +210,7 @@ export default function BiomarkerDiagnosticsPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-10">Frequently Asked Questions About Biomarker Testing</h2>
           <div className="space-y-4">
-            {[
-              { q: "Is biomarker testing the same as genetic testing?", a: "No. Biomarker testing measures current biological activity in your body — inflammation levels, muscle health, metabolic function. Genetic testing looks at your DNA predisposition. Biomarkers tell us what is happening right now; genetics tell us what might happen in the future." },
-              { q: "Do I need a doctor's referral for biomarker testing?", a: "No. You can book directly. The visit includes the blood panel, software analysis, and a specialist consult to walk through the report." },
-              { q: "How often should I repeat biomarker testing?", a: "We recommend a follow-up test every 3-6 months during active treatment to track progress, and annually for maintenance monitoring. This allows us to adjust your protocol based on objective data rather than subjective feedback alone." },
-              { q: "Can biomarker testing detect early-stage osteoarthritis?", a: "Yes. Biomarkers like COMP (cartilage oligomeric matrix protein), MMPs, and inflammatory cytokines can indicate early cartilage breakdown years before X-ray shows joint space narrowing. This enables preventive intervention before significant damage occurs." },
-              { q: "Is fasting required before the blood test?", a: "A 10-12 hour fast is recommended for accurate metabolic and inflammatory marker readings. Water is permitted. Our team will provide full preparation instructions when you book." }
-            ].map((faq, i) => (
+            {biomarkerFaqs.map((faq, i) => (
               <details key={i} className="bg-white rounded-xl border border-gray-200 group">
                 <summary className="px-6 py-5 font-semibold text-gray-900 cursor-pointer hover:bg-gray-50 transition-colors rounded-xl list-none flex justify-between items-center">
                   <span>{faq.q}</span>

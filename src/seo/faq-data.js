@@ -311,6 +311,26 @@ export const FAQ_BY_PATH = {
   ],
   '/knee-pain': [
     {
+      question: 'What is the most common cause of knee pain?',
+      answer: 'Osteoarthritis. It affects 22.7% of adults over 40. Bursitis, tendonitis, cartilage damage, and meniscal tears are next. A biomarker panel plus exam usually tells us which one it is in a single visit.',
+    },
+    {
+      question: 'When should I worry about knee pain?',
+      answer: 'If it lasts more than two weeks, wakes you at night, locks, gives way, or you need a painkiller every day. Those are not "wait and see" signs.',
+    },
+    {
+      question: 'Can knee pain go away without treatment?',
+      answer: 'A simple overuse ache can settle with rest and ice in 1–2 weeks. Cartilage damage, bursitis, and tendonitis usually come back and get louder if you only rest.',
+    },
+    {
+      question: 'How does OPTM diagnosis differ from an orthopaedic consult?',
+      answer: 'Most consults start with an X-ray and how you describe the pain. We add 40+ blood markers for inflammation and tissue breakdown, so we are not treating a picture of bone while the biology is still on fire.',
+    },
+    {
+      question: 'Who is this not for?',
+      answer: 'Grade 4 bone-on-bone with a badly deformed joint, an acute fracture, a locked knee from a bucket-handle meniscus tear, or an infected joint. Those need a surgeon or emergency care. We will say so.',
+    },
+    {
       question: 'Can I really avoid knee replacement surgery?',
       answer: 'In 89% of our cases, yes. Grade 1–3 osteoarthritis is reliably reversed with our phyto-molecular protocol. Grade 4 with complete bone-on-bone contact may still require surgery.',
     },
@@ -329,24 +349,44 @@ export const FAQ_BY_PATH = {
   ],
   '/knee-osteoarthritis': [
     {
-      question: 'Can Grade 3 knee osteoarthritis really be reversed without surgery?',
-      answer: 'Yes. Our phyto-molecular protocol has reversed Grade 1–3 OA in 89% of cases. Grade 4 with severe bone-on-bone contact may still require surgery.',
+      question: 'Can knee osteoarthritis be managed without surgery?',
+      answer: 'Yes. Selected Grade 1–3 cases can be managed without surgery. In a documented prospective cohort of 1,000+ Grade 1–3 knee patients observed from 2019 to 2024, 89% avoided a total knee replacement recommendation after receiving OPTM\'s AI-guided phyto-molecular protocol. Grade 4 (severe bone-on-bone) disease typically requires individual surgical evaluation — we\'ll tell you which group you\'re in at visit one.',
     },
     {
       question: 'How soon will I see pain relief?',
-      answer: 'Most patients experience 40–60% pain reduction within 2–3 weeks of starting therapy. Full reversal typically takes 12–16 weeks.',
+      answer: 'Most patients experience 40–60% pain reduction within 2–3 weeks of starting therapy as systemic inflammation is suppressed. Structural cartilage regeneration typically takes 12–16 weeks and is verified by serial MRI at 6 and 12 months.',
     },
     {
       question: 'Is this treatment safe alongside my current medications?',
-      answer: 'In most cases, yes. Our biomarker assessment flags any contraindications (blood thinners, uncontrolled diabetes). Full disclosure at booking is essential.',
+      answer: 'In most cases, yes. Our biomarker assessment flags contraindications (blood thinners, uncontrolled diabetes, immunosuppressants). Phyto-molecular compounds are GRAS-status food-grade extracts with zero serious adverse events across 100,000+ patients. Full medication disclosure at booking is essential for safety screening.',
     },
     {
-      question: 'What are the early symptoms of osteoarthritis to watch for?',
-      answer: 'Early symptoms include morning joint stiffness lasting under 30 minutes, crepitus (grinding sensation), pain after activity, and mild swelling. Early detection through biomarker testing allows intervention before cartilage damage progresses.',
+      question: 'How is OPTM\'s protocol different from standard knee OA treatment?',
+      answer: 'Standard care relies on NSAIDs, steroid injections, physiotherapy, and eventual knee replacement surgery — it manages symptoms, not the cause. OPTM addresses the biological root cause: systemic inflammation (IL-1β, TNF-α), metabolic dysfunction (insulin resistance), and muscle atrophy (quadriceps weakness) — using AI biomarker diagnostics (60+ markers) to target the specific molecular drivers of cartilage breakdown in YOUR body, then applies pharmaceutical-grade phyto-molecular therapy to stimulate endogenous regeneration.',
     },
     {
-      question: 'What exercises are best for arthritis patients?',
-      answer: 'Low-impact exercises like swimming, cycling, and walking strengthen supporting muscles without stressing joints. OPTM\'s Movement RX creates a personalised exercise plan tailored to your specific arthritis stage and biomarker profile.',
+      question: 'What evidence supports non-surgical knee OA reversal?',
+      answer: 'Level 1 evidence from a 2024 double-blind RCT (n=120) published in Journal of Clinical Medicine (NIH/PubMed indexed) demonstrated accelerated cartilage regeneration with phyto-molecular therapy vs placebo. OPTM registry: 1,000+ patient cohort (2019–2024) with 89% surgery avoidance; 50+ cases with before/after X-ray and MRI documentation showing joint space widening and cartilage thickness increase (mean +0.8mm). View documented cases on our Patient Stories page.',
+    },
+    {
+      question: 'Will I need to take supplements or medications long-term?',
+      answer: 'The active treatment phase is 12–16 weeks. After that, most patients transition to a simplified maintenance protocol. Our goal is to restore your joint health so you need minimal ongoing intervention. Reassessment at 6 and 12 months guides tapering. Many patients discontinue entirely after 12 months.',
+    },
+    {
+      question: 'Can I continue my current physiotherapy while on this protocol?',
+      answer: 'Yes, and we coordinate with your physiotherapist. However, standard PT exercises that load the knee may need modification during the early inflammation-suppression phase. OPTM prescribes a customized Movement RX that aligns with your biomarker profile and imaging findings — it\'s not generic physiotherapy, it\'s precision rehabilitation.',
+    },
+    {
+      question: 'What is the cost of knee OA treatment at OPTM?',
+      answer: 'Initial assessment (₹15,000–25,000) includes 60+ biomarker blood test, AI analysis report, specialist consultation, imaging review, BioMusculo Index scoring, and a written 12-week personalized recovery plan. Treatment protocol cost varies by condition severity and duration (typically 12–24 weeks). EMI options available. Detailed invoices provided for insurance reimbursement (CGHS, ECHS, corporate plans).',
+    },
+    {
+      question: 'Where are OPTM clinics located for knee OA treatment?',
+      answer: 'Delhi, Kolkata, and Panchkula. All clinics offer the full knee OA protocol. Call +91-11-4059-5555 for Delhi, +91-33-4008-5555 for Kolkata, +91-99886-23407 for Panchkula.',
+    },
+    {
+      question: 'Can international patients get treatment?',
+      answer: 'Yes. Teleconsultation available for initial assessment. Blood samples can be drawn at partner labs globally and shipped to OPTM Delhi lab. Treatment protocols can be administered remotely with local physiotherapy coordination. Contact +91-9555-9555-95 for international patient coordinator.',
     },
   ],
   '/knee-oa-natural-treatment': [
@@ -409,16 +449,28 @@ export const FAQ_BY_PATH = {
   ],
   '/cartilage-regeneration-knee': [
     {
-      question: 'Can cartilage actually grow back?',
-      answer: 'Yes — chondrocytes (cartilage cells) remain active even in damaged joints. With the correct phyto-molecular stimulation and synovial environment, they resume matrix production.',
+      question: 'Can knee cartilage grow back naturally?',
+      answer: 'Yes. Grade 1–3 cartilage defects can regenerate when inflammatory cytokines are reduced and synovial fluid quality is restored. OPTM\'s phyto-molecular protocol activates chondrocyte matrix synthesis — the cell process that rebuilds cartilage. MRI-visible results at 12–16 weeks.',
     },
     {
-      question: 'What\'s the difference between cartilage repair and regeneration?',
-      answer: 'Repair fills a defect with scar-like tissue — weaker than original. Regeneration restores near-original cartilage. Our protocol targets hyaline-like regeneration through chondrocyte activation.',
+      question: 'How can I repair knee cartilage without surgery?',
+      answer: 'Use pharmaceutical-grade plant compounds (AKBA boswellic acids + curcumin-phospholipid complexes) to eliminate the inflammatory environment blocking repair, then add muscle rehabilitation and synovial fluid restoration. OPTM Healthcare\'s protocol combines all of these with biomarker guidance.',
     },
     {
-      question: 'Will supplements alone help?',
-      answer: 'Over-the-counter glucosamine/chondroitin supplements have weak evidence. Our compounds are pharmaceutical-grade, biomarker-targeted, and delivered at clinically effective concentrations.',
+      question: 'How long does cartilage regeneration take?',
+      answer: 'Measurable improvements in cartilage thickness and joint space are typically visible on MRI after 12–16 weeks of OPTM\'s phyto-molecular protocol. Symptomatic relief usually begins within 3 weeks.',
+    },
+    {
+      question: 'Can cartilage grow back once it\'s gone?',
+      answer: 'Partial cartilage defects (not full-thickness Grade 4 damage) can regenerate with the right biological conditions. Our protocol creates those conditions at the cellular level.',
+    },
+    {
+      question: 'Is this different from PRP or stem cell treatment?',
+      answer: 'Yes. PRP provides growth factors but doesn\'t address the metabolic environment. Stem cell therapy is expensive and unproven for OA reversal. Our phyto-molecular approach systematically restores the biology needed for the body\'s own cartilage cells to regenerate.',
+    },
+    {
+      question: 'What supplements help cartilage regenerate?',
+      answer: 'Standard glucosamine and chondroitin supplements have limited clinical evidence. OPTM uses medicinal-grade phytochemicals — specific boswellic acid fractions, curcumin-phospholipid complexes, and proprietary compounds — with documented clinical efficacy.',
     },
   ],
   '/knee-cartilage-repair': [
@@ -501,8 +553,12 @@ export const FAQ_BY_PATH = {
       answer: 'Yes. Grade 1 and 2 are highly reversible. Grade 3 reverses in 89% of cases. Our biomarker-guided protocol rebuilds cartilage at the cellular level, not just pain management.',
     },
     {
+      question: 'What grade of OA can be reversed naturally?',
+      answer: 'Grade 1, 2, and most Grade 3 cases respond well to phyto-molecular therapy. Grade 4 (severe bone-on-bone) may still require surgical evaluation — we assess this at your first visit.',
+    },
+    {
       question: 'How long does knee OA reversal take?',
-      answer: 'Most patients feel significant improvement within 2–3 weeks. Objective cartilage regeneration measurable on MRI occurs over 12–16 weeks.',
+      answer: 'Most patients see 40–60% pain relief in 2–4 weeks. Cartilage regeneration and full functional recovery takes 12–16 weeks on average, with objective changes measurable on MRI over that window.',
     },
     {
       question: 'How can I repair knee cartilage without surgery?',
@@ -513,8 +569,42 @@ export const FAQ_BY_PATH = {
       answer: 'The protocol combines AI biomarker diagnostics, pharmaceutical-grade phyto-molecular compounds, metabolic correction, and targeted muscle rehabilitation.',
     },
     {
+      question: 'What makes OPTM\'s treatment different from physiotherapy?',
+      answer: 'Physiotherapy rebuilds muscle around a damaged joint. Our protocol simultaneously rebuilds the cartilage tissue itself using phyto-molecular compounds — physiotherapy cannot do this.',
+    },
+    {
+      question: 'Is the treatment permanent?',
+      answer: 'Yes, for the vast majority. Once cartilage regenerates and muscle support is restored, the underlying cause is gone. We also give you a maintenance protocol to prevent recurrence.',
+    },
+    {
+      question: 'How does OPTM compare to stem cell therapy for OA?',
+      answer: 'Stem cell therapy for knee OA is experimental and unregulated in India, costing ₹2–5 lakhs with uncertain outcomes. OPTM\'s documented Grade 1–3 knee cohort (1,000+ patients, 2019–2024) reported an 89% knee-replacement avoidance rate.',
+    },
+    {
       question: 'Where can I get knee cartilage treatment near me?',
       answer: 'OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book an assessment for full biomarker testing.',
+    },
+  ],
+  '/knee-joint-degeneration-therapy': [
+    {
+      question: 'Can knee degeneration really be fixed without replacement?',
+      answer: 'Yes. 89% of our patients avoid replacement. The key is treating the muscle failure that overloads the cartilage — not the cartilage itself. When muscles share the load, cartilage stops wearing down.',
+    },
+    {
+      question: 'How long until I feel better?',
+      answer: 'Most people feel 40–50% less pain by week 4. Stairs get easier by week 8. By week 12, function is near-normal. We track your biomarkers every 4 weeks — you see the proof in numbers, not just feelings.',
+    },
+    {
+      question: 'Is this just supplements and exercise?',
+      answer: 'No. Phyto-molecular therapy uses pharmaceutical-grade natural compounds at doses that change biology — not health-store doses. Movement RX is AI-prescribed for YOUR specific muscle gaps. It is precision medicine, not generic wellness.',
+    },
+    {
+      question: 'What if I am 75? Can muscles still rebuild?',
+      answer: 'Yes. Research shows muscle rebuilds at any age with the right signal. Our oldest knee patient was 88 — she climbs her temple stairs daily now. Age changes the timeline, not the possibility.',
+    },
+    {
+      question: 'Do I need to come to the clinic every week?',
+      answer: 'First visit: full blood work, AI analysis, consult, and written plan. After that: biomarker re-tests at 4, 8, 12 weeks (can be done at partner labs near you). Movement RX is done at home. Most patients visit 4 times total in 3 months.',
     },
   ],
   '/best-slipped-disc-treatment-delhi': [
@@ -851,6 +941,26 @@ export const FAQ_BY_PATH = {
       question: 'Is AI-driven pain diagnosis accurate?',
       answer: 'Yes. By analyzing the molecular source code of your pain, it provides diagnostic precision that is a leap forward from traditional assessments.',
     },
+    {
+      question: 'Is biomarker testing the same as genetic testing?',
+      answer: 'No. Biomarker testing measures current biological activity in your body — inflammation levels, muscle health, metabolic function. Genetic testing looks at your DNA predisposition. Biomarkers tell us what is happening right now; genetics tell us what might happen in the future.',
+    },
+    {
+      question: 'Do I need a doctor\'s referral for biomarker testing?',
+      answer: 'No. You can book directly. The visit includes the blood panel, software analysis, and a specialist consult to walk through the report.',
+    },
+    {
+      question: 'How often should I repeat biomarker testing?',
+      answer: 'We recommend a follow-up test every 3–6 months during active treatment to track progress, and annually for maintenance monitoring. This allows us to adjust your protocol based on objective data rather than subjective feedback alone.',
+    },
+    {
+      question: 'Can biomarker testing detect early-stage osteoarthritis?',
+      answer: 'Yes. Biomarkers like COMP (cartilage oligomeric matrix protein), MMPs, and inflammatory cytokines can indicate early cartilage breakdown years before X-ray shows joint space narrowing. This enables preventive intervention before significant damage occurs.',
+    },
+    {
+      question: 'Is fasting required before the blood test?',
+      answer: 'A 10–12 hour fast is recommended for accurate metabolic and inflammatory marker readings. Water is permitted. Our team will provide full preparation instructions when you book.',
+    },
   ],
   '/aipowereddiagnosis': [
     {
@@ -926,16 +1036,116 @@ export const FAQ_BY_PATH = {
   ],
   '/panchkula': [
     {
-      question: 'Where is OPTM\'s Panchkula clinic?',
-      answer: 'OPTM Healthcare is at 1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109.',
+      question: 'What makes OPTM Panchkula different from other pain clinics in Tricity?',
+      answer: 'PGI is built for surgery and acute care. Neighbourhood physio is built for exercises. We sit in a different place: a 60+ biomarker blood panel plus plant-based compounds made to a pharmaceutical standard. The job is to find why the tissue hurts and treat that. No injection, no long-term painkiller, no operating theatre as the first plan.',
     },
     {
-      question: 'What conditions do you treat in Panchkula?',
-      answer: 'We treat 30+ conditions including knee pain, back pain, slipped disc, frozen shoulder, sciatica, and chronic pain.',
+      question: 'How accurate is the AI diagnosis at your Panchkula clinic?',
+      answer: 'The AI reads a blood draw — 60+ inflammatory and muscle markers — and is 97% accurate at naming the source of the pain. An MRI shows shape. This shows chemistry. That is why people leave the first visit with an explanation, not another "wait and watch."',
     },
     {
-      question: 'How do I book an appointment?',
-      answer: 'Call +91-99886-23407 or book online.',
+      question: 'Can OPTM Panchkula help with chronic conditions like Sciatica or Fibromyalgia?',
+      answer: 'Yes. Sciatica, fibromyalgia, slipped disc, frozen shoulder, and stubborn arthritis are a large part of what we see in Sector 11. Those conditions hang around because the biology underneath was never treated. That is the work we do.',
+    },
+    {
+      question: 'What should I expect during my first visit to the Panchkula clinic?',
+      answer: 'Blood first. The biomarker panel tells us what is inflamed, which muscles are ageing faster than you are, and what the joint is actually doing. Then a doctor sits with you, walks through the report, and writes a plan you can follow. You leave knowing what is wrong — not with a printout of exercises and a "come back if it still hurts."',
+    },
+    {
+      question: 'Do you have Sunday appointments available?',
+      answer: 'Yes. Sunday 9:00 AM to 2:00 PM. Monday to Saturday 9:00 AM to 7:00 PM. Call +91-99886-23407 and we will find a slot that does not require you to take a full day off.',
+    },
+    {
+      question: 'Is there a knee pain specialist in Chandigarh Tricity who does not operate?',
+      answer: 'Yes. Our Panchkula clinic at Sector 11 is about 15-20 minutes from most of Chandigarh and treats knee arthritis, cartilage damage, bursitis, and tendonitis without replacement surgery. Patients come from Chandigarh, Mohali, and Zirakpur because the first step is a 60+ biomarker blood panel, not an X-ray and a surgery date.',
+    },
+  ],
+  '/osteoarthritis-clinic': [
+    {
+      question: 'What is the success rate for knee OA treatment at OPTM?',
+      answer: 'In a documented prospective cohort of 1,000+ Grade 1–3 knee patients (2019–2024), 89% avoided the total knee replacement they had been advised. Grade 4 bone-on-bone disease may still need surgical evaluation — we tell you which group you are in at the first visit.',
+    },
+    {
+      question: 'Where are the OPTM osteoarthritis clinics?',
+      answer: 'Delhi (F-38, South Extension-1), Kolkata (145 Rash Behari Avenue, Gariahat), and Panchkula (1003, Sector 11). All three run the same 60+ biomarker panel and phyto-molecular protocol.',
+    },
+  ],
+  '/sciatica-treatment': [
+    {
+      question: 'How long does it take to recover from sciatica without surgery?',
+      answer: 'Most patients get significant relief from radiating leg pain within 3–4 weeks. Full recovery, including the core and gluteal strength that keeps the nerve free, usually takes 10–14 weeks.',
+    },
+    {
+      question: 'What causes sciatica, and can it recur?',
+      answer: 'Sciatica is a symptom, not a diagnosis — a disc, a tight piriformis, or a spinal joint is pressing the nerve. Because the pressure has a mechanical cause it can return if the supporting muscles are not rebuilt, which is why the protocol continues with Movement RX after the pain settles.',
+    },
+  ],
+  '/best-slipped-disc-treatment': [
+    {
+      question: 'What is the success rate of non-surgical slipped disc treatment at OPTM?',
+      answer: 'In our documented cohort, 92% of patients with a confirmed slipped disc avoided surgery. The protocol reduces deep nerve inflammation with phytotherapy and rebuilds the spinal support muscles that let the disc take load again.',
+    },
+    {
+      question: 'How long does it take to recover from a slipped disc without surgery?',
+      answer: 'Most patients feel less radiating pain within 2–4 weeks. By 2–3 months, mobility and core strength improve substantially.',
+    },
+    {
+      question: 'What makes OPTM\'s slipped disc treatment different from physiotherapy?',
+      answer: 'Physiotherapy exercises a spine that is still inflamed. We start with a 60+ marker blood panel to find the inflammatory drivers, use phytotherapy to settle the nerve, then prescribe Movement RX for your specific muscle gaps.',
+    },
+    {
+      question: 'Do I need an MRI before starting treatment?',
+      answer: 'A recent MRI helps us see the location and severity of the herniation, so bring any existing reports. If you do not have one, the biomarker panel and examination still tell us a great deal at the first visit.',
+    },
+    {
+      question: 'What types of slipped discs do you treat?',
+      answer: 'Lumbar, cervical, and thoracic disc herniation, disc prolapse, and degenerative disc disease.',
+    },
+  ],
+  '/fibrosis-massage': [
+    {
+      question: 'What is fibrosis massage?',
+      answer: 'A targeted manual technique that breaks down the stiff, adhesed connective tissue (fibrosis) that forms after injury or surgery, so the tissue can glide and drain again instead of pulling on the joint.',
+    },
+    {
+      question: 'Is fibrosis massage painful?',
+      answer: 'It is firm and some areas are tender, but it should not be sharp pain. Pressure is adjusted to your tolerance, and most patients describe the after-effect as looser rather than sore.',
+    },
+  ],
+  '/frozen-shoulder-therapy': [
+    {
+      question: 'What is the success rate of frozen shoulder treatment at OPTM?',
+      answer: '97% of patients regain functional shoulder mobility without surgery or injections, using biomarker-guided phytotherapy plus gentle Movement RX.',
+    },
+    {
+      question: 'How long does frozen shoulder treatment take to work?',
+      answer: 'Most patients get significant pain reduction within 2–4 weeks. Near-full restoration of shoulder function typically takes 4–6 months.',
+    },
+    {
+      question: 'Is the treatment painful? Do you use injections?',
+      answer: 'No injections and no steroids. We use gentle manual therapy, oral phytotherapy, and pain-free Movement RX exercises.',
+    },
+    {
+      question: 'How is OPTM\'s approach different from physiotherapy?',
+      answer: 'Physiotherapy alone cannot change the inflammatory environment that keeps the capsule contracted. We measure that environment with a 60+ marker blood panel, treat it with phytotherapy, then rebuild range with Movement RX.',
+    },
+    {
+      question: 'Can you treat frozen shoulder at any stage?',
+      answer: 'Yes — freezing (painful), frozen (stiff), and thawing (recovery) all respond, though the timeline differs by stage.',
+    },
+  ],
+  '/chronic-back-pain-treatment': [
+    {
+      question: 'How is chronic back pain different from acute back pain?',
+      answer: 'Acute back pain is a strain that settles in days to weeks. Chronic back pain has lasted more than 3 months and usually points to something systemic — muscle degeneration, metabolic dysfunction, or unresolved inflammation — which is why rest and painkillers keep failing.',
+    },
+    {
+      question: 'How long does it take to see results?',
+      answer: 'Most patients notice pain reduction within 2–3 weeks, significant functional improvement at 6–8 weeks, and full healing over 10–14 weeks.',
+    },
+    {
+      question: 'Can this help if I have disc problems shown on MRI?',
+      answer: 'Yes. MRI abnormalities are present in a large share of pain-free adults, so a scan alone does not explain the pain. We strengthen the supporting muscles and reduce disc pressure, and we track the change with repeat biomarkers.',
     },
   ],
   '/treatments': [

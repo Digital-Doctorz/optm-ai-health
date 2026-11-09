@@ -1,3 +1,4 @@
+import { getFaqsForPath } from '@/seo/faq-data';
 ﻿import React from 'react';
 import { CheckCircle, AlertTriangle, Clock, ArrowRight, Activity } from 'lucide-react';
 import AppointmentModal from '@/components/AppointmentModal';
@@ -58,7 +59,10 @@ export default function FibrosisMassageSafety() {
     {
       question: "Are there any conditions where fibrosis massage is not recommended?",
       answer: "Yes. Fibrosis massage is contraindicated for active infections, open wounds, deep vein thrombosis (DVT), uncontrolled lymphedema, cancer at the treatment site, and certain autoimmune conditions like active scleroderma. Always consult with a specialist who can assess your individual risk factors."
-    }
+    },
+
+    // Questions carried in the FAQPage schema for this route (src/seo/faq-data.js).
+    ...getFaqsForPath('/fibrosis-massage-safety').map((f) => ({ question: f.question, answer: f.answer })),
   ];
 
   return (

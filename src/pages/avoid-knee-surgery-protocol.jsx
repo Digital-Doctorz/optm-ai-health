@@ -2,6 +2,7 @@
 import { motion } from 'framer-motion';
 import { CheckCircle, TrendingDown, Brain, Leaf, Activity, DollarSign, Clock, AlertTriangle, Award, ArrowRight } from 'lucide-react';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import PageFAQ from '@/components/PageFAQ';
 export default function AvoidKneeSurgeryProtocol() {
   const [email, setEmail] = useState('');
   const [name, setName] = useState('');
@@ -786,6 +787,10 @@ export default function AvoidKneeSurgeryProtocol() {
             </p>
           </div>
         </motion.section>
+
+        {/* FAQ — rendered from src/seo/faq-data.js so the visible questions
+            match the FAQPage schema emitted during prerender. */}
+        <PageFAQ path="/avoid-knee-surgery-protocol" title="Knee Replacement Surgery Questions, Answered" className="py-12" />
       </div>
 
       

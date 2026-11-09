@@ -1,3 +1,4 @@
+import { getFaqsForPath } from '@/seo/faq-data';
 ﻿import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { CheckCircle, XCircle, Target, Shield, Zap, Brain, Activity, ChevronDown } from "lucide-react";
@@ -185,6 +186,9 @@ export default function TreatmentsPage() {
     { q: "Are all treatments available at all clinics?", a: "Yes. All clinics — Delhi, Kolkata, and Panchkula — run the same protocol. You are not getting a lighter version at one site." },
     { q: "What if I've already tried physiotherapy or other treatments?", a: "Most people who walk in already have. We start with blood biomarkers, which is the part almost nobody else did. If the biology was never measured, the last physio round was never aimed at it." },
     { q: "Is there a money-back guarantee?", a: "No. Outcomes vary. What you do get, on visit one, is an honest read: if we do not think we can help, we will say so. That call sits on 35 years of research and 100,000+ patients treated." },
+
+    // Questions carried in the FAQPage schema for this route (src/seo/faq-data.js).
+    ...getFaqsForPath('/treatments').map((f) => ({ q: f.question, a: f.answer })),
   ];
 
   return (
