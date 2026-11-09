@@ -2,7 +2,6 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 import path from 'path'
 import compression from 'vite-plugin-compression'
-import viteImagemin from 'vite-plugin-imagemin'
 
 // https://vite.dev/config/
 export default defineConfig({
@@ -18,14 +17,6 @@ export default defineConfig({
       algorithm: 'gzip',
       ext: '.gz',
       threshold: 1024,
-    }),
-    viteImagemin({
-      gifsicle: { optimizationLevel: 7 },
-      optipng: { optimizationLevel: 7 },
-      mozjpeg: { quality: 80 },
-      pngquant: { quality: [0.7, 0.9] },
-      webp: { quality: 80 },
-      avif: { quality: 75 },
     }),
   ],
   resolve: {
@@ -43,6 +34,22 @@ export default defineConfig({
   },
   build: {
     chunkSizeWarningLimit: 500,
+    minify: 'terser',
+    terserOptions: {
+      compress: {
+        drop_console: true,
+        drop_debugger: true,
+        pure_funcs: ['console.log', 'console.info', 'console.debug', 'console.warn'],
+        passes: 2,
+      },
+      mangle: {
+        safari10: true,
+      },
+      format: {
+        comments: false,
+      },
+    },
+    cssCodeSplit: true,
     rollupOptions: {
       output: {
         manualChunks(id) {
@@ -64,7 +71,25 @@ export default defineConfig({
             if (id.includes('/react-router') || id.includes('/@remix-run')) {
               return 'router-vendor';
             }
-            // Radix UI primitives
+            // Radix UI primitives - split by component for better tree-shaking
+            if (id.includes('/@radix-ui/react-dialog')) {
+              return 'radix-dialog';
+            }
+            if (id.includes('/@radix-ui/react-dropdown-menu')) {
+              return 'radix-dropdown-menu';
+            }
+            if (id.includes('/@radix-ui/react-select')) {
+              return 'radix-select';
+            }
+            if (id.includes('/@radix-ui/react-tabs')) {
+              return 'radix-tabs';
+            }
+            if (id.includes('/@radix-ui/react-tooltip')) {
+              return 'radix-tooltip';
+            }
+            if (id.includes('/@radix-ui/react-popover')) {
+              return 'radix-popover';
+            }
             if (id.includes('/@radix-ui/')) {
               return 'radix-vendor';
             }
@@ -84,6 +109,14 @@ export default defineConfig({
             if (id.includes('/lucide-react')) {
               return 'icons-vendor';
             }
+            // Heavy libs - separate chunks
+            if (id.includes('/date-fns') || id.includes('/cmdk') || id.includes('/embla-carousel')) {
+              return 'utils-vendor';
+            }
+            // Form libs
+            if (id.includes('/react-hook-form') || id.includes('/@hookform') || id.includes('/zod')) {
+              return 'forms-vendor';
+            }
             // All other node_modules
             return 'vendor';
           }
@@ -91,6 +124,20 @@ export default defineConfig({
           if (id.includes('/src/components/ui/')) {
             return 'ui-components';
           }
+        },
+        // Better chunk naming for caching
+        chunkFileNames: 'assets/js/[name]-[hash].js',
+        entryFileNames: 'assets/js/[name]-[hash].js',
+        assetFileNames: (assetInfo) => {
+          const info = assetInfo.name.split('.');
+          const ext = info[info.length - 1];
+          if (/\.(png|jpe?g|gif|svg|webp|avif)$/.test(assetInfo.name)) {
+            return `assets/images/[name]-[hash].${ext}`;
+          }
+          if (/\.css$/.test(assetInfo.name)) {
+            return `assets/css/[name]-[hash].${ext}`;
+          }
+          return `assets/[name]-[hash].${ext}`;
         },
       },
     },

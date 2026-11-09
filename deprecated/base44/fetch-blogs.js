@@ -2,7 +2,13 @@ import { createClient } from '@base44/sdk';
 import fs from 'fs';
 import path from 'path';
 
-const API_KEY = '678f8c91204748789397f70dee09dd16';
+// Read from the environment — never hardcode a key here.
+//   set BASE44_API_KEY=...   (or add it to .env, which is gitignored)
+const API_KEY = process.env.BASE44_API_KEY;
+if (!API_KEY) {
+  console.error('BASE44_API_KEY is not set — this script is deprecated and only kept for reference.');
+  process.exit(1);
+}
 const BASE_URL = 'https://base44.app';
 const APP_ID = 'optm-healthcare';
 
