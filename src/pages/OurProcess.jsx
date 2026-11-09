@@ -2,25 +2,6 @@
 import { motion } from "framer-motion";
 import { Search, FileText, Zap, Target, ArrowRight, Clock, CheckCircle, Award, MapPin } from "lucide-react";
 import { useLanguage } from '@/components/hooks/useLanguage';
-import EvidenceBlock from '@/components/EvidenceBlock';
-
-const PROCESS_EVIDENCE = [
-  {
-    claim: "Dr. Ganguly's phytotherapeutic diagnostic and treatment protocol demonstrates clinical efficacy for chronic musculoskeletal pain — validated in peer-reviewed research",
-    citation: "Ganguly A. Pain diagnostic protocol and topical phytotherapeutic application. International Online Medical Council (IOMC) Proceedings.",
-    url: "https://www.iomcworld.org/proceedings/pain-diagnostic-protocol-and-topical-phytotherapeutic-application-for-chronic-musculoskeletal-pain.html"
-  },
-  {
-    claim: "Systematic meta-analysis by Dr. Ganguly confirms phytotherapeutic protocols reduce musculoskeletal degeneration risk factors",
-    citation: "Ganguly A. (2024). Efficacy of Phytotherapeutic Protocol for the Risk Factor Reduction in Musculoskeletal Degeneration: A Systematic Meta-Analysis. International Archives of BioMedical and Clinical Research (IABCR).",
-    url: "https://iabcr.org/index.php/iabcr/article/view"
-  },
-  {
-    claim: "NIH-published 2025 research by Dr. Ganguly on molecular biomarker signatures validates the multi-panel diagnostic approach used in OPTM's Bio-Musculo Index",
-    citation: "Ganguly A, Ganguly Anondeep. (2025). Molecular signatures of varicosity: Diagnostic insights from ten biomarker panels. PMC12694810. National Institutes of Health.",
-    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12694810/"
-  }
-];
 
 export default function OurProcessPage() {
   const { t } = useLanguage();
@@ -347,12 +328,29 @@ export default function OurProcessPage() {
             </div>
           </div>
         </motion.div>
+
+        {/* Practical questions about the process */}
+        <div className="max-w-4xl mx-auto mt-12 sm:mt-16">
+          <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 text-center mb-6 sm:mb-8">
+            What patients usually ask before starting
+          </h2>
+          <div className="space-y-4 text-gray-600 text-sm sm:text-base leading-relaxed">
+            <div className="bg-white rounded-xl border border-green-100 p-5">
+              <p className="font-semibold text-gray-900 mb-1">How long does one visit take?</p>
+              <p>The first assessment usually takes about 60–90 minutes: consultation, examination, blood sample for the 60+ biomarker panel, and a written summary of what the markers show. Follow-up visits are shorter — usually 30–45 minutes.</p>
+            </div>
+            <div className="bg-white rounded-xl border border-green-100 p-5">
+              <p className="font-semibold text-gray-900 mb-1">When will I see the first changes?</p>
+              <p>Most patients report pain reduction within two to four weeks of starting treatment, once the inflammatory picture settles. Structural changes take longer — twelve to sixteen weeks of the full protocol, with repeat biomarkers to confirm the trend rather than guess at it.</p>
+            </div>
+            <div className="bg-white rounded-xl border border-green-100 p-5">
+              <p className="font-semibold text-gray-900 mb-1">What if the markers say I am not a candidate?</p>
+              <p>Then we tell you. Roughly one in ten cases we see is better served by imaging review with a surgeon — for example Grade 4 bone-on-bone disease with significant deformity. An honest “this is not for us” is still a useful outcome from one visit. You will leave with a written report either way, and you keep every page of it for your next consultation.</p>
+            </div>
+          </div>
+        </div>
       </div>
 
-      {/* Evidence Block */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12">
-        <EvidenceBlock citations={PROCESS_EVIDENCE} />
-      </div>
 
       <style>{`
         .animation-delay-2000 {

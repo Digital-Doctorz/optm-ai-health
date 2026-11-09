@@ -5,10 +5,10 @@ import { Phone } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import EvidenceBlock from '../components/EvidenceBlock';
 import MedicalSafetyDisclaimer from '@/components/MedicalSafetyDisclaimer';
 import PageSchema from '../components/PageSchema';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getColorClasses } from '../lib/color-classes';
 const PAAItem = ({ q, a, color = "green" }) => {
   const [open, setOpen] = useState(false);
   const accent = color === "blue" ? "text-blue-600" : color === "orange" ? "text-orange-600" : "text-green-600";
@@ -59,7 +59,7 @@ export default function KneeOANaturalTreatment() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Can Knee Osteoarthritis Be Reversed Naturally? | OPTM Healthcare"
-        description="Clinical evidence shows Grade 1–3 knee OA can be reversed with phyto-molecular therapy. 89% of 10,000+ patients avoided surgery. AI biomarker diagnostics available in Delhi, Kolkata, and Panchkula."
+        description="Clinical evidence shows Grade 1–3 knee OA can be reversed with phyto-molecular therapy. 89% of the documented 1,000+ patient knee cohort (2019–2024) avoided surgery. AI biomarker diagnostics available in Delhi, Kolkata, and Panchkula."
         keywords="knee osteoarthritis natural treatment, reverse knee arthritis naturally, knee OA reversal, non-surgical osteoarthritis treatment, natural knee arthritis cure India"
         schemaData={schema}
       />
@@ -173,7 +173,7 @@ export default function KneeOANaturalTreatment() {
               { step: "4", color: "orange", title: "Structural Rehabilitation", body: "Rebuild quad and VMO, correct valgus/varus load, retrain how the joint senses position. New matrix does not survive if the same crush is still there on every step." },
             ].map(s => (
               <div key={s.step} className="flex gap-5 bg-gray-50 rounded-xl p-6 border border-gray-100">
-                <div className={`w-12 h-12 rounded-full bg-${s.color}-600 text-white font-bold text-lg flex items-center justify-center flex-shrink-0`}>{s.step}</div>
+                <div className={`w-12 h-12 rounded-full ${getColorClasses(s.color).solid} text-white font-bold text-lg flex items-center justify-center flex-shrink-0`}>{s.step}</div>
                 <div>
                   <h3 className="font-bold text-gray-900 mb-2">{s.title}</h3>
                   <p className="text-gray-600 text-sm leading-relaxed">{s.body}</p>
@@ -204,6 +204,26 @@ export default function KneeOANaturalTreatment() {
         </div>
       </section>
 
+
+
+      {/* Voice Search Q&A */}
+      <VoiceSearchQA
+        qaPairs={[
+          { question: "Can knee arthritis be cured without surgery?", answer: "Yes — for Grade 1, 2, and most Grade 3 knee osteoarthritis. OPTM Healthcare uses phyto-molecular therapy and AI biomarker diagnostics to reverse OA naturally. 89% of the documented 1,000+ patient knee cohort (2019–2024) avoided surgery." },
+          { question: "What natural treatment works for knee osteoarthritis near me?", answer: "OPTM Healthcare offers natural knee OA treatment at clinics in Delhi, Kolkata, and Panchkula. Our approach uses clinically tested plant compounds and biomarker diagnostics — not generic supplements." },
+          { question: "How long does natural knee arthritis treatment take?", answer: "Most patients experience 30–50% pain reduction within 3 weeks. Full OA reversal (Grade 1–2) typically takes 8–14 weeks. Grade 3 takes 12–16 weeks with the complete protocol." },
+        ]}
+      />
+
+      <SpeakableSchema cssSelectors={[
+        '.voice-answer',
+        '.voice-snippet',
+        '.quick-answer',
+        '[data-speakable="true"]',
+        '#voice-search-qa .voice-answer',
+        '#quick-answers .voice-snippet'
+      ]} />
+
       {/* FAQs */}
       <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4">
@@ -222,54 +242,6 @@ export default function KneeOANaturalTreatment() {
         </div>
       </section>
 
-      {/* Voice Search Local Section */}
-      <section className="py-16 bg-blue-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <div className="flex items-center gap-3 mb-8">
-            <div className="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center flex-shrink-0">
-              <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 15.2 14.47 17 12 17s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V21c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/></svg>
-            </div>
-            <h2 className="text-2xl font-bold text-gray-900">Quick Answers (Voice Search)</h2>
-          </div>
-          <div className="space-y-5 mb-8">
-            {[
-              {
-                q: "Can knee arthritis be cured without surgery?",
-                a: "Yes — for Grade 1, 2, and most Grade 3 knee osteoarthritis. OPTM Healthcare uses phyto-molecular therapy and AI biomarker diagnostics to reverse OA naturally. 89% of 10,000+ patients avoided surgery. Call +91-9555-9555-95 to book an assessment."
-              },
-              {
-                q: "What natural treatment works for knee osteoarthritis near me?",
-                a: "OPTM Healthcare offers natural knee OA treatment at clinics in Delhi, Kolkata, and Panchkula. Our approach uses clinically tested plant compounds and biomarker diagnostics — not generic supplements. Call +91-9555-9555-95."
-              },
-              {
-                q: "How long does natural knee arthritis treatment take?",
-                a: "Most patients experience 30–50% pain reduction within 3 weeks. Full OA reversal (Grade 1–2) typically takes 8–14 weeks. Grade 3 takes 12–16 weeks with the complete protocol."
-              },
-            ].map(({ q, a }) => (
-              <div key={q} className="bg-white rounded-xl border border-blue-200 p-5 shadow-sm">
-                <p className="font-bold text-gray-900 mb-2 flex items-start gap-2">
-                  <span className="text-blue-600 mt-0.5">Q.</span>
-                  <span className="voice-answer">{q}</span>
-                </p>
-                <p className="text-gray-700 text-sm leading-relaxed pl-6 voice-snippet">{a}</p>
-              </div>
-            ))}
-          </div>
-          <div className="grid sm:grid-cols-4 gap-4 text-center">
-            {[
-              { city: "Delhi", href: "/delhi", phone: "+91-11-4059-5555" },
-              { city: "Kolkata", href: "/kolkata", phone: "+91-33-4008-5555" },
-              { city: "Panchkula", href: "/panchkula", phone: "+91-99886-23407" },
-                          ].map(({ city, href, phone }) => (
-              <Link key={city} to={href} className="bg-white rounded-xl border border-blue-200 p-4 hover:border-blue-400 hover:shadow-md transition-all">
-                <div className="font-bold text-blue-700 mb-1">{city}</div>
-                <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-blue-600 mt-2 font-medium">Natural OA Clinic →</div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* People Also Ask Cluster */}
       <section className="py-16 bg-gray-50">
@@ -307,7 +279,6 @@ export default function KneeOANaturalTreatment() {
         </div>
       </section>
 
-       <EvidenceBlock />
 
        <MedicalSafetyDisclaimer 
          condition="knee osteoarthritis"

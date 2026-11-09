@@ -5,8 +5,8 @@ import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import PageSchema from '../components/PageSchema';
-import EvidenceBlock from '../components/EvidenceBlock';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getColorClasses } from '../lib/color-classes';
 const schema = {
   "@context": "https://schema.org",
   "@type": ["MedicalWebPage", "FAQPage", "Article"],
@@ -104,6 +104,7 @@ export default function MuscleJointConnectionOsteoarthritis() {
         ]}
         faqs={faqs.map(f => ({ q: f.q, a: f.a }))}
       />
+      <SpeakableSchema />
 
       {/* Hero */}
       <section className="bg-gradient-to-br from-blue-700 to-indigo-800 text-white py-20 sm:py-28">
@@ -155,9 +156,9 @@ export default function MuscleJointConnectionOsteoarthritis() {
                 color: "yellow"
               }
             ].map(({ title, desc, icon, color }) => (
-              <div key={title} className={`bg-${color}-50 rounded-xl p-6 border border-${color}-200`}>
+              <div key={title} className={`${getColorClasses(color).soft} rounded-xl p-6 border`}>
                 <div className="flex items-start gap-3 mb-3">
-                  <span className={`text-${color}-600 text-2xl mt-0.5 flex-shrink-0`}>{icon}</span>
+                  <span className={`${getColorClasses(color).text} text-2xl mt-0.5 flex-shrink-0`}>{icon}</span>
                   <div>
                     <h3 className="font-bold text-gray-900 mb-1">{title}</h3>
                     <p className="text-gray-600 text-sm leading-relaxed">{desc}</p>
@@ -311,13 +312,13 @@ export default function MuscleJointConnectionOsteoarthritis() {
                 color: "blue"
               }
             ].map(({ title, desc, limitation, icon, color }) => (
-              <div key={title} className={`bg-${color}-50 rounded-xl p-6 border border-${color}-200`}>
+              <div key={title} className={`${getColorClasses(color).soft} rounded-xl p-6 border`}>
                 <div className="flex items-start gap-3 mb-3">
-                  <span className={`text-${color}-600 text-2xl mt-0.5 flex-shrink-0`}>{icon}</span>
+                  <span className={`${getColorClasses(color).text} text-2xl mt-0.5 flex-shrink-0`}>{icon}</span>
                   <div>
                     <h3 className="font-bold text-gray-900 mb-1">{title}</h3>
                     <p className="text-gray-600 text-sm leading-relaxed">{desc}</p>
-                    <p className="text-xs text-${color}-600 font-semibold mt-2">Limitation: {limitation}</p>
+                    <p className={`text-xs ${getColorClasses(color).text} font-semibold mt-2`}>Limitation: {limitation}</p>
                   </div>
                 </div>
               </div>
@@ -362,9 +363,9 @@ export default function MuscleJointConnectionOsteoarthritis() {
               }
             ].map(({ step, color, title, desc, icon }) => (
               <div key={step} className="bg-gray-50 rounded-2xl p-8 text-center border border-gray-100">
-                <div className={`w-16 h-16 rounded-full bg-${color}-600 text-white font-bold text-xl flex items-center justify-center mx-auto mb-4`}>
+                <div className={`w-16 h-16 rounded-full ${getColorClasses(color).solid} text-white font-bold text-xl flex items-center justify-center mx-auto mb-4`}>
                   <span className="text-2xl">{icon}</span>
-                  <span className="{step}">{step}</span>
+                  <span className="text-[10px] opacity-75">{step}</span>
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">{title}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{desc}</p>
@@ -565,9 +566,15 @@ export default function MuscleJointConnectionOsteoarthritis() {
           </div>
         </div>
       </section>
+      <VoiceSearchQA
+        questions={[
+          { question: "Why do steroid injections and hyaluronic acid provide only temporary relief?", answer: "These treatments target the joint symptom (inflammation or lubrication) but don't address the underlying muscular degeneration causing abnormal joint loading. Without fixing the muscle support system, the joint continues to deteriorate despite temporary symptom relief." },
+          { question: "How does OPTM's approach differ from procedures like radiofrequency ablation or PRP injections?", answer: "While procedures like RF ablation (nerve blocking) and PRP injections target joint symptoms or provide temporary healing signals, OPTM addresses the root cause: muscular degeneration. Our AI biomarker diagnostics identify muscle atrophy and dysfunction, then our phyto-molecular therapy and Movement RX rebuild muscle strength to properly support and protect joints." },
+          { question: "Can muscle degeneration be reversed even in long-standing osteoarthritis?", answer: "Yes, muscle tissue retains regenerative capacity throughout life. While advanced joint damage may have limits, improving muscle strength, reducing muscle inflammation, and correcting metabolic dysfunction in muscle tissue can significantly improve joint function and slow or halt further deterioration - even in long-standing cases." }
+        ]}
+      />
 
       {/* Evidence Block */}
-      <EvidenceBlock />
 
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center">

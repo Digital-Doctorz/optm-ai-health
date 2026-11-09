@@ -5,7 +5,6 @@ import { Star, Quote, Phone } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import EvidenceBlock from '../components/EvidenceBlock';
 
 const schema = {
   "@context": "https://schema.org",
@@ -41,7 +40,7 @@ export default function PatientStoriesPage() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Patient Stories — In Their Own Words | OPTM Healthcare"
-        description="Video stories from OPTM patients. 10,000+ treated since 1999. 89% of a 2019–2024 knee cohort avoided replacement. Delhi, Kolkata, and Panchkula."
+        description="Video stories from OPTM patients. 100,000+ treated since 1999. 89% of a 2019–2024 knee cohort avoided replacement. Delhi, Kolkata, and Panchkula."
         keywords="OPTM patient stories, knee replacement avoided, back pain recovery, patient testimonials India, non-surgical recovery stories"
         schemaData={schema}
       />
@@ -59,7 +58,7 @@ export default function PatientStoriesPage() {
               <span className="block text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-400 mt-2">from Non-Surgical Pain Treatment</span>
             </h1>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto mb-8">
-              These are clinic patients, not actors. 10,000+ people treated since 1999. In a 2019–2024 knee cohort, 89% avoided replacement. Watch the videos. Then decide if the bloodwork visit is worth it.
+              These are clinic patients, not actors. 100,000+ people treated since 1999. In a 2019–2024 knee cohort, 89% avoided replacement. Watch the videos. Then decide if the bloodwork visit is worth it.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               {filters.map(f => (
@@ -120,7 +119,7 @@ export default function PatientStoriesPage() {
           </p>
           <div className="grid sm:grid-cols-3 gap-6">
             {[
-              ["10,000+", "Patients treated since 1999"],
+              ["100,000+", "Patients treated since 1999"],
               ["89%", "Avoided knee replacement surgery (2019–2024 cohort)"],
               ["94–97%", "Reported treatment success (OPTM internal audit)"],
             ].map(([val, label]) => (
@@ -138,6 +137,30 @@ export default function PatientStoriesPage() {
         </div>
       </section>
 
+      {/* How these stories are collected */}
+      <section className="py-12 bg-gray-50 border-t border-gray-100">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="text-2xl font-bold text-gray-900 mb-6 text-center">How to read these patient stories</h2>
+          <div className="grid md:grid-cols-3 gap-5 text-sm text-gray-600 leading-relaxed">
+            <div className="bg-white rounded-xl border border-gray-100 p-5">
+              <p className="font-semibold text-gray-900 mb-1.5">Why stories, not ads</p>
+              <p>These recordings were made in clinic with written patient consent, before and after treatment. Nothing is scripted, and names are shown only with permission. What you hear is what actually happened in that person's recovery.</p>
+            </div>
+            <div className="bg-white rounded-xl border border-gray-100 p-5">
+              <p className="font-semibold text-gray-900 mb-1.5">What the numbers mean</p>
+              <p>The 100,000+ figure counts patients seen across OPTM clinics since 1999. The 89% surgery-avoidance figure comes from a documented Grade 1–3 knee osteoarthritis cohort tracked from 2019 to 2024. The 94–97% satisfaction range is from internal audits, not external regulators.</p>
+            </div>
+            <div className="bg-white rounded-xl border border-gray-100 p-5">
+              <p className="font-semibold text-gray-900 mb-1.5">Results vary, and here is why</p>
+              <p>Outcomes depend on grade of degeneration, metabolic health, how early treatment starts, and how consistently the protocol is followed. A Grade 1 knee and a Grade 4 knee will not follow the same timeline. Bring your blood work and MRIs — the assessment will tell you honestly whether you are a candidate.</p>
+            </div>
+          </div>
+          <p className="text-sm text-gray-500 leading-relaxed mt-5 max-w-3xl mx-auto text-center">
+            Every story in this library follows the same arc: an initial assessment that maps the biology of the pain, a written protocol built from those markers, and a re-test at twelve weeks to confirm the change rather than hope for it. If you want to see whether your situation fits, the fastest route is a first assessment — bring whatever scans and blood reports you already have, and we will tell you plainly what they show.
+          </p>
+        </div>
+      </section>
+
       {/* Silo Links */}
       <section className="py-12 bg-white text-center">
         <div className="max-w-4xl mx-auto px-4">
@@ -150,7 +173,6 @@ export default function PatientStoriesPage() {
         </div>
       </section>
 
-      <EvidenceBlock />
 
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-green-700 to-emerald-700 text-white text-center">

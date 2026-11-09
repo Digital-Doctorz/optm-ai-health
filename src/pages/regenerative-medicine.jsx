@@ -6,7 +6,7 @@ import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-
+import { QuickAnswerBlock, SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 const schema = {
   "@context": "https://schema.org",
   "@type": ["MedicalWebPage", "FAQPage"],
@@ -57,6 +57,7 @@ export default function RegenerativeMedicinePage() {
         schemaData={schema}
       />
       <BreadcrumbSchema breadcrumbs={[{ name: "Home", url: "/" }, { name: "Regenerative Medicine", url: "/regenerative-medicine" }]} />
+      <SpeakableSchema />
 
       {/* Hero */}
       <section className="bg-gradient-to-br from-teal-700 to-cyan-800 text-white py-20 sm:py-28">
@@ -86,7 +87,7 @@ export default function RegenerativeMedicinePage() {
       {/* Stats */}
       <div className="bg-teal-50 border-b border-teal-100">
         <div className="max-w-5xl mx-auto px-4 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-          {[["10,000+", "Patients Treated"], ["89%", "Surgery Avoided"], ["35 Years", "Research Foundation"], ["3 Pubs", "PubMed-Indexed Studies"]].map(([val, label]) => (
+          {[["100,000+", "Patients Treated"], ["89%", "Surgery Avoided"], ["35 Years", "Research Foundation"], ["3 Pubs", "PubMed-Indexed Studies"]].map(([val, label]) => (
             <div key={label}>
               <div className="text-2xl font-bold text-teal-700">{val}</div>
               <div className="text-sm text-gray-600">{label}</div>
@@ -211,6 +212,18 @@ export default function RegenerativeMedicinePage() {
           </div>
         </div>
       </section>
+
+      <QuickAnswerBlock
+        question="How is OPTM's regenerative medicine different from stem cell therapy?"
+        answer="OPTM's phyto-molecular therapy doesn't require injections, stem cells, or any invasive procedures. Our pharmaceutical-grade plant compounds stimulate your body's own natural repair mechanisms at the cellular level, promoting tissue regeneration without the risks or costs of stem cell therapy."
+      />
+      <VoiceSearchQA
+        questions={[
+          { question: "What conditions can regenerative medicine treat?", answer: "OPTM's regenerative approach treats knee osteoarthritis, cartilage degeneration, disc degeneration, tendon injuries, ligament tears, frozen shoulder, and more. Our AI biomarker diagnostics identify exactly which tissues need repair and how to target treatment." },
+          { question: "How long does regenerative treatment take?", answer: "Most patients experience initial improvement within 3-4 weeks. True tissue regeneration is a gradual process — optimal results typically develop over 3-6 months of treatment. OPTM provides a personalized timeline based on your condition severity and biomarker profile." },
+          { question: "Is phyto-molecular therapy the same as herbal medicine?", answer: "No. Our compounds are pharmaceutical-grade, clinically dosed plant extracts — standardised to active compound levels and supported by published peer-reviewed research, not traditional herbal medicine." }
+        ]}
+      />
 
       {/* FAQs */}
       <section className="py-16 bg-white">

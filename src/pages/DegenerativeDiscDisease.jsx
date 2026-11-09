@@ -6,7 +6,7 @@ import ConditionPageSEOContent from '../components/ConditionPageSEOContent';
 import { useLanguage } from '../components/hooks/useLanguage';
 import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 import ServiceSchema from '../components/ServiceSchema';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 export default function DegenerativeDiscDiseasePage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
@@ -27,12 +27,12 @@ export default function DegenerativeDiscDiseasePage() {
   ];
 
   const faqData = [
-    { question: "Can degenerative disc disease be reversed without surgery?", answer: "The disc will not become new. Height, inflammation, supporting muscle, and pain can change. 91% of our cases got to a usable, quieter spine without fusion. That is the goal — not a miracle disc." },
+    { question: "Can degenerative disc disease be reversed without surgery?", answer: "The disc will not become new. Symptoms, supporting muscle, and function may improve in selected cases without fusion. The goal is a usable, comfortable spine—not a miracle disc." },
     { question: "How long does DDD treatment take?", answer: "Pain usually drops in 3–4 weeks. The slower tissue and strength work runs 12–16 weeks." },
     { question: "Is DDD treatment painful?", answer: "No incisions, no injections. Manual work, plant compounds, and exercises dosed so you can do them. A flare is a reason to adjust load, not to push through." },
     { question: "What causes degenerative disc disease?", answer: "Discs lose water and protein with age. Posture, repeated strain, smoking, extra weight, and genes speed it. Weak paraspinal muscle is what turns an ageing disc into daily pain." },
     { question: "How is OPTM's DDD treatment different from standard care?", answer: "Standard care: pills, physio, then fusion talk. We measure inflammatory and muscle markers, then treat those with medical-dose plant compounds and a strength plan built off that data." },
-    { question: "Does OPTM treat DDD at all clinic locations?", answer: "Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Same diagnostics. Same protocol." },
+    { question: "Does OPTM treat DDD at all clinic locations?", answer: "Yes, OPTM treats degenerative disc disease at all clinics — Delhi, Kolkata, and Panchkula. Same diagnostics. Same protocol." },
   ];
 
   return (
@@ -290,6 +290,35 @@ export default function DegenerativeDiscDiseasePage() {
         </div>
       </section>
 
+
+
+      {/* Voice Search Q&A - Enhanced with Speakable Schema */}
+      <VoiceSearchQA
+        qaPairs={[
+          { question: "Can degenerative disc disease be managed without surgery?", answer: "The disc will not regenerate, but selected patients can improve function and symptoms without fusion. Treatment focuses on inflammation, load management, and rehabilitation of the supporting muscles." },
+          { question: "How long does DDD treatment take?", answer: "Pain usually drops in 3–4 weeks. The slower tissue and strength work runs 12–16 weeks for lasting results." },
+          { question: "What causes degenerative disc disease to get worse?", answer: "Discs lose water and protein with age. Posture, repeated strain, smoking, extra weight, and genes accelerate it. Weak paraspinal muscle turns an aging disc into daily pain." },
+          { question: "Where can I get non-surgical DDD treatment near me?", answer: "OPTM Healthcare treats degenerative disc disease at all clinics — Delhi, Kolkata, and Panchkula. Book an assessment for full biomarker and imaging evaluation." }
+        ]}
+        title="Quick Answers (Voice Search Optimized)"
+      />
+
+      {/* Speakable Schema for AI Answer Extraction */}
+      <SpeakableSchema
+        cssSelectors={[
+          '.voice-answer',
+          '.voice-snippet',
+          '.quick-answer',
+          '[data-speakable="true"]',
+          '#voice-qa-0',
+          '#voice-qa-1',
+          '#voice-qa-2',
+          '#voice-qa-3',
+          '.voice-qa-pair'
+        ]}
+        type="MedicalWebPage"
+      />
+
       {/* SEO Content Block */}
       <ConditionPageSEOContent condition="degenerativeDisc" />
 
@@ -346,7 +375,7 @@ export default function DegenerativeDiscDiseasePage() {
 
       <ServiceSchema
         name="Degenerative Disc Disease Treatment"
-        description="Reverse disc degeneration without surgery. AI biomarker diagnostics combined with phyto-molecular therapy to restore disc height and reduce nerve compression. 91% success rate."
+        description="Non-surgical care for degenerative disc symptoms using biomarker assessment, phyto-molecular therapy, and rehabilitation to support function and reduce nerve irritation."
         url="/degenerative-disc-disease"
         serviceType="MedicalTherapy"
         conditions={["Degenerative Disc Disease", "Spinal Disc Degeneration", "Lumbar Disc Disease", "Cervical Disc Disease"]}

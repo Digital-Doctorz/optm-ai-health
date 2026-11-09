@@ -5,8 +5,7 @@ import { Phone, CheckCircle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import EvidenceBlock from '../components/EvidenceBlock';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
@@ -40,6 +39,7 @@ export default function KneeTendonitisPage() {
         { name: "Knee Pain", url: "/knee-pain" },
         { name: "Knee Tendonitis", url: "/knee-tendonitis" }
       ]} />
+      <SpeakableSchema />
 
       {/* Hero */}
       <section className="bg-gradient-to-br from-orange-600 to-amber-700 text-white py-20 sm:py-28">
@@ -146,6 +146,13 @@ export default function KneeTendonitisPage() {
           </p>
         </div>
       </section>
+      <VoiceSearchQA
+        questions={[
+          { question: "How is tendonitis different from tendinopathy?", answer: "Tendonitis is inflamed. Tendinopathy (tendinosis) is degenerated collagen with little inflammation. Blood markers distinguish them. Treating a degenerated tendon as if it were only inflamed is why rest-and-ice cycles fail." },
+          { question: "Should I rest completely with patellar tendonitis?", answer: "No. Complete rest weakens the tendon. Relative rest: drop the jumping and sprinting, keep swimming or easy cycling, then add eccentric loading when the tissue can take it." },
+          { question: "Can cortisone injections heal tendonitis?", answer: "We do not use them. Cortisone dulls pain and also slows collagen repair. That is the opposite of what a tendon needs." },
+        ]}
+      />
 
       {/* FAQs */}
       <section className="py-16 bg-gray-50">
@@ -164,42 +171,6 @@ export default function KneeTendonitisPage() {
         </div>
       </section>
 
-      {/* Voice Search Q&A */}
-      <section className="py-16 bg-amber-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <div className="flex items-center gap-3 mb-8">
-            <div className="w-10 h-10 bg-orange-600 rounded-full flex items-center justify-center flex-shrink-0">
-              <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 15.2 14.47 17 12 17s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V21c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/></svg>
-            </div>
-            <h2 className="text-2xl font-bold text-gray-900">Quick Answers (Voice Search)</h2>
-          </div>
-          <div className="space-y-5 mb-8">
-            {[
-              { q: "What is the fastest way to heal knee tendonitis?", a: "Calm the inflammation, then load the tendon on purpose. Collagen precursors, silica, and enzyme compounds help the matrix repair. Movement RX sets the load high enough to stimulate collagen, low enough not to re-tear it." },
-              { q: "How is tendonitis different from tendonosis?", a: "Tendonitis is inflamed. Tendonosis (tendinosis) is degenerated collagen with little inflammation. Blood markers distinguish them. Treating a degenerated tendon as if it were only inflamed is why rest-and-ice cycles fail." },
-              { q: "Where can I get non-surgical knee tendonitis treatment near me?", a: "Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407)." },
-            ].map(({ q, a }) => (
-              <div key={q} className="bg-white rounded-xl border border-orange-200 p-5 shadow-sm">
-                <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-orange-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
-                <p className="text-gray-700 text-sm leading-relaxed pl-6 voice-snippet">{a}</p>
-              </div>
-            ))}
-          </div>
-          <div className="grid sm:grid-cols-4 gap-4 text-center">
-            {[
-              { city: "Delhi", href: "/delhi", phone: "+91-11-4059-5555" },
-              { city: "Kolkata", href: "/kolkata", phone: "+91-33-4008-5555" },
-              { city: "Panchkula", href: "/panchkula", phone: "+91-99886-23407" },
-            ].map(({ city, href, phone }) => (
-              <Link key={city} to={href} className="bg-white rounded-xl border border-orange-200 p-4 hover:border-orange-400 hover:shadow-md transition-all">
-                <div className="font-bold text-orange-700 mb-1">{city}</div>
-                <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-orange-600 mt-2 font-medium">Tendonitis Clinic →</div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Silo */}
       <section className="py-12 bg-white text-center">
@@ -212,7 +183,6 @@ export default function KneeTendonitisPage() {
         </div>
       </section>
 
-      <EvidenceBlock />
 
       <section className="py-20 bg-gradient-to-r from-orange-500 to-amber-600 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">

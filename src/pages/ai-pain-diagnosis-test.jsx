@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { CheckCircle, XCircle, Calendar, ArrowRight, Phone, MapPin, TrendingUp, DollarSign, Target, Zap, Shield } from 'lucide-react';
 import AppointmentModal from '@/components/AppointmentModal';
 import DataVisualization from '@/components/DataVisualization';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 export default function AIPainDiagnosisTest() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [email, setEmail] = useState('');
@@ -79,6 +79,8 @@ export default function AIPainDiagnosisTest() {
 
   return (
     <div className="min-h-screen bg-gray-50">
+      <SpeakableSchema />
+
       {/* Hero Section with Email Capture */}
       <section className="relative bg-gradient-to-br from-slate-900 via-blue-900 to-slate-800 text-white py-16 md:py-24 overflow-hidden">
         {/* Background Pattern */}
@@ -103,8 +105,6 @@ export default function AIPainDiagnosisTest() {
               A blood-marker test for chronic pain, read against a large patient set. Clinics in <span className="font-bold text-white">Delhi, Kolkata, and Panchkula</span>.
             </p>
 
-
-
             {/* Email Capture Form */}
             <div className="bg-white/95 backdrop-blur-sm p-6 sm:p-8 rounded-2xl shadow-2xl max-w-2xl mx-auto text-slate-800">
               {!showSuccess ? (
@@ -127,7 +127,7 @@ export default function AIPainDiagnosisTest() {
                       Get Free Guide Now
                     </button>
                   </form>
-                  <p className="text-sm text-slate-500 mt-4">✓ No spam, ever. ✓ Unsubscribe anytime. ✓ Used by 10,000+ patients.</p>
+                  <p className="text-sm text-slate-500 mt-4">✓ No spam, ever. ✓ Unsubscribe anytime. ✓ Used by 100,000+ patients.</p>
                 </>
               ) : (
                 <div className="text-center py-6">
@@ -894,10 +894,17 @@ export default function AIPainDiagnosisTest() {
           </motion.div>
         </div>
       </section>
+      <VoiceSearchQA
+        questions={[
+          { question: "How does artificial intelligence diagnose chronic pain?", answer: "AI processes thousands of biomarker data points simultaneously, recognizing patterns that are invisible to the human eye. It connects these patterns to specific pain pathways—like inflammation, nerve damage, or autoimmune responses—to deliver a highly accurate diagnosis." },
+          { question: "What are the benefits of biomarker testing over an MRI?", answer: "While an MRI shows physical structure, our biomarker test shows biological function. It finds the 'why' behind your pain, not just the 'where.' This is crucial for chronic pain where the structure often looks normal, but the biological signals are not." },
+          { question: "Is AI-driven pain diagnosis accurate?", answer: "Clinic series accuracy is 97% when the panel is checked against later clinical course. That is internal data, not a multi-centre RCT. It is still a large step up from a subjective 1–10 scale plus a scan that can look normal." }
+        ]}
+      />
 
-      <AppointmentModal 
-        isOpen={isBookingModalOpen} 
-        onClose={() => setIsBookingModalOpen(false)} 
+      <AppointmentModal
+        isOpen={isBookingModalOpen}
+        onClose={() => setIsBookingModalOpen(false)}
       />
     </div>
   );

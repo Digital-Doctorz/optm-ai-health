@@ -145,10 +145,15 @@ async function main() {
           const root = document.getElementById('root');
           const main = document.querySelector('main') || root;
           const text = main ? main.textContent || '' : '';
-          return { chars: text.trim().length, children: main ? main.children.length : 0 };
+          return {
+            chars: text.trim().length,
+            children: main ? main.children.length : 0,
+            errorBoundary: /Page Error|Something went wrong/i.test(text),
+          };
         });
         record.settledChars = stats.chars;
         record.settledChildren = stats.children;
+        record.errorBoundary = stats.errorBoundary;
 
         // If thin, wait longer — distinguish real crash from slow render
         if (stats.chars === 0) {
@@ -157,7 +162,11 @@ async function main() {
             const root = document.getElementById('root');
             const main = document.querySelector('main') || root;
             const text = main ? main.textContent || '' : '';
-            return { chars: text.trim().length, children: main ? main.children.length : 0 };
+            return {
+              chars: text.trim().length,
+              children: main ? main.children.length : 0,
+              errorBoundary: /Page Error|Something went wrong/i.test(text),
+            };
           });
           record.afterExtraWait = stats2;
         }
@@ -175,11 +184,12 @@ async function main() {
   await browser.close();
   server.close();
 
-  const thin = results.filter((r) => r.settledChars < 50);
-  const ok = results.filter((r) => r.settledChars >= 50);
+  const failed = results.filter((r) => r.errorBoundary || r.harnessError);
+  const thin = results.filter((r) => !r.errorBoundary && !r.harnessError && r.settledChars < 50);
+  const ok = results.filter((r) => !r.errorBoundary && !r.harnessError && r.settledChars >= 50);
 
   console.log('\n' + '═'.repeat(70));
-  console.log(`RESULTS: ${ok.length} OK, ${thin.length} THIN (of ${results.length})`);
+  console.log(`RESULTS: ${ok.length} OK, ${thin.length} THIN, ${failed.length} FAILED (of ${results.length})`);
   console.log('═'.repeat(70));
 
   for (const r of thin) {
@@ -195,10 +205,20 @@ async function main() {
     for (const js of r.jsResponses) console.log('  [js resp ]', js.status, js.url.replace(BASE_URL, ''));
   }
 
+  for (const r of failed) {
+    console.log(`\n--- FAILED ${r.route} (w${r.worker}) ---`);
+    if (r.harnessError) console.log('  harnessError:', r.harnessError);
+    if (r.errorBoundary) console.log('  errorBoundary: true');
+    for (const e of r.pageErrors) console.log('  [pageerror]', e.message);
+    for (const c of r.consoleErrors) console.log('  [console]', c.slice(0, 300));
+    for (const f of r.requestFailures) console.log('  [reqfail ]', f.error, f.url);
+  }
+
   const thinRoutes = thin.map((r) => r.route);
   fs.writeFileSync(path.resolve(PROJECT_ROOT, 'scripts', 'diag-results.json'), JSON.stringify(results, null, 2), 'utf8');
   console.log(`\nFull results written to scripts/diag-results.json`);
   if (thinRoutes.length) console.log(`Thin routes: ${thinRoutes.join(', ')}`);
+  if (failed.length) process.exitCode = 1;
 }
 
 main().catch((err) => {

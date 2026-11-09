@@ -182,9 +182,9 @@ export default function TreatmentsPage() {
   const faqData = [
     { q: "How do I know which treatment is right for my condition?", a: "Start with the AI biomarker assessment. A 60+ marker blood test locates the cause with 97% diagnostic accuracy. From that, we write the protocol. We will not pick a package before we have seen your numbers." },
     { q: "How long does it take to see results?", a: "Many people feel a real change in 2–4 weeks. A full course is usually 8–16 weeks, depending on how long this has been going on. We re-check biomarkers so we are not guessing from a good Tuesday." },
-    { q: "Are all treatments available at all clinics?", a: "Yes. Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11) run the same protocol. You are not getting a lighter version at one site." },
+    { q: "Are all treatments available at all clinics?", a: "Yes. All clinics — Delhi, Kolkata, and Panchkula — run the same protocol. You are not getting a lighter version at one site." },
     { q: "What if I've already tried physiotherapy or other treatments?", a: "Most people who walk in already have. We start with blood biomarkers, which is the part almost nobody else did. If the biology was never measured, the last physio round was never aimed at it." },
-    { q: "Is there a money-back guarantee?", a: "No. Outcomes vary. What you do get, on visit one, is an honest read: if we do not think we can help, we will say so. That call sits on 35 years of research and 10,000+ patients treated." },
+    { q: "Is there a money-back guarantee?", a: "No. Outcomes vary. What you do get, on visit one, is an honest read: if we do not think we can help, we will say so. That call sits on 35 years of research and 100,000+ patients treated." },
   ];
 
   return (
@@ -200,7 +200,7 @@ export default function TreatmentsPage() {
             "@type": "MedicalBusiness",
             "name": "OPTM Healthcare",
             "medicalSpecialty": ["Pain Medicine", "Rheumatology", "Orthopedics", "Physical Medicine"],
-            "availableService": conditions.flatMap(cat => 
+            "availableService": conditions.flatMap(cat =>
               cat.conditions.map(condition => ({
                 "@type": "MedicalTherapy",
                 "name": condition.name + " Treatment",

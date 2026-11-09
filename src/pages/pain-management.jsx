@@ -21,7 +21,7 @@ import LeadershipTestimonialsSection from '../components/LeadershipTestimonialsS
 import RelatedLinksSection from '../components/RelatedLinksSection';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import ServiceSchema from '../components/ServiceSchema';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 export default function PainManagementNationalPage() {
   const [expandedFAQ, setExpandedFAQ] = useState(null);
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -31,8 +31,7 @@ export default function PainManagementNationalPage() {
     {
       key: "delhi",
       name: "Delhi",
-      area: "South Extension",
-      address: "F-38, Block-F, South Extension-1, New Delhi 110049",
+      area: "South Delhi",
       href: "/delhi"
     },
     {
@@ -89,7 +88,7 @@ export default function PainManagementNationalPage() {
 
   const specialtyConditions = [
     { condition: "Chronic Back Pain", success: "97%", patients: "12,000+", icon: "🔥" },
-    { condition: "Knee Arthritis", success: "95%", patients: "10,000+", icon: "🦵" },
+    { condition: "Knee Arthritis", success: "95%", patients: "100,000+", icon: "🦵" },
     { condition: "Cervical Spondylitis", success: "94%", patients: "8,000+", icon: "🔄" },
     { condition: "Shoulder Pain", success: "92%", patients: "6,000+", icon: "⚡" },
     { condition: "Sciatica Treatment", success: "91%", patients: "5,000+", icon: "⚡" },
@@ -130,7 +129,7 @@ export default function PainManagementNationalPage() {
     {
       icon: <Target className="w-8 h-8 text-blue-600 mb-2" />,
       title: "Zero Side Effects",
-      description: "Every compound in our phytomolecular therapy is plant-derived, applied on the skin, and backed by over 120 peer-reviewed studies. In 10,000+ patients we have recorded zero serious adverse effects.",
+      description: "Every compound in our phytomolecular therapy is plant-derived, applied on the skin, and backed by over 120 peer-reviewed studies. In 100,000+ patients we have recorded zero serious adverse effects.",
       keywords: ["100% Natural", "NIH Validated"]
     }
   ];
@@ -146,7 +145,7 @@ export default function PainManagementNationalPage() {
     },
     {
       question: "Where are OPTM clinics located in India?",
-      answer: "Three clinics: Delhi (F-38, Block-F, South Extension-1), Kolkata (145, Rash Behari Avenue, Gariahat) and Panchkula (1003, Sector 11). The same protocol is available at all three."
+      answer: "Three clinics: Delhi (South Delhi), Kolkata (Gariahat), and Panchkula (Sector 11). The same protocol is available at all three."
     },
     {
       question: "Do you offer consultations for back pain?",
@@ -266,7 +265,7 @@ export default function PainManagementNationalPage() {
                   <div className="absolute inset-0 bg-gradient-to-br from-blue-200/30 to-indigo-200/30 rounded-3xl transform translate-x-2 translate-y-2 blur-sm"></div>
                   <div className="relative bg-gradient-to-br from-white to-blue-50/50 rounded-3xl p-6 shadow-2xl transform hover:-translate-y-2 transition-all duration-500">
                     <img
-                      src="https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
+                      src="/media/7538caff5_dadpic-7fd6c283.png"
                       alt="Dr. Apurba Ganguly, founder of OPTM Healthcare"
                       className="relative w-full max-w-lg mx-auto rounded-2xl"
                       loading="eager"
@@ -298,6 +297,26 @@ export default function PainManagementNationalPage() {
             </div>
           </div>
         </motion.section>
+
+        {/* E-E-A-T Components for AI Search & Trust Signals */}
+        <SpeakableSchema />
+
+        {/* AI Search Optimized Quick Answers */}
+        <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
+          <div className="container mx-auto px-4">
+            <div className="max-w-3xl mx-auto">
+              <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Pain Management</h2>
+              <VoiceSearchQA
+                questions={[
+                  { question: "What is the best non-surgical treatment for chronic pain?", answer: "The most effective approach combines AI biomarker diagnostics to identify the root cause, phyto-molecular therapy to eliminate inflammation and repair tissue, and movement rehabilitation to restore function." },
+                  { question: "How does OPTM diagnose chronic pain differently?", answer: "We run 60+ biomarker tests through our AI model to find why you hurt, not just where. This achieves 97% diagnostic accuracy compared to standard MRI which only shows structure." },
+                  { question: "How long does non-surgical pain treatment take?", answer: "Most patients feel 40–60% pain relief within 2–3 weeks. Full recovery typically takes 12–16 weeks of consistent therapy." },
+                  { question: "Where can I find non-surgical pain management in India?", answer: "OPTM Healthcare has clinics in Delhi, Kolkata, and Panchkula. All locations offer the same AI diagnostics and phyto-molecular protocol." }
+                ]}
+              />
+            </div>
+          </div>
+        </section>
 
         {/* Specialized Treatments Section */}
         <section className="py-16 sm:py-20 bg-gray-50">
@@ -451,8 +470,6 @@ export default function PainManagementNationalPage() {
         </section>
         <RelatedLinksSection currentPage="pain-management" />
       </div>
-
-
 
       <AppointmentModal
         isOpen={isBookingModalOpen}

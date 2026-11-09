@@ -6,7 +6,7 @@ import SEOOptimizer from '../components/SEOOptimizer';
 import DataVisualization from '../components/DataVisualization';
 import { Link } from 'react-router-dom';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 export default function FibrosisTherapy() {
   const { t } = useLanguage();
   const [openFaq, setOpenFaq] = useState(null);
@@ -60,7 +60,8 @@ export default function FibrosisTherapy() {
         { name: "Treatments", url: "/treatments" },
         { name: "Fibrosis Therapy", url: "/fibrosis-therapy" }
       ]} />
-      
+      <SpeakableSchema />
+
       <div className="min-h-screen bg-white">
         {/* Hero Section */}
         <section className="relative overflow-hidden py-20 bg-gradient-to-br from-green-50 to-blue-50">
@@ -257,6 +258,13 @@ export default function FibrosisTherapy() {
           </div>
         </div>
       </section>
+      <VoiceSearchQA
+        questions={[
+          { question: "What is muscle fibrosis?", answer: "Extra scar laid down inside muscle. The muscle gets stiff, hurts, and will not lengthen. Stretching a rope of scar does not make it muscle again." },
+          { question: "How is OPTM's treatment different from deep tissue massage?", answer: "Deep tissue massage applies pressure, but OPTM uses phyto-molecular agents that chemically soften the scar tissue, making physical release much more effective and less painful." },
+          { question: "What conditions are associated with muscle fibrosis?", answer: "Muscle fibrosis is commonly seen in frozen shoulder (adhesive capsulitis), post-surgical scar tissue, chronic back pain from muscle degeneration, sports injuries, and fibrotic changes in conditions like Dupuytren's contracture and plantar fasciitis." }
+        ]}
+      />
 
       {/* Internal Links */}
       <section className="py-12 bg-green-50">

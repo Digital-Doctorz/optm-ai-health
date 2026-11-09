@@ -79,6 +79,7 @@ export default function FAQSection() {
                 animate={activeIndex === index ? { height: "auto", opacity: 1 } : { height: 0, opacity: 0 }}
                 transition={{ duration: 0.3 }}
                 aria-hidden={activeIndex !== index}
+                inert={activeIndex !== index ? '' : undefined}
                 className="overflow-hidden"
                 itemScope
                 itemProp="acceptedAnswer"

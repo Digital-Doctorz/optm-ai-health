@@ -11,6 +11,11 @@ const SITEMAP_PATH = path.join(DIST_DIR, 'sitemap.xml');
 const PUBLIC_ROBOTS = path.join(__dirname, '..', 'public', 'robots.txt');
 const PUBLIC_LLMS = path.join(__dirname, '..', 'public', 'llms.txt');
 const PUBLIC_REDIRECTS = path.join(DIST_DIR, '_redirects');
+const UTILITY_ROUTES = new Set([
+  '/', '/sitemap', '/terms-and-conditions', '/contact-us', '/404',
+  '/llms-txt', '/dashboard',
+]);
+const MIN_COMMERCIAL_WORDS = 500;
 
 function readFile(filepath) {
   try { return fs.readFileSync(filepath, 'utf8'); } catch (e) { return null; }
@@ -72,6 +77,35 @@ function extractHreflang(html) {
     });
   });
   return langs;
+}
+function extractJsonLd(html) {
+  const $ = cheerio.load(html);
+  const entries = [];
+  $('script[type="application/ld+json"]').each((index, el) => {
+    const raw = $(el).contents().text().trim();
+    try {
+      entries.push({ index, valid: true, data: JSON.parse(raw) });
+    } catch (error) {
+      entries.push({ index, valid: false, error: error.message });
+    }
+  });
+  return entries;
+}
+function collectJsonLdIds(value, ids = []) {
+  if (Array.isArray(value)) {
+    value.forEach(item => collectJsonLdIds(item, ids));
+    return ids;
+  }
+  if (!value || typeof value !== 'object') return ids;
+  if (typeof value['@id'] === 'string' && value['@id']) ids.push(value['@id']);
+  Object.values(value).forEach(item => collectJsonLdIds(item, ids));
+  return ids;
+}
+function visibleMainText(html) {
+  const $ = cheerio.load(html);
+  const root = $('main').first();
+  const node = root.length ? root : $('body');
+  return (node.text() || '').replace(/\s+/g, ' ').trim();
 }
 function parseSitemap(xml) {
   const parser = new xml2js.Parser({ explicitArray: false });
@@ -191,6 +225,43 @@ async function main() {
       // At least one JSON-LD
       if (result.jsonLdCount === 0) pageIssues.push('No JSON-LD script');
 
+      // JSON-LD must parse, and @id values must be unique within the page.
+      const jsonLdEntries = extractJsonLd(html);
+      jsonLdEntries.filter(entry => !entry.valid).forEach(entry => {
+        pageIssues.push(`Invalid JSON-LD: ${entry.error}`);
+      });
+      const jsonLdIds = jsonLdEntries
+        .filter(entry => entry.valid)
+        .flatMap(entry => collectJsonLdIds(entry.data));
+      const duplicateIds = [...new Set(jsonLdIds.filter((id, index) => jsonLdIds.indexOf(id) !== index))];
+      if (duplicateIds.length) {
+        pageIssues.push(`Duplicate JSON-LD @id: ${duplicateIds.slice(0, 3).join(', ')}`);
+      }
+
+      // Hreflang is valid only when alternate URLs are distinct crawlable URLs.
+      if (result.hreflangs.length) {
+        const hrefs = result.hreflangs.map(item => item.href).filter(Boolean);
+        if (new Set(hrefs).size !== hrefs.length) {
+          pageIssues.push('Hreflang alternates point to duplicate URLs');
+        }
+      }
+
+      const missingAlt = $('img:not([alt])').length;
+      if (missingAlt) pageIssues.push(`${missingAlt} image(s) missing alt attribute`);
+
+      if (/tel:\+913363|Call\s\+91\s33\s63/i.test($('body').text())) {
+        pageIssues.push('Placeholder contact data found');
+      }
+
+      // Commercial pages need enough useful copy to answer the core intent.
+      const routePath = normalizeUrl(url) || '/';
+      if (!UTILITY_ROUTES.has(routePath) && !routePath.startsWith('/blog/')) {
+        const words = visibleMainText(html).split(/\s+/).filter(Boolean).length;
+        if (words < MIN_COMMERCIAL_WORDS) {
+          pageIssues.push(`Thin commercial content: ${words} main-content words (<${MIN_COMMERCIAL_WORDS})`);
+        }
+      }
+
       // OG tags presence (for most pages)
       if (Object.keys(result.ogTags).length === 0) pageWarnings.push('Missing OG tags');
 
@@ -199,8 +270,11 @@ async function main() {
 
     // Extract internal links (relative)
     const internalLinks = [];
-    $('a[href^="/"]:not([href*="://"])').each((_, el) => {
-      internalLinks.push($(el).attr('href'));
+    $('a[href]').each((_, el) => {
+      const href = $(el).attr('href') || '';
+      if (href.startsWith('/') || /^https?:\/\/(www\.)?optmhealthcare\.com\//i.test(href)) {
+        internalLinks.push(href);
+      }
     });
     result.internalLinks = internalLinks;
 
@@ -235,9 +309,17 @@ async function main() {
     const html = readFile(fileInfo.path);
     if (!html) continue;
     const $ = cheerio.load(html);
-    const internalLinks = $('a[href^="/"]:not([href*="://"])').map((_, el) => $(el).attr('href')).get();
+    const internalLinks = $('a[href]')
+      .map((_, el) => $(el).attr('href'))
+      .get()
+      .filter(href => href && (
+        href.startsWith('/') ||
+        /^https?:\/\/(www\.)?optmhealthcare\.com\//i.test(href)
+      ));
     for (const link of internalLinks) {
-      const clean = link.split(/[?#]/)[0];
+      const clean = link
+        .split(/[?#]/)[0]
+        .replace(/^https?:\/\/(www\.)?optmhealthcare\.com/i, '');
       if (!clean || clean === '/') continue;
       const normalized = normalizeUrl(clean);
       const hitCanonical =

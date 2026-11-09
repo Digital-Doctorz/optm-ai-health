@@ -150,12 +150,15 @@ export function getOgType(path) {
 }
 
 /**
- * Return hreflang alternates. Always include en (unversioned fallback)
- * alongside en-IN so non-regional language preferences also resolve correctly.
+ * Return hreflang alternates.
+ *
+ * The language selector currently changes content in localStorage and does
+ * not create crawlable locale URLs. Emitting several hreflang records that
+ * all point to the same canonical URL is invalid and can confuse crawlers.
+ * Add locale URLs before enabling these alternates.
  */
 export function getHreflangs(path) {
-  const url = getCanonical(path);
-  return [{ hreflang: 'en-in', href: url }, { hreflang: 'en', href: url }];
+  return [];
 }
 
 /**

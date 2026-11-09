@@ -36,7 +36,7 @@ export default function AboutUs() {
   };
 
   const stats = [
-    { icon: Users, value: "10,000+", label: t('hero.trust2'), color: "text-blue-600", bg: "bg-blue-50" },
+    { icon: Users, value: "100,000+", label: t('hero.trust2'), color: "text-blue-600", bg: "bg-blue-50" },
     { icon: Award, value: "97%", label: t('hero.trust1'), color: "text-green-600", bg: "bg-green-50" },
     { icon: TrendingUp, value: "35+", label: t('expertise.yearsOfExcellence'), color: "text-purple-600", bg: "bg-purple-50" },
     { icon: Microscope, value: "120+", label: t('scientificRevolution.highlight1Title'), color: "text-orange-600", bg: "bg-orange-50" }
@@ -75,11 +75,11 @@ export default function AboutUs() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOOptimizer 
+      <SEOOptimizer
         page={{ name: "About Us", url: "/about-us" }}
         customSchema={founderSchema}
       />
-      
+
       {/* Hero Section */}
       <section className="relative pt-20 pb-20 lg:pt-32 lg:pb-28 overflow-hidden bg-gradient-to-br from-green-50 via-white to-blue-50">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -183,7 +183,7 @@ export default function AboutUs() {
             <div className="grid lg:grid-cols-2">
               <div className="relative h-[400px] lg:h-auto">
                 <ImageOptimizer 
-                  src="https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png" 
+                  src="/media/7538caff5_dadpic-7fd6c283.png" 
                   alt="Dr. Apurba Ganguly"
                   width={600}
                   height={800}
@@ -204,7 +204,7 @@ export default function AboutUs() {
                   He asked whether joint pain starts in the joint. <span className="text-purple-600">Usually, it doesn't.</span>
                 </h2>
                 <p className="text-lg text-gray-600 mb-4 leading-relaxed">
-                  In the 1980s, Dr. Apurba Ganguly — a PhD biochemist — started asking why some people with “mild” X-rays could barely walk, while others with ugly scans had little pain. His working theory: chronic joint pain is often a muscle and metabolic problem first. 35+ years, 10,000+ patients, and a European Medical Association award later, that is still how we work.
+                  In the 1980s, Dr. Apurba Ganguly — a PhD biochemist — started asking why some people with “mild” X-rays could barely walk, while others with ugly scans had little pain. His working theory: chronic joint pain is often a muscle and metabolic problem first. 35+ years, 100,000+ patients, and a European Medical Association award later, that is still how we work.
                 </p>
                 <p className="text-lg text-gray-600 mb-8 leading-relaxed">
                   His research pointed to hidden muscle degeneration — he called it <strong>MD-OADs</strong> — that standard MRIs and X-rays miss. So we measure 60+ blood biomarkers, estimate muscle biological age, and treat the biology imaging never shows. Plant-molecular therapy is the treatment layer. The bloodwork is the map.
@@ -274,7 +274,7 @@ export default function AboutUs() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold mb-4">Four rules we actually follow in clinic</h2>
-            <p className="text-gray-400 max-w-2xl mx-auto mb-6">10,000+ patients later, these still decide how we diagnose and how we treat.</p>
+            <p className="text-gray-400 max-w-2xl mx-auto mb-6">100,000+ patients later, these still decide how we diagnose and how we treat.</p>
             <div className="h-1 w-20 bg-green-500 mx-auto rounded-full"></div>
           </div>
           

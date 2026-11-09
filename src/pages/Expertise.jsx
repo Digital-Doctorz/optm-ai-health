@@ -58,7 +58,7 @@ export default function ExpertisePage() {
     },
     { 
       year: "2024", 
-      achievement: "100,000+ Patients Treated Successfully", 
+      achievement: "100,000+ Patients Treated Across OPTM Clinics", 
       location: "Delhi, Kolkata, Panchkula" 
     }
   ];
@@ -79,7 +79,7 @@ export default function ExpertisePage() {
           },
           "alumniOf": "Medical College (Research start)",
           "knowsAbout": ["Chronic Pain Management", "AI Diagnostics", "Biomarker Testing", "Phytotherapy", "Non-surgical pain treatment"],
-          "description": "Dr. Apurba Ganguly founded OPTM Healthcare. 35+ years in pain biochemistry, AI biomarker testing, and drug-free protocols. Over 100,000 patients treated without surgery."
+          "description": "Dr. Apurba Ganguly founded OPTM Healthcare. He has more than 35 years of research experience in pain biochemistry, biomarker-based assessment, and non-surgical care protocols. More than 100,000 patients have been treated across OPTM clinics; individual outcomes depend on the condition and clinical plan."
         })}
       </script>
 
@@ -307,6 +307,59 @@ export default function ExpertisePage() {
           </div>
         </motion.div>
 
+        {/* Clinical expertise explained */}
+        <motion.section
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          viewport={{ once: true }}
+          className="mb-20"
+          aria-labelledby="expertise-clinical-heading"
+        >
+          <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
+            <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-7 sm:p-9 border border-white/20">
+              <h2 id="expertise-clinical-heading" className="text-3xl sm:text-4xl font-bold text-white mb-5">
+                What clinical expertise means in a patient visit
+              </h2>
+              <p className="text-blue-100 leading-relaxed mb-5">
+                Expertise is not a diagnosis based on an image alone. At OPTM, the clinical process begins by listening to the pattern of pain, reviewing the medical history, examining the affected area, and identifying whether the presentation is appropriate for a non-surgical pathway. Imaging and laboratory findings are interpreted as parts of that assessment rather than as a stand-alone verdict.
+              </p>
+              <p className="text-blue-100 leading-relaxed mb-5">
+                For knee pain, that can mean separating early-stage degenerative change from a ligament, tendon, inflammatory, or post-traumatic problem. For spine pain, it can mean checking whether symptoms point to a mechanical, neurological, referred, or systemic source. The resulting plan may combine biomarker review, guided movement, load management, manual or physical therapy, and carefully selected phytotherapeutic options.
+              </p>
+              <p className="text-blue-100 leading-relaxed">
+                A responsible expert also identifies when not to continue a non-surgical approach. Advanced arthritis, progressive neurological loss, infection, fracture, severe instability, or rapidly worsening symptoms may require imaging review, a surgical opinion, or another medical specialty. The aim is not surgery avoidance at any cost; it is appropriate, measurable, and safer care.
+              </p>
+            </div>
+
+            <div className="space-y-5">
+              <div className="bg-blue-950/40 rounded-2xl p-6 border border-blue-300/20">
+                <h3 className="text-xl font-bold text-blue-200 mb-3">1. Establish the baseline</h3>
+                <p className="text-gray-200 leading-relaxed">
+                  Record symptoms, function, relevant diagnoses, previous treatment, examination findings, and available investigation results. A clear baseline makes later change measurable and reduces the risk of attributing improvement to the wrong intervention.
+                </p>
+              </div>
+              <div className="bg-green-950/40 rounded-2xl p-6 border border-green-300/20">
+                <h3 className="text-xl font-bold text-green-200 mb-3">2. Match the protocol to the problem</h3>
+                <p className="text-gray-200 leading-relaxed">
+                  Not every pain condition responds to the same combination of tests, movement, and plant-based formulations. Treatment is staged around the diagnosis, disease grade, risk factors, and the patient's own goals for daily activity.
+                </p>
+              </div>
+              <div className="bg-emerald-950/40 rounded-2xl p-6 border border-emerald-300/20">
+                <h3 className="text-xl font-bold text-emerald-200 mb-3">3. Review and escalate</h3>
+                <p className="text-gray-200 leading-relaxed">
+                  Follow-up should include a documented change in pain, function, mobility, or relevant markers. If the expected response is absent, the plan should be reassessed and the patient referred when the clinical picture falls outside the scope of non-surgical care.
+                </p>
+              </div>
+              <div className="bg-white/10 rounded-2xl p-6 border border-white/20">
+                <p className="text-gray-200 leading-relaxed">
+                  In the documented cohort of more than 1,000 Grade 1-3 knee patients observed from 2019 to 2024, 89% avoided a knee-replacement recommendation after the OPTM protocol. This cohort-specific figure provides useful context, but it does not predict the outcome for every patient or every stage of osteoarthritis.
+                </p>
+              </div>
+            </div>
+          </div>
+        </motion.section>
+
         {/* CTA Section */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -371,7 +424,7 @@ export default function ExpertisePage() {
                 100,000+
               </div>
               <p className="text-blue-200 text-xs sm:text-sm lg:text-base font-medium leading-tight px-1">
-                Patients Successfully Treated
+                Patients Treated Across OPTM Clinics
               </p>
             </motion.div>
 
@@ -383,10 +436,10 @@ export default function ExpertisePage() {
               className="bg-white/10 backdrop-blur-sm rounded-xl sm:rounded-2xl p-3 sm:p-4 lg:p-6 border border-white/20 hover:border-white/40 transition-all duration-300"
             >
               <div className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-400 mb-1 sm:mb-2">
-                97%
+                89%
               </div>
               <p className="text-blue-200 text-xs sm:text-sm lg:text-base font-medium leading-tight px-1">
-                Diagnostic Accuracy with AI Testing
+                Knee-Replacement Avoidance in Documented Grade 1-3 Cohort
               </p>
             </motion.div>
 

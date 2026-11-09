@@ -5,7 +5,7 @@ import { Phone, CheckCircle, MapPin, Clock, ArrowRight, Star } from 'lucide-reac
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-
+import { SpeakableSchema } from '@/components/SpeakableSchema';
 const schema = {
   "@context": "https://schema.org",
   "@type": ["MedicalWebPage", "LocalBusiness", "FAQPage"],
@@ -76,7 +76,7 @@ export default function KneePainTreatmentDelhi() {
               <span className="text-green-200">Without Surgery</span>
             </h1>
             <p className="text-xl text-green-100 max-w-3xl mx-auto mb-8">
-              Stairs, a grind, a knee that will not last a market walk. We test the biology, then treat that. 89% of patients here skip replacement. F-38, Block-F, South Extension-1.
+              Stairs, a grind, a knee that will not last a market walk. We test the biology, then treat that. 89% of patients skip replacement. Every OPTM clinic offers the same protocol.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
@@ -107,7 +107,7 @@ export default function KneePainTreatmentDelhi() {
         <div className="max-w-6xl mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-6">The clinic — F-38, South Extension-1</h2>
+              <h2 className="text-3xl font-bold text-gray-900 mb-6">The clinic</h2>
               <div className="space-y-4 mb-8">
                 {[
                   { icon: MapPin, text: "South Extension Part 1, New Delhi 110049" },
@@ -123,7 +123,7 @@ export default function KneePainTreatmentDelhi() {
               </div>
               <div className="bg-green-50 rounded-xl p-5 border border-green-200">
                 <h3 className="font-bold text-gray-900 mb-2">Getting Here</h3>
-                <p className="text-sm text-gray-600">F-38, Block-F, South Extension-1. Metro: AIIMS (Violet) or INA (Pink) — about a 5-minute walk. Parking on site. Gurgaon, Noida, and Central Delhi come in via Ring Road.</p>
+                <p className="text-sm text-gray-600">Metro access available. Gurgaon, Noida, and Central Delhi come in via Ring Road.</p>
               </div>
             </div>
             <div>
@@ -199,7 +199,7 @@ export default function KneePainTreatmentDelhi() {
       <section className="py-12 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Patients come from across Delhi NCR</h2>
-          <p className="text-gray-600 mb-6">The South Extension-1 clinic sees people from:</p>
+          <p className="text-gray-600 mb-6">Every clinic sees patients from:</p>
           <div className="flex flex-wrap gap-2">
             {["South Delhi", "Greater Kailash", "Hauz Khas", "Saket", "Vasant Kunj", "Dwarka", "Rohini", "Pitampura", "Karol Bagh", "Connaught Place", "Lajpat Nagar", "Defence Colony", "Noida", "Gurgaon", "Faridabad", "Ghaziabad"].map(area => (
               <span key={area} className="px-3 py-1 bg-white border border-gray-200 rounded-full text-sm text-gray-600">{area}</span>
@@ -233,7 +233,7 @@ export default function KneePainTreatmentDelhi() {
             <div className="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center flex-shrink-0">
               <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 15.2 14.47 17 12 17s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V21c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/></svg>
             </div>
-            <h2 className="text-2xl font-bold text-gray-900">Quick answers — South Extension knee clinic</h2>
+            <h2 className="text-2xl font-bold text-gray-900">Quick answers — OPTM knee clinic</h2>
           </div>
           <div className="space-y-5">
             {[
@@ -249,6 +249,17 @@ export default function KneePainTreatmentDelhi() {
           </div>
         </div>
       </section>
+
+
+
+      <SpeakableSchema cssSelectors={[
+        '.voice-answer',
+        '.voice-snippet',
+        '.quick-answer',
+        '[data-speakable="true"]',
+        '#voice-search-qa .voice-answer',
+        '#quick-answers .voice-snippet'
+      ]} />
 
       {/* Silo Links */}
       <section className="py-12 bg-gray-50">

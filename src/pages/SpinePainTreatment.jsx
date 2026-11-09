@@ -6,7 +6,7 @@ import SEOOptimizer from '../components/SEOOptimizer';
 import DataVisualization from '../components/DataVisualization';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { Link } from 'react-router-dom';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 export default function SpinePainTreatment() {
   const { t } = useLanguage();
   const [openFaq, setOpenFaq] = useState(null);
@@ -60,7 +60,8 @@ export default function SpinePainTreatment() {
         { name: "Spine Pain", url: "/treatments" },
         { name: "Spine Pain Treatment", url: "/spine-pain-treatment" }
       ]} />
-      
+      <SpeakableSchema />
+
       <div className="min-h-screen bg-white">
         {/* Hero Section */}
         <section className="relative overflow-hidden py-20 bg-gradient-to-br from-blue-50 to-indigo-50">
@@ -138,8 +139,6 @@ export default function SpinePainTreatment() {
                    ]}
                  />
               </div>
-
-
 
               <div className="grid md:grid-cols-2 gap-8 text-left">
                 <div className="bg-white p-6 rounded-lg shadow-sm">
@@ -233,6 +232,14 @@ export default function SpinePainTreatment() {
           </div>
         </div>
       </section>
+      <VoiceSearchQA
+        questions={[
+          { question: "How does AI help in spine treatment?", answer: "AI analyzes muscle symmetry and load distribution along the spine, identifying the exact root cause of pain that MRIs often miss." },
+          { question: "What is the recovery time for sciatica?", answer: "Most patients experience significant relief from sciatica symptoms within 3-4 weeks of starting the OPTM protocol." },
+          { question: "Is spine pain treatment at OPTM covered by insurance?", answer: "Many Indian health insurance plans cover non-surgical pain management treatments. We recommend checking with your provider. Our team can provide the necessary documentation for insurance claims." },
+          { question: "How is non-surgical spine treatment different from chiropractic care?", answer: "Chiropractic care focuses on spinal adjustments and joint manipulation. OPTM's approach combines AI biomarker diagnostics, phyto-molecular therapy to reduce inflammation, and targeted muscle strengthening to correct the root cause of spinal dysfunction — providing longer-lasting results." },
+        ]}
+      />
 
       {/* FAQ Section */}
       <section className="py-16 bg-gray-50">

@@ -72,7 +72,7 @@ export const FAQ_BY_PATH = {
   '/kneeosteoarthritis': [
     {
       question: 'Can knee osteoarthritis be reversed without surgery?',
-      answer: 'Yes. OPTM Healthcare has reversed Grade 1–3 knee osteoarthritis in 89% of 10,000+ patients using AI biomarker diagnostics and phyto-molecular therapy. Only Grade 4 bone-on-bone OA may require surgery.',
+      answer: 'Yes. OPTM Healthcare reports that 89% of its documented 1,000+ patient Grade 1–3 knee cohort (2019–2024) avoided knee replacement surgery using AI biomarker diagnostics and phyto-molecular therapy. Grade 4 bone-on-bone OA may require surgery.',
     },
     {
       question: 'How long does it take to see results with OPTM\'s knee OA treatment?',
@@ -1077,7 +1077,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How do I book an assessment?',
-      answer: 'Call the national helpline +91-9555-9555-95 or use the contact page at https://optmhealthcare.com/contact-us. Clinic lines: Delhi +91-11-4059-5555, Kolkata +91-33-4008-5555, Panchkula +91-99886-23407.',
+      answer: 'Call the patient care helpline +91-9555-9555-95 or use the contact page at https://optmhealthcare.com/contact-us. Clinic lines: Delhi +91-11-4059-5555, Kolkata +91-33-4008-5555, Panchkula +91-99886-23407.',
     },
   ],
   '/blog/best-orthopedic-doctor-kolkata': [

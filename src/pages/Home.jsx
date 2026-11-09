@@ -186,7 +186,7 @@ export default function Home() {
           <ErrorBoundary>
             <BiologicalProblemSection />
           </ErrorBoundary>
-          
+
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><ProcessSection /></ErrorBoundary></React.Suspense></div>
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><ScientificRevolutionSection /></ErrorBoundary></React.Suspense></div>
 
@@ -220,4 +220,3 @@ export default function Home() {
     </>
   );
 }
-

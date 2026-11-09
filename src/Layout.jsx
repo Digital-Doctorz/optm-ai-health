@@ -1,9 +1,10 @@
-import React, { useState, useEffect, useMemo } from "react";
+import React, { useState, useEffect, useMemo, useCallback } from "react";
 import { Phone, Menu, ChevronDown, X } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { toCanonicalPath } from './seo/constants';
 import { LanguageProvider, useLanguage } from './components/hooks/useLanguage';
 import { motion, AnimatePresence } from "framer-motion";
+import EEATFooterSection from './components/EEATFooterSection';
 
 const LanguageSelector = React.lazy(() => import('./components/LanguageSelector'));
 const ApolloTracker = React.lazy(() => import('./components/ApolloTracker'));
@@ -16,6 +17,7 @@ const MedicalBusinessSchema = React.lazy(() => import('./components/MedicalBusin
 const FloatingWhatsAppButton = React.lazy(() => import('./components/FloatingWhatsAppButton'));
 const ResourceHints = React.lazy(() => import('./components/ResourceHints'));
 const StickyMobileCTA = React.lazy(() => import('./components/StickyMobileCTA'));
+import { VoiceSearchPortalContext } from './components/SpeakableSchema';
 
 const BookingButton = ({ className = "", variant = "default", onClick }) => {
   const { t } = useLanguage();
@@ -47,7 +49,27 @@ const LayoutContent = ({ children, currentPageName }) => {
   const [isMenuOpen, setIsMenuOpen] = React.useState(false);
   const [activeMenu, setActiveMenu] = useState(null); // 'conditions', 'science', 'locations', or null
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
+  const [voiceSearchSlots, setVoiceSearchSlots] = useState({
+    schemaSlot: null,
+    sectionSlot: null
+  });
   const timeoutRef = React.useRef(null);
+
+  const setSchemaSlot = useCallback((node) => {
+    setVoiceSearchSlots((current) =>
+      current.schemaSlot === node
+        ? current
+        : { ...current, schemaSlot: node }
+    );
+  }, []);
+
+  const setSectionSlot = useCallback((node) => {
+    setVoiceSearchSlots((current) =>
+      current.sectionSlot === node
+        ? current
+        : { ...current, sectionSlot: node }
+    );
+  }, []);
 
   const handleOpenMenu = (menu) => {
     if (timeoutRef.current) clearTimeout(timeoutRef.current);
@@ -149,7 +171,8 @@ const LayoutContent = ({ children, currentPageName }) => {
         { name: t('footer.osteoarthritisClinic'), href: getActiveRoute("osteoarthritis") },
         { name: t('footer.kneeJointDegeneration'), href: getActiveRoute("knee-joint") },
         { name: t('footer.frozenShoulderTherapy'), href: getActiveRoute("frozen-shoulder") },
-        { name: t('footer.ankleHeelSpur'), href: getActiveRoute("ankle-heel-spur") }
+        { name: t('footer.ankleHeelSpur'), href: getActiveRoute("ankle-heel-spur") },
+        { name: t('footer.muscleJointConnection'), href: "/muscle-joint-connection-osteoarthritis" }
       ]
     },
     {
@@ -179,7 +202,8 @@ const LayoutContent = ({ children, currentPageName }) => {
         { name: "Knee Tendonitis", href: "/knee-tendonitis" },
         { name: "Cartilage Damage", href: "/knee-cartilage-damage" },
         { name: "Knee Cartilage Repair", href: "/knee-cartilage-repair" },
-        { name: "Knee OA Reversal", href: "/knee-oa-reversal" }
+        { name: "Knee OA Reversal", href: "/knee-oa-reversal" },
+        { name: t('nav.kolkataOsteoarthritisClinic'), href: "/kolkata-osteoarthritis-clinic" }
       ]
     }
   ], [t, getActiveRoute]);
@@ -222,7 +246,7 @@ const LayoutContent = ({ children, currentPageName }) => {
               {/* Logo */}
               <Link to="/" aria-label={t('header.homeLinkAltText')} className="flex items-center gap-3 flex-shrink-0">
                 <img
-                  src="https://optmhealthcare.com/media/386566375_image-c049a694.png"
+                  src="/media/386566375_image-c049a694.png"
                   alt={t('header.logoAltText')}
                   className="h-9 w-auto"
                   width="120" height="40"
@@ -527,8 +551,18 @@ const LayoutContent = ({ children, currentPageName }) => {
 
       {/* Main Content — top bar 14 (3.5rem) + nav bar 11 (~2.75rem) = ~6.25rem on desktop */}
       <main className="pt-14 lg:pt-[6.25rem]" role="main">
-        {children}
+        <VoiceSearchPortalContext.Provider value={voiceSearchSlots}>
+          {children}
+
+          {/* Keep speakable schema and visible voice-search Q&A at the end of
+              the main content, immediately before the E-E-A-T trust section. */}
+          <div ref={setSchemaSlot} data-voice-search-schema-slot="true" />
+          <div ref={setSectionSlot} data-voice-search-section-slot="true" />
+        </VoiceSearchPortalContext.Provider>
       </main>
+
+      {/* E-E-A-T Trust Signals Section — above footer */}
+      <EEATFooterSection currentPageName={currentPageName} />
 
       {/* Footer */}
       <React.Suspense fallback={<div className="h-96 bg-gray-900 mt-20"></div>}>
@@ -540,7 +574,7 @@ const LayoutContent = ({ children, currentPageName }) => {
               <div className="max-w-xs">
                 <div className="flex items-center space-x-3 mb-3">
                   <img
-                    src="https://optmhealthcare.com/media/386566375_image-c049a694.png"
+                    src="/media/386566375_image-c049a694.png"
                     alt={t('footer.logoAltText')}
                     className="h-12 w-auto"
                     width="144" height="48"

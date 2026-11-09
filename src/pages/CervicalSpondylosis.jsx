@@ -11,14 +11,13 @@ import { SEOPageOptimizer } from '../components/SEOHelpers';
 import SEOOptimizer from '../components/SEOOptimizer';
 import ServiceSchema from '../components/ServiceSchema';
 import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
-
 export default function CervicalSpondylosisPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
   const { t, language } = useLanguage();
 
   const pageTitle = "Cervical Spondylosis Treatment Without Surgery | OPTM Healthcare";
-  const metaDescription = "Non-surgical cervical spondylosis treatment with AI-guided diagnostics. 93% success rate. Relief from neck pain, stiffness, and numbness without surgery.";
+  const metaDescription = "Non-surgical cervical spondylosis treatment with biomarker assessment and rehabilitation for neck pain, stiffness, and numbness.";
   const keywords = "cervical spondylosis treatment, neck pain relief, non-surgical spine treatment, cervical spondylosis reversal, avoid neck surgery";
 
   const pageSchema = {
@@ -33,7 +32,7 @@ export default function CervicalSpondylosisPage() {
   };
 
   const faqData = [
-    { question: "Can cervical spondylosis be reversed without surgery?", answer: "The discs will not become 20 again. Pain, stiffness, and arm tingling can. 93% of our patients improved without surgery. Earlier is easier." },
+    { question: "Can cervical spondylosis be reversed without surgery?", answer: "Age-related disc changes cannot be reversed, but pain, stiffness, and arm symptoms may improve without surgery in selected cases. Earlier assessment can help identify appropriate non-surgical options." },
     { question: "How long does non-surgical cervical spondylosis treatment take?", answer: "Pain usually eases in 2–3 weeks. Turning the head without bargaining takes 8–12 weeks for most people." },
     { question: "What causes cervical spondylosis?", answer: "Age dries the discs. Desk posture, weak deep neck flexors, and old injuries speed it up. The scan shows wear. The muscle is why it sped up." },
     { question: "Is cervical spondylosis treatment safe for older adults?", answer: "Yes. No incision, no anaesthetic. We still run blood work first. Myelopathy or rapidly worsening weakness is not treated here." },
@@ -48,8 +47,8 @@ export default function CervicalSpondylosisPage() {
   }, [language, t]);
 
   const successMetrics = [
-    { icon: TrendingUp, label: t('cervicalSpondylosis.metrics.successRate.label'), value: "93%", description: t('cervicalSpondylosis.metrics.successRate.desc') },
-    { icon: Users, label: t('cervicalSpondylosis.metrics.patients.label'), value: "8,500+", description: t('cervicalSpondylosis.metrics.patients.desc') },
+    { icon: TrendingUp, label: t('cervicalSpondylosis.metrics.successRate.label'), value: "60+", description: "Biomarkers assessed" },
+    { icon: Users, label: t('cervicalSpondylosis.metrics.patients.label'), value: "100,000+", description: "Patients treated across OPTM clinics" },
     { icon: Activity, label: t('cervicalSpondylosis.metrics.relief.label'), value: `2-3 ${t('common.weeks')}`, description: t('cervicalSpondylosis.metrics.relief.desc') },
     { icon: Shield, label: t('cervicalSpondylosis.metrics.sideEffects.label'), value: t('common.zero'), description: t('cervicalSpondylosis.metrics.sideEffects.desc') }
   ];
@@ -94,7 +93,7 @@ export default function CervicalSpondylosisPage() {
 
             <div className="bg-purple-50 border-2 border-purple-200 rounded-xl p-6 max-w-4xl mx-auto mb-8">
               <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
-                <strong className="text-purple-700">93% of our cervical spondylosis patients skip surgery.</strong> The discs and joints in the neck wear. The neck stiffens. Pain can run into the arm. We measure the inflammation and the muscle that should be holding the neck, then treat that — not a steroid shot into the same segment every six months.
+                <strong className="text-purple-700">Selected cervical spondylosis cases may be managed without surgery.</strong> The discs and joints in the neck wear. The neck stiffens. Pain can run into the arm. We assess inflammation and the muscles that support the neck, then tailor non-surgical care when appropriate.
               </p>
             </div>
 
@@ -151,7 +150,7 @@ export default function CervicalSpondylosisPage() {
               Seven bones in the neck. Discs between them. They dry, thin, and the joints roughen. That is cervical spondylosis. Over 85% of people past 60 have it on a scan. Plenty of 30- and 40-year-olds with a desk and a phone have it too.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              We have treated over 8,500 of these necks. 93% avoided surgery. Painkillers and a soft collar do not rebuild the deep neck flexors that should have been holding the head.
+              OPTM has treated more than 100,000 patients across its clinics. Treatment suitability and outcomes for cervical spondylosis are assessed individually. Painkillers and a soft collar do not rebuild the deep neck flexors that should support the head.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed">
               Neck pain, morning stiffness, a headache that starts at the base of the skull, tingling in the fingers, a grind when you turn. Leave it, and a nerve can get pinched (radiculopathy) or, rarely, the cord (myelopathy). Myelopathy — clumsy hands, unsteady walking — needs a spine surgeon, not this protocol.
@@ -414,14 +413,9 @@ export default function CervicalSpondylosisPage() {
         />
       </div>
 
-      {/* Medical Author Byline */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        
-      </div>
-
       <ServiceSchema
         name="Cervical Spondylosis Treatment"
-        description="Non-surgical cervical spondylosis treatment with AI-guided diagnostics. 93% success rate. Relief from neck pain, stiffness, and numbness without surgery."
+        description="Non-surgical cervical spondylosis treatment with biomarker assessment and rehabilitation for neck pain, stiffness, and numbness."
         url="/cervical-spondylosis"
         serviceType="MedicalTherapy"
         conditions={["Cervical Spondylosis", "Neck Pain", "Cervical Radiculopathy", "Cervical Disc Degeneration"]}

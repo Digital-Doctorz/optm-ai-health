@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { TestTube2, BrainCircuit, FileText, CheckCircle, ArrowRight } from "lucide-react";
 import AppointmentModal from '../components/AppointmentModal';
 import { useLanguage } from '../components/hooks/useLanguage';
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 
 export default function BiomarkerDiagnosticsPage() {
   const { t } = useLanguage();
@@ -20,6 +21,7 @@ export default function BiomarkerDiagnosticsPage() {
   return (
     <div className="min-h-screen bg-gray-50">
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
+      <SpeakableSchema />
 
       {/* Hero Section */}
       <section className="relative py-20 sm:py-32 bg-gradient-to-br from-indigo-900 via-purple-900 to-gray-900 text-white overflow-hidden">
@@ -222,6 +224,13 @@ export default function BiomarkerDiagnosticsPage() {
           </div>
         </div>
       </section>
+      <VoiceSearchQA
+        questions={[
+          { question: "How does biomarker testing help with chronic pain diagnosis?", answer: "Biomarker testing measures current biological activity — inflammation levels, muscle health, metabolic function — that MRI and X-ray cannot detect. It identifies the biochemical drivers of pain that imaging misses." },
+          { question: "What blood markers are tested in OPTM's biomarker panel?", answer: "The panel tests 60+ biomarkers including inflammatory cytokines (hs-CRP, IL-6), muscle degradation markers, metabolic hormones, nutrient status, oxidative stress indicators, and cartilage turnover proteins." },
+          { question: "Do I need a doctor's referral for biomarker testing at OPTM?", answer: "No. You can book directly. The visit includes the blood panel, software analysis, and a specialist consult to walk through the report." }
+        ]}
+      />
 
       {/* CTA Section */}
       <section className="py-16 sm:py-24 bg-gradient-to-br from-indigo-700 via-purple-800 to-indigo-700">

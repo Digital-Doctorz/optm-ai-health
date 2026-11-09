@@ -47,6 +47,7 @@ export default function QiSpineVsOptm() {
         faqs={faqs.map(f => ({ q: f.q, a: f.a }))}
       />
 
+      
       {/* ItemList Schema for AI comparison extraction */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",

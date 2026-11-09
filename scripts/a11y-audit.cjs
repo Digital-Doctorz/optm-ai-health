@@ -5,14 +5,76 @@ const path = require('path');
 const puppeteer = require('puppeteer');
 
 const DIST = path.resolve(__dirname, '..', 'dist');
-const AXE = fs.readFileSync(path.resolve(__dirname, '..', 'node_modules/axe-core/axe.min.js'), 'utf8');
+const AXE_PATH = path.resolve(__dirname, '..', 'node_modules/axe-core/axe.min.js');
+
+function firstExisting(candidates) {
+  for (const candidate of candidates) {
+    if (candidate && fs.existsSync(candidate)) return candidate;
+  }
+  return null;
+}
+
+function resolveBrowserExecutable() {
+  if (process.env.PUPPETEER_EXECUTABLE_PATH) return process.env.PUPPETEER_EXECUTABLE_PATH;
+
+  const candidates = process.platform === 'win32'
+    ? [
+      'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+      'C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe',
+      path.join(process.env.LOCALAPPDATA || '', 'Google', 'Chrome', 'Application', 'chrome.exe'),
+      'C:\\Program Files\\Microsoft\\Edge\\Application\\msedge.exe',
+      'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
+    ]
+    : process.platform === 'darwin'
+      ? [
+        '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+        '/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge',
+        '/Applications/Chromium.app/Contents/MacOS/Chromium',
+      ]
+      : [
+        '/usr/bin/google-chrome',
+        '/usr/bin/chromium',
+        '/usr/bin/chromium-browser',
+        '/usr/bin/microsoft-edge',
+        '/usr/bin/microsoft-edge-stable',
+      ];
+
+  return firstExisting(candidates);
+}
+
+if (!fs.existsSync(AXE_PATH)) {
+  console.error('Missing axe-core. Run `npm install` before running the accessibility audit.');
+  process.exit(1);
+}
+
+if (!fs.existsSync(DIST)) {
+  console.error('dist/ not found. Run `npm run build` before running the accessibility audit.');
+  process.exit(1);
+}
+
+const AXE = fs.readFileSync(AXE_PATH, 'utf8');
+
+function listHtmlFiles(directory, baseDirectory = directory) {
+  const files = [];
+  for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+    const fullPath = path.join(directory, entry.name);
+    if (entry.isDirectory()) {
+      files.push(...listHtmlFiles(fullPath, baseDirectory));
+    } else if (entry.isFile() && entry.name.endsWith('.html')) {
+      files.push(path.relative(baseDirectory, fullPath).replace(/\\/g, '/'));
+    }
+  }
+  return files.sort();
+}
 
 (async () => {
-  const pages = fs.readdirSync(DIST).filter(f => f.endsWith('.html')).sort();
+  const pages = listHtmlFiles(DIST);
   console.log('Auditing ' + pages.length + ' pages with axe-core\n');
 
+  const executablePath = resolveBrowserExecutable();
   const browser = await puppeteer.launch({
     headless: 'new',
+    executablePath,
     args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage']
   });
 
@@ -68,4 +130,5 @@ const AXE = fs.readFileSync(path.resolve(__dirname, '..', 'node_modules/axe-core
   fs.writeFileSync(path.resolve(__dirname, '..', 'scripts/a11y-audit-report.json'),
     JSON.stringify({ totalViolations, pagesFailing, rules: ranked, pageIssues, fullReport }, null, 2));
   console.log('\nReport saved to scripts/a11y-audit-report.json');
+  if (totalViolations > 0) process.exitCode = 1;
 })().catch(e => { console.error('FATAL', e); process.exit(1); });

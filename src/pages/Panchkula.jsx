@@ -26,7 +26,7 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import EnhancedLocalBusinessSchema from '../components/EnhancedLocalBusinessSchema';
 import HighTrafficKeywords from '../components/HighTrafficKeywords';
 import { Link } from 'react-router-dom';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.6 } }
@@ -164,7 +164,7 @@ export default function Panchkula() {
     },
     {
       question: "How accurate is the AI diagnosis at your Panchkula clinic?",
-      answer: "The AI reads a blood draw — 40+ inflammatory and muscle markers — and is 97% accurate at naming the source of the pain. An MRI shows shape. This shows chemistry. That is why people leave the first visit with an explanation, not another “wait and watch.”"
+      answer: "The AI reads a blood draw — 60+ inflammatory and muscle markers — and is 97% accurate at naming the source of the pain. An MRI shows shape. This shows chemistry. That is why people leave the first visit with an explanation, not another “wait and watch.”"
     },
     {
       question: "Can OPTM Panchkula help with chronic conditions like Sciatica or Fibromyalgia?",
@@ -235,6 +235,26 @@ export default function Panchkula() {
           review: r.review
         }))}
       />
+
+      {/* E-E-A-T Components for AI Search & Trust Signals */}
+      <SpeakableSchema />
+
+      {/* AI Search Optimized Quick Answers */}
+      <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
+        <div className="container mx-auto px-4">
+          <div className="max-w-3xl mx-auto">
+            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Panchkula Pain Clinic</h2>
+            <VoiceSearchQA
+              questions={[
+                { question: "What is the best non-surgical pain clinic in Panchkula?", answer: "OPTM Healthcare Sector 11. We treat knee, spine, and joint pain with AI biomarker diagnostics and phyto-molecular therapy — not painkillers or surgery as the first answer. 89% of patients told surgery was inevitable avoided it." },
+                { question: "Where is OPTM Panchkula clinic located?", answer: "1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109. Accessible from Chandigarh, Zirakpur, Mohali, and surrounding Tricity areas." },
+                { question: "What conditions does OPTM Panchkula treat?", answer: "Non-surgical treatment for knee osteoarthritis, chronic back pain, slipped disc, sciatica, frozen shoulder, cervical spondylosis, and 30+ other conditions. All with AI diagnostics and natural therapy." },
+                { question: "How do I book an appointment at OPTM Panchkula?", answer: "Call +91-99886-23407. Same-week appointments available. Online booking also available on our website." }
+              ]}
+            />
+          </div>
+        </div>
+      </section>
 
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}
@@ -326,7 +346,7 @@ export default function Panchkula() {
                       <div className="w-5 h-5 sm:w-6 sm:h-6 bg-green-100 rounded-full flex items-center justify-center mr-1 sm:mr-2 group-hover:bg-green-200 transition-colors">
                         <Users className="w-2 h-2 sm:w-3 sm:h-3 text-green-600" />
                       </div>
-                      <span className="font-medium text-xs whitespace-nowrap">10,000+ Patients Treated</span>
+                      <span className="font-medium text-xs whitespace-nowrap">100,000+ Patients Treated</span>
                     </div>
                     <div className="flex items-center group bg-white/80 backdrop-blur-sm rounded-full px-2 sm:px-3 py-1 sm:py-2 shadow-sm border">
                       <div className="w-5 h-5 sm:w-6 sm:h-6 bg-green-100 rounded-full flex items-center justify-center mr-1 sm:mr-2 group-hover:bg-green-200 transition-colors">
@@ -348,7 +368,7 @@ export default function Panchkula() {
                   <div className="absolute inset-0 bg-gradient-to-br from-green-200/30 to-teal-200/30 rounded-3xl translate-x-2 translate-y-2 blur-sm"></div>
                   <div className="relative bg-gradient-to-br from-white to-green-50/50 rounded-3xl p-6 shadow-2xl hover:-translate-y-2 transition-all duration-500">
                     <img
-                      src="https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
+                      src="/media/7538caff5_dadpic-7fd6c283.png"
                       alt="Dr. Apurba Ganguly - Pain Management Specialist Panchkula"
                       className="relative w-full max-w-lg mx-auto rounded-2xl"
                       loading="eager"
@@ -588,7 +608,7 @@ export default function Panchkula() {
                   icon: <Shield className="w-8 h-8 text-white" />,
                   bg: "from-emerald-500 to-teal-600",
                   title: "89% Surgery Avoidance Rate",
-                  desc: "Across 10,000+ patients, 89% of those told they needed surgery did not go through with it after this protocol. For a lot of people in Tricity staring at knee replacement or a spinal date, Sector 11 is the last room they try before the theatre."
+                  desc: "Across the documented 1,000+ patient knee cohort (2019–2024), 89% of those told they needed surgery did not go through with it after this protocol. For a lot of people in Tricity staring at knee replacement or a spinal date, Sector 11 is the last room they try before the theatre."
                 }
               ].map((item, i) => (
                 <motion.div
@@ -942,5 +962,4 @@ export default function Panchkula() {
     </>
   );
 }
-
 

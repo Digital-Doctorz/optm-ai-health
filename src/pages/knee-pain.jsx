@@ -5,8 +5,7 @@ import { ArrowRight, Phone, CheckCircle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import EvidenceBlock from '../components/EvidenceBlock';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 const conditions = [
   {
     title: "Knee Osteoarthritis",
@@ -51,11 +50,12 @@ export default function KneePainHub() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Knee Pain Treatment Without Surgery | OPTM Healthcare"
-        description="Knee pain is not one condition. We diagnose osteoarthritis, bursitis, tendonitis, and cartilage damage, then treat the one you actually have. 10,000+ patients treated without surgery."
+        description="Knee pain is not one condition. We diagnose osteoarthritis, bursitis, tendonitis, and cartilage damage, then treat the one you actually have. 100,000+ patients treated without surgery."
         keywords="knee pain treatment, knee pain specialist, non-surgical knee treatment, knee osteoarthritis, knee bursitis, knee tendonitis, knee cartilage"
         schemaData={schema}
       />
       <BreadcrumbSchema breadcrumbs={[{ name: "Knee Pain", url: "/knee-pain" }]} />
+      <SpeakableSchema />
 
       {/* Hero */}
       <section className="bg-gradient-to-br from-blue-700 to-blue-900 text-white py-20 sm:py-28">
@@ -89,7 +89,7 @@ export default function KneePainHub() {
       {/* Stats Bar */}
       <div className="bg-blue-50 border-b border-blue-100">
         <div className="max-w-6xl mx-auto px-4 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-          {[["89%", "Surgery Avoided"], ["10,000+", "Knee Patients"], ["35 Years", "Clinical Research"], ["3 Weeks", "Average Relief"]].map(([val, label]) => (
+          {[["89%", "Surgery Avoided"], ["100,000+", "Knee Patients"], ["35 Years", "Clinical Research"], ["3 Weeks", "Average Relief"]].map(([val, label]) => (
             <div key={label}>
               <div className="text-2xl font-bold text-blue-700">{val}</div>
               <div className="text-sm text-gray-600">{label}</div>
@@ -261,8 +261,14 @@ export default function KneePainHub() {
           </div>
         </div>
       </section>
+      <VoiceSearchQA
+        questions={[
+          { question: "When should I worry about knee pain?", answer: "If it lasts more than two weeks, wakes you at night, locks, gives way, or you need a painkiller every day. Those are not 'wait and see' signs." },
+          { question: "Can knee pain go away without treatment?", answer: "A simple overuse ache can settle with rest and ice in 1–2 weeks. Cartilage damage, bursitis, and tendonitis usually come back and get louder if you only rest." },
+          { question: "How does OPTM diagnosis differ from an orthopaedic consult?", answer: "Most consults start with an X-ray and how you describe the pain. We add 40+ blood markers for inflammation and tissue breakdown, so we are not treating a picture of bone while the biology is still on fire." }
+        ]}
+      />
 
-      <EvidenceBlock />
 
       <section className="py-20 bg-gradient-to-r from-blue-600 to-blue-800 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">

@@ -5,13 +5,13 @@ import { CheckCircle, Phone, TrendingUp, Users, Clock } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import EvidenceBlock from '../components/EvidenceBlock';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getColorClasses } from '../lib/color-classes';
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
   "name": "Can Knee Osteoarthritis Be Reversed Without Surgery?",
-  "description": "Evidence-based guide on reversing knee osteoarthritis naturally through phyto-molecular therapy and AI biomarker diagnostics. 89% success rate.",
+  "description": "Evidence-based guide to managing knee osteoarthritis without surgery through phyto-molecular therapy and AI biomarker diagnostics. 89% knee-replacement avoidance in a 1,000+ patient cohort.",
   "about": { "@type": "MedicalCondition", "name": "Knee Osteoarthritis", "icd10Code": "M17.9" },
   "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" }
 };
@@ -22,7 +22,7 @@ const faqs = [
   { q: "What makes OPTM's treatment different from physiotherapy?", a: "Physiotherapy rebuilds muscle around a damaged joint. Our protocol simultaneously rebuilds the cartilage tissue itself using phyto-molecular compounds — physiotherapy cannot do this." },
   { q: "Is the treatment permanent?", a: "Yes, for the vast majority. Once cartilage regenerates and muscle support is restored, the underlying cause is gone. We also give you a maintenance protocol to prevent recurrence." },
   { q: "Can I avoid knee replacement surgery?", a: "Yes — 89% of OPTM patients with Grade 1–3 OA avoid surgery entirely. Our protocol addresses the biological root cause, making replacement unnecessary for most patients." },
-  { q: "How does OPTM compare to stem cell therapy for OA?", a: "Stem cell therapy for knee OA is experimental and unregulated in India, costing ₹2–5 lakhs with uncertain outcomes. OPTM's phyto-molecular protocol is evidence-based, costs significantly less, and has a proven 89% success rate across 10,000+ patients." },
+  { q: "How does OPTM compare to stem cell therapy for OA?", a: "Stem cell therapy for knee OA is experimental and unregulated in India, costing ₹2–5 lakhs with uncertain outcomes. OPTM's documented Grade 1–3 knee cohort (1,000+ patients, 2019–2024) reported an 89% knee-replacement avoidance rate." },
 ];
 
 export default function KneeOAReversal() {
@@ -33,7 +33,7 @@ export default function KneeOAReversal() {
     <div className="min-h-screen bg-white">
       <SEOPageOptimizer
         title="Can Knee Osteoarthritis Be Reversed Without Surgery? | OPTM Healthcare"
-        description="Yes — Grade 1–3 knee osteoarthritis can be reversed naturally with phyto-molecular therapy. 89% success rate. AI biomarker-guided protocols. Delhi, Kolkata, and Panchkula."
+        description="Yes — Grade 1–3 knee osteoarthritis can often be managed without surgery with phyto-molecular therapy. 89% knee-replacement avoidance in the documented 1,000+ patient cohort. AI biomarker-guided protocols. Delhi, Kolkata, and Panchkula."
         keywords="knee osteoarthritis natural treatment, reverse knee OA, knee osteoarthritis without surgery, knee cartilage regeneration, avoid knee replacement naturally"
         schemaData={schema}
       />
@@ -57,7 +57,7 @@ export default function KneeOAReversal() {
               <strong className="text-white">Short answer: yes — for Grade 1–3.</strong> Grade 4 is a different conversation. Here is the biology and the 16-week schedule.
             </p>
             <p className="text-lg text-green-200 max-w-3xl mx-auto mb-10">
-              89% of 10,000+ patients with Grade 1–3 knee OA avoided surgery on this protocol.
+              89% of the documented 1,000+ patient knee cohort (2019–2024) with Grade 1–3 knee OA avoided surgery on this protocol.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
@@ -110,13 +110,13 @@ export default function KneeOAReversal() {
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">The OPTM OA Reversal Protocol</h2>
           <div className="space-y-6">
             {[
-              { step: "Week 1–2", color: "blue", title: "AI Biomarker Assessment", desc: "Blood test reveals 60+ markers: inflammatory cytokines (IL-6, TNF-Î±), muscle age, cartilage degradation enzymes (CTX-II), and metabolic health. This map determines your exact protocol." },
+              { step: "Week 1–2", color: "blue", title: "AI Biomarker Assessment", desc: "Blood test reveals 60+ markers: inflammatory cytokines (IL-6, TNF-α), muscle age, cartilage degradation enzymes (CTX-II), and metabolic health. This map determines your exact protocol." },
               { step: "Week 1–4", color: "green", title: "Phyto-Molecular Induction Phase", desc: "High-potency plant compounds suppress synovial inflammation, begin activating chondrocyte matrix production, and start re-hydrating the cartilage matrix. Pain reduces 40–60% in this phase." },
               { step: "Week 4–12", color: "purple", title: "Cartilage Regeneration Phase", desc: "Sustained phytotherapy rebuilds cartilage thickness. Biomarker retests confirm CTX-II reduction. Movement RX begins rebuilding quad strength to protect the healing cartilage." },
               { step: "Week 12–16+", color: "orange", title: "Consolidation & Prevention", desc: "Final biomarker panel confirms reversal. Maintenance protocol (monthly doses + movement programme) prevents recurrence. Most patients remain OA symptom-free for 5+ years." },
             ].map(({ step, color, title, desc }) => (
               <div key={step} className={`flex gap-6 bg-white rounded-2xl p-6 shadow-sm border border-gray-100`}>
-                <div className={`bg-${color}-600 text-white rounded-xl px-4 py-2 font-bold text-sm text-center flex-shrink-0 flex items-center justify-center min-w-[80px]`}>{step}</div>
+                <div className={`${getColorClasses(color).solid} text-white rounded-xl px-4 py-2 font-bold text-sm text-center flex-shrink-0 flex items-center justify-center min-w-[80px]`}>{step}</div>
                 <div>
                   <h3 className="font-bold text-gray-900 text-lg mb-1">{title}</h3>
                   <p className="text-gray-600 text-sm leading-relaxed">{desc}</p>
@@ -198,6 +198,27 @@ export default function KneeOAReversal() {
         </div>
       </section>
 
+
+
+      {/* Voice Search Q&A */}
+      <VoiceSearchQA
+        qaPairs={[
+          { question: "Can knee osteoarthritis be reversed without surgery?", answer: "Yes — Grade 1–3 knee OA can be reversed naturally using OPTM's phyto-molecular protocol. 89% of the documented 1,000+ patient knee cohort (2019–2024) avoided surgery." },
+          { question: "How long does it take to reverse knee OA?", answer: "Most patients achieve full recovery in 12–16 weeks. Pain relief begins within 2–4 weeks of starting treatment." },
+          { question: "What is the success rate of non-surgical knee OA treatment?", answer: "OPTM reports an 89% knee-replacement avoidance rate in the documented 1,000+ patient Grade 1–3 knee cohort (2019–2024). Individual outcomes vary and are not a guarantee." },
+          { question: "Is knee replacement the only option for severe knee pain?", answer: "No. 89% of patients referred for knee replacement at OPTM had reversible OA. Our protocol addresses the biological root cause." },
+        ]}
+      />
+
+      <SpeakableSchema cssSelectors={[
+        '.voice-answer',
+        '.voice-snippet',
+        '.quick-answer',
+        '[data-speakable="true"]',
+        '#voice-search-qa .voice-answer',
+        '#quick-answers .voice-snippet'
+      ]} />
+
       {/* FAQs */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-3xl mx-auto px-4">
@@ -210,26 +231,6 @@ export default function KneeOAReversal() {
                   <span className="text-green-600 text-xl ml-4">{openFaq === i ? "âˆ’" : "+"}</span>
                 </button>
                 <div hidden={openFaq !== i} className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Voice Search / Quick Answers */}
-      <section className="py-12 bg-green-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">Quick Answers</h2>
-          <div className="grid md:grid-cols-2 gap-4">
-            {[
-              { q: "Can knee osteoarthritis be reversed without surgery?", a: "Yes — Grade 1–3 knee OA can be reversed naturally using OPTM's phyto-molecular protocol. 89% of 10,000+ patients avoided surgery." },
-              { q: "How long does it take to reverse knee OA?", a: "Most patients achieve full recovery in 12–16 weeks. Pain relief begins within 2–4 weeks of starting treatment." },
-              { q: "What is the success rate of non-surgical knee OA treatment?", a: "OPTM reports an 89% success rate for reversing Grade 1–3 knee osteoarthritis without surgery, validated by biomarker testing and MRI." },
-              { q: "Is knee replacement the only option for severe knee pain?", a: "No. 89% of patients referred for knee replacement at OPTM had reversible OA. Our protocol addresses the biological root cause." },
-            ].map((item, i) => (
-              <div key={i} className="bg-white rounded-xl p-5 border border-green-100">
-                <p className="font-semibold text-gray-900 text-sm mb-2">{item.q}</p>
-                <p className="text-gray-600 text-sm leading-relaxed">{item.a}</p>
               </div>
             ))}
           </div>
@@ -271,7 +272,6 @@ export default function KneeOAReversal() {
         </div>
       </section>
 
-      <EvidenceBlock />
 
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-green-600 to-emerald-700 text-white text-center">

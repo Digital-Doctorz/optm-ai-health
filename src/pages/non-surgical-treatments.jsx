@@ -5,8 +5,7 @@ import { Phone, CheckCircle, XCircle, ArrowRight } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import EvidenceBlock from '../components/EvidenceBlock';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
@@ -36,6 +35,26 @@ export default function NonSurgicalTreatmentsHub() {
         schemaData={schema}
       />
       <BreadcrumbSchema breadcrumbs={[{ name: "Non-Surgical Treatments", url: "/non-surgical-treatments" }]} />
+
+      {/* E-E-A-T Components for AI Search & Trust Signals */}
+      <SpeakableSchema />
+
+      {/* AI Search Optimized Quick Answers */}
+      <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
+        <div className="container mx-auto px-4">
+          <div className="max-w-3xl mx-auto">
+            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Non-Surgical Treatments</h2>
+            <VoiceSearchQA
+              questions={[
+                { question: "Can chronic pain be treated without surgery?", answer: "Yes. 89% of OPTM patients told surgery was their only option recovered without it. We treat the biology driving the pain — inflammation, nerve, tissue, metabolism — not just the structure." },
+                { question: "What is the best non-surgical treatment for joint pain?", answer: "The most effective approach combines AI biomarker diagnostics to identify the root cause, phyto-molecular therapy to eliminate inflammation and repair tissue, and movement rehabilitation to restore function." },
+                { question: "How long does non-surgical treatment take?", answer: "Most patients feel 40–60% pain relief within 2–3 weeks. Full recovery typically takes 12–16 weeks of consistent therapy." },
+                { question: "Does OPTM treat back pain without surgery?", answer: "Yes. OPTM treats chronic back pain, slipped disc, sciatica, and spinal stenosis with 94% success rate using non-surgical protocols. Available at Delhi, Kolkata, and Panchkula clinics." }
+              ]}
+            />
+          </div>
+        </div>
+      </section>
 
       {/* Hero */}
       <section className="bg-gradient-to-br from-green-700 to-emerald-800 text-white py-20 sm:py-28">
@@ -78,7 +97,7 @@ export default function NonSurgicalTreatmentsHub() {
             </div>
             <div className="bg-green-50 border border-green-200 rounded-2xl p-7">
               <h3 className="text-xl font-bold text-green-700 mb-5 flex items-center gap-2"><CheckCircle className="w-6 h-6" /> OPTM Non-Surgical Protocol</h3>
-              {["Pain relief within 2–3 weeks in most cases", "Zero surgical risk — fully non-invasive", "Targets the biological root cause of degeneration", "89% surgery-avoidance rate across 10,000+ patients", "Cost-effective with minimal disruption to daily life"].map(p => (
+              {["Pain relief within 2–3 weeks in most cases", "Zero surgical risk — fully non-invasive", "Targets the biological root cause of degeneration", "89% knee-replacement avoidance in the documented 1,000+ patient cohort (2019–2024)", "Cost-effective with minimal disruption to daily life"].map(p => (
                 <div key={p} className="flex items-start gap-3 mb-3">
                   <CheckCircle className="w-4 h-4 text-green-500 mt-0.5 flex-shrink-0" />
                   <span className="text-gray-700 text-sm">{p}</span>
@@ -153,7 +172,6 @@ export default function NonSurgicalTreatmentsHub() {
         </div>
       </section>
 
-      <EvidenceBlock />
 
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-green-600 to-emerald-700 text-white text-center">

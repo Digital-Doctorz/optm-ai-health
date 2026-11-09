@@ -5,7 +5,8 @@ import { Phone, CheckCircle, Leaf } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getColorClasses } from '../lib/color-classes';
 const schema = {
   "@context": "https://schema.org",
   "@type": ["MedicalWebPage", "FAQPage"],
@@ -162,7 +163,7 @@ export default function CartilageRegenerationKnee() {
               { time: "Week 16+", title: "Long-Term Maintenance", desc: "Personalised home protocol maintains biological environment. Prevention of recurrence through nutrition, movement, and monitoring.", color: "emerald" },
             ].map(t => (
               <div key={t.time} className="flex gap-5 bg-gray-50 rounded-xl p-5 border border-gray-100">
-                <div className={`text-xs font-bold bg-${t.color}-100 text-${t.color}-700 px-3 py-2 rounded-lg h-fit whitespace-nowrap`}>{t.time}</div>
+                <div className={`text-xs font-bold ${getColorClasses(t.color).badge} px-3 py-2 rounded-lg h-fit whitespace-nowrap`}>{t.time}</div>
                 <div>
                   <h3 className="font-semibold text-gray-900 mb-1">{t.title}</h3>
                   <p className="text-sm text-gray-600">{t.desc}</p>
@@ -172,6 +173,26 @@ export default function CartilageRegenerationKnee() {
           </div>
         </div>
       </section>
+
+
+
+      {/* Voice Search Q&A */}
+      <VoiceSearchQA
+        qaPairs={[
+          { question: "Can knee cartilage be repaired without surgery?", answer: "Yes, for Grade 1–3 cartilage damage. OPTM Healthcare's phyto-molecular protocol uses clinically tested plant compounds (AKBA boswellic acids, curcumin-phospholipid complexes) to reduce inflammation and activate cartilage cell repair. MRI-visible results at 12–16 weeks." },
+          { question: "What is the fastest way to repair knee cartilage naturally?", answer: "The fastest evidence-based approach is pharmaceutical-grade phyto-molecular therapy combined with biomarker-guided metabolic correction and targeted muscle rehabilitation. Pain relief begins in 2–3 weeks. Structural repair is MRI-visible by Week 12." },
+          { question: "Where can I get knee cartilage treatment near me?", answer: "OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book an assessment for full biomarker testing." },
+        ]}
+      />
+
+      <SpeakableSchema cssSelectors={[
+        '.voice-answer',
+        '.voice-snippet',
+        '.quick-answer',
+        '[data-speakable="true"]',
+        '#voice-search-qa .voice-answer',
+        '#quick-answers .voice-snippet'
+      ]} />
 
       {/* FAQs */}
       <section className="py-16 bg-gray-50">
@@ -191,42 +212,6 @@ export default function CartilageRegenerationKnee() {
         </div>
       </section>
 
-      {/* Voice Search Q&A Section */}
-      <section className="py-16 bg-emerald-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <div className="flex items-center gap-3 mb-8">
-            <div className="w-10 h-10 bg-emerald-600 rounded-full flex items-center justify-center flex-shrink-0">
-              <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 15.2 14.47 17 12 17s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V21c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/></svg>
-            </div>
-            <h2 className="text-2xl font-bold text-gray-900">Quick Answers (Voice Search)</h2>
-          </div>
-          <div className="space-y-5 mb-8">
-            {[
-              { q: "Can knee cartilage be repaired without surgery?", a: "Yes, for Grade 1–3 cartilage damage. OPTM Healthcare's phyto-molecular protocol uses clinically tested plant compounds (AKBA boswellic acids, curcumin-phospholipid complexes) to reduce inflammation and activate cartilage cell repair. MRI-visible results at 12–16 weeks. Call +91-9555-9555-95." },
-              { q: "What is the fastest way to repair knee cartilage naturally?", a: "The fastest evidence-based approach is pharmaceutical-grade phyto-molecular therapy combined with biomarker-guided metabolic correction and targeted muscle rehabilitation. Pain relief begins in 2–3 weeks. Structural repair is MRI-visible by Week 12. OPTM offers this at clinics in Delhi, Kolkata, and Panchkula." },
-              { q: "Where can I get knee cartilage treatment near me?", a: "OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book an assessment for full biomarker testing." },
-            ].map(({ q, a }) => (
-              <div key={q} className="bg-white rounded-xl border border-emerald-200 p-5 shadow-sm">
-                <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-emerald-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
-                <p className="text-gray-700 text-sm leading-relaxed pl-6 voice-snippet">{a}</p>
-              </div>
-            ))}
-          </div>
-          <div className="grid sm:grid-cols-4 gap-4 text-center">
-            {[
-              { city: "Delhi", href: "/delhi", phone: "+91-11-4059-5555" },
-              { city: "Kolkata", href: "/kolkata", phone: "+91-33-4008-5555" },
-              { city: "Panchkula", href: "/panchkula", phone: "+91-99886-23407" },
-                          ].map(({ city, href, phone }) => (
-              <Link key={city} to={href} className="bg-white rounded-xl border border-emerald-200 p-4 hover:border-emerald-400 hover:shadow-md transition-all">
-                <div className="font-bold text-emerald-700 mb-1">{city}</div>
-                <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-emerald-600 mt-2 font-medium">Cartilage Repair Clinic →</div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Silo Links */}
       <section className="py-12 bg-white">

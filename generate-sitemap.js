@@ -19,7 +19,7 @@ const INDEX_PATH = path.resolve(__dirname, 'public', 'sitemap-index.xml');
 
 function formatDate(value) {
   const d = value instanceof Date ? value : new Date(value);
-  if (Number.isNaN(d.getTime())) return new Date().toISOString().split('T')[0];
+  if (Number.isNaN(d.getTime())) return null;
   return d.toISOString().split('T')[0];
 }
 
@@ -32,8 +32,9 @@ function lastmodFor(route) {
     const d = new Date(route.pageData.datePublished);
     if (!Number.isNaN(d.getTime())) return formatDate(d);
   }
-  // Static routes change with the site, so the build date is correct for them.
-  return formatDate();
+  // Do not refresh every static page on each build. A lastmod date should
+  // represent a real content change, not the date the site was deployed.
+  return null;
 }
 
 function escapeXml(s) {
@@ -94,11 +95,10 @@ function buildSitemapXml() {
       const pageData = r.pageData || {};
       const lastmod = lastmodFor(r);
       const extras = [imageTag(pageData.image), videoTag(pageData.video)].filter(Boolean);
-      const extrasBlock = extras.length ? `\n${extras.join('\n')}\n  ` : '  ';
       return [
         '  <url>',
         `    <loc>${loc}</loc>`,
-        `    <lastmod>${lastmod}</lastmod>`,
+        ...(lastmod ? [`    <lastmod>${lastmod}</lastmod>`] : []),
         `    <changefreq>${r.changefreq}</changefreq>`,
         `    <priority>${r.priority.toFixed(1)}</priority>`,
         extras.length ? `    ${extras.join('\n    ')}` : '',
@@ -112,7 +112,6 @@ function buildSitemapXml() {
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
-    '        xmlns:xhtml="http://www.w3.org/1999/xhtml"',
     '        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"',
     '        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">',
     urls,
@@ -128,12 +127,16 @@ function buildSitemapIndex() {
     '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
     '  <sitemap>',
     `    <loc>${SITE_BASE_URL}/sitemap.xml</loc>`,
-    `    <lastmod>${formatDate()}</lastmod>`,
+    ...(formatDate(CLINICAL_LASTMOD) ? [`    <lastmod>${formatDate(CLINICAL_LASTMOD)}</lastmod>`] : []),
     '  </sitemap>',
     '</sitemapindex>',
     '',
   ].join('\n');
 }
+
+// The sitemap index represents the sitemap file itself. Keep this stable
+// until the generated sitemap genuinely changes.
+const CLINICAL_LASTMOD = null;
 
 function main() {
   console.log('\u2550'.repeat(70));

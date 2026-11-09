@@ -4,8 +4,8 @@ import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
 import ServiceSchema from '@/components/ServiceSchema';
 import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
-import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle, Bone, ChevronDown
-} from 'lucide-react';
+import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle, Bone, ChevronDown } from 'lucide-react';
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 
 export default function BestSlippedDiscTreatmentDelhi() {
   const { t } = useLanguage();
@@ -35,7 +35,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
     "Movement RX that rebuilds core and back muscles that failed the disc",
     "Gentle spinal decompression, no traction machine marathon",
     "Hands-on work to get the segment moving without forcing it",
-    "How you sit, lift, and drive in Delhi traffic — corrected so it does not come back"
+    "How you sit, lift, and drive — corrected so it does not come back"
   ];
 
   const whyChooseUs = [
@@ -51,7 +51,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
 
   const faqData = [
     {
-      question: "What is the success rate of non-surgical slipped disc treatment at OPTM Delhi?",
+      question: "What is the success rate of non-surgical slipped disc treatment at OPTM?",
       answer: "Over 95% of our slipped-disc patients avoid surgery. AI biomarker tests show why the disc is under pressure — usually muscle imbalance and inflammation — and we treat that, not just the shooting pain."
     },
     {
@@ -68,15 +68,15 @@ export default function BestSlippedDiscTreatmentDelhi() {
     },
     {
       question: "Do I need an MRI before starting treatment?",
-      answer: "We can assess you at F-38, South Extension-1 without one. A recent MRI still helps us see which level and how large the herniation is. Bring whatever reports you already have."
+      answer: "We can assess you without one. A recent MRI still helps us see which level and how large the herniation is. Bring whatever reports you already have."
     },
     {
       question: "What makes OPTM's slipped disc treatment different from physiotherapy?",
-      answer: "Physio in Delhi is usually a heat pack and a sheet of exercises. We add three things: AI biomarker tests that show which muscles are failing, phytotherapy for deep nerve inflammation, and Movement RX that retrains how your spine moves so this does not repeat."
+      answer: "Physio is usually a heat pack and a sheet of exercises. We add three things: AI biomarker tests that show which muscles are failing, phytotherapy for deep nerve inflammation, and Movement RX that retrains how your spine moves so this does not repeat."
     },
     {
       question: "What types of slipped discs do you treat?",
-      answer: "Lumbar, cervical, thoracic, disc prolapse, and degenerative disc disease. Single-level and multi-level. Call +91-11-4059-5555 if you are unsure whether your MRI belongs here."
+      answer: "Lumbar, cervical, thoracic, disc prolapse, and degenerative disc disease. Single-level and multi-level. Call +91-9555-9555-95 if you are unsure whether your MRI belongs here."
     }
   ];
 
@@ -92,7 +92,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
   return (
     <div className="bg-gray-50 min-h-screen">
       {/* Header Banner */}
-      <section className="bg-gradient-to-br from-red-600 to-orange-700 text-white py-20">
+      <section className="bg-gradient-to-br from-green-600 to-emerald-700 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <motion.div
@@ -103,12 +103,12 @@ export default function BestSlippedDiscTreatmentDelhi() {
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4">
                 Best Slipped Disc Treatment
               </h1>
-              <p className="text-xl text-red-200 mb-6">
+              <p className="text-xl text-green-200 mb-6">
                 Leg pain, numbness, a disc on MRI — treated without rushing to surgery
               </p>
               <button
                 onClick={() => window.location.href = 'tel:+919555955595'}
-                className="bg-white text-red-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-red-50 transition-all shadow-lg flex items-center"
+                className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg flex items-center"
               >
                 <Calendar className="w-5 h-5 mr-2" />
                 Book Your Consultation Today
@@ -121,25 +121,27 @@ export default function BestSlippedDiscTreatmentDelhi() {
               className="text-center"
             >
               <div className="bg-white/10 rounded-2xl p-6 backdrop-blur-sm">
-                <Bone className="w-16 h-16 text-red-200 mx-auto mb-4" />
+                <Bone className="w-16 h-16 text-green-200 mx-auto mb-4" />
                 <div className="text-3xl font-bold mb-2">8,000+</div>
-                <div className="text-red-200">Disc Problems Resolved</div>
+                <div className="text-green-200">Disc Problems Resolved</div>
               </div>
             </motion.div>
           </div>
         </div>
       </section>
 
-      {/* Overview Section */}
+      <SpeakableSchema />
+
+      {/* Educational Overview Section */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">What a slipped disc is — and why pills and injections stall</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">What a Slipped Disc Really Is — and Why Pills & Injections Stall Your Recovery</h2>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              A slipped disc (herniated or ruptured disc) is when the soft centre of a spinal disc pushes through a tear in the outer ring. That material can press on a nerve. Pain, numbness, tingling, or weakness then travel down the leg — or the arm, if it is a neck disc. It is one of the most common reasons working-age people in Delhi miss work.
+              A slipped disc (herniated or ruptured disc) is when the soft center of a spinal disc pushes through a tear in the outer ring. That material can press on a nerve. Pain, numbness, tingling, or weakness then travel down the leg — or the arm, if it is a neck disc. It is one of the most common reasons working-age people miss work.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              The usual path is painkillers, then physio, then an epidural, then "we should operate." None of those steps fix the muscle failure that loaded the disc in the first place. At OPTM, F-38, Block-F, South Extension-1, we have resolved over 8,000 disc problems, with 95% of patients avoiding surgery. We correct the mechanics. The disc can then settle.
+              The usual path is painkillers, then physio, then an epidural, then "we should operate." None of those steps fix the muscle failure that loaded the disc in the first place. At OPTM, we have resolved over 8,000 disc problems, with 95% of patients avoiding surgery. We correct the mechanics. The disc can then settle.
             </p>
           </div>
         </div>
@@ -150,7 +152,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           {/* Main Content Column */}
           <div className="lg:col-span-2 space-y-12">
-            
+
             {/* Introduction */}
             <motion.section
               initial={{ opacity: 0, y: 20 }}
@@ -160,7 +162,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-4">If sitting, coughing, or a long drive sets your leg on fire</h2>
               <p className="text-gray-700 leading-relaxed">
-                That shooting pain is often a nerve being crowded by disc material. People from GK, Defence Colony, Noida, and Gurgaon arrive here after months of rest, belts, and pain strips. Surgery is a real option for a small group — sudden bowel or bladder loss, rapidly worsening weakness. For most herniations, the disc can calm if you take pressure off it and treat the inflammation. That is the work we do at South Extension-1. Call +91-11-4059-5555.
+                That shooting pain is often a nerve being crowded by disc material. People arrive after months of rest, belts, and pain strips. Surgery is a real option for a small group — sudden bowel or bladder loss, rapidly worsening weakness. For most herniations, the disc can calm if you take pressure off it and treat the inflammation. That is the work we do. Call +91-9555-9555-95.
               </p>
             </motion.section>
 
@@ -179,7 +181,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
                 <p className="text-gray-700 leading-relaxed">
                   We ask why that level failed. Weak core, tight hip, hours at a desk, a lift with a twist — the disc took a load it was not built for. Movement RX rebuilds the muscles that should have shared that load. Phytotherapy settles the nerve. The body can then heal the disc. That is slower than a pain jab. It lasts.
                 </p>
-                
+
                 <div className="bg-gray-100 border-l-4 border-gray-500 p-4 rounded-r-lg">
                   <h3 className="font-semibold text-gray-800 mb-2">Common Contributing Factors:</h3>
                   <ul className="space-y-2">
@@ -215,7 +217,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
               </div>
               <div className="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded-r-lg">
                 <p className="text-red-800 font-semibold">
-                  Treat a disc while the nerve is irritated, not after the foot has gone weak. Early care is how most people here stay out of an operating theatre.
+                  Treat a disc while the nerve is irritated, not after the foot has gone weak. Early care is how most people stay out of an operating theatre.
                 </p>
               </div>
             </motion.section>
@@ -229,15 +231,15 @@ export default function BestSlippedDiscTreatmentDelhi() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-6">How Our Non-Surgical Slipped Disc Protocol Works</h2>
               <div className="space-y-6">
-                <div className="bg-red-50 rounded-lg p-5">
+                <div className="bg-green-50 rounded-lg p-5">
                   <h3 className="font-bold text-gray-900 mb-2">Step 1: AI Biomarker Diagnostics</h3>
                   <p className="text-gray-700 text-sm leading-relaxed">Day one: AI blood analysis of 60+ biomarkers — inflammation, muscle age, metabolic health. An MRI shows the bulge. These tests show why the disc is under pressure: muscle imbalance, body-wide inflammation. That is what we treat.</p>
                 </div>
-                <div className="bg-orange-50 rounded-lg p-5">
+                <div className="bg-emerald-50 rounded-lg p-5">
                   <h3 className="font-bold text-gray-900 mb-2">Step 2: Natural Phytotherapy for Nerve Inflammation</h3>
                   <p className="text-gray-700 text-sm leading-relaxed">Plant compounds matched to your markers — AKBA boswellic acids for the crowded nerve, curcumin-phospholipid complexes for inflammation, nutrients for disc matrix repair. Not a steroid shot that fades in weeks.</p>
                 </div>
-                <div className="bg-green-50 rounded-lg p-5">
+                <div className="bg-teal-50 rounded-lg p-5">
                   <h3 className="font-bold text-gray-900 mb-2">Step 3: Movement RX — Correcting the Root Cause</h3>
                   <p className="text-gray-700 text-sm leading-relaxed">Then Movement RX. We strengthen the muscles that failed and let the disc herniate. Fix those patterns and the same level is far less likely to go again. You get a spine you can sit, drive, and work with.</p>
                 </div>
@@ -253,13 +255,13 @@ export default function BestSlippedDiscTreatmentDelhi() {
             >
               <div className="flex items-center mb-6">
                 <Heart className="w-8 h-8 text-green-600 mr-3" />
-                <h2 className="text-2xl font-bold text-gray-900">How we treat a slipped disc in Delhi</h2>
+                <h2 className="text-2xl font-bold text-gray-900">How OPTM Transforms Slipped Disc Treatment</h2>
               </div>
               <div className="space-y-6">
                 <p className="text-gray-700 leading-relaxed">
-                  South Extension clinic, no theatre, no long-term painkillers. We take pressure off the nerve, settle inflammation, and rebuild the muscles that should have protected the disc.
+                  No theatre, no long-term painkillers. We take pressure off the nerve, settle inflammation, and rebuild the muscles that should have protected the disc.
                 </p>
-                
+
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {optmApproach.map((approach, index) => (
                     <div key={index} className="flex items-start bg-green-50 p-4 rounded-lg">
@@ -316,6 +318,14 @@ export default function BestSlippedDiscTreatmentDelhi() {
                 ))}
               </div>
             </motion.section>
+            <VoiceSearchQA
+              questions={[
+                { question: "How long does it take to recover from a slipped disc without surgery?", answer: "Radiating pain and numbness usually ease in 2–4 weeks. By 2–3 months, walking and sitting get easier as the core comes back. Most people return to normal work and home life by 4–6 months." },
+                { question: "Is the treatment painful or invasive?", answer: "No. No injections, no needles, no incision. Hands-on therapy, phytotherapy for the inflamed nerve, and Movement RX. You walk out and go home — this is not a theatre procedure." },
+                { question: "What causes a slipped disc, and can it recur?", answer: "Age, a bad lift, years of sitting, extra weight, or a sudden jolt. If you only rest the pain, the same muscles fail again. We correct those imbalances so the disc is less likely to go a second time." },
+                { question: "What makes OPTM's slipped disc treatment different from physiotherapy?", answer: "Physio is usually a heat pack and a sheet of exercises. We add three things: AI biomarker tests that show which muscles are failing, phytotherapy for deep nerve inflammation, and Movement RX that retrains how your spine moves so this does not repeat." }
+              ]}
+            />
 
             {/* Protocol & Recovery Timeline */}
             <motion.section
@@ -333,7 +343,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
                   { phase: "Month 4–6", title: "Full Recovery & Prevention", detail: "Return to all normal activities including work and exercise. Long-term prevention strategies established. Periodic monitoring for sustained spine health." },
                 ].map(({ phase, title, detail }) => (
                   <div key={phase} className="flex items-start gap-3">
-                    <div className="bg-red-600 text-white px-3 py-1 rounded-full text-sm font-bold whitespace-nowrap mt-1">{phase}</div>
+                    <div className="bg-green-600 text-white px-3 py-1 rounded-full text-sm font-bold whitespace-nowrap mt-1">{phase}</div>
                     <div>
                       <h3 className="font-bold text-gray-900">{title}</h3>
                       <p className="text-gray-600 text-sm">{detail}</p>
@@ -350,9 +360,9 @@ export default function BestSlippedDiscTreatmentDelhi() {
               transition={{ duration: 0.6, delay: 1 }}
               className="bg-white rounded-xl p-8 shadow-lg"
             >
-              <h2 className="text-2xl font-bold text-gray-900 mb-6">Cost of Slipped Disc Treatment in Delhi</h2>
+              <h2 className="text-2xl font-bold text-gray-900 mb-6">Cost of Slipped Disc Treatment</h2>
               <div className="grid md:grid-cols-2 gap-4">
-                <div className="bg-red-50 rounded-lg p-5 border border-red-200">
+                <div className="bg-green-50 rounded-lg p-5 border border-green-200">
                   <h3 className="font-bold text-gray-900 mb-2">Initial Assessment</h3>
                   <ul className="space-y-1 text-sm text-gray-700">
                   <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Head to Toe Checkup</li>
@@ -361,7 +371,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
                   <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Registration Fees</li>
                 </ul>
                 </div>
-                <div className="bg-green-50 rounded-lg p-5 border border-green-200">
+                <div className="bg-emerald-50 rounded-lg p-5 border border-emerald-200">
                   <h3 className="font-bold text-gray-900 mb-2">Treatment Packages</h3>
                   <ul className="space-y-1 text-sm text-gray-700">
                     <li className="flex items-start"><span className="text-green-600 mr-2">✓</span> Priced by condition severity</li>
@@ -376,22 +386,22 @@ export default function BestSlippedDiscTreatmentDelhi() {
           {/* Sidebar */}
           <div className="lg:col-span-1">
             <div className="sticky top-8 space-y-6">
-              
+
               {/* CTA Card */}
               <motion.div
                 initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.6, delay: 1 }}
-                className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-red-600"
+                className="bg-white rounded-xl shadow-xl p-6 border-t-4 border-green-600"
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Get the disc assessed — not another MRI lecture</h3>
                 <div className="text-center mb-6">
-                  <div className="text-gray-600">Spine and disc assessment at F-38, South Extension-1</div>
+                  <div className="text-gray-600">Spine and disc assessment available at all OPTM clinics</div>
                 </div>
-                
+
                 <button
                   onClick={() => window.location.href = 'tel:+919555955595'}
-                  className="w-full bg-gradient-to-r from-red-600 to-orange-700 text-white font-bold py-4 px-6 rounded-full hover:from-red-700 hover:to-orange-800 transition-all shadow-lg text-lg mb-4"
+                  className="w-full bg-gradient-to-r from-green-600 to-emerald-700 text-white font-bold py-4 px-6 rounded-full hover:from-green-700 hover:to-emerald-800 transition-all shadow-lg text-lg mb-4"
                 >
                   <Calendar className="w-5 h-5 mr-2 inline" />
                   Book Your Consultation
@@ -399,8 +409,8 @@ export default function BestSlippedDiscTreatmentDelhi() {
 
                 <div className="space-y-3 text-sm">
                   <div className="flex items-center text-gray-700">
-                    <Phone className="w-4 h-4 mr-2 text-red-500" />
-                    <span className="font-semibold">+91-11-4059-5555</span>
+                    <Phone className="w-4 h-4 mr-2 text-green-500" />
+                    <span className="font-semibold">+91-9555-9555-95</span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Star className="w-4 h-4 mr-2 text-yellow-400" />
@@ -418,7 +428,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
               >
                 <div className="flex items-center mb-4">
                   <Award className="w-6 h-6 text-green-600 mr-2" />
-                  <h3 className="text-xl font-bold text-gray-900">Why Choose Us?</h3>
+                  <h3 className="text-xl font-bold text-gray-900">Why Choose OPTM?</h3>
                 </div>
                 <div className="space-y-3">
                   {whyChooseUs.map((reason, index) => (
@@ -486,11 +496,11 @@ export default function BestSlippedDiscTreatmentDelhi() {
             "Severe uncontrolled systemic disease"
           ]}
         />
-        
+
       </div>
 
       <ServiceSchema
-        name="Best Slipped Disc Treatment Delhi"
+        name="Best Slipped Disc Treatment"
         description="95% success rate in avoiding surgery for slipped disc. AI biomarker diagnostics + natural phytotherapy for nerve inflammation + Movement RX spinal rehabilitation. 8,000+ disc cases resolved."
         url="/best-slipped-disc-treatment"
         serviceType="MedicalTherapy"
@@ -503,12 +513,11 @@ export default function BestSlippedDiscTreatmentDelhi() {
         medicalSpecialty="Pain Management"
       />
 
-      <AppointmentModal 
-        isOpen={isBookingModalOpen} 
+      <AppointmentModal
+        isOpen={isBookingModalOpen}
         onClose={() => setIsBookingModalOpen(false)}
         defaultLocation="Delhi"
       />
     </div>
   );
 }
-

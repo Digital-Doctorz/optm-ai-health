@@ -7,7 +7,7 @@ import AppointmentModal from '@/components/AppointmentModal';
 import ConditionPageSEOContent from '../components/ConditionPageSEOContent';
 import { useLanguage } from '../components/hooks/useLanguage';
 import ServiceSchema from '../components/ServiceSchema';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 export default function SciaticaPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
@@ -16,7 +16,7 @@ export default function SciaticaPage() {
   const faqData = [
     {
       question: "What is the success rate of non-surgical sciatica treatment at OPTM?",
-      answer: "95% of our sciatica patients avoided surgery. We find what is compressing the nerve, calm the inflammation, then correct the mechanics. Cauda equina symptoms are not treated here — that is emergency care."
+      answer: "Selected sciatica cases may be managed without surgery. Assessment identifies what is compressing the nerve, then treatment may address inflammation and mechanics. Cauda equina symptoms require emergency care."
     },
     {
       question: "How long does it take to recover from sciatica without surgery?",
@@ -40,16 +40,14 @@ export default function SciaticaPage() {
     },
     {
       question: "Does OPTM treat sciatica in all its clinics?",
-      answer: "Yes, OPTM offers non-surgical sciatica treatment at all our clinics: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). The same advanced AI diagnostics and treatment protocol are available at all locations."
+      answer: "Yes, OPTM offers non-surgical sciatica treatment at all clinics — Delhi, Kolkata, and Panchkula. The same advanced AI diagnostics and treatment protocol are available at all locations."
     }
   ];
-
-
 
   useEffect(() => {
     document.title = "Sciatica Treatment Without Surgery | OPTM Healthcare India";const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Non-surgical sciatica treatment in Delhi, Kolkata & Panchkula. 95% success rate with AI diagnostics. Natural relief from sciatic nerve pain without surgery. Book assessment.");
+      metaDescription.setAttribute("content", "Non-surgical sciatica treatment in Delhi, Kolkata and Panchkula. Biomarker assessment, individualised phytotherapy and rehabilitation for selected cases.");
     }
 
     const schema = {
@@ -101,8 +99,8 @@ export default function SciaticaPage() {
   }, []);
 
   const successMetrics = [
-    { icon: TrendingUp, label: t('sciatica.metric1Label'), value: "95%", description: t('sciatica.metric1Desc') },
-    { icon: Users, label: t('sciatica.metric2Label'), value: "12,000+", description: t('sciatica.metric2Desc') },
+    { icon: TrendingUp, label: t('sciatica.metric1Label'), value: "60+", description: "Biomarkers assessed" },
+    { icon: Users, label: t('sciatica.metric2Label'), value: "100,000+", description: "Patients treated across OPTM clinics" },
     { icon: Activity, label: t('sciatica.metric3Label'), value: "1-2 weeks", description: t('sciatica.metric3Desc') },
     { icon: Shield, label: t('sciatica.metric4Label'), value: "Zero", description: t('sciatica.metric4Desc') }
   ];
@@ -136,7 +134,7 @@ export default function SciaticaPage() {
 
             <div className="bg-orange-50 border-2 border-orange-200 rounded-xl p-6 max-w-4xl mx-auto mb-8">
               <p className="text-lg lg:text-xl text-gray-800 leading-relaxed font-medium">
-                <strong className="text-orange-700">95% of our sciatica patients skip surgery.</strong> That lightning bolt from lower back through hip and down the leg is the sciatic nerve being compressed — disc, stenosis, or muscle. We find which, calm the nerve inflammation, then fix the mechanics that were pinching it. Most people feel a real drop in 2–3 weeks.
+                <strong className="text-orange-700">Selected sciatica cases may be managed without surgery.</strong> That lightning bolt from lower back through hip and down the leg can indicate nerve compression from a disc, stenosis, or muscle. We identify the likely driver, address nerve irritation, then correct contributing mechanics.
               </p>
             </div>
 
@@ -193,7 +191,7 @@ export default function SciaticaPage() {
               Sciatica is not a disease. It is a nerve being squeezed. The sciatic nerve is the largest in the body — lower back, through the buttock, down the leg. Press it, and you get pain, tingling, numbness, or a leg that will not hold you. Sometimes as far as the foot. NINDS has a clear clinical overview: <a href="https://www.ninds.nih.gov/health-information/disorders/sciatica" target="_blank" rel="noopener noreferrer" className="text-orange-700 underline">sciatica</a>.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-4">
-              We have treated over 12,000 sciatica patients. 95% avoided surgery. Painkillers and epidurals quiet the nerve. They do not move whatever is sitting on it.
+              OPTM has treated more than 100,000 patients across its clinics. Treatment suitability and outcomes for sciatica are assessed individually. Painkillers and epidurals may quiet symptoms but do not correct every source of nerve compression.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed">
               The usual path is pills, relaxants, physio, then an epidural, then a surgeon. Symptoms return because the muscle and mechanics that pinched the nerve were never fixed. That is the part we treat. Cauda equina — bowel or bladder loss, saddle numbness — is an emergency, not this clinic.
@@ -579,6 +577,35 @@ export default function SciaticaPage() {
         </div>
       </section>
 
+
+
+      {/* Voice Search Q&A - Enhanced with Speakable Schema */}
+      <VoiceSearchQA
+        qaPairs={[
+          { question: "Can sciatica be treated without surgery?", answer: "Selected cases may be managed without surgery through a protocol that addresses nerve compression, inflammation, and spinal mechanics. The treating clinician determines whether non-surgical care is appropriate." },
+          { question: "How long does it take to recover from sciatica?", answer: "Most patients experience significant reduction in radiating leg pain within 2–3 weeks. By 6–8 weeks, mobility and strength improve substantially, and by 12 weeks, most return to normal activities pain-free." },
+          { question: "What causes sciatica and can it recur?", answer: "Sciatica is most commonly caused by a herniated disc, spinal stenosis, or piriformis syndrome compressing the sciatic nerve. OPTM treatment addresses root causes—muscle imbalances and poor spinal mechanics—significantly reducing recurrence risk." },
+          { question: "Where can I get non-surgical sciatica treatment near me?", answer: "OPTM Healthcare treats sciatica at all clinics — Delhi, Kolkata, and Panchkula — with AI diagnostics and phytotherapy." }
+        ]}
+        title="Quick Answers (Voice Search Optimized)"
+      />
+
+      {/* Speakable Schema for AI Answer Extraction */}
+      <SpeakableSchema
+        cssSelectors={[
+          '.voice-answer',
+          '.voice-snippet',
+          '.quick-answer',
+          '[data-speakable="true"]',
+          '#voice-qa-0',
+          '#voice-qa-1',
+          '#voice-qa-2',
+          '#voice-qa-3',
+          '.voice-qa-pair'
+        ]}
+        type="MedicalWebPage"
+      />
+
       {/* Citation-Ready SEO Content Block */}
       <ConditionPageSEOContent condition="sciatica" />
 
@@ -586,7 +613,7 @@ export default function SciaticaPage() {
 
       <ServiceSchema
         name="Sciatica Treatment"
-        description="Non-surgical sciatica treatment using AI biomarker diagnostics and natural phytotherapy. 95% success rate in avoiding surgery."
+        description="Non-surgical sciatica treatment using biomarker assessment, individualised phytotherapy, and rehabilitation for selected cases."
         url="/sciatica"
         serviceType="MedicalTherapy"
         conditions={["Sciatica", "Sciatic Nerve Pain", "Lumbar Radiculopathy", "Herniated Disc"]}

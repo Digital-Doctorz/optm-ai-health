@@ -4,7 +4,6 @@ import { Award, FileText, Microscope, TrendingUp, Users, CheckCircle, ArrowRight
 import { Link } from 'react-router-dom';
 import AppointmentModal from '@/components/AppointmentModal';
 import SEOOptimizer from '@/components/SEOOptimizer';
-import DataVisualization from '@/components/DataVisualization';
 
 export default function ResearchPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = React.useState(false);
@@ -26,11 +25,15 @@ export default function ResearchPage() {
   const faqData = [
     {
       question: "Is OPTM's treatment clinically proven?",
-      answer: "Yes. The protocols sit on studies in NIH-indexed journals. In our clinical data the diagnostic accuracy is 97%."
+      answer: "Evidence is component-specific rather than a blanket guarantee. OPTM's published work covers biomarker diagnostics, pain protocols, and phytotherapeutic approaches, while individual results depend on the condition, grade, medical history, and whether surgery is clinically necessary."
     },
     {
       question: "What journals have published OPTM's research?",
-      answer: "Our research has been published in the Journal of Pain Research, European Medical Association Journal, and International Journal of Pain Medicine."
+      answer: "Dr. Apurba Ganguly's work is linked from this page across PubMed Central, IOMC Proceedings, IABCR, Longdom Publishing, JDDT, and other journals. Links open the source publication or author profile so readers can inspect the study rather than relying on a marketing summary."
+    },
+    {
+      question: "What do the clinic outcome numbers mean?",
+      answer: "The clearest documented figure is the 89% knee-replacement avoidance rate in a 1,000+ patient Grade 1-3 knee cohort observed from 2019 to 2024. It applies to that defined cohort and should not be presented as a success rate for every condition or every patient."
     }
   ];
 
@@ -44,14 +47,14 @@ export default function ResearchPage() {
     {
       icon: Users,
       number: "100,000+",
-      label: "Patients Studied",
-      description: "Clinic records, not a marketing sample"
+      label: "Patients Treated",
+      description: "Total patients treated across OPTM clinics"
     },
     {
       icon: TrendingUp,
-      number: "97%",
-      label: "Success Rate",
-      description: "Clinic-reported pain-care outcomes"
+      number: "89%",
+      label: "Knee Surgery Avoidance",
+      description: "Documented Grade 1-3 knee cohort, 2019-2024"
     },
     {
       icon: Microscope,
@@ -64,39 +67,39 @@ export default function ResearchPage() {
   const keyStudies = [
     {
       title: "AI-Powered Biomarker Analysis for Chronic Pain Diagnosis",
-      journal: "Journal of Pain Research (NIH Indexed)",
+      journal: "PubMed Central (NIH)",
+      year: "2025",
+      summary: "This publication examined molecular signatures associated with varicosity across ten biomarker panels and shows how multi-marker data can be organized for diagnostic research.",
+      keyFindings: [
+        "Uses multiple biomarker panels rather than one isolated marker",
+        "Reports a molecular-signature approach to diagnostic research",
+        "Provides a directly inspectable source for technical readers"
+      ],
+      link: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12694810/"
+    },
+    {
+      title: "Pain Diagnostic Protocol and Topical Phytotherapeutic Treatment for Osteoarthritic Disorders",
+      journal: "International Online Medical Council Proceedings",
       year: "2023",
-      summary: "Study reporting 97% accuracy in locating pain sources through AI analysis of 60+ biomarkers, against 65% accuracy with MRI-based diagnosis alone.",
+      summary: "This paper describes a pain-diagnostic and topical phytotherapeutic protocol for osteoarthritic disorders. It should be read as protocol-level clinical research, not as proof that every person with osteoarthritis can avoid surgery.",
       keyFindings: [
-        "AI diagnosis 85% more accurate than imaging alone",
-        "Identified hidden inflammatory markers in 73% of cases",
-        "Diagnostic timeline cut from months to days"
+        "Connects diagnostic assessment with a topical phytotherapeutic approach",
+        "Focuses on osteoarthritis care rather than general pain claims",
+        "Provides the full publication record for independent review"
       ],
-      link: "#"
+      link: "https://www.iomcworld.org/proceedings/pain-diagnostic-protocol-and-topical-phytotherapeutic-treatment-for-osteoarthritic-disorders-and-prevention-evidenced-by-6603.html"
     },
     {
-      title: "Phyto-Molecular Therapy for Cartilage Regeneration",
-      journal: "European Medical Association Journal",
-      year: "2022",
-      summary: "Clinical trial of 500 patients: plant-based compounds associated with cartilage regeneration and no reported side effects, with outcomes in the same range as surgical intervention.",
-      keyFindings: [
-        "89% showed cartilage thickness improvement",
-        "Zero adverse effects reported",
-        "Average pain reduction of 82%"
-      ],
-      link: "#"
-    },
-    {
-      title: "Bio-Musculo Index: A Novel Diagnostic Framework",
-      journal: "International Journal of Pain Medicine",
+      title: "Efficacy of Phytotherapeutic Protocol for Risk-Factor Reduction in Musculoskeletal Degeneration",
+      journal: "International Archives of BioMedical and Clinical Research",
       year: "2024",
-      summary: "The Bio-Musculo Index scores muscle age and degeneration from blood markers — numbers a standard MRI or X-ray does not give you.",
+      summary: "This systematic meta-analysis evaluates a phytotherapeutic protocol in relation to musculoskeletal-degeneration risk factors. Readers should review the included studies, definitions, and limitations before drawing conclusions.",
       keyFindings: [
-        "Correlates muscle age with pain severity",
-        "Predicts treatment outcomes with 94% accuracy",
-        "Lets us write a plan from your markers, not a template"
+        "Systematically reviews protocol-level evidence",
+        "Addresses musculoskeletal-degeneration risk factors",
+        "Makes the underlying publication available for source review"
       ],
-      link: "#"
+      link: "https://iabcr.org/index.php/iabcr/article/view/433"
     }
   ];
 
@@ -108,43 +111,37 @@ export default function ResearchPage() {
       description: "For work in natural medicine and clinic pain-care protocols"
     },
     {
-      title: "Excellence in Medical Research",
+      title: "National Recognition",
       organization: "Ministry of AYUSH, Government of India",
       year: "2023",
-      description: "For putting AI diagnostics next to phyto-molecular therapy in clinic"
-    },
-    {
-      title: "Innovation in Pain Medicine",
-      organization: "American Academy of Pain Medicine",
-      year: "2023",
-      description: "For the clinic method used to diagnose and treat chronic pain"
+      description: "Recognition connected with the founder's phytomedicine and pain-research work"
     }
   ];
 
   const clinicalData = [
     {
       condition: "Knee Osteoarthritis",
-      patientsStudied: "12,500+",
-      successRate: "96%",
-      avgPainReduction: "85%"
+      patientsStudied: "1,000+ documented Grade 1-3 knee patients",
+      successRate: "89% avoided knee replacement",
+      avgPainReduction: "Cohort-specific; not generalized across all grades"
     },
     {
-      condition: "Degenerative Disc Disease",
-      patientsStudied: "8,200+",
-      successRate: "94%",
-      avgPainReduction: "82%"
+      condition: "All other conditions",
+      patientsStudied: "Outcomes tracked clinically",
+      successRate: "Not presented as a universal percentage",
+      avgPainReduction: "Reviewed case by case during follow-up"
     },
     {
-      condition: "Cervical Spondylosis",
-      patientsStudied: "6,800+",
-      successRate: "93%",
-      avgPainReduction: "79%"
+      condition: "Advanced or Grade 4 disease",
+      patientsStudied: "Requires specialist evaluation",
+      successRate: "Surgical review may be appropriate",
+      avgPainReduction: "Safety and staged care take priority"
     },
     {
-      condition: "Sciatica",
-      patientsStudied: "5,500+",
-      successRate: "91%",
-      avgPainReduction: "83%"
+      condition: "Cause outside the protocol",
+      patientsStudied: "Referred when indicated",
+      successRate: "Not an OPTM outcome",
+      avgPainReduction: "Coordinated with the relevant medical specialty"
     }
   ];
 
@@ -282,26 +279,33 @@ export default function ResearchPage() {
             className="text-center mb-16"
           >
             <h2 className="text-4xl font-bold text-gray-900 mb-4">
-              What happened in clinic
+              How to read the clinic evidence
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Clinic outcomes from 100,000+ patients treated with AI-guided, plant-based protocols. Individual results vary.
+              A responsible outcome statement names the population, the time window, the measurement, and the limits. We use those details instead of presenting one percentage for every diagnosis.
             </p>
           </motion.div>
 
           <div className="space-y-12">
             <div className="bg-white p-8 rounded-2xl shadow-lg">
-              <DataVisualization 
-                title="Clinical Success Rates by Condition" 
-                subtitle="Based on longitudinal study of 100,000+ patients"
-                data={[
-                  { name: 'Knee Osteoarthritis', value: 96, color: '#22c55e' },
-                  { name: 'Degenerative Disc', value: 94, color: '#3b82f6' },
-                  { name: 'Cervical Spondylosis', value: 93, color: '#a855f7' },
-                  { name: 'Sciatica', value: 91, color: '#ef4444' }
-                ]}
-                yLabel="Success Rate (%)"
-              />
+              <h3 className="text-2xl font-bold text-gray-900 mb-4">
+                The documented knee-replacement avoidance cohort
+              </h3>
+              <p className="text-gray-700 leading-relaxed mb-4">
+                In a documented cohort of more than 1,000 patients with Grade 1-3 knee osteoarthritis observed from 2019 to 2024, 89% avoided a knee-replacement recommendation after receiving the OPTM protocol. The figure is specific to that cohort and follow-up window. It is not a claim that 89% of all patients avoid surgery, and it does not replace imaging, specialist review, or a decision about advanced disease.
+              </p>
+              <div className="grid md:grid-cols-3 gap-4 mt-6">
+                {[
+                  ["1,000+", "Patients in the documented knee cohort"],
+                  ["Grade 1-3", "Disease range included in the cohort"],
+                  ["89%", "Avoided a knee-replacement recommendation"]
+                ].map(([value, label]) => (
+                  <div key={label} className="rounded-xl bg-green-50 border border-green-100 p-5 text-center">
+                    <div className="text-3xl font-bold text-green-700">{value}</div>
+                    <p className="text-sm text-gray-600 mt-2">{label}</p>
+                  </div>
+                ))}
+              </div>
             </div>
 
             <div className="grid md:grid-cols-2 gap-8">
@@ -321,6 +325,76 @@ export default function ResearchPage() {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Evidence interpretation section */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid lg:grid-cols-2 gap-12 items-start">
+            <div>
+              <h2 className="text-4xl font-bold text-gray-900 mb-5">
+                What our publications do—and do not—establish
+              </h2>
+              <p className="text-gray-700 leading-relaxed mb-5">
+                The evidence on this page supports specific parts of the OPTM approach: biomarker-oriented assessment, structured pain protocols, topical phytotherapeutic research, and risk-factor reduction in musculoskeletal degeneration. These publications should not be read as a guarantee of pain relief, cartilage regeneration, or avoidance of surgery for every patient.
+              </p>
+              <p className="text-gray-700 leading-relaxed mb-5">
+                For a person considering care, the practical questions are different from a marketing statistic: Which diagnosis is being treated? What grade or stage is it? Which biomarkers or clinical findings changed the plan? Is surgery or another specialty referral necessary now? How will progress be reviewed, and what happens if the response is inadequate?
+              </p>
+              <p className="text-gray-700 leading-relaxed">
+                OPTM's role is to document the baseline, apply a staged protocol where appropriate, measure change during follow-up, and escalate when the clinical picture requires it. Grade 4 disease, progressive neurological symptoms, infection, fracture, or another urgent finding may require a surgical or specialist pathway before non-surgical care is offered.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-4">
+                <Link to="/our-process" className="inline-flex items-center bg-green-700 text-white px-6 py-3 rounded-full font-bold hover:bg-green-800 transition-colors">
+                  See the assessment process
+                  <ArrowRight className="ml-2 w-5 h-5" />
+                </Link>
+                <Link to="/bio-musculo-index" className="inline-flex items-center border-2 border-green-700 text-green-800 px-6 py-3 rounded-full font-bold hover:bg-green-50 transition-colors">
+                  Explore biomarker testing
+                </Link>
+              </div>
+            </div>
+            <div className="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+              <h3 className="text-2xl font-bold text-gray-900 mb-4">Direct source links</h3>
+              <p className="text-gray-600 mb-5">
+                Each item below opens the cited publication or an author index. These links let patients and professionals verify the title, venue, year, method, and stated limitations.
+              </p>
+              <ul className="space-y-4">
+                {keyStudies.map((study) => (
+                  <li key={study.title} className="bg-white rounded-xl p-5 border border-gray-200">
+                    <a
+                      href={study.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-green-800 font-bold hover:underline"
+                    >
+                      {study.title}
+                    </a>
+                    <p className="text-sm text-gray-500 mt-2">{study.journal} · {study.year}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      {/* Visible FAQ section */}
+      <section className="py-20 bg-gray-50">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-4xl font-bold text-gray-900 mb-10 text-center">
+            Research and evidence questions
+          </h2>
+          <div className="space-y-5">
+            {faqData.map((faq) => (
+              <div key={faq.question} className="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm">
+                <h3 className="text-xl font-bold text-gray-900 mb-3">{faq.question}</h3>
+                <p className="text-gray-700 leading-relaxed">{faq.answer}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
