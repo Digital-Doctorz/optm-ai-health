@@ -246,7 +246,7 @@ const LayoutContent = ({ children, currentPageName }) => {
               {/* Logo */}
               <Link to="/" aria-label={t('header.homeLinkAltText')} className="flex items-center gap-3 flex-shrink-0">
                 <img
-                  src="/media/386566375_image-c049a694.png"
+                  src="/images/brand/386566375_image.png"
                   alt={t('header.logoAltText')}
                   className="h-9 w-auto"
                   width="120" height="40"
@@ -574,7 +574,7 @@ const LayoutContent = ({ children, currentPageName }) => {
               <div className="max-w-xs">
                 <div className="flex items-center space-x-3 mb-3">
                   <img
-                    src="/media/386566375_image-c049a694.png"
+                    src="/images/brand/386566375_image.png"
                     alt={t('footer.logoAltText')}
                     className="h-12 w-auto"
                     width="144" height="48"

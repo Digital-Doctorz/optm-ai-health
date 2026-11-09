@@ -20,7 +20,7 @@ export default function PlantBasedMuscleHealingStudy() {
       "@type": "MedicalScholarlyArticle",
       "headline": "Healing Muscles and Joints with Plants: A Clinic Study",
       "alternativeHeadline": "Evidence-Based Phyto-Molecular Therapy for Muscle Regeneration",
-      "image": "https://optmhealthcare.com/media/0036bb0e3_ChatGPTImageAug9202505_57_25PM-cade4fd6.png",
+      "image": "https://optmhealthcare.com/images/brand/0036bb0e3_ChatGPTImageAug9202505_57_25PM.png",
       "author": {
         "@type": "Person",
         "name": "Dr. Apurba Ganguly",
@@ -35,7 +35,7 @@ export default function PlantBasedMuscleHealingStudy() {
         "name": "OPTM Healthcare",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://optmhealthcare.com/media/386566375_image-c049a694.png"
+          "url": "https://optmhealthcare.com/images/brand/386566375_image.png"
         }
       },
       "datePublished": "2024-01-15",
@@ -145,7 +145,7 @@ export default function PlantBasedMuscleHealingStudy() {
             </p>
 
             <img
-              src="/media/0036bb0e3_ChatGPTImageAug9202505_57_25PM-cade4fd6.png"
+              src="/images/brand/0036bb0e3_ChatGPTImageAug9202505_57_25PM.png"
               alt="Clinical research showing phyto-molecular therapy effectiveness in muscle regeneration and biomarker normalization for chronic pain treatment"
               className="w-full max-w-4xl mx-auto rounded-2xl shadow-2xl mb-8"
               width="1536"
@@ -643,7 +643,7 @@ export default function PlantBasedMuscleHealingStudy() {
           <div className="bg-white rounded-xl p-8 shadow-lg">
             <div className="flex flex-col md:flex-row items-center gap-6">
               <img
-                src="/media/7538caff5_dadpic-7fd6c283.png"
+                src="/images/brand/7538caff5_dadpic.png"
                 alt="Dr. Apurba Ganguly, PhD Biochemistry - Founder of OPTM Healthcare and lead researcher in phyto-molecular therapy for chronic pain management"
                 className="w-32 h-32 rounded-full object-cover border-4 border-green-100"
                 width="128"

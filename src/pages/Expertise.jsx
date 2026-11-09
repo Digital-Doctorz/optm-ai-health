@@ -72,7 +72,7 @@ export default function ExpertisePage() {
           "@type": "Person",
           "name": "Dr. Apurba Ganguly",
           "jobTitle": "Founder & Chief Medical Officer",
-          "image": "https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png",
+          "image": "https://optmhealthcare.com/images/brand/7538caff5_dadpic.png",
           "worksFor": {
             "@type": "MedicalBusiness",
             "name": "OPTM Healthcare"

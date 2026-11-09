@@ -30,7 +30,7 @@ export default function SEOOptimizer({
       "url": "https://optmhealthcare.com",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://optmhealthcare.com/media/386566375_image-c049a694.png",
+        "url": "https://optmhealthcare.com/images/brand/386566375_image.png",
         "width": 200,
         "height": 60
       },

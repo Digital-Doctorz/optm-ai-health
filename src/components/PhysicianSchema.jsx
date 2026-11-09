@@ -60,7 +60,7 @@ export default function PhysicianSchema({
         "name": spec
       })),
       "award": awards,
-      "image": "https://optmhealthcare.com/media/32a54df26_image-972368aa.png",
+      "image": "https://optmhealthcare.com/images/brand/32a54df26_image.png",
       "description": `${credentials} with ${yearsExperience}+ years of research in biochemistry and phytomedicine. ${publications}+ peer-reviewed publications focused on natural pain management and muscle degeneration reversal.`,
       "knowsAbout": [
         "AI Biomarker Diagnostics",

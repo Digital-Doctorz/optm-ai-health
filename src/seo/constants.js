@@ -13,7 +13,7 @@ export const SITE_PHONE = '+91-9555-9555-95';
 export const SITE_FOUNDING_YEAR = 1999;
 
 export const LOGO_URL =
-  'https://optmhealthcare.com/media/386566375_image-c049a694.png';
+  'https://optmhealthcare.com/images/brand/386566375_image.png';
 
 export const DEFAULT_OG_IMAGE = LOGO_URL;
 export const DEFAULT_OG_IMAGE_ALT =
@@ -345,7 +345,7 @@ export const STATIC_TITLES = {
 };
 
 export const STATIC_DESCRIPTIONS = {
-    '/pain-management': "Non-surgical pain management across India. AI biomarker diagnostics and phytotherapy treat the root cause of knee, back and chronic pain across our clinics.",
+  '/pain-management': "Non-surgical pain management at OPTM clinics in Delhi, Kolkata & Panchkula. AI biomarker diagnosis, physiotherapy & phytotherapy for chronic pain.",
 '/': "Explore non-surgical pain management at OPTM clinics in Delhi, Kolkata and Panchkula. Learn about services, clinicians and appointments.",
   '/services': "Explore OPTM's non-surgical treatments: knee OA, slipped disc, frozen shoulder, sciatica & more. AI diagnostics + physiotherapy + phytotherapy. 94%+ success.",
   '/blog': "Expert articles on chronic pain treatment, AI diagnostics, wellness & stress management. Written by Dr. Apurba Ganguly's team at OPTM Healthcare.",
@@ -359,6 +359,7 @@ export const STATIC_DESCRIPTIONS = {
   '/treatments': "Browse 30+ conditions: knee pain, back pain, frozen shoulder, sciatica, arthritis & more. Personalised, drug-free, non-surgical pain therapy across India.",
   '/research': "OPTM's evidence-based treatments backed by peer-reviewed research on regenerative therapy, phytotherapy & biomarker diagnostics. View publications.",
   '/sitemap': "Complete sitemap of OPTM Healthcare. Browse condition pages, clinic locations, treatment guides & resources for non-surgical pain management across India.",
+  '/terms-and-conditions': "Terms and conditions for using the OPTM Healthcare website and booking consultations at our Delhi, Kolkata and Panchkula pain clinics.",
 
   '/pain-management-delhi': "Delhi's best non-surgical pain clinic – South Extension. AI-powered 60-biomarker diagnosis for knee, back & 30+ conditions. 94%+ success. Call +91-11-4059-5555.",
   '/pain-management-kolkata': "Best pain clinic Kolkata at Gariahat. Non-surgical knee, back & neck pain relief using AI diagnostics & phytotherapy. 94%+ success. Call +91-33-4008-5555.",
@@ -374,8 +375,8 @@ export const STATIC_DESCRIPTIONS = {
   '/degenerativediscdisease': "Treat degenerative disc disease naturally without surgery. Biomarker-guided phytotherapy & spine care at OPTM slows degeneration & restores mobility.",
   '/degenerative-disc-disease': "Treat degenerative disc disease naturally without surgery. Biomarker-guided phytotherapy & spine care at OPTM slows degeneration & restores mobility.",
   '/sciatica': "Relieve sciatica & nerve pain naturally without surgery or epidurals. AI diagnoses nerve compression. Phytotherapy provides targeted, lasting relief. Book now.",
-  '/cervicalspondylosis': "Treat cervical spondylosis & neck pain without surgery. AI-guided protocol relieves stiffness & radiculopathy naturally. Consult Dr. Ganguly at OPTM. Book now.",
-  '/cervical-spondylosis': "Treat cervical spondylosis & neck pain without surgery. AI-guided protocol relieves stiffness & radiculopathy naturally. Consult Dr. Ganguly at OPTM. Book now.",
+  '/cervicalspondylosis': "Treat cervical spondylosis & neck pain without surgery. AI-guided protocol eases stiffness & radiculopathy naturally. Consult Dr. Ganguly at OPTM.",
+  '/cervical-spondylosis': "Treat cervical spondylosis & neck pain without surgery. AI-guided protocol eases stiffness & radiculopathy naturally. Consult Dr. Ganguly at OPTM.",
   '/aipowereddiagnosis': "OPTM's AI diagnoses 60+ biomarkers to find your pain's root cause. Precision diagnostics for faster, lasting relief. No guesswork. Start today.",
   '/ai-powered-diagnosis': "OPTM's AI diagnoses 60+ biomarkers to find your pain's root cause. Precision diagnostics for faster, lasting relief. No guesswork. Start today.",
   '/advancedphytotherapy': "OPTM's phytotherapy uses clinically validated plant compounds to reduce inflammation, reverse muscle degeneration. No steroids. Learn more.",
@@ -447,9 +448,9 @@ export const STATIC_DESCRIPTIONS = {
   '/Dr-Apurba-Ganguly': "Dr. Apurba Ganguly – PhD Biochemistry, 35+ years pain research, 120+ publications, Rose of Paracelsus Award. Founder of OPTM Healthcare. Pain pioneer.",
 
   '/ai-pain-diagnosis-test': "Take OPTM's free AI pain assessment. Get your personalised pain score & root cause analysis in minutes. No registration needed. Start your recovery today.",
-   '/non-surgical-pain-management': "OPTM's non-surgical pain management programs combine AI diagnostics, phytotherapy and rehabilitation for lasting relief from joint, muscle and nerve pain.",
-   '/natural-pain-relief': "OPTM's evidence-based natural pain relief uses clinically validated plant compounds and AI-guided protocols to reduce inflammation without drugs or surgery.",
-   '/chronic-pain-treatment': "OPTM's chronic pain treatment program addresses persistent pain through advanced biomarker testing, personalised phytotherapy protocols and ongoing support.",
+  '/non-surgical-pain-management': "Non-surgical pain management at OPTM: AI diagnostics, phytotherapy and rehab for joint, muscle and nerve pain. Clinics in Delhi, Kolkata & Panchkula.",
+  '/natural-pain-relief': "Natural pain relief at OPTM: plant-based compounds and AI-guided protocols to reduce inflammation without drugs or surgery. Book an assessment.",
+  '/chronic-pain-treatment': "OPTM's chronic pain treatment combines biomarker testing, personalised phytotherapy and ongoing support for long-term relief. Book an assessment.",
   '/ai-powered-pain-management': "How OPTM's AI & machine learning diagnose chronic pain. 60+ biomarker precision medicine achieves 94%+ success. No guesswork. Book your assessment today.",
   '/biomarker-diagnostics': "OPTM tests 60+ biomarkers to support precision diagnosis of chronic pain. Understand inflammation and musculoskeletal health with AI-guided assessment.",
   '/plant-based-muscle-healing-study': "Read OPTM's clinical research on plant-based compounds for muscle regeneration & sports injury recovery. Evidence-based results. Published & peer-reviewed.",

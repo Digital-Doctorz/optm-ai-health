@@ -195,7 +195,7 @@ export default function Panchkula() {
           "@id": "https://optmhealthcare.com/panchkula#clinic",
           "name": "OPTM Healthcare - Panchkula",
           "description": "Pain clinic in Sector 11, Panchkula. AI biomarker diagnosis, phytotherapy, and non-surgical care for Tricity — Chandigarh, Zirakpur, and nearby towns.",
-          "image": "https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png",
+          "image": "https://optmhealthcare.com/images/brand/7538caff5_dadpic.png",
           "telephone": "+91-99886-23407",
           "address": {
             "@type": "PostalAddress",
@@ -368,7 +368,7 @@ export default function Panchkula() {
                   <div className="absolute inset-0 bg-gradient-to-br from-green-200/30 to-teal-200/30 rounded-3xl translate-x-2 translate-y-2 blur-sm"></div>
                   <div className="relative bg-gradient-to-br from-white to-green-50/50 rounded-3xl p-6 shadow-2xl hover:-translate-y-2 transition-all duration-500">
                     <img
-                      src="/media/7538caff5_dadpic-7fd6c283.png"
+                      src="/images/brand/7538caff5_dadpic.png"
                       alt="Dr. Apurba Ganguly - Pain Management Specialist Panchkula"
                       className="relative w-full max-w-lg mx-auto rounded-2xl"
                       loading="eager"

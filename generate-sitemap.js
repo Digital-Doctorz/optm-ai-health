@@ -70,7 +70,7 @@ function videoTag(video) {
     ? video.thumbnailUrl.startsWith('http')
       ? video.thumbnailUrl
       : `${SITE_BASE_URL}${video.thumbnailUrl}`
-    : `${SITE_BASE_URL}/media/386566375_image-c049a694.png`;
+    : `${SITE_BASE_URL}/images/brand/386566375_image.png`;
   const lines = [
     '    <video:video>',
     `      <video:thumbnail_loc>${escapeXml(thumb)}</video:thumbnail_loc>`,

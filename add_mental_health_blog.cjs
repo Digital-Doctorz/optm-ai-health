@@ -13,7 +13,7 @@ const newBlog = {
   category: "Mental Health & Wellness",
   authorName: "Dr. Apurba Ganguly",
   authorTitle: "Founder & Chief Research Officer, OPTM HealthCare",
-  authorImage: "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
+  authorImage: "https://optmhealthcare.com/images/brand/7538caff5_dadpic.png",
   excerpt: "Long-term pain is a silent emotional and psychological burden. Discover how chronic pain changes brain processes and what you can do to protect your mental well-being.",
   featuredImage: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2ET6HRQL2LA105GK8EBfFbgcWKbI0qSAuoQGBiBzr4ya86hTd4MfUeBU_hI1OiWhWxCANSOy9tmIMPzNTwza1z3XvesPaZ8N2Sbuoy1dsk_JZm5p2AQ5AVm37jkzMaT8H3_Mnx6nSpnajZuaqErErBU6Of-Cxi-Z3LBwOsVKzaIEaA7ntvIR0ijqt-gk/s1536/Pains.jpg",
   readTime: "8 min read",
@@ -110,7 +110,7 @@ const newBlog = {
     { label: "Advanced Phytotherapy", href: "/AdvancedPhytotherapy" }
   ],
   diagramUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2ET6HRQL2LA105GK8EBfFbgcWKbI0qSAuoQGBiBzr4ya86hTd4MfUeBU_hI1OiWhWxCANSOy9tmIMPzNTwza1z3XvesPaZ8N2Sbuoy1dsk_JZm5p2AQ5AVm37jkzMaT8H3_Mnx6nSpnajZuaqErErBU6Of-Cxi-Z3LBwOsVKzaIEaA7ntvIR0ijqt-gk/s1536/Pains.jpg",
-  doctorImageUrl: "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/7538caff5_dadpic.png",
+  doctorImageUrl: "https://optmhealthcare.com/images/brand/7538caff5_dadpic.png",
   patientImageUrl: "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80"
 };
 

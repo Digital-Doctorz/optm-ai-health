@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 
 const BASE_URL = 'https://optmhealthcare.com';
-const LOGO_URL = 'https://optmhealthcare.com/media/386566375_image-c049a694.png';
+const LOGO_URL = 'https://optmhealthcare.com/images/brand/386566375_image.png';
 
 export default function BlogArticleSchema({
   title,

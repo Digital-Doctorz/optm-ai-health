@@ -1,74 +1,40 @@
-/**
- * Appointment — local storage repository.
- *
- * The Base44 entity API this used to call is retired (404). Appointments are
- * now persisted in the browser only. This is not a booking backend: it exists
- * so the (now removed) admin dashboard and any local form flow can round-trip
- * data without a server.
- */
+// Appointment booking via WhatsApp. Base44 storage was removed (see /deprecated/base44).
+// Bookings are sent as a prefilled WhatsApp message to the clinic number in seo/constants.
+import { CLINICS } from '@/seo/constants';
 
-const STORAGE_KEY = 'optm_appointments';
+const DEFAULT_WHATSAPP = CLINICS.delhi?.whatsapp || '919555955595';
 
-function readStore() {
-  try {
-    const raw = typeof window !== 'undefined' ? window.localStorage.getItem(STORAGE_KEY) : null;
-    const parsed = raw ? JSON.parse(raw) : [];
-    return Array.isArray(parsed) ? parsed : [];
-  } catch {
-    return [];
-  }
+function whatsappNumberFor(location = '') {
+  const key = String(location).toLowerCase();
+  const clinic = Object.values(CLINICS).find(
+    (c) => c && key && (key.includes(String(c.key || '').toLowerCase()) || String(c.addressLocality || '').toLowerCase().includes(key))
+  );
+  return (clinic && clinic.whatsapp) || DEFAULT_WHATSAPP;
 }
 
-function writeStore(appointments) {
-  try {
-    if (typeof window !== 'undefined') {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(appointments));
-    }
-  } catch {
-    // Storage may be unavailable (private mode / quota). Nothing to do.
-  }
-}
-
-function recordDate(record) {
-  return new Date(record.created_date || record.appointmentDate || 0).getTime() || 0;
+export function buildWhatsAppBookingUrl(data = {}) {
+  const lines = [
+    'Hello OPTM Healthcare, I would like to book an appointment.',
+    data.name && `Name: ${data.name}`,
+    data.age && `Age: ${data.age}`,
+    data.sex && `Sex: ${data.sex}`,
+    data.contactNumber && `Phone: ${data.contactNumber}`,
+    data.location && `Clinic: ${data.location}`,
+    data.appointmentDate && `Preferred date: ${data.appointmentDate}`,
+    data.preferredTime && `Preferred time: ${data.preferredTime}`,
+    data.problemDescription && `Problem: ${data.problemDescription}`,
+  ].filter(Boolean);
+  return `https://wa.me/${whatsappNumberFor(data.location)}?text=${encodeURIComponent(lines.join('\n'))}`;
 }
 
 const Appointment = {
-  list: async () => {
-    const local = readStore();
-    return local.sort((a, b) => recordDate(b) - recordDate(a));
-  },
-
   create: async (data) => {
-    const local = readStore();
-    const record = {
-      ...data,
-      id: data.id || `local-${Date.now()}`,
-      status: data.status || 'Pending',
-      created_date: data.created_date || new Date().toISOString(),
-    };
-    local.push(record);
-    writeStore(local);
-    return record;
-  },
-
-  update: async (id, data) => {
-    const local = readStore();
-    const index = local.findIndex((a) => a.id === id || a.appointmentId === id);
-    if (index === -1) return null;
-    local[index] = { ...local[index], ...data, updated_date: new Date().toISOString() };
-    writeStore(local);
-    return local[index];
-  },
-
-  delete: async (id) => {
-    const local = readStore();
-    writeStore(local.filter((a) => a.id !== id && a.appointmentId !== id));
-  },
-
-  get: async (id) => {
-    const local = readStore();
-    return local.find((a) => a.id === id || a.appointmentId === id) || null;
+    const whatsappUrl = buildWhatsAppBookingUrl(data);
+    if (typeof window !== 'undefined') {
+      const win = window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+      if (!win) window.location.href = whatsappUrl;
+    }
+    return { ...data, whatsappUrl, status: 'Sent via WhatsApp' };
   },
 };
 

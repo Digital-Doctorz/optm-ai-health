@@ -88,7 +88,7 @@ const PER_ROUTE_PAGE_DATA = {
       embedUrl: 'https://www.youtube.com/embed/ppkCZRvpgvI',
       uploadDate: '2020-01-01',
       duration: 'PT5M',
-      thumbnailUrl: 'https://optmhealthcare.com/media/386566375_image-c049a694.png',
+      thumbnailUrl: 'https://optmhealthcare.com/images/brand/386566375_image.png',
     },
   },
   '/patient-stories': {
@@ -99,7 +99,7 @@ const PER_ROUTE_PAGE_DATA = {
       embedUrl: 'https://www.youtube.com/embed/ppkCZRvpgvI',
       uploadDate: '2024-01-01',
       duration: 'PT3M',
-      thumbnailUrl: 'https://optmhealthcare.com/media/386566375_image-c049a694.png',
+      thumbnailUrl: 'https://optmhealthcare.com/images/brand/386566375_image.png',
     },
   },
   '/patientstories': {
@@ -110,7 +110,7 @@ const PER_ROUTE_PAGE_DATA = {
       embedUrl: 'https://www.youtube.com/embed/ppkCZRvpgvI',
       uploadDate: '2024-01-01',
       duration: 'PT3M',
-      thumbnailUrl: 'https://optmhealthcare.com/media/386566375_image-c049a694.png',
+      thumbnailUrl: 'https://optmhealthcare.com/images/brand/386566375_image.png',
     },
   },
 };
