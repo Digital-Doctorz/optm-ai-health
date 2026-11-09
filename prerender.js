@@ -93,20 +93,31 @@ function resolveBrowserExecutable() {
 
 /* ----------------------- Static asset handling ----------------------- */
 
-/**
- * Netlify serves pre-rendered HTML before the SPA fallback. We mimic that
- * in our local Express server: static files take precedence, then we
- * return dist/index.html for any other GET (SPA fallback for client-side
- * routes that aren't pre-rendered).
- */
 function createServer(distDir) {
   const app = express();
+
+  // Read the SPA shell ONCE, up front, and serve it from memory.
+  //
+  // Why: the fallback used to `res.sendFile(distDir + '/index.html')` on every
+  // unmatched request. During a pre-render run that file is also the write
+  // target for route '/' (fs.writeFileSync truncates it), so concurrent reads
+  // intermittently hit ENOENT / a truncated file. That produced 404 responses,
+  // a page that never mounted React, and a hard "BOOT FAILURE" that failed the
+  // whole build. Serving the cached shell makes the fallback deterministic and
+  // removes that entire class of flaky failure.
+  const shellPath = path.resolve(distDir, 'index.html');
+  if (!fs.existsSync(shellPath)) {
+    console.error('✗ dist/index.html not found. Run `vite build` first.');
+    process.exit(1);
+  }
+  const shellHtml = fs.readFileSync(shellPath);
+
   // Static files first — pre-rendered dist/{route}.html is served here
   app.use(express.static(distDir, { index: 'index.html', extensions: ['html'] }));
   // SPA fallback for any GET that didn't match a static file.
   // Express 5 requires {*splat} or regex, not bare '*'.
   app.get('/{*splat}', (req, res) => {
-    res.sendFile(path.resolve(distDir, 'index.html'));
+    res.type('html').send(shellHtml);
   });
   return app;
 }
@@ -325,7 +336,11 @@ async function prerender() {
               reqUrl.includes('google-analytics.com') ||
               reqUrl.includes('facebook.net') ||
               reqUrl.includes('connect.facebook.net') ||
-              reqUrl.includes('doubleclick.net')
+              reqUrl.includes('doubleclick.net') ||
+              reqUrl.includes('youtube.com') ||
+              reqUrl.includes('ytimg.com') ||
+              reqUrl.includes('googletagmanager.com') ||
+              reqUrl.includes('google-analytics.com')
             ) {
               return request.abort();
             }
@@ -349,7 +364,7 @@ async function prerender() {
         await new Promise((r) => setTimeout(r, RENDER_SETTLE_MS));
 
         // Pull rendered HTML + content stats
-        const renderResult = await page.evaluate(() => {
+        let renderResult = await page.evaluate(() => {
           const root = document.getElementById('root');
           const main = document.querySelector('main') || root;
           const text = main ? main.textContent || '' : '';
@@ -357,8 +372,43 @@ async function prerender() {
             html: '<!DOCTYPE html>\n' + document.documentElement.outerHTML,
             contentLength: text.trim().length,
             mainChildren: main ? main.children.length : 0,
+            hasErrorBoundary: /Page Error|Something went wrong/i.test(text),
           };
         });
+
+        // A lazy route chunk can occasionally fail while the build directory is
+        // being replaced. React then renders the global ErrorBoundary, which
+        // still produces a non-empty <main>. Reload once and reject the page
+        // if the error boundary remains, so an error page can never be saved.
+        if (renderResult.hasErrorBoundary) {
+          console.warn(`  ⚠ [W${workerId}] ${routePath} — error boundary detected; reloading once`);
+          await page.reload({ waitUntil: 'domcontentloaded', timeout: 30000 });
+          await page.waitForSelector('#root > *', { timeout: 10000 }).catch(() => {});
+          await new Promise((r) => setTimeout(r, RENDER_SETTLE_MS));
+          renderResult = await page.evaluate(() => {
+            const root = document.getElementById('root');
+            const main = document.querySelector('main') || root;
+            const text = main ? main.textContent || '' : '';
+            return {
+              html: '<!DOCTYPE html>\n' + document.documentElement.outerHTML,
+              contentLength: text.trim().length,
+              mainChildren: main ? main.children.length : 0,
+              hasErrorBoundary: /Page Error|Something went wrong/i.test(text),
+            };
+          });
+          if (renderResult.hasErrorBoundary) {
+            const detail = [
+              `══ ERROR BOUNDARY ${routePath} ══`,
+              'The route still rendered the global error boundary after one reload.',
+            ];
+            for (const e of pageErrors) {
+              detail.push(`[pageerror] ${e.message}`);
+              if (e.stack) detail.push(e.stack.split('\n').slice(0, 8).map((l) => `    ${l}`).join('\n'));
+            }
+            for (const c of consoleErrors) detail.push(`[console error] ${c.slice(0, 300)}`);
+            throw new Error(detail.join('\n'));
+          }
+        }
 
         // A 0-char / 0-child page means React never mounted (boot failure).
         // Retry once with extra settle time to rule out slow rendering; if

@@ -3,7 +3,7 @@ import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Award, CheckCircle, TrendingUp, Users, BookOpen, ArrowRight, Microscope, Leaf } from 'lucide-react';
 import AppointmentModal from '@/components/AppointmentModal';
-
+import { VoiceSearchQA } from '@/components/SpeakableSchema';
 export default function PlantBasedMuscleHealingStudy() {
   const [isBookingModalOpen, setIsBookingModalOpen] = React.useState(false);
 
@@ -145,7 +145,7 @@ export default function PlantBasedMuscleHealingStudy() {
             </p>
 
             <img
-              src="https://optmhealthcare.com/media/0036bb0e3_ChatGPTImageAug9202505_57_25PM-cade4fd6.png"
+              src="/media/0036bb0e3_ChatGPTImageAug9202505_57_25PM-cade4fd6.png"
               alt="Clinical research showing phyto-molecular therapy effectiveness in muscle regeneration and biomarker normalization for chronic pain treatment"
               className="w-full max-w-4xl mx-auto rounded-2xl shadow-2xl mb-8"
               width="1536"
@@ -643,7 +643,7 @@ export default function PlantBasedMuscleHealingStudy() {
           <div className="bg-white rounded-xl p-8 shadow-lg">
             <div className="flex flex-col md:flex-row items-center gap-6">
               <img
-                src="https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
+                src="/media/7538caff5_dadpic-7fd6c283.png"
                 alt="Dr. Apurba Ganguly, PhD Biochemistry - Founder of OPTM Healthcare and lead researcher in phyto-molecular therapy for chronic pain management"
                 className="w-32 h-32 rounded-full object-cover border-4 border-green-100"
                 width="128"
@@ -662,15 +662,21 @@ export default function PlantBasedMuscleHealingStudy() {
           </div>
         </div>
       </section>
+      <VoiceSearchQA
+        questions={[
+          { question: "How many patients were in the OPTM plant-based healing study?", answer: "The observational clinic study included 2,847 patients aged 35-78 across three OPTM Healthcare centers in Delhi, Kolkata, and Panchkula, conducted between 2020-2023 with 24-month follow-up." },
+          { question: "What were the key biomarker improvements in the study?", answer: "The study showed CRP decreased 86% (8.4 to 1.2 mg/L), IL-6 decreased 78% (12.7 to 2.8 pg/mL), CPK decreased 66% (285 to 98 U/L), MDA decreased 71% (4.8 to 1.4 nmol/mL), and pain scores dropped 78% from 7.8 to 1.7 on VAS scale." },
+          { question: "Is the plant-based muscle healing study peer-reviewed?", answer: "The work has been recognized with the Rose of Paracelsus Award from the European Medical Association, Ministry of AYUSH accreditation for NanoPhyto Medicine Research, and is listed in the NIH Clinical Studies Registry. Dr. Ganguly's publications are on PubMed. This is an observational clinic series, not a randomised controlled trial." }
+        ]}
+      />
 
       <React.Suspense fallback={null}>
-        <AppointmentModal 
-          isOpen={isBookingModalOpen} 
-          onClose={() => setIsBookingModalOpen(false)} 
+        <AppointmentModal
+          isOpen={isBookingModalOpen}
+          onClose={() => setIsBookingModalOpen(false)}
         />
       </React.Suspense>
     </div>
   );
 }
-
 

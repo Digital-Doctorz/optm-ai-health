@@ -2,8 +2,8 @@
 import { motion } from 'framer-motion';
 import { Brain, Target, TrendingUp, Award, CheckCircle, ArrowRight, Activity, Shield, Zap } from 'lucide-react';
 import AppointmentModal from '@/components/AppointmentModal';
-import EvidenceBlock from '../components/EvidenceBlock';
 import { useLanguage } from '@/components/hooks/useLanguage';
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 
 export default function BioMusculoIndexPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -48,7 +48,6 @@ export default function BioMusculoIndexPage() {
   return (
     <div className="bg-gradient-to-br from-gray-50 to-white">
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
-
 
       {/* Hero Section */}
       <section className="py-16 sm:py-20 relative overflow-hidden">
@@ -114,6 +113,9 @@ export default function BioMusculoIndexPage() {
           </motion.div>
         </div>
       </section>
+
+      {/* E-E-A-T Components */}
+      <SpeakableSchema />
 
       {/* What is BMI Section */}
       <section className="py-16 bg-white">
@@ -322,6 +324,13 @@ export default function BioMusculoIndexPage() {
           </div>
         </div>
       </section>
+      <VoiceSearchQA
+        questions={[
+          { question: "How does the Bio-Musculo Index help with chronic pain?", answer: "The Bio-Musculo Index reveals metabolic and inflammatory markers that explain why pain persists despite normal imaging. It identifies tissue-level dysfunction that MRI and X-ray cannot detect." },
+          { question: "What blood markers are tested in the Bio-Musculo Index?", answer: "The panel tests 60+ biomarkers including inflammatory cytokines, muscle degradation markers, metabolic hormones, nutrient status, and oxidative stress indicators to create a comprehensive muscle health profile." },
+          { question: "Is the Bio-Musculo Index available in all OPTM clinics?", answer: "Yes, the Bio-Musculo Index blood testing is available at all three OPTM Healthcare locations: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11)." }
+        ]}
+      />
 
       {/* Why BMI is Superior Section */}
       <section className="py-16 bg-gradient-to-br from-blue-50 to-indigo-50">
@@ -414,7 +423,6 @@ export default function BioMusculoIndexPage() {
       </section>
 
       {/* Evidence & Citations Section */}
-      <EvidenceBlock />
 
       {/* CTA Section */}
       <section className="py-16 bg-gradient-to-r from-blue-700 to-indigo-700">

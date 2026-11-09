@@ -10,8 +10,8 @@ export default function TeamSection() {
       name: "Dr. Chirag Dilal",
       title: "CHIEF MEDICAL OFFICER",
       subtitle: "MS ORTHO",
-      image: "https://optmhealthcare.com/media/307820609_GeneratedImageSeptember022025-12_28PM-38f42a50.jpg",
-      companyLogo: "https://optmhealthcare.com/media/e2e573086_0F4BC23E-9315-441C-AC13-2B9370DC32BA-5a76eb2b.png",
+      image: "/media/307820609_GeneratedImageSeptember022025-12_28PM-38f42a50.jpg",
+      companyLogo: "/media/e2e573086_0F4BC23E-9315-441C-AC13-2B9370DC32BA-5a76eb2b.png",
       company: "IIT Bombay | Terna Medical College",
       linkedinUrl: "https://www.linkedin.com/in/dr-chirag-dilal/"
     },
@@ -19,8 +19,8 @@ export default function TeamSection() {
       name: "Neeraj Garg",
       title: "INDEPENDENT DIRECTOR",
       subtitle: "CHIEF BRAND EVANGELIST",
-      image: "https://optmhealthcare.com/media/1be73792d_image-7e2c7cd8.png",
-      companyLogo: "https://optmhealthcare.com/media/bebbce787_image-d7464d50.png", // Coca Cola logo
+      image: "/media/1be73792d_image-7e2c7cd8.png",
+      companyLogo: "/media/bebbce787_image-d7464d50.png", // Coca Cola logo
       company: "Former TPD Coca-Cola",
       linkedinUrl: "https://www.linkedin.com/in/neerajgarg-ng/"
     }

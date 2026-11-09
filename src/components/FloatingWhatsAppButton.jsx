@@ -10,7 +10,7 @@ export default function FloatingWhatsAppButton() {
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed bottom-20 right-4 z-50 md:bottom-8 md:right-8 bg-[#25D366] text-white p-3 md:p-4 rounded-full shadow-lg hover:shadow-xl hover:scale-110 transition-transform duration-300 flex items-center justify-center"
+      className="fixed bottom-20 right-4 z-50 md:bottom-8 md:right-8 bg-gradient-to-br from-primary to-primary/90 text-white p-3 md:p-4 rounded-full shadow-2xl hover:shadow-[0_0_25px_rgba(16,185,129,0.5)] hover:scale-110 transition-all duration-300 flex items-center justify-center will-change-transform gpu-accelerated"
       aria-label="Chat with us on WhatsApp"
       onClick={() => {
         if (window.gtag) {

@@ -83,7 +83,7 @@ const PER_ROUTE_PAGE_DATA = {
   '/': {
     video: {
       name: 'OPTM Healthcare — Non-Surgical Pain Management',
-      description: 'Learn about OPTM Healthcare\'s AI-powered non-surgical pain management approach. 10,000+ patients treated.',
+      description: 'Learn about OPTM Healthcare\'s AI-powered non-surgical pain management approach. 100,000+ patients treated.',
       contentUrl: 'https://www.youtube.com/watch?v=ppkCZRvpgvI',
       embedUrl: 'https://www.youtube.com/embed/ppkCZRvpgvI',
       uploadDate: '2020-01-01',
@@ -156,7 +156,10 @@ export function getBlogRoutes() {
       authorBio: p.authorBio || '',
       authorTitle: p.authorTitle || '',
       authorImage: p.authorImage || '',
-      datePublished: p.publicationDate || (p.date ? new Date(p.date).toISOString().split('T')[0] : '2020-01-01'),
+      ...(p.publicationDate || p.date
+        ? { datePublished: p.publicationDate || new Date(p.date).toISOString().split('T')[0] }
+        : {}),
+      ...(p.dateModified ? { dateModified: p.dateModified } : {}),
       image: p.image || p.featuredImage,
       slug: p.id,
     };

@@ -7,7 +7,7 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import SEOOptimizer from '../components/SEOOptimizer';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { Link } from 'react-router-dom';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 export default function NonSurgicalPainManagementPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
@@ -55,6 +55,26 @@ export default function NonSurgicalPainManagementPage() {
         { name: "Pain Management", url: "/treatments" },
         { name: "Non-Surgical Pain Management", url: "/non-surgical-pain-management" }
       ]} />
+
+      {/* E-E-A-T Components for AI Search & Trust Signals */}
+      <SpeakableSchema />
+
+      {/* AI Search Optimized Quick Answers */}
+      <section className="py-8 bg-white" aria-labelledby="quick-answers-heading">
+        <div className="container mx-auto px-4">
+          <div className="max-w-3xl mx-auto">
+            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Non-Surgical Pain Management</h2>
+            <VoiceSearchQA
+              questions={[
+                { question: "How does non-surgical treatment differ from pain medication?", answer: "Pain medications mask symptoms temporarily without addressing the underlying cause. Non-surgical treatment at OPTM targets the root biological drivers — inflammation, muscle degeneration, and metabolic dysfunction — leading to lasting relief rather than temporary suppression." },
+                { question: "How long does non-surgical pain management take to work?", answer: "Most patients experience significant pain reduction within 2–4 weeks of starting treatment. Full recovery typically takes 8–12 weeks depending on the condition and severity." },
+                { question: "What conditions can be treated without surgery?", answer: "We treat knee osteoarthritis, back pain, slipped disc, sciatica, cervical spondylosis, muscle fibrosis, and 30+ other chronic pain conditions with 98% surgery avoidance." },
+                { question: "Is non-surgical pain treatment safe for everyone?", answer: "We run blood work first. Active infection, uncontrolled diabetes, and some blood thinners change the plan. Surgical emergencies are not treated here. We are honest about who needs surgery." }
+              ]}
+            />
+          </div>
+        </div>
+      </section>
 
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-green-600 to-emerald-700 text-white py-20 sm:py-32">
@@ -229,5 +249,4 @@ export default function NonSurgicalPainManagementPage() {
     </div>
   );
 }
-
 

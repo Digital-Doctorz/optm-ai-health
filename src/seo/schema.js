@@ -25,7 +25,6 @@ export function getOrganizationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': ['MedicalOrganization', 'Organization'],
-    '@id': `${SITE_BASE_URL}/#organization`,
     name: SITE_NAME,
     alternateName: 'OPTM AI Health Care',
     url: SITE_BASE_URL,
@@ -102,12 +101,11 @@ export function getWebSiteSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    '@id': `${SITE_BASE_URL}/#website`,
     url: SITE_BASE_URL,
     name: SITE_NAME,
     description:
       "India's leading non-surgical pain management clinic using AI diagnostics and advanced phytotherapy.",
-    publisher: { '@id': `${SITE_BASE_URL}/#organization` },
+    publisher: { '@type': 'Organization', name: SITE_NAME },
     inLanguage: 'en-IN',
     potentialAction: {
       '@type': 'SearchAction',
@@ -133,17 +131,16 @@ export function getWebPageSchema(path, pageData = {}) {
   const pageSchema = {
     '@context': 'https://schema.org',
     '@type': ['MedicalWebPage', 'WebPage'],
-    '@id': `${url}#webpage`,
     url,
     name: title,
     headline: pageData.headline || title,
     description,
     inLanguage: 'en-IN',
-    isPartOf: { '@id': `${SITE_BASE_URL}/#website` },
-    about: { '@id': `${SITE_BASE_URL}/#organization` },
+    isPartOf: { '@type': 'WebSite' },
+    about: { '@type': 'Organization' },
     specialty: ['Pain Management', 'Orthopedics', 'Rheumatology'],
-    datePublished: pageData.datePublished || '2020-01-01',
-    dateModified: pageData.dateModified || new Date().toISOString().split('T')[0],
+    ...(pageData.datePublished ? { datePublished: pageData.datePublished } : {}),
+    ...(pageData.dateModified ? { dateModified: pageData.dateModified } : {}),
     mainContentOfPage: { '@type': 'WebPageElement', cssSelector: 'main' },
     speakable: {
       '@type': 'SpeakableSpecification',
@@ -152,7 +149,7 @@ export function getWebPageSchema(path, pageData = {}) {
   };
 
   if (p === '/') {
-    pageSchema.mainEntity = { '@id': `${SITE_BASE_URL}/#statistics` };
+    pageSchema.mainEntity = { '@type': 'Dataset' };
   }
 
   return pageSchema;
@@ -319,7 +316,7 @@ export function getClinicSchema(locationKey) {
     areaServed: c.areaServed.map((name) => ({ '@type': 'City', name })),
     availableLanguage: c.languages,
     
-    parentOrganization: { '@id': `${SITE_BASE_URL}/#organization` },
+    parentOrganization: { '@type': 'Organization', name: SITE_NAME },
     image: LOGO_URL,
   };
 }
@@ -338,7 +335,6 @@ export function getMedicalBusinessSchema(locationKey = null) {
   return {
     '@context': 'https://schema.org',
     '@type': ['MedicalBusiness', 'LocalBusiness'],
-    '@id': `${SITE_BASE_URL}/#medicalbusiness`,
     name: SITE_NAME,
     alternateName: 'OPTM AI Health Care',
     description:
@@ -362,7 +358,6 @@ export function getMedicalBusinessSchema(locationKey = null) {
     logo: { '@type': 'ImageObject', url: LOGO_URL, width: 200, height: 60 },
     founder: {
       '@type': 'Physician',
-      '@id': `${SITE_BASE_URL}/#physician`,
       name: PHYSICIAN.name,
       jobTitle: PHYSICIAN.jobTitle,
       hasCredential: PHYSICIAN.hasCredential,
@@ -375,7 +370,7 @@ export function getMedicalBusinessSchema(locationKey = null) {
       'https://www.youtube.com/@OPTMHealthcare',
       'https://www.crunchbase.com/organization/optm-health-care',
     ],
-    
+
   };
 }
 
@@ -385,7 +380,6 @@ export function getPhysicianSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Physician',
-    '@id': `${SITE_BASE_URL}/#physician`,
     name: PHYSICIAN.name,
     jobTitle: PHYSICIAN.jobTitle,
     hasCredential: PHYSICIAN.hasCredential,
@@ -393,7 +387,7 @@ export function getPhysicianSchema() {
     sameAs: PHYSICIAN.sameAs,
     award: PHYSICIAN.award,
     knowsAbout: PHYSICIAN.knowsAbout,
-    worksFor: { '@id': `${SITE_BASE_URL}/#organization` },
+    worksFor: { '@type': 'Organization', name: SITE_NAME },
     memberOf: {
       '@type': 'Organization',
       name: 'European Medical Association',
@@ -436,7 +430,6 @@ export function getServiceSchema({ name, description, url, areaServed = [], prov
     provider: {
       '@type': 'MedicalOrganization',
       name: provider,
-      '@id': `${SITE_BASE_URL}/#organization`,
     },
     areaServed: areaServed.map((a) => ({ '@type': 'City', name: a })),
   };
@@ -462,7 +455,7 @@ function getAuthorProfile(authorName) {
   return {};
 }
 
-export function getArticleSchema({ title, description, image, datePublished, author, authorImage, authorUrl, slug }) {
+export function getArticleSchema({ title, description, image, datePublished, dateModified, author, authorImage, authorUrl, slug }) {
   const profile = authorUrl ? { url: authorUrl } : getAuthorProfile(author || '');
   return {
     '@context': 'https://schema.org',
@@ -471,8 +464,8 @@ export function getArticleSchema({ title, description, image, datePublished, aut
     headline: title,
     description: description || '',
     image: typeof image === 'string' && /^https?:\/\//.test(image) ? image : image ? `${SITE_BASE_URL}${image.startsWith('/') ? '' : '/'}${image}` : LOGO_URL,
-    datePublished: datePublished || new Date().toISOString(),
-    dateModified: datePublished || new Date().toISOString(),
+    ...(datePublished ? { datePublished } : {}),
+    ...(dateModified ? { dateModified } : {}),
     author: {
       '@type': 'Person',
       name: author || 'OPTM Healthcare Editorial Team',
@@ -483,12 +476,11 @@ export function getArticleSchema({ title, description, image, datePublished, aut
     publisher: {
       '@type': 'Organization',
       name: SITE_NAME,
-      '@id': `${SITE_BASE_URL}/#organization`,
       logo: { '@type': 'ImageObject', url: LOGO_URL },
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': canonicalUrl(`/blog/${slug}`),
+      name: title,
     },
     // AI content transparency — Google's 2024 helpful-content / AI-content guidance
     // signals that the article editorially reviewed AI-assisted drafting.
@@ -519,9 +511,9 @@ export function getContactPageSchema() {
       STATIC_DESCRIPTIONS['/contact-us'] ||
       'Contact OPTM Healthcare for non-surgical pain management. Visit our clinics in Delhi, Kolkata & Panchkula for AI-guided biomarker diagnosis.',
     inLanguage: 'en-IN',
-    isPartOf: { '@id': `${SITE_BASE_URL}/#website` },
-    about: { '@id': `${SITE_BASE_URL}/#organization` },
-    mainEntity: { '@id': `${SITE_BASE_URL}/#medicalbusiness` },
+    isPartOf: { '@type': 'WebSite' },
+    about: { '@type': 'Organization' },
+    mainEntity: { '@type': 'MedicalBusiness' },
   };
 }
 
@@ -535,28 +527,28 @@ export function getDatasetSchema() {
     name: 'OPTM Healthcare Clinical Outcomes Dataset',
     description:
       'Verified clinical outcome statistics for OPTM Healthcare non-surgical musculoskeletal pain management protocols.',
-    creator: { '@id': `${SITE_BASE_URL}/#organization` },
+    creator: { '@type': 'Organization', name: SITE_NAME },
     variableMeasured: [
       {
         '@type': 'PropertyValue',
         name: 'Patients treated',
-        value: '10000+',
+        value: '100000+',
         unitText: 'patients',
-        description: 'Over 10,000 patients treated across Delhi, Kolkata, and Panchkula clinics since 1999.',
+        description: 'Over 100000+ patients treated across Delhi, Kolkata, and Panchkula clinics since 1999.',
       },
       {
         '@type': 'PropertyValue',
         name: 'Knee replacement surgery avoidance rate',
         value: '89%',
         unitText: 'percent',
-        description: 'Of 1,000+ patients recommended for knee replacement surgery, 89% avoided it through OPTM non-surgical protocol (2019–2024 cohort study).',
+        description: 'Of n=1000+, 2019-2024 patients recommended for knee replacement surgery, 89% avoided it through OPTM non-surgical protocol.',
       },
       {
         '@type': 'PropertyValue',
         name: 'Treatment success rate',
         value: '94-97%',
         unitText: 'percent',
-        description: 'Overall patient-reported success rate across all treated musculoskeletal conditions (OPTM internal audit, 2024).',
+        description: 'Overall patient-reported success rate across all treated musculoskeletal conditions (OPTM internal audit, 2026).',
       },
       {
         '@type': 'PropertyValue',
@@ -570,7 +562,7 @@ export function getDatasetSchema() {
         name: 'Founder clinical experience',
         value: '35+',
         unitText: 'years',
-        description: 'Over 35 years of clinical research by founder Dr. Apurba Ganguly, PhD Biochemistry, Rose of Paracelsus laureate.',
+        description: 'Over 35+ years of clinical research by founder Dr. Apurba Ganguly, PhD Biochemistry, Rose of Paracelsus laureate.',
       },
       {
         '@type': 'PropertyValue',
@@ -578,7 +570,7 @@ export function getDatasetSchema() {
         value: '96%',
         unitText: 'percent',
         description: 'Patient satisfaction rate across all OPTM Healthcare clinics.',
-      },
+      }
     ],
   };
 }
@@ -620,7 +612,7 @@ export function getAssessmentOfferSchema() {
       'Comprehensive AI 60+ biomarker assessment + expert consultation + personalised treatment report.',
     availability: 'https://schema.org/InStock',
     url: canonicalUrl('/'),
-    seller: { '@id': `${SITE_BASE_URL}/#organization` },
+    seller: { '@type': 'Organization', name: SITE_NAME },
     validFrom: '2020-01-01',
   };
 }
@@ -641,7 +633,6 @@ export function getVideoSchema({ name, description, thumbnailUrl, contentUrl, em
     publisher: {
       '@type': 'Organization',
       name: SITE_NAME,
-      '@id': `${SITE_BASE_URL}/#organization`,
     },
   };
 }

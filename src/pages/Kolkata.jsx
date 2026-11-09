@@ -7,7 +7,7 @@ import HeroSection from '../components/HeroSection';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import AppointmentModal from '../components/AppointmentModal';
 import { motion } from 'framer-motion';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 const WhyChooseUsSection = React.lazy(() => import("../components/WhyChooseUsSection"));
 const ProcessSection = React.lazy(() => import("../components/ProcessSection"));
 const FAQSection = React.lazy(() => import("../components/FAQSection"));
@@ -35,13 +35,32 @@ export default function Kolkata() {
       <div className="min-h-screen">
         <div itemScope itemType="https://schema.org/MedicalWebPage">
           <ErrorBoundary>
-            <HeroSection 
+            <HeroSection
               seoH1Prefix="Kolkata Pain Management Clinic: Gariahat — "
-              title="Non-Surgical Pain Management Clinic in Kolkata"
-              subtitle="Knee, spine, and joint pain treated in Gariahat without surgery. We read your blood markers, then treat the chemistry driving the pain."
+              title="Your Local Knee & Joint Relief — No Surgery, Just Science"
+              subtitle="We read your blood markers, then treat the chemistry driving the pain. Find out why your joints are hurting before you even step outside."
             />
           </ErrorBoundary>
-          
+
+          {/* E-E-A-T Components for AI Search & Trust Signals */}
+          <SpeakableSchema />
+
+          {/* AI Search Optimized Quick Answers */}
+          <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
+                <h2 id="quick-answers-heading" className="sr-only">Quick Answers About OPTM Kolkata</h2>
+              <div className="max-w-3xl mx-auto">
+                <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Kolkata Pain Clinic</h2>
+                <VoiceSearchQA
+                  questions={[
+                    { question: "What is the best non-surgical pain clinic in Kolkata?", answer: "OPTM Healthcare Gariahat. We treat knee, spine, and joint pain with AI biomarker diagnostics and phyto-molecular therapy — not painkillers or surgery as the first answer. 89% of patients told surgery was inevitable avoided it." },
+                    { question: "Where is OPTM Kolkata clinic located?", answer: "145 Rash Behari Avenue, Gariahat, Kolkata 700029. Near Gariahat Crossing. Accessible from Ballygunge, Dhakuria, Tollygunge, Jadavpur, and Lake Gardens." },
+                    { question: "What conditions does OPTM Kolkata treat?", answer: "Non-surgical treatment for knee osteoarthritis, chronic back pain, slipped disc, sciatica, frozen shoulder, cervical spondylosis, and 30+ other conditions. All with AI diagnostics and natural therapy." },
+                    { question: "How do I book an appointment at OPTM Kolkata?", answer: "Call +91-33-4008-5555. Same-week appointments available. Online booking also available on our website." }
+                  ]}
+                />
+              </div>
+            </section>
+
           <div className="container mx-auto py-12 px-4">
             <div className="max-w-4xl mx-auto text-center mb-10">
               <h2 className="text-3xl md:text-4xl font-bold mb-4">A Pain Clinic in Gariahat That Names the Cause</h2>
@@ -99,7 +118,7 @@ export default function Kolkata() {
         { name: "Home", url: "/" },
         { name: "Kolkata Clinic", url: "/kolkata" }
       ]} />
-
+        <motion.h2 initial={{opacity:0,y:20}} animate={{opacity:1,y:0}} className="text-3xl md:text-4xl font-bold text-center mb-8">Why Kolkata Patients Choose OPTM Healthcare</motion.h2>
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <motion.h2 initial={{opacity:0,y:20}} animate={{opacity:1,y:0}} className="text-3xl md:text-4xl font-bold text-center mb-8">Why South Kolkata Patients Come to Gariahat</motion.h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -193,5 +212,4 @@ export default function Kolkata() {
     </>
   );
 }
-
 

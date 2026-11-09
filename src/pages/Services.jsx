@@ -6,8 +6,7 @@ import { Link } from "react-router-dom";
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
-
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 export default function ServicesPage() {
   const { t } = useLanguage();
   const [openFaq, setOpenFaq] = useState(null);
@@ -17,11 +16,11 @@ export default function ServicesPage() {
   const keywords = "pain management services, AI pain diagnosis, phytotherapy treatment, movement therapy, cryotherapy pain relief";
 
   const faqData = [
-    { question: "What is AI-powered pain diagnosis?", answer: "A blood test. We run 60+ biomarkers through our AI model to find why you hurt, not only where. In our data this is 97% accurate. You get a written plan from that, not a guess from the scan." },
+    { question: "What is AI-powered pain diagnosis?", answer: "A blood test. We assess 60+ biomarkers through an AI-assisted model and interpret them alongside the clinical examination. You receive a written plan rather than a conclusion from imaging alone." },
     { question: "How does phytotherapy help with pain?", answer: "Phytotherapy is plant-molecular treatment aimed at inflammation and tissue repair. It is the medicine layer of the protocol, not a spa add-on. Most people stay on it through the 4–12 week active phase." },
     { question: "What is Movement RX and who is it for?", answer: "One-to-one exercise built from your diagnosis. We use it once pain and swelling are down, so the joint is actually supported. It is for the person who has been given a printout of generic physio and still cannot climb stairs." },
     { question: "How does cryotherapy work for pain relief?", answer: "Targeted cold on the painful area. It brings swelling down and takes the edge off a flare. Sessions are usually under 5 minutes. Useful early on, or after a Movement RX session, not as the whole treatment." },
-    { question: "Which OPTM service is right for my condition?", answer: "Start with the bloodwork. The 60+ biomarker test tells us the cause with 97% diagnostic accuracy. From there we pick phytotherapy, Movement RX, cryotherapy, or a mix. We will not sell you all four if you do not need all four." },
+    { question: "Which OPTM service is right for my condition?", answer: "Start with the assessment. The 60+ biomarker panel, medical history, and physical examination help identify the most appropriate next step. From there we may recommend phytotherapy, Movement RX, cryotherapy, or a combination." },
     { question: "Can I combine multiple OPTM services?", answer: "Yes — and most people do. Diagnosis finds the cause. Phytotherapy treats the biology. Movement RX rebuilds support. Cold therapy handles flares. Your clinician writes the mix after the assessment, not before." },
   ];
 
@@ -41,7 +40,7 @@ export default function ServicesPage() {
       color: 'from-blue-600 to-sky-600',
       bgColor: 'from-blue-50 to-sky-50',
       stats: [
-        { value: '97%', label: 'Diagnostic Accuracy' },
+        { value: '60+', label: 'Biomarkers Analyzed' },
         { value: '60+', label: 'Biomarkers Analyzed' },
       ],
       benefits: [
@@ -266,6 +265,35 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
+
+
+
+      {/* Voice Search Q&A - Enhanced with Speakable Schema */}
+      <VoiceSearchQA
+        qaPairs={[
+          { question: "What services does OPTM Healthcare offer for pain?", answer: "OPTM offers AI biomarker diagnostics, phytotherapy, Movement RX, and cryotherapy — combined based on your blood work, not a generic protocol." },
+          { question: "How does OPTM's AI diagnosis work?", answer: "A blood test measures more than 60 biomarkers including inflammation, muscle enzymes, and metabolic markers. The results are interpreted with your history and examination to guide an individualised plan." },
+          { question: "Can I combine OPTM services?", answer: "Yes, most patients use multiple services. Diagnosis finds the cause, phytotherapy treats the biology, Movement RX rebuilds support, and cryotherapy handles flares." },
+          { question: "Where can I access OPTM services?", answer: "OPTM has clinics in Delhi, Kolkata, and Panchkula. All locations offer the same AI diagnostics and phyto-molecular protocol." }
+        ]}
+        title="Quick Answers (Voice Search Optimized)"
+      />
+
+      {/* Speakable Schema for AI Answer Extraction */}
+      <SpeakableSchema
+        cssSelectors={[
+          '.voice-answer',
+          '.voice-snippet',
+          '.quick-answer',
+          '[data-speakable="true"]',
+          '#voice-qa-0',
+          '#voice-qa-1',
+          '#voice-qa-2',
+          '#voice-qa-3',
+          '.voice-qa-pair'
+        ]}
+        type="MedicalWebPage"
+      />
 
       {/* Medical Disclaimer */}
       <div className="max-w-6xl mx-auto px-4 py-8">

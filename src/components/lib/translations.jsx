@@ -3225,6 +3225,12 @@ export const translations = {
         hi: "घुटने प्रतिस्थापन से बचें",
         bn: "হাঁটু প্রতিস্থাপন এড়িয়ে চলুন",
         pa: "ਗੋਡੇ ਦੀ ਤਬਦੀਲੀ ਤੋਂ ਬਚੋ"
+      },
+      muscleJointConnection: {
+        en: "Muscle-Joint Connection",
+        hi: "मांसपेशी-जोड़ संबंध",
+        bn: "মাংসপেশি-জয়েন্ট সংযোগ",
+        pa: "ਮਾਸਪੇਸ਼ੀ-ਜੋੜ ਸੰਬੰਧ"
       }
     },
     appointmentModal: {
@@ -4815,10 +4821,10 @@ export const translations = {
         pa: "AI ਬਾਇਓਮਾਰਕਰ ਡਾਇਗਨੌਸਟਿਕਸ"
       },
       trust3: {
-        en: "10,000+ Verified Patient Reviews",
-        hi: "10,000+ सत्यापित रोगी समीक्षाएं",
+        en: "Verified Patient Reviews",
+        hi: "सत्यापित रोगी समीक्षाएं",
         bn: "১০,০০০+ যাচাইকৃত রোগী পর্যালোচনা",
-        pa: "10,000+ ਪ੍ਰਮਾਣਿਤ ਮਰੀਜ਼ ਸਮੀਖਿਆਵਾਂ"
+        pa: "ਪ੍ਰਮਾਣਿਤ ਮਰੀਜ਼ ਸਮੀਖਿਆਵਾਂ"
       },
       validation1Desc: {
         en: "97% diagnostic agreement across 1,450+ clinic cases (2020–2024) when the panel was checked against later clinical course. Internal data, not a multi-centre RCT.",

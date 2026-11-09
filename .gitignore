@@ -52,3 +52,9 @@ scripts/diag-results.json
 
 # SEO audit output (regenerated on each `node scripts/seo-audit.cjs` run)
 scripts/seo-audit-report.json
+
+# Verification build copies
+dist-verify/
+
+# Freshness report artifacts
+scripts/content-freshness-report-*.json

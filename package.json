@@ -8,12 +8,13 @@
     "build": "node generate-sitemap.js && vite build && node prerender.js && node scripts/verify-build.mjs",
     "verify": "node scripts/verify-build.mjs",
     "audit:seo": "node scripts/seo-audit.cjs",
+    "audit:a11y": "node scripts/a11y-audit.cjs",
     "lint": "eslint . --quiet",
     "lint:fix": "eslint . --fix",
     "typecheck": "tsc -p ./jsconfig.json",
     "preview": "vite preview"
   },
-"dependencies": {
+  "dependencies": {
     "@base44/sdk": "^0.8.46",
     "@hookform/resolvers": "^4.1.2",
     "@radix-ui/react-accordion": "^1.2.3",
@@ -75,6 +76,8 @@
     "@types/react-dom": "^18.2.22",
     "@vitejs/plugin-react": "^4.3.4",
     "autoprefixer": "^10.4.20",
+    "axe-core": "^4.10.2",
+    "cheerio": "^1.2.0",
     "eslint": "^9.19.0",
     "eslint-plugin-react": "^7.37.4",
     "eslint-plugin-react-hooks": "^5.0.0",
@@ -89,6 +92,7 @@
     "typescript": "^5.8.2",
     "vite": "^6.1.0",
     "vite-plugin-compression": "^0.5.1",
-    "vite-plugin-imagemin": "^0.6.1"
+    "vite-plugin-imagemin": "^0.6.1",
+    "xml2js": "^0.6.2"
   }
 }

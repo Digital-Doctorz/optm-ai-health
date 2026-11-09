@@ -5,8 +5,7 @@ import { Phone, CheckCircle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import EvidenceBlock from '../components/EvidenceBlock';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
@@ -181,42 +180,6 @@ export default function KneeBursitisPage() {
         </div>
       </section>
 
-      {/* Voice Search Q&A */}
-      <section className="py-16 bg-purple-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <div className="flex items-center gap-3 mb-8">
-            <div className="w-10 h-10 bg-purple-600 rounded-full flex items-center justify-center flex-shrink-0">
-              <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 15.2 14.47 17 12 17s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V21c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/></svg>
-            </div>
-            <h2 className="text-2xl font-bold text-gray-900">Quick Answers (Voice Search)</h2>
-          </div>
-          <div className="space-y-5 mb-8">
-            {[
-              { q: "What is the fastest way to get rid of knee bursitis?", a: "Calm the lining and stop kneeling on it. Our phyto-molecular compounds (curcumin-phospholipid, boswellic acids) usually bring the swelling down in 2–3 weeks, without aspiration or cortisone in most cases. Call +91-9555-9555-95." },
-              { q: "Can knee bursitis heal on its own?", a: "A mild flare can settle with rest and ice in 1–2 weeks. If it keeps coming back, something is still rubbing the sac — muscle imbalance or a jump in load. That part does not fix itself." },
-              { q: "Where can I get non-surgical knee bursitis treatment near me?", a: "OPTM clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). The first visit includes inflammation blood work." },
-            ].map(({ q, a }) => (
-              <div key={q} className="bg-white rounded-xl border border-purple-200 p-5 shadow-sm">
-                <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-purple-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
-                <p className="text-gray-700 text-sm leading-relaxed pl-6 voice-snippet">{a}</p>
-              </div>
-            ))}
-          </div>
-          <div className="grid sm:grid-cols-4 gap-4 text-center">
-            {[
-              { city: "Delhi", href: "/delhi", phone: "+91-11-4059-5555" },
-              { city: "Kolkata", href: "/kolkata", phone: "+91-33-4008-5555" },
-              { city: "Panchkula", href: "/panchkula", phone: "+91-99886-23407" },
-            ].map(({ city, href, phone }) => (
-              <Link key={city} to={href} className="bg-white rounded-xl border border-purple-200 p-4 hover:border-purple-400 hover:shadow-md transition-all">
-                <div className="font-bold text-purple-700 mb-1">{city}</div>
-                <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-purple-600 mt-2 font-medium">Bursitis Clinic →</div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Silo Links */}
       <section className="py-12 bg-white text-center">
@@ -229,7 +192,33 @@ export default function KneeBursitisPage() {
         </div>
       </section>
 
-      <EvidenceBlock />
+
+
+      {/* Voice Search Q&A - Enhanced with Speakable Schema */}
+      <VoiceSearchQA
+        qaPairs={[
+          { question: "What is the fastest way to get rid of knee bursitis?", answer: "Calm the lining and stop kneeling on it. Our phyto-molecular compounds (curcumin-phospholipid, boswellic acids) usually bring the swelling down in 2–3 weeks, without aspiration or cortisone in most cases." },
+          { question: "Can knee bursitis heal on its own?", answer: "A mild flare can settle with rest and ice in 1–2 weeks. If it keeps coming back, something is still rubbing the sac — muscle imbalance or a jump in load. That part does not fix itself." },
+          { question: "Where can I get non-surgical knee bursitis treatment near me?", answer: "OPTM clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). The first visit includes inflammation blood work." }
+        ]}
+        title="Quick Answers (Voice Search Optimized)"
+      />
+
+      {/* Speakable Schema for AI Answer Extraction */}
+      <SpeakableSchema
+        cssSelectors={[
+          '.voice-answer',
+          '.voice-snippet',
+          '.quick-answer',
+          '[data-speakable="true"]',
+          '#voice-qa-0',
+          '#voice-qa-1',
+          '#voice-qa-2',
+          '.voice-qa-pair'
+        ]}
+        type="MedicalWebPage"
+      />
+
 
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-purple-600 to-purple-800 text-white text-center">

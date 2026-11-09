@@ -3,7 +3,7 @@ import React from 'react';
 import ConditionPageLayout from '../components/kolkata/ConditionPageLayout';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 export default function KolkataOsteoarthritisClinic() {
   const pageData = {
     schema: {
@@ -100,6 +100,27 @@ export default function KolkataOsteoarthritisClinic() {
         { name: "Osteoarthritis", url: "/knee-osteoarthritis" },
         { name: "Osteoarthritis Clinic Kolkata", url: "/kolkata-osteoarthritis-clinic" }
       ]} />
+
+      {/* E-E-A-T Components for AI Search & Trust Signals */}
+      <SpeakableSchema />
+
+      {/* AI Search Optimized Quick Answers */}
+      <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
+        <div className="container mx-auto px-4">
+          <div className="max-w-3xl mx-auto">
+            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Knee OA Treatment in Kolkata</h2>
+            <VoiceSearchQA
+              questions={[
+                { question: "Where is the best osteoarthritis clinic in Kolkata?", answer: "OPTM Healthcare at 145 Rash Behari Avenue, Gariahat, Kolkata 700029. Near Gariahat Crossing. Accessible from Ballygunge, Dhakuria, Tollygunge, Jadavpur, and Lake Gardens." },
+                { question: "Can I avoid knee replacement surgery in Kolkata?", answer: "Yes. In OPTM's documented 1,000+ patient Grade 1–3 knee cohort (2019–2024), 89% avoided knee replacement surgery through a protocol combining AI diagnostics and phytotherapy. Grade 4 bone-on-bone disease may require surgical evaluation." },
+                { question: "How long does knee OA treatment take?", answer: "The full cycle is 12 weeks. Most patients notice less joint pain, swelling, and morning stiffness in the first 2–3 weeks." },
+                { question: "Does OPTM Kolkata offer the same treatment as Delhi?", answer: "Yes. All OPTM clinics (Delhi, Kolkata, Panchkula) offer the same AI biomarker diagnostics and phyto-molecular protocol." }
+              ]}
+            />
+          </div>
+        </div>
+      </section>
+
       <ConditionPageLayout pageData={pageData} />
       <SEOPageOptimizer
         title="Knee Osteoarthritis Clinic Kolkata – Non-Surgical | Dr. Apurba Ganguly | OPTM"
@@ -122,5 +143,4 @@ export default function KolkataOsteoarthritisClinic() {
     </>
   );
 }
-
 

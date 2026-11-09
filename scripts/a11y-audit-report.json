@@ -1,10 +1,194 @@
 {
-  "totalViolations": 0,
-  "pagesFailing": [],
-  "rules": [],
+  "totalViolations": 4,
+  "pagesFailing": [
+    [
+      "contact-us.html",
+      1
+    ],
+    [
+      "delhi.html",
+      1
+    ],
+    [
+      "index.html",
+      1
+    ],
+    [
+      "kolkata.html",
+      1
+    ]
+  ],
+  "rules": [
+    {
+      "id": "aria-hidden-focus",
+      "impact": "serious",
+      "count": 4,
+      "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2"
+      ],
+      "samples": [
+        {
+          "html": "<div aria-hidden=\"true\" class=\"overflow-hidden\" itemscope=\"\" itemprop=\"acceptedAnswer\" itemtype=\"https://schema.org/Answer\" style=\"height: 0px; opacity: 0;\">",
+          "target": [
+            ".bg-card.hover\\:border-primary\\/20[itemprop=\"mainEntity\"]:nth-child(1) > div[itemprop=\"acceptedAnswer\"][itemtype=\"https://schema.org/Answer\"][aria-hidden=\"true\"]"
+          ],
+          "page": "contact-us.html"
+        },
+        {
+          "html": "<div aria-hidden=\"true\" class=\"overflow-hidden\" itemscope=\"\" itemprop=\"acceptedAnswer\" itemtype=\"https://schema.org/Answer\" style=\"height: 0px; opacity: 0;\">",
+          "target": [
+            ".hover\\:border-primary\\/20[itemprop=\"mainEntity\"][itemtype=\"https://schema.org/Question\"]:nth-child(1) > div[itemprop=\"acceptedAnswer\"][itemtype=\"https://schema.org/Answer\"][aria-hidden=\"true\"]"
+          ],
+          "page": "delhi.html"
+        },
+        {
+          "html": "<div aria-hidden=\"true\" class=\"overflow-hidden\" itemscope=\"\" itemprop=\"acceptedAnswer\" itemtype=\"https://schema.org/Answer\" style=\"height: 0px; opacity: 0;\">",
+          "target": [
+            ".hover\\:border-primary\\/20[itemprop=\"mainEntity\"][itemtype=\"https://schema.org/Question\"]:nth-child(1) > div[itemprop=\"acceptedAnswer\"][itemtype=\"https://schema.org/Answer\"][itemscope=\"\"]"
+          ],
+          "page": "index.html"
+        },
+        {
+          "html": "<div aria-hidden=\"true\" class=\"overflow-hidden\" itemscope=\"\" itemprop=\"acceptedAnswer\" itemtype=\"https://schema.org/Answer\" style=\"height: 0px; opacity: 0;\">",
+          "target": [
+            ".hover\\:border-primary\\/20[itemprop=\"mainEntity\"][itemtype=\"https://schema.org/Question\"]:nth-child(1) > div[itemprop=\"acceptedAnswer\"][itemtype=\"https://schema.org/Answer\"][aria-hidden=\"true\"]"
+          ],
+          "page": "kolkata.html"
+        }
+      ]
+    }
+  ],
   "pageIssues": {
     "404.html": 0,
-    "index.html": 0
+    "about-us.html": 0,
+    "advanced-phytotherapy.html": 0,
+    "ai-pain-diagnosis-test.html": 0,
+    "ai-powered-diagnosis.html": 0,
+    "ai-powered-pain-management.html": 0,
+    "avoid-knee-replacement.html": 0,
+    "avoid-knee-surgery-protocol.html": 0,
+    "best-slipped-disc-treatment.html": 0,
+    "bio-musculo-index.html": 0,
+    "biomarker-diagnostics.html": 0,
+    "blog.html": 0,
+    "cartilage-regeneration-knee.html": 0,
+    "cervical-spondylosis.html": 0,
+    "chronic-back-pain-treatment.html": 0,
+    "chronic-pain-treatment.html": 0,
+    "clinic-for-ankle-heel-spur.html": 0,
+    "contact-us.html": 1,
+    "degenerative-disc-disease.html": 0,
+    "delhi.html": 1,
+    "dpmc-vs-optm.html": 0,
+    "expertise.html": 0,
+    "fibrosis-massage-safety.html": 0,
+    "fibrosis-massage.html": 0,
+    "fibrosis-therapy.html": 0,
+    "frozen-shoulder-therapy.html": 0,
+    "index.html": 1,
+    "jiva-ayurveda-vs-optm.html": 0,
+    "knee-bursitis.html": 0,
+    "knee-cartilage-damage.html": 0,
+    "knee-cartilage-repair.html": 0,
+    "knee-joint-degeneration-therapy.html": 0,
+    "knee-oa-natural-treatment.html": 0,
+    "knee-oa-reversal.html": 0,
+    "knee-osteoarthritis.html": 0,
+    "knee-pain-treatment.html": 0,
+    "knee-pain.html": 0,
+    "knee-tendonitis.html": 0,
+    "kolkata-osteoarthritis-clinic.html": 0,
+    "kolkata.html": 1,
+    "llms-txt.html": 0,
+    "muscle-joint-connection-osteoarthritis.html": 0,
+    "natural-pain-relief.html": 0,
+    "non-surgical-knee-guide.html": 0,
+    "non-surgical-pain-management.html": 0,
+    "non-surgical-treatments.html": 0,
+    "osteoarthritis-clinic.html": 0,
+    "our-process.html": 0,
+    "pain-management.html": 0,
+    "panchkula.html": 0,
+    "patient-stories.html": 0,
+    "pcos-natural-treatment.html": 0,
+    "phytotherapy-knee-pain.html": 0,
+    "plant-based-muscle-healing-study.html": 0,
+    "qi-spine-vs-optm.html": 0,
+    "regenerative-medicine.html": 0,
+    "research.html": 0,
+    "sciatica-treatment.html": 0,
+    "sciatica.html": 0,
+    "services.html": 0,
+    "sitemap.html": 0,
+    "spine-pain-treatment.html": 0,
+    "terms-and-conditions.html": 0,
+    "treatments.html": 0,
+    "urinary-incontinence-clinic.html": 0,
+    "varicose-vein-relief.html": 0
   },
-  "fullReport": []
+  "fullReport": [
+    {
+      "page": "contact-us.html",
+      "violations": [
+        {
+          "rule": "aria-hidden-focus",
+          "impact": "serious",
+          "nodes": 1,
+          "target": [
+            ".bg-card.hover\\:border-primary\\/20[itemprop=\"mainEntity\"]:nth-child(1) > div[itemprop=\"acceptedAnswer\"][itemtype=\"https://schema.org/Answer\"][aria-hidden=\"true\"]"
+          ],
+          "html": "<div aria-hidden=\"true\" class=\"overflow-hidden\" itemscope=\"\" itemprop=\"acceptedAnswer\" itemtype=\"https://schema.org/Answer\" style=\"height: 0px; opacity: 0;\">"
+        }
+      ]
+    },
+    {
+      "page": "delhi.html",
+      "violations": [
+        {
+          "rule": "aria-hidden-focus",
+          "impact": "serious",
+          "nodes": 1,
+          "target": [
+            ".hover\\:border-primary\\/20[itemprop=\"mainEntity\"][itemtype=\"https://schema.org/Question\"]:nth-child(1) > div[itemprop=\"acceptedAnswer\"][itemtype=\"https://schema.org/Answer\"][aria-hidden=\"true\"]"
+          ],
+          "html": "<div aria-hidden=\"true\" class=\"overflow-hidden\" itemscope=\"\" itemprop=\"acceptedAnswer\" itemtype=\"https://schema.org/Answer\" style=\"height: 0px; opacity: 0;\">"
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "violations": [
+        {
+          "rule": "aria-hidden-focus",
+          "impact": "serious",
+          "nodes": 1,
+          "target": [
+            ".hover\\:border-primary\\/20[itemprop=\"mainEntity\"][itemtype=\"https://schema.org/Question\"]:nth-child(1) > div[itemprop=\"acceptedAnswer\"][itemtype=\"https://schema.org/Answer\"][itemscope=\"\"]"
+          ],
+          "html": "<div aria-hidden=\"true\" class=\"overflow-hidden\" itemscope=\"\" itemprop=\"acceptedAnswer\" itemtype=\"https://schema.org/Answer\" style=\"height: 0px; opacity: 0;\">"
+        }
+      ]
+    },
+    {
+      "page": "kolkata.html",
+      "violations": [
+        {
+          "rule": "aria-hidden-focus",
+          "impact": "serious",
+          "nodes": 1,
+          "target": [
+            ".hover\\:border-primary\\/20[itemprop=\"mainEntity\"][itemtype=\"https://schema.org/Question\"]:nth-child(1) > div[itemprop=\"acceptedAnswer\"][itemtype=\"https://schema.org/Answer\"][aria-hidden=\"true\"]"
+          ],
+          "html": "<div aria-hidden=\"true\" class=\"overflow-hidden\" itemscope=\"\" itemprop=\"acceptedAnswer\" itemtype=\"https://schema.org/Answer\" style=\"height: 0px; opacity: 0;\">"
+        }
+      ]
+    }
+  ]
 }

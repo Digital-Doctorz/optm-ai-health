@@ -5,8 +5,8 @@ import { Phone } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import EvidenceBlock from '../components/EvidenceBlock';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getColorClasses } from '../lib/color-classes';
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
@@ -79,7 +79,7 @@ export default function KneeCartilageDamagePage() {
               { grade: "Grade 4", desc: "Full-thickness down to bone. May require surgical intervention.", color: "red", candidate: false },
             ].map(({ grade, desc, color, candidate }) => (
               <div key={grade} className={`bg-white rounded-xl p-5 border-2 ${candidate ? 'border-green-200' : 'border-red-200'} shadow-sm`}>
-                <div className={`text-lg font-bold mb-2 text-${color}-600`}>{grade}</div>
+                <div className={`text-lg font-bold mb-2 ${getColorClasses(color).text}`}>{grade}</div>
                 <p className="text-gray-600 text-sm mb-3">{desc}</p>
                 <div className={`text-xs font-semibold ${candidate ? 'text-green-600' : 'text-red-500'}`}>
                   {candidate ? "✓ OPTM Protocol Applicable" : "⚠ Surgery May Be Needed"}
@@ -164,6 +164,26 @@ export default function KneeCartilageDamagePage() {
         </div>
       </section>
 
+
+
+      {/* Voice Search Q&A */}
+      <VoiceSearchQA
+        qaPairs={[
+          { question: "Can knee cartilage grow back naturally?", answer: "Cartilage has limited natural regenerative capacity, but Grade 1–3 damage can be repaired with the right biological environment. OPTM's phyto-molecular protocol provides Type II collagen precursors, proteoglycan modulators, and anti-inflammatory compounds that stimulate chondrocyte activity for measurable regrowth." },
+          { question: "What happens if you leave cartilage damage untreated?", answer: "Untreated cartilage damage progresses through worsening grades — from softening (Grade 1) to full-thickness defects (Grade 4). Each stage compounds joint deterioration, eventually leading to bone-on-bone osteoarthritis and the need for knee replacement. Early intervention preserves more joint surface." },
+          { question: "Where can I get non-surgical cartilage repair near me?", answer: "OPTM Healthcare offers non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book an assessment for biomarker-guided cartilage analysis." },
+        ]}
+      />
+
+      <SpeakableSchema cssSelectors={[
+        '.voice-answer',
+        '.voice-snippet',
+        '.quick-answer',
+        '[data-speakable="true"]',
+        '#voice-search-qa .voice-answer',
+        '#quick-answers .voice-snippet'
+      ]} />
+
       {/* FAQs */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
@@ -181,42 +201,6 @@ export default function KneeCartilageDamagePage() {
         </div>
       </section>
 
-      {/* Voice Search Q&A */}
-      <section className="py-16 bg-rose-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <div className="flex items-center gap-3 mb-8">
-            <div className="w-10 h-10 bg-rose-600 rounded-full flex items-center justify-center flex-shrink-0">
-              <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 15.2 14.47 17 12 17s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V21c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/></svg>
-            </div>
-            <h2 className="text-2xl font-bold text-gray-900">Quick Answers (Voice Search)</h2>
-          </div>
-          <div className="space-y-5 mb-8">
-            {[
-              { q: "Can knee cartilage grow back naturally?", a: "Cartilage has limited natural regenerative capacity, but Grade 1–3 damage can be repaired with the right biological environment. OPTM's phyto-molecular protocol provides Type II collagen precursors, proteoglycan modulators, and anti-inflammatory compounds that stimulate chondrocyte activity for measurable regrowth." },
-              { q: "What happens if you leave cartilage damage untreated?", a: "Untreated cartilage damage progresses through worsening grades — from softening (Grade 1) to full-thickness defects (Grade 4). Each stage compounds joint deterioration, eventually leading to bone-on-bone osteoarthritis and the need for knee replacement. Early intervention preserves more joint surface." },
-              { q: "Where can I get non-surgical cartilage repair near me?", a: "OPTM Healthcare offers non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book an assessment for biomarker-guided cartilage analysis." },
-            ].map(({ q, a }) => (
-              <div key={q} className="bg-white rounded-xl border border-rose-200 p-5 shadow-sm">
-                <p className="font-bold text-gray-900 mb-2 flex items-start gap-2"><span className="text-rose-600 mt-0.5">Q.</span><span className="voice-answer">{q}</span></p>
-                <p className="text-gray-700 text-sm leading-relaxed pl-6 voice-snippet">{a}</p>
-              </div>
-            ))}
-          </div>
-          <div className="grid sm:grid-cols-4 gap-4 text-center">
-            {[
-              { city: "Delhi", href: "/delhi", phone: "+91-11-4059-5555" },
-              { city: "Kolkata", href: "/kolkata", phone: "+91-33-4008-5555" },
-              { city: "Panchkula", href: "/panchkula", phone: "+91-99886-23407" },
-            ].map(({ city, href, phone }) => (
-              <Link key={city} to={href} className="bg-white rounded-xl border border-rose-200 p-4 hover:border-rose-400 hover:shadow-md transition-all">
-                <div className="font-bold text-rose-700 mb-1">{city}</div>
-                <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-rose-600 mt-2 font-medium">Cartilage Repair Clinic →</div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Silo */}
       <section className="py-12 bg-white text-center">
@@ -229,7 +213,6 @@ export default function KneeCartilageDamagePage() {
         </div>
       </section>
 
-      <EvidenceBlock />
 
       <section className="py-20 bg-gradient-to-r from-red-600 to-rose-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">

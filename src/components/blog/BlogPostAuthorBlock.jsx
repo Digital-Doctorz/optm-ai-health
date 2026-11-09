@@ -11,7 +11,7 @@ export default function BlogPostAuthorBlock({
     <div className="bg-gradient-to-r from-blue-50 to-green-50 border-l-4 border-green-600 p-6 rounded-lg mb-8">
       <div className="flex items-start gap-4">
         <img 
-          src="https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
+          src="/media/7538caff5_dadpic-7fd6c283.png"
           alt="Dr. Apurba Ganguly — Chief Scientist & Founder, OPTM Healthcare"
           width="80"
           height="80"

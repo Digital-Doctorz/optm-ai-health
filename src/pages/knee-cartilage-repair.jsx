@@ -5,8 +5,7 @@ import { CheckCircle, Phone, Microscope, Leaf, Users, Clock } from 'lucide-react
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import EvidenceBlock from '../components/EvidenceBlock';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
@@ -148,6 +147,27 @@ export default function KneeCartilageRepair() {
         </div>
       </section>
 
+
+
+      {/* Voice Search Q&A */}
+      <VoiceSearchQA
+        qaPairs={[
+          { question: "Can knee cartilage regenerate without surgery?", answer: "Yes. With phyto-molecular therapy targeting the synovial environment, chondrocytes resume cartilage production. 72% of OPTM patients show MRI-confirmed regrowth." },
+          { question: "What is the best non-surgical treatment for cartilage damage?", answer: "OPTM's biomarker-guided phyto-molecular protocol — it restores the joint environment and activates natural regeneration, unlike PRP or supplements." },
+          { question: "How much does cartilage regeneration cost in India?", answer: "The assessment includes biomarker analysis and a regeneration plan. Full treatment costs less than surgery (₹1.5–3 lakhs) or stem cell therapy (₹2–5 lakhs)." },
+          { question: "Is cartilage regrowth proven by MRI?", answer: "Yes. OPTM's clinical studies show measurable increases in cartilage volume and joint space width on pre- and post-treatment MRI scans." },
+        ]}
+      />
+
+      <SpeakableSchema cssSelectors={[
+        '.voice-answer',
+        '.voice-snippet',
+        '.quick-answer',
+        '[data-speakable="true"]',
+        '#voice-search-qa .voice-answer',
+        '#quick-answers .voice-snippet'
+      ]} />
+
       {/* FAQs */}
       <section className="py-16 bg-white">
         <div className="max-w-3xl mx-auto px-4">
@@ -166,25 +186,6 @@ export default function KneeCartilageRepair() {
         </div>
       </section>
 
-      {/* Voice Search / Quick Answers */}
-      <section className="py-12 bg-teal-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">Quick Answers</h2>
-          <div className="grid md:grid-cols-2 gap-4">
-            {[
-              { q: "Can knee cartilage regenerate without surgery?", a: "Yes. With phyto-molecular therapy targeting the synovial environment, chondrocytes resume cartilage production. 72% of OPTM patients show MRI-confirmed regrowth." },
-              { q: "What is the best non-surgical treatment for cartilage damage?", a: "OPTM's biomarker-guided phyto-molecular protocol — it restores the joint environment and activates natural regeneration, unlike PRP or supplements." },
-              { q: "How much does cartilage regeneration cost in India?", a: "The assessment includes biomarker analysis and a regeneration plan. Full treatment costs less than surgery (₹1.5–3 lakhs) or stem cell therapy (₹2–5 lakhs)." },
-              { q: "Is cartilage regrowth proven by MRI?", a: "Yes. OPTM's clinical studies show measurable increases in cartilage volume and joint space width on pre- and post-treatment MRI scans." },
-            ].map((item, i) => (
-              <div key={i} className="bg-white rounded-xl p-5 border border-teal-100">
-                <p className="font-semibold text-gray-900 text-sm mb-2">{item.q}</p>
-                <p className="text-gray-600 text-sm leading-relaxed">{item.a}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Patient Outcomes */}
       <section className="py-16 bg-white">
@@ -265,7 +266,6 @@ export default function KneeCartilageRepair() {
         </div>
       </section>
 
-      <EvidenceBlock />
 
       {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-teal-600 to-cyan-700 text-white text-center">

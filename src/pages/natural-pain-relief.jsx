@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import AppointmentModal from '../components/AppointmentModal';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 export default function NaturalPainReliefPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
@@ -62,6 +62,26 @@ export default function NaturalPainReliefPage() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-green-50 to-emerald-50">
+
+      {/* E-E-A-T Components for AI Search & Trust Signals */}
+      <SpeakableSchema />
+
+      {/* AI Search Optimized Quick Answers */}
+      <section className="py-8 bg-white" aria-labelledby="quick-answers-heading">
+        <div className="container mx-auto px-4">
+          <div className="max-w-3xl mx-auto">
+            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Natural Pain Relief</h2>
+            <VoiceSearchQA
+              questions={[
+                { question: "Is phytotherapy safer than painkillers?", answer: "Yes. NSAIDs cause GI side effects in 30–40% of patients and may accelerate cartilage damage. OPTM's phyto-molecular compounds have less than 5% mild GI sensitivity, no cardiovascular risk, and are actually protective of cartilage rather than damaging to it." },
+                { question: "What is phytotherapy for pain?", answer: "Phytotherapy uses isolated, medicinal-grade plant compounds — like boswellic acids (AKBA) from Boswellia serrata and curcumin-phospholipid complexes from turmeric — to reduce inflammation and stimulate tissue repair. This is distinct from herbal supplements: OPTM uses pharmaceutical-grade doses with documented clinical mechanisms." },
+                { question: "How long does natural pain relief take to work?", answer: "Most patients feel 40–60% pain relief within 2–3 weeks. Full recovery typically takes 12–16 weeks of consistent therapy." },
+                { question: "Can natural treatment avoid surgery?", answer: "89% of OPTM patients told surgery was their only option recovered without it. We treat the biology driving the pain — inflammation, nerve, tissue, metabolism — not just the structure." }
+              ]}
+            />
+          </div>
+        </div>
+      </section>
 
       {/* Hero Section */}
       <section className="pt-24 pb-16 px-4 sm:px-6 lg:px-8">
@@ -127,6 +147,11 @@ export default function NaturalPainReliefPage() {
       {/* Natural Benefits Section */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl mx-auto mb-12">
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">What to expect from a natural-pain assessment</h2>
+            <p className="text-lg text-gray-600 leading-relaxed mb-4">A natural or phytotherapy approach is not a substitute for diagnosis. The first step is a medical history, physical examination, and review of imaging or laboratory findings when appropriate. The clinician then checks whether a plant-derived treatment is suitable for the person’s condition, medication list, allergies, and other health risks.</p>
+            <p className="text-lg text-gray-600 leading-relaxed">If conservative treatment is appropriate, the plan may combine individualised phytotherapy, activity modification, and progressive rehabilitation. Supplements can interact with prescription medicines, so medication and supplement lists should be reviewed before treatment begins. Response varies, and a structured review helps determine whether to continue, adjust, or escalate the plan.</p>
+          </div>
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}

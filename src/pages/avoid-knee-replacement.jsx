@@ -6,7 +6,8 @@ import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import PageSchema from '../components/PageSchema';
-
+import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getColorClasses } from '../lib/color-classes';
 const PAAItem = ({ q, a, color = "green" }) => {
   const [open, setOpen] = useState(false);
   const accent = color === "orange" ? "text-orange-600" : color === "blue" ? "text-blue-600" : "text-green-600";
@@ -177,7 +178,7 @@ export default function AvoidKneeReplacement() {
             {alternatives.map(a => (
               <div key={a.number} className="bg-gray-50 rounded-2xl p-8 border border-gray-200">
                 <div className="flex items-start gap-4 mb-4">
-                  <div className={`w-12 h-12 rounded-full bg-${a.color}-600 text-white font-bold text-lg flex items-center justify-center flex-shrink-0`}>{a.number}</div>
+                  <div className={`w-12 h-12 rounded-full ${getColorClasses(a.color).solid} text-white font-bold text-lg flex items-center justify-center flex-shrink-0`}>{a.number}</div>
                   <div>
                     <div className="text-xs font-bold text-green-600 bg-green-50 px-3 py-1 rounded-full inline-block mb-2">{a.tag}</div>
                     <h3 className="text-xl font-bold text-gray-900">{a.title}</h3>
@@ -235,6 +236,26 @@ export default function AvoidKneeReplacement() {
         </div>
       </section>
 
+
+
+      {/* Voice Search Q&A */}
+      <VoiceSearchQA
+        qaPairs={[
+          { question: "How can I avoid knee replacement surgery?", answer: "Start with a non-surgical specialist assessment. 89% of patients referred to OPTM for knee replacement had reversible Grade 1–3 OA. Phyto-molecular therapy + muscle rehabilitation + biomarker-guided metabolic correction avoids surgery in most cases." },
+          { question: "Where can I find non-surgical knee treatment near me?", answer: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Call +91-9555-9555-95." },
+          { question: "Is knee replacement surgery always necessary?", answer: "No. For Grade 1–3 knee osteoarthritis — which represents most patients recommended for surgery — non-surgical treatment is the evidence-based first choice. Only Grade 4 (complete bone-on-bone loss with deformity) may genuinely need surgery." },
+        ]}
+      />
+
+      <SpeakableSchema cssSelectors={[
+        '.voice-answer',
+        '.voice-snippet',
+        '.quick-answer',
+        '[data-speakable="true"]',
+        '#voice-search-qa .voice-answer',
+        '#quick-answers .voice-snippet'
+      ]} />
+
       {/* FAQs */}
       <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4">
@@ -253,54 +274,6 @@ export default function AvoidKneeReplacement() {
         </div>
       </section>
 
-      {/* Voice Search / Local Q&A Section */}
-      <section className="py-16 bg-green-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <div className="flex items-center gap-3 mb-8">
-            <div className="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center flex-shrink-0">
-              <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 15.2 14.47 17 12 17s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V21c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/></svg>
-            </div>
-            <h2 className="text-2xl font-bold text-gray-900">Quick Answers (Voice Search)</h2>
-          </div>
-          <div className="space-y-5">
-            {[
-              {
-                q: "How can I avoid knee replacement surgery?",
-                a: "Start with a non-surgical specialist assessment. 89% of patients referred to OPTM for knee replacement had reversible Grade 1–3 OA. Phyto-molecular therapy + muscle rehabilitation + biomarker-guided metabolic correction avoids surgery in most cases. Call OPTM on +91-9555-9555-95 for a same-week appointment."
-              },
-              {
-                q: "Where can I find non-surgical knee treatment near me?",
-                a: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Call +91-9555-9555-95."
-              },
-              {
-                q: "Is knee replacement surgery always necessary?",
-                a: "No. For Grade 1–3 knee osteoarthritis — which represents most patients recommended for surgery — non-surgical treatment is the evidence-based first choice. Only Grade 4 (complete bone-on-bone loss with deformity) may genuinely need surgery."
-              },
-            ].map(({ q, a }) => (
-              <div key={q} className="bg-white rounded-xl border border-green-200 p-5 shadow-sm">
-                <p className="font-bold text-gray-900 mb-2 flex items-start gap-2">
-                  <span className="text-green-600 mt-0.5">Q.</span>
-                  <span className="voice-answer">{q}</span>
-                </p>
-                <p className="text-gray-700 text-sm leading-relaxed pl-6 voice-snippet">{a}</p>
-              </div>
-            ))}
-          </div>
-          <div className="mt-8 grid sm:grid-cols-4 gap-4 text-center">
-            {[
-              { city: "Delhi", href: "/delhi", phone: "+91-11-4059-5555" },
-              { city: "Kolkata", href: "/kolkata", phone: "+91-33-4008-5555" },
-              { city: "Panchkula", href: "/panchkula", phone: "+91-99886-23407" },
-                          ].map(({ city, href, phone }) => (
-              <Link key={city} to={href} className="bg-white rounded-xl border border-green-200 p-4 hover:border-green-400 hover:shadow-md transition-all">
-                <div className="font-bold text-green-700 mb-1">{city}</div>
-                <div className="text-xs text-gray-500">{phone}</div>
-                <div className="text-xs text-green-600 mt-2 font-medium">Non-Surgical Knee Clinic →</div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* People Also Ask Cluster */}
       <section className="py-16 bg-gray-50">

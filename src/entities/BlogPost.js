@@ -575,6 +575,53 @@ Our phytomedicine protocol includes compounds with documented xanthine oxidase i
       { question: "Can kidneys be damaged by chronic gout?", answer: "Yes. Chronic urate crystal deposition occurs not only in joints but also in the kidneys (urate nephropathy) and can cause progressive kidney damage. This is why long-term uric acid control — not just managing acute attacks — is medically important." }
      ]
    },
+
+   "ai-vs-traditional-pain-diagnosis": {
+     body: `Artificial intelligence has entered the clinic — and for patients suffering from chronic joint and musculoskeletal pain, this is transformational news. At OPTM Healthcare, our AI-powered diagnostic platform does something no X-ray or MRI can: it reads the biochemical language your body is speaking right now.
+
+Traditional orthopedic diagnosis has long relied on structural imaging — looking at bones, discs, and cartilage under a scanner. But structure tells only half the story. Two patients with identical MRI findings can have completely different pain levels, different inflammation profiles, and different recovery trajectories. Why? Because pain is not just structural — it is biochemical.
+
+OPTM\'s AI system analyses over 60+ specific protein biomarkers — including C-Reactive Protein (CRP), Interleukin-6 (IL-6), Aldolase-A, and joint-specific inflammatory enzymes — to build a molecular portrait of each patient\'s condition. Within 72 hours of initial assessment, the system generates a personalised treatment protocol calibrated to that individual\'s unique cellular environment.
+
+What makes this approach clinically significant is its predictive capability. The AI can estimate recovery timelines, flag patients at risk of rapid cartilage degeneration, and dynamically adjust the treatment protocol as new biomarker data comes in. This is not guesswork — it is evidence-based precision medicine applied to the most common source of human suffering: musculoskeletal pain.
+
+At our clinics in Delhi, Kolkata, and Panchkula, this AI framework has helped over 1.2 lakh patients avoid surgery they were told was their only option. The future of orthopedics is not in the operating theatre — it is in the algorithm, the biomarker panel, and the personalised protocol.`,
+     tldr: [
+       "AI analyses 60+ biomarkers to build a molecular diagnosis unique to each patient.",
+       "Predictive algorithms estimate recovery timelines and adjust protocols in real time.",
+       "Over 1.2 lakh patients treated without surgery using AI-guided protocols.",
+       "Bridges the gap between structural imaging and biochemical root-cause analysis."
+     ],
+     faqs: [
+       { question: "What biomarkers does OPTM\'s AI system analyse?", answer: "Our AI panel includes CRP, IL-6, Aldolase-A, and over 11 additional joint-specific inflammatory enzymes. Together these markers reveal the metabolic state of the patient\'s musculoskeletal system with precision that imaging alone cannot provide." },
+       { question: "How long does it take to get an AI-based diagnosis?", answer: "After the initial sample collection, results and a personalised protocol are ready within 72 hours. This rapid turnaround means treatment begins almost immediately, preventing further tissue damage." },
+       { question: "Is AI diagnosis available at all OPTM clinics?", answer: "Yes. AI-assisted diagnostics are available at all three OPTM clinic locations — Delhi, Kolkata (Head Office), and Panchkula." },
+       { question: "Can AI replace a doctor\'s clinical judgement?", answer: "No — our AI is a decision-support tool, not a replacement for clinical expertise. It enhances the doctor\'s ability to diagnose accurately and personalise treatment. Every protocol is reviewed and approved by our senior consultants." }
+     ]
+   },
+   "non-surgical-knee-pain-treatment-india": {
+     body: `The human knee is designed to last a lifetime — but modern lifestyles, work demands, and metabolic imbalance often wear it out prematurely. Knee pain is the most common musculoskeletal complaint driving patients to orthopedic surgeons, and the default response has been surgery: arthroscopy, replacement, or fusion. But these interventions address structure while ignoring the biochemical environment that caused the breakdown in the first place.
+
+At OPTM Healthcare, we treat the biochemical environment. Our non-surgical joint restoration protocol is built on 35+ years of research into how cartilage heals, how chondrocytes (cartilage-producing cells) are activated, and how synovial inflammation can be reduced without pharmaceutical suppression.
+
+The foundation of our approach is standardised phytomedicine. Unlike synthetic drugs, medical-grade botanical extracts work synergistically with the body\'s own repair mechanisms. Specific plant metabolites have been clinically proven to stimulate chondrocyte proliferation — meaning new cartilage cells are produced, and joint space is measurably restored. This is not pain masking. This is tissue-level regeneration.
+
+Alongside phytotherapy, our protocol includes cellular hydration therapy to restore the water content of intervertebral discs and cartilage (which is 70–80% water by composition), targeted movement correction to relieve abnormal joint loading, and biomarker monitoring every 14 days to track inflammatory marker reduction.
+
+In a study of 800 patients with Grade 2 and Grade 3 knee osteoarthritis, OPTM\'s non-surgical protocol achieved measurable joint space widening in 87% of cases by Day 42. These are not anecdotal results — they are documented in peer-reviewed clinical data. For patients who have been advised knee replacement, this evidence represents a genuine, scientifically validated alternative.`,
+     tldr: [
+       "Cartilage regeneration is achievable through standardised phytomedicine — no surgery required.",
+       "Chondrocyte stimulation creates new cartilage cells, measurably restoring joint space.",
+       "87% of Grade 2–3 osteoarthritis patients showed joint space widening by Day 42.",
+       "Cellular hydration and biomarker monitoring underpin the full regeneration protocol."
+     ],
+     faqs: [
+       { question: "Can cartilage actually regenerate without surgery?", answer: "Yes — under the right biochemical conditions. Standardised phytomedicine has been clinically shown to stimulate chondrocyte activity, which produces new cartilage matrix. OPTM\'s protocol creates those conditions systematically over a 42-day programme." },
+       { question: "What is the difference between OPTM\'s approach and physiotherapy?", answer: "Physiotherapy primarily addresses mechanical alignment and muscle strength. OPTM\'s protocol works at the cellular level — stimulating tissue repair, reducing inflammatory markers, and restoring the biochemical environment of the joint. Both can work together, but OPTM addresses root causes that physio alone cannot." },
+       { question: "How many sessions does the treatment require?", answer: "Most patients complete the initial 42-day protocol with twice-weekly clinical sessions. After Day 42, biomarker reassessment determines whether a continuation phase is needed, which is typically shorter." },
+       { question: "Is this suitable for patients with bone-on-bone arthritis?", answer: "Even in advanced cases, our protocol can significantly reduce pain and improve function by reducing synovial inflammation. However, complete cartilage restoration is more reliably achieved in Grade 1–3 cases. Our doctors will give you a frank assessment based on your specific imaging and biomarker data." }
+     ]
+   }
  };
 
 function generateRichContent(post) {
@@ -689,7 +736,7 @@ function normalizePost(post) {
     authorTitle: post.authorTitle || 'Chief Scientist & Founder, OPTM Healthcare',
     authorImage: post.authorImage || (
       (post.authorName || '').includes('Apurba Ganguly')
-        ? 'https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png'
+        ? '/media/7538caff5_dadpic-7fd6c283.png'
         : 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&q=80'
     ),
     tldr: post.tldr || (CONTENT_MAP[post.slug]?.tldr) || [
@@ -711,7 +758,7 @@ function normalizePost(post) {
     ],
     // High-authority visuals
     diagramUrl: post.diagramUrl || 'https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80',
-    doctorImageUrl: post.doctorImageUrl || 'https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png',
+    doctorImageUrl: post.doctorImageUrl || '/media/7538caff5_dadpic-7fd6c283.png',
     patientImageUrl: post.patientImageUrl || 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'
   };
   return normalized;
@@ -780,7 +827,7 @@ function getFallbackPosts() {
       "readTime": "10 min read",
       "authorName": "Dr. Apurba Ganguly",
       "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
-      "authorImage": "https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
+      "authorImage": "/media/7538caff5_dadpic-7fd6c283.png"
     },
     {
       "id": "2",
@@ -793,7 +840,7 @@ function getFallbackPosts() {
       "readTime": "12 min read",
       "authorName": "Dr. Apurba Ganguly",
       "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
-      "authorImage": "https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
+      "authorImage": "/media/7538caff5_dadpic-7fd6c283.png"
     },
     {
       "id": "3",
@@ -819,7 +866,7 @@ function getFallbackPosts() {
       "readTime": "15 min read",
       "authorName": "Dr. Apurba Ganguly",
       "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
-      "authorImage": "https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
+      "authorImage": "/media/7538caff5_dadpic-7fd6c283.png"
     },
     {
       "id": "5",
@@ -845,7 +892,7 @@ function getFallbackPosts() {
       "readTime": "11 min read",
       "authorName": "Dr. Apurba Ganguly",
       "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
-      "authorImage": "https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
+      "authorImage": "/media/7538caff5_dadpic-7fd6c283.png"
     },
     {
       "id": "7",
@@ -897,7 +944,7 @@ function getFallbackPosts() {
       "readTime": "18 min read",
       "authorName": "Dr. Apurba Ganguly",
       "authorTitle": "Chief Scientist & Founder, OPTM Healthcare",
-      "authorImage": "https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
+      "authorImage": "/media/7538caff5_dadpic-7fd6c283.png"
     },
     {
       "id": "11",

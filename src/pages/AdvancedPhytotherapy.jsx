@@ -18,12 +18,12 @@ const PAAItem = ({ q, a }) => {
   );
 };
 import AppointmentModal from '@/components/AppointmentModal';
-import MedicalCitationBlock from '@/components/MedicalCitationBlock';
 import MedicalSafetyDisclaimer from '@/components/MedicalSafetyDisclaimer';
 import PhysicianSchema from '@/components/PhysicianSchema';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import EnhancedLocalBusinessSchema from '@/components/EnhancedLocalBusinessSchema';
 import PageSchema from '@/components/PageSchema';
+import { SpeakableSchema } from '@/components/SpeakableSchema';
 
 export default function AdvancedPhytotherapyPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -83,7 +83,7 @@ export default function AdvancedPhytotherapyPage() {
           { q: "Where can I get phyto-molecular therapy near me in India?", a: "OPTM clinics in Delhi (+91-11-4059-5555), Kolkata (+91-33-4008-5555), and Panchkula (+91-99886-23407). Biomarker assessment." },
         ]}
       />
-      <BreadcrumbSchema 
+      <BreadcrumbSchema
         breadcrumbs={[
           { name: "Our Science", url: "/treatments" },
           { name: "Advanced Phytotherapy", url: "/advanced-phytotherapy" }
@@ -91,8 +91,9 @@ export default function AdvancedPhytotherapyPage() {
       />
       <EnhancedLocalBusinessSchema location="all" />
       <PhysicianSchema />
-      <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
+      <SpeakableSchema />
 
+      <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
 
       {/* Hero Section - Answer-First */}
       <section className="py-12 sm:py-16 relative overflow-hidden">
@@ -595,48 +596,6 @@ export default function AdvancedPhytotherapyPage() {
         </div>
       </section>
 
-      {/* Clinical Evidence Citations */}
-      <section className="py-12 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <MedicalCitationBlock
-            citations={[
-              {
-                authors: "Ganguly A, Ganguly A",
-                year: "2019",
-                title: "Management of muscular dystrophy during osteoarthritis disorder",
-                journal: "Caspian J Intern Med",
-                volume: "10(3)",
-                pages: "183-194",
-                pubmedId: "31363397"
-              },
-              {
-                authors: "Ganguly A",
-                year: "2019",
-                title: "Role of Jumpstart Nutrition®, a Dietary Supplement, to Ameliorate Calcium-to-Phosphorus Ratio and Parathyroid Hormone of Patients with Osteoarthritis",
-                journal: "Med Sci (Basel)",
-                volume: "7(12)",
-                pages: "105",
-                pubmedId: "31766751"
-              },
-              {
-                authors: "Ganguly A, et al.",
-                year: "2024",
-                title: "Investigation of outcome measures and anomalous lower extremity in osteoarthritis patients with Jumpstart Nutrition® supplementation",
-                journal: "Caspian J Intern Med",
-                volume: "15(1)",
-                pages: "162-173",
-                pubmedId: "38440199"
-              }
-            ]}
-            internalData={{
-              description: t('phytotherapy.citationInternalDesc'),
-              sampleSize: "2847",
-              timeframe: "2019-2024",
-              limitations: t('phytotherapy.citationLimitations')
-            }}
-          />
-        </div>
-      </section>
 
       {/* Medical Safety Disclaimer */}
       <section className="py-12 bg-gray-50">

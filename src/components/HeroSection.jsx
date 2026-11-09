@@ -68,7 +68,7 @@ export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX } = {}
 
   const trustBadges = [
     { icon: Award, label: "Rose of Paracelsus", sub: "Europe's top medical honour" },
-    { icon: Users, label: "100,000+ Healed", sub: "Across 4 cities" },
+    { icon: Users, label: "100,000+ Healed", sub: "Across 3 clinics" },
     { icon: Shield, label: "97% Accuracy", sub: "AI diagnostic precision" },
   ];
 
@@ -188,7 +188,7 @@ export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX } = {}
 
             <div className="relative z-10 h-full w-full">
               <img
-                src="https://optmhealthcare.com/media/7538caff5_dadpic-7fd6c283.png"
+                src="/media/7538caff5_dadpic-7fd6c283.png"
                 alt="Dr. Apurba Ganguly, Founder of OPTM Healthcare"
                 width={600}
                 height={580}
