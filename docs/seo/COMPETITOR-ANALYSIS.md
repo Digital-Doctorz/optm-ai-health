@@ -1,6 +1,8 @@
 # OPTM Healthcare — Competitor Analysis
 
 > Status: DRAFT (v1) · 2026-09-01 · Method: manual web research (no Apify token yet). DA figures are **estimates** from observed backlink/authority proxies, not measured.
+>
+> **Superseded in part by [`COMPETITOR-CONTENT-AUDIT.md`](./COMPETITOR-CONTENT-AUDIT.md)** (2026-11-09) — that report contains measured crawl data (word counts, title/meta lengths, JSON-LD and schema types) for the same four competitors. Keep this file for the qualitative positioning notes; use the audit for numbers. SERP positions live in [`SERP-GAP-ANALYSIS.md`](./SERP-GAP-ANALYSIS.md).
 
 ## 1. Competitor Profiles
 

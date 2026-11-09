@@ -1,39 +1,22 @@
-const { ApifyClient } = require('apify-client');
-const fs = require('fs');
+#!/usr/bin/env node
+/**
+ * DEPRECATED — kept only so old notes/links do not break.
+ *
+ * This file used to hold a hardcoded Apify API token and run a single ad-hoc
+ * SERP query. Both were replaced by the maintained CLI:
+ *
+ *   node scripts/apify/cli.mjs serp     # or: npm run apify:serp
+ *   node scripts/apify/cli.mjs crawl    # or: npm run apify:crawl
+ *   node scripts/apify/cli.mjs all      # or: npm run apify:audit
+ *
+ * The token now comes from the APIFY_API_TOKEN environment variable or ./.env.
+ */
+const { spawn } = require('node:child_process');
+const path = require('node:path');
 
-const client = new ApifyClient({
-    token: 'apify_api_TWaYF4cl8eOWwt3Ep9WsVuHFJOdhtd29avPW',
-});
-
-async function run() {
-    console.log('Starting Apify SERP Actor...');
-    
-    // Using apify/google-search-scraper
-    const input = {
-        "queries": "non-surgical knee osteoarthritis treatment\nknee cartilage repair without surgery\nphyto-molecular arthritis therapy",
-        "resultsPerPage": 10,
-        "countryCode": "in", // India focus based on locations
-        "languageCode": "en",
-        "maxPagesPerQuery": 1,
-        "saveHtml": false,
-        "saveHtmlToKeyValueStore": false,
-        "includeUnfilteredResults": false,
-        "customDataFunction": "async ({ input, $, request, response, html }) => {\n  return {\n    pageTitle: $('title').text(),\n  };\n}",
-    };
-
-    try {
-        const run = await client.actor("apify/google-search-scraper").call(input);
-
-        console.log(`Actor run completed with ID: ${run.id}`);
-        console.log('Fetching results...');
-
-        const { items } = await client.dataset(run.defaultDatasetId).listItems();
-
-        fs.writeFileSync('apify-results.json', JSON.stringify(items, null, 2));
-        console.log(`Saved ${items.length} results to apify-results.json`);
-    } catch (e) {
-        console.error('Error running Apify actor:', e);
-    }
-}
-
-run();
+const child = spawn(
+  process.execPath,
+  [path.join(__dirname, 'scripts', 'apify', 'cli.mjs'), ...process.argv.slice(2)],
+  { stdio: 'inherit' }
+);
+child.on('exit', (code) => process.exit(code ?? 0));

@@ -141,13 +141,21 @@
 - **Scratch cleanup**: deleted `_verify*.mjs`, `build-final.log`, `vite.config.js.backup` (byte-identical to `vite.config.js` except trailing newline), all codemod/audit temp scripts. Tracked `scripts/` now only `seo-audit.cjs`, `prerender-diag.js`, `update_blog_content.py` + gitignored reports.
 - **Clinical Evidence consolidation + upstream merge (commit `d5cf2b6`, pushed)**: single compact `EEATFooterSection` (condition-aware citations, Dataset JSON-LD, `grid md:grid-cols-12`, i18n en/hi/bn/pa) rendered by `Layout.jsx` above `<footer role="contentinfo">`; page-level `EvidenceBlock`/`MedicalCitationBlock`/inline voice-Q&A duplicates removed across 24+ pages. `scripts/verify-evidence-sections.cjs` gates it (exactly one `#clinical-evidence-heading` above the site footer on 105/105 pages; `dist/404.html` exempt). Merged `origin/main` (Base44 removal, WhatsApp booking, self-hosted images) on top — resolved 49 conflicts by keeping ours for SEO/content files and upstream for backend stubs. **Standardized all images on `public/images/brand/` and deleted `public/media/`** (codemod rewrote every `/media/<name>-<hash>.<ext>` → `/images/brand/<name>.<ext>`; 0 refs remain, 18/18 resolve). Normalized `package.json` + `index.html` from **UTF-16LE to UTF-8** (npm could not parse the UTF-16 `package.json` — the old "UTF-16LE by design" note is obsolete); package renamed `optm-health-care`, `@base44/sdk` gone. Verification: `npm run build` **105 pages, 0 failed**; `seo-audit.cjs` **PASS** (106/106 clean, 0 dead links, 0 sitemap gaps); `tsc` clean; eslint **0 errors** (40 pre-existing warnings); 0 `base44` refs in `dist`; 40 blog titles with no doubled brand suffix.
 
+- **Apify SEO intelligence layer (session 2026-11-09)**: installed `apify-cli` v1.11.0 + `@apify/actors-mcp-server` v0.21.4 globally and registered the `apify` MCP server in the global OpenCode config (`mcp.servers.apify`, local stdio, `actors-mcp-server --tools actors,docs`) — verified `✓ apify connected`, 12 tools exposed. Built a dependency-free REST client + repeatable CLI under `scripts/apify/` (`client.mjs`, `config.mjs`, `serp.mjs`, `crawl.mjs`, `report.mjs`, `cli.mjs`) instead of adding `apify-client` to `package.json`. `npm run apify:serp|crawl|audit|dry|account` wired up. Token is read from `APIFY_API_TOKEN` env or `./.env` (gitignored; `.env.example` added); `run-apify.cjs` is now a deprecated CommonJS shim delegating to the CLI with its hardcoded token removed. `--replay <raw.json>` rebuilds markdown from a saved run at zero cost; `--append` merges a single-competitor re-crawl into an existing report.
+  - **Live SERP audit** (`apify/google-search-scraper`, run `yMakXVn5TbwdLbp6N`, 25 queries across 5 clusters, Google India, ≈$0.108): OPTM appears in the top 10 on **4/25 queries (16%)**, best position **#2** (`pain management panchkula`), median #6 when visible; invisible on **21/25 (84%)** including all 4 AI/biomarker queries and 4/5 Kolkata queries. 59 distinct People-Also-Ask questions + 111 related searches captured for AEO targeting.
+  - **Live competitor crawl** (`apify/website-content-crawler`, cheerio): Eshna 34 pages, Dr. Amod Manocha 29, Samobathi 29, Pain Medics 28. Measured schema gaps — Eshna 0/12 sampled pages with FAQ or Medical schema, Manocha 2/12 Medical, Samobathi 1/12 FAQ, Pain Medics 1/12 FAQ. Total Apify spend ≈$0.565 of the $5 free-plan budget.
+  - **Outputs**: `docs/seo/SERP-GAP-ANALYSIS.md` (headline, per-cluster tables, domain visibility, invisible-query list, PAA/related-search surface, and a **query → target-page gap map** derived from `QUERY_TARGETS` + real `pages.config.js` routes) and `docs/seo/COMPETITOR-CONTENT-AUDIT.md` (per-competitor word counts, title/meta lengths, JSON-LD counts, schema types, H1 gaps). Raw JSON in `scripts/reports/` is gitignored.
+  - **Report hardening**: distinct-brand top-3 (Google returns multiple URLs per host via sitelinks), `n/a` (not HTML-sampled) vs `none` (sampled and absent), explicit "no organic results in this snapshot" labelling + a data-gap caveat, apex/www + trailing-slash URL dedupe, and a note that H1 counts come from server HTML only (Pain Medics injects its `<h1>` via JS, so it legitimately counts as missing).
+  - Verification: `npm run build` **105 pages prerendered, 0 failed** (106 HTML files); `seo-audit.cjs` **PASS** (106/106 clean, 0 dead links, 0 sitemap gaps); `verify-evidence-sections.cjs` **ALL CHECKS PASS** (105 pages); `tsc` clean; eslint **0 errors** (40 pre-existing warnings).
+
 ### In Progress
 - (none)
 
 ### Blocked
-- Apify API token not yet requested — will be needed for backlink, SERP, and competitor gap analysis
+- (none — Apify token is configured; see the rotation note under Known Non-Critical Issues)
 
 ### Known Non-Critical Issues
+- **⚠ Apify token was committed to git history — rotation required.** `run-apify.cjs` previously contained the literal token `apify_api_TWaY…avPW`; it is in commit `dd27dd1` and has been pushed to `origin/main`. The hardcoded copy is gone from the working tree, but history still holds it. **Rotate it at https://console.apify.com/account/integrations**, then update `./.env` (`APIFY_API_TOKEN=`) and the literal value in `mcp.servers.apify.environment.APIFY_TOKEN` inside `C:\Users\trade\.config\opencode\opencode.json` (the OpenCode service process is long-lived, so `{env:APIFY_TOKEN}` substitution does not pick up a `setx` change without a restart).
 - **No PascalCase internal links remain in components** — verified clean. Intentional PascalCase data keys remain in `pages.config.js` route map and `INTERNAL_PATHS` (works via dual route entries); canonical URLs all kebab-case.
 - **Pre-existing build-log noise**: prerender streams `[Request Failed]` warnings for `images.unsplash.com` on blog pages (external image CDN fetch during prerender) — warnings only, not page failures.
 
@@ -167,10 +175,11 @@
 
 ## Next Steps
 1. Commit + push the 2026-09-28 SEO session (49 modified files + new `scripts/seo-audit.cjs`; sitemap regenerated) for Netlify auto-deploy — **needs user go-ahead, do not commit unasked**
-2. User action (from IMPLEMENTATION-ROADMAP Phase 1): grant GSC + GA4 (with events) access; verify Google Business Profile for all 3 clinics (esp. Panchkula lead play)
-3. Expand thin content on 7 knee/info pages to ≥800 words (see docs/seo/CONTENT-CALENDAR.md) — content approval needed from Dr. Ganguly
-4. Request Apify API token for backlink/SERP/competitor gap audit
-5. Optional: clear the 95 pre-existing `unused-imports/no-unused-vars` eslint warnings (cosmetic; 0 errors today)
+2. **Rotate the leaked Apify token** (see Known Non-Critical Issues), then re-run `npm run apify:audit` to confirm the new token works end-to-end
+3. User action (from IMPLEMENTATION-ROADMAP Phase 1): grant GSC + GA4 (with events) access; verify Google Business Profile for all 3 clinics (esp. Panchkula lead play)
+4. Expand thin content on 7 knee/info pages to ≥800 words (see docs/seo/CONTENT-CALENDAR.md) — content approval needed from Dr. Ganguly
+5. Act on `docs/seo/SERP-GAP-ANALYSIS.md` §6: 21 of 25 tested queries have a page that exists but does not rank (on-page/internal-link work, not new pages); feed §5 PAA questions into `src/seo/faq-data.js`
+6. Optional: clear the 40 pre-existing `unused-imports/no-unused-vars` eslint warnings (cosmetic; 0 errors today)
 
 ## Critical Context
 - Root cause of duplicate H1: `index.html` `<noscript><main><h1>...</h1></main></noscript>` fallback block appearing before real H1 in prerendered HTML
@@ -185,6 +194,10 @@
 - Root cause of city routing bug: Layout.jsx `getActiveRoute` default (Delhi) branch had `basePath === "rheumatoid"` returning `/rheumatoid-arthritis-relief-kolkata` instead of `-delhi`
 - **Root cause of empty blog pages**: `BlogPost.list()` attempted `base44.entities.BlogPost.list(sortBy)` (external API call to base44.app) before building local data. During prerender, this API call could hang indefinitely, exceeding the 3000ms settle time before the fallback to local data executed. Fix: build local data synchronously first, then race the API call with a 1-second timeout.
 - **Stale blocked items resolved 2026-09-01**: `/contact-us` and `/bio-musculo-index` both have routes in pages.config.js and render full prereendered content in dist. Prior "shell-only" report could not be reproduced. Blog Article schema previously lacked real author (empty `author` in blog-posts.json; fixed via authorName mapping).
+- **Apify REST actor IDs use `~`, not `/`**: `apify/google-search-scraper` → `apify~google-search-scraper`. Passing the slash form returns 404.
+- **`@apify/actors-mcp-server` only reads `process.env.APIFY_TOKEN` or a flat `~/.apify/auth.json` with a top-level `token` key** — it does not read the OS keyring, and `apify login` rewrites `auth.json` in a v2 `profiles` format that strips any added `token` key. That is why the token is set literally in the OpenCode config `environment` block rather than via `{env:APIFY_TOKEN}`.
+- **Apify free plan**: $5/month, datasets retained 7 days. Reports are regenerated from `scripts/reports/*.json` via `--replay`, so commit the markdown and treat raw JSON as disposable.
+- **`eshnapaincare.com` apex times out** (60s, proxy 590) from datacenter IPs; the crawl seed must use `https://www.eshnapaincare.com/`. The crawler also silently returned 0 pages on the first attempt, hence the direct-fetch fallback in `crawl.mjs`.
 
 ## Relevant Files
 - `src/seo/constants.js`: STATIC_TITLES, STATIC_DESCRIPTIONS, KEYWORDS_BY_PATH, CLINICS — CRITICAL for all on-page metadata
@@ -211,3 +224,12 @@
 - `src/seo/blog-format-template.md`: reusable formatting guide with inline-style reference for all new blog content
 - `src/pages.config.js`: all route keys; CityRoutingBugs, missing Panchkula entries
 - `src/seo/routes.js` line ~580: `PER_ROUTE_PAGE_DATA` lookup table — controls per-route VideoObject and FAQPage schema injection
+- `scripts/apify/cli.mjs`: Apify audit dispatcher (`account|serp|crawl|all`; flags `--queries`, `--limit`, `--only`, `--dry-run`, `--no-write`, `--replay`, `--append`)
+- `scripts/apify/client.mjs`: dependency-free Apify REST client; `getToken()` reads `APIFY_API_TOKEN` env then `./.env`
+- `scripts/apify/config.mjs`: `SERP_QUERY_GROUPS` (25 queries / 5 clusters), `COMPETITORS` (4 domains), `QUERY_TARGETS` (query → OPTM page), `SITE_ROUTES` (validated from `pages.config.js`), `ACTORS`
+- `scripts/apify/serp.mjs`: `runSerpAudit()` normalization + `domainVisibility()`
+- `scripts/apify/crawl.mjs`: `runCompetitorAudit()` + `analyzeHtml()` (JSON-LD, meta, H1, word count) with direct-fetch fallback when the crawler returns 0 pages
+- `scripts/apify/report.mjs`: markdown builders; `top3For()` distinct-brand dedupe, `dedupePages()` apex/www normalization, `n/a` vs `none` labelling
+- `docs/seo/SERP-GAP-ANALYSIS.md`, `docs/seo/COMPETITOR-CONTENT-AUDIT.md`: generated reports (commit these; raw JSON in `scripts/reports/` stays gitignored)
+- `.env` / `.env.example`: `APIFY_API_TOKEN` (`.env` is gitignored — never commit a real token)
+- `C:\Users\trade\.config\opencode\opencode.json`: global OpenCode config holding `mcp.servers.apify`
