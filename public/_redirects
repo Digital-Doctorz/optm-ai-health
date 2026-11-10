@@ -1,3 +1,6 @@
+# WWW → non-WWW canonicalization (must be first for proper canonical signals)
+https://www.optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
+
 # Legacy PascalCase / old routes (keep)
 /AboutUs  /about-us  301!
 /OurProcess  /our-process  301!

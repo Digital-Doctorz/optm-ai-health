@@ -679,6 +679,42 @@ export const FAQ_BY_PATH = {
       answer: 'Yes, we can treat frozen shoulder at any stage — Freezing (painful), Frozen (stiff), or Thawing (recovery).',
     },
   ],
+  '/sciatica-treatment-delhi': [
+    {
+      question: 'What is the success rate of non-surgical sciatica treatment at OPTM Delhi?',
+      answer: 'We achieve a 94%+ success rate in helping patients avoid epidurals and surgery for sciatica at our South Extension clinic.',
+    },
+    {
+      question: 'How long does it take to recover from sciatica without surgery in Delhi?',
+      answer: 'Most patients experience significant reduction in radiating leg pain within 2–3 weeks. By 6–8 weeks, mobility and strength improve substantially.',
+    },
+    {
+      question: 'What makes OPTM\'s sciatica treatment different from other clinics in Delhi?',
+      answer: 'OPTM combines AI-powered biomarker testing to identify the neuro-inflammatory drivers, natural phytotherapy to reduce nerve root inflammation, and personalised Movement RX to prevent recurrence.',
+    },
+    {
+      question: 'Can I avoid epidural steroid injection for sciatica in Delhi?',
+      answer: 'Yes. In our 2019–2024 internal audit of patients with lumbar radiculopathy, 94%+ achieved significant relief without epidurals or surgery. Progressive neurological deficit requires surgical evaluation.',
+    },
+  ],
+  '/knee-pain-treatment-delhi': [
+    {
+      question: 'What is the success rate of non-surgical knee treatment at OPTM Delhi?',
+      answer: '89% of patients who were told they needed knee replacement avoided it with our phyto-molecular protocol at our South Extension clinic.',
+    },
+    {
+      question: 'Where is the best knee pain clinic in Delhi?',
+      answer: 'OPTM Healthcare at F-38, Block-F, South Extension-1, New Delhi 110049 is Delhi\'s leading non-surgical knee clinic serving Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, Green Park, and Hauz Khas.',
+    },
+    {
+      question: 'What knee conditions do you treat at the Delhi clinic?',
+      answer: 'All non-surgical knee conditions: osteoarthritis (Grade 1–3), bursitis, tendonitis, cartilage damage, ligament inflammation, and post-injury chronic pain.',
+    },
+    {
+      question: 'Is this different from physiotherapy clinics in Delhi?',
+      answer: 'Yes. Standard physiotherapy manages symptoms. OPTM runs 60+ biomarker diagnostics to identify and reverse the root biological cause of knee pain.',
+    },
+  ],
   '/frozen-shoulder-therapy-kolkata': [
     {
       question: 'What is the success rate of frozen shoulder treatment at OPTM Kolkata?',
@@ -732,7 +768,7 @@ export const FAQ_BY_PATH = {
   '/chronic-back-pain-treatment-kolkata': [
     {
       question: 'Can chronic back pain be treated without surgery in Kolkata?',
-      answer: 'Yes. OPTM Healthcare Kolkata specializes in non-surgical chronic back pain treatment. Using AI muscle age diagnostics and advanced phytotherapy, OPTM achieves a 97% success rate without surgery, drugs, or steroids.',
+      answer: 'Yes. OPTM Healthcare Kolkata specializes in non-surgical chronic back pain treatment. Using AI muscle age diagnostics and advanced phytotherapy, OPTM achieves a 94%+ clinical success rate without surgery, drugs, or steroids.',
     },
     {
       question: 'What causes chronic back pain?',
@@ -769,6 +805,24 @@ export const FAQ_BY_PATH = {
     {
       question: 'What causes sciatica, and can it recur?',
       answer: 'Sciatica is most commonly caused by a herniated disc, spinal stenosis, or piriformis syndrome. Our treatment addresses root cause, significantly reducing recurrence risk.',
+    },
+  ],
+  '/sciatica-treatment-kolkata': [
+    {
+      question: 'What is the success rate of non-surgical sciatica treatment at OPTM Kolkata?',
+      answer: 'We achieve a 94%+ success rate in helping patients avoid epidurals and surgery for sciatica at our Gariahat clinic.',
+    },
+    {
+      question: 'How long does it take to recover from sciatica without surgery in Kolkata?',
+      answer: 'Most patients experience significant reduction in radiating leg pain within 2–3 weeks. By 6–8 weeks, mobility and strength improve substantially.',
+    },
+    {
+      question: 'What makes OPTM\'s sciatica treatment different from other clinics in Kolkata?',
+      answer: 'OPTM combines AI-powered biomarker testing to identify the neuro-inflammatory drivers, natural phytotherapy to reduce nerve root inflammation, and personalised Movement RX to prevent recurrence.',
+    },
+    {
+      question: 'Can I avoid epidural steroid injection for sciatica in Kolkata?',
+      answer: 'Yes. In our 2019–2024 internal audit of patients with lumbar radiculopathy, 94%+ achieved significant relief without epidurals or surgery. Progressive neurological deficit requires surgical evaluation.',
     },
   ],
 
@@ -924,6 +978,24 @@ export const FAQ_BY_PATH = {
       answer: 'Yes. Standard physiotherapy manages symptoms. OPTM runs 60+ biomarker diagnostics to identify and reverse the root biological cause.',
     },
   ],
+  '/knee-pain-treatment-kolkata': [
+    {
+      question: 'What is the success rate of non-surgical knee treatment at OPTM Kolkata?',
+      answer: '89% of patients who were told they needed knee replacement avoided it with our phyto-molecular protocol at our Gariahat clinic.',
+    },
+    {
+      question: 'Where is the best knee pain clinic in Kolkata?',
+      answer: 'OPTM Healthcare at 145 Rash Behari Avenue, Gariahat, Kolkata 700029 is Kolkata\'s leading non-surgical knee clinic serving Ballygunge, Tollygunge, Jadavpur, and Lake Gardens.',
+    },
+    {
+      question: 'What knee conditions do you treat at the Kolkata clinic?',
+      answer: 'All non-surgical knee conditions: osteoarthritis (Grade 1–3), bursitis, tendonitis, cartilage damage, ligament inflammation, and post-injury chronic pain.',
+    },
+    {
+      question: 'Is this different from physiotherapy clinics in Kolkata?',
+      answer: 'Yes. Standard physiotherapy manages symptoms. OPTM runs 60+ biomarker diagnostics to identify and reverse the root biological cause of knee pain.',
+    },
+  ],
   '/biomarker-diagnostics': [
     {
       question: 'What is AI biomarker testing for pain?',
@@ -1006,20 +1078,20 @@ export const FAQ_BY_PATH = {
   ],
   '/kolkata': [
     {
-      question: 'Where does the best pain clinic in Kolkata for chronic pain treat patients?',
-      answer: 'OPTM Healthcare is a pain clinic in Kolkata at 145 Rash Behari Avenue, Gariahat, Kolkata 700029. Serving Ballygunge, Dhakuria, Tollygunge, Jadavpur and Lake Gardens, it offers AI biomarker diagnostics and non-surgical pain treatment.',
+      question: 'Which pain clinic in Kolkata treats knee, back and joint pain for the whole city?',
+      answer: 'OPTM Healthcare is a non-surgical pain clinic in Kolkata at 145 Rash Behari Avenue, Gariahat, Kolkata 700029. The practice treats knee pain, back pain and joint pain for patients from every part of the city — North, South, Central, East and West Kolkata, Salt Lake, New Town, Howrah, Behala, Dum Dum and Barasat — using AI biomarker diagnostics and phyto-molecular therapy.',
     },
     {
-      question: 'What conditions do you treat in Kolkata?',
-      answer: 'We treat 30+ conditions including knee pain, back pain, slipped disc, frozen shoulder, sciatica, and chronic pain.',
-    },
-    {
-      question: 'Is knee pain specialist Kolkata treatment available without surgery?',
-      answer: 'Yes. Our knee pain specialist team in Kolkata treats knee osteoarthritis and joint degeneration non-surgically. Published cohort data shows 89% of patients avoided knee replacement surgery with our AI-guided phytotherapy protocol.',
+      question: 'Is non-surgical knee pain treatment in Kolkata available at OPTM?',
+      answer: 'Yes. Our knee pain specialist in Kolkata treats knee osteoarthritis, cartilage damage, bursitis, tendonitis and joint degeneration without surgery, drugs or injections. In our 2019–2024 cohort of 1,000+ patients advised knee replacement, 89% avoided surgery (OPTM internal audit).',
     },
     {
       question: 'Can I get back pain treatment in Kolkata without surgery?',
-      answer: 'Yes. OPTM Healthcare provides non-surgical back pain treatment in Kolkata using AI muscle-age diagnostics and phytotherapy, achieving reported success rates around 97% without surgery, drugs, or steroids.',
+      answer: 'Yes. OPTM provides non-surgical back pain treatment in Kolkata using AI muscle-age diagnostics and phytotherapy to address chronic lower back pain, degenerative disc disease and sciatica at the root cause. Our internal audit reports a 94%+ clinical success rate without surgery, drugs or steroids.',
+    },
+    {
+      question: 'Do you have a joint pain specialist in Kolkata?',
+      answer: 'Yes. Our joint pain treatment in Kolkata covers knee, hip, shoulder and spine joints affected by osteoarthritis, bursitis, tendonitis and frozen shoulder. A 60+ biomarker panel identifies the inflammatory and muscle-degeneration drivers before treatment begins.',
     },
     {
       question: 'Do you have a neck pain doctor in Kolkata?',
@@ -1027,11 +1099,15 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'Is slipped disc treatment in Kolkata available without surgery?',
-      answer: 'Yes. OPTM Healthcare offers non-surgical slipped disc treatment in Kolkata that heals the disc naturally. Our protocol focuses on reducing inflammation and restoring disc height without surgery, drugs, or steroids.',
+      answer: 'Yes. OPTM Healthcare offers non-surgical slipped disc treatment in Kolkata that heals the disc naturally. Our protocol focuses on reducing inflammation and restoring disc height without surgery, drugs or steroids.',
     },
     {
-      question: 'How do I book an appointment?',
-      answer: 'Call +91-33-4008-5555 or book online.',
+      question: 'Do I need to live near Gariahat to visit the OPTM Kolkata clinic?',
+      answer: 'No. The clinic is on Rash Behari Avenue in Gariahat, but patients travel from across Kolkata and West Bengal. It is reachable from Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens, Behala, Salt Lake, New Town, Howrah and Dum Dum, and the area is served by bus and metro connections.',
+    },
+    {
+      question: 'How do I book an appointment at OPTM Kolkata?',
+      answer: 'Call +91-33-4008-5555 or book online. Same-week appointments are usually available at the Gariahat clinic.',
     },
   ],
   '/panchkula': [

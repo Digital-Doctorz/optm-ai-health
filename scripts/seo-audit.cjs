@@ -97,7 +97,11 @@ function collectJsonLdIds(value, ids = []) {
     return ids;
   }
   if (!value || typeof value !== 'object') return ids;
-  if (typeof value['@id'] === 'string' && value['@id']) ids.push(value['@id']);
+  // `{"@id": "..."}` is a JSON-LD *reference* to a node defined elsewhere, not
+  // a second definition of it. Only node definitions count for duplicate checks.
+  const keys = Object.keys(value).filter(key => key !== '@context');
+  const isReference = keys.length === 1 && keys[0] === '@id';
+  if (!isReference && typeof value['@id'] === 'string' && value['@id']) ids.push(value['@id']);
   Object.values(value).forEach(item => collectJsonLdIds(item, ids));
   return ids;
 }

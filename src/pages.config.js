@@ -1,30 +1,30 @@
 import React from 'react';
 /**
  * pages.config.js - Page routing configuration
- * 
+ *
  * This file is AUTO-GENERATED. Do not add imports or modify PAGES manually.
  * Pages are auto-registered when you create files in the ./pages/ folder.
- * 
+ *
  * THE ONLY EDITABLE VALUE: mainPage
  * This controls which page is the landing page (shown when users visit the app).
- * 
+ *
  * Example file structure:
- * 
+ *
  *   const HomePage = React.lazy(() => import('./pages/HomePage'));
  *   const Dashboard = React.lazy(() => import('./pages/Dashboard'));
  *   const Settings = React.lazy(() => import('./pages/Settings'));
- *   
+ *
  *   export const PAGES = {
  *       "HomePage": HomePage,
  *       "Dashboard": Dashboard,
  *       "Settings": Settings,
  *   }
- *   
+ *
  *   export const pagesConfig = {
  *       mainPage: "HomePage",
  *       Pages: PAGES,
  *   };
- * 
+ *
  * Example with Layout (wraps all pages):
  *
  *   const Home = React.lazy(() => import('./pages/Home'));
@@ -118,6 +118,14 @@ const qiSpineVsOptm = React.lazy(() => import('./pages/qi-spine-vs-optm'));
 const dpmcVsOptm = React.lazy(() => import('./pages/dpmc-vs-optm'));
 const jivaAyurvedaVsOptm = React.lazy(() => import('./pages/jiva-ayurveda-vs-optm'));
 const muscleJointConnectionOsteoarthritis = React.lazy(() => import('./pages/muscle-joint-connection-osteoarthritis'));
+const chronicBackPainTreatmentKolkata = React.lazy(() => import('./pages/chronic-back-pain-treatment-kolkata'));
+const frozenShoulderTherapyKolkata = React.lazy(() => import('./pages/frozen-shoulder-therapy-kolkata'));
+const sciaticaTreatmentKolkata = React.lazy(() => import('./pages/sciatica-treatment-kolkata'));
+const kneePainTreatmentKolkata = React.lazy(() => import('./pages/knee-pain-treatment-kolkata'));
+const chronicBackPainTreatmentDelhi = React.lazy(() => import('./pages/chronic-back-pain-treatment-delhi'));
+const frozenShoulderTherapyDelhi = React.lazy(() => import('./pages/frozen-shoulder-therapy-delhi'));
+const sciaticaTreatmentDelhi = React.lazy(() => import('./pages/sciatica-treatment-delhi'));
+const kneePainTreatmentDelhiNew = React.lazy(() => import('./pages/knee-pain-treatment-delhi'));
 import __Layout from './Layout.jsx';
 
 
@@ -202,6 +210,14 @@ export const PAGES = {
     "dpmc-vs-optm": dpmcVsOptm,
     "jiva-ayurveda-vs-optm": jivaAyurvedaVsOptm,
     "muscle-joint-connection-osteoarthritis": muscleJointConnectionOsteoarthritis,
+    "chronic-back-pain-treatment-kolkata": chronicBackPainTreatmentKolkata,
+    "frozen-shoulder-therapy-kolkata": frozenShoulderTherapyKolkata,
+    "sciatica-treatment-kolkata": sciaticaTreatmentKolkata,
+    "knee-pain-treatment-kolkata": kneePainTreatmentKolkata,
+    "chronic-back-pain-treatment-delhi": chronicBackPainTreatmentDelhi,
+    "frozen-shoulder-therapy-delhi": frozenShoulderTherapyDelhi,
+    "sciatica-treatment-delhi": sciaticaTreatmentDelhi,
+    "knee-pain-treatment-delhi": kneePainTreatmentDelhiNew,
 }
 
 export const pagesConfig = {

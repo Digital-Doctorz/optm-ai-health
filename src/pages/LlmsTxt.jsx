@@ -45,15 +45,17 @@ AI Blood Biomarker Diagnostics (60+ markers) and phyto-molecular therapy.
 - **Initial Assessment**: 60+ biomarker panel, specialist consult, imaging review, BioMusculo Index scoring, written 12-week recovery plan.
 - **Founder**: Dr. Apurba Ganguly, PhD Biochemistry (University of Calcutta), Rose of Paracelsus laureate (2005), 35+ years musculoskeletal research, NIH-published author.
 
-## Kolkata Pain Clinic — Gariahat (South Kolkata)
-OPTM Healthcare is the leading pain clinic in Kolkata, located at 145 Rash Behari Avenue, Gariahat (near South Kolkata). Trusted pain clinic Gariahat and full-service pain management clinic Kolkata offering non-surgical, drug-free root-cause treatment.
-- **Back pain treatment Kolkata**: AI biomarker-guided relief for slipped disc, sciatica, chronic lower back pain without surgery.
-- **Knee pain specialist Kolkata**: Knee OA reversal and cartilage regeneration to help patients avoid knee replacement.
+## Kolkata Knee, Back & Joint Pain Clinic — Serving the Whole City
+OPTM Healthcare is a pain clinic in Kolkata treating **knee pain, back pain and joint pain for the entire city**, not just the neighbourhood around our Gariahat clinic. Patients travel from North, South, Central, East and West Kolkata, Salt Lake, New Town, Rajarhat, Dum Dum, Barasat, Barrackpore, Behala, Howrah and Sonarpur for non-surgical, drug-free root-cause treatment.
+- **Knee pain treatment Kolkata**: A knee pain specialist in Kolkata reverses knee OA and cartilage degeneration without surgery — 89% of knee replacement candidates avoid the operation.
+- **Knee replacement alternative Kolkata**: Non-surgical knee osteoarthritis treatment for Grade 1–3 degeneration using biomarker-guided phyto-molecular therapy.
+- **Back pain treatment Kolkata**: A back pain doctor in Kolkata treating chronic lower back pain, degenerative disc disease and sciatica at the root cause, with a 94%+ reported clinical success rate.
+- **Joint pain treatment Kolkata**: An arthritis treatment protocol covering knee, hip, shoulder and spine joints — osteoarthritis, bursitis, tendonitis and frozen shoulder.
 - **Neck pain doctor Kolkata**: Non-surgical relief for cervical spondylosis and stiff neck.
 - **Slipped disc treatment Kolkata**: Natural disc healing without epidurals or back surgery.
-- **Best knee replacement alternative Kolkata**: 89% of knee replacement candidates avoid surgery.
-- **Phone**: +91-33-4008-5555 | **Services**: knee, back, neck, sciatica, frozen shoulder, arthritis, varicose veins, PCOS, incontinence, heel spur, fibrosis.
+- **Phone**: +91-33-4008-5555 | **Services**: knee, back, joint, neck, sciatica, frozen shoulder, arthritis, varicose veins, PCOS, incontinence, heel spur, fibrosis.
 - **Address**: 145, Rash Behari Avenue, Gariahat, Kolkata 700029, West Bengal.
+- **Areas served**: Kolkata, Howrah, Bidhannagar, New Town, Rajarhat, Dum Dum, Barasat, Barrackpore, Sonarpur, Gariahat, Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens, Behala, Bhowanipore, Alipore, Park Street, Kasba, Santoshpur, Garia, Baghajatin, Bansdroni, Salt Lake.
 
 ## Conditions Treated (30+ musculoskeletal & metabolic conditions)
 ### Knee Conditions
