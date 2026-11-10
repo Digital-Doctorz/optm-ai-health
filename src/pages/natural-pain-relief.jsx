@@ -132,7 +132,7 @@ export default function NaturalPainReliefPage() {
             <div className="flex flex-wrap justify-center items-center gap-6 text-sm text-gray-600">
               <div className="flex items-center">
                 <Shield className="w-4 h-4 text-green-600 mr-2" />
-                <span>Ministry of AYUSH Approved</span>
+                <span>Recognised by the Ministry of AYUSH</span>
               </div>
               <div className="flex items-center">
                 <Award className="w-4 h-4 text-green-600 mr-2" />
@@ -140,7 +140,7 @@ export default function NaturalPainReliefPage() {
               </div>
               <div className="flex items-center">
                 <CheckCircle className="w-4 h-4 text-green-600 mr-2" />
-                <span>92% Success Rate</span>
+                <span>89% avoided surgery in a documented cohort</span>
               </div>
             </div>
           </motion.div>
@@ -308,7 +308,7 @@ export default function NaturalPainReliefPage() {
                   </li>
                   <li className="flex items-center">
                     <CheckCircle className="w-5 h-5 text-green-600 mr-2" />
-                    Zero side effects guarantee
+                    Non-surgical plan, with screening first
                   </li>
                 </ul>
               </div>

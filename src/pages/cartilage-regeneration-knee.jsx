@@ -176,7 +176,7 @@ export default function CartilageRegenerationKnee() {
         qaPairs={[
           { question: "Can knee cartilage be repaired without surgery?", answer: "Yes, for Grade 1–3 cartilage damage. OPTM Healthcare's phyto-molecular protocol uses clinically tested plant compounds (AKBA boswellic acids, curcumin-phospholipid complexes) to reduce inflammation and activate cartilage cell repair. MRI-visible results at 12–16 weeks." },
           { question: "What is the fastest way to repair knee cartilage naturally?", answer: "The fastest evidence-based approach is pharmaceutical-grade phyto-molecular therapy combined with biomarker-guided metabolic correction and targeted muscle rehabilitation. Pain relief begins in 2–3 weeks. Structural repair is MRI-visible by Week 12." },
-          { question: "Where can I get knee cartilage treatment near me?", answer: "OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book an assessment for full biomarker testing." },
+          { question: "Where can I get knee cartilage treatment near me?", answer: "OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (+91-99886-23407). Book an assessment for full biomarker testing." },
         ]}
       />
 

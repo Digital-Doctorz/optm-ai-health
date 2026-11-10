@@ -152,7 +152,7 @@ export default function MedicalSafetyDisclaimer({
 
         <div className="mt-4 pt-4 border-t border-gray-300 flex items-center justify-between flex-wrap gap-3">
           <div className="text-xs text-gray-600">
-            Ministry of AYUSH Accredited | EMA Rose of Paracelsus Award Recipient
+            Recognised by the Ministry of AYUSH | EMA Rose of Paracelsus Award Recipient
           </div>
           <div className="text-xs text-gray-600">
             For clinic credentials: <a href="/expertise" className="text-blue-600 hover:underline">View Medical Team</a>

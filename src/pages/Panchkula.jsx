@@ -176,7 +176,7 @@ export default function Panchkula() {
     },
     {
       question: "Do you have Sunday appointments available?",
-      answer: "Yes. Sunday 9:00 AM to 2:00 PM. Monday to Saturday 9:00 AM to 7:00 PM. Call +91-99886-23407 and we will find a slot that does not require you to take a full day off."
+      answer: "No. The Panchkula clinic is open Monday to Saturday, 9:30 AM to 6:30 PM, and closed on Sunday. Call +91-99886-23407 to book."
     },
     {
       question: "Is there a knee pain specialist in Chandigarh Tricity who does not operate?",

@@ -866,7 +866,7 @@ export default function AIPainDiagnosisTest() {
                 {
                   city: "Kolkata",
                   address: "145, Rash Behari Avenue, Gariahat",
-                  phone: "+91-33-4008-5555"
+                  phone: "+91-9555-9555-95"
                 },
                 {
                   city: "Panchkula",

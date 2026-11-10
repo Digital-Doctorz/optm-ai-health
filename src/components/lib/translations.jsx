@@ -1289,10 +1289,10 @@ export const translations = {
         pa: "EMA ਮਾਨਤਾ ਪ੍ਰਾਪਤ"
       },
       trust3: {
-        en: "Ministry of AYUSH Approved",
-        hi: "आयुष मंत्रालय अनुमोदित",
-        bn: "আয়ুষ মন্ত্রণালয় অনুমোদিত",
-        pa: "ਆਯੁਸ਼ ਮੰਤਰਾਲੇ ਦੁਆਰਾ ਪ੍ਰਵਾਨਿਤ"
+        en: "Recognised by the Ministry of AYUSH",
+        hi: "आयुष मंत्रालय द्वारा मान्यता प्राप्त",
+        bn: "আয়ুষ মন্ত্রণালয় স্বীকৃত",
+        pa: "ਆਯੁਸ਼ ਮੰਤਰਾਲੇ ਵੱਲੋਂ ਮਾਨਤਾ ਪ੍ਰਾਪਤ"
       }
     },
     teamSection: {
@@ -1595,7 +1595,7 @@ export const translations = {
         pa: "ਰੋਜ਼ ਆਫ਼ ਪੈਰਾਸੇਲਸਸ ਪੁਰਸਕਾਰ - ਯੂਰੋਪੀਅਨ ਮੈਡੀਕਲ ਐਸੋਸਿਏਸ਼ਨ"
       },
       recognition2: {
-        en: "Ministry of AYUSH Accreditation",
+        en: "Recognised by the Ministry of AYUSH",
         hi: "आयुष मंत्रालय मान्यता",
         bn: "আযুষ মন্ত্রণালয় স্বীকৃতি",
         pa: "ਆયੁਸ ਮੰਤਰਾਲਾ ਮਾਨਤਾ"
@@ -2793,10 +2793,10 @@ export const translations = {
         pa: "Where can I get phyto-molecular therapy near me in India?"
       },
       paaA6: {
-        en: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
-        hi: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
-        bn: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
-        pa: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan."
+        en: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
+        hi: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
+        bn: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
+        pa: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan."
       },
       voiceTitle: {
         en: "Quick Answers (Voice Search)",
@@ -2835,10 +2835,10 @@ export const translations = {
         pa: "Where can I get natural joint pain treatment near me?"
       },
       voiceA3: {
-        en: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
-        hi: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
-        bn: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
-        pa: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-33-4008-5555), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments."
+        en: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-9555-9555-95), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
+        hi: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-9555-9555-95), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
+        bn: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-9555-9555-95), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
+        pa: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-9555-9555-95), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments."
       },
       clinicLink: {
         en: "Phytotherapy Clinic →",
@@ -5965,7 +5965,7 @@ export const translations = {
         pa: "ਫਰੋਜ਼ਨ ਸ਼ੋਲਡਰ ਨੂੰ ਸਮਝਣਾ"
       },
       overviewDesc: {
-        en: "Frozen shoulder (adhesive capsulitis) is a capsule that has thickened and stuck. You cannot raise the arm to dress, reach a shelf, or sleep on that side. Night pain is often the first thing patients in South Kolkata mention. At OPTM Healthcare, 145 Rash Behari Avenue, Gariahat, we treat the fibrosis inside the capsule — not with a steroid shot as the only plan. Night pain often eases within 14 days. Range of motion is rebuilt over weeks with phytotherapy and Movement RX. Call +91-33-4008-5555.",
+        en: "Frozen shoulder (adhesive capsulitis) is a capsule that has thickened and stuck. You cannot raise the arm to dress, reach a shelf, or sleep on that side. Night pain is often the first thing patients in South Kolkata mention. At OPTM Healthcare, 145 Rash Behari Avenue, Gariahat, we treat the fibrosis inside the capsule — not with a steroid shot as the only plan. Night pain often eases within 14 days. Range of motion is rebuilt over weeks with phytotherapy and Movement RX. Call +91-9555-9555-95.",
         hi: "आपके कंधे के जोड़ में कठोरता और दर्द की विशेषता वाली स्थिति।",
         bn: "আপনার কাঁধের জয়েন্টে শক্ত হওয়া এবং ব্যথার দ্বারা চিহ্নিত একটি অবস্থা।",
         pa: "ਤੁਹਾਡੇ ਮੋਢੇ ਦੇ ਜੋੜ ਵਿੱਚ ਕਠੋਰਤਾ ਅਤੇ ਦਰਦ ਦੁਆਰਾ ਦਰਸਾਈ ਗਈ ਸਥਿਤੀ।"
