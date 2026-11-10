@@ -75,9 +75,9 @@ export default function KolkataOsteoarthritisClinic() {
           q: "What is the cost of the initial diagnostic assessment?", 
           a: "The initial diagnostic assessment includes a physical checkup, medical consultation, and BioMusculo Index muscle age mapping at a flat rate." 
         },
-        { 
-          q: "Is it really possible to avoid knee replacement surgery?", 
-          a: "For many people, yes. Clinical data shows 89% of patients with Grade 2, 3, and even bone-on-bone Grade 4 knee osteoarthritis avoided the total knee replacement they had been advised." 
+        {
+          q: "Is it really possible to avoid knee replacement surgery?",
+          a: "For many people, yes. In our 2019–2024 cohort of 1,000+ Grade 1–3 knee OA patients advised knee replacement, 89% avoided it through our protocol (OPTM internal audit). Grade 4 bone-on-bone disease may require surgical evaluation."
         },
         { 
           q: "How long does the treatment protocol take?", 
@@ -115,7 +115,7 @@ export default function KolkataOsteoarthritisClinic() {
             <VoiceSearchQA
               questions={[
                 { question: "Where is the best osteoarthritis clinic in Kolkata?", answer: "OPTM Healthcare at 145 Rash Behari Avenue, Gariahat, Kolkata 700029. Near Gariahat Crossing. Accessible from Ballygunge, Dhakuria, Tollygunge, Jadavpur, and Lake Gardens." },
-                { question: "Can I avoid knee replacement surgery in Kolkata?", answer: "Yes. In OPTM's documented 1,000+ patient Grade 1–3 knee cohort (2019–2024), 89% avoided knee replacement surgery through a protocol combining AI diagnostics and phytotherapy. Grade 4 bone-on-bone disease may require surgical evaluation." },
+                { question: "Can I avoid knee replacement surgery in Kolkata?", answer: "Yes. In OPTM's 2019–2024 cohort of 1,000+ Grade 1–3 knee OA patients advised knee replacement, 89% avoided it through our protocol combining AI diagnostics and phytotherapy (OPTM internal audit). Grade 4 bone-on-bone disease may require surgical evaluation." },
                 { question: "How long does knee OA treatment take?", answer: "The full cycle is 12 weeks. Most patients notice less joint pain, swelling, and morning stiffness in the first 2–3 weeks." },
                 { question: "Does OPTM Kolkata offer the same treatment as Delhi?", answer: "Yes. All OPTM clinics (Delhi, Kolkata, Panchkula) offer the same AI biomarker diagnostics and phyto-molecular protocol." }
               ]}

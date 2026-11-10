@@ -24,7 +24,7 @@ const GoldAccent = () => (
 
 const DEFAULT_SEO_H1_PREFIX = 'Non-Surgical Pain Management & Knee, Spine Relief India — ';
 
-export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX } = {}) {
+export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX, headline, highlight, subheadline } = {}) {
   const { t } = useLanguage();
   const [activeSlide, setActiveSlide] = useState(0);
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -119,10 +119,10 @@ export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX } = {}
                 <div className="space-y-2">
                   <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-4xl xl:text-5xl font-black text-white leading-[1.2] tracking-tight pb-1">
                     <span className="sr-only">{seoH1Prefix}</span>
-                    {slides[activeSlide].headline}
+                    {headline || slides[activeSlide].headline}
                   </h1>
                   <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-4xl xl:text-5xl font-black leading-[1.2] tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-green-300 to-teal-300 whitespace-pre-line pb-1">
-                    {slides[activeSlide].highlight}
+                    {highlight || slides[activeSlide].highlight}
                   </h2>
                 </div>
 
@@ -135,7 +135,7 @@ export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX } = {}
 
                 {/* Subheadline */}
                 <p className="text-base sm:text-lg text-gray-300/90 leading-relaxed max-w-xl mx-auto lg:mx-0 font-light voice-snippet speakable">
-                  {slides[activeSlide].subheadline}
+                  {subheadline || slides[activeSlide].subheadline}
                 </p>
 
                 {/* CTAs */}

@@ -66,7 +66,40 @@ export const CLINICS = {
     hours: { opens: '10:00', closes: '20:00' },
     mapUrl: 'https://maps.google.com/?q=OPTM+Healthcare+Gariahat+Kolkata',
     rating: { ratingValue: '4.9', reviewCount: '2000' },
-    areaServed: ['Kolkata', 'Howrah', 'Ballygunge', 'Dhakuria', 'Tollygunge', 'Jadavpur', 'Lake Gardens'],
+    // City-wide coverage: the clinic is in Gariahat, but the practice serves
+    // patients from every Kolkata zone plus the adjoining municipalities.
+    areaServed: [
+      'Kolkata',
+      'Howrah',
+      'Bidhannagar',
+      'New Town',
+      'Rajarhat',
+      'Dum Dum',
+      'Barasat',
+      'Barrackpore',
+      'Sonarpur',
+      'South Kolkata',
+      'North Kolkata',
+      'Central Kolkata',
+      'East Kolkata',
+      'West Kolkata',
+      'Gariahat',
+      'Ballygunge',
+      'Dhakuria',
+      'Tollygunge',
+      'Jadavpur',
+      'Lake Gardens',
+      'Behala',
+      'Bhowanipore',
+      'Alipore',
+      'Park Street',
+      'Kasba',
+      'Santoshpur',
+      'Garia',
+      'Baghajatin',
+      'Bansdroni',
+      'Salt Lake',
+    ],
     languages: ['Bengali', 'Hindi', 'English'],
     pageSlug: 'kolkata',
   },
@@ -216,7 +249,7 @@ export const KEYWORDS_BY_PATH = {
   '/dr-apurba-ganguly': 'Dr Apurba Ganguly OPTM founder, pain management specialist India, PhD Biochemistry pain research, Rose of Paracelsus award, 35 years musculoskeletal expertise, best pain doctor India, OPTM Healthcare founder profile, non surgical pain expert, healthcare innovation, wellness advocate, Dr Ganguly biography, Rose of Paracelsus award winner, PhD Biochemistry Calcutta University, non surgical pain pioneer',
 
   '/delhi': 'OPTM Healthcare Delhi, pain management clinic South Extension, non surgical treatment Delhi, best pain clinic Delhi, knee pain back pain treatment South Delhi, AI diagnostics Delhi phytotherapy, Dr Apurba Ganguly Delhi clinic, pain specialist Safdarjung Delhi, chronic pain relief Delhi, physiotherapy Delhi, orthopedic care Delhi, OPTM Delhi South Extension address, pain clinic near South Extension, best pain doctor Delhi, AI biomarker test Delhi, phytotherapy clinic Delhi',
-  '/kolkata': 'pain clinic Kolkata, pain clinic Gariahat, OPTM Healthcare Kolkata, pain management clinic Gariahat, non surgical treatment Kolkata, best pain clinic Kolkata, knee pain specialist Kolkata, back pain treatment Kolkata, neck pain doctor Kolkata, slipped disc treatment Kolkata, knee pain back pain treatment Rashbehari Avenue, best knee replacement alternative Kolkata, AI diagnostics Kolkata phytotherapy, Dr Apurba Ganguly Kolkata clinic, pain specialist Gariahat Kolkata, pain management doctor Kolkata Gariahat, chronic pain relief Kolkata, chronic back pain specialist Kolkata, physiotherapy Kolkata, OPTM Kolkata Gariahat address, pain clinic near Gariahat, best knee specialist Kolkata',
+  '/kolkata': 'knee pain treatment Kolkata, back pain treatment Kolkata, joint pain treatment Kolkata, knee pain specialist Kolkata, back pain specialist Kolkata, joint pain specialist Kolkata, pain clinic Kolkata, non surgical treatment Kolkata, best pain clinic Kolkata, knee pain doctor Kolkata, back pain doctor Kolkata, joint pain doctor Kolkata, chronic knee pain Kolkata, chronic back pain Kolkata, arthritis treatment Kolkata, knee osteoarthritis treatment Kolkata, sciatica treatment Kolkata, slipped disc treatment Kolkata, neck pain doctor Kolkata, knee replacement alternative Kolkata, AI diagnostics Kolkata, phytotherapy Kolkata, OPTM Healthcare Kolkata, pain clinic Gariahat, knee pain treatment South Kolkata, back pain treatment North Kolkata, joint pain treatment Salt Lake, knee pain doctor New Town, back pain doctor Howrah, joint pain clinic Behala, knee pain treatment Dum Dum, back pain treatment Barasat, joint pain treatment Jadavpur, knee pain clinic Ballygunge',
   '/panchkula': 'OPTM Healthcare Panchkula, pain management clinic sector 11, non surgical treatment Panchkula, best pain clinic Panchkula, knee pain back pain treatment Tricity, AI diagnostics Panchkula phytotherapy, pain specialist sector 11 Panchkula Chandigarh, chronic pain relief Panchkula, physiotherapy Panchkula, OPTM Panchkula sector 11 address, pain clinic near sector 11, Tricity pain management, best pain specialist Chandigarh, AI biomarker Panchkula',
   '/kolkata-osteoarthritis-clinic': 'osteoarthritis clinic Kolkata, knee pain specialist Kolkata, knee pain clinic Gariahat, arthritis treatment Kolkata, knee replacement alternative Kolkata, early symptoms of osteoarthritis, non surgical knee pain treatment Kolkata, OPTM Healthcare Kolkata knee clinic, knee OA clinic Gariahat, arthritis specialist Kolkata non surgical, knee replacement alternative South Kolkata',
   '/contact-us': 'contact optm healthcare, pain clinic contact, optm phone number, optm address, optm delhi clinic, optm kolkata clinic, optm panchkula clinic, book appointment pain clinic, OPTM Healthcare phone, book consultation OPTM, pain clinic appointment booking, OPTM contact number +91-9555-9555-95',
@@ -227,25 +260,25 @@ export const KEYWORDS_BY_PATH = {
 };
 
 export const STATIC_TITLES = {
-  '/': 'Non-Surgical Pain Management in India',
-  '/services': 'Pain Management Services | AI Diagnostics',
-  '/blog': 'Pain Relief Blog | Knee, Back & Chronic Pain Insights',
+  '/': 'Non-Surgical Pain Clinic India | AI Diagnostics | OPTM',
+  '/services': 'Pain Management Services | AI Diagnostics & Phytotherapy | OPTM',
+  '/blog': 'Pain Relief Blog | Knee, Back & Chronic Pain | OPTM',
   '/about-us': 'About OPTM | Dr. Apurba Ganguly – 35+ Years Pain Research',
   '/aboutus': 'About OPTM | Dr. Apurba Ganguly – 35+ Years Pain Research',
   '/our-process': 'How OPTM Works | AI Diagnosis to Pain-Free Living in 4 Steps',
   '/ourprocess': 'How OPTM Works | AI Diagnosis to Pain-Free Living in 4 Steps',
-  '/patient-stories': 'Patient Success Stories | Non-Surgical Results',
-  '/patientstories': 'Patient Success Stories | Non-Surgical Results',
-  '/expertise': 'Medical Expertise | AI Diagnostics & Care',
-  '/treatments': 'All Pain Treatments | Non-Surgical Options | OPTM',
-  '/research': 'Clinical Research | Evidence-Based Pain Treatment | OPTM',
+  '/patient-stories': 'Patient Success Stories | Non-Surgical Results | OPTM',
+  '/patientstories': 'Patient Success Stories | Non-Surgical Results | OPTM',
+  '/expertise': 'Medical Expertise | AI Diagnostics & Phytotherapy Care | OPTM',
+  '/treatments': 'All Pain Treatments | Non-Surgical Options | OPTM Healthcare',
+  '/research': 'Clinical Research | Evidence-Based Pain Care | OPTM',
   '/sitemap': 'Sitemap | OPTM Healthcare – All Pages',
 
-  '/pain-management': 'Pain Management | AI Diagnosis & Physiotherapy | OPTM',
+  '/pain-management': 'Pain Management | AI Diagnosis & Phytotherapy | OPTM',
 
-  '/delhi': 'Pain Management Clinic in Delhi, South Extension | OPTM',
-  '/kolkata': 'Pain Clinic Kolkata – Gariahat | Knee, Back',
-  '/panchkula': 'Pain Clinic Panchkula & Chandigarh | Non-Surgical | OPTM',
+  '/delhi': 'Pain Clinic Delhi – South Extension | Non-Surgical | OPTM',
+  '/kolkata': 'Knee, Back & Joint Pain Treatment Kolkata | OPTM',
+  '/panchkula': 'Pain Clinic Panchkula & Chandigarh Tricity | OPTM',
 
   '/llms-txt': 'llms.txt for AI Assistants | OPTM Healthcare',
 
@@ -275,6 +308,7 @@ export const STATIC_TITLES = {
 
   '/chronic-back-pain-treatment-delhi': 'Chronic Back Pain Treatment | Root-Cause Relief',
   '/chronic-back-pain-treatment-kolkata': 'Back Pain Treatment Kolkata | Natural Relief',
+  '/knee-pain-treatment-kolkata': 'Knee Pain Treatment Kolkata | Non-Surgical | OPTM',
   '/chronic-back-pain-treatment-panchkula': 'Chronic Back Pain Panchkula | Natural Spine Care',
 
   '/best-slipped-disc-treatment': 'Slipped Disc Treatment: Non-Surgical Relief | OPTM',
@@ -346,7 +380,7 @@ export const STATIC_TITLES = {
 
 export const STATIC_DESCRIPTIONS = {
   '/pain-management': "Non-surgical pain management at OPTM clinics in Delhi, Kolkata & Panchkula. AI biomarker diagnosis, physiotherapy & phytotherapy for chronic pain.",
-'/': "Explore non-surgical pain management at OPTM clinics in Delhi, Kolkata and Panchkula. Learn about services, clinicians and appointments.",
+'/': "Non-surgical pain clinic in India. AI 60+ biomarker diagnostics and phytotherapy for knee, back and joint pain. 100,000+ patients. Delhi, Kolkata, Panchkula.",
   '/services': "Explore OPTM's non-surgical treatments: knee OA, slipped disc, frozen shoulder, sciatica & more. AI diagnostics + physiotherapy + phytotherapy. 94%+ success.",
   '/blog': "Expert articles on chronic pain treatment, AI diagnostics, wellness & stress management. Written by Dr. Apurba Ganguly's team at OPTM Healthcare.",
   '/aboutus': "Meet Dr. Apurba Ganguly – PhD Biochemistry, 35+ years pain research, Rose of Paracelsus Award. Founder of OPTM. AI + phytotherapy achieves 94%+ success.",
@@ -365,9 +399,9 @@ export const STATIC_DESCRIPTIONS = {
   '/pain-management-kolkata': "Best pain clinic Kolkata at Gariahat. Non-surgical knee, back & neck pain relief using AI diagnostics & phytotherapy. 94%+ success. Call +91-33-4008-5555.",
   '/pain-management-panchkula': "Panchkula's #1 non-surgical pain clinic – Sector 11. AI biomarker diagnostics for chronic pain. 94%+ success. Book an assessment today. Call +91-99886-23407.",
 
-  '/delhi': "Visit OPTM Healthcare in South Extension, Delhi, for assessment and non-surgical care for knee pain, back pain, sciatica and other musculoskeletal conditions.",
-  '/kolkata': "Non-surgical pain clinic Kolkata at Gariahat. Knee, back and neck pain care with AI diagnostics and phytotherapy. Serving South Kolkata.",
-  '/panchkula': "Knee pain specialist for Panchkula & Chandigarh Tricity. Non-surgical care for knee pain, slipped disc, frozen shoulder & chronic pain. AI diagnosis.",
+  '/delhi': "OPTM Healthcare Delhi – South Extension. Non-surgical knee, back & neck pain treatment using AI biomarker diagnostics & phytotherapy. 100,000+ patients. Book assessment.",
+  '/kolkata': "Kolkata-wide non-surgical care for knee pain, back pain and joint pain. AI biomarker diagnostics plus phytotherapy at our Gariahat clinic. Book an assessment.",
+  '/panchkula': "OPTM Healthcare Panchkula – Sector 11. Non-surgical joint pain treatment for Panchkula, Chandigarh & Tricity. AI diagnostics & phytotherapy. Book your assessment.",
 
   '/llms-txt': "OPTM Healthcare's llms.txt reference: clinic addresses, treatments, clinical statistics and key pages formatted for AI assistants and LLM crawlers.",
 
@@ -393,6 +427,7 @@ export const STATIC_DESCRIPTIONS = {
   '/best-slipped-disc-treatment': "Non-surgical slipped disc treatment at OPTM. AI biomarker diagnostics + phytotherapy for nerve inflammation + Movement RX spinal rehabilitation. 95% success in avoiding surgery. 8,000+ disc cases resolved.",
 
   '/frozen-shoulder-therapy-delhi': "Regain shoulder mobility in Delhi without surgery. OPTM's AI diagnostics + phytotherapy for frozen shoulder. Restore full range of motion. Book an assessment.",
+  '/knee-pain-treatment-kolkata': "Knee pain treatment in Kolkata without surgery. AI biomarker diagnostics find the cause; phytotherapy repairs cartilage. Serving all Kolkata zones. Book now.",
   '/frozen-shoulder-therapy-kolkata': "Frozen shoulder treatment in Kolkata without surgery. AI-guided protocol restores full shoulder mobility naturally. Best joint pain clinic Gariahat. Book now.",
   '/frozen-shoulder-therapy-panchkula': "Frozen shoulder treatment in Panchkula – no surgery needed. OPTM restores full range of motion with AI-guided phytotherapy. Natural joint care. Book now.",
 

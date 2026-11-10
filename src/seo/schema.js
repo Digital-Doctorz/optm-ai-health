@@ -19,6 +19,50 @@ import {
 } from './constants.js';
 import { canonicalUrl, normalizePath, toCanonicalPath, STATIC_TITLES, STATIC_DESCRIPTIONS } from './constants.js';
 
+/* --------------------------- Area-served helpers ------------------------ */
+
+// Neighbourhoods, municipal wards and metros must not be typed as
+// schema.org/City. Real cities stay `City`; Kolkata's borough-level zones use
+// `AdministrativeArea`; every other locality is a `Place`.
+const CITY_AREAS = new Set([
+  'Kolkata', 'Howrah', 'New Delhi', 'Delhi', 'Panchkula', 'Chandigarh',
+  'Bidhannagar', 'New Town', 'Rajarhat', 'Dum Dum', 'Barasat', 'Barrackpore',
+  'Sonarpur', 'Gurgaon', 'Gurugram', 'Noida', 'Faridabad', 'Zirakpur', 'Ambala',
+]);
+
+const ADMINISTRATIVE_AREAS = new Set([
+  'South Kolkata', 'North Kolkata', 'Central Kolkata', 'East Kolkata', 'West Kolkata',
+]);
+
+function areaServedEntity(name) {
+  const type = CITY_AREAS.has(name)
+    ? 'City'
+    : ADMINISTRATIVE_AREAS.has(name)
+      ? 'AdministrativeArea'
+      : 'Place';
+  return { '@type': type, name };
+}
+
+export function toAreaServed(values = []) {
+  return values.map(areaServedEntity);
+}
+
+// The /kolkata hub targets everyone in the city living with knee, back or joint
+// pain — not only the Gariahat clinic catchment. These entities drive the
+// page-level `about` graph so AI answer engines and Google understand the
+// city-wide scope.
+const KOLKATA_PAIN_CONDITIONS = [
+  { '@type': 'MedicalCondition', name: 'Knee Pain', alternateName: 'Gonarthralgia' },
+  { '@type': 'MedicalCondition', name: 'Back Pain', alternateName: 'Dorsalgia' },
+  { '@type': 'MedicalCondition', name: 'Joint Pain', alternateName: 'Arthralgia' },
+  { '@type': 'MedicalCondition', name: 'Knee Osteoarthritis', alternateName: 'Degenerative Knee Joint Disease' },
+  { '@type': 'MedicalCondition', name: 'Chronic Lower Back Pain' },
+  { '@type': 'MedicalCondition', name: 'Sciatica', alternateName: 'Lumbar Radiculopathy' },
+  { '@type': 'MedicalCondition', name: 'Slipped Disc', alternateName: 'Herniated Disc' },
+  { '@type': 'MedicalCondition', name: 'Cervical Spondylosis' },
+  { '@type': 'MedicalCondition', name: 'Frozen Shoulder', alternateName: 'Adhesive Capsulitis' },
+];
+
 /* ----------------------------- Organization ----------------------------- */
 
 export function getOrganizationSchema() {
@@ -152,6 +196,21 @@ export function getWebPageSchema(path, pageData = {}) {
     pageSchema.mainEntity = { '@type': 'Dataset' };
   }
 
+  // City hub: the primary entity speaks to the whole of Kolkata, not just the
+  // Gariahat neighbourhood where the clinic sits.
+  if (p === '/kolkata') {
+    const kolkata = CLINICS.kolkata;
+    pageSchema.about = KOLKATA_PAIN_CONDITIONS;
+    pageSchema.audience = {
+      '@type': 'Patient',
+      audienceType: 'Adults across Kolkata living with knee pain, back pain or joint pain',
+      geographicArea: { '@type': 'City', name: 'Kolkata' },
+    };
+    pageSchema.areaServed = toAreaServed(kolkata.areaServed);
+    pageSchema.provider = { '@id': `${SITE_BASE_URL}/${kolkata.pageSlug}#clinic` };
+    pageSchema.mainEntity = { '@id': `${SITE_BASE_URL}/${kolkata.pageSlug}#clinic` };
+  }
+
   return pageSchema;
 }
 
@@ -268,7 +327,7 @@ export function getClinicSchema(locationKey) {
   if (!c) return null;
   const keywordDescriptions = {
     kolkata:
-      `${c.shortName} — Best pain clinic Kolkata and pain management clinic Kolkata. Non-surgical back pain treatment, knee pain specialist, neck pain doctor and slipped disc treatment in Kolkata. AI-powered diagnostics and evidence-based phyto-molecular therapy. 89%+ surgery avoidance rate.`,
+      `${c.shortName} — Non-surgical knee pain, back pain and joint pain treatment for the whole of Kolkata. AI-powered 60+ biomarker diagnostics and evidence-based phyto-molecular therapy with an 89%+ surgery avoidance rate. Patients travel to the Gariahat clinic from North, South, Central, East and West Kolkata, Salt Lake, New Town, Howrah and across West Bengal.`,
     delhi:
       `${c.shortName} — AI-powered diagnostics and evidence-based non-surgical pain treatment. 89%+ surgery avoidance rate.`,
     panchkula:
@@ -313,9 +372,28 @@ export function getClinicSchema(locationKey) {
         closes: c.hours.closes,
       },
     ],
-    areaServed: c.areaServed.map((name) => ({ '@type': 'City', name })),
+    areaServed: toAreaServed(c.areaServed),
     availableLanguage: c.languages,
-    
+    ...(locationKey === 'kolkata'
+      ? {
+          knowsAbout: [
+            'Knee pain treatment Kolkata',
+            'Back pain treatment Kolkata',
+            'Joint pain treatment Kolkata',
+            'Knee osteoarthritis treatment',
+            'Sciatica treatment',
+            'Slipped disc treatment',
+            'Cervical spondylosis treatment',
+            'Frozen shoulder therapy',
+          ],
+          audience: {
+            '@type': 'Patient',
+            audienceType: 'People across Kolkata living with knee, back or joint pain',
+            geographicArea: { '@type': 'City', name: 'Kolkata' },
+          },
+        }
+      : {}),
+
     parentOrganization: { '@type': 'Organization', name: SITE_NAME },
     image: LOGO_URL,
   };
@@ -431,7 +509,7 @@ export function getServiceSchema({ name, description, url, areaServed = [], prov
       '@type': 'MedicalOrganization',
       name: provider,
     },
-    areaServed: areaServed.map((a) => ({ '@type': 'City', name: a })),
+    areaServed: toAreaServed(areaServed),
   };
 }
 
@@ -713,6 +791,43 @@ export const CONDITION_SCHEMA_MAP = {
 };
 
 export const PROCEDURE_SCHEMA_MAP = {
+  '/kolkata': {
+    name: 'Non-Surgical Knee, Back & Joint Pain Treatment in Kolkata',
+    description:
+      'City-wide non-surgical protocol for knee pain, back pain and joint pain. AI 60+ biomarker diagnostics identify the biological cause, then phyto-molecular therapy and Movement RX restore joint and spine function without surgery, steroids or injections.',
+    areaServed: [
+      'Kolkata',
+      'Howrah',
+      'Bidhannagar',
+      'New Town',
+      'Rajarhat',
+      'Dum Dum',
+      'Barasat',
+      'Barrackpore',
+      'Sonarpur',
+      'South Kolkata',
+      'North Kolkata',
+      'Central Kolkata',
+      'East Kolkata',
+      'West Kolkata',
+      'Gariahat',
+      'Ballygunge',
+      'Dhakuria',
+      'Tollygunge',
+      'Jadavpur',
+      'Lake Gardens',
+      'Behala',
+      'Bhowanipore',
+      'Alipore',
+      'Park Street',
+      'Kasba',
+      'Santoshpur',
+      'Garia',
+      'Baghajatin',
+      'Bansdroni',
+      'Salt Lake',
+    ],
+  },
   '/cartilage-regeneration-knee': {
     name: 'Non-Surgical Knee Cartilage Regeneration',
     description: 'Evidence-based protocol using bioactive phyto-compounds to stimulate chondrocyte activity and halt cartilage degradation.',
