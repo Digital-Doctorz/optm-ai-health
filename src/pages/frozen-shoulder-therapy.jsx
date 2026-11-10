@@ -5,7 +5,6 @@ import AppointmentModal from '@/components/AppointmentModal';
 import ServiceSchema from '@/components/ServiceSchema';
 import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle, Wind, ChevronDown
 } from 'lucide-react';
-import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
 export default function FrozenShoulderTherapyDelhi() {
@@ -91,7 +90,8 @@ export default function FrozenShoulderTherapyDelhi() {
   ];
 
   return (
-    <div className="bg-gray-50 min-h-screen">
+    <>
+      <div className="bg-gray-50 min-h-screen">
       {/* Header Banner */}
       <section className="bg-gradient-to-br from-indigo-600 to-blue-800 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -760,31 +760,7 @@ export default function FrozenShoulderTherapyDelhi() {
         ]}
         type="MedicalWebPage"
       />
-
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <MedicalSafetyDisclaimer
-          condition="frozen shoulder"
-          emergencySymptoms={[
-            "Sudden, severe shoulder pain with fever or redness",
-            "Shoulder pain following a fall or traumatic injury",
-            "Inability to move the arm at all (possible rotator cuff tear)",
-            "Pain accompanied by chest pain or difficulty breathing"
-          ]}
-          surgeryIndications={[
-            "Failed conservative treatment after 6-9 months",
-            "Severe adhesive capsulitis unresponsive to therapy",
-            "Concurrent rotator cuff tear requiring repair"
-          ]}
-          contraindications={[
-            "Active pregnancy — requires medical clearance",
-            "Recent shoulder surgery or fracture",
-            "Uncontrolled diabetes (HbA1c > 9%)",
-            "Active infection in the shoulder area"
-          ]}
-        />
-        
-      </div>
+</div>
 
       <ServiceSchema
         name="Frozen Shoulder Therapy Delhi"
@@ -799,12 +775,12 @@ export default function FrozenShoulderTherapyDelhi() {
         medicalSpecialty="Pain Management"
       />
 
-      <AppointmentModal 
-        isOpen={isBookingModalOpen} 
+      <AppointmentModal
+        isOpen={isBookingModalOpen}
         onClose={() => setIsBookingModalOpen(false)}
         defaultLocation="Delhi"
       />
-    </div>
+    </>
   );
 }
 

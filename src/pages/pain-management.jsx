@@ -301,22 +301,17 @@ export default function PainManagementNationalPage() {
         {/* E-E-A-T Components for AI Search & Trust Signals */}
         <SpeakableSchema />
 
-        {/* AI Search Optimized Quick Answers */}
-        <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
-          <div className="container mx-auto px-4">
-            <div className="max-w-3xl mx-auto">
-              <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Pain Management</h2>
-              <VoiceSearchQA
-                questions={[
-                  { question: "What is the best non-surgical treatment for chronic pain?", answer: "The most effective approach combines AI biomarker diagnostics to identify the root cause, phyto-molecular therapy to eliminate inflammation and repair tissue, and movement rehabilitation to restore function." },
+        
+{/* AI Search Optimized Quick Answers */}
+<VoiceSearchQA
+  questions={
+    [{ question: "What is the best non-surgical treatment for chronic pain?", answer: "The most effective approach combines AI biomarker diagnostics to identify the root cause, phyto-molecular therapy to eliminate inflammation and repair tissue, and movement rehabilitation to restore function." },
                   { question: "How does OPTM diagnose chronic pain differently?", answer: "We run 60+ biomarker tests through our AI model to find why you hurt, not just where. This achieves 97% diagnostic accuracy compared to standard MRI which only shows structure." },
                   { question: "How long does non-surgical pain treatment take?", answer: "Most patients feel 40–60% pain relief within 2–3 weeks. Full recovery typically takes 12–16 weeks of consistent therapy." },
-                  { question: "Where can I find non-surgical pain management in India?", answer: "OPTM Healthcare has clinics in Delhi, Kolkata, and Panchkula. All locations offer the same AI diagnostics and phyto-molecular protocol." }
-                ]}
-              />
-            </div>
-          </div>
-        </section>
+                  { question: "Where can I find non-surgical pain management in India?", answer: "OPTM Healthcare has clinics in Delhi, Kolkata, and Panchkula. All locations offer the same AI diagnostics and phyto-molecular protocol." }]
+  }
+/>
+
 
         {/* Specialized Treatments Section */}
         <section className="py-16 sm:py-20 bg-gray-50">

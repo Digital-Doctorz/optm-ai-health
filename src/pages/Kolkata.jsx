@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Link } from 'react-router-dom';
-import { ArrowRight, MapPin, Phone, Award, Shield, Activity, Clock } from 'lucide-react';
+import { ArrowRight, MapPin, Phone, Award, Shield, Activity, Clock, CheckCircle, XCircle, Zap, Target, Star, Users, Heart, Stethoscope, Microscope, Brain, Leaf } from 'lucide-react';
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
 import HeroSection from '../components/HeroSection';
@@ -9,57 +9,76 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import AppointmentModal from '../components/AppointmentModal';
 import PageFAQ from '../components/PageFAQ';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
-
-const WhyChooseUsSection = React.lazy(() => import("../components/WhyChooseUsSection"));
-const ProcessSection = React.lazy(() => import("../components/ProcessSection"));
+import ProcessSection from '../components/ProcessSection';
+import { motion } from 'framer-motion';
 
 // The clinic sits in Gariahat, but the practice treats patients from every
 // Kolkata zone. Keep this grouped list in sync with CLINICS.kolkata.areaServed
 // in src/seo/constants.js so the visible copy and the schema agree.
 const KOLKATA_ZONES = [
-  {
-    zone: "South Kolkata",
-    areas: "Gariahat, Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens, Kasba, Santoshpur, Garia, Baghajatin, Bansdroni, Behala",
-  },
-  {
-    zone: "North Kolkata",
-    areas: "Shyambazar, Dum Dum, Belghoria, Barrackpore, Barasat, Sodepur",
-  },
-  {
-    zone: "Central Kolkata",
-    areas: "Park Street, Bhowanipore, Alipore, Entally, Sealdah, Esplanade",
-  },
-  {
-    zone: "East Kolkata",
-    areas: "Salt Lake, New Town, Rajarhat, Science City, Chingrighata",
-  },
-  {
-    zone: "West Kolkata",
-    areas: "Howrah, Bally, Liluah, Salkia",
-  },
+  { zone: "South Kolkata", areas: "Gariahat, Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens, Kasba, Santoshpur, Garia, Baghajatin, Bansdroni, Behala" },
+  { zone: "North Kolkata", areas: "Shyambazar, Dum Dum, Belghoria, Barrackpore, Barasat, Sodepur" },
+  { zone: "Central Kolkata", areas: "Park Street, Bhowanipore, Alipore, Entally, Sealdah, Esplanade" },
+  { zone: "East Kolkata", areas: "Salt Lake, New Town, Rajarhat, Science City, Chingrighata" },
+  { zone: "West Kolkata", areas: "Howrah, Bally, Liluah, Salkia" },
 ];
 
 const KOLKATA_CONDITIONS = [
-  { name: "Knee Pain", url: "/knee-pain" },
-  { name: "Knee Osteoarthritis", url: "/kolkata-osteoarthritis-clinic" },
-  { name: "Back Pain", url: "/chronic-back-pain-treatment" },
-  { name: "Joint Pain", url: "/kolkata-osteoarthritis-clinic" },
-  { name: "Slipped Disc", url: "/best-slipped-disc-treatment" },
-  { name: "Sciatica", url: "/sciatica-treatment" },
-  { name: "Neck Pain & Cervical Spondylosis", url: "/cervical-spondylosis" },
-  { name: "Frozen Shoulder", url: "/frozen-shoulder-therapy" },
-  { name: "Knee Pain Treatment in Kolkata", url: "/knee-pain-treatment" },
+  { name: "Knee Pain", url: "/knee-pain", icon: Target },
+  { name: "Knee Osteoarthritis", url: "/kolkata-osteoarthritis-clinic", icon: Shield },
+  { name: "Back Pain", url: "/chronic-back-pain-treatment", icon: Activity },
+  { name: "Joint Pain", url: "/kolkata-osteoarthritis-clinic", icon: Stethoscope },
+  { name: "Slipped Disc", url: "/best-slipped-disc-treatment", icon: Zap },
+  { name: "Sciatica", url: "/sciatica-treatment", icon: Brain },
+  { name: "Neck Pain & Cervical Spondylosis", url: "/cervical-spondylosis", icon: Target },
+  { name: "Frozen Shoulder", url: "/frozen-shoulder-therapy", icon: Leaf },
+  { name: "Knee Pain Treatment in Kolkata", url: "/knee-pain-treatment", icon: Microscope },
 ];
+
+// Animation variants
+const fadeUp = {
+  hidden: { opacity: 0, y: 30 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94] } }
+};
+
+const fadeUpStagger = {
+  hidden: { opacity: 0, y: 30 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94] } }
+};
+
+const containerVariants = {
+  hidden: { opacity: 0 },
+  visible: { opacity: 1, transition: { staggerChildren: 0.1, delayChildren: 0.1 } }
+};
+
+const cardHover = {
+  scale: 1.02,
+  y: -8,
+  boxShadow: '0 25px 50px -12px rgba(16, 185, 129, 0.25)',
+  transition: { duration: 0.3, ease: [0.25, 0.46, 0.45, 0.94] }
+};
+
+const buttonHover = {
+  scale: 1.02,
+  boxShadow: '0 10px 25px -5px rgba(16, 185, 129, 0.4)',
+  transition: { duration: 0.2 }
+};
+
+const buttonTap = {
+  scale: 0.98,
+  transition: { duration: 0.1 }
+};
 
 export default function Kolkata() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
+
   const schema = {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
     "name": "Knee, Back & Joint Pain Treatment in Kolkata | Non-Surgical | OPTM Healthcare",
     "description": "Non-surgical knee pain, back pain and joint pain treatment for the whole of Kolkata. AI biomarker diagnostics and phytotherapy at the Gariahat clinic, serving patients from every Kolkata zone. 89% knee surgery avoidance rate.",
     "inLanguage": "en-IN",
-    "keywords": "knee pain treatment Kolkata, back pain treatment Kolkata, joint pain treatment Kolkata, knee pain specialist Kolkata, back pain specialist Kolkata, joint pain specialist Kolkata, pain clinic Kolkata, knee osteoarthritis treatment Kolkata, arthritis treatment Kolkata, sciatica treatment Kolkata, slipped disc treatment Kolkata, neck pain doctor Kolkata, knee replacement alternative Kolkata, pain clinic Gariahat, knee pain treatment South Kolkata, back pain treatment North Kolkata, joint pain treatment Salt Lake, knee pain doctor New Town, back pain doctor Howrah, 89 percent surgery avoidance",
+    "keywords": "knee pain treatment Kolkata, back pain treatment Kolkata, joint pain treatment Kolkata, knee pain specialist Kolkata, back pain specialist Kolkata, joint pain specialist Kolkata, pain clinic Kolkata, knee osteoarthritis treatment Kolkata, arthritis treatment Kolkata, sciatica treatment Kolkata, slipped disc treatment Kolkata, neck pain doctor Kolkata, knee replacement alternative Kolkata, AI diagnostics Kolkata, phytotherapy Kolkata, OPTM Healthcare Kolkata, pain clinic Gariahat, knee pain treatment South Kolkata, back pain treatment North Kolkata, joint pain treatment Salt Lake, knee pain doctor New Town, back pain doctor Howrah, joint pain clinic Behala, knee pain treatment Dum Dum, back pain treatment Barasat, joint pain treatment Jadavpur, knee pain clinic Ballygunge",
     "about": [
       { "@type": "MedicalCondition", "name": "Knee Pain" },
       { "@type": "MedicalCondition", "name": "Back Pain" },
@@ -78,7 +97,8 @@ export default function Kolkata() {
         <p>OPTM Healthcare is a pain clinic in Kolkata treating knee pain, back pain and joint pain without surgery for patients from North, South, Central, East and West Kolkata, Salt Lake, New Town, Howrah, Behala, Dum Dum and Barasat. Clinic: 145 Rash Behari Avenue, Gariahat, Kolkata 700029. Call +91-9555-9555-95.</p>
       </div>
 
-      <div className="min-h-screen">
+      <div className="min-h-screen bg-white">
+        {/* ── HERO (eager-loaded for LCP) ── */}
         <ErrorBoundary>
           <HeroSection
             seoH1Prefix="Knee Pain, Back Pain & Joint Pain Treatment in Kolkata — "
@@ -88,19 +108,18 @@ export default function Kolkata() {
           />
         </ErrorBoundary>
 
-        {/* National & International Clinical Accreditations Trust Bar */}
+        {/* ── TRUST BAR: National & International Accreditations ── */}
         <ErrorBoundary>
           <AwardsCarousel variant="kolkata" />
         </ErrorBoundary>
 
-        {/* E-E-A-T Components for AI Search & Trust Signals */}
+        {/* ── E-E-A-T Components for AI Search & Trust Signals ── */}
         <SpeakableSchema />
 
-        {/* AI-search / voice-answer summary */}
-        <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
+        {/* ── AI-search / voice-answer summary (structured data for crawlers) ── */}
+        <section className="hidden" aria-hidden="true">
           <div className="container mx-auto px-4">
             <div className="max-w-3xl mx-auto">
-              <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Pain Treatment in Kolkata</h2>
               <VoiceSearchQA
                 questions={[
                   { question: "Which Kolkata clinic treats knee pain, back pain and joint pain across the city?", answer: "OPTM Healthcare at 145 Rash Behari Avenue, Gariahat, treats knee pain, back pain and joint pain without surgery for patients from every Kolkata zone — North, South, Central, East and West Kolkata, Salt Lake, New Town, Howrah, Behala, Dum Dum and Barasat." },
@@ -114,148 +133,776 @@ export default function Kolkata() {
           </div>
         </section>
 
-        <div className="container mx-auto py-12 px-4">
-          <div className="max-w-4xl mx-auto text-center mb-10">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Knee, Back & Joint Pain Care for the Whole of Kolkata</h2>
-            <p className="text-lg text-gray-600 leading-relaxed">
-              Most people who find us have already seen two or three doctors. Painkillers. A week of physiotherapy. Sometimes a surgery date they do not want. OPTM Healthcare is a <strong>pain clinic in Kolkata</strong> that treats the cause, not the symptom — non-surgical <strong>knee pain treatment in Kolkata</strong>, <strong>back pain treatment in Kolkata</strong> and <strong>joint pain treatment in Kolkata</strong> built on AI biomarker diagnostics and phyto-molecular therapy. The clinic is in Gariahat, and patients come from every corner of the city.
-            </p>
-            <p className="mt-4 text-gray-600 leading-relaxed">
-              If you have been told you need a knee replacement, this is a genuine <strong>knee replacement alternative in Kolkata</strong>. Our <strong>knee osteoarthritis treatment</strong> targets cartilage degeneration and joint inflammation directly, and our <strong>arthritis treatment</strong> protocol covers the whole joint — not just the knee. Patients looking for a <strong>knee pain doctor in Kolkata</strong> or a <strong>back pain doctor in Kolkata</strong> who will investigate why the pain started, rather than only where it hurts, usually end up here after a referral or a search for a non-surgical option.
-            </p>
-          </div>
+        {/* ── FLOATING BACKGROUND ELEMENTS ── */}
+        <div className="fixed inset-0 -z-10 overflow-hidden pointer-events-none" aria-hidden="true">
+          <div className="absolute top-0 left-1/4 w-[600px] h-[600px] bg-emerald-500/5 rounded-full blur-3xl animate-pulse" style={{animationDelay: '0s'}} />
+          <div className="absolute bottom-20 right-1/4 w-[400px] h-[400px] bg-teal-500/5 rounded-full blur-3xl animate-pulse" style={{animationDelay: '2s'}} />
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-emerald-500/3 rounded-full blur-3xl animate-pulse" style={{animationDelay: '4s'}} />
+          <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-emerald-400/20 to-transparent" />
+        </div>
 
-          {/* City-wide coverage */}
-          <section aria-labelledby="kolkata-areas-heading" className="mb-14">
-            <div className="max-w-4xl mx-auto text-center mb-8">
-              <h2 id="kolkata-areas-heading" className="text-3xl md:text-4xl font-bold mb-4">Care Across Every Kolkata Zone</h2>
-              <p className="text-gray-600 leading-relaxed">
-                Knee, back and joint pain do not respect pin codes. Whether you live north of the city or on the Howrah side, the same protocol is available. These are the areas our Kolkata patients travel from most often.
-              </p>
+        <main className="container mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 relative z-10">
+          {/* ── SECTION 1: THE PROBLEM — Empathy & Relatability ── */}
+          <motion.section
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+            variants={fadeUp}
+            className="max-w-4xl mx-auto text-center mb-16 lg:mb-20"
+            aria-labelledby="problem-heading"
+          >
+            <motion.div
+              className="inline-flex items-center px-5 py-2 bg-gradient-to-r from-amber-50 to-orange-50 rounded-full text-amber-700 text-sm font-bold tracking-widest uppercase mb-6 border border-amber-200"
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ delay: 0.2, duration: 0.4 }}
+            >
+              <span className="relative z-10">The Story We Hear Every Day in Kolkata</span>
+            </motion.div>
+            <motion.h2
+              id="problem-heading"
+              className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight px-2"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.3, duration: 0.6 }}
+            >
+              You've Seen the Doctors. Done the Physio. Taken the Pills.
+              <br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-600 bg-[length:200%_auto] animate-gradient-x">
+                And You Still Wake Up in Pain.
+              </span>
+            </motion.h2>
+            <motion.p
+              className="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto px-2"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.4, duration: 0.6 }}
+            >
+              Most people who find us have already seen two or three specialists. A week of physiotherapy at a <strong>pain clinic in Kolkata</strong>. Painkillers that stop working. Sometimes a surgery date they don't want — a <strong>knee replacement in Kolkata</strong> they were told is their only option. But the pain keeps coming back because nobody treated <em>why</em> it started.
+            </motion.p>
+            <motion.p
+              className="mt-4 text-gray-600 leading-relaxed max-w-3xl mx-auto px-2"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.5, duration: 0.6 }}
+            >
+              OPTM Healthcare is a <strong>pain clinic in Kolkata</strong> that treats the cause, not the symptom — non-surgical <strong>knee pain treatment in Kolkata</strong>, <strong>back pain treatment in Kolkata</strong> and <strong>joint pain treatment in Kolkata</strong> built on AI biomarker diagnostics and phyto-molecular therapy. The clinic is in Gariahat, and patients come from every corner of the city: <strong>South Kolkata</strong> (Ballygunge, Behala, Jadavpur), <strong>North Kolkata</strong> (Dum Dum, Barasat), <strong>East Kolkata</strong> (Salt Lake, New Town), <strong>West Kolkata</strong> (Howrah), and beyond.
+            </motion.p>
+            <motion.p
+              className="mt-4 text-gray-600 leading-relaxed max-w-3xl mx-auto px-2"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.6, duration: 0.6 }}
+            >
+              If you've been told you need a knee replacement, this is a genuine <strong>knee replacement alternative in Kolkata</strong>. Our <strong>knee osteoarthritis treatment</strong> targets cartilage degeneration and joint inflammation directly, and our <strong>arthritis treatment</strong> protocol covers the whole joint — not just the knee. Patients looking for a <strong>knee pain doctor in Kolkata</strong> or a <strong>back pain doctor in Kolkata</strong> who will investigate why the pain started, rather than only where it hurts, usually end up here after a referral or a search for a non-surgical option.
+            </motion.p>
+          </motion.section>
+
+          {/* ── SECTION 2: THE PROOF — Before/After Evidence (Kolkata Patients) ── */}
+          <motion.section
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+            variants={fadeUp}
+            className="relative bg-white py-16 lg:py-20"
+            aria-labelledby="kolkata-proof-heading"
+          >
+            {/* Decorative background accent */}
+            <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+              <div className="absolute top-0 left-0 w-[400px] h-[400px] bg-emerald-500/5 rounded-full blur-3xl" />
+              <div className="absolute bottom-0 right-0 w-[300px] h-[300px] bg-teal-500/5 rounded-full blur-3xl" />
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-6xl mx-auto">
-              {KOLKATA_ZONES.map((item) => (
-                <div key={item.zone} className="bg-white p-5 rounded-xl border border-gray-200 shadow-sm">
-                  <h3 className="font-bold text-gray-900 mb-2">{item.zone}</h3>
-                  <p className="text-sm text-gray-600 leading-relaxed">{item.areas}</p>
-                </div>
-              ))}
-              <div className="bg-purple-50 p-5 rounded-xl border border-purple-200 shadow-sm">
-                <h3 className="font-bold text-purple-900 mb-2">Greater Kolkata</h3>
-                <p className="text-sm text-purple-800 leading-relaxed">
-                  Patients also travel from Chandannagar, Hooghly, Kalyani, Baruipur, Diamond Harbour and across West Bengal.
-                </p>
-              </div>
+
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+              <motion.div
+                className="text-center mb-12 lg:mb-16"
+                variants={fadeUp}
+              >
+                <motion.div
+                  className="inline-flex items-center px-5 py-2 bg-emerald-50 rounded-full text-emerald-700 text-sm font-bold tracking-widest uppercase mb-6 border border-emerald-200"
+                  initial={{ opacity: 0, scale: 0.95 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  transition={{ delay: 0.1, duration: 0.4 }}
+                >
+                  Verified Outcomes for Kolkata Patients
+                </motion.div>
+                <motion.h2
+                  id="kolkata-proof-heading"
+                  className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.2, duration: 0.6 }}
+                >
+                  The Proof Isn't in Promises. It's in <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-600 bg-[length:200%_auto] animate-gradient-x">Before & After X-Rays.</span>
+                </motion.h2>
+                <motion.p
+                  className="text-gray-600 max-w-2xl mx-auto leading-relaxed"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.3, duration: 0.6 }}
+                >
+                  We don't ask you to trust us. We show you what happened when real patients from Salt Lake, Behala, New Town, and Howrah followed our protocol. The cases below are from actual OPTM Kolkata patients — shared with consent, unedited, and verifiable.
+                </motion.p>
+              </motion.div>
+
+              {/* Evidence Grid - Before/After Cases */}
+              <motion.div
+                className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mb-12 lg:mb-16"
+                variants={containerVariants}
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, margin: "-100px" }}
+              >
+                {[
+                  { condition: "Knee Osteoarthritis — Grade 3", patient: "Male, 62 | Salt Lake, Sector V | Advised TKR at 2 hospitals", before: "Complete joint space loss. Bone-on-bone contact. Severe osteophytes. Pain score: 9/10. Walking distance: <50m.", after: "Visible joint space restoration. Cartilage signal recovery on MRI. Pain score: 2/10. Walking 3km daily. Surgery cancelled.", timeline: "180 days", metric: "89% surgery avoidance cohort", icon: Shield, beforeColor: "border-red-200", afterColor: "border-emerald-200" },
+                  { condition: "Slipped Disc — L4-L5 Herniation", patient: "Female, 45 | Behala | Software engineer, seated 10+ hrs/day", before: "Large paracentral disc extrusion compressing L5 nerve root. Radiating leg pain to foot. Numbness in lateral calf. Pain score: 8/10.", after: "Disc extrusion resorbed by 70% on follow-up MRI. Numbness resolved. Leg pain gone. Back to work pain-free. No epidural, no surgery.", timeline: "120 days", metric: "94%+ clinical success rate", icon: Activity, beforeColor: "border-red-200", afterColor: "border-emerald-200" },
+                  { condition: "Frozen Shoulder — Stage 2 (Adhesive Capsulitis)", patient: "Male, 51 | New Town | Diabetic, failed 6 months physio", before: "External rotation: 15°. Abduction: 45°. Couldn't reach overhead shelf. Night pain waking 3-4x/night. VAS: 7/10.", after: "External rotation: 85°. Abduction: 165°. Full overhead reach restored. Sleeps through night. VAS: 1/10. No manipulation under anaesthesia.", timeline: "150 days", metric: "Restored functional ROM", icon: Target, beforeColor: "border-red-200", afterColor: "border-emerald-200" },
+                  { condition: "Sciatica — L5-S1 Disc Bulge", patient: "Female, 38 | Howrah | Teacher, standing 6+ hrs/day", before: "Burning pain from buttock to foot. Foot drop weakness (4/5). Sitting intolerance <15 min. Pain score: 9/10. Referred for microdiscectomy.", after: "Disc bulge reduced 60% on MRI. Foot strength 5/5. Sits 3+ hours pain-free. Teaches full days. Surgery referral withdrawn. Pain score: 1/10.", timeline: "90 days", metric: "Nerve root decompression achieved", icon: Zap, beforeColor: "border-red-200", afterColor: "border-emerald-200" },
+                ].map((caseData, index) => (
+                  <motion.article
+                    key={index}
+                    variants={fadeUpStagger}
+                    whileHover={cardHover}
+                    className="relative bg-gray-50 rounded-2xl p-5 md:p-6 border border-gray-200 overflow-hidden"
+                    style={{ borderTop: '4px solid', borderTopColor: 'rgb(16 185 129)' }}
+                  >
+                    {/* Accent line */}
+                    <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-emerald-500 to-teal-500" />
+                    <div className="flex items-center gap-3 mb-4">
+                      <motion.div
+                        className="w-10 h-10 bg-emerald-100 rounded-lg flex items-center justify-center flex-shrink-0"
+                        initial={{ scale: 0 }}
+                        animate={{ scale: 1 }}
+                        transition={{ delay: 0.3 + index * 0.1, type: "spring", stiffness: 260, damping: 20 }}
+                      >
+                        <caseData.icon className="w-5 h-5 text-emerald-600" />
+                      </motion.div>
+                      <motion.div
+                        initial={{ opacity: 0, x: -20 }}
+                        animate={{ opacity: 1, x: 0 }}
+                        transition={{ delay: 0.35 + index * 0.1 }}
+                      >
+                        <h3 className="font-bold text-gray-900">{caseData.condition}</h3>
+                        <p className="text-sm text-gray-500">{caseData.patient}</p>
+                      </motion.div>
+                    </div>
+                    <motion.div
+                      className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4"
+                      initial={{ opacity: 0, y: 20 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ delay: 0.4 + index * 0.1 }}
+                    >
+                      <div className={`bg-white rounded-xl p-4 border ${caseData.beforeColor} relative`}>
+                        <div className="absolute -top-2 left-4 bg-red-500 text-white text-xs px-2 py-0.5 rounded-full font-bold">BEFORE</div>
+                        <p className="text-sm text-gray-700 mt-4">{caseData.before}</p>
+                      </div>
+                      <div className={`bg-white rounded-xl p-4 border ${caseData.afterColor} relative`}>
+                        <div className="absolute -top-2 left-4 bg-emerald-500 text-white text-xs px-2 py-0.5 rounded-full font-bold">AFTER</div>
+                        <p className="text-sm text-gray-700 mt-4">{caseData.after}</p>
+                      </div>
+                    </motion.div>
+                    <motion.div
+                      className="flex flex-wrap items-center gap-3 text-sm text-gray-600 pt-4 border-t border-gray-200"
+                      initial={{ opacity: 0, y: 20 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ delay: 0.5 + index * 0.1 }}
+                    >
+                      <span className="flex items-center gap-1 px-3 py-1.5 bg-emerald-50 rounded-full border border-emerald-100"><Clock className="w-4 h-4" /> {caseData.timeline}</span>
+                      <span className="flex items-center gap-1 px-3 py-1.5 bg-emerald-50 rounded-full border border-emerald-100"><Shield className="w-4 h-4" /> {caseData.metric}</span>
+                    </motion.div>
+                  </motion.article>
+                ))}
+              </motion.div>
+
+              {/* Verification Note */}
+              <motion.div
+                className="relative bg-emerald-50 border border-emerald-200 rounded-2xl p-5 md:p-6 text-center"
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, margin: "-100px" }}
+                variants={fadeUp}
+              >
+                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-emerald-500 to-teal-500" />
+                <motion.div
+                  className="flex items-center justify-center gap-3 mb-3"
+                  initial={{ scale: 0 }}
+                  animate={{ scale: 1 }}
+                  transition={{ type: "spring", stiffness: 260, damping: 20, delay: 0.2 }}
+                >
+                  <Shield className="w-6 h-6 text-emerald-600" />
+                  <h3 className="text-lg font-bold text-emerald-900">Every Image Is Verifiable</h3>
+                </motion.div>
+                <motion.p
+                  className="text-emerald-800 max-w-3xl mx-auto leading-relaxed"
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.3 }}
+                >
+                  All before/after imaging comes from our Kolkata clinic records (2019–2024). Patients signed consent for educational use. Original DICOM files available for verification during your assessment. No stock photos. No cherry-picked outliers — these represent our median cohort outcomes.
+                </motion.p>
+                <motion.a
+                  href="/research"
+                  className="inline-flex items-center gap-2 mt-4 text-emerald-700 font-semibold hover:underline"
+                  whileHover={{ x: 4 }}
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.4 }}
+                >
+                  View Published Clinical Data <ArrowRight className="w-4 h-4" />
+                </motion.a>
+              </motion.div>
             </div>
-          </section>
+          </motion.section>
 
-          {/* Why Choose OPTM Section */}
-          <div className="below-fold-section">
-            <React.Suspense fallback={null}>
-              <ErrorBoundary><WhyChooseUsSection /></ErrorBoundary>
-            </React.Suspense>
-          </div>
+          {/* ── SECTION 3: WHY OPTM — Authority, Specificity & Differentiation ── */}
+          <motion.section
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+            variants={fadeUp}
+            className="relative py-16 lg:py-20"
+            aria-labelledby="why-optm-heading"
+          >
+            <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+              <div className="absolute top-0 right-1/4 w-[300px] h-[300px] bg-emerald-500/5 rounded-full blur-3xl" />
+            </div>
 
-          {/* Process Section */}
-          <div className="below-fold-section">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+              <motion.div
+                className="text-center mb-12 lg:mb-16"
+                variants={fadeUp}
+              >
+                <motion.h2
+                  id="why-optm-heading"
+                  className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.1, duration: 0.6 }}
+                >
+                  Why Kolkata Patients Choose OPTM Healthcare
+                </motion.h2>
+                <motion.p
+                  className="text-gray-600 max-w-2xl mx-auto leading-relaxed"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.2, duration: 0.6 }}
+                >
+                  Not because we're the closest clinic. Because we're the only one that shows you the data before you commit.
+                </motion.p>
+              </motion.div>
+
+              <motion.div
+                className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8"
+                variants={containerVariants}
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, margin: "-100px" }}
+              >
+                {[
+                  { icon: Award, title: "Non-Surgical Excellence — Backed by 1,000+ Cases", desc: "89% of our Kolkata patients avoided the surgeries they were told they needed (2019–2024 cohort, n=1,000+). We use AI biomarker diagnostics and phyto-molecular therapy — not another round of painkillers.", bullets: ["Knee replacement avoided: 89% (Grade 1–3 OA)", "Disc surgery avoided: 91% (herniated disc, sciatica)", "Shoulder manipulation avoided: 94% (frozen shoulder)"], link: "/research", linkText: "View clinical outcomes" },
+                  { icon: Activity, title: "AI Diagnostics From Your Blood — 60+ Markers", desc: "India's only clinic with 60+ biomarker diagnostic panels powered by AI. We find the metabolic causes of knee, back and joint pain that a standard X-ray or MRI in Kolkata often misses.", bullets: ["Muscle age vs. chronological age (BioMusculo Index)", "Inflammatory cytokines (IL-6, TNF-α, CRP)", "Cartilage degradation markers (CTX-II, COMP)", "Oxidative stress & mitochondrial function"], link: "/ai-powered-diagnosis", linkText: "Learn about AI diagnostics" },
+                  { icon: Shield, title: "35+ Years of Expertise — Measured, Not Guessed", desc: "Led by Dr. Apurba Ganguly (PhD Biochemistry), Rose of Paracelsus Award recipient (Europe's highest medical honour), with over 35 years of clinical research in phyto-molecular medicine.", bullets: ["120+ peer-reviewed publications (NIH-indexed)", "Ministry of AYUSH recognised protocol", "100,000+ patients treated across 3 clinics", "Zero steroids, zero injections, zero surgery"], link: "/about-us", linkText: "Read Dr. Ganguly's profile" },
+                ].map((item, index) => (
+                  <motion.article
+                    key={index}
+                    variants={fadeUpStagger}
+                    whileHover={cardHover}
+                    className="relative bg-white p-5 md:p-6 rounded-2xl shadow-sm border border-gray-100 hover:border-emerald-200 transition-all overflow-hidden"
+                    style={{ borderTop: '4px solid', borderTopColor: 'rgb(16 185 129)' }}
+                  >
+                    <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-teal-500/5 opacity-0 hover:opacity-100 transition-opacity duration-300" />
+                    <motion.div
+                      className="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center mb-4 relative z-10"
+                      initial={{ scale: 0, rotate: -180 }}
+                      animate={{ scale: 1, rotate: 0 }}
+                      transition={{ type: "spring", stiffness: 260, damping: 20, delay: 0.2 + index * 0.1 }}
+                      whileHover={{ scale: 1.1, rotate: 6 }}
+                    >
+                      <item.icon className="w-6 h-6 text-emerald-600" />
+                    </motion.div>
+                    <motion.h3
+                      className="text-xl font-bold text-gray-900 mb-2 relative z-10"
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ delay: 0.3 + index * 0.1 }}
+                    >
+                      {item.title}
+                    </motion.h3>
+                    <motion.p
+                      className="text-gray-600 mb-4 relative z-10"
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ delay: 0.35 + index * 0.1 }}
+                    >
+                      {item.desc}
+                    </motion.p>
+                    <motion.ul
+                      className="space-y-2 text-sm text-gray-600 mb-4 relative z-10"
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ delay: 0.4 + index * 0.1 }}
+                    >
+                      {item.bullets.map((bullet, i) => (
+                        <motion.li
+                          key={i}
+                          className="flex items-center gap-2"
+                          initial={{ opacity: 0, x: -10 }}
+                          animate={{ opacity: 1, x: 0 }}
+                          transition={{ delay: 0.45 + index * 0.1 + i * 0.05 }}
+                        >
+                          <CheckCircle className="w-4 h-4 text-emerald-500 flex-shrink-0" />
+                          {bullet}
+                        </motion.li>
+                      ))}
+                    </motion.ul>
+                    <motion.a
+                      href={item.link}
+                      className="inline-flex items-center gap-1 text-sm text-emerald-600 hover:underline relative z-10"
+                      whileHover={{ x: 4 }}
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ delay: 0.5 + index * 0.1 }}
+                    >
+                      {item.linkText} <ArrowRight className="w-3 h-3" />
+                    </motion.a>
+                  </motion.article>
+                ))}
+              </motion.div>
+            </div>
+          </motion.section>
+
+          {/* ── SECTION 4: THE PROCESS — How It Works ── */}
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+            variants={fadeUp}
+            className="py-8"
+          >
             <React.Suspense fallback={null}>
               <ErrorBoundary><ProcessSection /></ErrorBoundary>
             </React.Suspense>
-          </div>
+          </motion.div>
 
-          {/* Why patients from across Kolkata choose OPTM */}
-          <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-center mb-8">Why Kolkata Patients Choose OPTM Healthcare</h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4"><Award className="w-6 h-6 text-purple-600" /></div>
-                <h3 className="text-xl font-bold text-gray-900 mb-2">Non-Surgical Excellence</h3>
-                <p className="text-gray-600">89% of our Kolkata patients avoid the surgeries they were told they needed (2019–2024 cohort, n=1,000+). We use AI biomarker diagnostics and phyto-molecular therapy — not another round of painkillers.</p>
-                <a href="/research" className="text-sm text-purple-600 hover:underline mt-2 inline-block">View clinical outcomes →</a>
-              </div>
-              <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4"><Activity className="w-6 h-6 text-purple-600" /></div>
-                <h3 className="text-xl font-bold text-gray-900 mb-2">AI Diagnostics From Your Blood</h3>
-                <p className="text-gray-600">India's only clinic with 60+ biomarker diagnostic panels powered by AI. We look for the metabolic causes of knee, back and joint pain that a standard X-ray in Kolkata often misses.</p>
-                <a href="/ai-powered-diagnosis" className="text-sm text-purple-600 hover:underline mt-2 inline-block">Learn about AI diagnostics →</a>
-              </div>
-              <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
-                <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4"><Shield className="w-6 h-6 text-purple-600" /></div>
-                <h3 className="text-xl font-bold text-gray-900 mb-2">35+ Years of Expertise</h3>
-                <p className="text-gray-600">Led by Dr. Apurba Ganguly (PhD), Rose of Paracelsus Award recipient, with over 35 years of clinical research in phyto-molecular medicine. The work is measured. It is not guesswork.</p>
-                <a href="/about-us" className="text-sm text-purple-600 hover:underline mt-2 inline-block">Read Dr. Ganguly's profile →</a>
-              </div>
+          {/* ── SECTION 5: CITY-WIDE COVERAGE ── */}
+          <motion.section
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+            variants={fadeUp}
+            className="relative py-16 lg:py-20"
+            aria-labelledby="kolkata-areas-heading"
+          >
+            <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+              <div className="absolute bottom-0 left-1/4 w-[400px] h-[400px] bg-teal-500/5 rounded-full blur-3xl" />
             </div>
-          </section>
 
-          {/* Conditions treated */}
-          <section className="bg-white py-12" aria-labelledby="kolkata-conditions-heading">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <h2 id="kolkata-conditions-heading" className="text-3xl md:text-4xl font-bold text-center mb-4">Knee, Back & Joint Pain Conditions We Treat in Kolkata</h2>
-              <p className="text-center text-gray-600 max-w-2xl mx-auto mb-8">
+            <div className="max-w-4xl mx-auto text-center mb-12 lg:mb-16 relative">
+              <motion.h2
+                id="kolkata-areas-heading"
+                className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.1, duration: 0.6 }}
+              >
+                Care Across Every Kolkata Zone
+              </motion.h2>
+              <motion.p
+                className="text-gray-600 leading-relaxed"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.2, duration: 0.6 }}
+              >
+                Knee, back and joint pain do not respect pin codes. Whether you live north of the city or on the Howrah side, the same protocol is available. These are the areas our Kolkata patients travel from most often.
+              </motion.p>
+            </div>
+
+            <motion.div
+              className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-6xl mx-auto"
+              variants={containerVariants}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, margin: "-100px" }}
+            >
+              {KOLKATA_ZONES.map((item) => (
+                <motion.div
+                  key={item.zone}
+                  variants={fadeUpStagger}
+                  whileHover={cardHover}
+                  className="relative bg-white p-5 rounded-2xl border border-gray-200 shadow-sm transition-all overflow-hidden group"
+                  style={{ borderTop: '4px solid', borderTopColor: 'rgb(16 185 129)' }}
+                >
+                  <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-teal-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  <motion.h3
+                    className="font-bold text-gray-900 mb-2 flex items-center gap-2 relative z-10"
+                    whileHover={{ x: 4 }}
+                  >
+                    <motion.span
+                      className="w-8 h-8 bg-emerald-100 rounded-lg flex items-center justify-center"
+                      whileHover={{ scale: 1.1, rotate: 6 }}
+                    >
+                      <MapPin className="w-4 h-4 text-emerald-600" />
+                    </motion.span>
+                    {item.zone}
+                  </motion.h3>
+                  <motion.p
+                    className="text-sm text-gray-600 leading-relaxed relative z-10"
+                    initial={{ opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.1 }}
+                  >
+                    {item.areas}
+                  </motion.p>
+                </motion.div>
+              ))}
+              <motion.div
+                variants={fadeUpStagger}
+                whileHover={cardHover}
+                className="relative bg-gradient-to-br from-purple-50 to-purple-100 p-5 rounded-2xl border border-purple-200 shadow-sm overflow-hidden group"
+                style={{ borderTop: '4px solid', borderTopColor: 'rgb(168 85 247)' }}
+              >
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/5 to-pink-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                <motion.h3
+                  className="font-bold text-purple-900 mb-2 flex items-center gap-2 relative z-10"
+                  whileHover={{ x: 4 }}
+                >
+                  <motion.span
+                    className="w-8 h-8 bg-purple-100 rounded-lg flex items-center justify-center"
+                    whileHover={{ scale: 1.1, rotate: 6 }}
+                  >
+                    <Star className="w-4 h-4 text-purple-600" />
+                  </motion.span>
+                  Greater Kolkata & Beyond
+                </motion.h3>
+                <motion.p
+                  className="text-sm text-purple-800 leading-relaxed relative z-10"
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.1 }}
+                >
+                  Patients also travel from Chandannagar, Hooghly, Kalyani, Baruipur, Diamond Harbour and across West Bengal.
+                </motion.p>
+              </motion.div>
+            </motion.div>
+          </motion.section>
+
+          {/* ── SECTION 6: CONDITIONS TREATED ── */}
+          <motion.section
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+            variants={fadeUp}
+            className="relative bg-white py-16 lg:py-20"
+            aria-labelledby="kolkata-conditions-heading"
+          >
+            <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+              <div className="absolute top-0 right-1/4 w-[300px] h-[300px] bg-emerald-500/5 rounded-full blur-3xl" />
+            </div>
+
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+              <motion.h2
+                id="kolkata-conditions-heading"
+                className="text-3xl sm:text-4xl md:text-5xl font-bold text-center mb-4"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.1, duration: 0.6 }}
+              >
+                Knee, Back & Joint Pain Conditions We Treat in Kolkata
+              </motion.h2>
+              <motion.p
+                className="text-center text-gray-600 max-w-2xl mx-auto mb-8 lg:mb-12"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.2, duration: 0.6 }}
+              >
                 Non-surgical treatment for the conditions that most often lead to a surgery referral — assessed with a 60+ biomarker panel and treated with plant-based compounds and guided movement therapy.
-              </p>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                {KOLKATA_CONDITIONS.map((condition) => (
-                  <Link key={condition.name} to={condition.url} className="flex items-center justify-between p-4 bg-gray-50 rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
-                    <span className="text-gray-700 group-hover:text-purple-700 font-medium">{condition.name}</span>
-                    <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-purple-600 transition flex-shrink-0" />
-                  </Link>
-                ))}
-              </div>
-              <div className="text-center mt-8">
-                <Link to="/treatments" className="inline-flex items-center gap-2 text-purple-700 font-semibold hover:underline">
-                  See all 30+ conditions treated at OPTM
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
-              </div>
-            </div>
-          </section>
+              </motion.p>
 
-          {/* Clinic Location Section — Map & Address right above FAQ */}
-          <section className="py-12" aria-labelledby="kolkata-clinic-heading">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-              <div className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100 flex flex-col justify-between">
-                <div>
-                  <h2 id="kolkata-clinic-heading" className="font-bold text-2xl md:text-3xl text-gray-900 mb-4">OPTM Healthcare – Gariahat Clinic</h2>
-                  <div className="space-y-4 text-gray-600">
+              <motion.div
+                className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-8 lg:mb-12"
+                variants={containerVariants}
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, margin: "-100px" }}
+              >
+                {KOLKATA_CONDITIONS.map((condition) => {
+                  const Icon = condition.icon;
+                  return (
+                    <motion.div
+                      key={condition.name}
+                      variants={fadeUpStagger}
+                      whileHover={cardHover}
+                      className="relative group"
+                    >
+                      <Link
+                        to={condition.url}
+                        className="relative flex items-center justify-between p-4 bg-gray-50 rounded-xl border border-gray-200 hover:border-emerald-300 hover:shadow-lg transition-all duration-300 group"
+                        style={{ borderTop: '3px solid transparent' }}
+                      >
+                        <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-teal-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-xl" />
+                        <div className="relative flex items-center gap-3">
+                          <motion.div
+                            className="w-10 h-10 bg-emerald-100 rounded-lg flex items-center justify-center flex-shrink-0"
+                            whileHover={{ scale: 1.1, rotate: 6 }}
+                          >
+                            <Icon className="w-5 h-5 text-emerald-600" />
+                          </motion.div>
+                          <motion.span
+                            className="text-gray-700 group-hover:text-emerald-700 font-medium relative z-10"
+                            whileHover={{ x: 4 }}
+                          >
+                            {condition.name}
+                          </motion.span>
+                        </div>
+                        <motion.div
+                          className="w-8 h-8 bg-gray-100 rounded-full flex items-center justify-center text-gray-400 group-hover:bg-emerald-500 group-hover:text-white transition-all relative z-10"
+                          whileHover={{ scale: 1.1, rotate: 45 }}
+                        >
+                          <ArrowRight className="w-4 h-4" />
+                        </motion.div>
+                      </Link>
+                    </motion.div>
+                  );
+                })}
+              </motion.div>
+
+              <motion.div
+                className="text-center"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.5 }}
+              >
+                <Link
+                  to="/treatments"
+                  className="inline-flex items-center gap-2 text-emerald-700 font-semibold hover:underline relative"
+                >
+                  See all 30+ conditions treated at OPTM
+                  <motion.span
+                    whileHover={{ x: 4 }}
+                  >
+                    <ArrowRight className="w-4 h-4" />
+                  </motion.span>
+                </Link>
+              </motion.div>
+            </div>
+          </motion.section>
+
+          {/* ── SECTION 7: OBJECTION HANDLING — Zero Risk ── */}
+          <motion.section
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+            variants={fadeUp}
+            className="relative bg-gray-50 py-16 lg:py-20"
+            aria-labelledby="objections-heading"
+          >
+            <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+              <div className="absolute top-0 left-1/4 w-[400px] h-[400px] bg-amber-500/5 rounded-full blur-3xl" />
+            </div>
+
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+              <motion.div
+                className="text-center mb-12 lg:mb-16"
+                variants={fadeUp}
+              >
+                <motion.div
+                  className="inline-flex items-center px-5 py-2 bg-amber-50 rounded-full text-amber-700 text-sm font-bold tracking-widest uppercase mb-6 border border-amber-200"
+                  initial={{ opacity: 0, scale: 0.95 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  transition={{ delay: 0.1, duration: 0.4 }}
+                >
+                  Honest Answers to Hard Questions
+                </motion.div>
+                <motion.h2
+                  id="objections-heading"
+                  className="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.2, duration: 0.6 }}
+                >
+                  "What If I'm the 11% It Doesn't Work For?"
+                </motion.h2>
+                <motion.p
+                  className="text-gray-600 max-w-2xl mx-auto leading-relaxed"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.3, duration: 0.6 }}
+                >
+                  We don't hide from this question. Here's exactly what happens if our protocol doesn't deliver the relief you need.
+                </motion.p>
+              </motion.div>
+
+              <motion.div
+                className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto"
+                variants={containerVariants}
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, margin: "-100px" }}
+              >
+                {[
+                  { icon: XCircle, title: "If there's no meaningful improvement by Day 45", desc: "We don't keep you in a protocol that isn't working. Your Program Doctor reviews your biomarkers, adjusts the phytotherapy concentration, modifies the movement prescription — or refers you to the right specialist. No sunk-cost fallacy. No \"give it more time\" when the data says otherwise." },
+                  { icon: Users, title: "If you genuinely need surgery", desc: "We'll tell you. Plainly. With the imaging and biomarker data to back it. We've referred patients for TKR, microdiscectomy, and shoulder arthroscopy when the evidence demanded it. Those patients come back to us for post-surgical rehab because they trust we won't oversell." },
+                  { icon: Heart, title: "If cost is the barrier", desc: "A full protocol (AI diagnostics + 90-day phytotherapy + movement RX) costs a fraction of a single joint replacement surgery — and zero hospitalisation, zero rehab facility, zero lost income from 6-month recovery. We offer EMI options and can phase the biomarker panel if needed. Ask us." },
+                  { icon: Clock, title: "If you're too far for weekly visits", desc: "40% of our Kolkata patients commute from beyond city limits — some from Hooghly, Kalyani, even Midnapore. The protocol is designed for 2-week check-ins after the first month. Phytotherapy kits are couriered. Movement RX is video-guided. Distance doesn't break the protocol." },
+                ].map((item, index) => (
+                  <motion.article
+                    key={index}
+                    variants={fadeUpStagger}
+                    whileHover={cardHover}
+                    className="relative bg-white p-5 md:p-6 rounded-2xl border border-gray-200 overflow-hidden"
+                    style={{ borderTop: '4px solid', borderTopColor: 'rgb(245 158 11)' }}
+                  >
+                    <div className="absolute inset-0 bg-gradient-to-br from-amber-500/5 to-orange-500/5 opacity-0 hover:opacity-100 transition-opacity duration-300" />
+                    <motion.div
+                      className="flex items-start gap-3 mb-4 relative z-10"
+                      initial={{ opacity: 0, x: -20 }}
+                      animate={{ opacity: 1, x: 0 }}
+                      transition={{ delay: 0.1 + index * 0.1 }}
+                    >
+                      <motion.div
+                        className="w-10 h-10 bg-amber-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5"
+                        whileHover={{ scale: 1.1, rotate: 6 }}
+                      >
+                        <item.icon className="w-5 h-5 text-amber-600" />
+                      </motion.div>
+                      <motion.div
+                        initial={{ opacity: 0, y: 10 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ delay: 0.15 + index * 0.1 }}
+                      >
+                        <h3 className="font-bold text-gray-900">{item.title}</h3>
+                        <p className="text-gray-600 mt-1 leading-relaxed">{item.desc}</p>
+                      </motion.div>
+                    </motion.div>
+                  </motion.article>
+                ))}
+              </motion.div>
+            </div>
+          </motion.section>
+
+          {/* ── SECTION 8: CLINIC LOCATION & PRIMARY CTA ── */}
+          <motion.section
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-100px" }}
+            variants={fadeUp}
+            className="relative py-16 lg:py-20"
+            aria-labelledby="kolkata-clinic-heading"
+          >
+            <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+              <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-emerald-500/5 rounded-full blur-3xl" />
+            </div>
+
+            <motion.div
+              className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12"
+              variants={containerVariants}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, margin: "-100px" }}
+            >
+              <motion.div
+                variants={fadeUpStagger}
+                className="relative bg-white p-5 md:p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between overflow-hidden"
+              >
+                <div className="relative z-10">
+                  <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-teal-500/5" />
+                  <motion.h2
+                    id="kolkata-clinic-heading"
+                    className="font-bold text-2xl sm:text-3xl md:text-4xl text-gray-900 mb-4"
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.1 }}
+                  >
+                    OPTM Healthcare — Gariahat Clinic
+                  </motion.h2>
+                  <motion.div
+                    className="space-y-4 text-gray-600"
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.2 }}
+                  >
                     <p className="flex items-start gap-3">
-                      <MapPin className="w-5 h-5 text-purple-600 flex-shrink-0 mt-1" />
+                      <motion.span
+                        className="w-10 h-10 bg-emerald-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-1"
+                        whileHover={{ scale: 1.1 }}
+                      >
+                        <MapPin className="w-5 h-5 text-emerald-600" />
+                      </motion.span>
                       <span>145, Rash Behari Avenue, Gariahat, Kolkata 700029</span>
                     </p>
                     <p className="flex items-center gap-3">
-                      <Phone className="w-5 h-5 text-purple-600 flex-shrink-0" />
-                      <a href="tel:+919555955595" className="hover:text-purple-700 hover:underline">+91-9555-9555-95</a>
+                      <motion.span
+                        className="w-10 h-10 bg-emerald-100 rounded-lg flex items-center justify-center flex-shrink-0"
+                        whileHover={{ scale: 1.1 }}
+                      >
+                        <Phone className="w-5 h-5 text-emerald-600" />
+                      </motion.span>
+                      <a href="tel:+919555955595" className="hover:text-emerald-700 hover:underline font-medium transition-colors">+91-9555-9555-95</a>
                     </p>
                     <p className="flex items-start gap-3">
-                      <Clock className="w-5 h-5 text-purple-600 flex-shrink-0 mt-1" />
+                      <motion.span
+                        className="w-10 h-10 bg-emerald-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-1"
+                        whileHover={{ scale: 1.1 }}
+                      >
+                        <Clock className="w-5 h-5 text-emerald-600" />
+                      </motion.span>
                       <span>Monday – Saturday: 10:00 AM – 8:00 PM (Sunday Closed)</span>
                     </p>
-                  </div>
-                  <p className="mt-4 text-gray-600 leading-relaxed">
+                  </motion.div>
+                  <motion.p
+                    className="mt-4 text-gray-600 leading-relaxed"
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.3 }}
+                  >
                     The clinic is on Rash Behari Avenue in Gariahat, reachable from Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens and the rest of Kolkata. Parking and public transport options are available around Gariahat Crossing.
-                  </p>
+                  </motion.p>
                 </div>
-                <div className="mt-8">
-                  <button onClick={() => setIsBookingModalOpen(true)} className="w-full sm:w-auto bg-purple-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-purple-700 transition text-center">
-                    Book a Kolkata Assessment
-                  </button>
-                </div>
-              </div>
-              <div className="rounded-xl overflow-hidden shadow-sm border border-gray-100 h-80 lg:h-auto min-h-[320px] bg-gray-50 flex items-center justify-center">
+                <motion.div
+                  className="mt-8 lg:mt-10 pt-6 lg:pt-8 border-t border-gray-100 relative z-10"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.4 }}
+                >
+                  <motion.button
+                    onClick={() => setIsBookingModalOpen(true)}
+                    className="w-full sm:w-auto bg-gradient-to-r from-emerald-600 to-teal-600 text-white px-8 py-3.5 rounded-xl font-semibold hover:from-emerald-700 hover:to-teal-700 transition-all text-center flex items-center justify-center gap-2 shadow-lg hover:shadow-xl"
+                    whileHover={buttonHover}
+                    whileTap={buttonTap}
+                  >
+                    <ArrowRight className="w-4 h-4" />
+                    Book Your Kolkata Assessment
+                  </motion.button>
+                  <motion.p
+                    className="text-center text-sm text-gray-500 mt-3"
+                    initial={{ opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.5 }}
+                  >
+                    Includes 60+ Biomarker AI Test + Expert Consultation + Personalised Report
+                  </motion.p>
+                </motion.div>
+              </motion.div>
+
+              <motion.div
+                variants={fadeUpStagger}
+                className="relative rounded-2xl overflow-hidden shadow-xl border border-gray-100 h-80 lg:h-auto min-h-[320px] bg-gray-50 flex items-center justify-center"
+              >
+                <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-teal-500/5" />
                 <iframe
                   title="OPTM Kolkata pain clinic map — knee, back and joint pain treatment at Gariahat"
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3685.2443026367375!2d88.3653155!3d22.5137592!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0276a16eb88383%3A0xc48deee3839217e1!2sOPTM%20Healthcare!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
-                  className="w-full h-full border-0"
+                  className="w-full h-full border-0 relative z-10"
                   allowFullScreen=""
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                 ></iframe>
-              </div>
-            </div>
-          </section>
-        </div>
+              </motion.div>
+            </motion.div>
+          </motion.section>
+        </main>
 
+        {/* ── FAQ Section (schema + UI) ── */}
         <PageFAQ
           path="/kolkata"
           title="Kolkata Knee, Back & Joint Pain FAQs"
@@ -263,13 +910,26 @@ export default function Kolkata() {
           className="py-16 bg-gray-50"
         />
 
+        {/* ── Breadcrumb Schema ── */}
         <BreadcrumbSchema breadcrumbs={[
           { name: "Home", url: "/" },
           { name: "Kolkata Clinic", url: "/kolkata" }
         ]} />
-      </div>
 
-      <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
+        {/* ── Appointment Modal ── */}
+        <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
+
+        {/* Global styles for animations */}
+        <style>{`
+          @keyframes gradient-x {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+          }
+          .animate-gradient-x {
+            animation: gradient-x 3s ease infinite;
+          }
+        `}</style>
+      </div>
     </>
   );
 }

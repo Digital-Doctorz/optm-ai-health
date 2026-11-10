@@ -44,10 +44,6 @@ export default function BlogArticleSchema({
         "name": authorName,
         "jobTitle": "Chief Scientist & Founder",
         "description": "PhD Biochemistry — 35+ years in pain research, 120+ published studies, Rose of Paracelsus laureate",
-        "alumniOf": {
-          "@type": "CollegeOrUniversity",
-          "name": "University of Calcutta"
-        },
         "url": `${BASE_URL}/about-us`,
         "sameAs": [
           `${BASE_URL}/about-us`,

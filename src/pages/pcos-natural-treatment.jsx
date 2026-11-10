@@ -61,22 +61,17 @@ export default function PCOSNaturalTreatmentDelhi() {
       {/* E-E-A-T Components for AI Search & Trust Signals */}
       <SpeakableSchema />
 
-      {/* AI Search Optimized Quick Answers */}
-      <section className="py-8 bg-white" aria-labelledby="quick-answers-heading">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto">
-            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About PCOS Treatment</h2>
-            <VoiceSearchQA
-              questions={[
-                { question: "What is the best natural treatment for PCOS?", answer: "The most effective approach combines hormonal biomarker testing, phytotherapy targeting reproductive hormone balance, nutrition to improve insulin sensitivity, and stress management. OPTM's protocol achieves 89% success in restoring regular cycles." },
+      
+{/* AI Search Optimized Quick Answers */}
+<VoiceSearchQA
+  questions={
+    [{ question: "What is the best natural treatment for PCOS?", answer: "The most effective approach combines hormonal biomarker testing, phytotherapy targeting reproductive hormone balance, nutrition to improve insulin sensitivity, and stress management. OPTM's protocol achieves 89% success in restoring regular cycles." },
                 { question: "Can PCOS be cured permanently?", answer: "PCOS is a chronic condition, but symptoms can be effectively managed and cycles restored. OPTM's protocol addresses the root causes (insulin resistance, inflammation) for lasting results. We give you a way to keep hormones steadier after cycles return." },
                 { question: "How long does natural PCOS treatment take?", answer: "Most patients see cycle improvements in 2–3 months. Full hormonal balance typically takes 4–6 months of consistent therapy." },
-                { question: "Does OPTM treat PCOS at all clinic locations?", answer: "Yes. OPTM offers PCOS natural treatment at all clinics: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Same diagnostics and protocol at all locations." }
-              ]}
-            />
-          </div>
-        </div>
-      </section>
+                { question: "Does OPTM treat PCOS at all clinic locations?", answer: "Yes. OPTM offers PCOS natural treatment at all clinics: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Same diagnostics and protocol at all locations." }]
+  }
+/>
+
 
       {/* Header Banner */}
       <section className="bg-gradient-to-br from-pink-600 to-purple-700 text-white py-20">

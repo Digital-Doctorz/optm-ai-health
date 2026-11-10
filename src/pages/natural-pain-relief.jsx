@@ -67,24 +67,19 @@ export default function NaturalPainReliefPage() {
       {/* E-E-A-T Components for AI Search & Trust Signals */}
       <SpeakableSchema />
 
-      {/* AI Search Optimized Quick Answers */}
-      <section className="py-8 bg-white" aria-labelledby="quick-answers-heading">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto">
-            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Natural Pain Relief</h2>
-            <VoiceSearchQA
-              questions={[
-                { question: "Is phytotherapy safer than painkillers?", answer: "Yes. NSAIDs cause GI side effects in 30–40% of patients and may accelerate cartilage damage. OPTM's phyto-molecular compounds have less than 5% mild GI sensitivity, no cardiovascular risk, and are actually protective of cartilage rather than damaging to it." },
+      
+{/* AI Search Optimized Quick Answers */}
+<VoiceSearchQA
+  questions={
+    [{ question: "Is phytotherapy safer than painkillers?", answer: "Yes. NSAIDs cause GI side effects in 30–40% of patients and may accelerate cartilage damage. OPTM's phyto-molecular compounds have less than 5% mild GI sensitivity, no cardiovascular risk, and are actually protective of cartilage rather than damaging to it." },
                 { question: "What is phytotherapy for pain?", answer: "Phytotherapy uses isolated, medicinal-grade plant compounds — like boswellic acids (AKBA) from Boswellia serrata and curcumin-phospholipid complexes from turmeric — to reduce inflammation and stimulate tissue repair. This is distinct from herbal supplements: OPTM uses pharmaceutical-grade doses with documented clinical mechanisms." },
                 { question: "How long does natural pain relief take to work?", answer: "Most patients feel 40–60% pain relief within 2–3 weeks. Full recovery typically takes 12–16 weeks of consistent therapy." },
                 { question: "Can natural treatment avoid surgery?", answer: "89% of OPTM patients told surgery was their only option recovered without it. We treat the biology driving the pain - inflammation, nerve, tissue, metabolism - not just the structure." },
                 // Questions carried in the FAQPage schema for this route (src/seo/faq-data.js).
-                ...getFaqsForPath('/natural-pain-relief')
-              ]}
-            />
-          </div>
-        </div>
-      </section>
+                ...getFaqsForPath('/natural-pain-relief')]
+  }
+/>
+
 
       {/* Hero Section */}
       <section className="pt-24 pb-16 px-4 sm:px-6 lg:px-8">

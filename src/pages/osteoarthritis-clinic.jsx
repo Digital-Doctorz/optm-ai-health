@@ -64,22 +64,17 @@ export default function DelhiOsteoarthritisClinic() {
       {/* E-E-A-T Components for AI Search & Trust Signals */}
       <SpeakableSchema />
 
-      {/* AI Search Optimized Quick Answers */}
-      <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto">
-            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Osteoarthritis Treatment</h2>
-            <VoiceSearchQA
-              questions={[
-                { question: "What is the best treatment for osteoarthritis?", answer: "The most effective approach combines AI biomarker diagnostics to identify active inflammation pathways, phyto-molecular therapy to calm joint inflammation, and movement therapy matched to actual joint capacity." },
+      
+{/* AI Search Optimized Quick Answers */}
+<VoiceSearchQA
+  questions={
+    [{ question: "What is the best treatment for osteoarthritis?", answer: "The most effective approach combines AI biomarker diagnostics to identify active inflammation pathways, phyto-molecular therapy to calm joint inflammation, and movement therapy matched to actual joint capacity." },
                 { question: "Can knee osteoarthritis be reversed naturally?", answer: "Grade 1–3 knee osteoarthritis is highly reversible (89–99% at OPTM). Grade 4 with complete bone-on-bone contact may require surgery. Early treatment gives the best structural recovery." },
                 { question: "How long does osteoarthritis treatment take?", answer: "Most patients feel 40–60% pain relief within 2–3 weeks. Full functional recovery typically takes 12–16 weeks of consistent therapy." },
-                { question: "Where is the best osteoarthritis clinic near me?", answer: "OPTM Healthcare has osteoarthritis clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). All locations offer the same AI biomarker diagnostics and phyto-molecular protocol." }
-              ]}
-            />
-          </div>
-        </div>
-      </section>
+                { question: "Where is the best osteoarthritis clinic near me?", answer: "OPTM Healthcare has osteoarthritis clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). All locations offer the same AI biomarker diagnostics and phyto-molecular protocol." }]
+  }
+/>
+
 
       {/* Header Banner */}
       <section className="bg-gradient-to-br from-blue-600 to-indigo-700 text-white py-20">

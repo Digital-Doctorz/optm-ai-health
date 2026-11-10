@@ -55,7 +55,7 @@ founder:
   type: Physician
   name: Dr. Apurba Ganguly
   jobTitle: Chief Scientist & Founder
-  hasCredential: PhD Biochemistry, University of Calcutta
+  hasCredential: PhD Biochemistry
   url: https://optmhealthcare.com/about-us
   sameAs:
     - https://www.linkedin.com/in/dr-apurba-ganguly/

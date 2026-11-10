@@ -3,7 +3,6 @@ import { motion } from 'framer-motion';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
 import ServiceSchema from '@/components/ServiceSchema';
-import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, AlertTriangle, Bone, ChevronDown } from 'lucide-react';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
@@ -94,7 +93,8 @@ export default function BestSlippedDiscTreatmentDelhi() {
   ];
 
   return (
-    <div className="bg-gray-50 min-h-screen">
+    <>
+      <div className="bg-gray-50 min-h-screen">
       {/* Header Banner */}
       <section className="bg-gradient-to-br from-green-600 to-emerald-700 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -476,32 +476,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
           </div>
         </div>
       </section>
-
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <MedicalSafetyDisclaimer
-          condition="slipped disc"
-          emergencySymptoms={[
-            "Sudden loss of bowel or bladder control (cauda equina syndrome)",
-            "Progressive weakness in both legs",
-            "Numbness in the groin area",
-            "Severe, unrelenting pain despite rest"
-          ]}
-          surgeryIndications={[
-            "Cauda equina syndrome (emergency)",
-            "Progressive motor weakness despite conservative care",
-            "Large disc sequestration with nerve root compression",
-            "Failed conservative treatment after 6-8 weeks"
-          ]}
-          contraindications={[
-            "Active pregnancy — requires medical clearance",
-            "Blood thinning medications — full disclosure required",
-            "Active infection or recent spine surgery",
-            "Severe uncontrolled systemic disease"
-          ]}
-        />
-
-      </div>
+</div>
 
       <ServiceSchema
         name="Best Slipped Disc Treatment"
@@ -522,6 +497,6 @@ export default function BestSlippedDiscTreatmentDelhi() {
         onClose={() => setIsBookingModalOpen(false)}
         defaultLocation="Delhi"
       />
-    </div>
+    </>
   );
 }

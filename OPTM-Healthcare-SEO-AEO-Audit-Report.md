@@ -220,9 +220,8 @@ All pages have:
 2. Local business citations (NAP consistency)
 3. Research publication references (NIH/PubMed)
 4. Ministry of AYUSH listing
-5. University of Calcutta alumni/faculty pages
-6. Crunchbase, LinkedIn company page
-7. Patient advocacy organizations
+5. Crunchbase, LinkedIn company page
+6. Patient advocacy organizations
 
 ---
 

@@ -295,22 +295,17 @@ export default function SciaticaTreatmentDelhi() {
         </div>
       </section>
 
-      {/* AI Search Optimized Quick Answers */}
-      <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto">
-            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Sciatica</h2>
-            <VoiceSearchQA
-              questions={[
-                { question: "How long does sciatica take to heal?", answer: "Most people feel significant relief within 2–3 weeks. Full recovery typically takes 8–12 weeks depending on duration — acute cases (under 6 weeks) resolve faster than chronic cases." },
+      
+{/* AI Search Optimized Quick Answers */}
+<VoiceSearchQA
+  questions={
+    [{ question: "How long does sciatica take to heal?", answer: "Most people feel significant relief within 2–3 weeks. Full recovery typically takes 8–12 weeks depending on duration — acute cases (under 6 weeks) resolve faster than chronic cases." },
                 { question: "What is the best treatment for sciatica nerve pain?", answer: "The most effective approach combines AI-guided biomarker analysis to identify the exact nerve root and inflammation level, targeted nerve decompression therapy, plant-based nerve healing compounds, and core strengthening to prevent recurrence — achieving 95% success without surgery." },
                 { question: "When should I go to the ER for sciatica?", answer: "Seek emergency care immediately if you lose bowel or bladder control, experience numbness in the groin or buttocks (saddle anesthesia), or have rapid weakening in both legs. These are signs of cauda equina syndrome, a surgical emergency." },
-                { question: "Does sciatica go away on its own?", answer: "Acute sciatica may improve over weeks, but without addressing the underlying disc inflammation and nerve compression, recurrence is common (40% after injections alone). OPTM's protocol reduces recurrence to 8% by treating the root cause." }
-              ]}
-            />
-          </div>
-        </div>
-      </section>
+                { question: "Does sciatica go away on its own?", answer: "Acute sciatica may improve over weeks, but without addressing the underlying disc inflammation and nerve compression, recurrence is common (40% after injections alone). OPTM's protocol reduces recurrence to 8% by treating the root cause." }]
+  }
+/>
+
 
       {/* Types of Sciatica */}
       <section className="py-16 bg-white">

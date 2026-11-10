@@ -107,22 +107,17 @@ export default function KneePainTreatmentDelhi() {
       {/* E-E-A-T Components for AI Search & Trust Signals */}
       <SpeakableSchema />
 
-      {/* AI Search Optimized Quick Answers */}
-      <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto">
-            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Knee Pain Treatment in Delhi</h2>
-            <VoiceSearchQA
-              questions={[
-                { question: "Where is the best knee pain clinic in Delhi?", answer: "OPTM Healthcare at F-38, Block-F, South Extension-1, New Delhi 110049. Near AIIMS and INA metro. Accessible from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, Green Park, and Hauz Khas." },
+      
+{/* AI Search Optimized Quick Answers */}
+<VoiceSearchQA
+  questions={
+    [{ question: "Where is the best knee pain clinic in Delhi?", answer: "OPTM Healthcare at F-38, Block-F, South Extension-1, New Delhi 110049. Near AIIMS and INA metro. Accessible from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, Green Park, and Hauz Khas." },
                 { question: "Can I avoid knee replacement surgery in Delhi?", answer: "Yes. In OPTM's 2019–2024 cohort of 1,000+ Grade 1–3 knee OA patients advised knee replacement, 89% avoided it through our protocol combining AI diagnostics and phytotherapy (OPTM internal audit). Grade 4 bone-on-bone disease may require surgical evaluation." },
                 { question: "How long does knee pain treatment take?", answer: "The full cycle is 12 weeks. Most patients notice less joint pain, swelling, and morning stiffness in the first 2–3 weeks." },
-                { question: "Does OPTM Delhi offer the same treatment as Kolkata?", answer: "Yes. All OPTM clinics (Delhi, Kolkata, Panchkula) offer the same AI biomarker diagnostics and phyto-molecular protocol." }
-              ]}
-            />
-          </div>
-        </div>
-      </section>
+                { question: "Does OPTM Delhi offer the same treatment as Kolkata?", answer: "Yes. All OPTM clinics (Delhi, Kolkata, Panchkula) offer the same AI biomarker diagnostics and phyto-molecular protocol." }]
+  }
+/>
+
 
       <ConditionPageLayout pageData={pageData} />
       <SEOPageOptimizer

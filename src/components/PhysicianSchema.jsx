@@ -9,7 +9,6 @@ export default function PhysicianSchema({
   credentials = "PhD Biochemistry",
   specialty = ["Pain Management", "Biochemistry", "Phytomedicine"],
   affiliation = "OPTM Healthcare",
-  alumniOf = "University of Calcutta",
   awards = ["EMA Rose of Paracelsus Award"],
   publications = 120,
   yearsExperience = 45,
@@ -44,17 +43,9 @@ export default function PhysicianSchema({
       "hasCredential": [
         {
           "@type": "EducationalOccupationalCredential",
-          "credentialCategory": credentials,
-          "recognizedBy": {
-            "@type": "CollegeOrUniversity",
-            "name": alumniOf
-          }
+          "credentialCategory": credentials
         }
       ],
-      "alumniOf": {
-        "@type": "CollegeOrUniversity",
-        "name": alumniOf
-      },
       "medicalSpecialty": specialty.map(spec => ({
         "@type": "MedicalSpecialty",
         "name": spec
@@ -110,8 +101,7 @@ export default function PhysicianSchema({
  *   credentials="PhD Biochemistry"
  *   specialty={["Pain Management", "Biochemistry", "Phytomedicine"]}
  *   affiliation="OPTM Healthcare"
- *   alumniOf="University of Calcutta"
- *   awards={["EMA Rose of Paracelsus Award", "NIH-Listed Researcher"]}
+  *   awards={["EMA Rose of Paracelsus Award", "NIH-Listed Researcher"]}
  *   publications={120}
  *   yearsExperience={45}
  *   profileLinks={{

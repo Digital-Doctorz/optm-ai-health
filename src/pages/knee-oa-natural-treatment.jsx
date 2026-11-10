@@ -5,7 +5,6 @@ import { Phone } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalSafetyDisclaimer from '@/components/MedicalSafetyDisclaimer';
 import PageSchema from '../components/PageSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getColorClasses } from '../lib/color-classes';
@@ -278,29 +277,6 @@ export default function KneeOANaturalTreatment() {
           </div>
         </div>
       </section>
-
-
-       <MedicalSafetyDisclaimer 
-         condition="knee osteoarthritis"
-         emergencySymptoms={[
-           "Sudden inability to bear weight or severe trauma",
-           "Signs of infection (fever, redness, warmth, swelling with red streaks)",
-           "Sudden onset severe pain with numbness or tingling",
-           "Loss of bladder or bowel control (immediate emergency)"
-         ]}
-         surgeryIndications={[
-           "Grade 4 osteoarthritis with severe structural deformity",
-           "Complete ligament tears requiring reconstruction",
-           "Acute fractures or dislocations",
-           "Severe nerve compression with progressive neurological deficits"
-         ]}
-         contraindications={[
-           "Active pregnancy (first trimester - consult required)",
-           "Blood thinning medications (warfarin, clopidogrel - disclosure mandatory)",
-           "Severe uncontrolled diabetes (HbA1c > 9% - pre-treatment stabilization needed)",
-           "Active cancer or immunosuppressive therapy"
-         ]}
-       />
 
        {/* CTA */}
       <section className="py-20 bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center">

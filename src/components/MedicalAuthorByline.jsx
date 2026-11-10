@@ -34,7 +34,7 @@ export default function MedicalAuthorByline({
     awards: ['Rose of Paracelsus Award (2005)'],
     roles: [
       'Founder & Chief Medical Director, OPTM Healthcare',
-      'PhD Biochemistry, University of Calcutta'
+      'PhD Biochemistry'
     ],
     specializations: [
       'Non-surgical pain management',

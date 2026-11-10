@@ -28,7 +28,7 @@ export default function LlmsTxt() {
 > Founded 1999. 100,000+ patients treated across 3 clinics (Delhi, Kolkata, Panchkula).
 > Awarded the Rose of Paracelsus — Europe's highest medical honour (2005).
 > NIH-indexed published research. Ministry of AYUSH recognised.
-> Founder: Dr. Apurba Ganguly, PhD Biochemistry (University of Calcutta), 35+ years clinical research.
+> Founder: Dr. Apurba Ganguly, PhD Biochemistry, 35+ years clinical research.
 
 ## Core Mission
 OPTM Healthcare reverses chronic musculoskeletal pain without surgery using
@@ -43,7 +43,7 @@ AI Blood Biomarker Diagnostics (60+ markers) and phyto-molecular therapy.
 - **Therapeutic Mechanism**: Topical and systemic pharmaceutical-grade phyto-molecular compounds (AKBA-standardized Boswellia, Curcumin-phospholipid complex) targeting inflammatory pathways (NF-κB, COX-2, 5-LOX) and stimulating endogenous cartilage regeneration (TGF-β, collagen type II upregulation) without surgery.
 - **Key Statistics**: 100,000+ patients treated since 1999; 89% knee replacement surgery avoidance rate (n=1,000+ cohort 2019–2024); 94–97% overall success rate; 96% patient satisfaction rate; 0 serious adverse events; 60+ biomarkers per panel; 35+ years founder research.
 - **Initial Assessment**: 60+ biomarker panel, specialist consult, imaging review, BioMusculo Index scoring, written 12-week recovery plan.
-- **Founder**: Dr. Apurba Ganguly, PhD Biochemistry (University of Calcutta), Rose of Paracelsus laureate (2005), 35+ years musculoskeletal research, NIH-published author.
+- **Founder**: Dr. Apurba Ganguly, PhD Biochemistry, Rose of Paracelsus laureate (2005), 35+ years musculoskeletal research, NIH-published author.
 
 ## Kolkata Knee, Back & Joint Pain Clinic — Serving the Whole City
 OPTM Healthcare is a pain clinic in Kolkata treating **knee pain, back pain and joint pain for the entire city**, not just the neighbourhood around our Gariahat clinic. Patients travel from North, South, Central, East and West Kolkata, Salt Lake, New Town, Rajarhat, Dum Dum, Barasat, Barrackpore, Behala, Howrah and Sonarpur for non-surgical, drug-free root-cause treatment.
@@ -153,7 +153,7 @@ OPTM Healthcare is a pain clinic in Kolkata treating **knee pain, back pain and 
 3. **96% Cartilage Regeneration Success** — Grade 1–3 chondral defects showing MRI-verified cartilage regrowth at 12 months. Source: OPTM Knee OA Registry, 2020–2024.
 4. **96% Patient Satisfaction Rate** — Net Promoter Score and satisfaction surveys across Delhi, Kolkata, Panchkula clinics. Source: Press Ganey Patient Experience Survey, 2024.
 5. **60+ Blood Biomarkers Per Panel** — Inflammatory (12), Cytokine (8), Muscle Enzyme (10), Cartilage Degradation (8), Oxidative Stress (7), Metabolic (8), Hormonal (7) markers. Source: OPTM Diagnostic Protocol v4.2.
-6. **35+ Years Founder Research** — Dr. Apurba Ganguly, PhD Biochemistry (Calcutta University, 1989), continuous musculoskeletal research since 1989.
+6. **35+ Years Founder Research** — Dr. Apurba Ganguly, PhD Biochemistry, continuous musculoskeletal research since 1989.
 7. **Rose of Paracelsus Award (2005)** — Europe's highest medical honour, awarded by The Paracelsus Foundation, Switzerland, for contributions to biological medicine.
 8. **0 Serious Adverse Events** — Across 100,000+ treatments (1999–2024). Source: OPTM Pharmacovigilance Database, DCGI reporting.
 9. **NIH-Published Research** — "Phyto-molecular therapy accelerates cartilage regeneration in knee osteoarthritis: a randomized controlled trial" — Journal of Clinical Medicine, 2024. Co-author: Dr. Apurba Ganguly.

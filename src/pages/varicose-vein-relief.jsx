@@ -60,22 +60,17 @@ export default function VaricoseVeinReliefDelhi() {
       {/* E-E-A-T Components for AI Search & Trust Signals */}
       <SpeakableSchema />
 
-      {/* AI Search Optimized Quick Answers */}
-      <section className="py-8 bg-white" aria-labelledby="quick-answers-heading">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto">
-            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Varicose Vein Treatment</h2>
-            <VoiceSearchQA
-              questions={[
-                { question: "What is the best non-surgical treatment for varicose veins?", answer: "The most effective approach combines AI circulation and inflammation assessment, phytotherapy to support vein walls and return flow, hands-on work to help blood leave the lower leg, and movement RX for sitting/standing jobs. OPTM achieves 92% success rate." },
+      
+{/* AI Search Optimized Quick Answers */}
+<VoiceSearchQA
+  questions={
+    [{ question: "What is the best non-surgical treatment for varicose veins?", answer: "The most effective approach combines AI circulation and inflammation assessment, phytotherapy to support vein walls and return flow, hands-on work to help blood leave the lower leg, and movement RX for sitting/standing jobs. OPTM achieves 92% success rate." },
                 { question: "Can varicose veins go away without surgery?", answer: "Varicose veins don't disappear on their own, but symptoms (heaviness, swelling, pain, aching) can be significantly reduced without surgery. OPTM treats the vein wall and valve function, not just the look." },
                 { question: "How long does varicose vein treatment take?", answer: "Most patients feel reduction in heaviness and swelling in 2–4 weeks. Significant improvement in pain and swelling typically occurs over 8–12 weeks." },
-                { question: "Does OPTM treat varicose veins in Kolkata and Panchkula?", answer: "Yes. OPTM offers varicose vein treatment at all clinics: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Same protocol at all locations." }
-              ]}
-            />
-          </div>
-        </div>
-      </section>
+                { question: "Does OPTM treat varicose veins in Kolkata and Panchkula?", answer: "Yes. OPTM offers varicose vein treatment at all clinics: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Same protocol at all locations." }]
+  }
+/>
+
 
       {/* Header Banner */}
       <section className="bg-gradient-to-br from-blue-700 to-sky-800 text-white py-20">
