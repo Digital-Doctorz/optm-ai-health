@@ -129,7 +129,7 @@ export default function StaticGEOSchema() {
           "@id": "https://optmhealthcare.com/kolkata#clinic",
           "name": "OPTM Healthcare - Kolkata",
           "url": "https://optmhealthcare.com/kolkata",
-          "telephone": "+91-33-4008-5555",
+          "telephone": "+91-9555-9555-95",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "145, Rash Behari Avenue, Gariahat",

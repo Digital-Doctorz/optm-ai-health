@@ -394,7 +394,7 @@ export const LocationFinder = ({ isNested = false }) => {
       title: 'Kolkata (HO)',
       img: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80',
       addr: '145, Rash Behari Avenue, Gariahat\nKolkata - 700029',
-      phone: '+91-33-4008-5555'
+      phone: '+91-9555-9555-95'
     },
     {
       id: 'panchkula',

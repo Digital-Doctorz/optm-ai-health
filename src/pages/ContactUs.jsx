@@ -76,7 +76,7 @@ export default function ContactUs() {
                     </p>
                     <p className="flex items-center gap-3">
                       <Phone className="w-5 h-5 text-purple-600 flex-shrink-0" />
-                      <span>+91-33-4008-5555</span>
+                      <span>+91-9555-9555-95</span>
                     </p>
                   </div>
                 </div>

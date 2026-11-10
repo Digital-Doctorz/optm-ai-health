@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 export default function BlogPostFinalCTA({ onBookingClick, city = "Delhi" }) {
   const cityPhones = {
     Delhi: '+91-11-4059-5555',
-    Kolkata: '+91-33-4008-5555',
+    Kolkata: '+91-9555-9555-95',
     Panchkula: '+91-99886-23407'
   };
 

@@ -108,7 +108,7 @@ export default function Home() {
 
           <section className="bg-primary py-12 relative overflow-hidden">
             {/* Replaced external texture with CSS gradient for performance */}
-            <div className="absolute inset-0 bg-[linear-gradient(45deg,transparent_48%,rgba(255,255,255,.03)_50%,transparent_52%)_[--size:4px]_0_0] opacity-10 mix-blend-overlay" style={{backgroundSize: '4px 4px'}}></div>
+            <div className="absolute inset-0 bg-[linear-gradient(45deg,transparent_48%,rgba(255,255,255,.03)_50%,transparent_52%)] bg-[length:4px_4px] opacity-10 mix-blend-overlay"></div>
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
               <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
                 <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }}>
@@ -194,7 +194,7 @@ export default function Home() {
           <section className="py-24 relative overflow-hidden">
             <div className="absolute inset-0 bg-primary"></div>
             <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary/90 to-secondary opacity-90"></div>
-            <div className="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10 mix-blend-overlay"></div>
+            <div className="absolute top-0 left-0 w-full h-full bg-[linear-gradient(45deg,transparent_46%,rgba(255,255,255,.04)_50%,transparent_54%)] bg-[length:12px_12px] opacity-10 mix-blend-overlay"></div>
 
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
               <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-4xl md:text-5xl font-extrabold text-white mb-6">Start Your Recovery Journey</motion.h2>

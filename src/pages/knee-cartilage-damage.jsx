@@ -171,7 +171,7 @@ export default function KneeCartilageDamagePage() {
         qaPairs={[
           { question: "Can knee cartilage grow back naturally?", answer: "Cartilage has limited natural regenerative capacity, but Grade 1–3 damage can be repaired with the right biological environment. OPTM's phyto-molecular protocol provides Type II collagen precursors, proteoglycan modulators, and anti-inflammatory compounds that stimulate chondrocyte activity for measurable regrowth." },
           { question: "What happens if you leave cartilage damage untreated?", answer: "Untreated cartilage damage progresses through worsening grades — from softening (Grade 1) to full-thickness defects (Grade 4). Each stage compounds joint deterioration, eventually leading to bone-on-bone osteoarthritis and the need for knee replacement. Early intervention preserves more joint surface." },
-          { question: "Where can I get non-surgical cartilage repair near me?", answer: "OPTM Healthcare offers non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book an assessment for biomarker-guided cartilage analysis." },
+          { question: "Where can I get non-surgical cartilage repair near me?", answer: "OPTM Healthcare offers non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (+91-99886-23407). Book an assessment for biomarker-guided cartilage analysis." },
         ]}
       />
 

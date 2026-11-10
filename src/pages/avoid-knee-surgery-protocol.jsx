@@ -694,7 +694,7 @@ export default function AvoidKneeSurgeryProtocol() {
         <VoiceSearchQA
           qaPairs={[
             { question: "Can I avoid knee surgery without surgery?", answer: "Yes — 89% of patients referred for knee surgery at OPTM had reversible Grade 1–3 OA. Our AI-powered diagnostics + phytotherapy protocol achieves measurable healing without surgery. Biomarker tracking proves it's working." },
-            { question: "What is the best non-surgical treatment for knee pain near me?", answer: "OPTM Healthcare offers non-surgical knee treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Call +91-9555-9555-95 for a same-week appointment." },
+            { question: "What is the best non-surgical treatment for knee pain near me?", answer: "OPTM Healthcare offers non-surgical knee treatment at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (Sector 11, +91-99886-23407). Call +91-9555-9555-95 for a same-week appointment." },
             { question: "How do I know if my knee pain needs surgery or can be treated non-surgically?", answer: "A biomarker assessment at OPTM will give you an honest grading. Grade 1–3 OA is reversible non-surgically. Only Grade 4 with significant deformity may need surgery. 89% of surgical referrals at OPTM were actually reversible Grade 1–3 cases." },
           ]}
         />

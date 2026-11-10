@@ -8,7 +8,7 @@ export default function FinalCTASection({
   onBookingClick,
   phoneNumbers = {
     delhi: "+91-11-4059-5555",
-    kolkata: "+91-33-4008-5555",
+    kolkata: "+91-9555-9555-95",
     panchkula: "+91-99886-23407"
   }
 }) {
@@ -70,7 +70,7 @@ export default function FinalCTASection({
               }`}
             >
               <div className="font-semibold">Kolkata</div>
-              <div className="text-xs text-green-100">+91-33-4008-5555</div>
+              <div className="text-xs text-green-100">+91-9555-9555-95</div>
             </button>
             <button
               onClick={() => setSelectedCity('panchkula')}
@@ -112,7 +112,7 @@ export default function FinalCTASection({
 
       <div className="text-center">
         <p className="text-green-100 text-sm">
-          ✓ 100,000+ patients treated • ✓ Ministry of AYUSH approved • ✓ Zero side effects
+          ✓ 100,000+ patients treated • ✓ Recognised by the Ministry of AYUSH • ✓ Non-surgical care
         </p>
       </div>
     </div>
