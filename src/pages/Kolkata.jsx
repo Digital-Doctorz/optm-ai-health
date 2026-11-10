@@ -4,6 +4,7 @@ import { ArrowRight, MapPin, Phone, Award, Shield, Activity, Clock } from 'lucid
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
 import HeroSection from '../components/HeroSection';
+import AwardsCarousel from '../components/AwardsCarousel';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import AppointmentModal from '../components/AppointmentModal';
 import PageFAQ from '../components/PageFAQ';
@@ -85,6 +86,11 @@ export default function Kolkata() {
             highlight={"For Every Zone.\nFor Every Joint."}
             subheadline="Knee, back and joint pain treated at the root cause — AI biomarker diagnostics and phyto-molecular therapy. One Gariahat clinic serving patients from every part of Kolkata."
           />
+        </ErrorBoundary>
+
+        {/* National & International Clinical Accreditations Trust Bar */}
+        <ErrorBoundary>
+          <AwardsCarousel variant="kolkata" />
         </ErrorBoundary>
 
         {/* E-E-A-T Components for AI Search & Trust Signals */}
