@@ -1,66 +1,313 @@
 {
-  "totalViolations": 4,
+  "totalViolations": 51,
   "pagesFailing": [
     [
-      "contact-us.html",
+      "blog/phytomedicine-osteoarthritis-grade-4.html",
+      3
+    ],
+    [
+      "blog/revolutionizing-pain-management-with-ai.html",
+      3
+    ],
+    [
+      "blog/5-natural-pain-management-tips-that-work.html",
       1
     ],
     [
-      "delhi.html",
+      "blog/ai-biomarker-testing-pain-diagnosis.html",
       1
     ],
     [
-      "index.html",
+      "blog/ai-diagnostics-revolutionizing-pain-management.html",
       1
     ],
     [
-      "kolkata.html",
+      "blog/ai-pain-diagnosis-97-percent-accuracy.html",
+      1
+    ],
+    [
+      "blog/ai-pain-diagnosis-kolkata.html",
+      1
+    ],
+    [
+      "blog/ai-vs-traditional-pain-diagnosis.html",
+      1
+    ],
+    [
+      "blog/avoid-knee-surgery-naturally.html",
+      1
+    ],
+    [
+      "blog/avoid-knee-surgery-protocol.html",
+      1
+    ],
+    [
+      "blog/best-orthopedic-doctor-kolkata-your-guide-to-natural-joint-pain-relief.html",
+      1
+    ],
+    [
+      "blog/best-orthopedic-doctor-kolkata.html",
+      1
+    ],
+    [
+      "blog/best-pain-clinic-kolkata-optm-healthcare.html",
+      1
+    ],
+    [
+      "blog/breakthrough-research-natural-pain-management-published.html",
+      1
+    ],
+    [
+      "blog/chandigarh-fitness-sports-injury-natural-treatment-panchkula.html",
+      1
+    ],
+    [
+      "blog/chronic-back-pain-specialist-near-me.html",
+      1
+    ],
+    [
+      "blog/chronic-back-pain-treatment-without-surgery.html",
+      1
+    ],
+    [
+      "blog/chronic-knee-pain-success-rate-research.html",
+      1
+    ],
+    [
+      "blog/chronic-pain-patient-success-stories.html",
+      1
+    ],
+    [
+      "blog/clinical-audit-35-years-data.html",
+      1
+    ],
+    [
+      "blog/delhi-air-pollution-joint-pain-inflammation.html",
+      1
+    ],
+    [
+      "blog/dr-ganguly-scientist-of-the-year.html",
+      1
+    ],
+    [
+      "blog/fibromyalgia-natural-treatment-success-stories.html",
+      1
+    ],
+    [
+      "blog/how-long-term-pain-affects-mental-health.html",
+      1
+    ],
+    [
+      "blog/knee-pain-non-surgical-therapy-kolkata.html",
+      1
+    ],
+    [
+      "blog/knee-pain-phytomedicine-heals-without-surgery.html",
+      1
+    ],
+    [
+      "blog/knee-replacement-surgery-kolkata-hidden-costs.html",
+      1
+    ],
+    [
+      "blog/kolkata-humidity-arthritis-monsoon-pain-relief.html",
+      1
+    ],
+    [
+      "blog/metabolic-markers-chemical-signal.html",
+      1
+    ],
+    [
+      "blog/natural-osteoarthritis-treatment-avoid-surgery.html",
+      1
+    ],
+    [
+      "blog/natural-osteoarthritis-treatment-success.html",
+      1
+    ],
+    [
+      "blog/natural-pain-relief-without-surgery.html",
+      1
+    ],
+    [
+      "blog/non-surgical-knee-pain-treatment-india.html",
+      1
+    ],
+    [
+      "blog/panchkula-government-employees-desk-job-pain-cervical-spondylosis.html",
+      1
+    ],
+    [
+      "blog/panchkula-standards-orthopedics.html",
+      1
+    ],
+    [
+      "blog/patient-success-story-pain-free-living.html",
+      1
+    ],
+    [
+      "blog/post-treatment-longevity-tips.html",
+      1
+    ],
+    [
+      "blog/spinal-rehydration-science.html",
+      1
+    ],
+    [
+      "blog/wheelchair-to-marathon-patient-success.html",
+      1
+    ],
+    [
+      "blog/why-traditional-pain-management-fails.html",
       1
     ]
   ],
   "rules": [
     {
-      "id": "aria-hidden-focus",
-      "impact": "serious",
-      "count": 4,
-      "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+      "id": "select-name",
+      "impact": "critical",
+      "count": 40,
+      "description": "Ensure select element has an accessible name",
       "tags": [
-        "cat.name-role-value",
+        "cat.forms",
         "wcag2a",
         "wcag412",
+        "section508",
+        "section508.22.n",
         "TTv5",
-        "TT6.a",
+        "TT5.c",
         "EN-301-549",
-        "EN-9.4.1.2"
+        "EN-9.4.1.2",
+        "ACT"
       ],
       "samples": [
         {
-          "html": "<div aria-hidden=\"true\" class=\"overflow-hidden\" itemscope=\"\" itemprop=\"acceptedAnswer\" itemtype=\"https://schema.org/Answer\" style=\"height: 0px; opacity: 0;\">",
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">",
           "target": [
-            ".bg-card.hover\\:border-primary\\/20[itemprop=\"mainEntity\"]:nth-child(1) > div[itemprop=\"acceptedAnswer\"][itemtype=\"https://schema.org/Answer\"][aria-hidden=\"true\"]"
+            "select"
           ],
-          "page": "contact-us.html"
+          "page": "blog/5-natural-pain-management-tips-that-work.html"
         },
         {
-          "html": "<div aria-hidden=\"true\" class=\"overflow-hidden\" itemscope=\"\" itemprop=\"acceptedAnswer\" itemtype=\"https://schema.org/Answer\" style=\"height: 0px; opacity: 0;\">",
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">",
           "target": [
-            ".hover\\:border-primary\\/20[itemprop=\"mainEntity\"][itemtype=\"https://schema.org/Question\"]:nth-child(1) > div[itemprop=\"acceptedAnswer\"][itemtype=\"https://schema.org/Answer\"][aria-hidden=\"true\"]"
+            "select"
           ],
-          "page": "delhi.html"
+          "page": "blog/ai-biomarker-testing-pain-diagnosis.html"
         },
         {
-          "html": "<div aria-hidden=\"true\" class=\"overflow-hidden\" itemscope=\"\" itemprop=\"acceptedAnswer\" itemtype=\"https://schema.org/Answer\" style=\"height: 0px; opacity: 0;\">",
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">",
           "target": [
-            ".hover\\:border-primary\\/20[itemprop=\"mainEntity\"][itemtype=\"https://schema.org/Question\"]:nth-child(1) > div[itemprop=\"acceptedAnswer\"][itemtype=\"https://schema.org/Answer\"][itemscope=\"\"]"
+            "select"
           ],
-          "page": "index.html"
+          "page": "blog/ai-diagnostics-revolutionizing-pain-management.html"
         },
         {
-          "html": "<div aria-hidden=\"true\" class=\"overflow-hidden\" itemscope=\"\" itemprop=\"acceptedAnswer\" itemtype=\"https://schema.org/Answer\" style=\"height: 0px; opacity: 0;\">",
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">",
           "target": [
-            ".hover\\:border-primary\\/20[itemprop=\"mainEntity\"][itemtype=\"https://schema.org/Question\"]:nth-child(1) > div[itemprop=\"acceptedAnswer\"][itemtype=\"https://schema.org/Answer\"][aria-hidden=\"true\"]"
+            "select"
           ],
-          "page": "kolkata.html"
+          "page": "blog/ai-pain-diagnosis-97-percent-accuracy.html"
+        },
+        {
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">",
+          "target": [
+            "select"
+          ],
+          "page": "blog/ai-pain-diagnosis-kolkata.html"
+        },
+        {
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">",
+          "target": [
+            "select"
+          ],
+          "page": "blog/ai-vs-traditional-pain-diagnosis.html"
+        }
+      ]
+    },
+    {
+      "id": "listitem",
+      "impact": "serious",
+      "count": 9,
+      "description": "Ensure <li> elements are used semantically",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1"
+      ],
+      "samples": [
+        {
+          "html": "<li style=\"margin-bottom:0.5rem\"><strong style=\"font-weight:700;color:#0f172a\">Personalised phytomedicine plan:</strong> Oral and topical formulations dosed for advanced inflammatory load — not a one-size-fits-all herbal pack.</li>",
+          "target": [
+            "strong > li:nth-child(1)"
+          ],
+          "page": "blog/phytomedicine-osteoarthritis-grade-4.html"
+        },
+        {
+          "html": "<li style=\"margin-bottom:0.5rem\"><strong style=\"font-weight:700;color:#0f172a\">90-day initial course:</strong> Longer than Grade 1–3 protocols because stabilisation and functional gain need sustained biochemical support.</li>",
+          "target": [
+            "strong > li:nth-child(2)"
+          ],
+          "page": "blog/phytomedicine-osteoarthritis-grade-4.html"
+        },
+        {
+          "html": "<li style=\"margin-bottom:0.5rem\"><strong style=\"font-weight:700;color:#0f172a\">Movement correction:</strong> Load-management and mobility work adapted to pain tolerance — never \"no pain, no gain.\"</li>",
+          "target": [
+            "strong > li:nth-child(3)"
+          ],
+          "page": "blog/phytomedicine-osteoarthritis-grade-4.html"
+        },
+        {
+          "html": "<li style=\"margin-bottom:0.5rem\"><strong style=\"font-weight:700;color:#0f172a\">AI report:</strong> Pattern interpretation and predicted response band, usually within 24–48 hours.</li>",
+          "target": [
+            "strong > li:nth-child(1)"
+          ],
+          "page": "blog/revolutionizing-pain-management-with-ai.html"
+        },
+        {
+          "html": "<li style=\"margin-bottom:0.5rem\"><strong style=\"font-weight:700;color:#0f172a\">Clinician review:</strong> A human specialist accepts, modifies, or overrides recommendations.</li>",
+          "target": [
+            "strong > li:nth-child(2)"
+          ],
+          "page": "blog/revolutionizing-pain-management-with-ai.html"
+        },
+        {
+          "html": "<li style=\"margin-bottom:0.5rem\"><strong style=\"font-weight:700;color:#0f172a\">42-day core protocol:</strong> Pharmaceutical-grade phytomedicine, movement dosing, nutrition co-factors; rechecks around day 14 and day 42.</li>",
+          "target": [
+            "strong > li:nth-child(3)"
+          ],
+          "page": "blog/revolutionizing-pain-management-with-ai.html"
+        }
+      ]
+    },
+    {
+      "id": "list",
+      "impact": "serious",
+      "count": 2,
+      "description": "Ensure that lists are structured correctly",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1"
+      ],
+      "samples": [
+        {
+          "html": "<ol style=\"list-style:decimal;padding-left:1.5rem;margin:1rem 0 2rem;line-height:1.75;color:#475569\">",
+          "target": [
+            ".blog-html-content > ol"
+          ],
+          "page": "blog/phytomedicine-osteoarthritis-grade-4.html"
+        },
+        {
+          "html": "<ol style=\"list-style:decimal;padding-left:1.5rem;margin:1rem 0 2rem;line-height:1.75;color:#475569\">",
+          "target": [
+            ".blog-html-content > ol"
+          ],
+          "page": "blog/revolutionizing-pain-management-with-ai.html"
         }
       ]
     }
@@ -78,21 +325,61 @@
     "bio-musculo-index.html": 0,
     "biomarker-diagnostics.html": 0,
     "blog.html": 0,
+    "blog/5-natural-pain-management-tips-that-work.html": 1,
+    "blog/ai-biomarker-testing-pain-diagnosis.html": 1,
+    "blog/ai-diagnostics-revolutionizing-pain-management.html": 1,
+    "blog/ai-pain-diagnosis-97-percent-accuracy.html": 1,
+    "blog/ai-pain-diagnosis-kolkata.html": 1,
+    "blog/ai-vs-traditional-pain-diagnosis.html": 1,
+    "blog/avoid-knee-surgery-naturally.html": 1,
+    "blog/avoid-knee-surgery-protocol.html": 1,
+    "blog/best-orthopedic-doctor-kolkata-your-guide-to-natural-joint-pain-relief.html": 1,
+    "blog/best-orthopedic-doctor-kolkata.html": 1,
+    "blog/best-pain-clinic-kolkata-optm-healthcare.html": 1,
+    "blog/breakthrough-research-natural-pain-management-published.html": 1,
+    "blog/chandigarh-fitness-sports-injury-natural-treatment-panchkula.html": 1,
+    "blog/chronic-back-pain-specialist-near-me.html": 1,
+    "blog/chronic-back-pain-treatment-without-surgery.html": 1,
+    "blog/chronic-knee-pain-success-rate-research.html": 1,
+    "blog/chronic-pain-patient-success-stories.html": 1,
+    "blog/clinical-audit-35-years-data.html": 1,
+    "blog/delhi-air-pollution-joint-pain-inflammation.html": 1,
+    "blog/dr-ganguly-scientist-of-the-year.html": 1,
+    "blog/fibromyalgia-natural-treatment-success-stories.html": 1,
+    "blog/how-long-term-pain-affects-mental-health.html": 1,
+    "blog/knee-pain-non-surgical-therapy-kolkata.html": 1,
+    "blog/knee-pain-phytomedicine-heals-without-surgery.html": 1,
+    "blog/knee-replacement-surgery-kolkata-hidden-costs.html": 1,
+    "blog/kolkata-humidity-arthritis-monsoon-pain-relief.html": 1,
+    "blog/metabolic-markers-chemical-signal.html": 1,
+    "blog/natural-osteoarthritis-treatment-avoid-surgery.html": 1,
+    "blog/natural-osteoarthritis-treatment-success.html": 1,
+    "blog/natural-pain-relief-without-surgery.html": 1,
+    "blog/non-surgical-knee-pain-treatment-india.html": 1,
+    "blog/panchkula-government-employees-desk-job-pain-cervical-spondylosis.html": 1,
+    "blog/panchkula-standards-orthopedics.html": 1,
+    "blog/patient-success-story-pain-free-living.html": 1,
+    "blog/phytomedicine-osteoarthritis-grade-4.html": 3,
+    "blog/post-treatment-longevity-tips.html": 1,
+    "blog/revolutionizing-pain-management-with-ai.html": 3,
+    "blog/spinal-rehydration-science.html": 1,
+    "blog/wheelchair-to-marathon-patient-success.html": 1,
+    "blog/why-traditional-pain-management-fails.html": 1,
     "cartilage-regeneration-knee.html": 0,
     "cervical-spondylosis.html": 0,
     "chronic-back-pain-treatment.html": 0,
     "chronic-pain-treatment.html": 0,
     "clinic-for-ankle-heel-spur.html": 0,
-    "contact-us.html": 1,
+    "contact-us.html": 0,
     "degenerative-disc-disease.html": 0,
-    "delhi.html": 1,
+    "delhi.html": 0,
     "dpmc-vs-optm.html": 0,
     "expertise.html": 0,
     "fibrosis-massage-safety.html": 0,
     "fibrosis-massage.html": 0,
     "fibrosis-therapy.html": 0,
     "frozen-shoulder-therapy.html": 0,
-    "index.html": 1,
+    "index.html": 0,
     "jiva-ayurveda-vs-optm.html": 0,
     "knee-bursitis.html": 0,
     "knee-cartilage-damage.html": 0,
@@ -105,7 +392,7 @@
     "knee-pain.html": 0,
     "knee-tendonitis.html": 0,
     "kolkata-osteoarthritis-clinic.html": 0,
-    "kolkata.html": 1,
+    "kolkata.html": 0,
     "llms-txt.html": 0,
     "muscle-joint-connection-osteoarthritis.html": 0,
     "natural-pain-relief.html": 0,
@@ -135,58 +422,598 @@
   },
   "fullReport": [
     {
-      "page": "contact-us.html",
+      "page": "blog/5-natural-pain-management-tips-that-work.html",
       "violations": [
         {
-          "rule": "aria-hidden-focus",
-          "impact": "serious",
+          "rule": "select-name",
+          "impact": "critical",
           "nodes": 1,
           "target": [
-            ".bg-card.hover\\:border-primary\\/20[itemprop=\"mainEntity\"]:nth-child(1) > div[itemprop=\"acceptedAnswer\"][itemtype=\"https://schema.org/Answer\"][aria-hidden=\"true\"]"
+            "select"
           ],
-          "html": "<div aria-hidden=\"true\" class=\"overflow-hidden\" itemscope=\"\" itemprop=\"acceptedAnswer\" itemtype=\"https://schema.org/Answer\" style=\"height: 0px; opacity: 0;\">"
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
         }
       ]
     },
     {
-      "page": "delhi.html",
+      "page": "blog/ai-biomarker-testing-pain-diagnosis.html",
       "violations": [
         {
-          "rule": "aria-hidden-focus",
-          "impact": "serious",
+          "rule": "select-name",
+          "impact": "critical",
           "nodes": 1,
           "target": [
-            ".hover\\:border-primary\\/20[itemprop=\"mainEntity\"][itemtype=\"https://schema.org/Question\"]:nth-child(1) > div[itemprop=\"acceptedAnswer\"][itemtype=\"https://schema.org/Answer\"][aria-hidden=\"true\"]"
+            "select"
           ],
-          "html": "<div aria-hidden=\"true\" class=\"overflow-hidden\" itemscope=\"\" itemprop=\"acceptedAnswer\" itemtype=\"https://schema.org/Answer\" style=\"height: 0px; opacity: 0;\">"
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
         }
       ]
     },
     {
-      "page": "index.html",
+      "page": "blog/ai-diagnostics-revolutionizing-pain-management.html",
       "violations": [
         {
-          "rule": "aria-hidden-focus",
-          "impact": "serious",
+          "rule": "select-name",
+          "impact": "critical",
           "nodes": 1,
           "target": [
-            ".hover\\:border-primary\\/20[itemprop=\"mainEntity\"][itemtype=\"https://schema.org/Question\"]:nth-child(1) > div[itemprop=\"acceptedAnswer\"][itemtype=\"https://schema.org/Answer\"][itemscope=\"\"]"
+            "select"
           ],
-          "html": "<div aria-hidden=\"true\" class=\"overflow-hidden\" itemscope=\"\" itemprop=\"acceptedAnswer\" itemtype=\"https://schema.org/Answer\" style=\"height: 0px; opacity: 0;\">"
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
         }
       ]
     },
     {
-      "page": "kolkata.html",
+      "page": "blog/ai-pain-diagnosis-97-percent-accuracy.html",
       "violations": [
         {
-          "rule": "aria-hidden-focus",
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/ai-pain-diagnosis-kolkata.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/ai-vs-traditional-pain-diagnosis.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/avoid-knee-surgery-naturally.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/avoid-knee-surgery-protocol.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/best-orthopedic-doctor-kolkata-your-guide-to-natural-joint-pain-relief.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/best-orthopedic-doctor-kolkata.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/best-pain-clinic-kolkata-optm-healthcare.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/breakthrough-research-natural-pain-management-published.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/chandigarh-fitness-sports-injury-natural-treatment-panchkula.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/chronic-back-pain-specialist-near-me.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/chronic-back-pain-treatment-without-surgery.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/chronic-knee-pain-success-rate-research.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/chronic-pain-patient-success-stories.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/clinical-audit-35-years-data.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/delhi-air-pollution-joint-pain-inflammation.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/dr-ganguly-scientist-of-the-year.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/fibromyalgia-natural-treatment-success-stories.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/how-long-term-pain-affects-mental-health.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/knee-pain-non-surgical-therapy-kolkata.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/knee-pain-phytomedicine-heals-without-surgery.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/knee-replacement-surgery-kolkata-hidden-costs.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/kolkata-humidity-arthritis-monsoon-pain-relief.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/metabolic-markers-chemical-signal.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/natural-osteoarthritis-treatment-avoid-surgery.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/natural-osteoarthritis-treatment-success.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/natural-pain-relief-without-surgery.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/non-surgical-knee-pain-treatment-india.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/panchkula-government-employees-desk-job-pain-cervical-spondylosis.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/panchkula-standards-orthopedics.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/patient-success-story-pain-free-living.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/phytomedicine-osteoarthritis-grade-4.html",
+      "violations": [
+        {
+          "rule": "list",
           "impact": "serious",
           "nodes": 1,
           "target": [
-            ".hover\\:border-primary\\/20[itemprop=\"mainEntity\"][itemtype=\"https://schema.org/Question\"]:nth-child(1) > div[itemprop=\"acceptedAnswer\"][itemtype=\"https://schema.org/Answer\"][aria-hidden=\"true\"]"
+            ".blog-html-content > ol"
           ],
-          "html": "<div aria-hidden=\"true\" class=\"overflow-hidden\" itemscope=\"\" itemprop=\"acceptedAnswer\" itemtype=\"https://schema.org/Answer\" style=\"height: 0px; opacity: 0;\">"
+          "html": "<ol style=\"list-style:decimal;padding-left:1.5rem;margin:1rem 0 2rem;line-height:1.75;color:#475569\">"
+        },
+        {
+          "rule": "listitem",
+          "impact": "serious",
+          "nodes": 5,
+          "target": [
+            "strong > li:nth-child(1)"
+          ],
+          "html": "<li style=\"margin-bottom:0.5rem\"><strong style=\"font-weight:700;color:#0f172a\">Personalised phytomedicine plan:</strong> Oral and topical formulations dosed for advanced inflammatory load — not a one-"
+        },
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/post-treatment-longevity-tips.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/revolutionizing-pain-management-with-ai.html",
+      "violations": [
+        {
+          "rule": "list",
+          "impact": "serious",
+          "nodes": 1,
+          "target": [
+            ".blog-html-content > ol"
+          ],
+          "html": "<ol style=\"list-style:decimal;padding-left:1.5rem;margin:1rem 0 2rem;line-height:1.75;color:#475569\">"
+        },
+        {
+          "rule": "listitem",
+          "impact": "serious",
+          "nodes": 4,
+          "target": [
+            "strong > li:nth-child(1)"
+          ],
+          "html": "<li style=\"margin-bottom:0.5rem\"><strong style=\"font-weight:700;color:#0f172a\">AI report:</strong> Pattern interpretation and predicted response band, usually within 24–48 hours.</li>"
+        },
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/spinal-rehydration-science.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/wheelchair-to-marathon-patient-success.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+        }
+      ]
+    },
+    {
+      "page": "blog/why-traditional-pain-management-fails.html",
+      "violations": [
+        {
+          "rule": "select-name",
+          "impact": "critical",
+          "nodes": 1,
+          "target": [
+            "select"
+          ],
+          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
         }
       ]
     }
