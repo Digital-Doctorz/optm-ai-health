@@ -143,48 +143,6 @@ export default function Kolkata() {
             </div>
           </section>
 
-<<<<<<< HEAD
-          {/* Clinic Location Section */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:mb-12">
-            <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 flex flex-col justify-between">
-              <div>
-                <h2 className="font-bold text-2xl text-gray-900 mb-4">OPTM Healthcare – Gariahat Clinic</h2>
-                <div className="space-y-4 text-gray-600">
-                  <p className="flex items-start gap-3">
-                    <MapPin className="w-5 h-5 text-purple-600 flex-shrink-0 mt-1" />
-                    <span>145, Rash Behari Avenue, Gariahat, Kolkata 700029</span>
-                  </p>
-                  <p className="flex items-center gap-3">
-                    <Phone className="w-5 h-5 text-purple-600 flex-shrink-0" />
-                    <a href="tel:+919555955595" className="hover:text-purple-700 hover:underline">+91-9555-9555-95</a>
-                  </p>
-                  <p className="flex items-start gap-3">
-                    <Clock className="w-5 h-5 text-purple-600 flex-shrink-0 mt-1" />
-                    <span>Monday – Saturday: 10:00 AM – 8:00 PM (Sunday Closed)</span>
-                  </p>
-                </div>
-                <p className="mt-4 text-gray-600 leading-relaxed">
-                  The clinic is on Rash Behari Avenue in Gariahat, reachable from Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens and the rest of Kolkata. Parking and public transport options are available around Gariahat Crossing.
-                </p>
-              </div>
-              <div className="mt-8">
-                <button onClick={() => setIsBookingModalOpen(true)} className="w-full sm:w-auto bg-purple-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-purple-700 transition text-center">
-                  Book a Kolkata Assessment
-                </button>
-              </div>
-            </div>
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-100 h-80 bg-gray-50 flex items-center justify-center">
-              <iframe
-                title="OPTM Kolkata pain clinic map — knee, back and joint pain treatment at Gariahat"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3685.2443026367375!2d88.3653155!3d22.5137592!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0276a16eb88383%3A0xc48deee3839217e1!2sOPTM%20Healthcare!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
-                className="w-full h-full border-0"
-                allowFullScreen=""
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              ></iframe>
-            </div>
-          </div>
-
           {/* Why Choose OPTM Section */}
           <div className="below-fold-section">
             <React.Suspense fallback={null}>
@@ -253,13 +211,6 @@ export default function Kolkata() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               <div className="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100 flex flex-col justify-between">
                 <div>
-<<<<<<< HEAD
-                  <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">Book a Kolkata Pain Assessment</h2>
-                  <div className="space-y-2 text-gray-600">
-                    <p className="flex items-center gap-2"><MapPin className="w-5 h-5 text-purple-600 flex-shrink-0" /> 145, Rash Behari Avenue, Gariahat, Kolkata 700029</p>
-                    <p className="flex items-center gap-2"><Phone className="w-5 h-5 text-purple-600 flex-shrink-0" /> <a href="tel:+919555955595" className="hover:text-purple-700 hover:underline">+91-9555-9555-95</a></p>
-                    <p className="flex items-center gap-2"><Clock className="w-5 h-5 text-purple-600 flex-shrink-0" /> Monday – Saturday, 10:00 AM – 8:00 PM</p>
-=======
                   <h2 id="kolkata-clinic-heading" className="font-bold text-2xl md:text-3xl text-gray-900 mb-4">OPTM Healthcare – Gariahat Clinic</h2>
                   <div className="space-y-4 text-gray-600">
                     <p className="flex items-start gap-3">
@@ -268,13 +219,12 @@ export default function Kolkata() {
                     </p>
                     <p className="flex items-center gap-3">
                       <Phone className="w-5 h-5 text-purple-600 flex-shrink-0" />
-                      <a href="tel:+913340085555" className="hover:text-purple-700 hover:underline">+91-33-4008-5555</a>
+                      <a href="tel:+919555955595" className="hover:text-purple-700 hover:underline">+91-9555-9555-95</a>
                     </p>
                     <p className="flex items-start gap-3">
                       <Clock className="w-5 h-5 text-purple-600 flex-shrink-0 mt-1" />
                       <span>Monday – Saturday: 10:00 AM – 8:00 PM (Sunday Closed)</span>
                     </p>
->>>>>>> 5072bbb (fix: resolve duplicate titles and shell title leak by removing city-suffixed treatment pages)
                   </div>
                   <p className="mt-4 text-gray-600 leading-relaxed">
                     The clinic is on Rash Behari Avenue in Gariahat, reachable from Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens and the rest of Kolkata. Parking and public transport options are available around Gariahat Crossing.
