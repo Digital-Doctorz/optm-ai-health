@@ -727,7 +727,7 @@ export default function SciaticaTreatmentDelhi() {
         </div>
         <div className="grid grid-cols-3 gap-4 text-center text-sm text-indigo-100">
           <a href="tel:+911140595555" className="hover:text-white transition">Delhi: +91-11-4059-5555</a>
-          <a href="tel:+913340085555" className="hover:text-white transition">Kolkata: +91-33-4008-5555</a>
+          <a href="tel:+919555955595" className="hover:text-white transition">Kolkata: +91-9555-9555-95</a>
           <a href="tel:+919988623407" className="hover:text-white transition">Panchkula: +91-99886-23407</a>
         </div>
         <p className="text-indigo-200 text-center mt-4 text-sm">Same protocol. Same AI. Same results. At any clinic.</p>
@@ -951,8 +951,8 @@ export default function SciaticaTreatmentDelhi() {
                     Delhi: +91-11-4059-5555
                   </a>
                   <br />
-                  <a href="tel:+913340085555" className="text-indigo-600 hover:underline">
-                    Kolkata: +91-33-4008-5555
+                  <a href="tel:+919555955595" className="text-indigo-600 hover:underline">
+                    Kolkata: +91-9555-9555-95
                   </a>
                   <br />
                   <a href="tel:+919988623407" className="text-indigo-600 hover:underline">

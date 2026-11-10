@@ -384,7 +384,7 @@ export default function PCOSNaturalTreatmentDelhi() {
               </div>
               <div className="grid grid-cols-3 gap-4 text-center text-sm text-pink-100">
                 <a href="tel:+911140595555" className="hover:text-white transition">Delhi: +91-11-4059-5555</a>
-                <a href="tel:+913340085555" className="hover:text-white transition">Kolkata: +91-33-4008-5555</a>
+                <a href="tel:+919555955595" className="hover:text-white transition">Kolkata: +91-9555-9555-95</a>
                 <a href="tel:+919988623407" className="hover:text-white transition">Panchkula: +91-99886-23407</a>
               </div>
               <p className="text-pink-200 text-center mt-4 text-sm">Same protocol. Same AI. Same results. At any clinic.</p>
@@ -547,7 +547,7 @@ export default function PCOSNaturalTreatmentDelhi() {
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-pink-500" />
-                    <span className="font-semibold">Kolkata: <a href="tel:+913340085555" className="text-pink-700 hover:text-pink-900">+91-33-4008-5555</a></span>
+                    <span className="font-semibold">Kolkata: <a href="tel:+919555955595" className="text-pink-700 hover:text-pink-900">+91-9555-9555-95</a></span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-pink-500" />

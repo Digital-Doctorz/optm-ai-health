@@ -95,10 +95,8 @@ const AuthenticatedApp = () => {
         ['/migraine-treatment-delhi', '/delhi'],
         ['/migraine-treatment-kolkata', '/kolkata'],
         ['/migraine-treatment-panchkula', '/panchkula'],
-        ['/knee-pain-treatment-kolkata', '/knee-joint-degeneration-therapy'],
         ['/knee-pain-treatment-panchkula', '/knee-joint-degeneration-therapy'],
         ['/knee-joint-degeneration', '/knee-joint-degeneration-therapy'],
-        ['/knee-pain-treatment-delhi', '/knee-pain-treatment'],
         ['/dr-apurba-ganguly', '/about-us'],
         ['/Dr-Apurba-Ganguly', '/about-us'],
         // Legacy city-suffixed treatment URLs → base routes (pages were renamed)
@@ -109,11 +107,7 @@ const AuthenticatedApp = () => {
         ['/knee-joint-degeneration-therapy-delhi', '/knee-joint-degeneration-therapy'],
         ['/knee-joint-degeneration-therapy-kolkata', '/knee-joint-degeneration-therapy'],
         ['/knee-joint-degeneration-therapy-panchkula', '/knee-joint-degeneration-therapy'],
-        ['/chronic-back-pain-treatment-delhi', '/chronic-back-pain-treatment'],
-        ['/chronic-back-pain-treatment-kolkata', '/chronic-back-pain-treatment'],
         ['/chronic-back-pain-treatment-panchkula', '/chronic-back-pain-treatment'],
-        ['/frozen-shoulder-therapy-delhi', '/frozen-shoulder-therapy'],
-        ['/frozen-shoulder-therapy-kolkata', '/frozen-shoulder-therapy'],
         ['/frozen-shoulder-therapy-panchkula', '/frozen-shoulder-therapy'],
         ['/fibrosis-massage-delhi', '/fibrosis-massage'],
         ['/fibrosis-massage-kolkata', '/fibrosis-massage'],
@@ -130,8 +124,6 @@ const AuthenticatedApp = () => {
         ['/clinic-for-ankle-heel-spur-delhi', '/clinic-for-ankle-heel-spur'],
         ['/clinic-for-ankle-heel-spur-kolkata', '/clinic-for-ankle-heel-spur'],
         ['/clinic-for-ankle-heel-spur-panchkula', '/clinic-for-ankle-heel-spur'],
-        ['/sciatica-treatment-delhi', '/sciatica-treatment'],
-        ['/sciatica-treatment-kolkata', '/sciatica-treatment'],
         ['/sciatica-treatment-panchkula', '/sciatica-treatment'],
       ].map(([from, to]) => (
         <Route key={from} path={from} element={<Navigate to={to} replace />} />

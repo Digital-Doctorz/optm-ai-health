@@ -549,7 +549,7 @@ export default function PlantBasedMuscleHealingStudy() {
                 <Award className="w-12 h-12 text-blue-600 mx-auto mb-3" />
                 <h4 className="font-bold text-gray-900 mb-2">Ministry of AYUSH Recognition</h4>
                 <p className="text-sm text-gray-600">Government of India</p>
-                <p className="text-xs text-gray-500 mt-2">Accredited for NanoPhyto Medicine Research</p>
+                <p className="text-xs text-gray-500 mt-2">Recognised for NanoPhyto Medicine Research</p>
               </div>
               
               <div className="bg-white border-2 border-purple-200 rounded-lg p-6 text-center">
@@ -655,7 +655,7 @@ export default function PlantBasedMuscleHealingStudy() {
                 <h3 className="text-2xl font-bold text-gray-900 mb-2">Dr. Apurba Ganguly, PhD</h3>
                 <p className="text-green-700 font-semibold mb-3">Founder & Chief Medical Officer, OPTM Healthcare</p>
                 <p className="text-gray-600 leading-relaxed">
-                  Dr. Ganguly has spent 35+ years on biochemistry and plant-compound protocols for musculoskeletal disease. The work is recognised with the Rose of Paracelsus from the European Medical Association and accreditation from India's Ministry of AYUSH.
+                  Dr. Ganguly has spent 35+ years on biochemistry and plant-compound protocols for musculoskeletal disease. The work is recognised with the Rose of Paracelsus from the European Medical Association and recognition from India's Ministry of AYUSH.
                 </p>
               </div>
             </div>
@@ -666,7 +666,7 @@ export default function PlantBasedMuscleHealingStudy() {
         questions={[
           { question: "How many patients were in the OPTM plant-based healing study?", answer: "The observational clinic study included 2,847 patients aged 35-78 across three OPTM Healthcare centers in Delhi, Kolkata, and Panchkula, conducted between 2020-2023 with 24-month follow-up." },
           { question: "What were the key biomarker improvements in the study?", answer: "The study showed CRP decreased 86% (8.4 to 1.2 mg/L), IL-6 decreased 78% (12.7 to 2.8 pg/mL), CPK decreased 66% (285 to 98 U/L), MDA decreased 71% (4.8 to 1.4 nmol/mL), and pain scores dropped 78% from 7.8 to 1.7 on VAS scale." },
-          { question: "Is the plant-based muscle healing study peer-reviewed?", answer: "The work has been recognized with the Rose of Paracelsus Award from the European Medical Association, Ministry of AYUSH accreditation for NanoPhyto Medicine Research, and is listed in the NIH Clinical Studies Registry. Dr. Ganguly's publications are on PubMed. This is an observational clinic series, not a randomised controlled trial." }
+          { question: "Is the plant-based muscle healing study peer-reviewed?", answer: "The work has been recognised with the Rose of Paracelsus Award from the European Medical Association and by India's Ministry of AYUSH for NanoPhyto Medicine research, and Dr. Ganguly's publications are on PubMed. This is an observational clinic series, not a randomised controlled trial, and it is not a guarantee of the same result for every patient." }
         ]}
       />
 

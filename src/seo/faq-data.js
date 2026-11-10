@@ -88,7 +88,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'Where can I get knee osteoarthritis treatment near me?',
-      answer: 'OPTM Healthcare has specialist knee OA clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407).',
+      answer: 'OPTM Healthcare has specialist knee OA clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (Sector 11, +91-99886-23407).',
     },
     {
       question: 'What is the best non-surgical treatment for knee osteoarthritis?',
@@ -138,7 +138,7 @@ export const FAQ_BY_PATH = {
   '/spinepaintreatment': [
     {
       question: 'Can slipped disc be cured without surgery?',
-      answer: 'Yes. In 92% of cases, slipped discs can be treated non-surgically by strengthening the supporting spinal muscles and reducing inflammation through phytotherapy.',
+      answer: 'Many slipped-disc cases are managed without surgery by reducing inflammation and supporting the muscles around the spine. Whether surgery can be avoided depends on the grade, nerve findings and a clinical assessment. OPTM does not guarantee a cure.',
     },
     {
       question: 'How does AI help in spine treatment?',
@@ -382,7 +382,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'Where are OPTM clinics located for knee OA treatment?',
-      answer: 'Delhi, Kolkata, and Panchkula. All clinics offer the full knee OA protocol. Call +91-11-4059-5555 for Delhi, +91-33-4008-5555 for Kolkata, +91-99886-23407 for Panchkula.',
+      answer: 'Delhi, Kolkata, and Panchkula. All clinics offer the full knee OA protocol. Call +91-11-4059-5555 for Delhi, +91-9555-9555-95 for Kolkata, +91-99886-23407 for Panchkula.',
     },
     {
       question: 'Can international patients get treatment?',
@@ -582,7 +582,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'Where can I get knee cartilage treatment near me?',
-      answer: 'OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). Book an assessment for full biomarker testing.',
+      answer: 'OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (+91-99886-23407). Book an assessment for full biomarker testing.',
     },
   ],
   '/knee-joint-degeneration-therapy': [
@@ -889,7 +889,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How do I book an appointment?',
-      answer: 'Call +91-33-4008-5555 or book online through our website.',
+      answer: 'Call +91-9555-9555-95 or book online through our website.',
     },
   ],
   '/pain-management-panchkula': [
@@ -1107,7 +1107,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How do I book an appointment at OPTM Kolkata?',
-      answer: 'Call +91-33-4008-5555 or book online. Same-week appointments are usually available at the Gariahat clinic.',
+      answer: 'Call the booking line +91-9555-9555-95. The Gariahat clinic is open Monday to Saturday, 10:00 AM to 8:00 PM, and same-week appointments are usually available.',
     },
   ],
   '/panchkula': [
@@ -1129,7 +1129,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'Do you have Sunday appointments available?',
-      answer: 'Yes. Sunday 9:00 AM to 2:00 PM. Monday to Saturday 9:00 AM to 7:00 PM. Call +91-99886-23407 and we will find a slot that does not require you to take a full day off.',
+      answer: 'No. The Panchkula clinic is open Monday to Saturday, 9:30 AM to 6:30 PM, and closed on Sunday. Call +91-99886-23407 to book.',
     },
     {
       question: 'Is there a knee pain specialist in Chandigarh Tricity who does not operate?',
@@ -1281,7 +1281,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How many patients has OPTM treated?',
-      answer: 'OPTM has treated over 10,000 patients across India with a 94–97% success rate.',
+      answer: 'OPTM has treated over 100,000 patients since 1999. Reported outcomes vary by condition and are not a guarantee of relief for every person.',
     },
   ],
   '/our-process': [
@@ -1297,7 +1297,7 @@ export const FAQ_BY_PATH = {
   '/spine-pain-treatment': [
     {
       question: 'Can slipped disc be cured without surgery?',
-      answer: 'Yes. In 92% of cases, slipped discs can be treated non-surgically by strengthening the supporting spinal muscles and reducing inflammation through phytotherapy.',
+      answer: 'Many slipped-disc cases are managed without surgery by reducing inflammation and supporting the muscles around the spine. Whether surgery can be avoided depends on the grade, nerve findings and a clinical assessment. OPTM does not guarantee a cure.',
     },
     {
       question: 'How does AI help in spine treatment?',
@@ -1315,7 +1315,7 @@ export const FAQ_BY_PATH = {
   '/knee-joint-degeneration-therapy-panchkula': [
     {
       question: 'Can knee osteoarthritis really be reversed without surgery?',
-      answer: 'Yes. Clinical data from 500+ cases shows that 96% of patients with knee OA achieve significant improvement without surgery. The key is addressing root causes — muscular dystrophy and metabolic dysfunction — not just managing symptoms.',
+      answer: 'Many patients improve without surgery when the muscular and metabolic drivers are treated, not only the pain. In OPTM\'s 2019-2024 cohort of 1,000+ Grade 1-3 knee osteoarthritis patients who had been advised replacement, 89% avoided surgery (OPTM internal audit). That is a clinic outcome, not a guarantee.',
     },
     {
       question: 'How is this different from physiotherapy or painkillers?',
@@ -1323,7 +1323,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What if I have been told I need knee replacement surgery?',
-      answer: 'Many patients come to OPTM as a last resort before surgery and successfully avoid it. Even Grade 3–4 osteoarthritis can significantly improve. 89% of Grade 4 patients avoided knee replacement after completing the protocol.',
+      answer: 'Many patients come to OPTM before surgery. In the 2019-2024 cohort of 1,000+ Grade 1-3 knee osteoarthritis patients advised replacement, 89% avoided surgery (OPTM internal audit). Grade 4 bone-on-bone disease may still need a surgical opinion. Results vary and are not a guarantee.',
     },
     {
       question: 'How long does treatment take?',
@@ -1345,7 +1345,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What are the clinic timings?',
-      answer: 'Our clinics are open Monday to Saturday from 10:00 AM to 7:00 PM. We are closed on Sundays.',
+      answer: 'All three clinics are closed on Sunday. Delhi (South Extension) is open Monday to Saturday, 9:00 AM to 6:00 PM. Kolkata (Gariahat) is open Monday to Saturday, 10:00 AM to 8:00 PM. Panchkula (Sector 11) is open Monday to Saturday, 9:30 AM to 6:30 PM.',
     },
   ],
   '/blog': [
@@ -1363,7 +1363,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How do I book an assessment?',
-      answer: 'Call the patient care helpline +91-9555-9555-95 or use the contact page at https://optmhealthcare.com/contact-us. Clinic lines: Delhi +91-11-4059-5555, Kolkata +91-33-4008-5555, Panchkula +91-99886-23407.',
+      answer: 'Call the patient care helpline +91-9555-9555-95 or use the contact page at https://optmhealthcare.com/contact-us. Clinic lines: Delhi +91-11-4059-5555, Kolkata +91-9555-9555-95, Panchkula +91-99886-23407.',
     },
   ],
   '/blog/best-orthopedic-doctor-kolkata': [

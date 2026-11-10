@@ -37,7 +37,7 @@ export default function LocalSEODashboard() {
       ranking: seoMetrics.localRankings.kolkata,
       traffic: 4800,
       reviews: 287,
-      phone: '+91-33-4008-5555'
+      phone: '+91-9555-9555-95'
     },
     {
       name: 'Panchkula - Sector 11',

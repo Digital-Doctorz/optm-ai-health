@@ -117,7 +117,7 @@ export default function ProblemSection() {
           viewport={{ once: true }}
           className="bg-gradient-to-br from-slate-900 to-slate-800 rounded-[24px] p-8 sm:p-12 text-white text-center shadow-2xl relative overflow-hidden"
         >
-          <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5 mix-blend-overlay"></div>
+          <div className="absolute inset-0 bg-[linear-gradient(45deg,transparent_46%,rgba(255,255,255,.05)_50%,transparent_54%)] bg-[length:12px_12px] opacity-5 mix-blend-overlay"></div>
           <div className="relative z-10">
             <TrendingDown className="w-16 h-16 mx-auto mb-6 text-primary-fixed" />
             <h3 className="text-3xl md:text-4xl font-extrabold mb-6">

@@ -207,7 +207,7 @@ export default function ScientificRevolutionSection() {
             <li>Advanced muscle aging analysis and regenerative therapy</li>
           </ul>
           <h3>International Recognition and Accolades</h3>
-          <p>Clinical Studies Listed in Indexed Journals (NIH), Honoured with 'Rose of Paracelsus' by EMA, Accredited by Ministry of AYUSH Government of India</p>
+          <p>Clinical Studies Listed in Indexed Journals (NIH), Honoured with 'Rose of Paracelsus' by EMA, Recognised by the Ministry of AYUSH, Government of India</p>
           <h3>Research Team Excellence</h3>
           <p>Dr. Apurba Ganguly PhD Biochemistry, Dr. Dipti R. Kamath MBES MROEM, Dr. Chirag Dilal MS ORTHD leading India's most advanced pain management research</p>
         </div>

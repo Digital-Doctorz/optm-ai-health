@@ -25,7 +25,7 @@ const LOGO_URL = 'https://optmhealthcare.com/images/brand/386566375_image.png';
 
 const LOCATION_META = {
   delhi:     { name: "New Delhi",   city: "New Delhi",  region: "Delhi",       phone: "+91-11-4059-5555" },
-  kolkata:   { name: "Kolkata",     city: "Kolkata",    region: "West Bengal", phone: "+91-33-4008-5555" },
+  kolkata:   { name: "Kolkata",     city: "Kolkata",    region: "West Bengal", phone: "+91-9555-9555-95" },
   panchkula: { name: "Panchkula",   city: "Panchkula",  region: "Haryana",     phone: "+91-99886-23407"  },
 };
 

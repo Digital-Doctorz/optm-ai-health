@@ -18,7 +18,7 @@ export default function GoogleBusinessGuide() {
     {
       name: "Kolkata Clinic",
       address: "145, Rash Behari Avenue, Gariahat, Kolkata, West Bengal 700029",
-      phone: "+91-33-4008-5555",
+      phone: "+91-9555-9555-95",
       category: "Pain Management Clinic",
       keywords: "pain management kolkata, knee osteoarthritis treatment gariahat, back pain clinic kolkata, ai diagnosis kolkata"
     },

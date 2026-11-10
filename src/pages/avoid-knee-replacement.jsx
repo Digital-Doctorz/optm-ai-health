@@ -242,7 +242,7 @@ export default function AvoidKneeReplacement() {
       <VoiceSearchQA
         qaPairs={[
           { question: "How can I avoid knee replacement surgery?", answer: "Start with a non-surgical specialist assessment. 89% of patients referred to OPTM for knee replacement had reversible Grade 1–3 OA. Phyto-molecular therapy + muscle rehabilitation + biomarker-guided metabolic correction avoids surgery in most cases." },
-          { question: "Where can I find non-surgical knee treatment near me?", answer: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Call +91-9555-9555-95." },
+          { question: "Where can I find non-surgical knee treatment near me?", answer: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (Sector 11, +91-99886-23407). Call +91-9555-9555-95." },
           { question: "Is knee replacement surgery always necessary?", answer: "No. For Grade 1–3 knee osteoarthritis — which represents most patients recommended for surgery — non-surgical treatment is the evidence-based first choice. Only Grade 4 (complete bone-on-bone loss with deformity) may genuinely need surgery." },
         ]}
       />

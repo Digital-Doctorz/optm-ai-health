@@ -7,7 +7,7 @@ export default function HighTrafficKeywords({ city = "Delhi" }) {
                   city === 'Kolkata' ? '145 Rash Behari Avenue, Gariahat, Kolkata 700029' :
                   '1003 Sector 11, Panchkula, Haryana 134109';
   const phone = city === 'Delhi' ? '+91-11-4059-5555' :
-                city === 'Kolkata' ? '+91-33-4008-5555' :
+                city === 'Kolkata' ? '+91-9555-9555-95' :
                 '+91-99886-23407';
 
   return (
