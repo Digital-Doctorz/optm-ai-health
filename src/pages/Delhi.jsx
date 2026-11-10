@@ -58,21 +58,14 @@ export default function Delhi() {
           <SpeakableSchema />
 
           {/* AI Search Optimized Quick Answers */}
-          <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
-            <div className="container mx-auto px-4">
-              <div className="max-w-3xl mx-auto">
-                <h2 id="quick-answers-heading" className="sr-only">Quick Answers About OPTM Delhi Pain Clinic</h2>
-                <VoiceSearchQA
-                  questions={[
-                    { question: "What is the best non-surgical pain clinic in Delhi?", answer: "OPTM Healthcare South Extension. We treat knee, spine, and joint pain with AI biomarker diagnostics and phyto-molecular therapy — not painkillers or surgery as the first answer. 89% of knee OA patients (Grade 1–3) advised surgery avoided it (2019–2024 cohort)." },
-                    { question: "Where is OPTM Delhi clinic located?", answer: "F-38, Block-F, South Extension-1, New Delhi 110049. Near AIIMS and INA metro stations. Accessible from South Delhi, Gurgaon, Noida, and Faridabad." },
-                    { question: "What conditions does OPTM Delhi treat?", answer: "Non-surgical treatment for knee osteoarthritis, chronic back pain, slipped disc, sciatica, frozen shoulder, cervical spondylosis, and 30+ other conditions. All with AI diagnostics and natural therapy." },
-                    { question: "How do I book an appointment at OPTM Delhi?", answer: "Call +91-11-4059-5555 or +91-8420-253-297. Same-week appointments available. Online booking also available on our website." }
-                  ]}
-                />
-              </div>
-            </div>
-          </section>
+          <VoiceSearchQA
+            questions={[
+              { question: "What is the best non-surgical pain clinic in Delhi?", answer: "OPTM Healthcare South Extension. We treat knee, spine, and joint pain with AI biomarker diagnostics and phyto-molecular therapy — not painkillers or surgery as the first answer. 89% of knee OA patients (Grade 1–3) advised surgery avoided it (2019–2024 cohort)." },
+              { question: "Where is OPTM Delhi clinic located?", answer: "F-38, Block-F, South Extension-1, New Delhi 110049. Near AIIMS and INA metro stations. Accessible from South Delhi, Gurgaon, Noida, and Faridabad." },
+              { question: "What conditions does OPTM Delhi treat?", answer: "Non-surgical treatment for knee osteoarthritis, chronic back pain, slipped disc, sciatica, frozen shoulder, cervical spondylosis, and 30+ other conditions. All with AI diagnostics and natural therapy." },
+              { question: "How do I book an appointment at OPTM Delhi?", answer: "Call +91-11-4059-5555 or +91-8420-253-297. Same-week appointments available. Online booking also available on our website." }
+            ]}
+          />
 
           <div className="container mx-auto py-12 px-4">
             <motion.h2 initial={{opacity:0,y:20}} animate={{opacity:1,y:0}} className="text-3xl md:text-4xl font-bold mb-6 text-center">Why South Delhi Patients Choose OPTM</motion.h2>

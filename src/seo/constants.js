@@ -130,7 +130,7 @@ export const PHYSICIAN = {
   '@type': 'Physician',
   name: 'Dr. Apurba Ganguly',
   jobTitle: 'Chief Scientist & Founder',
-  hasCredential: 'PhD Biochemistry, University of Calcutta',
+  hasCredential: 'PhD Biochemistry',
   url: `${SITE_BASE_URL}/about-us`,
   sameAs: [
     
@@ -247,7 +247,7 @@ export const KEYWORDS_BY_PATH = {
   '/non-surgical-treatments': 'non surgical pain treatments India, all treatment options at OPTM, pain relief without surgery list, non invasive pain treatment India, drug free therapy options, conditions treated without surgery, OPTM complete treatment directory, pain therapy, joint pain management without surgery, best non-surgical pain treatment in India, non-invasive pain management solutions, holistic pain management, all non surgical treatments list, OPTM treatment menu, 30 conditions non surgical',
 
   '/Dr-Apurba-Ganguly': 'Dr Apurba Ganguly OPTM founder, pain management specialist India, PhD Biochemistry pain research, Rose of Paracelsus award, 35 years musculoskeletal expertise, best pain doctor India, OPTM Healthcare founder profile, non surgical pain expert, healthcare innovation, wellness advocate, Dr Ganguly PhD Biochemistry, Rose of Paracelsus 2005, 35 years pain research, best non surgical pain doctor India, OPTM founder biography, Dr Apurba Ganguly publications',
-  '/dr-apurba-ganguly': 'Dr Apurba Ganguly OPTM founder, pain management specialist India, PhD Biochemistry pain research, Rose of Paracelsus award, 35 years musculoskeletal expertise, best pain doctor India, OPTM Healthcare founder profile, non surgical pain expert, healthcare innovation, wellness advocate, Dr Ganguly biography, Rose of Paracelsus award winner, PhD Biochemistry Calcutta University, non surgical pain pioneer',
+  '/dr-apurba-ganguly': 'Dr Apurba Ganguly OPTM founder, pain management specialist India, PhD Biochemistry pain research, Rose of Paracelsus award, 35 years musculoskeletal expertise, best pain doctor India, OPTM Healthcare founder profile, non surgical pain expert, healthcare innovation, wellness advocate, Dr Ganguly biography, Rose of Paracelsus award winner, PhD Biochemistry, non surgical pain pioneer',
 
   '/delhi': 'OPTM Healthcare Delhi, pain management clinic South Extension, non surgical treatment Delhi, best pain clinic Delhi, knee pain back pain treatment South Delhi, AI diagnostics Delhi phytotherapy, Dr Apurba Ganguly Delhi clinic, pain specialist Safdarjung Delhi, chronic pain relief Delhi, physiotherapy Delhi, orthopedic care Delhi, OPTM Delhi South Extension address, pain clinic near South Extension, best pain doctor Delhi, AI biomarker test Delhi, phytotherapy clinic Delhi',
   '/kolkata': 'knee pain treatment Kolkata, back pain treatment Kolkata, joint pain treatment Kolkata, knee pain specialist Kolkata, back pain specialist Kolkata, joint pain specialist Kolkata, pain clinic Kolkata, non surgical treatment Kolkata, best pain clinic Kolkata, knee pain doctor Kolkata, back pain doctor Kolkata, joint pain doctor Kolkata, chronic knee pain Kolkata, chronic back pain Kolkata, arthritis treatment Kolkata, knee osteoarthritis treatment Kolkata, sciatica treatment Kolkata, slipped disc treatment Kolkata, neck pain doctor Kolkata, knee replacement alternative Kolkata, AI diagnostics Kolkata, phytotherapy Kolkata, OPTM Healthcare Kolkata, pain clinic Gariahat, knee pain treatment South Kolkata, back pain treatment North Kolkata, joint pain treatment Salt Lake, knee pain doctor New Town, back pain doctor Howrah, joint pain clinic Behala, knee pain treatment Dum Dum, back pain treatment Barasat, joint pain treatment Jadavpur, knee pain clinic Ballygunge',
@@ -417,7 +417,7 @@ export const STATIC_DESCRIPTIONS = {
 
 
   '/best-slipped-disc-treatment': "Non-surgical slipped disc treatment at OPTM. AI biomarker diagnostics, phytotherapy and spinal rehabilitation for nerve-related back pain. Book an assessment.",
-
+
   '/frozen-shoulder-therapy': "Frozen shoulder treatment without surgery. OPTM uses AI diagnostics and phytotherapy to support a return of shoulder movement. Book an assessment.",
   '/frozen-shoulder-therapy-delhi': "Regain shoulder mobility in Delhi without surgery. OPTM's AI diagnostics + phytotherapy for frozen shoulder. Restore full range of motion. Book an assessment.",
   '/knee-pain-treatment-kolkata': "Knee pain treatment in Kolkata without surgery. AI biomarker diagnostics find the cause; phytotherapy repairs cartilage. Serving all Kolkata zones. Book now.",

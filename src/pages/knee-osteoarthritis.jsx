@@ -53,13 +53,12 @@ const schema = {
     "url": "https://optmhealthcare.com",
     "logo": "https://optmhealthcare.com/logo.png",
     "foundingDate": "1999",
-    "founder": { "@type": "Person", "name": "Dr. Apurba Ganguly", "alumniOf": "University of Calcutta", "award": "Rose of Paracelsus (2005)", "jobTitle": "PhD Biochemistry, Founder & Chief Medical Director" }
+    "founder": { "@type": "Person", "name": "Dr. Apurba Ganguly", "award": "Rose of Paracelsus (2005)", "jobTitle": "PhD Biochemistry, Founder & Chief Medical Director" }
   },
   "author": {
     "@type": "Person",
     "name": "Dr. Apurba Ganguly",
-    "alumniOf": "University of Calcutta",
-    "award": "Rose of Paracelsus (2005)",
+        "award": "Rose of Paracelsus (2005)",
     "jobTitle": "PhD Biochemistry, Founder & Chief Medical Director, OPTM Healthcare",
     "description": "35+ years musculoskeletal research, NIH-published author, pioneer in phyto-molecular therapy for osteoarthritis"
   },

@@ -107,22 +107,17 @@ export default function SciaticaTreatmentKolkata() {
       {/* E-E-A-T Components for AI Search & Trust Signals */}
       <SpeakableSchema />
 
-      {/* AI Search Optimized Quick Answers */}
-      <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto">
-            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Sciatica Treatment in Kolkata</h2>
-            <VoiceSearchQA
-              questions={[
-                { question: "Where is the best sciatica clinic in Kolkata?", answer: "OPTM Healthcare at 145 Rash Behari Avenue, Gariahat, Kolkata 700029. Near Gariahat Crossing. Accessible from Ballygunge, Dhakuria, Tollygunge, Jadavpur, and Lake Gardens." },
+      
+{/* AI Search Optimized Quick Answers */}
+<VoiceSearchQA
+  questions={
+    [{ question: "Where is the best sciatica clinic in Kolkata?", answer: "OPTM Healthcare at 145 Rash Behari Avenue, Gariahat, Kolkata 700029. Near Gariahat Crossing. Accessible from Ballygunge, Dhakuria, Tollygunge, Jadavpur, and Lake Gardens." },
                 { question: "Can I avoid epidural injection for sciatica in Kolkata?", answer: "Yes. OPTM's AI biomarker diagnostics and phyto-molecular therapy resolve nerve root inflammation without epidurals or surgery. 94%+ of patients with lumbar radiculopathy achieved significant relief without epidurals or surgery in our 2019–2024 cohort." },
                 { question: "How long does sciatica treatment take?", answer: "The full cycle is 12 weeks. Most patients notice less leg pain, numbness, and improved walking tolerance in the first 2–3 weeks." },
-                { question: "Does OPTM Kolkata treat piriformis syndrome and disc herniation together?", answer: "Yes. Our protocol addresses the shared inflammatory drivers of disc herniation, piriformis syndrome, and lumbar radiculopathy — all without injections or surgery." }
-              ]}
-            />
-          </div>
-        </div>
-      </section>
+                { question: "Does OPTM Kolkata treat piriformis syndrome and disc herniation together?", answer: "Yes. Our protocol addresses the shared inflammatory drivers of disc herniation, piriformis syndrome, and lumbar radiculopathy — all without injections or surgery." }]
+  }
+/>
+
 
       <ConditionPageLayout pageData={pageData} />
       <SEOPageOptimizer

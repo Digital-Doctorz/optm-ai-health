@@ -5,7 +5,6 @@ import { Link } from 'react-router-dom';
 import AppointmentModal from '@/components/AppointmentModal';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import HighTrafficKeywords from '@/components/HighTrafficKeywords';
-import MedicalSafetyDisclaimer from '@/components/MedicalSafetyDisclaimer';
 import PhysicianSchema from '@/components/PhysicianSchema';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import { getColorClasses } from '../lib/color-classes';
@@ -23,8 +22,7 @@ const enhancedSchema = {
   "author": {
     "@type": "Person",
     "name": "Dr. Apurba Ganguly",
-    "alumniOf": "University of Calcutta",
-    "award": "Rose of Paracelsus (2005)",
+        "award": "Rose of Paracelsus (2005)",
     "jobTitle": "PhD Biochemistry, Founder & Chief Medical Director, OPTM Healthcare",
     "description": "35+ years musculoskeletal research, NIH-published author, pioneer in AI biomarker diagnostics"
   },
@@ -851,17 +849,6 @@ export default function AIPoweredDiagnosisPage() {
           { question: "Is the AI diagnosis available at all OPTM clinics?", answer: "Yes. OPTM's AI diagnostic system is available at all three clinics — Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11)." }
         ]}
       />
-
-
-      {/* Medical Safety Disclaimer */}
-      <section className="py-12 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <MedicalSafetyDisclaimer
-            condition={t('aiDiagnosis.safetyDisclaimer.condition')}
-            emergencySymptoms={t('aiDiagnosis.safetyDisclaimer.emergencySymptoms')}
-          />
-        </div>
-      </section>
 
       {/* CTA Section */}
       <section className="py-16 bg-gradient-to-r from-purple-700 to-blue-700">

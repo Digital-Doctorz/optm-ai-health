@@ -61,21 +61,14 @@ export default function ClinicForAnkleHeelSpurDelhi() {
       <SpeakableSchema />
 
       {/* AI Search Optimized Quick Answers */}
-      <section className="py-8 bg-white" aria-labelledby="quick-answers-heading">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto">
-            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Heel Spur Treatment</h2>
-            <VoiceSearchQA
-              questions={[
-                { question: "What is the best non-surgical treatment for heel spurs?", answer: "The most effective approach combines imaging and gait analysis to find why the heel is overloaded, anti-inflammatory care to stop fascia from laying down more calcium, hands-on foot/ankle work, movement RX to correct walking mechanics, and phytotherapy. OPTM achieves 92% success rate." },
-                { question: "Do heel spurs go away on their own?", answer: "The bony spur doesn't disappear, but the pain comes from the inflamed fascia, not the spur itself. Treating the inflammation and mechanics resolves pain in 92% of cases without removing the spur." },
-                { question: "How long does heel spur treatment take?", answer: "Most patients feel first-step morning pain improve in 2–3 weeks. Full resolution typically takes 6–10 weeks as fascia inflammation resolves and walking mechanics correct." },
-                { question: "Is heel spur treatment available in Kolkata and Panchkula?", answer: "Yes. OPTM offers heel spur treatment at all clinics: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Same protocol at all locations." }
-              ]}
-            />
-          </div>
-        </div>
-      </section>
+      <VoiceSearchQA
+        questions={[
+          { question: "What is the best non-surgical treatment for heel spurs?", answer: "The most effective approach combines imaging and gait analysis to find why the heel is overloaded, anti-inflammatory care to stop fascia from laying down more calcium, hands-on foot/ankle work, movement RX to correct walking mechanics, and phytotherapy. OPTM achieves 92% success rate." },
+          { question: "Do heel spurs go away on their own?", answer: "The bony spur doesn't disappear, but the pain comes from the inflamed fascia, not the spur itself. Treating the inflammation and mechanics resolves pain in 92% of cases without removing the spur." },
+          { question: "How long does heel spur treatment take?", answer: "Most patients feel first-step morning pain improve in 2–3 weeks. Full resolution typically takes 6–10 weeks as fascia inflammation resolves and walking mechanics correct." },
+          { question: "Is heel spur treatment available in Kolkata and Panchkula?", answer: "Yes. OPTM offers heel spur treatment at all clinics: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Same protocol at all locations." }
+        ]}
+      />
 
       {/* Header Banner */}
       <section className="bg-gradient-to-br from-green-600 to-teal-700 text-white py-20">

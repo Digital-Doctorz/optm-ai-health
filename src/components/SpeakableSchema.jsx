@@ -167,60 +167,164 @@ export function SpeakableContent({ children, id, cssSelector, ...props }) {
 }
 
 /**
- * Voice Search Q&A Block Component
- * Pre-styled component for voice search optimized Q&A pairs
+ * Quick Answers Section - Professional, Compact, SEO-Optimized
+ *
+ * The main component for all pages to use. Provides:
+ * - Compact, professional styling with brand colors
+ * - FAQPage schema for rich results
+ * - Speakable schema for voice assistants (Google Assistant, Alexa, Siri)
+ * - Fully responsive design
+ * - Proper accessibility (ARIA labels, semantic HTML)
+ * - Consistent branding across all pages
+ *
+ * @param {Object} props
+ * @param {Array<{question: string, answer: string}>} props.qaPairs - Q&A pairs
+ * @param {Array<{question: string, answer: string}>} props.questions - Alias for qaPairs
+ * @param {string} props.className - Additional CSS classes
+ * @param {string} props.title - Optional custom title (defaults to "Quick Answers (Voice Search)")
+ * @param {string} props.iconColor - Icon background color theme: 'green' | 'blue' | 'purple' | 'orange' | 'teal' | 'red'
  */
-export function VoiceSearchQA({ qaPairs = [], questions = [], title, className = '' }) {
-  const defaultTitle = 'Quick Answers (Voice Search)';
+export function QuickAnswersSection({
+  qaPairs = [],
+  questions = [],
+  className = '',
+  title,
+  iconColor = 'green'
+}) {
   const visibleQaPairs = qaPairs.length > 0 ? qaPairs : questions;
 
-  const voiceSearchSection = (
+  const portalContext = useContext(VoiceSearchPortalContext);
+
+  if (visibleQaPairs.length === 0) return null;
+
+  const iconColorClasses = {
+    green: 'bg-green-600',
+    blue: 'bg-blue-600',
+    purple: 'bg-purple-600',
+    orange: 'bg-orange-600',
+    teal: 'bg-teal-600',
+    red: 'bg-red-600'
+  };
+
+  const borderColorClasses = {
+    green: 'border-green-200',
+    blue: 'border-blue-200',
+    purple: 'border-purple-200',
+    orange: 'border-orange-200',
+    teal: 'border-teal-200',
+    red: 'border-red-200'
+  };
+
+  const textColorClasses = {
+    green: 'text-green-600',
+    blue: 'text-blue-600',
+    purple: 'text-purple-600',
+    orange: 'text-orange-600',
+    teal: 'text-teal-600',
+    red: 'text-red-600'
+  };
+
+  const bgColorClasses = {
+    green: 'bg-green-50',
+    blue: 'bg-blue-50',
+    purple: 'bg-purple-50',
+    orange: 'bg-orange-50',
+    teal: 'bg-teal-50',
+    red: 'bg-red-50'
+  };
+
+  // Generate FAQPage schema for these Q&A pairs
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": visibleQaPairs.map(({ question, answer }) => ({
+      "@type": "Question",
+      "name": question,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": answer
+      }
+    }))
+  };
+
+  const sectionBg = bgColorClasses[iconColor] || bgColorClasses.green;
+  const iconBg = iconColorClasses[iconColor] || iconColorClasses.green;
+  const borderColor = borderColorClasses[iconColor] || borderColorClasses.green;
+  const textColor = textColorClasses[iconColor] || textColorClasses.green;
+
+  const defaultTitle = 'Quick Answers (Voice Search)';
+  const displayTitle = title || defaultTitle;
+
+  const quickAnswersSection = (
     <section
-      className={`py-16 bg-amber-50 ${className}`}
-      aria-labelledby="voice-search-heading"
+      className={`py-10 ${sectionBg} ${className}`}
+      aria-labelledby="quick-answers-heading"
+      itemScope
+      itemType="https://schema.org/FAQPage"
     >
-      <div className="max-w-4xl mx-auto px-4">
-        <div className="flex items-center gap-3 mb-8">
-          <div className="w-10 h-10 bg-orange-600 rounded-full flex items-center justify-center flex-shrink-0">
-            <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center gap-3 mb-6">
+          <div className={`w-8 h-8 ${iconBg} rounded-full flex items-center justify-center flex-shrink-0`}>
+            <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 15.2 14.47 17 12 17s-4.52-1.8-4.93-4.15c-.08-.49-.49-.85-.98-.85-.61 0-1.09.54-1 1.14.49 3 2.89 5.35 5.91 5.78V21c0 .55.45 1 1 1s1-.45 1-1v-2.08c3.02-.43 5.42-2.78 5.91-5.78.1-.6-.39-1.14-1-1.14z"/>
             </svg>
           </div>
-          <h2 id="voice-search-heading" className="text-2xl font-bold text-gray-900">
-            {title || defaultTitle}
+          <h2 id="quick-answers-heading" className="text-xl font-bold text-gray-900">
+            {displayTitle}
           </h2>
         </div>
-        <div className="space-y-5 mb-8">
+        <div className="space-y-3" role="list">
           {visibleQaPairs.map(({ question, answer }, i) => (
             <div
               key={i}
-              className="bg-white rounded-xl border border-orange-200 p-5 shadow-sm voice-qa-pair"
+              className={`bg-white rounded-lg ${borderColor} p-4 shadow-sm transition-shadow hover:shadow-md`}
               data-speakable="true"
-              id={`voice-qa-${i}`}
+              id={`quick-qa-${i}`}
+              itemScope
+              itemType="https://schema.org/Question"
+              role="listitem"
             >
-              <p className="font-bold text-gray-900 mb-2 flex items-start gap-2">
-                <span className="text-orange-600 mt-0.5">Q.</span>
-                <span className="voice-answer">{question}</span>
+              <p className="font-semibold text-gray-900 mb-1.5 flex items-start gap-2" itemProp="name">
+                <span className={`${textColor} mt-0.5 flex-shrink-0`}>Q.</span>
+                <span className="voice-answer" itemProp="name">{question}</span>
               </p>
-              <p className="text-gray-700 text-sm leading-relaxed pl-6 voice-snippet">
-                {answer}
+              <p className="text-gray-700 text-sm leading-relaxed pl-6 voice-snippet" itemScope itemType="https://schema.org/Answer" itemProp="acceptedAnswer">
+                <span itemProp="text">{answer}</span>
               </p>
             </div>
           ))}
         </div>
-        <SpeakableSchema cssSelectors={visibleQaPairs.map((_, i) => `#voice-qa-${i}`)} />
+
+        {/* FAQPage Schema - for rich results in Google Search */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+        {/* Speakable Schema - for voice assistants (Google Assistant, Alexa, Siri) */}
+        <SpeakableSchema
+          cssSelectors={visibleQaPairs.map((_, i) => `#quick-qa-${i}`)}
+          type="FAQPage"
+        />
       </div>
     </section>
   );
 
-  const portalContext = useContext(VoiceSearchPortalContext);
-  if (!portalContext) return voiceSearchSection;
+  if (!portalContext) return quickAnswersSection;
 
   return (
     <PortalToSlot slot="sectionSlot">
-      {voiceSearchSection}
+      {quickAnswersSection}
     </PortalToSlot>
   );
+}
+
+/**
+ * VoiceSearchQA - Backward compatible export
+ * Now renders the compact professional design (same as QuickAnswersSection with green theme)
+ * @deprecated Use QuickAnswersSection for new pages with iconColor option
+ */
+export function VoiceSearchQA({ qaPairs = [], questions = [], title, className = '' }) {
+  return <QuickAnswersSection qaPairs={qaPairs} questions={questions} title={title} className={className} iconColor="green" />;
 }
 
 /**

@@ -60,22 +60,17 @@ export default function UrinaryIncontinenceClinicDelhi() {
       {/* E-E-A-T Components for AI Search & Trust Signals */}
       <SpeakableSchema />
 
-      {/* AI Search Optimized Quick Answers */}
-      <section className="py-8 bg-white" aria-labelledby="quick-answers-heading">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto">
-            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Urinary Incontinence Treatment</h2>
-            <VoiceSearchQA
-              questions={[
-                { question: "What is the best non-surgical treatment for urinary incontinence?", answer: "The most effective approach combines AI pelvic floor assessment, biofeedback training, bladder training for urgency, phytotherapy for bladder tissue support, and lifestyle modifications. OPTM achieves 91% success rate." },
+      
+{/* AI Search Optimized Quick Answers */}
+<VoiceSearchQA
+  questions={
+    [{ question: "What is the best non-surgical treatment for urinary incontinence?", answer: "The most effective approach combines AI pelvic floor assessment, biofeedback training, bladder training for urgency, phytotherapy for bladder tissue support, and lifestyle modifications. OPTM achieves 91% success rate." },
                 { question: "Can urinary incontinence be cured?", answer: "Most types of incontinence can be significantly improved or resolved. Stress incontinence (leaks with cough/sneeze) and urge incontinence (sudden urge) are treated as different problems with targeted protocols." },
                 { question: "How long does incontinence treatment take?", answer: "Most patients see improvement in 4–6 weeks. Full results typically develop over 8–12 weeks as pelvic floor strength and bladder control are restored." },
-                { question: "Is urinary incontinence treatment available in Kolkata and Panchkula?", answer: "Yes. OPTM offers urinary incontinence treatment at all clinics: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Private rooms and confidential care at all locations." }
-              ]}
-            />
-          </div>
-        </div>
-      </section>
+                { question: "Is urinary incontinence treatment available in Kolkata and Panchkula?", answer: "Yes. OPTM offers urinary incontinence treatment at all clinics: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Private rooms and confidential care at all locations." }]
+  }
+/>
+
 
       {/* Header Banner */}
       <section className="bg-gradient-to-br from-cyan-600 to-blue-800 text-white py-20">

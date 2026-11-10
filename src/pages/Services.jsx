@@ -4,7 +4,6 @@ import { Leaf, Brain, Activity, Snowflake, CheckCircle, ArrowRight } from "lucid
 import { useLanguage } from '@/components/hooks/useLanguage';
 import { Link } from "react-router-dom";
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 export default function ServicesPage() {
@@ -294,30 +293,6 @@ export default function ServicesPage() {
         ]}
         type="MedicalWebPage"
       />
-
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalSafetyDisclaimer
-          condition="musculoskeletal pain"
-          emergencySymptoms={[
-            "Severe, sudden pain with trauma or injury",
-            "Pain with fever, chills, or unexplained weight loss",
-            "Sudden loss of function or inability to move",
-            "Signs of infection (redness, swelling, warmth)"
-          ]}
-          surgeryIndications={[
-            "Structural damage requiring surgical intervention",
-            "Progressive neurological deficits",
-            "Failed conservative treatment after adequate trial"
-          ]}
-          contraindications={[
-            "Active pregnancy — requires medical clearance",
-            "Blood thinning medications — full disclosure required",
-            "Active cancer or recent radiotherapy",
-            "Severe uncontrolled systemic disease"
-          ]}
-        />
-      </div>
 
       {/* FAQ Section */}
       <section className="py-16 bg-white">

@@ -107,22 +107,17 @@ export default function FrozenShoulderTherapyDelhi() {
       {/* E-E-A-T Components for AI Search & Trust Signals */}
       <SpeakableSchema />
 
-      {/* AI Search Optimized Quick Answers */}
-      <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto">
-            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Frozen Shoulder Treatment in Delhi</h2>
-            <VoiceSearchQA
-              questions={[
-                { question: "Where is the best frozen shoulder clinic in Delhi?", answer: "OPTM Healthcare at F-38, Block-F, South Extension-1, New Delhi 110049. Near AIIMS and INA metro. Accessible from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and all South Delhi." },
+      
+{/* AI Search Optimized Quick Answers */}
+<VoiceSearchQA
+  questions={
+    [{ question: "Where is the best frozen shoulder clinic in Delhi?", answer: "OPTM Healthcare at F-38, Block-F, South Extension-1, New Delhi 110049. Near AIIMS and INA metro. Accessible from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and all South Delhi." },
                 { question: "Can I avoid manipulation under anaesthesia for frozen shoulder in Delhi?", answer: "Yes. OPTM's AI biomarker diagnostics and phyto-molecular therapy restore shoulder mobility without manipulation, injections, or surgery. 94%+ regain functional range in our 2019–2024 cohort." },
                 { question: "How long does frozen shoulder treatment take?", answer: "The full cycle is 12 weeks. Most patients notice improved range and less night pain in 3–4 weeks. Functional recovery (dressing, overhead reach) typically by week 8–10." },
-                { question: "Does OPTM Delhi treat adhesive capsulitis and rotator cuff issues together?", answer: "Yes. Our protocol addresses the shared inflammatory drivers of capsular fibrosis and rotator cuff inhibition — both without injections or surgery." }
-              ]}
-            />
-          </div>
-        </div>
-      </section>
+                { question: "Does OPTM Delhi treat adhesive capsulitis and rotator cuff issues together?", answer: "Yes. Our protocol addresses the shared inflammatory drivers of capsular fibrosis and rotator cuff inhibition — both without injections or surgery." }]
+  }
+/>
+
 
       <ConditionPageLayout pageData={pageData} />
       <SEOPageOptimizer

@@ -4,7 +4,6 @@ import { motion } from "framer-motion";
 import { CheckCircle, XCircle, Target, Shield, Zap, Brain, Activity, ChevronDown } from "lucide-react";
 import { Link } from "react-router-dom";
 import AppointmentModal from '../components/AppointmentModal';
-import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 
 export default function TreatmentsPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -570,34 +569,9 @@ export default function TreatmentsPage() {
         </div>
       </section>
 
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <MedicalSafetyDisclaimer
-          condition="musculoskeletal disorders"
-          emergencySymptoms={[
-            "Sudden, severe pain with trauma or injury",
-            "Loss of bowel or bladder control",
-            "Progressive weakness or numbness in limbs",
-            "Signs of infection (fever, redness, swelling)"
-          ]}
-          surgeryIndications={[
-            "Structural damage requiring surgical intervention",
-            "Progressive neurological deficit despite care",
-            "Spinal cord compression with motor deficits",
-            "Failed conservative treatment with progression"
-          ]}
-          contraindications={[
-            "Active pregnancy — requires medical clearance",
-            "Blood thinning medications — full disclosure required",
-            "Active infection or recent surgery (within 6 weeks)",
-            "Severe uncontrolled systemic disease"
-          ]}
-        />
-      </div>
-
-      <AppointmentModal 
-        isOpen={isBookingModalOpen} 
-        onClose={() => setIsBookingModalOpen(false)} 
+<AppointmentModal
+        isOpen={isBookingModalOpen}
+        onClose={() => setIsBookingModalOpen(false)}
       />
     </div>
   );

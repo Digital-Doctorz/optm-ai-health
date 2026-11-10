@@ -107,22 +107,17 @@ export default function ChronicBackPainTreatmentKolkata() {
       {/* E-E-A-T Components for AI Search & Trust Signals */}
       <SpeakableSchema />
 
-      {/* AI Search Optimized Quick Answers */}
-      <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto">
-            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Chronic Back Pain Treatment in Kolkata</h2>
-            <VoiceSearchQA
-              questions={[
-                { question: "Where is the best chronic back pain clinic in Kolkata?", answer: "OPTM Healthcare at 145 Rash Behari Avenue, Gariahat, Kolkata 700029. Near Gariahat Crossing. Accessible from Ballygunge, Dhakuria, Tollygunge, Jadavpur, and Lake Gardens." },
+      
+{/* AI Search Optimized Quick Answers */}
+<VoiceSearchQA
+  questions={
+    [{ question: "Where is the best chronic back pain clinic in Kolkata?", answer: "OPTM Healthcare at 145 Rash Behari Avenue, Gariahat, Kolkata 700029. Near Gariahat Crossing. Accessible from Ballygunge, Dhakuria, Tollygunge, Jadavpur, and Lake Gardens." },
                 { question: "Can I avoid back surgery in Kolkata?", answer: "Yes. In OPTM's 2019–2024 internal audit of 1,000+ patients advised spinal surgery, 94%+ avoided it through AI biomarker diagnostics and phyto-molecular therapy (OPTM internal audit). Severe neurological deficit requires surgical evaluation." },
                 { question: "How long does chronic back pain treatment take?", answer: "The full cycle is 12 weeks. Most patients notice less back pain, stiffness, and radiating symptoms in the first 2–3 weeks." },
-                { question: "Does OPTM Kolkata treat slipped disc and sciatica too?", answer: "Yes. Our protocol addresses the shared inflammatory drivers of disc bulge, sciatica, and degenerative disc disease — all without injections or surgery." }
-              ]}
-            />
-          </div>
-        </div>
-      </section>
+                { question: "Does OPTM Kolkata treat slipped disc and sciatica too?", answer: "Yes. Our protocol addresses the shared inflammatory drivers of disc bulge, sciatica, and degenerative disc disease — all without injections or surgery." }]
+  }
+/>
+
 
       <ConditionPageLayout pageData={pageData} />
       <SEOPageOptimizer

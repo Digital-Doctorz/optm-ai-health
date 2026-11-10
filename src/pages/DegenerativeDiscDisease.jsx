@@ -4,7 +4,6 @@ import { ArrowRight, Award, Activity, Shield, Users, TrendingUp, ChevronDown } f
 import AppointmentModal from '@/components/AppointmentModal';
 import ConditionPageSEOContent from '../components/ConditionPageSEOContent';
 import { useLanguage } from '../components/hooks/useLanguage';
-import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 import ServiceSchema from '../components/ServiceSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 export default function DegenerativeDiscDiseasePage() {
@@ -36,8 +35,9 @@ export default function DegenerativeDiscDiseasePage() {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-white">
+    <>
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
+      <div className="min-h-screen bg-gradient-to-br from-gray-50 to-white">
 
       {/* Hero Section */}
       <section className="py-16 sm:py-20 relative overflow-hidden">
@@ -347,31 +347,7 @@ export default function DegenerativeDiscDiseasePage() {
           </motion.div>
         </div>
       </section>
-
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalSafetyDisclaimer
-          condition="degenerative disc disease"
-          emergencySymptoms={[
-            "Sudden loss of bowel or bladder control",
-            "Progressive weakness in both legs",
-            "Severe, unrelenting pain not relieved by rest",
-            "Numbness in the 'saddle area' (groin/perineum)"
-          ]}
-          surgeryIndications={[
-            "Cauda equina syndrome (medical emergency)",
-            "Progressive neurological deficit despite conservative care",
-            "Spinal instability with significant deformity",
-            "Failed conservative treatment with documented progression"
-          ]}
-          contraindications={[
-            "Active pregnancy — requires medical clearance",
-            "Blood thinning medications — full disclosure required",
-            "Active infection or recent spine surgery (within 3 months)",
-            "Severe uncontrolled systemic disease"
-          ]}
-        />
-      </div>
+</div>
 
       <ServiceSchema
         name="Degenerative Disc Disease Treatment"
@@ -386,7 +362,7 @@ export default function DegenerativeDiscDiseasePage() {
         status="ActiveActionStatus"
         medicalSpecialty="Pain Management"
       />
-    </div>
+    </>
   );
 }
 

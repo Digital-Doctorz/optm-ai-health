@@ -18,7 +18,6 @@ const PAAItem = ({ q, a }) => {
   );
 };
 import AppointmentModal from '@/components/AppointmentModal';
-import MedicalSafetyDisclaimer from '@/components/MedicalSafetyDisclaimer';
 import PhysicianSchema from '@/components/PhysicianSchema';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import EnhancedLocalBusinessSchema from '@/components/EnhancedLocalBusinessSchema';
@@ -593,28 +592,6 @@ export default function AdvancedPhytotherapyPage() {
               </motion.div>
             ))}
           </div>
-        </div>
-      </section>
-
-
-      {/* Medical Safety Disclaimer */}
-      <section className="py-12 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <MedicalSafetyDisclaimer
-            condition={t('phytotherapy.disclaimerCondition')}
-            contraindications={[
-              t('phytotherapy.contra1'),
-              t('phytotherapy.contra2'),
-              t('phytotherapy.contra3'),
-              t('phytotherapy.contra4')
-            ]}
-            surgeryIndications={[
-              t('phytotherapy.surgery1'),
-              t('phytotherapy.surgery2'),
-              t('phytotherapy.surgery3'),
-              t('phytotherapy.surgery4')
-            ]}
-          />
         </div>
       </section>
 

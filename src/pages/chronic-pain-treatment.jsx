@@ -5,7 +5,6 @@ import { ArrowRight, CheckCircle, XCircle, Shield, Brain, Activity, Heart, Chevr
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 import ServiceSchema from '../components/ServiceSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
@@ -46,21 +45,14 @@ export default function ChronicPainTreatmentPage() {
       <SpeakableSchema />
 
       {/* AI Search Optimized Quick Answers */}
-      <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto">
-            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Chronic Pain Treatment</h2>
-            <VoiceSearchQA
-              questions={[
-                { question: "What is the best treatment for chronic pain?", answer: "The most effective approach combines AI biomarker diagnostics to identify the root cause, phyto-molecular therapy to eliminate inflammation and repair tissue, and movement rehabilitation to restore function." },
-                { question: "How does OPTM treat chronic pain differently?", answer: "We run 60+ biomarker tests through our AI model to find why you hurt, not just where. This achieves 97% diagnostic accuracy. Then we use phyto-molecular therapy and movement RX tailored to your biology." },
-                { question: "How long does chronic pain treatment take?", answer: "Most patients feel 40–60% pain relief within 2–3 weeks. Full recovery typically takes 12–16 weeks of consistent therapy." },
-                { question: "Can chronic pain return after treatment?", answer: "OPTM's treatment addresses the molecular root cause, not just symptoms, so results are long-lasting. We provide maintenance protocols and lifestyle guidance to prevent recurrence. Our 96% patient satisfaction rate reflects sustained outcomes." }
-              ]}
-            />
-          </div>
-        </div>
-      </section>
+      <VoiceSearchQA
+        questions={[
+          { question: "What is the best treatment for chronic pain?", answer: "The most effective approach combines AI biomarker diagnostics to identify the root cause, phyto-molecular therapy to eliminate inflammation and repair tissue, and movement rehabilitation to restore function." },
+          { question: "How does OPTM treat chronic pain differently?", answer: "We run 60+ biomarker tests through our AI model to find why you hurt, not just where. This achieves 97% diagnostic accuracy. Then we use phyto-molecular therapy and movement RX tailored to your biology." },
+          { question: "How long does chronic pain treatment take?", answer: "Most patients feel 40–60% pain relief within 2–3 weeks. Full recovery typically takes 12–16 weeks of consistent therapy." },
+          { question: "Can chronic pain return after treatment?", answer: "OPTM's treatment addresses the molecular root cause, not just symptoms, so results are long-lasting. We provide maintenance protocols and lifestyle guidance to prevent recurrence. Our 96% patient satisfaction rate reflects sustained outcomes." }
+        ]}
+      />
 
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-blue-700 via-teal-600 to-green-600 text-white py-20 sm:py-32">
@@ -264,31 +256,6 @@ export default function ChronicPainTreatmentPage() {
           </div>
         </div>
       </section>
-
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalSafetyDisclaimer
-          condition="chronic pain"
-          emergencySymptoms={[
-            "Severe, sudden onset of pain with no apparent cause",
-            "Pain accompanied by fever, chills, or unexplained weight loss",
-            "Loss of bowel or bladder control",
-            "Sudden weakness or numbness in limbs"
-          ]}
-          surgeryIndications={[
-            "Structural abnormalities requiring surgical correction",
-            "Progressive neurological deficits",
-            "Failed conservative treatment with documented progression",
-            "Spinal cord compression with motor deficits"
-          ]}
-          contraindications={[
-            "Active pregnancy — requires medical clearance",
-            "Blood thinning medications — full disclosure required",
-            "Severe uncontrolled diabetes (HbA1c > 9%)",
-            "Active infection or recent surgery (within 6 weeks)"
-          ]}
-        />
-      </div>
 
       {/* FAQ Section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">

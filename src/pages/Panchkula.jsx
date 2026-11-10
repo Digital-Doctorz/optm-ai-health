@@ -243,22 +243,17 @@ export default function Panchkula() {
       {/* E-E-A-T Components for AI Search & Trust Signals */}
       <SpeakableSchema />
 
-      {/* AI Search Optimized Quick Answers */}
-      <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto">
-            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Panchkula Pain Clinic</h2>
-            <VoiceSearchQA
-              questions={[
-                { question: "What is the best non-surgical pain clinic in Panchkula?", answer: "OPTM Healthcare Sector 11. We treat knee, spine, and joint pain with AI biomarker diagnostics and phyto-molecular therapy — not painkillers or surgery as the first answer. 89% of patients told surgery was inevitable avoided it." },
+      
+{/* AI Search Optimized Quick Answers */}
+<VoiceSearchQA
+  questions={
+    [{ question: "What is the best non-surgical pain clinic in Panchkula?", answer: "OPTM Healthcare Sector 11. We treat knee, spine, and joint pain with AI biomarker diagnostics and phyto-molecular therapy — not painkillers or surgery as the first answer. 89% of patients told surgery was inevitable avoided it." },
                 { question: "Where is OPTM Panchkula clinic located?", answer: "1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109. Accessible from Chandigarh, Zirakpur, Mohali, and surrounding Tricity areas." },
                 { question: "What conditions does OPTM Panchkula treat?", answer: "Non-surgical treatment for knee osteoarthritis, chronic back pain, slipped disc, sciatica, frozen shoulder, cervical spondylosis, and 30+ other conditions. All with AI diagnostics and natural therapy." },
-                { question: "How do I book an appointment at OPTM Panchkula?", answer: "Call +91-99886-23407. Same-week appointments available. Online booking also available on our website." }
-              ]}
-            />
-          </div>
-        </div>
-      </section>
+                { question: "How do I book an appointment at OPTM Panchkula?", answer: "Call +91-99886-23407. Same-week appointments available. Online booking also available on our website." }]
+  }
+/>
+
 
       <div className="min-h-screen bg-gray-50">
         {/* Hero Section */}

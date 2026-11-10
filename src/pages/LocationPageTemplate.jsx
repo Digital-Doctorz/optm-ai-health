@@ -29,7 +29,6 @@ import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import ServiceSchema from '../components/ServiceSchema';
-import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 
 /* ============================================================
    CITY CONFIGURATION — UPDATE FOR EACH NEW CITY
@@ -593,28 +592,6 @@ export default function LocationPageTemplate() {
           </div>
         </div>
       </section>
-
-      <MedicalSafetyDisclaimer
-        condition="chronic pain"
-        emergencySymptoms={[
-          "Sudden inability to bear weight or severe trauma",
-          "Signs of infection (fever, redness, warmth, swelling with red streaks)",
-          "Sudden onset severe pain with numbness or tingling",
-          "Loss of bladder or bowel control (immediate emergency)"
-        ]}
-        surgeryIndications={[
-          "Grade 4 osteoarthritis with severe structural deformity",
-          "Complete ligament tears requiring reconstruction",
-          "Acute fractures or dislocations",
-          "Severe nerve compression with progressive neurological deficits"
-        ]}
-        contraindications={[
-          "Active pregnancy (first trimester - consult required)",
-          "Blood thinning medications (warfarin, clopidogrel - disclosure mandatory)",
-          "Severe uncontrolled diabetes (HbA1c > 9% - pre-treatment stabilization needed)",
-          "Active cancer or immunosuppressive therapy"
-        ]}
-      />
 
       <ServiceSchema
         name={`Pain Management ${CITY_CONFIG.name}`}

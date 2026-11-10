@@ -2,7 +2,6 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, Leaf, Dna, Activity, Brain, ArrowRight, ChevronDown } from 'lucide-react';
-import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
@@ -259,33 +258,7 @@ export default function RegenerativeMedicinePage() {
           </div>
         </div>
       </section>
-
-      {/* Medical Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalSafetyDisclaimer
-          condition="tissue degeneration"
-          emergencySymptoms={[
-            "Sudden, severe pain with trauma",
-            "Signs of infection (fever, swelling, redness)",
-            "Sudden inability to bear weight or use a limb",
-            "Progressive weakness or numbness"
-          ]}
-          surgeryIndications={[
-            "Grade 4 osteoarthritis with bone-on-bone",
-            "Complete tendon/ligament rupture",
-            "Structural instability requiring surgical correction",
-            "Failed regenerative protocol after 6 months"
-          ]}
-          contraindications={[
-            "Active pregnancy — requires medical clearance",
-            "Blood thinning medications — full disclosure required",
-            "Active cancer or chemotherapy",
-            "Active infection or recent surgery (within 6 weeks)"
-          ]}
-        />
-      </div>
-
-      {/* CTA */}
+{/* CTA */}
       <section className="py-20 bg-gradient-to-r from-teal-600 to-cyan-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Start with the blood panel</h2>
@@ -323,10 +296,7 @@ export default function RegenerativeMedicinePage() {
         </div>
       </section>
 
-      
-
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </div>
   );
 }
-

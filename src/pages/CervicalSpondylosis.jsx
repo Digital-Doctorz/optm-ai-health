@@ -10,7 +10,6 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import SEOOptimizer from '../components/SEOOptimizer';
 import ServiceSchema from '../components/ServiceSchema';
-import MedicalSafetyDisclaimer from '../components/MedicalSafetyDisclaimer';
 export default function CervicalSpondylosisPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
@@ -387,31 +386,6 @@ export default function CervicalSpondylosisPage() {
           </div>
         </div>
       </section>
-
-      {/* Medical Safety Disclaimer */}
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <MedicalSafetyDisclaimer
-          condition="cervical spondylosis"
-          emergencySymptoms={[
-            "Sudden loss of balance or coordination",
-            "Bowel or bladder dysfunction",
-            "Rapidly worsening weakness in arms or legs",
-            "Severe neck pain with fever or unexplained weight loss"
-          ]}
-          surgeryIndications={[
-            "Cervical myelopathy with spinal cord compression",
-            "Progressive neurological deficits despite conservative care",
-            "Instability of the cervical spine",
-            "Failed conservative treatment with documented progression"
-          ]}
-          contraindications={[
-            "Active pregnancy — requires medical clearance",
-            "Blood thinning medications — full disclosure required",
-            "Active infection or recent neck surgery (within 6 weeks)",
-            "Severe uncontrolled systemic disease"
-          ]}
-        />
-      </div>
 
       <ServiceSchema
         name="Cervical Spondylosis Treatment"

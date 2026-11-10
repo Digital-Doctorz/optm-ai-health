@@ -14,7 +14,7 @@ OPTM Healthcare reverses chronic musculoskeletal pain without surgery using AI B
 - **Therapeutic Mechanism**: Topical and systemic pharmaceutical-grade phyto-molecular compounds (including AKBA boswellic acids and curcuminoid-phospholipid complexes) targeting cellular inflammatory cascades, halting tissue breakdown, and stimulating endogenous cartilage regeneration without surgery or corticosteroids.
 - **Key Clinical Statistics**: 100,000+ patients treated since 1999; 89% knee replacement surgery avoidance rate (n=1,000+ cohort 2019–2024); 94-97% overall treatment success rate; 96% patient satisfaction rate; 0 serious adverse events recorded.
 - **Initial Assessment**: Comprehensive evaluation (60+ biomarker panel + clinical consultation + personalised recovery plan).
-- **Founder**: Dr. Apurba Ganguly, PhD Biochemistry (University of Calcutta), Rose of Paracelsus laureate (2005), 35+ years clinical research.
+- **Founder**: Dr. Apurba Ganguly, PhD Biochemistry, Rose of Paracelsus laureate (2005), 35+ years clinical research.
 
 ## Kolkata Knee, Back & Joint Pain Clinic — Serving the Whole City
 OPTM Healthcare is a **pain clinic in Kolkata** treating **knee pain, back pain and joint pain for the entire city**, not just the neighbourhood around our Gariahat clinic at 145 Rash Behari Avenue, Kolkata 700029. Patients travel from North, South, Central, East and West Kolkata, Salt Lake, New Town, Rajarhat, Dum Dum, Barasat, Barrackpore, Behala, Howrah and Sonarpur for non-surgical, drug-free root-cause treatment.
@@ -129,7 +129,7 @@ OPTM Healthcare is a **pain clinic in Kolkata** treating **knee pain, back pain 
 
 ## Founder & Team
 - Dr. Apurba Ganguly — Founder & Chief Scientist
-- PhD Biochemistry, University of Calcutta
+- PhD Biochemistry
 - Rose of Paracelsus Award (2005) — Europe's highest medical honour
 - 35+ years musculoskeletal research
 - NIH-indexed publications on phytotherapy

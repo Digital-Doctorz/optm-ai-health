@@ -67,22 +67,17 @@ export default function NonSurgicalKneeGuide() {
       {/* E-E-A-T Components for AI Search & Trust Signals */}
       <SpeakableSchema />
 
-      {/* AI Search Optimized Quick Answers */}
-      <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto">
-            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Non-Surgical Knee Treatment</h2>
-            <VoiceSearchQA
-              questions={[
-                { question: "What is the best non-surgical treatment for knee pain?", answer: "The most effective approach combines AI biomarker diagnostics to find the root cause, phyto-molecular therapy to eliminate inflammation and repair cartilage, and movement rehabilitation to restore muscle function. OPTM's protocol achieves 89% surgery avoidance." },
+      
+{/* AI Search Optimized Quick Answers */}
+<VoiceSearchQA
+  questions={
+    [{ question: "What is the best non-surgical treatment for knee pain?", answer: "The most effective approach combines AI biomarker diagnostics to find the root cause, phyto-molecular therapy to eliminate inflammation and repair cartilage, and movement rehabilitation to restore muscle function. OPTM's protocol achieves 89% surgery avoidance." },
                 { question: "How long does non-surgical knee treatment take?", answer: "Most patients feel 40–60% pain relief within 2–3 weeks. Full reversal of moderate OA typically takes 12–16 weeks of consistent therapy." },
                 { question: "Where can I find non-surgical knee treatment near me?", answer: "OPTM Healthcare has clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Same-week appointments available at all locations. Call +91-9555-9555-95." },
-                { question: "What conditions can be treated without surgery?", answer: "Knee osteoarthritis (Grade 1–3), bursitis, tendonitis, mild-moderate cartilage damage, ligament inflammation, and chronic synovitis all respond well to non-surgical care." }
-              ]}
-            />
-          </div>
-        </div>
-      </section>
+                { question: "What conditions can be treated without surgery?", answer: "Knee osteoarthritis (Grade 1–3), bursitis, tendonitis, mild-moderate cartilage damage, ligament inflammation, and chronic synovitis all respond well to non-surgical care." }]
+  }
+/>
+
 
       {/* Hero */}
       <section className="bg-gradient-to-br from-green-700 to-emerald-900 text-white py-20 sm:py-28">

@@ -108,21 +108,14 @@ export default function ChronicBackPainTreatmentDelhi() {
       <SpeakableSchema />
 
       {/* AI Search Optimized Quick Answers */}
-      <section className="py-8 bg-gray-50" aria-labelledby="quick-answers-heading">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto">
-            <h2 id="quick-answers-heading" className="sr-only">Quick Answers About Chronic Back Pain Treatment in Delhi</h2>
-            <VoiceSearchQA
-              questions={[
-                { question: "Where is the best chronic back pain clinic in Delhi?", answer: "OPTM Healthcare at F-38, Block-F, South Extension-1, New Delhi 110049. Near AIIMS and INA metro. Accessible from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and all South Delhi." },
-                { question: "Can I avoid back surgery in Delhi?", answer: "Yes. In OPTM's 2019–2024 internal audit of 1,000+ patients advised spinal surgery, 94%+ avoided it through AI biomarker diagnostics and phyto-molecular therapy (OPTM internal audit). Severe neurological deficit requires surgical evaluation." },
-                { question: "How long does chronic back pain treatment take?", answer: "The full cycle is 12 weeks. Most patients notice less back pain, stiffness, and radiating symptoms in the first 2–3 weeks." },
-                { question: "Does OPTM Delhi treat slipped disc and sciatica too?", answer: "Yes. Our protocol addresses the shared inflammatory drivers of disc bulge, sciatica, and degenerative disc disease — all without injections or surgery." }
-              ]}
-            />
-          </div>
-        </div>
-      </section>
+      <VoiceSearchQA
+        questions={[
+          { question: "Where is the best chronic back pain clinic in Delhi?", answer: "OPTM Healthcare at F-38, Block-F, South Extension-1, New Delhi 110049. Near AIIMS and INA metro. Accessible from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and all South Delhi." },
+          { question: "Can I avoid back surgery in Delhi?", answer: "Yes. In OPTM's 2019–2024 internal audit of 1,000+ patients advised spinal surgery, 94%+ avoided it through AI biomarker diagnostics and phyto-molecular therapy (OPTM internal audit). Severe neurological deficit requires surgical evaluation." },
+          { question: "How long does chronic back pain treatment take?", answer: "The full cycle is 12 weeks. Most patients notice less back pain, stiffness, and radiating symptoms in the first 2–3 weeks." },
+          { question: "Does OPTM Delhi treat slipped disc and sciatica too?", answer: "Yes. Our protocol addresses the shared inflammatory drivers of disc bulge, sciatica, and degenerative disc disease — all without injections or surgery." }
+        ]}
+      />
 
       <ConditionPageLayout pageData={pageData} />
       <SEOPageOptimizer
