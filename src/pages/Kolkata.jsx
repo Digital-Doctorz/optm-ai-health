@@ -74,7 +74,7 @@ export default function Kolkata() {
       {/* Static, keyword-complete summary for crawlers that do not run JS. */}
       <div className="sr-only">
         <p>Knee, back and joint pain treatment in Kolkata — non-surgical care at OPTM Healthcare.</p>
-        <p>OPTM Healthcare is a pain clinic in Kolkata treating knee pain, back pain and joint pain without surgery for patients from North, South, Central, East and West Kolkata, Salt Lake, New Town, Howrah, Behala, Dum Dum and Barasat. Clinic: 145 Rash Behari Avenue, Gariahat, Kolkata 700029. Call +91-33-4008-5555.</p>
+        <p>OPTM Healthcare is a pain clinic in Kolkata treating knee pain, back pain and joint pain without surgery for patients from North, South, Central, East and West Kolkata, Salt Lake, New Town, Howrah, Behala, Dum Dum and Barasat. Clinic: 145 Rash Behari Avenue, Gariahat, Kolkata 700029. Call +91-9555-9555-95.</p>
       </div>
 
       <div className="min-h-screen">
@@ -101,7 +101,7 @@ export default function Kolkata() {
                   { question: "Is there a non-surgical knee pain specialist in Kolkata?", answer: "Yes. OPTM's knee pain specialists in Kolkata treat knee osteoarthritis, cartilage damage and joint degeneration with AI biomarker diagnostics and phyto-molecular therapy. In our 2019–2024 cohort of 1,000+ patients advised knee replacement, 89% avoided surgery (OPTM internal audit)." },
                   { question: "Can back pain be treated in Kolkata without surgery?", answer: "Yes. OPTM provides non-surgical back pain treatment in Kolkata for chronic lower back pain, slipped disc and sciatica using AI muscle-age diagnostics and phytotherapy, with a reported 94%+ clinical success rate." },
                   { question: "Where is the OPTM Kolkata clinic located?", answer: "145 Rash Behari Avenue, Gariahat, Kolkata 700029. It is reachable from Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens, Behala, Salt Lake, New Town and Howrah." },
-                  { question: "How do I book an appointment at OPTM Kolkata?", answer: "Call +91-33-4008-5555. Same-week appointments are usually available, Monday to Saturday, 10:00 AM to 8:00 PM." },
+                  { question: "How do I book an appointment at OPTM Kolkata?", answer: "Call the booking line +91-9555-9555-95. The Gariahat clinic is open Monday to Saturday, 10:00 AM to 8:00 PM, and same-week appointments are usually available." },
                 ]}
               />
             </div>
@@ -155,7 +155,7 @@ export default function Kolkata() {
                   </p>
                   <p className="flex items-center gap-3">
                     <Phone className="w-5 h-5 text-purple-600 flex-shrink-0" />
-                    <a href="tel:+913340085555" className="hover:text-purple-700 hover:underline">+91-33-4008-5555</a>
+                    <a href="tel:+919555955595" className="hover:text-purple-700 hover:underline">+91-9555-9555-95</a>
                   </p>
                   <p className="flex items-start gap-3">
                     <Clock className="w-5 h-5 text-purple-600 flex-shrink-0 mt-1" />
@@ -255,7 +255,7 @@ export default function Kolkata() {
                   <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">Book a Kolkata Pain Assessment</h2>
                   <div className="space-y-2 text-gray-600">
                     <p className="flex items-center gap-2"><MapPin className="w-5 h-5 text-purple-600 flex-shrink-0" /> 145, Rash Behari Avenue, Gariahat, Kolkata 700029</p>
-                    <p className="flex items-center gap-2"><Phone className="w-5 h-5 text-purple-600 flex-shrink-0" /> <a href="tel:+913340085555" className="hover:text-purple-700 hover:underline">+91-33-4008-5555</a></p>
+                    <p className="flex items-center gap-2"><Phone className="w-5 h-5 text-purple-600 flex-shrink-0" /> <a href="tel:+919555955595" className="hover:text-purple-700 hover:underline">+91-9555-9555-95</a></p>
                     <p className="flex items-center gap-2"><Clock className="w-5 h-5 text-purple-600 flex-shrink-0" /> Monday – Saturday, 10:00 AM – 8:00 PM</p>
                   </div>
                   <p className="mt-4 text-gray-600 max-w-2xl">

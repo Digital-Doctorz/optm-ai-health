@@ -734,7 +734,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <div>
                     <Link to="/kolkata" className="text-white font-semibold text-sm hover:text-green-400 transition-colors">Kolkata – Gariahat</Link>
                     <p className="text-gray-400 text-xs mt-0.5 leading-relaxed">145, Rash Behari Avenue, Gariahat, Kolkata</p>
-                    <a href="tel:+913340085555" className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">+91-33-4008-5555</a>
+                    <a href="tel:+919555955595" className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">+91-9555-9555-95</a>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">

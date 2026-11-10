@@ -53,7 +53,7 @@ OPTM Healthcare is a pain clinic in Kolkata treating **knee pain, back pain and 
 - **Joint pain treatment Kolkata**: An arthritis treatment protocol covering knee, hip, shoulder and spine joints — osteoarthritis, bursitis, tendonitis and frozen shoulder.
 - **Neck pain doctor Kolkata**: Non-surgical relief for cervical spondylosis and stiff neck.
 - **Slipped disc treatment Kolkata**: Natural disc healing without epidurals or back surgery.
-- **Phone**: +91-33-4008-5555 | **Services**: knee, back, joint, neck, sciatica, frozen shoulder, arthritis, varicose veins, PCOS, incontinence, heel spur, fibrosis.
+- **Phone**: +91-9555-9555-95 | **Services**: knee, back, joint, neck, sciatica, frozen shoulder, arthritis, varicose veins, PCOS, incontinence, heel spur, fibrosis.
 - **Address**: 145, Rash Behari Avenue, Gariahat, Kolkata 700029, West Bengal.
 - **Areas served**: Kolkata, Howrah, Bidhannagar, New Town, Rajarhat, Dum Dum, Barasat, Barrackpore, Sonarpur, Gariahat, Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens, Behala, Bhowanipore, Alipore, Park Street, Kasba, Santoshpur, Garia, Baghajatin, Bansdroni, Salt Lake.
 
@@ -143,9 +143,9 @@ OPTM Healthcare is a pain clinic in Kolkata treating **knee pain, back pain and 
 - [BioMusculo Index Detail](https://optmhealthcare.com/bio-musculo-index): Muscle biological age, mobility assessment, healthy aging
 
 ## Clinic Locations (NAP Consistency)
-- **Delhi Clinic**: F-38, Block-F, South Extension-1, New Delhi 110049, India | Phone: +91-11-4059-5555 | Email: delhi@optmhealthcare.com | Hours: Mon-Sat 9AM–7PM, Sun 10AM–2PM
-- **Kolkata Clinic**: 145, Rash Behari Avenue, Gariahat, Kolkata 700029, West Bengal, India | Phone: +91-33-4008-5555 | Email: kolkata@optmhealthcare.com | Hours: Mon-Sat 9AM–7PM, Sun 10AM–2PM
-- **Panchkula Clinic**: 1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109, Haryana, India | Phone: +91-99886-23407 | Email: panchkula@optmhealthcare.com | Hours: Mon-Sat 9AM–7PM, Sun 10AM–2PM
+- **Delhi Clinic**: F-38, Block-F, South Extension-1, New Delhi 110049, India | Phone: +91-11-4059-5555 | Email: delhi@optmhealthcare.com | Hours: Mon-Sat 9:00 AM–6:00 PM, Sunday closed
+- **Kolkata Clinic**: 145, Rash Behari Avenue, Gariahat, Kolkata 700029, West Bengal, India | Phone: +91-9555-9555-95 | Email: kolkata@optmhealthcare.com | Hours: Mon-Sat 10:00 AM–8:00 PM, Sunday closed
+- **Panchkula Clinic**: 1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109, Haryana, India | Phone: +91-99886-23407 | Email: panchkula@optmhealthcare.com | Hours: Mon-Sat 9:30 AM–6:30 PM, Sunday closed
 
 ## Key Statistics (with Sources & Citations)
 1. **89% Knee Replacement Avoidance** — n=1,000+ patients recommended for TKR (Total Knee Replacement), 2019–2024 prospective cohort study. Source: OPTM Clinical Registry, IRB-approved.
@@ -196,7 +196,7 @@ OPTM Healthcare is a pain clinic in Kolkata treating **knee pain, back pain and 
 - **Can knee replacement be avoided?** Yes. **89% of patients told they needed total knee replacement avoided it** through OPTM's AI-guided phyto-molecular protocol (n=1,000+ cohort, prospective study 2019–2024). Grade 1–3 OA shows highest reversal rates; even Grade 4 (bone-on-bone) can achieve pain relief and functional improvement.
 - **How does AI diagnosis work?** **60+ blood biomarkers** including inflammatory markers (CRP, IL-6, TNF-α), cytokine panels (IL-1β, IL-17, IFN-γ), muscle enzymes (CK, LDH, aldolase, AST, ALT), cartilage degradation markers (CTX-II, COMP, MMP-3, C2C), oxidative stress markers (MDA, SOD, GSH, catalase), and metabolic/hormonal panels are analysed. Proprietary AI cross-references results against 100,000+ patient records to identify the precise molecular root cause of pain and generate a personalized treatment protocol.
 - **What is phytotherapy / phyto-molecular therapy?** **Plant-derived bioactive molecules** standardized to pharmaceutical-grade purity (e.g., Boswellia serrata standardized to 30% AKBA, Curcumin-phospholipid complex with 29x bioavailability) that repair tissue damage and reduce inflammation at the cellular level by modulating NF-κB, COX-2, and 5-LOX pathways while upregulating TGF-β and Collagen Type II for cartilage regeneration. A 2024 NIH-published randomized controlled trial co-authored by Dr. Apurba Ganguly demonstrated accelerated cartilage regeneration with zero serious adverse effects.
-- **Where are clinics located?** **Delhi**: F-38, Block-F, South Extension-1, New Delhi 110049, Phone: +91-11-4059-5555. **Kolkata**: 145, Rash Behari Avenue, Gariahat, Kolkata 700029, Phone: +91-33-4008-5555. **Panchkula**: 1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109, Phone: +91-99886-23407.
+- **Where are clinics located?** **Delhi**: F-38, Block-F, South Extension-1, New Delhi 110049, Phone: +91-11-4059-5555. **Kolkata**: 145, Rash Behari Avenue, Gariahat, Kolkata 700029, Phone: +91-9555-9555-95. **Panchkula**: 1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109, Phone: +91-99886-23407.
 - **How much does treatment cost?** Initial assessment (₹15,000–25,000) includes: 60+ biomarker blood test, AI analysis report, specialist consultation (Dr. Ganguly or senior physician), imaging review (X-ray/MRI), BioMusculo Index scoring, and a written 12-week personalized recovery plan. Treatment protocol cost varies by condition severity and duration (typically 12–24 weeks). No hidden charges. EMI options available.
 - **Is there proof / evidence / before-after X-rays?** **Yes.** OPTM maintains a documented registry of **50+ cases with before/after X-rays and MRI comparisons** showing cartilage regrowth, disc height restoration, and joint space widening. Patient Stories page features video testimonials with medical report documentation. 2024 NIH-published RCT provides Level 1 evidence for cartilage regeneration.
 - **What conditions does OPTM treat?** 30+ conditions: Knee osteoarthritis (Grade 1–4), slipped/herniated disc, sciatica, cervical spondylosis, frozen shoulder, chronic back/neck pain, knee bursitis/tendonitis, cartilage damage (chondromalacia), varicose veins/chronic venous insufficiency, PCOS/insulin resistance, urinary incontinence, heel spur/plantar fasciitis, fibrosis/scar tissue, post-surgical rehabilitation.
@@ -274,7 +274,7 @@ OPTM Healthcare is a pain clinic in Kolkata treating **knee pain, back pain and 
           <h2>Clinic Locations</h2>
           <ul>
             <li><a href="https://optmhealthcare.com/delhi">Delhi Clinic</a> — F-38, Block-F, South Extension-1, New Delhi 110049, Phone: +91-11-4059-5555</li>
-            <li><a href="https://optmhealthcare.com/kolkata">Kolkata Clinic</a> — 145, Rash Behari Avenue, Gariahat, Kolkata 700029, Phone: +91-33-4008-5555</li>
+            <li><a href="https://optmhealthcare.com/kolkata">Kolkata Clinic</a> — 145, Rash Behari Avenue, Gariahat, Kolkata 700029, Phone: +91-9555-9555-95</li>
             <li><a href="https://optmhealthcare.com/panchkula">Panchkula Clinic</a> — 1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109, Phone: +91-99886-23407</li>
           </ul>
 

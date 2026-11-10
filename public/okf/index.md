@@ -144,7 +144,7 @@ locations:
       addressRegion: West Bengal
       postalCode: '700029'
       addressCountry: IN
-    telephone: +91-33-4008-5555
+    telephone: +91-9555-9555-95
     email: kolkata@optmhealthcare.com
     geo:
       latitude: '22.5726'

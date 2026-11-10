@@ -199,7 +199,7 @@ export default function KneeBursitisPage() {
         qaPairs={[
           { question: "What is the fastest way to get rid of knee bursitis?", answer: "Calm the lining and stop kneeling on it. Our phyto-molecular compounds (curcumin-phospholipid, boswellic acids) usually bring the swelling down in 2–3 weeks, without aspiration or cortisone in most cases." },
           { question: "Can knee bursitis heal on its own?", answer: "A mild flare can settle with rest and ice in 1–2 weeks. If it keeps coming back, something is still rubbing the sac — muscle imbalance or a jump in load. That part does not fix itself." },
-          { question: "Where can I get non-surgical knee bursitis treatment near me?", answer: "OPTM clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (+91-99886-23407). The first visit includes inflammation blood work." }
+          { question: "Where can I get non-surgical knee bursitis treatment near me?", answer: "OPTM clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (+91-99886-23407). The first visit includes inflammation blood work." }
         ]}
         title="Quick Answers (Voice Search Optimized)"
       />

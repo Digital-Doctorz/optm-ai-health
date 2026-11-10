@@ -135,7 +135,7 @@ const enhancedSchema = {
           "name": "Is the AI diagnosis available at all OPTM clinics?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. OPTM's AI diagnostic system (BioMusculo Index) is available at all three clinics — Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-33-4008-5555), and Panchkula (Sector 11, +91-99886-23407). Blood samples can also be drawn at partner labs globally for international patients and shipped to OPTM Delhi lab."
+            "text": "Yes. OPTM's AI diagnostic system (BioMusculo Index) is available at all three clinics — Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (Sector 11, +91-99886-23407). Blood samples can also be drawn at partner labs globally for international patients and shipped to OPTM Delhi lab."
           }
         },
         {
