@@ -100,16 +100,16 @@ export default function Delhi() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-16">
               {[
                 { name: "Knee Osteoarthritis", url: "/osteoarthritis-clinic", icon: Activity },
-                { name: "Chronic Back Pain", url: "/chronic-back-pain-treatment-delhi", icon: Shield },
+                { name: "Chronic Back Pain", url: "/chronic-back-pain-treatment", icon: Shield },
                 { name: "Slipped Disc", url: "/best-slipped-disc-treatment", icon: Stethoscope },
-                { name: "Frozen Shoulder", url: "/frozen-shoulder-therapy-delhi", icon: Users },
+                { name: "Frozen Shoulder", url: "/frozen-shoulder-therapy", icon: Users },
                 { name: "Knee Joint Degeneration", url: "/knee-joint-degeneration-therapy", icon: Activity },
-                { name: "Sciatica", url: "/sciatica-treatment-delhi", icon: Shield },
+                { name: "Sciatica", url: "/sciatica-treatment", icon: Shield },
                 { name: "Fibrosis & Massage Therapy", url: "/fibrosis-massage", icon: Stethoscope },
                 { name: "Varicose Veins", url: "/varicose-vein-relief", icon: Users },
                 { name: "PCOS", url: "/pcos-natural-treatment", icon: Activity },
                 { name: "Urinary Incontinence", url: "/urinary-incontinence-clinic", icon: Shield },
-                { name: "Knee Pain", url: "/knee-pain-treatment-delhi", icon: Stethoscope },
+                { name: "Knee Pain", url: "/knee-pain-treatment", icon: Stethoscope },
                 { name: "Ankle & Heel Spur", url: "/clinic-for-ankle-heel-spur", icon: Users }
               ].map((condition, i) => (
                 <Link key={i} to={condition.url} className="flex items-center justify-between p-4 bg-gray-50 rounded-lg border border-gray-200 hover:border-green-300 hover:shadow-md transition group">

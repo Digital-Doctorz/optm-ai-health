@@ -307,32 +307,15 @@ export const STATIC_TITLES = {
   '/plant-based-muscle-healing-study': 'Plant-Based Muscle Healing | Clinical Study | OPTM',
   '/fibrosis-massage-safety': 'Fibrosis Massage Safety After Surgery | Healing Guide',
 
-  '/chronic-back-pain-treatment': 'Chronic Back Pain Treatment | Root-Cause Relief',
-  '/chronic-back-pain-treatment-delhi': 'Chronic Back Pain Treatment Delhi | OPTM',
-  '/chronic-back-pain-treatment-kolkata': 'Back Pain Treatment Kolkata | Natural Relief',
-  '/knee-pain-treatment-kolkata': 'Knee Pain Treatment Kolkata | Non-Surgical | OPTM',
-  '/chronic-back-pain-treatment-panchkula': 'Chronic Back Pain Panchkula | Natural Spine Care',
+  '/chronic-back-pain-treatment': 'Chronic Back Pain Treatment | Root-Cause Relief | OPTM',
+  '/frozen-shoulder-therapy': 'Frozen Shoulder Therapy | Restore Mobility Naturally | OPTM',
+  '/knee-joint-degeneration-therapy': 'Knee Joint Degeneration Therapy | Avoid Replacement | OPTM',
+  '/sciatica-treatment': 'Sciatica Treatment | Non-Surgical Nerve Pain Relief | OPTM',
 
   '/best-slipped-disc-treatment': 'Slipped Disc Treatment: Non-Surgical Relief | OPTM',
-  '/frozen-shoulder-therapy': 'Frozen Shoulder Treatment | Restore Mobility | OPTM',
-  '/frozen-shoulder-therapy-delhi': 'Frozen Shoulder Treatment Delhi | Restore Mobility',
-  '/frozen-shoulder-therapy-kolkata': 'Frozen Shoulder Treatment Kolkata | No Surgery',
-  '/frozen-shoulder-therapy-panchkula': 'Frozen Shoulder Treatment Panchkula | Joint Care',
-
-  '/knee-joint-degeneration-therapy-delhi': 'Knee Joint Degeneration Treatment | Non-Surgical',
-  '/knee-joint-degeneration-therapy-kolkata': 'Knee Pain Specialist Kolkata | Avoid Replacement',
-  '/knee-joint-degeneration-therapy-panchkula': 'Knee Degeneration Therapy Panchkula | Save Your Knee',
-
-  '/osteoarthritis-clinic': 'Osteoarthritis Clinic | Arthritis Relief | OPTM',
   '/delhi-osteoarthritis-clinic': 'Osteoarthritis Clinic Delhi | Arthritis Relief | OPTM',
   '/kolkata-osteoarthritis-clinic': 'Knee Pain Clinic Kolkata | OA Specialist | OPTM',
 
-  '/sciatica-treatment': 'Sciatica Treatment | Nerve Pain Relief | OPTM',
-  '/sciatica-treatment-delhi': 'Sciatica Treatment Delhi | Nerve Pain Relief | OPTM',
-  '/sciatica-treatment-kolkata': 'Sciatica Treatment Kolkata | Non-Surgical Nerve Relief',
-  '/sciatica-treatment-panchkula': 'Sciatica Treatment Panchkula | Non-Surgical Pain Relief',
-
-  '/fibrosis-massage': 'Fibrosis Massage | Scar Tissue Relief | OPTM',
   '/fibrosis-massage-delhi': 'Fibrosis Massage Delhi | Scar Tissue Relief | OPTM',
   '/fibrosis-massage-kolkata': 'Fibrosis Massage Kolkata | Scar Tissue Relief',
   '/fibrosis-massage-panchkula': 'Fibrosis Massage Panchkula | Scar Tissue Therapy',
@@ -431,13 +414,10 @@ export const STATIC_DESCRIPTIONS = {
   '/avoid-knee-surgery-protocol': "Facing knee replacement? OPTM's proven non-surgical protocol helps 89% avoid surgery. Regenerative therapy & biomarker-guided phytotherapy. Start today.",
   '/fibrosis-massage-safety': "Is fibrosis massage safe? OPTM's medical team explains benefits, risks & who should avoid it. Evidence-based guide to scar tissue physiotherapy.",
 
-  '/chronic-back-pain-treatment': "Chronic back pain treatment without surgery. OPTM uses AI biomarker assessment and phytotherapy to address the drivers of ongoing back pain. Book an assessment.",
-  '/chronic-back-pain-treatment-delhi': "End chronic back pain in Delhi with OPTM's AI-guided biomarker assessment and root-cause care. Book a non-surgical consultation today.",
-  '/chronic-back-pain-treatment-kolkata': "Back pain treatment in Kolkata without surgery. Chronic back pain specialist Gariahat. AI biomarker analysis + phytotherapy treats root cause. 94%+ success.",
-  '/chronic-back-pain-treatment-panchkula': "Chronic back pain relief in Panchkula without surgery. OPTM's AI + biomarker protocol finds & treats root cause. 100,000+ patients. Book an assessment.",
+
 
   '/best-slipped-disc-treatment': "Non-surgical slipped disc treatment at OPTM. AI biomarker diagnostics, phytotherapy and spinal rehabilitation for nerve-related back pain. Book an assessment.",
-
+
   '/frozen-shoulder-therapy': "Frozen shoulder treatment without surgery. OPTM uses AI diagnostics and phytotherapy to support a return of shoulder movement. Book an assessment.",
   '/frozen-shoulder-therapy-delhi': "Regain shoulder mobility in Delhi without surgery. OPTM's AI diagnostics + phytotherapy for frozen shoulder. Restore full range of motion. Book an assessment.",
   '/knee-pain-treatment-kolkata': "Knee pain treatment in Kolkata without surgery. AI biomarker diagnostics find the cause; phytotherapy repairs cartilage. Serving all Kolkata zones. Book now.",
@@ -633,14 +613,14 @@ export function canonicalUrl(path) {
 const CITY_SUFFIX_ALIASES = {
   '/best-slipped-disc-treatment': ['/best-slipped-disc-treatment-delhi', '/best-slipped-disc-treatment-kolkata', '/best-slipped-disc-treatment-panchkula'],
   '/knee-joint-degeneration-therapy': ['/knee-joint-degeneration-therapy-delhi', '/knee-joint-degeneration-therapy-kolkata', '/knee-joint-degeneration-therapy-panchkula'],
-  '/chronic-back-pain-treatment': ['/chronic-back-pain-treatment-delhi', '/chronic-back-pain-treatment-kolkata', '/chronic-back-pain-treatment-panchkula'],
-  '/frozen-shoulder-therapy': ['/frozen-shoulder-therapy-delhi', '/frozen-shoulder-therapy-kolkata', '/frozen-shoulder-therapy-panchkula'],
+  '/chronic-back-pain-treatment': ['/chronic-back-pain-treatment-panchkula'],
+  '/frozen-shoulder-therapy': ['/frozen-shoulder-therapy-panchkula'],
   '/fibrosis-massage': ['/fibrosis-massage-delhi', '/fibrosis-massage-kolkata', '/fibrosis-massage-panchkula'],
   '/pcos-natural-treatment': ['/pcos-natural-treatment-delhi', '/pcos-natural-treatment-kolkata', '/pcos-natural-treatment-panchkula'],
   '/varicose-vein-relief': ['/varicose-vein-relief-delhi', '/varicose-vein-relief-kolkata', '/varicose-vein-relief-panchkula'],
   '/urinary-incontinence-clinic': ['/urinary-incontinence-clinic-delhi', '/urinary-incontinence-clinic-kolkata', '/urinary-incontinence-clinic-panchkula'],
   '/clinic-for-ankle-heel-spur': ['/clinic-for-ankle-heel-spur-delhi', '/clinic-for-ankle-heel-spur-kolkata', '/clinic-for-ankle-heel-spur-panchkula'],
-  '/sciatica-treatment': ['/sciatica-treatment-delhi', '/sciatica-treatment-kolkata', '/sciatica-treatment-panchkula'],
+  '/sciatica-treatment': ['/sciatica-treatment-panchkula'],
   '/osteoarthritis-clinic': ['/delhi-osteoarthritis-clinic'],
 };
 
