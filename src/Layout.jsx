@@ -19,30 +19,7 @@ const ResourceHints = React.lazy(() => import('./components/ResourceHints'));
 const StickyMobileCTA = React.lazy(() => import('./components/StickyMobileCTA'));
 import { VoiceSearchPortalContext } from './components/SpeakableSchema';
 
-const BookingButton = ({ className = "", variant = "default", onClick }) => {
-  const { t } = useLanguage();
 
-  if (variant === "floating") {
-    return (
-      <button
-        onClick={onClick}
-        className="bg-gradient-to-r from-green-600 to-green-700 text-white p-2.5 sm:p-3 rounded-full shadow-2xl hover:shadow-3xl transform hover:scale-110 transition-all duration-300 animate-pulse flex items-center justify-center will-change-transform gpu-accelerated"
-        aria-label={t('bookingButton.text')}>
-        <svg className="w-5 h-5 sm:w-5 sm:h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-        </svg>
-      </button>
-    );
-  }
-
-  return (
-    <button
-      onClick={onClick}
-      className={`bg-gradient-to-r from-green-700 to-green-800 text-white px-6 py-2 rounded-full font-semibold hover:from-green-800 hover:to-green-900 transition-all duration-300 transform hover:scale-105 shadow-lg will-change-transform gpu-accelerated ${className}`}>
-      {t('bookingButton.text')}
-    </button>
-  );
-};
 
 const LayoutContent = ({ children, currentPageName }) => {
   const { t } = useLanguage();
@@ -196,13 +173,13 @@ const LayoutContent = ({ children, currentPageName }) => {
         { name: t('footer.oaNaturalTreatment'), href: "/knee-oa-natural-treatment" },
         { name: t('footer.cartilageRegeneration'), href: "/cartilage-regeneration-knee" },
         { name: t('footer.avoidKneeReplacement'), href: "/avoid-knee-replacement" },
-        { name: "Knee Pain Delhi Clinic", href: "/knee-pain-treatment" },
-        { name: "Phytotherapy for Knee", href: "/phytotherapy-knee-pain" },
-        { name: "Knee Bursitis", href: "/knee-bursitis" },
-        { name: "Knee Tendonitis", href: "/knee-tendonitis" },
-        { name: "Cartilage Damage", href: "/knee-cartilage-damage" },
-        { name: "Knee Cartilage Repair", href: "/knee-cartilage-repair" },
-        { name: "Knee OA Reversal", href: "/knee-oa-reversal" },
+        { name: t('footer.kneePainDelhiClinic'), href: "/knee-pain-treatment" },
+        { name: t('footer.phytotherapyKnee'), href: "/phytotherapy-knee-pain" },
+        { name: t('footer.kneeBursitis'), href: "/knee-bursitis" },
+        { name: t('footer.kneeTendonitis'), href: "/knee-tendonitis" },
+        { name: t('footer.cartilageDamage'), href: "/knee-cartilage-damage" },
+        { name: t('footer.kneeCartilageRepair'), href: "/knee-cartilage-repair" },
+        { name: t('footer.kneeOaReversal'), href: "/knee-oa-reversal" },
         { name: t('nav.kolkataOsteoarthritisClinic'), href: "/kolkata-osteoarthritis-clinic" }
       ]
     }
@@ -408,7 +385,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                     </ul>
                     <h4 className="text-xs font-bold uppercase tracking-widest text-gray-400 mt-4 mb-2 flex items-center gap-1.5">
                       <span className="w-1.5 h-1.5 rounded-full bg-gray-300"></span>
-                      City Hubs
+                      {t('nav.cityHubs')}
                     </h4>
                     <ul className="space-y-1">
                       {cityHubs.map((hub) => (
@@ -472,7 +449,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                       </Link>
                     ))}
                   </div>
-                  <h4 className="text-xs font-bold uppercase tracking-widest text-gray-400 mt-3 mb-1">City Hubs</h4>
+                  <h4 className="text-xs font-bold uppercase tracking-widest text-gray-400 mt-3 mb-1">{t('nav.cityHubs')}</h4>
                   <div className="grid grid-cols-2 gap-1">
                     {cityHubs.map((hub) => (
                       <Link key={hub.href} to={toCanonicalPath(hub.href)} onClick={() => setIsMenuOpen(false)}
@@ -543,7 +520,7 @@ const LayoutContent = ({ children, currentPageName }) => {
       <React.Suspense fallback={null}>
         <FloatingWhatsAppButton />
       </React.Suspense>
-      
+
       {/* Sticky Mobile CTA */}
       <React.Suspense fallback={null}>
         <StickyMobileCTA />
@@ -611,15 +588,15 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <li><Link to={toCanonicalPath("/research")} className="hover:text-white transition-colors">{t('footer.research')}</Link></li>
                   <li><Link to={toCanonicalPath("/services")} className="hover:text-white transition-colors">{t('footer.services')}</Link></li>
                   <li><Link to={toCanonicalPath("/treatments")} className="hover:text-white transition-colors">{t('footer.allTreatments')}</Link></li>
-                  <li><Link to={toCanonicalPath("/contact-us")} className="hover:text-white transition-colors">Contact Us</Link></li>
+                  <li><Link to={toCanonicalPath("/contact-us")} className="hover:text-white transition-colors">{t('footer.contactUs')}</Link></li>
                   <li><Link to={toCanonicalPath("/blog")} className="hover:text-white transition-colors">{t('footer.blog')}</Link></li>
                   <li><Link to={toCanonicalPath("/sitemap")} className="hover:text-white transition-colors">{t('footer.siteMap')}</Link></li>
                   <li className="pt-2 mt-2 border-t border-gray-700/50">
-                    <h4 className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">City Hubs</h4>
+                    <h4 className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">{t('nav.cityHubs')}</h4>
                     <ul className="space-y-1">
-                      <li><Link to={toCanonicalPath("/delhi")} className="hover:text-white transition-colors">Delhi</Link></li>
-                      <li><Link to={toCanonicalPath("/kolkata")} className="hover:text-white transition-colors">Kolkata</Link></li>
-                      <li><Link to={toCanonicalPath("/panchkula")} className="hover:text-white transition-colors">Panchkula</Link></li>
+                      <li><Link to={toCanonicalPath("/delhi")} className="hover:text-white transition-colors">{t('nav.delhi')}</Link></li>
+                      <li><Link to={toCanonicalPath("/kolkata")} className="hover:text-white transition-colors">{t('nav.kolkata')}</Link></li>
+                      <li><Link to={toCanonicalPath("/panchkula")} className="hover:text-white transition-colors">{t('nav.panchkula')}</Link></li>
                     </ul>
                   </li>
                 </ul>
@@ -654,9 +631,9 @@ const LayoutContent = ({ children, currentPageName }) => {
               <div>
                 <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-6 flex items-center gap-1.5"><span className="w-1.5 h-1.5 rounded-full bg-green-500"></span>{t('footer.specializedCareTitle')}</h3>
                 <ul className="space-y-2 text-gray-400 text-sm font-medium">
-                  <li><Link to="/pain-management" className="hover:text-white transition-colors block">Pain Management</Link></li>
+                  <li><Link to="/pain-management" className="hover:text-white transition-colors block">{t('footer.painManagement')}</Link></li>
                   <li><Link to={getActiveRoute("fibrosis")} className="hover:text-white transition-colors block">{t('footer.fibrosisMassage')}</Link></li>
-                  <li><Link to="/fibrosis-massage-safety" className="hover:text-white transition-colors block">Fibrosis Massage Safety</Link></li>
+                  <li><Link to="/fibrosis-massage-safety" className="hover:text-white transition-colors block">{t('footer.fibrosisMassageSafety')}</Link></li>
                   <li><Link to={getActiveRoute("pcos")} className="hover:text-white transition-colors block">{t('footer.pcosNaturalTreatment')}</Link></li>
                   <li><Link to={getActiveRoute("incontinence")} className="hover:text-white transition-colors block">{t('footer.urinaryIncontinence')}</Link></li>
                   <li><Link to={getActiveRoute("varicose")} className="hover:text-white transition-colors block">{t('footer.varicoseVeinRelief')}</Link></li>
@@ -676,37 +653,37 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <li><Link to="/knee-oa-natural-treatment" className="hover:text-white transition-colors block">{t('footer.oaNaturalTreatment')}</Link></li>
                   <li><Link to="/cartilage-regeneration-knee" className="hover:text-white transition-colors block">{t('footer.cartilageRegeneration')}</Link></li>
                   <li><Link to="/avoid-knee-replacement" className="hover:text-white transition-colors block">{t('footer.avoidKneeReplacement')}</Link></li>
-                  <li><Link to="/knee-pain-treatment" className="hover:text-white transition-colors block">Knee Pain Delhi Clinic</Link></li>
-                  <li><Link to="/phytotherapy-knee-pain" className="hover:text-white transition-colors block">Phytotherapy for Knee</Link></li>
-                  <li><Link to="/knee-bursitis" className="hover:text-white transition-colors block">Knee Bursitis</Link></li>
-                  <li><Link to="/knee-tendonitis" className="hover:text-white transition-colors block">Knee Tendonitis</Link></li>
-                  <li><Link to="/knee-cartilage-damage" className="hover:text-white transition-colors block">Cartilage Damage</Link></li>
-                  <li><Link to="/knee-cartilage-repair" className="hover:text-white transition-colors block">Knee Cartilage Repair</Link></li>
-                  <li><Link to="/knee-oa-reversal" className="hover:text-white transition-colors block">Knee OA Reversal</Link></li>
-                  <li><Link to="/kolkata-osteoarthritis-clinic" className="hover:text-white transition-colors block">Knee Pain Clinic Kolkata</Link></li>
+                  <li><Link to="/knee-pain-treatment" className="hover:text-white transition-colors block">{t('footer.kneePainDelhiClinic')}</Link></li>
+                  <li><Link to="/phytotherapy-knee-pain" className="hover:text-white transition-colors block">{t('footer.phytotherapyKnee')}</Link></li>
+                  <li><Link to="/knee-bursitis" className="hover:text-white transition-colors block">{t('footer.kneeBursitis')}</Link></li>
+                  <li><Link to="/knee-tendonitis" className="hover:text-white transition-colors block">{t('footer.kneeTendonitis')}</Link></li>
+                  <li><Link to="/knee-cartilage-damage" className="hover:text-white transition-colors block">{t('footer.cartilageDamage')}</Link></li>
+                  <li><Link to="/knee-cartilage-repair" className="hover:text-white transition-colors block">{t('footer.kneeCartilageRepair')}</Link></li>
+                  <li><Link to="/knee-oa-reversal" className="hover:text-white transition-colors block">{t('footer.kneeOaReversal')}</Link></li>
+                  <li><Link to="/kolkata-osteoarthritis-clinic" className="hover:text-white transition-colors block">{t('footer.kolkataKneePainClinic')}</Link></li>
                 </ul>
               </div>
 
               {/* Col 6 — Our Science */}
               <div>
-                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-6">Our Science</h3>
+                <h3 className="text-xs font-bold uppercase tracking-widest text-green-400 mb-6">{t('footer.ourScience')}</h3>
                 <ul className="space-y-2 text-gray-400 text-sm font-medium">
-                  <li><Link to="/bio-musculo-index" className="hover:text-white transition-colors block">Bio-Musculo Index</Link></li>
-                  <li><Link to="/ai-powered-diagnosis" className="hover:text-white transition-colors block">AI-Powered Diagnosis</Link></li>
-                  <li><Link to="/advanced-phytotherapy" className="hover:text-white transition-colors block">Advanced Phytotherapy</Link></li>
-                  <li><Link to="/ai-powered-pain-management" className="hover:text-white transition-colors block">AI Pain Management</Link></li>
-                  <li><Link to="/biomarker-diagnostics" className="hover:text-white transition-colors block">Biomarker Diagnostics</Link></li>
-                  <li><Link to="/ai-pain-diagnosis-test" className="hover:text-white transition-colors block">AI Pain Diagnosis Test</Link></li>
-                  <li><Link to="/plant-based-muscle-healing-study" className="hover:text-white transition-colors block">Plant-Based Study</Link></li>
-                  <li><Link to="/regenerative-medicine" className="hover:text-white transition-colors block">Regenerative Medicine</Link></li>
-                  <li><Link to="/non-surgical-pain-management" className="hover:text-white transition-colors block">Non-Surgical Pain Mgmt</Link></li>
-                  <li><Link to="/non-surgical-treatments" className="hover:text-white transition-colors block">Non-Surgical Treatments</Link></li>
+                  <li><Link to="/bio-musculo-index" className="hover:text-white transition-colors block">{t('footer.bioMusculoIndex')}</Link></li>
+                  <li><Link to="/ai-powered-diagnosis" className="hover:text-white transition-colors block">{t('footer.aiPoweredDiagnosis')}</Link></li>
+                  <li><Link to="/advanced-phytotherapy" className="hover:text-white transition-colors block">{t('footer.advancedPhytotherapy')}</Link></li>
+                  <li><Link to="/ai-powered-pain-management" className="hover:text-white transition-colors block">{t('footer.aiPainManagement')}</Link></li>
+                  <li><Link to="/biomarker-diagnostics" className="hover:text-white transition-colors block">{t('footer.biomarkerDiagnostics')}</Link></li>
+                  <li><Link to="/ai-pain-diagnosis-test" className="hover:text-white transition-colors block">{t('footer.aiPainDiagnosisTest')}</Link></li>
+                  <li><Link to="/plant-based-muscle-healing-study" className="hover:text-white transition-colors block">{t('footer.plantBasedStudy')}</Link></li>
+                  <li><Link to="/regenerative-medicine" className="hover:text-white transition-colors block">{t('footer.regenerativeMedicine')}</Link></li>
+                  <li><Link to="/non-surgical-pain-management" className="hover:text-white transition-colors block">{t('footer.nonSurgicalPainMgmt')}</Link></li>
+                  <li><Link to="/non-surgical-treatments" className="hover:text-white transition-colors block">{t('footer.nonSurgicalTreatments')}</Link></li>
                   <li className="pt-2 mt-2 border-t border-gray-700/50">
-                    <h4 className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">Compare OPTM</h4>
+                    <h4 className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">{t('footer.compareOptm')}</h4>
                     <ul className="space-y-1">
-                      <li><Link to="/qi-spine-vs-optm" className="hover:text-white transition-colors block">OPTM vs Qi Spine</Link></li>
-                      <li><Link to="/dpmc-vs-optm" className="hover:text-white transition-colors block">OPTM vs DPMC</Link></li>
-                      <li><Link to="/jiva-ayurveda-vs-optm" className="hover:text-white transition-colors block">OPTM vs Jiva Ayurveda</Link></li>
+                      <li><Link to="/qi-spine-vs-optm" className="hover:text-white transition-colors block">{t('footer.optmVsQiSpine')}</Link></li>
+                      <li><Link to="/dpmc-vs-optm" className="hover:text-white transition-colors block">{t('footer.optmVsDpmc')}</Link></li>
+                      <li><Link to="/jiva-ayurveda-vs-optm" className="hover:text-white transition-colors block">{t('footer.optmVsJivaAyurveda')}</Link></li>
                     </ul>
                   </li>
                 </ul>
@@ -779,6 +756,6 @@ export default function Layout({ children, currentPageName }) {
       <LayoutContent currentPageName={currentPageName}>
         {children}
       </LayoutContent>
-    </LanguageProvider>
-  );
+  </LanguageProvider>
+);
 }
