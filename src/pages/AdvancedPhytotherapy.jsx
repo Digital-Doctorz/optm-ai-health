@@ -608,6 +608,7 @@ export default function AdvancedPhytotherapyPage() {
               { q: t('phytotherapy.paaQ4'), a: t('phytotherapy.paaA4') },
               { q: t('phytotherapy.paaQ5'), a: t('phytotherapy.paaA5') },
               { q: t('phytotherapy.paaQ6'), a: t('phytotherapy.paaA6') },
+              { q: t('phytotherapy.paaQ7'), a: t('phytotherapy.paaA7') },
             ].map((item, i) => (
               <PAAItem key={i} q={item.q} a={item.a} />
             ))}

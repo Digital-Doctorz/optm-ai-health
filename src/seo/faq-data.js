@@ -184,6 +184,10 @@ export const FAQ_BY_PATH = {
       question: 'What conditions does phytotherapy treat?',
       answer: 'OPTM\'s phyto-molecular protocol treats chronic musculoskeletal conditions including knee osteoarthritis (Grade 1–3), cervical spondylosis, degenerative disc disease, sciatica, bursitis, tendonitis, chronic back pain, and fibrosis.',
     },
+    {
+      question: 'What affects the cost of phytomedicine joint therapy in Kolkata?',
+      answer: 'The cost depends on your condition, its grade and the length of your personalised protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel, so we can quote an honest plan rather than a generic package. Call +91-9555-9555-95 for current fees.',
+    },
   ],
   '/services': [
     {
@@ -405,6 +409,26 @@ export const FAQ_BY_PATH = {
     {
       question: 'Where can I get natural knee arthritis treatment near me?',
       answer: 'OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11).',
+    },
+    {
+      question: 'How much does osteoarthritis natural treatment near me cost in Kolkata?',
+      answer: 'Cost depends on your OA grade and the length of your protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel and imaging review, so we can quote an honest, personalised plan. Call +91-9555-9555-95 for current fees.',
+    },
+    {
+      question: 'What is the best osteoarthritis natural treatment near me in Kolkata?',
+      answer: 'For Grade 1–3 knee OA, the most evidence-backed non-surgical approach combines pharmaceutical-grade phyto-molecular therapy — AKBA boswellic acids and curcumin-phospholipid complexes — with 60+ biomarker diagnostics and targeted rehabilitation. At OPTM\'s Gariahat clinic this achieves 89% surgery avoidance.',
+    },
+    {
+      question: 'How long does osteoarthritis natural treatment take?',
+      answer: 'Most patients notice 30–50% pain reduction within 3 weeks. Grade 1–2 OA typically reaches full reversal in 8–14 weeks; Grade 3 needs 12–16 weeks on the complete protocol. Your biomarker report at the first visit gives a personalised timeline.',
+    },
+    {
+      question: 'Is osteoarthritis natural treatment safe?',
+      answer: 'OPTM\'s protocol uses clinically tested, pharmaceutical-grade plant compounds and avoids surgery and steroids. A 60+ biomarker panel guides treatment so your response can be monitored and adjusted safely. Suitability is confirmed at your first assessment.',
+    },
+    {
+      question: 'Which Kolkata areas does OPTM natural knee OA treatment serve?',
+      answer: 'Our Gariahat clinic treats patients from across Kolkata, including Salt Lake, New Town, Ballygunge, Esplanade and Howrah. Searchers in these neighbourhoods can book the same biomarker-led assessment at +91-9555-9555-95.',
     },
   ],
   '/avoid-knee-surgery-protocol': [
@@ -925,6 +949,26 @@ export const FAQ_BY_PATH = {
       question: 'Where is the osteoarthritis clinic in Kolkata?',
       answer: 'Our Kolkata clinic is at 145 Rash Behari Avenue, Gariahat, Kolkata 700029.',
     },
+    {
+      question: 'How much does osteoarthritis treatment without surgery cost in Kolkata?',
+      answer: 'The cost depends on your OA grade and how long your protocol needs to run. Your first assessment at Gariahat includes a 60+ biomarker panel and imaging review, so we can give you an honest, personalised quote. Call +91-9555-9555-95 for current fees.',
+    },
+    {
+      question: 'Which is the best osteoarthritis natural treatment near me in Kolkata?',
+      answer: 'For Grade 1–3 knee OA, OPTM combines pharmaceutical-grade phyto-molecular therapy with 60+ biomarker diagnostics and targeted rehabilitation. In our documented 1,000+ patient cohort (2019–2024), 89% of those advised surgery avoided it. Book an assessment at our Gariahat clinic to see if you qualify.',
+    },
+    {
+      question: 'How long does osteoarthritis treatment take without surgery?',
+      answer: 'Most patients notice 30–50% pain reduction within 3 weeks. Grade 1–2 OA typically reaches full reversal in 8–14 weeks, while Grade 3 needs 12–16 weeks on the complete protocol. Your first biomarker report gives a personalised timeline.',
+    },
+    {
+      question: 'Is non-surgical osteoarthritis treatment at OPTM Kolkata safe?',
+      answer: 'Yes. Our protocol uses clinically tested plant compounds and avoids surgery and steroids. A 60+ biomarker panel guides treatment so your response is monitored and adjusted throughout. Suitability is confirmed at your first assessment at Gariahat.',
+    },
+    {
+      question: 'Do you serve patients from Salt Lake, New Town and Howrah?',
+      answer: 'Yes. Although our clinic is on Rash Behari Avenue in Gariahat, patients travel from Salt Lake, New Town, Ballygunge, Esplanade, Howrah and across West Bengal for our biomarker-led osteoarthritis assessment. Same-week appointments are usually available — call +91-9555-9555-95.',
+    },
   ],
   '/regenerative-medicine': [
     {
@@ -1108,6 +1152,14 @@ export const FAQ_BY_PATH = {
     {
       question: 'How do I book an appointment at OPTM Kolkata?',
       answer: 'Call the booking line +91-9555-9555-95. The Gariahat clinic is open Monday to Saturday, 10:00 AM to 8:00 PM, and same-week appointments are usually available.',
+    },
+    {
+      question: 'Do you offer spondylitis pain relief in Kolkata, and what do patients say?',
+      answer: 'Yes. OPTM treats cervical and lumbar spondylitis non-surgically with a 60+ biomarker panel, phytotherapy and movement therapy. Patient outcomes are documented on our patient-stories page; in our 2019–2024 cohort of 1,000+ patients advised knee surgery, 89% avoided it (OPTM internal audit). Results vary by condition and grade.',
+    },
+    {
+      question: 'Is there a joint pain specialist serving Salt Lake City, Kolkata?',
+      answer: 'Yes. OPTM\'s joint pain specialist treats knee, hip, shoulder and spine joints at our Gariahat clinic and sees patients from Salt Lake, New Town and Ballygunge. A 60+ biomarker panel identifies the inflammatory drivers before treatment begins — call +91-9555-9555-95 to book.',
     },
   ],
   '/panchkula': [
@@ -1311,6 +1363,18 @@ export const FAQ_BY_PATH = {
       question: 'What spine care tips do you recommend for office workers?',
       answer: 'Office workers should maintain proper posture, take movement breaks every 30 minutes, use lumbar support chairs, and strengthen core muscles. OPTM offers personalised spine care guidance to prevent desk-job related back and neck pain.',
     },
+    {
+      question: 'Do you offer spondylitis pain relief in Kolkata?',
+      answer: 'Yes. OPTM treats cervical and lumbar spondylitis non-surgically using a 60+ biomarker panel to find the inflammatory drivers, then phytotherapy and movement therapy to relieve pain and restore mobility. Book an assessment at our Gariahat clinic on +91-9555-9555-95.',
+    },
+    {
+      question: 'Is spine care and rehabilitation available near New Town, Kolkata?',
+      answer: 'Yes. Our Gariahat clinic serves patients from New Town and Salt Lake. Spine care includes AI muscle-age diagnostics, phytotherapy to settle inflammation, and a personalised rehabilitation plan to rebuild the muscles that support your spine. Call +91-9555-9555-95.',
+    },
+    {
+      question: 'What can I expect from non-surgical spine treatment near me in Howrah?',
+      answer: 'Patients from Howrah can book the same biomarker-led assessment at our Gariahat clinic. We identify the root cause of back, disc or sciatic pain with a 60+ marker panel, then build a non-surgical plan — no steroids, injections or surgery as the first option. Same-week appointments are usually available.',
+    },
   ],
   '/knee-joint-degeneration-therapy-panchkula': [
     {
@@ -1346,6 +1410,10 @@ export const FAQ_BY_PATH = {
     {
       question: 'What are the clinic timings?',
       answer: 'All three clinics are closed on Sunday. Delhi (South Extension) is open Monday to Saturday, 9:00 AM to 6:00 PM. Kolkata (Gariahat) is open Monday to Saturday, 10:00 AM to 8:00 PM. Panchkula (Sector 11) is open Monday to Saturday, 9:30 AM to 6:30 PM.',
+    },
+    {
+      question: 'Which Kolkata areas does the Gariahat clinic serve?',
+      answer: 'Our Kolkata clinic at 145 Rash Behari Avenue, Gariahat, treats patients from across the city, including Salt Lake, New Town, Ballygunge, Dhakuria, Tollygunge, Behala, Esplanade and Howrah. Call +91-9555-9555-95 to check appointment availability.',
     },
   ],
   '/blog': [

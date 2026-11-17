@@ -48,6 +48,11 @@ const faqs = [
   { q: "What does 'natural treatment' mean at OPTM?", a: "We use highly concentrated, clinically tested plant-based compounds — not herbal teas or supplements. These are medicinal-grade phyto-molecular formulations targeting specific inflammatory and regenerative pathways." },
   { q: "How do I know if my OA grade qualifies for natural reversal?", a: "Grade 1 and 2 are highly reversible. Grade 3 reverses in 89% of our patients. Grade 4 (complete bone-on-bone contact on imaging) may require surgery — we assess this at the first visit." },
   { q: "What if I've already tried physiotherapy and painkillers?", a: "Most of our patients have. Physiotherapy alone doesn't address the metabolic dysfunction driving cartilage breakdown. Our biomarker panel identifies what physio missed." },
+  { q: "How much does osteoarthritis natural treatment near me cost in Kolkata?", a: "Cost depends on your OA grade and the length of your protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel and imaging review, so we can quote an honest, personalised plan. Call +91-9555-9555-95 for current fees." },
+  { q: "What is the best osteoarthritis natural treatment near me in Kolkata?", a: "For Grade 1–3 knee OA, the most evidence-backed non-surgical approach combines pharmaceutical-grade phyto-molecular therapy — AKBA boswellic acids and curcumin-phospholipid complexes — with 60+ biomarker diagnostics and targeted rehabilitation. At OPTM's Gariahat clinic this achieves 89% surgery avoidance." },
+  { q: "How long does osteoarthritis natural treatment take?", a: "Most patients notice 30–50% pain reduction within 3 weeks. Grade 1–2 OA typically reaches full reversal in 8–14 weeks; Grade 3 needs 12–16 weeks on the complete protocol. Your biomarker report at the first visit gives a personalised timeline." },
+  { q: "Is osteoarthritis natural treatment safe?", a: "OPTM's protocol uses clinically tested, pharmaceutical-grade plant compounds and avoids surgery and steroids. A 60+ biomarker panel guides treatment so your response can be monitored and adjusted safely. Suitability is confirmed at your first assessment." },
+  { q: "Which Kolkata areas does OPTM natural knee OA treatment serve?", a: "Our Gariahat clinic treats patients from across Kolkata, including Salt Lake, New Town, Ballygunge, Esplanade and Howrah. Searchers in these neighbourhoods can book the same biomarker-led assessment at +91-9555-9555-95." },
 ];
 
 export default function KneeOANaturalTreatment() {
@@ -102,6 +107,35 @@ export default function KneeOANaturalTreatment() {
               </a>
             </div>
           </motion.div>
+        </div>
+      </section>
+
+      {/* Answer-first featured snippet block — targets "osteoarthritis natural treatment near me" */}
+      <section className="py-14 bg-blue-50 border-b border-blue-100">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="text-3xl font-bold text-gray-900 mb-5">What is osteoarthritis natural treatment near me?</h2>
+          <p className="text-lg text-gray-700 leading-relaxed mb-6">
+            Osteoarthritis natural treatment near me means a non-surgical, biomarker-led plan that reduces inflammation and rebuilds cartilage using pharmaceutical-grade plant compounds — not steroids or surgery. At OPTM&apos;s Gariahat clinic in Kolkata, a 60+ marker blood panel and imaging review identify the root cause before a personalised phyto-molecular protocol begins.
+          </p>
+          <ul className="space-y-3 mb-7">
+            {[
+              'A 60+ biomarker blood panel pinpoints the inflammatory and metabolic drivers of your OA.',
+              'Pharmaceutical-grade phyto-molecular compounds calm cytokines and support cartilage repair.',
+              'Targeted movement therapy rebuilds the muscles that protect and unload the joint.',
+              'Progress is tracked with repeat biomarkers — not just pain scores.',
+            ].map((step) => (
+              <li key={step} className="flex gap-3 items-start text-gray-700">
+                <span className="text-blue-600 font-bold mt-0.5">✓</span>
+                <span>{step}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="text-sm text-gray-600">
+            Looking for a knee specialist close to home? See our{' '}
+            <Link to="/kolkata-osteoarthritis-clinic" className="text-blue-700 font-semibold underline hover:text-blue-900">osteoarthritis treatment clinic in Kolkata</Link>
+            {' '}or browse{' '}
+            <Link to="/kolkata" className="text-blue-700 font-semibold underline hover:text-blue-900">all OPTM Kolkata clinics and service areas</Link>.
+          </p>
         </div>
       </section>
 
@@ -271,6 +305,8 @@ export default function KneeOANaturalTreatment() {
               ["/avoid-knee-replacement", "Avoid Knee Replacement"],
               ["/phytotherapy-knee-pain", "Phytotherapy for Knee Pain"],
               ["/knee-osteoarthritis", "Detailed OA Treatment Page"],
+              ["/kolkata-osteoarthritis-clinic", "Osteoarthritis Clinic Kolkata"],
+              ["/kolkata", "OPTM Kolkata Clinics"],
             ].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-100 border border-blue-200 transition-colors">{label}</Link>
             ))}

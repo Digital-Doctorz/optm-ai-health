@@ -2798,6 +2798,18 @@ export const translations = {
         bn: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
         pa: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan."
       },
+      paaQ7: {
+        en: "What affects the cost of phytomedicine joint therapy in Kolkata?",
+        hi: "What affects the cost of phytomedicine joint therapy in Kolkata?",
+        bn: "What affects the cost of phytomedicine joint therapy in Kolkata?",
+        pa: "What affects the cost of phytomedicine joint therapy in Kolkata?"
+      },
+      paaA7: {
+        en: "The cost depends on your condition, its grade and the length of your personalised protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel, so we can quote an honest plan rather than a generic package. Call +91-9555-9555-95 for current fees.",
+        hi: "The cost depends on your condition, its grade and the length of your personalised protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel, so we can quote an honest plan rather than a generic package. Call +91-9555-9555-95 for current fees.",
+        bn: "The cost depends on your condition, its grade and the length of your personalised protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel, so we can quote an honest plan rather than a generic package. Call +91-9555-9555-95 for current fees.",
+        pa: "The cost depends on your condition, its grade and the length of your personalised protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel, so we can quote an honest plan rather than a generic package. Call +91-9555-9555-95 for current fees."
+      },
       voiceTitle: {
         en: "Quick Answers (Voice Search)",
         hi: "Quick Answers (Voice Search)",
