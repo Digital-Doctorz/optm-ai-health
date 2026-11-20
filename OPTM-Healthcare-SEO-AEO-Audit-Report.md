@@ -165,9 +165,9 @@ All pages have:
 - **Map URL:** Google Maps link included
 
 ### Kolkata — Gariahat
-- **NAP:** 145, Rash Behari Avenue, Gariahat, Kolkata 700029 | +91-33-4008-5555 | kolkata@optmhealthcare.com
+- **NAP:** 145, Rash Behari Avenue, Gariahat, Kolkata 700029 | +91-8276995388 | kolkata@optmhealthcare.com
 - **GeoCoordinates:** 22.5726, 88.3639
-- **Hours:** Mon–Sat 10:00–20:00
+- **Hours:** Mon–Sat 10:00–18:00
 - **Area Served:** Kolkata, Howrah, Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens
 - **Languages:** Bengali, Hindi, English
 - **Schema:** MedicalBusiness + LocalBusiness with `@id: https://optmhealthcare.com/kolkata#clinic`

@@ -61,16 +61,16 @@ export default function GoogleBusinessProfileOptimizer() {
     kolkata: {
       name: "OPTM Healthcare Kolkata",
       address: "145, Rash Behari Avenue, Gariahat, Kolkata - 700029",
-      phone: "+91-9555-9555-95",
+      phone: "+91-8276995388",
       website: "https://optmhealthcare.com/kolkata",
       category: "Pain Management Clinic",
       hours: {
-        monday: "10:00 AM - 8:00 PM",
-        tuesday: "10:00 AM - 8:00 PM",
-        wednesday: "10:00 AM - 8:00 PM", 
-        thursday: "10:00 AM - 8:00 PM",
-        friday: "10:00 AM - 8:00 PM",
-        saturday: "10:00 AM - 8:00 PM",
+        monday: "10:00 AM - 6:00 PM",
+        tuesday: "10:00 AM - 6:00 PM",
+        wednesday: "10:00 AM - 6:00 PM", 
+        thursday: "10:00 AM - 6:00 PM",
+        friday: "10:00 AM - 6:00 PM",
+        saturday: "10:00 AM - 6:00 PM",
         sunday: "Closed"
       },
       services: [

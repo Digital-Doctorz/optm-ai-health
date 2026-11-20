@@ -80,15 +80,15 @@ OPTM Healthcare is a pain clinic in Kolkata treating **knee pain, back pain and 
 - [Chronic Back Pain](https://optmhealthcare.com/chronic-pain-treatment): Root-cause pain care without surgery, biomarker-guided
 - [Slipped Disc / Herniated Disc](https://optmhealthcare.com/best-slipped-disc-treatment): Natural disc healing without epidurals or microdiscectomy
 - [Cervical Spondylosis](https://optmhealthcare.com/cervical-spondylosis): Neck pain, cervical radiculopathy, dizziness from cervical spine
-- [Chronic Back Pain Kolkata](https://optmhealthcare.com/chronic-back-pain-treatment-kolkata): Non-surgical back pain at Gariahat clinic
+- [Chronic Back Pain Kolkata](https://optmhealthcare.com/kolkata): Non-surgical back pain at Gariahat clinic
 - [Chronic Back Pain Panchkula](https://optmhealthcare.com/chronic-back-pain-treatment-panchkula): Tricity back pain specialist
-- [Sciatica Treatment Delhi](https://optmhealthcare.com/sciatica-treatment-delhi): Non-surgical sciatica at South Extension
-- [Sciatica Treatment Kolkata](https://optmhealthcare.com/sciatica-treatment-kolkata): Sciatica at Gariahat clinic
+- [Sciatica Treatment Delhi](https://optmhealthcare.com/sciatica-treatment): Non-surgical sciatica at South Extension
+- [Sciatica Treatment Kolkata](https://optmhealthcare.com/sciatica-treatment): Sciatica at Gariahat clinic
 - [Spine Pain Treatment](https://optmhealthcare.com/spine-pain-treatment): Comprehensive non-surgical spine care
 
 ### Shoulder & Joint Conditions
 - [Frozen Shoulder](https://optmhealthcare.com/frozen-shoulder-therapy): Adhesive capsulitis — restore 90%+ range of motion without manipulation
-- [Frozen Shoulder Kolkata](https://optmhealthcare.com/frozen-shoulder-therapy-kolkata): Adhesive capsulitis at Gariahat
+- [Frozen Shoulder Kolkata](https://optmhealthcare.com/frozen-shoulder-therapy): Adhesive capsulitis at Gariahat
 - [Frozen Shoulder Panchkula](https://optmhealthcare.com/frozen-shoulder-therapy-panchkula): Shoulder mobility restoration Tricity
 - [Osteoarthritis Clinic](https://optmhealthcare.com/osteoarthritis-clinic): Multi-joint OA (hip, hand, knee, spine) non-surgical
 - [Kolkata Osteoarthritis Clinic](https://optmhealthcare.com/kolkata-osteoarthritis-clinic): Knee OA specialist Gariahat
@@ -144,7 +144,7 @@ OPTM Healthcare is a pain clinic in Kolkata treating **knee pain, back pain and 
 
 ## Clinic Locations (NAP Consistency)
 - **Delhi Clinic**: F-38, Block-F, South Extension-1, New Delhi 110049, India | Phone: +91-11-4059-5555 | Email: delhi@optmhealthcare.com | Hours: Mon-Sat 9:00 AM–6:00 PM, Sunday closed
-- **Kolkata Clinic**: 145, Rash Behari Avenue, Gariahat, Kolkata 700029, West Bengal, India | Phone: +91-9555-9555-95 | Email: kolkata@optmhealthcare.com | Hours: Mon-Sat 10:00 AM–8:00 PM, Sunday closed
+- **Kolkata Clinic**: 145, Rash Behari Avenue, Gariahat, Kolkata 700029, West Bengal, India | Phone: +91-8276995388 | Booking line: +91-9555-9555-95 | Email: kolkata@optmhealthcare.com | Hours: Mon-Sat 10:00 AM–6:00 PM, Sunday closed
 - **Panchkula Clinic**: 1003, Sector 11, Near Panchkula Golf Club, Panchkula 134109, Haryana, India | Phone: +91-99886-23407 | Email: panchkula@optmhealthcare.com | Hours: Mon-Sat 9:30 AM–6:30 PM, Sunday closed
 
 ## Key Statistics (with Sources & Citations)

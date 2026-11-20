@@ -74,9 +74,13 @@ export default function ContactUs() {
                       <MapPin className="w-5 h-5 text-purple-600 flex-shrink-0 mt-1" />
                       <span>145, Rash Behari Avenue, Gariahat, Kolkata 700029</span>
                     </p>
-                    <p className="flex items-center gap-3">
-                      <Phone className="w-5 h-5 text-purple-600 flex-shrink-0" />
-                      <span>+91-9555-9555-95</span>
+                    <p className="flex items-start gap-3">
+                      <Phone className="w-5 h-5 text-purple-600 flex-shrink-0 mt-1" />
+                      <span>
+                        <a href="tel:+918276995388" className="hover:text-purple-800">+91-8276995388</a>
+                        <span className="block text-sm text-gray-500">Booking line +91-9555-9555-95</span>
+                        <span className="block text-sm">Monday–Saturday 10:00 AM–6:00 PM, Sunday closed</span>
+                      </span>
                     </p>
                   </div>
                 </div>

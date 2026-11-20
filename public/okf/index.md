@@ -144,7 +144,7 @@ locations:
       addressRegion: West Bengal
       postalCode: '700029'
       addressCountry: IN
-    telephone: +91-9555-9555-95
+    telephone: +91-8276995388
     email: kolkata@optmhealthcare.com
     geo:
       latitude: '22.5726'
@@ -152,7 +152,7 @@ locations:
     openingHours:
       - dayOfWeek: Monday-Saturday
         opens: '10:00'
-        closes: '20:00'
+        closes: '18:00'
     areaServed:
       - Kolkata
       - Howrah

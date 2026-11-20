@@ -19,6 +19,26 @@ const __dirname = path.dirname(__filename);
 // Walk up to the project root (src/seo/ -> src/ -> root)
 const PROJECT_ROOT = path.resolve(__dirname, '..', '..');
 
+const MONTHS = {
+  jan: '01', feb: '02', mar: '03', apr: '04', may: '05', jun: '06',
+  jul: '07', aug: '08', sep: '09', oct: '10', nov: '11', dec: '12',
+};
+
+/**
+ * Calendar date as YYYY-MM-DD, without shifting across timezones.
+ * `new Date("Jan 28, 2026").toISOString()` is Jan 27 in IST and Jan 28 in UTC.
+ */
+function calendarDate(value) {
+  if (typeof value !== 'string') return null;
+  const iso = value.match(/^(\d{4}-\d{2}-\d{2})/);
+  if (iso) return iso[1];
+  const written = value.match(/^([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})$/);
+  if (!written) return null;
+  const month = MONTHS[written[1].slice(0, 3).toLowerCase()];
+  if (!month) return null;
+  return `${written[3]}-${month}-${written[2].padStart(2, '0')}`;
+}
+
 /**
  * Parse pages.config.js to extract route keys. Avoids importing the file
  * (which depends on React components and would break in pure Node).
@@ -149,6 +169,7 @@ export function getAllStaticRoutes() {
  */
 export function getBlogRoutes() {
   return extractBlogPosts().map((p) => {
+    const datePublished = calendarDate(p.publicationDate) || calendarDate(p.date);
     const pageData = {
       title: p.metaTitle || p.title,
       description: p.metaDescription || p.description || p.excerpt,
@@ -156,9 +177,7 @@ export function getBlogRoutes() {
       authorBio: p.authorBio || '',
       authorTitle: p.authorTitle || '',
       authorImage: p.authorImage || '',
-      ...(p.publicationDate || p.date
-        ? { datePublished: p.publicationDate || new Date(p.date).toISOString().split('T')[0] }
-        : {}),
+      ...(datePublished ? { datePublished } : {}),
       ...(p.dateModified ? { dateModified: p.dateModified } : {}),
       image: p.image || p.featuredImage,
       slug: p.id,
