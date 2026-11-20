@@ -861,12 +861,12 @@ export default function AIPainDiagnosisTest() {
                 {
                   city: "Delhi",
                   address: "F,38 BLOCK-F, South Extension - 1",
-                  phone: "+91-11-4059-5555"
+                  phone: "+91-89815-38811"
                 },
                 {
                   city: "Kolkata",
                   address: "145, Rash Behari Avenue, Gariahat",
-                  phone: "+91-9555-9555-95"
+                  phone: "+91-82769-95388"
                 },
                 {
                   city: "Panchkula",

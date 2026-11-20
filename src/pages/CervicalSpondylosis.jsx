@@ -10,6 +10,7 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import SEOOptimizer from '../components/SEOOptimizer';
 import ServiceSchema from '../components/ServiceSchema';
+import AnswerBlock from '../components/AnswerBlock';
 export default function CervicalSpondylosisPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
@@ -139,6 +140,11 @@ export default function CervicalSpondylosisPage() {
           </motion.div>
         </div>
       </section>
+
+      {/* Self-contained answer block for AI extractability */}
+      <AnswerBlock
+        answer={<>Cervical spondylosis is age-related wear of the neck discs and joints, affecting 85% of people over 60. It causes neck pain, stiffness, headaches, and arm tingling when nerves are compressed. OPTM treats it non-surgically using AI biomarker diagnostics to identify inflammatory drivers and phyto-molecular therapy to reduce inflammation and promote disc repair. Most patients report significant pain reduction in 2–3 weeks, with full function restored in 10–14 weeks.</>}
+      />
 
       {/* Overview Section */}
       <section className="py-16 bg-white">

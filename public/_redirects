@@ -121,11 +121,7 @@ https://www.optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
 /knee-joint-degeneration-therapy-kolkata /knee-joint-degeneration-therapy 301!
 /knee-joint-degeneration-therapy-panchkula /knee-joint-degeneration-therapy 301!
 /chronic-back-pain-treatment-panchkula /chronic-back-pain-treatment 301!
-/chronic-back-pain-treatment-delhi /chronic-back-pain-treatment 301!
-/chronic-back-pain-treatment-kolkata /kolkata 301!
 /frozen-shoulder-therapy-panchkula /frozen-shoulder-therapy 301!
-/frozen-shoulder-therapy-delhi /frozen-shoulder-therapy 301!
-/frozen-shoulder-therapy-kolkata /frozen-shoulder-therapy 301!
 /fibrosis-massage-delhi /fibrosis-massage 301!
 /fibrosis-massage-kolkata /fibrosis-massage 301!
 /fibrosis-massage-panchkula /fibrosis-massage 301!
@@ -142,10 +138,6 @@ https://www.optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
 /clinic-for-ankle-heel-spur-kolkata /clinic-for-ankle-heel-spur 301!
 /clinic-for-ankle-heel-spur-panchkula /clinic-for-ankle-heel-spur 301!
 /sciatica-treatment-panchkula /sciatica-treatment 301!
-/sciatica-treatment-delhi /sciatica-treatment 301!
-/sciatica-treatment-kolkata /sciatica-treatment 301!
-/knee-pain-treatment-delhi /knee-pain-treatment 301!
-/knee-pain-treatment-kolkata /kolkata 301!
 
 # Retired pain-management-{city} routes (were 404) -> city clinic hubs
 /pain-management-delhi /delhi 301!

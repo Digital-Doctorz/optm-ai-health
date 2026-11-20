@@ -7,6 +7,8 @@ import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getColorClasses } from '../lib/color-classes';
+import { useLanguage } from '@/components/hooks/useLanguage';
+import AnswerBlock from '@/components/AnswerBlock';
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
@@ -25,6 +27,7 @@ const faqs = [
 ];
 
 export default function KneeCartilageDamagePage() {
+  const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
 
@@ -57,15 +60,20 @@ export default function KneeCartilageDamagePage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-red-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-red-50 transition-all shadow-lg">
-                Book Assessment
+                {t('footer.callToBookAssessment')}
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
-                <Phone className="w-5 h-5" /> Call Now
+                <Phone className="w-5 h-5" /> {t('footer.callNow')}
               </a>
             </div>
           </motion.div>
         </div>
       </section>
+
+      {/* Self-contained answer block for AI extractability */}
+      <AnswerBlock
+        answer={<>Knee cartilage damage (chondromalacia) is wear or thinning of the articular cartilage that cushions the knee joint, graded 1–3 for severity. OPTM repairs Grade 1–3 cartilage damage without surgery using AI-guided biomarker diagnostics and phyto-molecular collagen repair therapy. Cartilage volume can increase on follow-up MRI; 89% of our Grade 1–3 patients avoided knee replacement surgery.</>}
+      />
 
       {/* Grades of Damage */}
       <section className="py-16 bg-gray-50">
@@ -171,7 +179,7 @@ export default function KneeCartilageDamagePage() {
         qaPairs={[
           { question: "Can knee cartilage grow back naturally?", answer: "Cartilage has limited natural regenerative capacity, but Grade 1–3 damage can be repaired with the right biological environment. OPTM's phyto-molecular protocol provides Type II collagen precursors, proteoglycan modulators, and anti-inflammatory compounds that stimulate chondrocyte activity for measurable regrowth." },
           { question: "What happens if you leave cartilage damage untreated?", answer: "Untreated cartilage damage progresses through worsening grades — from softening (Grade 1) to full-thickness defects (Grade 4). Each stage compounds joint deterioration, eventually leading to bone-on-bone osteoarthritis and the need for knee replacement. Early intervention preserves more joint surface." },
-          { question: "Where can I get non-surgical cartilage repair near me?", answer: "OPTM Healthcare offers non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (+91-99886-23407). Book an assessment for biomarker-guided cartilage analysis." },
+          { question: "Where can I get non-surgical cartilage repair near me?", answer: "OPTM Healthcare offers non-surgical cartilage repair at clinics in Delhi (South Extension, +91-89815-38811), Kolkata (Gariahat, +91-82769-95388), and Panchkula (+91-99886-23407). Book an assessment for biomarker-guided cartilage analysis." },
         ]}
       />
 

@@ -116,7 +116,7 @@ locations:
       addressRegion: Delhi
       postalCode: '110049'
       addressCountry: IN
-    telephone: +91-11-4059-5555
+    telephone: +91-89815-38811
     email: delhi@optmhealthcare.com
     geo:
       latitude: '28.5711'
@@ -144,7 +144,7 @@ locations:
       addressRegion: West Bengal
       postalCode: '700029'
       addressCountry: IN
-    telephone: +91-8276995388
+    telephone: +91-82769-95388
     email: kolkata@optmhealthcare.com
     geo:
       latitude: '22.5726'
@@ -152,7 +152,7 @@ locations:
     openingHours:
       - dayOfWeek: Monday-Saturday
         opens: '10:00'
-        closes: '18:00'
+        closes: '20:00'
     areaServed:
       - Kolkata
       - Howrah

@@ -8,6 +8,7 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getColorClasses } from '../lib/color-classes';
 import { getFaqsForPath } from '@/seo/faq-data';
+import { useLanguage } from '@/components/hooks/useLanguage';
 const schema = {
   "@context": "https://schema.org",
   "@type": ["MedicalWebPage", "FAQPage"],
@@ -27,6 +28,7 @@ const schema = {
 const faqs = getFaqsForPath('/cartilage-regeneration-knee').map((f) => ({ q: f.question, a: f.answer }));
 
 export default function CartilageRegenerationKnee() {
+  const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
 
@@ -63,7 +65,7 @@ export default function CartilageRegenerationKnee() {
                 Book Assessment
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
-                <Phone className="w-5 h-5" /> Call Now
+                <Phone className="w-5 h-5" /> {t('footer.callNow')}
               </a>
             </div>
           </motion.div>
@@ -176,7 +178,7 @@ export default function CartilageRegenerationKnee() {
         qaPairs={[
           { question: "Can knee cartilage be repaired without surgery?", answer: "Yes, for Grade 1–3 cartilage damage. OPTM Healthcare's phyto-molecular protocol uses clinically tested plant compounds (AKBA boswellic acids, curcumin-phospholipid complexes) to reduce inflammation and activate cartilage cell repair. MRI-visible results at 12–16 weeks." },
           { question: "What is the fastest way to repair knee cartilage naturally?", answer: "The fastest evidence-based approach is pharmaceutical-grade phyto-molecular therapy combined with biomarker-guided metabolic correction and targeted muscle rehabilitation. Pain relief begins in 2–3 weeks. Structural repair is MRI-visible by Week 12." },
-          { question: "Where can I get knee cartilage treatment near me?", answer: "OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (+91-99886-23407). Book an assessment for full biomarker testing." },
+          { question: "Where can I get knee cartilage treatment near me?", answer: "OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-89815-38811), Kolkata (Gariahat, +91-82769-95388), and Panchkula (+91-99886-23407). Book an assessment for full biomarker testing." },
         ]}
       />
 

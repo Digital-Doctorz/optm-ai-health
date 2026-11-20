@@ -48,7 +48,7 @@ export default function AdvancedPhytotherapyPage() {
         { "@type": "Question", "name": "Is phytotherapy scientifically proven?", "acceptedAnswer": { "@type": "Answer", "text": "The compounds have published evidence. Boswellic acids (AKBA) have 12 randomised controlled trials showing clinical equivalence to NSAIDs. Curcumin-phospholipid complex is compared with ibuprofen in a Cochrane Review. Dr. Ganguly's clinic papers are on PubMed. That is not the same as a large independent trial of the full OPTM protocol." } },
         { "@type": "Question", "name": "Is phyto-molecular therapy safe?", "acceptedAnswer": { "@type": "Answer", "text": "Safer than long-term NSAIDs or steroids for most patients. Mild GI sensitivity in under 5%. No addiction signal. Boswellia can interact with blood thinners. NSAIDs cause GI side effects in 30–40% of patients and raise cardiovascular risk. We do not claim zero side effects." } },
         { "@type": "Question", "name": "What conditions does phytotherapy treat?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM's phyto-molecular protocol treats chronic musculoskeletal conditions including knee osteoarthritis (Grade 1–3), cervical spondylosis, degenerative disc disease, sciatica, bursitis, tendonitis, chronic back pain, and fibrosis. The compounds are selected based on each patient's biomarker profile." } },
-        { "@type": "Question", "name": "Where can I get phytotherapy near me in India?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers advanced phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (Sector 11, +91-99886-23407). Book a biomarker assessment online or call +91-9555-9555-95." } },
+        { "@type": "Question", "name": "Where can I get phytotherapy near me in India?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers advanced phyto-molecular therapy at clinics in Delhi (South Extension, +91-89815-38811), Kolkata (Gariahat, +91-82769-95388), and Panchkula (Sector 11, +91-99886-23407). Book a biomarker assessment online or call +91-9555-9555-95." } },
         { "@type": "Question", "name": "How quickly does phytotherapy work for pain?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience 40–60% pain reduction within 2–3 weeks of starting OPTM's phyto-molecular protocol. This is because the compounds rapidly reduce inflammatory cytokines (IL-6, TNF-Î±). Structural regeneration occurs over 12–16 weeks. This is faster than post-surgical recovery which typically takes 6–12 months." } },
       ]
     };
@@ -79,7 +79,7 @@ export default function AdvancedPhytotherapyPage() {
           { q: "How quickly does phytotherapy relieve pain?", a: "Most patients experience 40–60% pain reduction within 2–3 weeks. Structural tissue regeneration occurs over 12–16 weeks." },
           { q: "Is phytotherapy safe compared to painkillers?", a: "Safer than long-term NSAIDs or steroids for most patients. Mild GI sensitivity in under 5%. No addiction signal. Boswellia can interact with blood thinners — we screen for that. 'Zero side effects' is not a claim we make." },
           { q: "What conditions does phytotherapy treat?", a: "Knee osteoarthritis (Grade 1–3), cervical spondylosis, degenerative disc disease, sciatica, chronic back pain, bursitis, tendonitis, frozen shoulder, and fibrosis." },
-          { q: "Where can I get phyto-molecular therapy near me in India?", a: "OPTM clinics in Delhi (+91-11-4059-5555), Kolkata (+91-9555-9555-95), and Panchkula (+91-99886-23407). Biomarker assessment." },
+          { q: "Where can I get phyto-molecular therapy near me in India?", a: "OPTM clinics in Delhi (+91-89815-38811), Kolkata (+91-82769-95388), and Panchkula (+91-99886-23407). Biomarker assessment." },
         ]}
       />
       <BreadcrumbSchema
@@ -636,8 +636,8 @@ export default function AdvancedPhytotherapyPage() {
             </div>
             <div className="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
               {[
-                { city: "Delhi", href: "/delhi", phone: "+91-11-4059-5555" },
-                { city: "Kolkata", href: "/kolkata", phone: "+91-9555-9555-95" },
+                { city: "Delhi", href: "/delhi", phone: "+91-89815-38811" },
+                { city: "Kolkata", href: "/kolkata", phone: "+91-82769-95388" },
                 { city: "Panchkula", href: "/panchkula", phone: "+91-99886-23407" },
                               ].map(({ city, href, phone }) => (
                 <Link key={city} to={href} className="bg-white rounded-xl border border-green-200 p-4 hover:border-green-400 hover:shadow-md transition-all">

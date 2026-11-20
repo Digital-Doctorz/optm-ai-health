@@ -6,7 +6,7 @@ const path = require('path');
 const cheerio = require('cheerio');
 const xml2js = require('xml2js');
 
-const DIST_DIR = path.resolve(__dirname, '..', 'dist');
+const DIST_DIR = path.join(__dirname, '..', 'dist');
 const SITEMAP_PATH = path.join(DIST_DIR, 'sitemap.xml');
 const PUBLIC_ROBOTS = path.join(__dirname, '..', 'public', 'robots.txt');
 const PUBLIC_LLMS = path.join(__dirname, '..', 'public', 'llms.txt');
@@ -16,6 +16,48 @@ const UTILITY_ROUTES = new Set([
   '/llms-txt', '/dashboard',
 ]);
 const MIN_COMMERCIAL_WORDS = 500;
+
+// Canonical path mapping — must match src/seo/constants.js CANONICAL_PATHS exactly
+// This is used to normalize internal links the same way the site's canonical URLs are generated.
+const CANONICAL_PATHS = {
+  '/aboutus': '/about-us',
+  '/ourprocess': '/our-process',
+  '/patientstories': '/patient-stories',
+  '/kneeosteoarthritis': '/knee-osteoarthritis',
+  '/degenerativediscdisease': '/degenerative-disc-disease',
+  '/cervicalspondylosis': '/cervical-spondylosis',
+  '/spinepaintreatment': '/spine-pain-treatment',
+  '/fibrosistherapy': '/fibrosis-therapy',
+  '/aipowereddiagnosis': '/ai-powered-diagnosis',
+  '/a-i-powered-diagnosis': '/ai-powered-diagnosis',
+  '/advancedphytotherapy': '/advanced-phytotherapy',
+  '/biomusculoindex': '/bio-musculo-index',
+  '/appointmentdashboard': '/appointment-dashboard',
+  '/languagetest': '/language-test',
+  '/llmstxt': '/llms-txt',
+  '/contactus': '/contact-us',
+  '/kneebursitis': '/knee-bursitis',
+  '/kneetendonitis': '/knee-tendonitis',
+  '/kneecartilagedamage': '/knee-cartilage-damage',
+  '/kneecartilagerepair': '/knee-cartilage-repair',
+  '/kneeoa-natural-treatment': '/knee-oa-natural-treatment',
+  '/kneeoa-reversal': '/knee-oa-reversal',
+  '/cartilageregenerationknee': '/cartilage-regeneration-knee',
+  '/kneejoint-degeneration': '/knee-joint-degeneration-therapy',
+  '/kneejoint-degeneration-therapy-delhi': '/knee-joint-degeneration-therapy',
+};
+
+/**
+ * Normalize a path the same way the site's toCanonicalPath() does:
+ * lowercase, strip trailing slash, then apply canonical mapping.
+ */
+function toCanonicalPath(path) {
+  if (!path) return '/';
+  const lower = path.toLowerCase();
+  if (lower === '/') return '/';
+  const noTrailing = lower.endsWith('/') ? lower.slice(0, -1) : lower;
+  return CANONICAL_PATHS[noTrailing] || noTrailing;
+}
 
 function readFile(filepath) {
   try { return fs.readFileSync(filepath, 'utf8'); } catch (e) { return null; }
@@ -163,10 +205,13 @@ function parseSitemap(xml) {
 }
 
 function normalizeUrl(url) {
-  return url.replace(/^https?:\/\/(www\.)?optmhealthcare\.com/, '')
+  // First do basic cleanup: strip domain, .html, trailing slash
+  let clean = url.replace(/^https?:\/\/(www\.)?optmhealthcare\.com/, '')
     .replace(/\/index\.html$/, '/')
     .replace(/\.html$/, '')
     .replace(/\/$/, '');
+  // Then apply the same canonical path mapping the site uses
+  return toCanonicalPath(clean);
 }
 
 async function main() {
@@ -336,13 +381,22 @@ async function main() {
   // Links are validated against: rendered canonicals, real files on disk in
   // dist/, and _redirects (a 301 source is not dead, but it IS a hop that
   // should be fixed at the source).
+  // Store ORIGINAL redirect sources (not normalized) to avoid false positives
+  // where a redirect source normalizes to the same path as its target.
   const redirectSources = new Set();
   for (const line of redirectsTxt.split(/\r?\n/)) {
     const t = line.trim();
     if (!t || t.startsWith('#')) continue;
     const parts = t.split(/\s+/);
     if (parts.length >= 3 && (parts[2] === '301' || parts[2] === '301!')) {
-      redirectSources.add(normalizeUrl(parts[0]));
+      // Store the original source path (lowercased, no domain)
+      const sourcePath = parts[0]
+        .replace(/^https?:\/\/(www\.)?optmhealthcare\.com/i, '')
+        .replace(/\/index\.html$/, '/')
+        .replace(/\.html$/, '')
+        .replace(/\/$/, '')
+        .toLowerCase();
+      redirectSources.add(sourcePath);
     }
   }
 
@@ -389,7 +443,15 @@ async function main() {
       if (firstSeenDead.has(key)) continue;
       firstSeenDead.set(key, true);
 
-      if (redirectSources.has(normalized)) {
+      // Check redirect-hop using ORIGINAL source paths (not canonicalized)
+      // This avoids false positives like /LlmsTxt -> /llms-txt where both
+      // canonicalize to /llms-txt
+      const originalClean = clean
+        .replace(/\/index\.html$/, '/')
+        .replace(/\.html$/, '')
+        .replace(/\/$/, '')
+        .toLowerCase();
+      if (redirectSources.has(originalClean)) {
         hopLinkCount++;
         errors.push({ file: fileInfo.relPath, issues: [`Redirect-hop link: ${link}`], warnings: [], result: null, isLink: true });
       } else {

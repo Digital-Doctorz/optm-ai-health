@@ -98,7 +98,7 @@ export default function StaticGEOSchema() {
           "@id": "https://optmhealthcare.com/delhi#clinic",
           "name": "OPTM Healthcare - Delhi",
           "url": "https://optmhealthcare.com/delhi",
-          "telephone": "+91-11-4059-5555",
+          "telephone": "+91-89815-38811",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "F-38, Block-F, South Extension-1",
@@ -109,7 +109,7 @@ export default function StaticGEOSchema() {
           },
           "geo": { "@type": "GeoCoordinates", "latitude": 28.5711, "longitude": 77.2195 },
           "openingHoursSpecification": [
-            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", "closes": "18:00" }
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "19:00" }
           ],
           "medicalSpecialty": "Pain Management",
           
@@ -129,7 +129,7 @@ export default function StaticGEOSchema() {
           "@id": "https://optmhealthcare.com/kolkata#clinic",
           "name": "OPTM Healthcare - Kolkata",
           "url": "https://optmhealthcare.com/kolkata",
-          "telephone": "+91-8276995388",
+          "telephone": "+91-82769-95388",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "145, Rash Behari Avenue, Gariahat",
@@ -139,9 +139,6 @@ export default function StaticGEOSchema() {
             "addressCountry": "IN"
           },
           "geo": { "@type": "GeoCoordinates", "latitude": 22.5726, "longitude": 88.3639 },
-          "openingHoursSpecification": [
-            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "18:00" }
-          ],
           "medicalSpecialty": "Pain Management",
           
           "availableService": [

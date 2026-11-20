@@ -30,21 +30,21 @@ export default function LocalSEODashboard() {
       ranking: seoMetrics.localRankings.delhi,
       traffic: 6200,
       reviews: 324,
-      phone: '+91-11-4059-5555'
+      phone: '+91-89815-38811'
     },
     {
       name: 'Kolkata - Gariahat', 
       ranking: seoMetrics.localRankings.kolkata,
       traffic: 4800,
       reviews: 287,
-      phone: '+91-9555-9555-95'
+      phone: '+91-82769-95388'
     },
     {
       name: 'Panchkula - Sector 11',
       ranking: seoMetrics.localRankings.panchkula,
       traffic: 4420,
       reviews: 236,
-      phone: '+91-172-505-5555'
+      phone: '+91-99886-23407'
     }
   ];
 

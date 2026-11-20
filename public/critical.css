@@ -1,0 +1,21 @@
+/*
+ * Critical CSS — inline-critical render-blocking styles (moved from index.html
+ * to avoid Vite's HTML inline-proxy issue on Windows builds with Vite 6.4.3).
+ * These styles reserve layout heights and prevent CLS / FOUC.
+ * Full styles are loaded via main CSS bundle.
+ */
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #f9fafb;
+  -webkit-text-size-adjust: 100%;
+}
+img { max-width: 100%; height: auto; display: block; }
+#root > div > nav { min-height: 6.25rem; }
+body > noscript > main, #root > div > main { padding-top: 3.5rem; }
+@media (min-width: 1024px) {
+  body > noscript > main, #root > div > main { padding-top: 6.25rem; }
+}
+button { cursor: pointer; }

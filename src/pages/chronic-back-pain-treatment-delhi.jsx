@@ -77,7 +77,7 @@ export default function ChronicBackPainTreatmentDelhi() {
         },
         {
           q: "What is the cost of the initial diagnostic assessment for back pain?",
-          a: "The initial diagnostic assessment includes a physical checkup, medical consultation, and BioMusculo Index muscle-age mapping at a flat rate. Contact +91-11-4059-5555 for current pricing."
+          a: "The initial diagnostic assessment includes a physical checkup, medical consultation, and BioMusculo Index muscle-age mapping at a flat rate. Contact +91-89815-38811 for current pricing."
         },
         {
           q: "How long does the back pain treatment protocol take?",

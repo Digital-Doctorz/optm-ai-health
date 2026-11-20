@@ -230,7 +230,7 @@ export const translations = {
         en: "Awarded 'Healthcare Excellence'",
         hi: "'हेल्थकेयर एक्सीलेंस' से सम्मानित",
         bn: "'হেলথকেয়ার এক্সিলেন্স' পুরস্কারপ্রাপ্ত",
-        pa: "'ਹੈਲਥਕੇਅਰ ਐਕਸੀਲੈਂਸ' ਨਾਲ सम्मानित"
+        pa: "'ਹੈਲਥਕੇਅਰ ਐਕਸੀਲੈਂਸ' ਨਾਲ ਸਨਮਾਨਿਤ"
       },
       pioneerBadge: {
         en: "Founder of OPTM Healthcare — 35+ years in pain biochemistry",
@@ -332,7 +332,7 @@ export const translations = {
       },
       kolkata: {
         en: "Kolkata",
-        hi: "কলকাতা",
+        hi: "कोलकाता",
         bn: "কলকাতা",
         pa: "ਕੋਲਕਾਤਾ"
       },
@@ -467,8 +467,16 @@ export const translations = {
         hi: "साइट मैप",
         bn: "সাইট ম্যাপ",
         pa: "ਸਾਈਟ ਮੈਪ"
+      },
+      cityHubs: {
+        en: "City Hubs",
+        hi: "सिटी हब्स",
+        bn: "সিটি হাবস",
+        pa: "ਸਿਟੀ ਹੱਬਜ਼"
       }
-    },
+    ,
+      kolkataOsteoarthritisClinic: { en: "Kolkata Osteoarthritis Clinic", hi: "कोलकाता ऑस्टियोआर्थराइटिस क्लिनिक", bn: "কলকাতা অস্টিওআর্থারাইটিস ক্লিনিক", pa: "ਕੋਲਕਾਤਾ ਓਸਟੀਓਆਰਥਰਾਈਟਿਸ ਕਲੀਨਿਕ" }
+},
     header: {
       mainNavigation: {
         en: "Main Navigation",
@@ -798,7 +806,7 @@ export const translations = {
         en: "Joint Stabilization",
         hi: "संयुक्त स्थिरीकरण",
         bn: "জয়েন্ট স্থিতিশীলকরণ",
-        pa: "জয়েন্ট স্থিতিশীলকরণ"
+        pa: "ਜੋੜ ਸਥਿਰੀਕਰਨ"
       },
       service4Name: {
         en: "Specialized Therapies",
@@ -1374,7 +1382,7 @@ export const translations = {
         en: "Age",
         hi: "आयु",
         bn: "বয়স",
-        pa: "উমর"
+        pa: "ਉਮਰ"
       },
       condition: {
         en: "Condition",
@@ -1386,7 +1394,7 @@ export const translations = {
         en: "Result",
         hi: "परिणाम",
         bn: "ফলাফল",
-        pa: "নਤੀਜਾ"
+        pa: "ਨਤੀਜਾ"
       }
     },
     aboutUs: {
@@ -1472,7 +1480,7 @@ export const translations = {
         en: "3 Clinics",
         hi: "3 क्लिनिक",
         bn: "৩টি ক্লিনিক",
-        pa: "৩টি ক্লিনিক"
+        pa: "3 ਕਲੀਨਿਕ"
       },
       valuesTitle: {
         en: "Our Core Values",
@@ -2793,10 +2801,10 @@ export const translations = {
         pa: "Where can I get phyto-molecular therapy near me in India?"
       },
       paaA6: {
-        en: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
-        hi: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
-        bn: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
-        pa: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan."
+        en: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-89815-38811), Kolkata (Gariahat, +91-82769-95388), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
+        hi: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-89815-38811), Kolkata (Gariahat, +91-82769-95388), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
+        bn: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-89815-38811), Kolkata (Gariahat, +91-82769-95388), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan.",
+        pa: "OPTM Healthcare offers phyto-molecular therapy at clinics in Delhi (South Extension, +91-89815-38811), Kolkata (Gariahat, +91-82769-95388), and Panchkula (Sector 11, +91-99886-23407). Our assessment includes 60+ biomarker tests and a personalised treatment plan."
       },
       paaQ7: {
         en: "What affects the cost of phytomedicine joint therapy in Kolkata?",
@@ -2805,10 +2813,10 @@ export const translations = {
         pa: "What affects the cost of phytomedicine joint therapy in Kolkata?"
       },
       paaA7: {
-        en: "The cost depends on your condition, its grade and the length of your personalised protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel, so we can quote an honest plan rather than a generic package. Call +91-9555-9555-95 for current fees.",
-        hi: "The cost depends on your condition, its grade and the length of your personalised protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel, so we can quote an honest plan rather than a generic package. Call +91-9555-9555-95 for current fees.",
-        bn: "The cost depends on your condition, its grade and the length of your personalised protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel, so we can quote an honest plan rather than a generic package. Call +91-9555-9555-95 for current fees.",
-        pa: "The cost depends on your condition, its grade and the length of your personalised protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel, so we can quote an honest plan rather than a generic package. Call +91-9555-9555-95 for current fees."
+        en: "The cost depends on your condition, its grade and the length of your personalised protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel, so we can quote an honest plan rather than a generic package. Call +91-82769-95388 for current fees.",
+        hi: "The cost depends on your condition, its grade and the length of your personalised protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel, so we can quote an honest plan rather than a generic package. Call +91-82769-95388 for current fees.",
+        bn: "The cost depends on your condition, its grade and the length of your personalised protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel, so we can quote an honest plan rather than a generic package. Call +91-82769-95388 for current fees.",
+        pa: "The cost depends on your condition, its grade and the length of your personalised protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel, so we can quote an honest plan rather than a generic package. Call +91-82769-95388 for current fees."
       },
       voiceTitle: {
         en: "Quick Answers (Voice Search)",
@@ -2823,10 +2831,10 @@ export const translations = {
         pa: "What is the best natural treatment for chronic pain in India?"
       },
       voiceA1: {
-        en: "OPTM Healthcare's phyto-molecular therapy is India's most clinically validated natural pain treatment — backed by 120+ peer-reviewed studies and the EMA Rose of Paracelsus Award. 96% success rate in 2,847 patients. Available in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95.",
-        hi: "OPTM Healthcare's phyto-molecular therapy is India's most clinically validated natural pain treatment — backed by 120+ peer-reviewed studies and the EMA Rose of Paracelsus Award. 96% success rate in 2,847 patients. Available in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95.",
-        bn: "OPTM Healthcare's phyto-molecular therapy is India's most clinically validated natural pain treatment — backed by 120+ peer-reviewed studies and the EMA Rose of Paracelsus Award. 96% success rate in 2,847 patients. Available in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95.",
-        pa: "OPTM Healthcare's phyto-molecular therapy is India's most clinically validated natural pain treatment — backed by 120+ peer-reviewed studies and the EMA Rose of Paracelsus Award. 96% success rate in 2,847 patients. Available in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95."
+        en: "OPTM Healthcare's phyto-molecular therapy is India's most clinically validated natural pain treatment — backed by 120+ peer-reviewed studies and the EMA Rose of Paracelsus Award. 96% success rate in 2,847 patients. Available in Delhi, Kolkata, and Panchkula. Call +91-82769-95388.",
+        hi: "OPTM Healthcare's phyto-molecular therapy is India's most clinically validated natural pain treatment — backed by 120+ peer-reviewed studies and the EMA Rose of Paracelsus Award. 96% success rate in 2,847 patients. Available in Delhi, Kolkata, and Panchkula. Call +91-82769-95388.",
+        bn: "OPTM Healthcare's phyto-molecular therapy is India's most clinically validated natural pain treatment — backed by 120+ peer-reviewed studies and the EMA Rose of Paracelsus Award. 96% success rate in 2,847 patients. Available in Delhi, Kolkata, and Panchkula. Call +91-82769-95388.",
+        pa: "OPTM Healthcare's phyto-molecular therapy is India's most clinically validated natural pain treatment — backed by 120+ peer-reviewed studies and the EMA Rose of Paracelsus Award. 96% success rate in 2,847 patients. Available in Delhi, Kolkata, and Panchkula. Call +91-82769-95388."
       },
       voiceQ2: {
         en: "Is plant-based medicine effective for joint pain?",
@@ -2847,10 +2855,10 @@ export const translations = {
         pa: "Where can I get natural joint pain treatment near me?"
       },
       voiceA3: {
-        en: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-9555-9555-95), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
-        hi: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-9555-9555-95), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
-        bn: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-9555-9555-95), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
-        pa: "OPTM Healthcare clinics: Delhi South Extension (+91-11-4059-5555), Kolkata Gariahat (+91-9555-9555-95), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments."
+        en: "OPTM Healthcare clinics: Delhi South Extension (+91-89815-38811), Kolkata Gariahat (+91-82769-95388), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
+        hi: "OPTM Healthcare clinics: Delhi South Extension (+91-89815-38811), Kolkata Gariahat (+91-82769-95388), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
+        bn: "OPTM Healthcare clinics: Delhi South Extension (+91-89815-38811), Kolkata Gariahat (+91-82769-95388), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments.",
+        pa: "OPTM Healthcare clinics: Delhi South Extension (+91-89815-38811), Kolkata Gariahat (+91-82769-95388), and Panchkula Sector 11 (+91-99886-23407). AI biomarker assessment. Same-week appointments."
       },
       clinicLink: {
         en: "Phytotherapy Clinic →",
@@ -2942,7 +2950,7 @@ export const translations = {
         en: "Company",
         hi: "कंपनी",
         bn: "কোম্পানি",
-        pa: "ਕੋম্পানি"
+        pa: "ਕੰਪਨੀ"
       },
       clinicLocationsTitle: {
         en: "Clinic Locations",
@@ -3243,8 +3251,135 @@ export const translations = {
         hi: "मांसपेशी-जोड़ संबंध",
         bn: "মাংসপেশি-জয়েন্ট সংযোগ",
         pa: "ਮਾਸਪੇਸ਼ੀ-ਜੋੜ ਸੰਬੰਧ"
+      },
+      painManagement: {
+        en: "Pain Management",
+        hi: "दर्द प्रबंधन",
+        bn: "ব্যথা ব্যবস্থাপনা",
+        pa: "ਦਰਦ ਪ੍ਰਬੰਧਨ"
+      },
+      fibrosisMassageSafety: {
+        en: "Fibrosis Massage Safety",
+        hi: "फाइब्रोसिस मालिश सुरक्षा",
+        bn: "ফাইব্রোসিস ম্যাসেজ নিরাপত্তা",
+        pa: "ਫਾਈਬਰੋਸਿਸ ਮਾਲਸ਼ ਸੁਰੱਖਿਆ"
+      },
+      kolkataKneePainClinic: {
+        en: "Kolkata Knee Pain Clinic",
+        hi: "कोलकाता घुटने दर्द क्लिनिक",
+        bn: "কলকাতা হাঁটু ব্যথা ক্লিনিক",
+        pa: "ਕੋਲਕਾਤਾ ਗੋਡੇ ਦੇ ਦਰਦ ਦਾ ਕਲੀਨਿਕ"
+      },
+      ourScience: {
+        en: "Our Science",
+        hi: "हमारा विज्ञान",
+        bn: "আমাদের বিজ্ঞান",
+        pa: "ਸਾਡਾ ਵਿਗਿਆਨ"
+      },
+      bioMusculoIndex: {
+        en: "Bio-Musculo Index",
+        hi: "बायो-मस्कुलो इंडेक्स",
+        bn: "বায়ো-মাস্কুলো সূচক",
+        pa: "ਬਾਇਓ-ਮਸਕੁਲੋ ਸੂਚਕਾਂਕ"
+      },
+      aiPoweredDiagnosis: {
+        en: "AI-Powered Diagnosis",
+        hi: "AI-संचालित निदान",
+        bn: "AI-চালিত রোগ নির্ণয়",
+        pa: "AI-ਸੰਚਾਲਿਤ ਨਿਦਾਨ"
+      },
+      advancedPhytotherapy: {
+        en: "Advanced Phytotherapy",
+        hi: "उन्नत फाइटोथेरेपी",
+        bn: "উন্নত ফাইটোথেরাপি",
+        pa: "ਉੱਨਤ ਫਾਈਟੋਥੈਰੇਪੀ"
+      },
+      aiPainManagement: {
+        en: "AI Pain Management",
+        hi: "AI दर्द प्रबंधन",
+        bn: "AI ব্যথা ব্যবস্থাপনা",
+        pa: "AI ਦਰਦ ਪ੍ਰਬੰਧਨ"
+      },
+      biomarkerDiagnostics: {
+        en: "Biomarker Diagnostics",
+        hi: "बायोमार्कर निदान",
+        bn: "বায়োমার্কার রোগ নির্ণয়",
+        pa: "ਬਾਇਓਮਾਰਕਰ ਨਿਦਾਨ"
+      },
+      aiPainDiagnosisTest: {
+        en: "AI Pain Diagnosis Test",
+        hi: "AI दर्द निदान परीक्षण",
+        bn: "AI ব্যথা রোগ নির্ণয় পরীক্ষা",
+        pa: "AI ਦਰਦ ਨਿਦਾਨ ਟੈਸਟ"
+      },
+      plantBasedStudy: {
+        en: "Plant-Based Muscle Healing Study",
+        hi: "पादप-आधारित मांसपेशी उपचार अध्ययन",
+        bn: "গবেষণাগত মাংসপেশি সাধন অধ্যয়ন",
+        pa: "ਰਿਸਰਚ-ਅਧਾਰਿਤ ਮਾਸਪੇਸ਼ੀ ਚੰਗਾ ਕਰਨ ਵਾਲਾ ਅਧਿਐਨ"
+      },
+      regenerativeMedicine: {
+        en: "Regenerative Medicine",
+        hi: "पुनर्योजी चिकित्सा",
+        bn: "পুনর্জীবন চিকিৎসা",
+        pa: "ਪੁਨਰੁਤਪਾਦਨ ਦਵਾਈ"
+      },
+      nonSurgicalPainMgmt: {
+        en: "Non-Surgical Pain Management",
+        hi: "गैर-शल्य चिकित्सा दर्द प्रबंधन",
+        bn: "অ-অস্ত্রোপচার ব্যথা ব্যবস্থাপনা",
+        pa: "ਗੈਰ-ਸਰਜੀਕਲ ਦਰਦ ਪ੍ਰਬੰਧਨ"
+      },
+      nonSurgicalTreatments: {
+        en: "Non-Surgical Treatments",
+        hi: "गैर-शल्य चिकित्सा उपचार",
+        bn: "অ-অস্ত্রোপচার চিকিৎসা",
+        pa: "ਗੈਰ-ਸਰਜੀਕਲ ਇਲਾਜ"
+      },
+      compareOptm: {
+        en: "Compare OPTM",
+        hi: "OPTM की तुलना करें",
+        bn: "OPTM তুলনা করুন",
+        pa: "OPTM ਦੀ ਤੁਲਨਾ ਕਰੋ"
+      },
+      optmVsQiSpine: {
+        en: "OPTM vs Qi Spine",
+        hi: "OPTM बनाम क्यूई स्पाइन",
+        bn: "OPTM বনাম কিউআই স্পাইন",
+        pa: "OPTM ਬਨਾਮ ਕਿਊਆਈ ਸਪਾਈਨ"
+      },
+      optmVsDpmc: {
+        en: "OPTM vs DPMC",
+        hi: "OPTM बनाम डीपीएमसी",
+        bn: "OPTM বনাম DPMC",
+        pa: "OPTM ਬਨਾਮ DPMC"
+      },
+      optmVsJivaAyurveda: {
+        en: "OPTM vs Jiva Ayurveda",
+        hi: "OPTM बनाम जीवा आयुर्वेद",
+        bn: "OPTM বনাম জীবা আయুর্বেদ",
+        pa: "OPTM ਬਨਾਮ ਜੀਵਾ ਆਯੁਰਵੇਦ"
       }
-    },
+    ,
+      bookMyAssessmentNow: { en: "Book My Assessment Now", hi: "मेरा आकलन अभी बुक करें", bn: "আমার মূল্যায়ন এখন বুক করুন", pa: "ਮੇਰਾ ਮੁਲਾਂਕਣ ਹੁਣ ਬੁੱਕ ਕਰੋ" },
+      bookYourConsultation: { en: "Book Your Consultation", hi: "अपना परामर्श बुक करें", bn: "আপনার পরামর্শ বুক করুন", pa: "ਆਪਣੀ ਸਲਾਹ ਬੁੱਕ ਕਰੋ" },
+      bookYourConsultationToday: { en: "Book Your Consultation Today", hi: "आज ही अपना परामर्श बुक करें", bn: "আজই আপনার পরামর্শ বুক করুন", pa: "ਅੱਜ ਹੀ ਆਪਣੀ ਸਲਾਹ ਬੁੱਕ ਕਰੋ" },
+      callAnyClinic: { en: "Call Any Clinic", hi: "किसी भी क्लिनिक पर कॉल करें", bn: "যেকোনো ক্লিনিকে কল করুন", pa: "ਕਿਸੇ ਵੀ ਕਲੀਨਿਕ 'ਤੇ ਕਾਲ ਕਰੋ" },
+      callNow: { en: "Call Now", hi: "अभी कॉल करें", bn: "এখন কল করুন", pa: "ਹੁਣ ਕਾਲ ਕਰੋ" },
+      callToBook: { en: "Call to Book", hi: "बुकिंग के लिए कॉल करें", bn: "বুকিংয়ের জন্য কল করুন", pa: "ਬੁਕਿੰਗ ਲਈ ਕਾਲ ਕਰੋ" },
+      callToBookAssessment: { en: "Book Assessment", hi: "आकलन बुक करें", bn: "মূল্যায়ন বুক করুন", pa: "ਮੁਲਾਂਕਣ ਬੁੱਕ ਕਰੋ" },
+      cartilageDamage: { en: "Knee Cartilage Damage", hi: "घुटने की उपास्थि क्षति", bn: "হাঁটুর তরুণাস্থি ক্ষতি", pa: "ਗੋਡਿਆਂ ਦੀ ਉਪਾਸਥੀ ਨੁਕਸਾਨ" },
+      clearAllFilters: { en: "Clear All Filters", hi: "सभी फ़िल्टर साफ़ करें", bn: "সমস্ত ফিল্টার সাফ করুন", pa: "ਸਾਰੇ ਫ਼ਿਲਟਰ ਸਾਫ਼ ਕਰੋ" },
+      contactUs: { en: "Contact Us", hi: "हमसे संपर्क करें", bn: "আমাদের সাথে যোগাযোগ করুন", pa: "ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ" },
+      costSavingsAnalysis: { en: "Cost Savings Analysis: Non-Invasive vs. Open Surgery", hi: "लागत बचत विश्लेषण: गैर-आक्रामक बनाम खुली सर्जरी", bn: "খরচ সাশ্রয় বিশ্লেষণ: অ-আক্রমণাত্মক বনাম খোলা অস্ত্রোপচার", pa: "ਲਾਗਤ ਬਚਤ ਵਿਸ਼ਲੇਸ਼ਣ: ਗੈਰ-ਹਮਲਾਵਰ ਬਨਾਮ ਖੁੱਲ੍ਹੀ ਸਰਜਰੀ" },
+      kneeBursitis: { en: "Knee Bursitis", hi: "घुटने की बर्साइटिस", bn: "হাঁটুর বার্সাইটিস", pa: "ਗੋਡਿਆਂ ਦੀ ਬਰਸਾਈਟਿਸ" },
+      kneeCartilageRepair: { en: "Knee Cartilage Repair", hi: "घुटने की उपास्थि मरम्मत", bn: "হাঁটুর তরুণাস্থি মেরামত", pa: "ਗੋਡਿਆਂ ਦੀ ਉਪਾਸਥੀ ਮੁਰੰਮਤ" },
+      kneeOaReversal: { en: "Knee OA Reversal", hi: "घुटने के ऑस्टियोआर्थराइटिस को उलटना", bn: "হাঁটুর ওএ ফিরিয়ে আনা", pa: "ਗੋਡਿਆਂ ਦੇ ਓਏ ਨੂੰ ਉਲਟਾਉਣਾ" },
+      kneePainDelhiClinic: { en: "Knee Pain Treatment", hi: "घुटने के दर्द का उपचार", bn: "হাঁটুর ব্যথার চিকিৎসা", pa: "ਗੋਡਿਆਂ ਦੇ ਦਰਦ ਦਾ ਇਲਾਜ" },
+      kneeTendonitis: { en: "Knee Tendonitis", hi: "घुटने की टेंडोनाइटिस", bn: "হাঁটুর টেন্ডনাইটিস", pa: "ਗੋਡਿਆਂ ਦੀ ਟੈਂਡਨਾਈਟਿਸ" },
+      phytotherapyKnee: { en: "Phytotherapy for Knee Pain", hi: "घुटने के दर्द के लिए फाइटोथेरेपी", bn: "হাঁটুর ব্যথার জন্য ফাইটোথেরাপি", pa: "ਗੋਡਿਆਂ ਦੇ ਦਰਦ ਲਈ ਫਾਈਟੋਥੈਰੇਪੀ" },
+      treatmentComparison: { en: "Treatment Comparison", hi: "उपचार तुलना", bn: "চিকিৎসা তুলনা", pa: "ਇਲਾਜ ਤੁਲਨਾ" }
+},
     appointmentModal: {
       errorMessage: {
         en: "There was an error booking your appointment. Please try again.",
@@ -3387,7 +3522,7 @@ export const translations = {
       preferredTime: {
         en: "Preferred Time",
         hi: "पसंदीदा समय",
-        bn: "পছন্দের समय",
+        bn: "পছন্দের সময়",
         pa: "ਤਰਜੀਹੀ ਸਮਾਂ"
       },
       bookAppointment: {
@@ -3510,7 +3645,7 @@ export const translations = {
       },
       locationKolkata: {
         en: "Kolkata - Gariahat",
-        hi: "কলকাতা - गरियाहाट",
+        hi: "कोलकाता - गरियाहाट",
         bn: "কলকাতা - গড়িয়াহাট",
         pa: "ਕੋਲਕਾਤਾ - ਗੜੀਆਹਾਟ"
       },
@@ -4408,7 +4543,7 @@ export const translations = {
         en: "Does insurance cover this treatment?",
         hi: "क्या बीमा इस उपचार को कवर करता है?",
         bn: "বীমা কি এই চিকিৎসা কভার করে?",
-        pa: "ਕੀ ਬੀਮਾ ਇਸ ਇਲਾਜ ਨੂੰ কভার করে?"
+        pa: "ਕੀ ਬੀਮਾ ਇਸ ਇਲਾਜ ਨੂੰ ਕਵਰ ਕਰਦਾ ਹੈ?"
       },
       a4: {
         en: "Coverage depends on your specific insurance provider. We can provide all necessary medical documentation for you to file a claim for reimbursement.",
@@ -5977,7 +6112,7 @@ export const translations = {
         pa: "ਫਰੋਜ਼ਨ ਸ਼ੋਲਡਰ ਨੂੰ ਸਮਝਣਾ"
       },
       overviewDesc: {
-        en: "Frozen shoulder (adhesive capsulitis) is a capsule that has thickened and stuck. You cannot raise the arm to dress, reach a shelf, or sleep on that side. Night pain is often the first thing patients in South Kolkata mention. At OPTM Healthcare, 145 Rash Behari Avenue, Gariahat, we treat the fibrosis inside the capsule — not with a steroid shot as the only plan. Night pain often eases within 14 days. Range of motion is rebuilt over weeks with phytotherapy and Movement RX. Call +91-9555-9555-95.",
+        en: "Frozen shoulder (adhesive capsulitis) is a capsule that has thickened and stuck. You cannot raise the arm to dress, reach a shelf, or sleep on that side. Night pain is often the first thing patients in South Kolkata mention. At OPTM Healthcare, 145 Rash Behari Avenue, Gariahat, we treat the fibrosis inside the capsule — not with a steroid shot as the only plan. Night pain often eases within 14 days. Range of motion is rebuilt over weeks with phytotherapy and Movement RX. Call +91-82769-95388.",
         hi: "आपके कंधे के जोड़ में कठोरता और दर्द की विशेषता वाली स्थिति।",
         bn: "আপনার কাঁধের জয়েন্টে শক্ত হওয়া এবং ব্যথার দ্বারা চিহ্নিত একটি অবস্থা।",
         pa: "ਤੁਹਾਡੇ ਮੋਢੇ ਦੇ ਜੋੜ ਵਿੱਚ ਕਠੋਰਤਾ ਅਤੇ ਦਰਦ ਦੁਆਰਾ ਦਰਸਾਈ ਗਈ ਸਥਿਤੀ।"
@@ -6010,7 +6145,7 @@ export const translations = {
         en: "X-ray or MRI can rule out a tear or arthritis. They often look almost normal in frozen shoulder, which is why people are told nothing is wrong.",
         hi: "अन्य समस्याओं को दूर करने के लिए एक्स-रे या एमआरआई।",
         bn: "অন্যান্য সমস্যাগুলি বাতিল করতে এক্স-রে বা এমআরআই।",
-        pa: "ਹੋਰ ਸਮੱਸਿਆਵਾਂ ਨੂੰ ਰੱਦ ਕਰਨ ਲਈ ਐਕਸ-रे ਜਾਂ ਐਮਆਰਆਈ।"
+        pa: "ਹੋਰ ਸਮੱਸਿਆਵਾਂ ਨੂੰ ਰੱਦ ਕਰਨ ਲਈ ਐਕਸ-ਰੇ ਜਾਂ ਐਮਆਰਆਈ।"
       },
       imagingLimitations: {
         en: "A scan can miss the fibrosis that is actually locking the joint. That is why we do not stop at imaging.",
@@ -6100,7 +6235,7 @@ export const translations = {
         en: "Tablets, injections, and surgery often buy time or add risk. They rarely treat the scar inside the capsule.",
         hi: "केवल अस्थायी राहत प्रदान कर सकता है या आक्रामक जोखिम शामिल हो सकते हैं।",
         bn: "শুধুমাত্র অস্থায়ী ত্রাণ প্রদান করতে পারে বা আক্রমণাত্মক ঝুঁকি জড়িত থাকতে পারে।",
-        pa: "ਸਿਰਫ਼ ਅਸਥਾਈ ਰਾਹਤ ਪ੍ਰਦਾਨ ਕਰ ਸਕਦਾ ਹੈ বা ਹਮਲਾਵਰ ਜੋਖਮ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹਨ।"
+        pa: "ਸਿਰਫ਼ ਅਸਥਾਈ ਰਾਹਤ ਪ੍ਰਦਾਨ ਕਰ ਸਕਦਾ ਹੈ ਜਾਂ ਹਮਲਾਵਰ ਜੋਖਮ ਸ਼ਾਮਲ ਹੋ ਸਕਦੇ ਹਨ।"
       },
       comparisonTitle: {
         en: "Comparing Treatments",
@@ -6309,7 +6444,7 @@ export const translations = {
       exercise7Title: {
         en: "Inward Rotation",
         hi: "आंतरिक रोटेशन",
-        bn: "अंतর্মুখী ঘূর্ণন",
+        bn: "অভ্যন্তরীণ ঘূর্ণন",
         pa: "ਅੰਦਰੂਨੀ ਰੋਟੇਸ਼ਨ"
       },
       exercise7Desc: {

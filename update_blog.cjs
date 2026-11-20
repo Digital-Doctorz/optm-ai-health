@@ -340,7 +340,7 @@ if (blogs[0].id === 'ai-vs-traditional-pain-diagnosis') {
     Includes: AI Biomarker Analysis + Expert Consultation + Personalized Treatment Plan</p>
 
     <p>📍 <strong>Clinics in <a href="/pain-management-delhi">Delhi</a> • <a href="/pain-management-kolkata">Kolkata</a> • <a href="/pain-management-panchkula">Panchkula</a></strong><br/>
-    📞 +91-11-4059-5555 | +91-33-4008-5555 | +91-99886-23407</p>
+    📞 +91-89815-38811 | +91-82769-95388 | +91-99886-23407</p>
 
     <blockquote>
       <p><em>"I was told bilateral knee replacement was my only future. Finding OPTM changed my life's trajectory. Today, I am 100% pain-free and fully active."</em></p>

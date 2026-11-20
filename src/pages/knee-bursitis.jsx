@@ -6,6 +6,8 @@ import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { useLanguage } from '@/components/hooks/useLanguage';
+import AnswerBlock from '@/components/AnswerBlock';
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
@@ -24,6 +26,7 @@ const faqs = [
 ];
 
 export default function KneeBursitisPage() {
+  const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
 
@@ -56,15 +59,20 @@ export default function KneeBursitisPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-purple-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-purple-50 transition-all shadow-lg">
-                Book Assessment
+                {t('footer.callToBookAssessment')}
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
-                <Phone className="w-5 h-5" /> Call Now
+                <Phone className="w-5 h-5" /> {t('footer.callNow')}
               </a>
             </div>
           </motion.div>
         </div>
       </section>
+
+      {/* Self-contained answer block for AI extractability */}
+      <AnswerBlock
+        answer={<>Knee bursitis is inflammation of the fluid-filled sacs (bursae) that cushion the knee joint, causing swelling, warmth, and pain — especially when kneeling. OPTM treats prepatellar, infrapatellar, and pes anserine bursitis without steroids or aspiration. Our protocol uses AI biomarker diagnostics to identify inflammatory drivers and phyto-molecular therapy to reduce bursal inflammation, with most acute cases resolving in 2–4 weeks.</>}
+      />
 
       {/* What is it */}
       <section className="py-16 bg-gray-50">
@@ -199,7 +207,7 @@ export default function KneeBursitisPage() {
         qaPairs={[
           { question: "What is the fastest way to get rid of knee bursitis?", answer: "Calm the lining and stop kneeling on it. Our phyto-molecular compounds (curcumin-phospholipid, boswellic acids) usually bring the swelling down in 2–3 weeks, without aspiration or cortisone in most cases." },
           { question: "Can knee bursitis heal on its own?", answer: "A mild flare can settle with rest and ice in 1–2 weeks. If it keeps coming back, something is still rubbing the sac — muscle imbalance or a jump in load. That part does not fix itself." },
-          { question: "Where can I get non-surgical knee bursitis treatment near me?", answer: "OPTM clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (+91-99886-23407). The first visit includes inflammation blood work." }
+          { question: "Where can I get non-surgical knee bursitis treatment near me?", answer: "OPTM clinics in Delhi (South Extension, +91-89815-38811), Kolkata (Gariahat, +91-82769-95388), and Panchkula (+91-99886-23407). The first visit includes inflammation blood work." }
         ]}
         title="Quick Answers (Voice Search Optimized)"
       />

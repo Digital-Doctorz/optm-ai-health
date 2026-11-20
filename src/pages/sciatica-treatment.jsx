@@ -5,6 +5,7 @@ import AppointmentModal from '../components/AppointmentModal';
 import SEOOptimizer from '../components/SEOOptimizer';
 import SpeakableSchema, { VoiceSearchQA } from '../components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
+import AnswerBlock from '@/components/AnswerBlock';
 
 export default function SciaticaTreatmentDelhi() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -214,7 +215,7 @@ export default function SciaticaTreatmentDelhi() {
     },
     {
       question: "How do I know if I need emergency care?",
-      answer: "Go to emergency care now if you lose bowel or bladder control, go numb in the groin or buttocks (saddle anaesthesia), or both legs weaken fast. That can be cauda equina — a surgical emergency. For the usual one-sided leg pain, call +91-11-4059-5555 and we will say how urgent it is."
+      answer: "Go to emergency care now if you lose bowel or bladder control, go numb in the groin or buttocks (saddle anaesthesia), or both legs weaken fast. That can be cauda equina — a surgical emergency. For the usual one-sided leg pain, call +91-89815-38811 and we will say how urgent it is."
     },
 
     // Questions carried in the FAQPage schema for this route (src/seo/faq-data.js).
@@ -259,16 +260,16 @@ export default function SciaticaTreatmentDelhi() {
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
                 <button
-                  onClick={() => window.location.href = 'tel:+911140595555'}
+                  onClick={() => window.location.href = 'tel:+918981538811'}
                   className="bg-gradient-to-r from-cyan-500 to-pink-500 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-cyan-600 hover:to-pink-600 transition-all shadow-xl transform hover:scale-105 flex items-center"
                 >
                   Book Assessment <ArrowRight className="ml-2 w-5 h-5" />
                 </button>
                 <a
-                  href="tel:+911140595555"
+                  href="tel:+918981538811"
                   className="bg-white/10 backdrop-blur-sm border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/20 transition-all flex items-center"
                 >
-                  <Phone className="mr-2 w-5 h-5" /> Call +91-11-4059-5555
+                  <Phone className="mr-2 w-5 h-5" /> Call +91-89815-38811
                 </a>
               </div>
 
@@ -295,8 +296,12 @@ export default function SciaticaTreatmentDelhi() {
         </div>
       </section>
 
-      
-{/* AI Search Optimized Quick Answers */}
+      {/* Self-contained answer block for AI extractability */}
+      <AnswerBlock
+        answer={<>Sciatica is a condition where the sciatic nerve is compressed or inflamed, typically by a herniated disc, causing sharp pain, numbness, or tingling from the lower back down the leg. OPTM treats sciatica without surgery or injections using AI-guided diagnostics to identify the exact nerve root and phyto-molecular therapy to reduce inflammation. Our protocol achieves a 95% success rate, with most patients finding relief within 8-12 weeks.</>}
+      />
+
+      {/* AI Search Optimized Quick Answers */}
 <VoiceSearchQA
   questions={
     [{ question: "How long does sciatica take to heal?", answer: "Most people feel significant relief within 2–3 weeks. Full recovery typically takes 8–12 weeks depending on duration — acute cases (under 6 weeks) resolve faster than chronic cases." },
@@ -721,8 +726,8 @@ export default function SciaticaTreatmentDelhi() {
           </a>
         </div>
         <div className="grid grid-cols-3 gap-4 text-center text-sm text-indigo-100">
-          <a href="tel:+911140595555" className="hover:text-white transition">Delhi: +91-11-4059-5555</a>
-          <a href="tel:+919555955595" className="hover:text-white transition">Kolkata: +91-9555-9555-95</a>
+          <a href="tel:+918981538811" className="hover:text-white transition">Delhi: +91-89815-38811</a>
+          <a href="tel:+918276995388" className="hover:text-white transition">Kolkata: +91-82769-95388</a>
           <a href="tel:+919988623407" className="hover:text-white transition">Panchkula: +91-99886-23407</a>
         </div>
         <p className="text-indigo-200 text-center mt-4 text-sm">Same protocol. Same AI. Same results. At any clinic.</p>
@@ -893,18 +898,18 @@ export default function SciaticaTreatmentDelhi() {
               Come in before the next flare strands you at home
             </h2>
             <p className="text-xl mb-8">
-              Full nerve assessment at any OPTM clinic. Call +91-11-4059-5555. Hundreds of Delhi NCR patients have settled this nerve pain without an operation.
+              Full nerve assessment at any OPTM clinic. Call +91-89815-38811. Hundreds of Delhi NCR patients have settled this nerve pain without an operation.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
               <button
-                onClick={() => window.location.href = 'tel:+911140595555'}
+                onClick={() => window.location.href = 'tel:+918981538811'}
                 className="bg-white text-indigo-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all shadow-xl transform hover:scale-105 flex items-center justify-center"
               >
                 Book Assessment <ArrowRight className="ml-2 w-5 h-5" />
               </button>
               <a
-                href="tel:+911140595555"
+                href="tel:+918981538811"
                 className="bg-white/10 backdrop-blur-sm border-2 border-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/20 transition-all flex items-center justify-center"
               >
                 <Phone className="mr-2 w-5 h-5" /> Call Now
@@ -942,12 +947,12 @@ export default function SciaticaTreatmentDelhi() {
                 <div>
                   <div className="text-indigo-600 mb-2"><Phone className="w-6 h-6 mx-auto" /></div>
                   <div className="font-semibold text-gray-900">Call Us</div>
-                  <a href="tel:+911140595555" className="text-indigo-600 hover:underline">
-                    Delhi: +91-11-4059-5555
+                  <a href="tel:+918981538811" className="text-indigo-600 hover:underline">
+                    Delhi: +91-89815-38811
                   </a>
                   <br />
-                  <a href="tel:+919555955595" className="text-indigo-600 hover:underline">
-                    Kolkata: +91-9555-9555-95
+                  <a href="tel:+918276995388" className="text-indigo-600 hover:underline">
+                    Kolkata: +91-82769-95388
                   </a>
                   <br />
                   <a href="tel:+919988623407" className="text-indigo-600 hover:underline">

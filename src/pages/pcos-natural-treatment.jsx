@@ -93,7 +93,7 @@ export default function PCOSNaturalTreatmentDelhi() {
                 className="bg-white text-pink-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-pink-50 transition-all shadow-lg flex items-center"
               >
                 <Calendar className="w-5 h-5 mr-2" />
-                Book Your Consultation Today
+                {t('footer.bookYourConsultationToday')}
               </button>
             </motion.div>
             <motion.div
@@ -127,7 +127,7 @@ export default function PCOSNaturalTreatmentDelhi() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-4">PCOS is not “just irregular periods”</h2>
               <p className="text-gray-700 leading-relaxed">
-                Polycystic ovary syndrome is a hormonal and metabolic condition. Cycles skip. Hair grows where you do not want it. Acne stays. Weight sticks. For many women it is also why conceiving is hard. The usual Delhi gynaecology visit ends with an oral contraceptive to force a bleed. That hides the cycle. It does not fix insulin resistance. At OPTM, we treat the metabolic problem underneath — the same AI-driven diagnostics and phyto-molecular protocol at every clinic. Call +91-11-4059-5555.
+                Polycystic ovary syndrome is a hormonal and metabolic condition. Cycles skip. Hair grows where you do not want it. Acne stays. Weight sticks. For many women it is also why conceiving is hard. The usual Delhi gynaecology visit ends with an oral contraceptive to force a bleed. That hides the cycle. It does not fix insulin resistance. At OPTM, we treat the metabolic problem underneath — the same AI-driven diagnostics and phyto-molecular protocol at every clinic. Call +91-89815-38811.
               </p>
             </motion.section>
 
@@ -378,8 +378,8 @@ export default function PCOSNaturalTreatmentDelhi() {
                 </a>
               </div>
               <div className="grid grid-cols-3 gap-4 text-center text-sm text-pink-100">
-                <a href="tel:+911140595555" className="hover:text-white transition">Delhi: +91-11-4059-5555</a>
-                <a href="tel:+919555955595" className="hover:text-white transition">Kolkata: +91-9555-9555-95</a>
+                <a href="tel:+918981538811" className="hover:text-white transition">Delhi: +91-89815-38811</a>
+                <a href="tel:+918276995388" className="hover:text-white transition">Kolkata: +91-82769-95388</a>
                 <a href="tel:+919988623407" className="hover:text-white transition">Panchkula: +91-99886-23407</a>
               </div>
               <p className="text-pink-200 text-center mt-4 text-sm">Same protocol. Same AI. Same results. At any clinic.</p>
@@ -532,17 +532,17 @@ export default function PCOSNaturalTreatmentDelhi() {
                   className="w-full bg-gradient-to-r from-pink-600 to-purple-700 text-white font-bold py-4 px-6 rounded-full hover:from-pink-700 hover:to-purple-800 transition-all shadow-lg text-lg mb-4"
                 >
                   <Calendar className="w-5 h-5 mr-2 inline" />
-                  Book Your Consultation
+                  {t('footer.bookYourConsultation')}
                 </button>
 
                 <div className="space-y-3 text-sm">
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-pink-500" />
-                    <span className="font-semibold">Delhi: <a href="tel:+911140595555" className="text-pink-700 hover:text-pink-900">+91-11-4059-5555</a></span>
+                    <span className="font-semibold">Delhi: <a href="tel:+918981538811" className="text-pink-700 hover:text-pink-900">+91-89815-38811</a></span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-pink-500" />
-                    <span className="font-semibold">Kolkata: <a href="tel:+919555955595" className="text-pink-700 hover:text-pink-900">+91-9555-9555-95</a></span>
+                    <span className="font-semibold">Kolkata: <a href="tel:+918276995388" className="text-pink-700 hover:text-pink-900">+91-82769-95388</a></span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-pink-500" />

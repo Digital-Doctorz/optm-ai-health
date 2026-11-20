@@ -106,6 +106,7 @@ export const BlogHero = ({ title, cities, subtitle }) => {
 const Select = ({ placeholder, options, className }) => (
   <select 
     defaultValue=""
+    aria-label={placeholder}
     className={`w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer ${className || ''}`}
   >
     <option value="" disabled>{placeholder}</option>
@@ -386,7 +387,7 @@ export const LocationFinder = ({ isNested = false }) => {
       title: 'Delhi Clinic',
       img: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80',
       addr: 'F,38 Block-F, South Extension-1\nNew Delhi - 110049',
-      phone: '+91-11-4059-5555'
+      phone: '+91-89815-38811'
     },
     {
       id: 'kolkata',
@@ -394,7 +395,7 @@ export const LocationFinder = ({ isNested = false }) => {
       title: 'Kolkata (HO)',
       img: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80',
       addr: '145, Rash Behari Avenue, Gariahat\nKolkata - 700029',
-      phone: '+91-9555-9555-95'
+      phone: '+91-82769-95388'
     },
     {
       id: 'panchkula',

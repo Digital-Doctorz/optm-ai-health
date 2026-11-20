@@ -155,7 +155,7 @@ All pages have:
 ## 6. Local SEO Audit (Step 7) — 3 Clinics
 
 ### Delhi — South Extension
-- **NAP:** F-38, Block-F, South Extension-1, New Delhi 110049 | +91-11-4059-5555 | delhi@optmhealthcare.com
+- **NAP:** F-38, Block-F, South Extension-1, New Delhi 110049 | +91-89815-38811 | delhi@optmhealthcare.com
 - **GeoCoordinates:** 28.5711, 77.2195
 - **Hours:** Mon–Sat 09:00–18:00
 - **Area Served:** New Delhi, Gurgaon, Noida, Faridabad
@@ -165,9 +165,9 @@ All pages have:
 - **Map URL:** Google Maps link included
 
 ### Kolkata — Gariahat
-- **NAP:** 145, Rash Behari Avenue, Gariahat, Kolkata 700029 | +91-8276995388 | kolkata@optmhealthcare.com
+- **NAP:** 145, Rash Behari Avenue, Gariahat, Kolkata 700029 | +91-82769-95388 | kolkata@optmhealthcare.com
 - **GeoCoordinates:** 22.5726, 88.3639
-- **Hours:** Mon–Sat 10:00–18:00
+- **Hours:** Mon–Sat 10:00–20:00
 - **Area Served:** Kolkata, Howrah, Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens
 - **Languages:** Bengali, Hindi, English
 - **Schema:** MedicalBusiness + LocalBusiness with `@id: https://optmhealthcare.com/kolkata#clinic`

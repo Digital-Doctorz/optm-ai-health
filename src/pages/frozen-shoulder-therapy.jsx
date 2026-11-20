@@ -7,6 +7,7 @@ import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart
 } from 'lucide-react';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
+import AnswerBlock from '@/components/AnswerBlock';
 export default function FrozenShoulderTherapyDelhi() {
   const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -77,7 +78,7 @@ export default function FrozenShoulderTherapyDelhi() {
     "No drugs, no injections as the plan",
     "We treat the capsule inflammation, not only the stiffness",
     "Usually faster than stretching a still-inflamed joint",
-    "Shoulder work at every OPTM clinic — call +91-11-4059-5555"
+    "Shoulder work at every OPTM clinic — call +91-89815-38811"
   ];
 
   const preventionTips = [
@@ -117,7 +118,7 @@ export default function FrozenShoulderTherapyDelhi() {
                 className="bg-white text-indigo-800 px-8 py-4 rounded-full font-bold text-lg hover:bg-indigo-50 transition-all shadow-lg flex items-center"
               >
                 <Calendar className="w-5 h-5 mr-2" />
-                Book Your Consultation Today
+                {t('footer.bookYourConsultationToday')}
               </button>
             </motion.div>
             <motion.div
@@ -135,6 +136,11 @@ export default function FrozenShoulderTherapyDelhi() {
           </div>
         </div>
       </section>
+
+      {/* Self-contained answer block for AI extractability */}
+      <AnswerBlock
+        answer={<>Frozen shoulder (adhesive capsulitis) is a condition where the shoulder capsule thickens and inflames, severely restricting motion. OPTM treats it without surgery or steroid injections using AI biomarker diagnostics to identify inflammatory drivers and phyto-molecular therapy to reduce adhesions. Movement RX then restores range of motion gently. 96% avoid manipulation under anaesthesia, with useful movement often returning in 8–12 weeks.</>}
+      />
 
       {/* Overview Section */}
       <section className="py-16 bg-white">
@@ -169,7 +175,7 @@ export default function FrozenShoulderTherapyDelhi() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Waiting it out is a long, sleepless option</h2>
               <p className="text-gray-700 leading-relaxed">
-                It starts slowly. Then you cannot lie on that side. Then the arm will not lift. Doctors often say it will thaw in a year or two. That is true for some people. It is also a long time to need help putting on a shirt. Steroid shots and forced stretching while the capsule is still inflamed often make the next day worse. We treat the inflammation first, then the stiffness. Call +91-11-4059-5555 to come to any OPTM clinic.
+                It starts slowly. Then you cannot lie on that side. Then the arm will not lift. Doctors often say it will thaw in a year or two. That is true for some people. It is also a long time to need help putting on a shirt. Steroid shots and forced stretching while the capsule is still inflamed often make the next day worse. We treat the inflammation first, then the stiffness. Call +91-89815-38811 to come to any OPTM clinic.
               </p>
             </motion.section>
 
@@ -413,15 +419,15 @@ export default function FrozenShoulderTherapyDelhi() {
                   className="bg-white text-indigo-800 px-8 py-4 rounded-full font-bold text-lg hover:bg-indigo-50 transition-all shadow-lg flex items-center justify-center"
                 >
                   <Calendar className="w-5 h-5 mr-2" />
-                  Book My Assessment Now
+                  {t('footer.bookMyAssessmentNow')}
                 </button>
                 <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
-                  <Phone className="w-5 h-5" /> Call Any Clinic
+                  <Phone className="w-5 h-5" /> {t('footer.callAnyClinic')}
                 </a>
               </div>
               <div className="grid grid-cols-3 gap-4 text-center text-sm text-indigo-100">
-                <a href="tel:+911140595555" className="hover:text-white transition">Delhi: +91-11-4059-5555</a>
-                <a href="tel:+919555955595" className="hover:text-white transition">Kolkata: +91-9555-9555-95</a>
+                <a href="tel:+918981538811" className="hover:text-white transition">Delhi: +91-89815-38811</a>
+                <a href="tel:+918276995388" className="hover:text-white transition">Kolkata: +91-82769-95388</a>
                 <a href="tel:+919988623407" className="hover:text-white transition">Panchkula: +91-99886-23407</a>
               </div>
               <p className="text-indigo-200 text-center mt-4 text-sm">Same protocol. Same AI. Same results. At any clinic.</p>
@@ -654,17 +660,17 @@ export default function FrozenShoulderTherapyDelhi() {
                   className="w-full bg-gradient-to-r from-indigo-600 to-blue-800 text-white font-bold py-4 px-6 rounded-full hover:from-indigo-700 hover:to-blue-900 transition-all shadow-lg text-lg mb-4"
                 >
                   <Calendar className="w-5 h-5 mr-2 inline" />
-                  Book Your Consultation
+                  {t('footer.bookYourConsultation')}
                 </button>
 
                 <div className="space-y-3 text-sm">
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-indigo-500" />
-                    <span className="font-semibold">Delhi: <a href="tel:+911140595555" className="text-indigo-700 hover:text-indigo-900">+91-11-4059-5555</a></span>
+                    <span className="font-semibold">Delhi: <a href="tel:+918981538811" className="text-indigo-700 hover:text-indigo-900">+91-89815-38811</a></span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-indigo-500" />
-                    <span className="font-semibold">Kolkata: <a href="tel:+919555955595" className="text-indigo-700 hover:text-indigo-900">+91-9555-9555-95</a></span>
+                    <span className="font-semibold">Kolkata: <a href="tel:+918276995388" className="text-indigo-700 hover:text-indigo-900">+91-82769-95388</a></span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-indigo-500" />
@@ -740,7 +746,7 @@ export default function FrozenShoulderTherapyDelhi() {
           { question: "Can frozen shoulder be treated without surgery?", answer: "Selected cases may be managed without surgery. Biomarker assessment can guide inflammation management, followed by gradual Movement RX to restore motion without forced manipulation." },
           { question: "How long does frozen shoulder treatment take to work?", answer: "Night pain usually eases in 2–4 weeks. By 2–3 months the arm lifts and rotates again. Most people reach near-full use by 4–6 months, versus 1–3 years waiting it out." },
           { question: "What causes frozen shoulder and can it come back?", answer: "The shoulder capsule thickens and sticks (adhesive capsulitis). Diabetes, thyroid issues, and post-injury immobility raise risk. Treating inflammation and mechanics makes recurrence much less likely." },
-          { question: "Where can I get non-surgical frozen shoulder treatment?", answer: "OPTM Healthcare offers non-surgical frozen shoulder treatment at all clinics — Delhi, Kolkata, and Panchkula. Call +91-11-4059-5555. Same protocol available at every location." }
+          { question: "Where can I get non-surgical frozen shoulder treatment?", answer: "OPTM Healthcare offers non-surgical frozen shoulder treatment at all clinics — Delhi, Kolkata, and Panchkula. Call +91-89815-38811. Same protocol available at every location." }
         ]}
         title="Quick Answers (Voice Search Optimized)"
       />

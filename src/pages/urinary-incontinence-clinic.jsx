@@ -126,7 +126,7 @@ export default function UrinaryIncontinenceClinicDelhi() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-4">This is common. It is also treatable.</h2>
               <p className="text-gray-700 leading-relaxed">
-                Urinary incontinence is leaking urine you did not mean to. A cough, a laugh, a sneeze — or a sudden urge that does not wait for a toilet. People delay for years because they do not want to say it out loud. Pads and "avoid water" are not treatment. At OPTM, this is a private consult — the same discreet, confidential setup at every clinic. No surgery, no tablet fog. Call +91-11-4059-5555.
+                Urinary incontinence is leaking urine you did not mean to. A cough, a laugh, a sneeze — or a sudden urge that does not wait for a toilet. People delay for years because they do not want to say it out loud. Pads and "avoid water" are not treatment. At OPTM, this is a private consult — the same discreet, confidential setup at every clinic. No surgery, no tablet fog. Call +91-89815-38811.
               </p>
             </motion.section>
 
@@ -377,8 +377,8 @@ export default function UrinaryIncontinenceClinicDelhi() {
                 </a>
               </div>
               <div className="grid grid-cols-3 gap-4 text-center text-sm text-cyan-100">
-                <a href="tel:+911140595555" className="hover:text-white transition">Delhi: +91-11-4059-5555</a>
-                <a href="tel:+919555955595" className="hover:text-white transition">Kolkata: +91-9555-9555-95</a>
+                <a href="tel:+918981538811" className="hover:text-white transition">Delhi: +91-89815-38811</a>
+                <a href="tel:+918276995388" className="hover:text-white transition">Kolkata: +91-82769-95388</a>
                 <a href="tel:+919988623407" className="hover:text-white transition">Panchkula: +91-99886-23407</a>
               </div>
               <p className="text-cyan-200 text-center mt-4 text-sm">Same protocol. Same AI. Same results. At any clinic.</p>
@@ -523,7 +523,7 @@ export default function UrinaryIncontinenceClinicDelhi() {
               >
                 <h3 className="text-2xl font-bold text-gray-900 mb-4 text-center">Book a private pelvic assessment</h3>
                 <div className="text-center mb-6">
-                  <div className="text-gray-600">Pelvic assessment — full AI-driven workup, done at any OPTM clinic. Call +91-11-4059-5555.</div>
+                  <div className="text-gray-600">Pelvic assessment — full AI-driven workup, done at any OPTM clinic. Call +91-89815-38811.</div>
                 </div>
                 
                 <button
@@ -537,11 +537,11 @@ export default function UrinaryIncontinenceClinicDelhi() {
                 <div className="space-y-3 text-sm">
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-cyan-500" />
-                    <span className="font-semibold">Delhi: <a href="tel:+911140595555" className="text-cyan-700 hover:text-cyan-900">+91-11-4059-5555</a></span>
+                    <span className="font-semibold">Delhi: <a href="tel:+918981538811" className="text-cyan-700 hover:text-cyan-900">+91-89815-38811</a></span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-cyan-500" />
-                    <span className="font-semibold">Kolkata: <a href="tel:+919555955595" className="text-cyan-700 hover:text-cyan-900">+91-9555-9555-95</a></span>
+                    <span className="font-semibold">Kolkata: <a href="tel:+918276995388" className="text-cyan-700 hover:text-cyan-900">+91-82769-95388</a></span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-cyan-500" />

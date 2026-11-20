@@ -115,7 +115,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
                 className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg flex items-center"
               >
                 <Calendar className="w-5 h-5 mr-2" />
-                Book Your Consultation Today
+                {t('footer.bookYourConsultationToday')}
               </button>
             </motion.div>
             <motion.div
@@ -408,7 +408,7 @@ export default function BestSlippedDiscTreatmentDelhi() {
                   className="w-full bg-gradient-to-r from-green-600 to-emerald-700 text-white font-bold py-4 px-6 rounded-full hover:from-green-700 hover:to-emerald-800 transition-all shadow-lg text-lg mb-4"
                 >
                   <Calendar className="w-5 h-5 mr-2 inline" />
-                  Book Your Consultation
+                  {t('footer.bookYourConsultation')}
                 </button>
 
                 <div className="space-y-3 text-sm">

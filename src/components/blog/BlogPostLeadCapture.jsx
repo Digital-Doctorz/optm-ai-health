@@ -111,6 +111,7 @@ export default function BlogPostLeadCapture({ articleTitle, slug }) {
             />
             <select
               name="city"
+              aria-label="Select Your City"
               required
               value={formData.city}
               onChange={(e) => setFormData({ ...formData, city: e.target.value })}
@@ -126,6 +127,7 @@ export default function BlogPostLeadCapture({ articleTitle, slug }) {
 
           <select
             name="condition"
+            aria-label="Select Primary Concern"
             required
             value={formData.condition}
             onChange={(e) => setFormData({ ...formData, condition: e.target.value })}

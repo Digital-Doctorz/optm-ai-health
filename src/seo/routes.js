@@ -19,26 +19,6 @@ const __dirname = path.dirname(__filename);
 // Walk up to the project root (src/seo/ -> src/ -> root)
 const PROJECT_ROOT = path.resolve(__dirname, '..', '..');
 
-const MONTHS = {
-  jan: '01', feb: '02', mar: '03', apr: '04', may: '05', jun: '06',
-  jul: '07', aug: '08', sep: '09', oct: '10', nov: '11', dec: '12',
-};
-
-/**
- * Calendar date as YYYY-MM-DD, without shifting across timezones.
- * `new Date("Jan 28, 2026").toISOString()` is Jan 27 in IST and Jan 28 in UTC.
- */
-function calendarDate(value) {
-  if (typeof value !== 'string') return null;
-  const iso = value.match(/^(\d{4}-\d{2}-\d{2})/);
-  if (iso) return iso[1];
-  const written = value.match(/^([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})$/);
-  if (!written) return null;
-  const month = MONTHS[written[1].slice(0, 3).toLowerCase()];
-  if (!month) return null;
-  return `${written[3]}-${month}-${written[2].padStart(2, '0')}`;
-}
-
 /**
  * Parse pages.config.js to extract route keys. Avoids importing the file
  * (which depends on React components and would break in pure Node).
@@ -133,6 +113,134 @@ const PER_ROUTE_PAGE_DATA = {
       thumbnailUrl: 'https://optmhealthcare.com/images/brand/386566375_image.png',
     },
   },
+  '/our-process': {
+    },
+  '/ourprocess': {
+    },
+  '/about-us': {
+    },
+  '/aboutus': {
+    },
+  '/services': {
+    },
+  '/contact-us': {
+    },
+  '/contactus': {
+    },
+  '/knee-osteoarthritis': {
+    },
+  '/kneeosteoarthritis': {
+    },
+  '/sciatica': {
+    },
+  '/cervical-spondylosis': {
+    },
+  '/cervicalspondylosis': {
+    },
+  '/degenerative-disc-disease': {
+    },
+  '/degenerativediscdisease': {
+    },
+  '/frozen-shoulder-therapy': {
+    },
+  '/chronic-back-pain-treatment': {
+    },
+  '/knee-pain': {
+    },
+  '/avoid-knee-replacement': {
+    },
+  '/cartilage-regeneration-knee': {
+    },
+  '/knee-oa-natural-treatment': {
+    },
+  '/knee-pain-treatment': {
+    },
+  '/best-slipped-disc-treatment': {
+    },
+  '/delhi': {
+    },
+  '/kolkata': {
+    },
+  '/panchkula': {
+    },
+  '/pain-management': {
+    },
+  '/non-surgical-pain-management': {
+    },
+  '/natural-pain-relief': {
+    },
+  '/chronic-pain-treatment': {
+    },
+  '/ai-powered-diagnosis': {
+    },
+  '/biomarker-diagnostics': {
+    },
+  '/advanced-phytotherapy': {
+    },
+  '/spine-pain-treatment': {
+    },
+  '/fibrosis-therapy': {
+    },
+  '/treatments': {
+    },
+  '/research': {
+    },
+  '/sitemap': {
+    },
+  '/expertise': {
+    },
+  '/regenerative-medicine': {
+    },
+  '/non-surgical-treatments': {
+    },
+  '/non-surgical-knee-guide': {
+    },
+  '/knee-bursitis': {
+    },
+  '/knee-tendonitis': {
+    },
+  '/knee-cartilage-damage': {
+    },
+  '/knee-cartilage-repair': {
+    },
+  '/knee-oa-reversal': {
+    },
+  '/phytotherapy-knee-pain': {
+    },
+  '/avoid-knee-surgery-protocol': {
+    },
+  '/fibrosis-massage': {
+    },
+  '/fibrosis-massage-safety': {
+    },
+  '/varicose-vein-relief': {
+    },
+  '/pcos-natural-treatment': {
+    },
+  '/urinary-incontinence-clinic': {
+    },
+  '/clinic-for-ankle-heel-spur': {
+    },
+  '/kolkata-osteoarthritis-clinic': {
+    },
+  '/ai-powered-pain-management': {
+    },
+  '/ai-pain-diagnosis-test': {
+    },
+  '/bio-musculo-index': {
+    },
+  '/biomusculoindex': {
+    },
+  '/plant-based-muscle-healing-study': {
+    },
+  '/qi-spine-vs-optm': {
+    },
+  '/dpmc-vs-optm': {
+    },
+  '/jiva-ayurveda-vs-optm': {
+    },
+  '/muscle-joint-connection-osteoarthritis': {
+    },
 };
 
 export function getAllStaticRoutes() {
@@ -165,11 +273,34 @@ export function getAllStaticRoutes() {
 }
 
 /**
+ * Robust date parser — handles ISO (YYYY-MM-DD), RFC2822, and
+ * "Month DD, YYYY" formats reliably in Node.js without timezone shifts.
+ */
+function parseToISO(dateStr) {
+  if (!dateStr) return null;
+  const s = String(dateStr).trim();
+  // Already ISO (YYYY-MM-DD or YYYY-MM-DDTHH:mm:ss)
+  if (/^\d{4}-\d{2}-\d{2}/.test(s)) return s.split('T')[0];
+  // "Month DD, YYYY" or "Month DD YYYY"
+  const m = s.match(/^([A-Za-z]+)\s+(\d{1,2}),?\s+(\d{4})$/);
+  if (m) {
+    const monthNames = ['january','february','march','april','may','june','july','august','september','october','november','december'];
+    const monthIdx = monthNames.findIndex(x => x.startsWith(m[1].toLowerCase()));
+    if (monthIdx >= 0) {
+      const day = String(m[2]).padStart(2, '0');
+      return `${m[3]}-${String(monthIdx + 1).padStart(2, '0')}-${day}`;
+    }
+  }
+  // Fallback: try native Date (may have timezone issues but better than nothing)
+  const d = new Date(s);
+  return isNaN(d.getTime()) ? null : d.toISOString().split('T')[0];
+}
+
+/**
  * Return blog post routes.
  */
 export function getBlogRoutes() {
   return extractBlogPosts().map((p) => {
-    const datePublished = calendarDate(p.publicationDate) || calendarDate(p.date);
     const pageData = {
       title: p.metaTitle || p.title,
       description: p.metaDescription || p.description || p.excerpt,
@@ -177,8 +308,10 @@ export function getBlogRoutes() {
       authorBio: p.authorBio || '',
       authorTitle: p.authorTitle || '',
       authorImage: p.authorImage || '',
-      ...(datePublished ? { datePublished } : {}),
-      ...(p.dateModified ? { dateModified: p.dateModified } : {}),
+      ...(p.publicationDate || p.date
+        ? { datePublished: parseToISO(p.publicationDate || p.date) }
+        : {}),
+      ...(p.dateModified ? { dateModified: parseToISO(p.dateModified) } : {}),
       image: p.image || p.featuredImage,
       slug: p.id,
     };

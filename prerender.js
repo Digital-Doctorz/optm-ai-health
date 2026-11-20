@@ -226,6 +226,7 @@ async function prerender() {
   let browserPromise = null;
   let successCount = 0;
   let errorCount = 0;
+  let skippedCount = 0;
   const errors = [];
   const writtenFiles = new Set();
 
@@ -265,16 +266,52 @@ async function prerender() {
     process.exit(1);
   }
 
-  const CONCURRENCY = Number(process.env.PRERENDER_CONCURRENCY) || 2;
+  const CONCURRENCY = Number(process.env.PRERENDER_CONCURRENCY) || 1;
 
   // Several pages.config keys can map to the same canonical URL (legacy
   // PascalCase duplicates). Render each canonical URL exactly once.
   const queue = [];
   const queuedPaths = new Set();
+  
   for (const route of routes) {
     const canonical = route.path === '/' ? '/' : toCanonicalPath(normalizePath(route.path));
     if (queuedPaths.has(canonical)) continue;
     queuedPaths.add(canonical);
+    
+    const routePath = canonical === '/' ? '/' : canonical;
+    let filePath;
+    if (routePath === '/') {
+      filePath = path.resolve(distDir, 'index.html');
+    } else {
+      filePath = path.resolve(distDir, `${toCanonicalPath(routePath).replace(/^\//, '')}.html`);
+    }
+    
+    // Skip routes that already have a valid prerendered file.
+    // We check for actual rendered content (not the Vite shell). A valid prerendered
+    // page has the MetaTagsManager-injected metadata OR the route-specific schema.
+    // The Vite shell has <main> and is large (>50KB) but lacks route-specific metadata.
+    if (fs.existsSync(filePath) && fs.statSync(filePath).size > 50000) {
+      const existingHtml = fs.readFileSync(filePath, 'utf8');
+      // Check for route-specific metadata/schema (injected by prerender pipeline)
+      // The Vite shell only has generic meta tags, not route-specific ones
+      const hasRouteMetadata = existingHtml.includes('data-meta-manager') || 
+                               existingHtml.includes('application/ld+json') ||
+                               existingHtml.includes('data-page-path');
+      
+      // Special case: index.html with the generic shell title means it hasn't been prerendered yet
+      // (the Vite shell happens to have data-meta-manager and ld+json but they're generic)
+      const isShellIndexHtml = filePath.includes('index.html') && 
+          existingHtml.includes('<title>OPTM Healthcare | Non-Surgical Pain Management Clinics in India</title>');
+      
+      if (isShellIndexHtml) {
+        // This is the unmodified Vite shell - don't skip, let it be re-rendered
+      } else if (hasRouteMetadata) {
+        skippedCount += 1;
+        continue;
+      }
+      // Otherwise fall through to re-render
+    }
+    
     if (canonical !== normalizePath(route.path)) {
       queue.push({ ...route, path: canonical });
     } else {

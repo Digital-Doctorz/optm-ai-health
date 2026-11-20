@@ -4,6 +4,8 @@ import OptmAdvantageCard from '../components/home/OptmAdvantageCard';
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
 import BiologicalProblemSection from '../components/home/BiologicalProblemSection';
+import FAQSection from '../components/FAQSection';
+import ReviewCarousel from '../components/ReviewCarousel';
 
 import AppointmentModal from '../components/AppointmentModal';
 import { motion } from 'framer-motion';
@@ -19,7 +21,7 @@ const ScientificRevolutionSection = React.lazy(() => import("../components/Scien
 
 import LeadershipTestimonialsSection from '../components/LeadershipTestimonialsSection';
 const TeamSection = React.lazy(() => import("../components/TeamSection"));
-const FAQSection = React.lazy(() => import("../components/FAQSection"));
+// FAQSection imported eagerly for homepage to ensure FAQPage schema questions are visible in static HTML
 
 export default function Home() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -213,7 +215,9 @@ export default function Home() {
 
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><LeadershipTestimonialsSection /></ErrorBoundary></React.Suspense></div>
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><TeamSection /></ErrorBoundary></React.Suspense></div>
-          <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><FAQSection /></ErrorBoundary></React.Suspense></div>
+          <div className="below-fold-section"><ErrorBoundary><FAQSection /></ErrorBoundary></div>
+
+          <ReviewCarousel variant="full" />
 
           <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
         </div>

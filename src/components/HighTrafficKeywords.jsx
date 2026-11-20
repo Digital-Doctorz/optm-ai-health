@@ -6,8 +6,8 @@ export default function HighTrafficKeywords({ city = "Delhi" }) {
   const address = city === 'Delhi' ? 'F-38 South Extension-1, New Delhi 110049' :
                   city === 'Kolkata' ? '145 Rash Behari Avenue, Gariahat, Kolkata 700029' :
                   '1003 Sector 11, Panchkula, Haryana 134109';
-  const phone = city === 'Delhi' ? '+91-11-4059-5555' :
-                city === 'Kolkata' ? '+91-8276995388' :
+  const phone = city === 'Delhi' ? '+91-89815-38811' :
+                city === 'Kolkata' ? '+91-82769-95388' :
                 '+91-99886-23407';
 
   return (

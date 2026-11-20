@@ -7,6 +7,7 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import PageSchema from '../components/PageSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getColorClasses } from '../lib/color-classes';
+import { useLanguage } from '@/components/hooks/useLanguage';
 const schema = {
   "@context": "https://schema.org",
   "@type": ["MedicalWebPage", "FAQPage", "Article"],
@@ -77,6 +78,7 @@ const faqs = [
 ];
 
 export default function MuscleJointConnectionOsteoarthritis() {
+  const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
 
@@ -121,10 +123,10 @@ export default function MuscleJointConnectionOsteoarthritis() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg">
-                Book Assessment
+                {t('footer.callToBookAssessment')}
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
-                <Phone className="w-5 h-5" /> Call Now
+                <Phone className="w-5 h-5" /> {t('footer.callNow')}
               </a>
             </div>
           </motion.div>

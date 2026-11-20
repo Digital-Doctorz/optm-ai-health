@@ -31,7 +31,7 @@ const PAGE_SCHEMA = {
       "@type": "MedicalClinic",
       "@id": "https://optmhealthcare.com/pain-management-kolkata#clinic",
       "name": "OPTM Healthcare — Kolkata Fibrosis Therapy Clinic",
-      "telephone": "+91-9555-9555-95",
+      "telephone": "+91-82769-95388",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "P-15, Gariahat Road",
@@ -85,7 +85,7 @@ export default function FibrosisMassageKolkata() {
     }
     const meta = document.createElement('meta');
     meta.name = 'description';
-    meta.content = 'OPTM Healthcare Kolkata offers specialized fibrosis massage therapy to break down scar tissue non-invasively. 93% success rate. Call +91-9555-9555-95.';
+    meta.content = 'OPTM Healthcare Kolkata offers specialized fibrosis massage therapy to break down scar tissue non-invasively. 93% success rate. Call +91-82769-95388.';
     document.head.appendChild(meta);
     const schemaScript = document.createElement('script');
     schemaScript.type = 'application/ld+json';
@@ -163,11 +163,11 @@ export default function FibrosisMassageKolkata() {
                 Scar tissue that locks a joint — treated in Gariahat, without another surgery
               </p>
               <button
-                onClick={() => window.location.href = 'tel:+919555955595'}
+                onClick={() => window.location.href = 'tel:+918276995388'}
                 className="bg-white text-indigo-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-indigo-50 transition-all shadow-lg flex items-center"
               >
                 <Calendar className="w-5 h-5 mr-2" />
-                Book Your Consultation Today
+                {t('footer.bookYourConsultationToday')}
               </button>
             </motion.div>
             <motion.div
@@ -202,7 +202,7 @@ export default function FibrosisMassageKolkata() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Understanding Fibrosis</h2>
               <p className="text-gray-700 leading-relaxed">
-                Fibrosis is extra scar tissue laid down after injury, surgery, or long inflammation. It is thick. It does not stretch. A shoulder will not lift. A knee will not bend the way it did. At OPTM Healthcare, 145 Rash Behari Avenue, Gariahat, we use fibrosis massage and anti-fibrotic phytotherapy to soften that tissue. First softening is often weeks 2–4. Flexibility is clearer by months 2–3. Function is the 6-month mark. Call +91-9555-9555-95.
+                Fibrosis is extra scar tissue laid down after injury, surgery, or long inflammation. It is thick. It does not stretch. A shoulder will not lift. A knee will not bend the way it did. At OPTM Healthcare, 145 Rash Behari Avenue, Gariahat, we use fibrosis massage and anti-fibrotic phytotherapy to soften that tissue. First softening is often weeks 2–4. Flexibility is clearer by months 2–3. Function is the 6-month mark. Call +91-82769-95388.
               </p>
             </motion.section>
 
@@ -359,16 +359,16 @@ export default function FibrosisMassageKolkata() {
                   <div className="text-gray-600">Complete Tissue Assessment</div>
                 </div>
                 <button
-                  onClick={() => window.location.href = 'tel:+919555955595'}
+                  onClick={() => window.location.href = 'tel:+918276995388'}
                   className="w-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-bold py-4 px-6 rounded-full hover:from-indigo-700 hover:to-purple-700 transition-all shadow-lg text-lg mb-4"
                 >
                   <Calendar className="w-5 h-5 mr-2 inline" />
-                  Book Your Consultation
+                  {t('footer.bookYourConsultation')}
                 </button>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-indigo-500" />
-                    <span className="font-semibold">+91-9555-9555-95</span>
+                    <span className="font-semibold">+91-82769-95388</span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Star className="w-4 h-4 mr-2 text-yellow-400" />

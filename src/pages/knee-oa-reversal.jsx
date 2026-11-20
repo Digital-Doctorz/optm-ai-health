@@ -238,9 +238,9 @@ export default function KneeOAReversal() {
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">Visit an OPTM Clinic Near You</h2>
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { city: "Delhi", address: "South Extension Part II", phone: "+91-11-4059-5555", hours: "Mon–Sat: 9 AM – 7 PM" },
-              { city: "Kolkata", address: "Gariahat", phone: "+91-9555-9555-95", hours: "Mon–Sat: 9 AM – 7 PM" },
-              { city: "Panchkula", address: "Sector 11", phone: "+91-9555-9555-95", hours: "Mon–Sat: 9 AM – 7 PM" },
+              { city: "Delhi", address: "South Extension Part II", phone: "+91-89815-38811", hours: "Mon–Sat: 9 AM – 7 PM" },
+              { city: "Kolkata", address: "Gariahat", phone: "+91-82769-95388", hours: "Mon–Sat: 9 AM – 7 PM" },
+              { city: "Panchkula", address: "Sector 11", phone: "+91-99886-23407", hours: "Mon–Sat: 9 AM – 7 PM" },
             ].map(({ city, address, phone, hours }) => (
               <div key={city} className="bg-green-50 rounded-2xl p-6 border border-green-100 text-center">
                 <h3 className="font-bold text-gray-900 text-lg mb-2">{city}</h3>

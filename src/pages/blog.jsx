@@ -9,8 +9,10 @@ import { Badge } from '@/components/ui/badge';
 import BlogCard from '../components/blog/BlogCard';
 import PageFAQ from '../components/PageFAQ';
 import { Link } from 'react-router-dom';
+import { useLanguage } from '@/components/hooks/useLanguage';
 
 export default function BlogPage() {
+  const { t } = useLanguage();
   const [posts, setPosts] = useState([]);
   const [filteredPosts, setFilteredPosts] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -86,7 +88,7 @@ export default function BlogPage() {
             
             <div className="flex flex-wrap justify-center gap-6">
               <Button asChild className="bg-[#00C853] hover:bg-[#00E676] text-[#004D40] font-black px-12 py-8 text-sm rounded-2xl uppercase tracking-widest shadow-xl transition-all hover:scale-105 active:scale-95">
-                <a href="tel:+919555955595">Call to Book</a>
+                <a href="tel:+919555955595">{t('footer.callToBook')}</a>
               </Button>
               <Button variant="outline" className="bg-white/5 text-white border-white/20 hover:bg-white/10 px-12 py-8 text-sm rounded-2xl uppercase tracking-widest backdrop-blur-md">
                 Research Papers
@@ -235,7 +237,7 @@ export default function BlogPage() {
                 <div className="text-8xl mb-8 grayscale opacity-30">🧬</div>
                 <h3 className="text-3xl font-black text-slate-900 mb-4">No articles match that search</h3>
                 <p className="text-slate-400 text-xl font-medium">Try a simpler term, or clear the filters.</p>
-                <Button onClick={() => {setSearchTerm(''); setCategoryFilter('All');}} variant="outline" className="mt-12 h-16 px-12 rounded-2xl font-black uppercase tracking-widest border-2 hover:bg-[#00C853] hover:text-white hover:border-[#00C853] transition-all">Clear All Filters</Button>
+                <Button onClick={() => {setSearchTerm(''); setCategoryFilter('All');}} variant="outline" className="mt-12 h-16 px-12 rounded-2xl font-black uppercase tracking-widest border-2 hover:bg-[#00C853] hover:text-white hover:border-[#00C853] transition-all">{t('footer.clearAllFilters')}</Button>
               </div>
             )}
           </motion.div>

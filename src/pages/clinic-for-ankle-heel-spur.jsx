@@ -81,9 +81,9 @@ export default function ClinicForAnkleHeelSpurDelhi() {
               <p className="text-xl text-green-200 mb-6">
                 That first-step morning stab — treated without rushing to a needle or an operation
               </p>
-              <button onClick={() => window.location.href = 'tel:+911140595555'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg flex items-center">
+              <button onClick={() => window.location.href = 'tel:+918981538811'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg flex items-center">
                 <Calendar className="w-5 h-5 mr-2" />
-                Book Your Consultation Today
+                {t('footer.bookYourConsultationToday')}
               </button>
             </motion.div>
             <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.6, delay: 0.2 }} className="text-center">
@@ -104,7 +104,7 @@ export default function ClinicForAnkleHeelSpurDelhi() {
             <motion.section initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="bg-white rounded-xl p-8 shadow-lg">
               <h2 className="text-2xl font-bold text-gray-900 mb-4">That stab when your foot hits the floor</h2>
               <p className="text-gray-700 leading-relaxed">
-                A heel spur is extra bone on the calcaneus, or around the ankle. The hook on the X-ray is not always what hurts. The plantar fascia and the inflamed tissue around it usually are. First steps in the morning, standing in a kitchen all day, a day of walking the market — that is when it bites. Painkillers and a cortisone shot quiet it. They do not change how the foot loads. Every OPTM clinic treats the fascia strain and the walk pattern, so you are not booking the next injection. Call +91-11-4059-5555.
+                A heel spur is extra bone on the calcaneus, or around the ankle. The hook on the X-ray is not always what hurts. The plantar fascia and the inflamed tissue around it usually are. First steps in the morning, standing in a kitchen all day, a day of walking the market — that is when it bites. Painkillers and a cortisone shot quiet it. They do not change how the foot loads. Every OPTM clinic treats the fascia strain and the walk pattern, so you are not booking the next injection. Call +91-89815-38811.
               </p>
             </motion.section>
 
@@ -378,8 +378,8 @@ export default function ClinicForAnkleHeelSpurDelhi() {
                 </a>
               </div>
               <div className="grid grid-cols-3 gap-4 text-center text-sm text-green-100">
-                <a href="tel:+911140595555" className="hover:text-white transition">Delhi: +91-11-4059-5555</a>
-                <a href="tel:+919555955595" className="hover:text-white transition">Kolkata: +91-9555-9555-95</a>
+                <a href="tel:+918981538811" className="hover:text-white transition">Delhi: +91-89815-38811</a>
+                <a href="tel:+918276995388" className="hover:text-white transition">Kolkata: +91-82769-95388</a>
                 <a href="tel:+919988623407" className="hover:text-white transition">Panchkula: +91-99886-23407</a>
               </div>
               <p className="text-green-200 text-center mt-4 text-sm">Same protocol. Same AI. Same results. At any clinic.</p>
@@ -473,18 +473,18 @@ export default function ClinicForAnkleHeelSpurDelhi() {
                 <div className="text-center mb-6">
                   <div className="text-gray-600">Foot assessment — full AI-driven workup, done at any OPTM clinic</div>
                 </div>
-                <button onClick={() => window.location.href = 'tel:+911140595555'} className="w-full bg-gradient-to-r from-green-600 to-teal-600 text-white font-bold py-4 px-6 rounded-full hover:from-green-700 hover:to-teal-700 transition-all shadow-lg text-lg mb-4">
+                <button onClick={() => window.location.href = 'tel:+918981538811'} className="w-full bg-gradient-to-r from-green-600 to-teal-600 text-white font-bold py-4 px-6 rounded-full hover:from-green-700 hover:to-teal-700 transition-all shadow-lg text-lg mb-4">
                   <Calendar className="w-5 h-5 mr-2 inline" />
-                  Book Your Consultation
+                  {t('footer.bookYourConsultation')}
                 </button>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-green-500" />
-                    <span className="font-semibold">Delhi: <a href="tel:+911140595555" className="text-green-700 hover:text-green-900">+91-11-4059-5555</a></span>
+                    <span className="font-semibold">Delhi: <a href="tel:+918981538811" className="text-green-700 hover:text-green-900">+91-89815-38811</a></span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-green-500" />
-                    <span className="font-semibold">Kolkata: <a href="tel:+919555955595" className="text-green-700 hover:text-green-900">+91-9555-9555-95</a></span>
+                    <span className="font-semibold">Kolkata: <a href="tel:+918276995388" className="text-green-700 hover:text-green-900">+91-82769-95388</a></span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-green-500" />

@@ -6,6 +6,8 @@ import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { useLanguage } from '@/components/hooks/useLanguage';
+import AnswerBlock from '@/components/AnswerBlock';
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
@@ -24,6 +26,7 @@ const faqs = [
 ];
 
 export default function KneeTendonitisPage() {
+  const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
 
@@ -57,15 +60,20 @@ export default function KneeTendonitisPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-orange-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-orange-50 transition-all shadow-lg">
-                Book Assessment
+                {t('footer.callToBookAssessment')}
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
-                <Phone className="w-5 h-5" /> Call Now
+                <Phone className="w-5 h-5" /> {t('footer.callNow')}
               </a>
             </div>
           </motion.div>
         </div>
       </section>
+
+      {/* Self-contained answer block for AI extractability */}
+      <AnswerBlock
+        answer={<>Knee tendonitis (patellar and quadriceps tendonitis) is acute inflammation or chronic degeneration of the knee tendons, typically from overuse. OPTM treats it without cortisone injections — we treat the inflammation first, then apply eccentric loading and collagen-stimulating phyto-molecular compounds so the tendon heals stronger. Pain usually eases in 2–4 weeks; return to sport in 8–12 weeks.</>}
+      />
 
       {/* Symptoms & Causes */}
       <section className="py-16 bg-gray-50">

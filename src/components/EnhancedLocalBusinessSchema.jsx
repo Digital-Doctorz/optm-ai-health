@@ -19,7 +19,7 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
         "url": "https://optmhealthcare.com/delhi",
         "description": "Delhi's leading AI-powered pain management clinic at South Extension. Non-surgical treatment for knee pain, slipped disc, sciatica & chronic pain.",
         "image": "https://optmhealthcare.com/images/brand/7538caff5_dadpic.png",
-        "telephone": "+91-11-4059-5555",
+        "telephone": "+91-89815-38811",
         "email": "delhi@optmhealthcare.com",
         "currenciesAccepted": "INR",
         "medicalSpecialty": ["Pain Management Clinic", "Regenerative Medicine", "Physical Medicine & Rehabilitation", "Sports Medicine"],
@@ -111,7 +111,7 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
         "@id": "https://optmhealthcare.com/locations/kolkata#clinic",
         "url": "https://optmhealthcare.com/kolkata",
         "image": "https://optmhealthcare.com/images/brand/7538caff5_dadpic.png",
-        "telephone": "+91-8276995388",
+        "telephone": "+91-82769-95388",
         "email": "kolkata@optmhealthcare.com",
         "currenciesAccepted": "INR",
         "medicalSpecialty": ["Pain Management Clinic", "Regenerative Medicine", "Rheumatology"],
@@ -133,7 +133,7 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
             "opens": "10:00",
-            "closes": "18:00"
+            "closes": "20:00"
           }
         ],
         "physician": [

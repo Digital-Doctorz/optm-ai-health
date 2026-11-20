@@ -66,3 +66,40 @@ scripts/content-freshness-report-*.json
 # markdown summaries in docs/seo/ are committed)
 scripts/reports/
 apify-results.json
+
+# Dist archive leftovers from parallel sessions (not part of repo)
+dist_old_final/
+
+# Untracked scratch files from development
+dist_stale_*/
+check*.cjs
+fix*.cjs
+fix*.js
+fix*.ps1
+add_knee*.cjs
+diff*.txt
+extract.txt
+extract_keys*.cjs
+extract_keys*.js
+find_*.ps1
+find_*.cjs
+head_*.cjs
+insert_*.cjs
+merge_*.cjs
+stash_diff.txt
+translations_backup.jsx
+head_translations.jsx
+SEO-AUDIT-FIX-REPORT.md
+VOICE_AGENT_SETUP.md
+test.txt
+scripts/_ps_block.txt
+scripts/dev/
+scripts/extract-keys.cjs
+scripts/i18n-ai-translate.mjs
+scripts/merge-knee.cjs
+scripts/test-translations*.cjs
+scripts/test-translations*.mjs
+scripts/verify-i18n-runtime.mjs
+.claude/
+src/components/dev/
+src/seo/seo-report__optmhealthcare-com__*.md

@@ -6,6 +6,7 @@ import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { useLanguage } from '@/components/hooks/useLanguage';
 const schema = {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
@@ -25,6 +26,7 @@ const faqs = [
 ];
 
 export default function KneeCartilageRepair() {
+  const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
 
@@ -57,10 +59,10 @@ export default function KneeCartilageRepair() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:+919555955595" className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg inline-flex items-center justify-center">
-                Call to Book Assessment
+                {t('footer.callToBookAssessment')}
               </a>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
-                <Phone className="w-5 h-5" /> Call Now
+                <Phone className="w-5 h-5" /> {t('footer.callNow')}
               </a>
             </div>
           </motion.div>
@@ -273,7 +275,7 @@ export default function KneeCartilageRepair() {
           <h2 className="text-3xl font-bold mb-4">Start With a Cartilage Assessment, Not a Supplement Aisle</h2>
           <p className="text-teal-100 mb-8 text-lg">Blood markers, MRI review, and a plan. Grade 4 bone-on-bone is not this protocol — we will say so.</p>
           <a href="tel:+919555955595" className="bg-white text-teal-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-xl inline-block mt-4">
-            Call to Book
+            {t('footer.callToBook')}
           </a>
         </div>
       </section>

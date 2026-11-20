@@ -61,7 +61,7 @@ export default function AIPoweredPainManagementPage() {
           { question: "What is AI-powered pain management?", answer: "AI-powered pain management uses biomarker blood testing and machine learning to identify the exact biochemical cause of chronic pain with 97% accuracy, then targets that biology with phyto-molecular therapy and movement rehabilitation." },
           { question: "Can AI replace MRI for pain diagnosis?", answer: "AI doesn't replace MRI — it adds what MRI misses. MRI shows structure. AI reads 60+ blood biomarkers to measure muscle degeneration, inflammation cascades, and cellular metabolic state that keeps pain going even when scans look normal." },
           { question: "How accurate is AI pain diagnosis?", answer: "In OPTM's clinic series, the AI biomarker model achieves 97% accuracy in identifying the biochemical driver of chronic pain compared to standard clinical assessment." },
-          { question: "Where can I get AI pain diagnostics in India?", answer: "OPTM Healthcare offers AI biomarker diagnostics at all three clinics: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Call +91-9555-9555-95 for an assessment." }
+          { question: "Where can I get AI pain diagnostics in India?", answer: "OPTM Healthcare offers AI biomarker diagnostics at all three clinics: Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Call +91-82769-95388 for an assessment." }
         ]}
       />
 

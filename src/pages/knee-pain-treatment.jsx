@@ -6,6 +6,7 @@ import AppointmentModal from '../components/AppointmentModal';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema } from '@/components/SpeakableSchema';
+import { useLanguage } from '@/components/hooks/useLanguage';
 const schema = {
   "@context": "https://schema.org",
   "@type": ["MedicalWebPage", "LocalBusiness", "FAQPage"],
@@ -37,7 +38,7 @@ const schema = {
 };
 
 const faqs = [
-  { q: "Where is the best knee pain clinic in Delhi?", a: "OPTM Healthcare at F-38, Block-F, South Extension-1, New Delhi 110049. 3,500+ knee patients, 89% surgery avoidance, 4.8★ Google rating. Near AIIMS and INA metro. Call +91-11-4059-5555 or +91-84202-53297." },
+  { q: "Where is the best knee pain clinic in Delhi?", a: "OPTM Healthcare at F-38, Block-F, South Extension-1, New Delhi 110049. 3,500+ knee patients, 89% surgery avoidance, 4.8★ Google rating. Near AIIMS and INA metro. Call +91-89815-38811 or +91-84202-53297." },
   { q: "Can I avoid knee surgery with treatment in Delhi?", a: "Often, yes. 89% of people sent to us for knee replacement at the South Extension clinic did not need the operation. AI biomarkers plus phyto-molecular therapy. Call +91-84202-53297 for a same-week assessment." },
   { q: "Where is the OPTM knee pain clinic in Delhi?", a: "F-38, Block-F, South Extension-1, New Delhi 110049. South Delhi, Central Delhi, Gurgaon, and Noida all reach us. Metro: AIIMS or INA." },
   { q: "How quickly can I get an appointment for knee pain in Delhi?", a: "Usually within 2–4 working days. If it is urgent, call +91-8420-253-297." },
@@ -47,6 +48,7 @@ const faqs = [
 ];
 
 export default function KneePainTreatmentDelhi() {
+  const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
 
@@ -80,10 +82,10 @@ export default function KneePainTreatmentDelhi() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
-                Book Delhi Assessment
+                {t('footer.callToBookAssessment')}
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
-                <Phone className="w-5 h-5" /> Delhi: +91-84202-53297
+                <Phone className="w-5 h-5" /> {t('footer.callNow')}
               </a>
             </div>
           </motion.div>
@@ -111,7 +113,7 @@ export default function KneePainTreatmentDelhi() {
               <div className="space-y-4 mb-8">
                 {[
                   { icon: MapPin, text: "South Extension Part 1, New Delhi 110049" },
-                  { icon: Phone, text: "+91-84202-53297 | +91-11-4059-5555" },
+                  { icon: Phone, text: "+91-84202-53297 | +91-89815-38811" },
                   { icon: Clock, text: "Mon–Sat: 9:00 AM – 6:00 PM" },
                   { icon: Star, text: "4.8/5 Google Rating — 800+ reviews" },
                 ].map(({ icon: Icon, text }) => (
@@ -159,7 +161,7 @@ export default function KneePainTreatmentDelhi() {
               { title: "Faster than months of physio", desc: "Average 30–50% pain drop within 3 weeks. Not a long physio course with no clear end." },
               { title: "No theatre, no downtime", desc: "Plant compounds, no anaesthesia, no hospital bed. You keep walking through treatment." },
               { title: "Numbers from this clinic", desc: "Over 3,500 knee patients at South Extension. 89% avoided surgery. 4.8★ Google rating." },
-              { title: "Same-week appointments", desc: "No three-month wait. Most people are seen in 2–4 working days. Call +91-11-4059-5555." },
+              { title: "Same-week appointments", desc: "No three-month wait. Most people are seen in 2–4 working days. Call +91-89815-38811." },
               { title: "We will say if surgery is the better option", desc: "If replacement is truly the right next step, we say so. We only take knees we can help." },
             ].map(item => (
               <div key={item.title} className="bg-white rounded-xl p-6 shadow-sm border border-gray-200">
@@ -285,13 +287,13 @@ export default function KneePainTreatmentDelhi() {
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Book a knee assessment in South Extension</h2>
           <p className="text-green-100 mb-2 text-lg">60+ biomarker tests, AI read, consult, written report.</p>
-          <p className="text-green-200 mb-8 text-sm">F-38, Block-F, South Extension-1, New Delhi. Mon–Sat 9AM–6PM. Same-week slots. Call +91-11-4059-5555.</p>
+          <p className="text-green-200 mb-8 text-sm">F-38, Block-F, South Extension-1, New Delhi. Mon–Sat 9AM–6PM. Same-week slots. Call +91-89815-38811.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-xl">
-              Book Now
+              {t('footer.callToBookAssessment')}
             </button>
             <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 px-10 py-4 rounded-full font-bold text-lg hover:bg-white/10 transition-all">
-              <Phone className="w-5 h-5" /> Call Delhi Clinic
+              <Phone className="w-5 h-5" /> {t('footer.callNow')}
             </a>
           </div>
         </div>

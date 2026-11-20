@@ -8,7 +8,10 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import ServiceSchema from '../components/ServiceSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
+import { useLanguage } from '@/components/hooks/useLanguage';
+import AnswerBlock from '@/components/AnswerBlock';
 export default function ChronicPainTreatmentPage() {
+  const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
 
@@ -72,6 +75,11 @@ export default function ChronicPainTreatmentPage() {
           </motion.div>
         </div>
       </section>
+
+      {/* Self-contained answer block for AI extractability */}
+      <AnswerBlock
+        answer={<>Chronic pain is persistent pain lasting longer than 12 weeks, often driven by underlying tissue degeneration, nerve compression, or systemic inflammation. OPTM treats 30+ chronic conditions using AI biomarker diagnostics to identify molecular root causes and phyto-molecular therapy to repair cellular damage. Our non-surgical approach achieves a 96% patient satisfaction rate, with 89% of candidates avoiding surgeries across our Delhi, Kolkata, and Panchkula clinics.</>}
+      />
 
       {/* Overview Section */}
       <section className="py-16 bg-white">
@@ -184,15 +192,15 @@ export default function ChronicPainTreatmentPage() {
         <h2 className="text-2xl font-bold text-gray-900 mb-6">Explore Our Clinic Locations</h2>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <Link to="/delhi" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
-            <span className="text-gray-700 group-hover:text-purple-700 font-medium">Delhi Clinic</span>
+            <span className="text-gray-700 group-hover:text-purple-700 font-medium">{t('nav.delhi')} Clinic</span>
             <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-purple-600 transition" />
           </Link>
           <Link to="/kolkata" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
-            <span className="text-gray-700 group-hover:text-purple-700 font-medium">Kolkata Clinic</span>
+            <span className="text-gray-700 group-hover:text-purple-700 font-medium">{t('nav.kolkata')} Clinic</span>
             <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-purple-600 transition" />
           </Link>
           <Link to="/panchkula" className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-purple-300 hover:shadow-md transition group">
-            <span className="text-gray-700 group-hover:text-purple-700 font-medium">Panchkula Clinic</span>
+            <span className="text-gray-700 group-hover:text-purple-700 font-medium">{t('nav.panchkula')} Clinic</span>
             <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-purple-600 transition" />
           </Link>
         </div>

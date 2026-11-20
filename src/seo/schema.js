@@ -341,6 +341,10 @@ export function getClinicSchema(locationKey) {
     description: keywordDescriptions[locationKey] || `${c.shortName} — AI-powered diagnostics and evidence-based non-surgical pain treatment. 89%+ surgery avoidance rate.`,
     url: `${SITE_BASE_URL}/${c.pageSlug}`,
     telephone: c.phone,
+    contactPoint: c.altPhone ? [
+      { "@type": "ContactPoint", telephone: c.phone, contactType: "customer service" },
+      { "@type": "ContactPoint", telephone: c.altPhone, contactType: "customer service" }
+    ] : [{ "@type": "ContactPoint", telephone: c.phone, contactType: "customer service" }],
     email: c.email,
     currenciesAccepted: 'INR',
     paymentAccepted: 'Cash, Credit Card, UPI, Net Banking',
@@ -374,6 +378,17 @@ export function getClinicSchema(locationKey) {
     ],
     areaServed: toAreaServed(c.areaServed),
     availableLanguage: c.languages,
+    ...(c.rating
+      ? {
+          aggregateRating: {
+            '@type': 'AggregateRating',
+            ratingValue: c.rating.ratingValue,
+            reviewCount: c.rating.reviewCount,
+            bestRating: '5',
+            worstRating: '1',
+          },
+        }
+      : {}),
     ...(locationKey === 'kolkata'
       ? {
           knowsAbout: [
@@ -715,6 +730,7 @@ export function getVideoSchema({ name, description, thumbnailUrl, contentUrl, em
   };
 }
 
+
 /* ----------------- Automated Condition & Procedure Schema Maps ------------ */
 
 export const CONDITION_SCHEMA_MAP = {
@@ -902,6 +918,16 @@ export const PROCEDURE_SCHEMA_MAP = {
   },
 };
 
+/**
+ * Return the city key for a city hub page, else null. Used to scope the
+ * primary LocalBusiness node to the clinic that page actually represents.
+ */
+export function getCityForPath(path) {
+  const p = normalizePath(path);
+  const m = p.match(/^\/(delhi|kolkata|panchkula)$/);
+  return m ? m[1] : null;
+}
+
 /* ----------------------------- @graph assembly ------------------------- */
 
 /**
@@ -922,7 +948,11 @@ export function buildSchemaGraph(path, pageData = {}) {
     getWebSiteSchema(),
     getWebPageSchema(p, pageData),
     getPhysicianSchema(),
-    getMedicalBusinessSchema(),
+    // Primary LocalBusiness node: scoped to the city clinic on city hub pages,
+    // multi-location everywhere else. A single, page-relevant LocalBusiness is
+    // the strongest local-pack signal; a multi-location node on a Delhi page
+    // dilutes it with Kolkata/Panchkula addresses.
+    getMedicalBusinessSchema(getCityForPath(p)),
     getBreadcrumbSchema(buildBreadcrumbForPath(p, pageData)),
     getAssessmentOfferSchema(),
   ];
@@ -937,16 +967,13 @@ export function buildSchemaGraph(path, pageData = {}) {
     graph.push(getContactPageSchema());
   }
 
-  // Per-clinic schema for location pages
+  // Per-clinic schema for location pages. The primary LocalBusiness node is
+  // already scoped to the city (see getCityForPath above), so only push a
+  // duplicate clinic node for the legacy /pain-management-<city> URLs, which
+  // do not match the city-hub regex and therefore have no scoped primary node.
   const locationMatch = p.match(/^\/pain-management-(delhi|kolkata|panchkula)$/);
   if (locationMatch) {
     const clinic = getClinicSchema(locationMatch[1]);
-    if (clinic) graph.push(clinic);
-  }
-  // Also for short location pages /delhi, /kolkata etc
-  const shortLocMatch = p.match(/^\/(delhi|kolkata|panchkula)$/);
-  if (shortLocMatch && CLINICS[shortLocMatch[1]]) {
-    const clinic = getClinicSchema(shortLocMatch[1]);
     if (clinic) graph.push(clinic);
   }
 

@@ -8,6 +8,7 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import PageSchema from '../components/PageSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getColorClasses } from '../lib/color-classes';
+import { useLanguage } from '@/components/hooks/useLanguage';
 const PAAItem = ({ q, a, color = "green" }) => {
   const [open, setOpen] = useState(false);
   const accent = color === "blue" ? "text-blue-600" : color === "orange" ? "text-orange-600" : "text-green-600";
@@ -43,19 +44,20 @@ const schema = {
 const faqs = [
   { q: "Can knee osteoarthritis be reversed naturally?", a: "Yes. Grade 1 and 2 OA are highly reversible (96–99% at OPTM). Grade 3 reverses in 89% of cases. OPTM uses phyto-molecular therapy, AI biomarker diagnostics, and targeted muscle rehabilitation to achieve this." },
   { q: "What is the best natural treatment for knee arthritis?", a: "Pharmaceutical-grade phyto-molecular therapy — specifically boswellic acid fractions and curcumin phospholipid complexes — combined with biomarker-guided metabolic correction. This is not herbal supplementation; these are clinically validated plant compounds at therapeutic doses." },
-  { q: "Where can I get natural knee arthritis treatment near me?", a: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Call +91-9555-9555-95 or book an assessment online." },
+  { q: "Where can I get natural knee arthritis treatment near me?", a: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Call +91-82769-95388 or book an assessment online." },
   { q: "Is it scientifically proven that knee osteoarthritis can reverse?", a: "Yes. Multiple peer-reviewed studies confirm cartilage has regenerative capacity when inflammation is controlled and the right biological environment is restored. OPTM's phyto-molecular protocol creates that environment." },
   { q: "What does 'natural treatment' mean at OPTM?", a: "We use highly concentrated, clinically tested plant-based compounds — not herbal teas or supplements. These are medicinal-grade phyto-molecular formulations targeting specific inflammatory and regenerative pathways." },
   { q: "How do I know if my OA grade qualifies for natural reversal?", a: "Grade 1 and 2 are highly reversible. Grade 3 reverses in 89% of our patients. Grade 4 (complete bone-on-bone contact on imaging) may require surgery — we assess this at the first visit." },
   { q: "What if I've already tried physiotherapy and painkillers?", a: "Most of our patients have. Physiotherapy alone doesn't address the metabolic dysfunction driving cartilage breakdown. Our biomarker panel identifies what physio missed." },
-  { q: "How much does osteoarthritis natural treatment near me cost in Kolkata?", a: "Cost depends on your OA grade and the length of your protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel and imaging review, so we can quote an honest, personalised plan. Call +91-9555-9555-95 for current fees." },
+  { q: "How much does osteoarthritis natural treatment near me cost in Kolkata?", a: "Cost depends on your OA grade and the length of your protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel and imaging review, so we can quote an honest, personalised plan. Call +91-82769-95388 for current fees." },
   { q: "What is the best osteoarthritis natural treatment near me in Kolkata?", a: "For Grade 1–3 knee OA, the most evidence-backed non-surgical approach combines pharmaceutical-grade phyto-molecular therapy — AKBA boswellic acids and curcumin-phospholipid complexes — with 60+ biomarker diagnostics and targeted rehabilitation. At OPTM's Gariahat clinic this achieves 89% surgery avoidance." },
   { q: "How long does osteoarthritis natural treatment take?", a: "Most patients notice 30–50% pain reduction within 3 weeks. Grade 1–2 OA typically reaches full reversal in 8–14 weeks; Grade 3 needs 12–16 weeks on the complete protocol. Your biomarker report at the first visit gives a personalised timeline." },
   { q: "Is osteoarthritis natural treatment safe?", a: "OPTM's protocol uses clinically tested, pharmaceutical-grade plant compounds and avoids surgery and steroids. A 60+ biomarker panel guides treatment so your response can be monitored and adjusted safely. Suitability is confirmed at your first assessment." },
-  { q: "Which Kolkata areas does OPTM natural knee OA treatment serve?", a: "Our Gariahat clinic treats patients from across Kolkata, including Salt Lake, New Town, Ballygunge, Esplanade and Howrah. Searchers in these neighbourhoods can book the same biomarker-led assessment at +91-9555-9555-95." },
+  { q: "Which Kolkata areas does OPTM natural knee OA treatment serve?", a: "Our Gariahat clinic treats patients from across Kolkata, including Salt Lake, New Town, Ballygunge, Esplanade and Howrah. Searchers in these neighbourhoods can book the same biomarker-led assessment at +91-82769-95388." },
 ];
 
 export default function KneeOANaturalTreatment() {
+  const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
 
@@ -100,10 +102,10 @@ export default function KneeOANaturalTreatment() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg">
-                Book Assessment
+                {t('footer.callToBookAssessment')}
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
-                <Phone className="w-5 h-5" /> Call Now
+                <Phone className="w-5 h-5" /> {t('footer.callNow')}
               </a>
             </div>
           </motion.div>

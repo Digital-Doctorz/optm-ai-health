@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, Shield, AlertTriangle } from 'lucide-react';
@@ -8,6 +8,7 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import PageSchema from '../components/PageSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getColorClasses } from '../lib/color-classes';
+
 const PAAItem = ({ q, a, color = "green" }) => {
   const [open, setOpen] = useState(false);
   const accent = color === "orange" ? "text-orange-600" : color === "blue" ? "text-blue-600" : "text-green-600";
@@ -37,7 +38,7 @@ const schema = {
     { "@type": "Question", "name": "How can I avoid knee replacement surgery?", "acceptedAnswer": { "@type": "Answer", "text": "You can avoid knee replacement surgery by first getting a proper biomarker-based diagnosis to check if your OA is Grade 1–3. OPTM's non-surgical protocol — combining phyto-molecular therapy, muscle rehabilitation, and metabolic correction — has helped 89% of patients avoid surgery." } },
     { "@type": "Question", "name": "What is the best non-surgical treatment for knee pain near me?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers non-surgical knee pain treatment at clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Book an assessment that includes AI biomarker diagnostics and a personalised non-surgical treatment plan." } },
     { "@type": "Question", "name": "What are the alternatives to knee replacement surgery?", "acceptedAnswer": { "@type": "Answer", "text": "The 5 main alternatives are: 1) AI biomarker-guided phyto-molecular therapy, 2) targeted muscle rehabilitation, 3) synovial fluid restoration, 4) metabolic and nutritional correction, and 5) load management with orthotics. OPTM combines these for 89% surgery avoidance in Grade 1–3 OA." } },
-    { "@type": "Question", "name": "Is there a doctor near me who can help me avoid knee replacement?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM Healthcare specialises in non-surgical knee treatment at clinics in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95 for a same-week appointment." } },
+    { "@type": "Question", "name": "Is there a doctor near me who can help me avoid knee replacement?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM Healthcare specialises in non-surgical knee treatment at clinics in Delhi, Kolkata, and Panchkula. Call +91-82769-95388 for a same-week appointment." } },
   ]
 };
 
@@ -96,7 +97,7 @@ const faqs = [
   { q: "What are the risks of knee replacement surgery I should know?", a: "Risks include infection (1–2%), deep vein thrombosis, implant failure requiring revision, continued post-operative pain (30–40%), stiffness, and limited lifespan of the implant (15–20 years). These are not reasons to never have surgery — but they are important considerations before deciding." },
   { q: "Can I try non-surgical treatment even if my doctor says I need surgery?", a: "Yes. Getting a second opinion from a non-surgical specialist is your right. The majority of our patients were referred for surgery before coming to OPTM. 89% of those with Grade 1–3 OA avoided surgery through our protocol." },
   { q: "How quickly can non-surgical treatment work?", a: "Most patients notice 30–50% pain reduction within 3 weeks. Structural repair (measurable by MRI) typically occurs between Weeks 8–16. This is significantly faster than post-surgical recovery which can take 6–12 months." },
-  { q: "Is there a doctor near me who can help me avoid knee replacement?", a: "Yes. OPTM Healthcare specialises in non-surgical knee treatment. Clinics are in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95 for a same-week appointment." },
+  { q: "Is there a doctor near me who can help me avoid knee replacement?", a: "Yes. OPTM Healthcare specialises in non-surgical knee treatment. Clinics are in Delhi, Kolkata, and Panchkula. Call +91-82769-95388 for a same-week appointment." },
 ];
 
 export default function AvoidKneeReplacement() {
@@ -203,8 +204,85 @@ export default function AvoidKneeReplacement() {
 
       {/* Comparison */}
       <section className="py-16 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">Surgery vs Non-Surgical: A Comparison</h2>
+        <div className="max-w-5xl mx-auto px-4">
+          <div className="text-center max-w-3xl mx-auto mb-10">
+            <span className="text-xs font-bold uppercase tracking-wider text-green-700 bg-green-100 px-3 py-1 rounded-full inline-block mb-3">
+              India Healthcare Guide
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">
+              Knee Replacement Alternatives in India: The Complete Comparison
+            </h2>
+            <p className="text-gray-600 text-sm sm:text-base">
+              Before committing to a ₹3.5–5 Lakh major surgery with 6–12 months of rehabilitation, compare every medical alternative available in India across cost, hospital stay, risks, and clinical durability:
+            </p>
+          </div>
+
+          <div className="overflow-x-auto mb-12 shadow-sm rounded-2xl border border-gray-200 bg-white">
+            <table className="w-full text-xs sm:text-sm bg-white overflow-hidden">
+              <thead>
+                <tr className="bg-gray-100 text-gray-900 border-b border-gray-200">
+                  <th className="text-left p-3.5 font-bold">Treatment Option</th>
+                  <th className="text-left p-3.5 font-bold">Cost in India (INR)</th>
+                  <th className="text-left p-3.5 font-bold">Hospital Stay</th>
+                  <th className="text-left p-3.5 font-bold">Recovery Time</th>
+                  <th className="text-left p-3.5 font-bold">Risk Profile</th>
+                  <th className="text-left p-3.5 font-bold bg-green-50 text-green-800">Durability / Outcome</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-100">
+                <tr>
+                  <td className="p-3.5 font-semibold text-gray-900">Total Knee Replacement (TKR)</td>
+                  <td className="p-3.5 text-gray-700">₹3,50,000–₹5,50,000 (per knee)</td>
+                  <td className="p-3.5 text-gray-700">5–7 days inpatient</td>
+                  <td className="p-3.5 text-gray-700">6–12 months rehab</td>
+                  <td className="p-3.5 text-red-600">Infection (1–2%), DVT, implant loosening, revision surgery</td>
+                  <td className="p-3.5 bg-green-50/30 text-gray-800">15–20 yr implant life, then revision required</td>
+                </tr>
+                <tr>
+                  <td className="p-3.5 font-semibold text-gray-900">Arthroscopic Debridement</td>
+                  <td className="p-3.5 text-gray-700">₹70,000–₹1,30,000</td>
+                  <td className="p-3.5 text-gray-700">1–2 days day-care</td>
+                  <td className="p-3.5 text-gray-700">4–8 weeks</td>
+                  <td className="p-3.5 text-orange-600">Temporary washout; does not rebuild cartilage</td>
+                  <td className="p-3.5 bg-green-50/30 text-gray-800">Pain typically returns within 6–12 months</td>
+                </tr>
+                <tr>
+                  <td className="p-3.5 font-semibold text-gray-900">Steroid Injections</td>
+                  <td className="p-3.5 text-gray-700">₹3,000–₹8,000 / injection</td>
+                  <td className="p-3.5 text-gray-700">0 days (outpatient)</td>
+                  <td className="p-3.5 text-gray-700">Immediate to 48 hrs</td>
+                  <td className="p-3.5 text-red-600">Accelerates cartilage loss; systemic cortisol spikes</td>
+                  <td className="p-3.5 bg-green-50/30 text-gray-800">4–8 weeks relief; diminishing returns</td>
+                </tr>
+                <tr>
+                  <td className="p-3.5 font-semibold text-gray-900">Hyaluronic Acid Gel Injections</td>
+                  <td className="p-3.5 text-gray-700">₹15,000–₹35,000 / series</td>
+                  <td className="p-3.5 text-gray-700">0 days (outpatient)</td>
+                  <td className="p-3.5 text-gray-700">1–2 weeks</td>
+                  <td className="p-3.5 text-orange-600">Temporary lubrication; does not regenerate chondrocytes</td>
+                  <td className="p-3.5 bg-green-50/30 text-gray-800">3–6 months symptom relief only</td>
+                </tr>
+                <tr>
+                  <td className="p-3.5 font-semibold text-gray-900">PRP / Stem Cell Injections</td>
+                  <td className="p-3.5 text-gray-700">₹35,000–₹90,000 / cycle</td>
+                  <td className="p-3.5 text-gray-700">0 days (outpatient)</td>
+                  <td className="p-3.5 text-gray-700">4–12 weeks</td>
+                  <td className="p-3.5 text-gray-600">Highly variable preparation standards in India</td>
+                  <td className="p-3.5 bg-green-50/30 text-gray-800">Variable response; inconsistent cartilage regrowth</td>
+                </tr>
+                <tr className="bg-emerald-50/40 border-t-2 border-emerald-500">
+                  <td className="p-3.5 font-bold text-emerald-950">OPTM Phyto-Molecular Protocol</td>
+                  <td className="p-3.5 font-bold text-emerald-900">₹1,800 consultation; fraction of TKR surgery cost</td>
+                  <td className="p-3.5 font-semibold text-emerald-900">0 days (100% outpatient)</td>
+                  <td className="p-3.5 font-semibold text-emerald-900">Active during treatment</td>
+                  <td className="p-3.5 font-bold text-emerald-800">0 serious adverse events (100,000+ patients)</td>
+                  <td className="p-3.5 bg-emerald-100/60 font-bold text-emerald-900">89% surgery avoidance; native joint preserved</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">Surgery vs Non-Surgical: Head-to-Head</h2>
           <div className="overflow-x-auto">
             <table className="w-full text-sm bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
               <thead>
@@ -242,7 +320,7 @@ export default function AvoidKneeReplacement() {
       <VoiceSearchQA
         qaPairs={[
           { question: "How can I avoid knee replacement surgery?", answer: "Start with a non-surgical specialist assessment. 89% of patients referred to OPTM for knee replacement had reversible Grade 1–3 OA. Phyto-molecular therapy + muscle rehabilitation + biomarker-guided metabolic correction avoids surgery in most cases." },
-          { question: "Where can I find non-surgical knee treatment near me?", answer: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (Sector 11, +91-99886-23407). Call +91-9555-9555-95." },
+          { question: "Where can I find non-surgical knee treatment near me?", answer: "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension, +91-89815-38811), Kolkata (Gariahat, +91-82769-95388), and Panchkula (Sector 11, +91-99886-23407). Call +91-9555-9555-95." },
           { question: "Is knee replacement surgery always necessary?", answer: "No. For Grade 1–3 knee osteoarthritis — which represents most patients recommended for surgery — non-surgical treatment is the evidence-based first choice. Only Grade 4 (complete bone-on-bone loss with deformity) may genuinely need surgery." },
         ]}
       />

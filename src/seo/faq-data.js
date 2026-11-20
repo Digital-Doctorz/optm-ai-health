@@ -88,7 +88,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'Where can I get knee osteoarthritis treatment near me?',
-      answer: 'OPTM Healthcare has specialist knee OA clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (Sector 11, +91-99886-23407).',
+      answer: 'OPTM Healthcare has specialist knee OA clinics in Delhi (South Extension, +91-89815-38811), Kolkata (Gariahat, +91-82769-95388), and Panchkula (Sector 11, +91-99886-23407).',
     },
     {
       question: 'What is the best non-surgical treatment for knee osteoarthritis?',
@@ -186,7 +186,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What affects the cost of phytomedicine joint therapy in Kolkata?',
-      answer: 'The cost depends on your condition, its grade and the length of your personalised protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel, so we can quote an honest plan rather than a generic package. Call +91-9555-9555-95 for current fees.',
+      answer: 'The cost depends on your condition, its grade and the length of your personalised protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel, so we can quote an honest plan rather than a generic package. Call +91-82769-95388 for current fees.',
     },
   ],
   '/services': [
@@ -252,7 +252,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'Is there a doctor near me who can help me avoid knee replacement?',
-      answer: 'Yes. OPTM Healthcare specialises in non-surgical knee treatment. Clinics are in Delhi, Kolkata, and Panchkula. Call +91-9555-9555-95 for a same-week appointment.',
+      answer: 'Yes. OPTM Healthcare specialises in non-surgical knee treatment. Clinics are in Delhi, Kolkata, and Panchkula. Call +91-82769-95388 for a same-week appointment.',
     },
   ],
   '/research': [
@@ -386,7 +386,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'Where are OPTM clinics located for knee OA treatment?',
-      answer: 'Delhi, Kolkata, and Panchkula. All clinics offer the full knee OA protocol. Call +91-11-4059-5555 for Delhi, +91-9555-9555-95 for Kolkata, +91-99886-23407 for Panchkula.',
+      answer: 'Delhi, Kolkata, and Panchkula. All clinics offer the full knee OA protocol. Call +91-89815-38811 for Delhi, +91-82769-95388 for Kolkata, +91-99886-23407 for Panchkula.',
     },
     {
       question: 'Can international patients get treatment?',
@@ -412,7 +412,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How much does osteoarthritis natural treatment near me cost in Kolkata?',
-      answer: 'Cost depends on your OA grade and the length of your protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel and imaging review, so we can quote an honest, personalised plan. Call +91-9555-9555-95 for current fees.',
+      answer: 'Cost depends on your OA grade and the length of your protocol. Your first assessment at our Gariahat clinic includes a 60+ biomarker panel and imaging review, so we can quote an honest, personalised plan. Call +91-82769-95388 for current fees.',
     },
     {
       question: 'What is the best osteoarthritis natural treatment near me in Kolkata?',
@@ -428,7 +428,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'Which Kolkata areas does OPTM natural knee OA treatment serve?',
-      answer: 'Our Gariahat clinic treats patients from across Kolkata, including Salt Lake, New Town, Ballygunge, Esplanade and Howrah. Searchers in these neighbourhoods can book the same biomarker-led assessment at +91-9555-9555-95.',
+      answer: 'Our Gariahat clinic treats patients from across Kolkata, including Salt Lake, New Town, Ballygunge, Esplanade and Howrah. Searchers in these neighbourhoods can book the same biomarker-led assessment at +91-82769-95388.',
     },
   ],
   '/avoid-knee-surgery-protocol': [
@@ -606,7 +606,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'Where can I get knee cartilage treatment near me?',
-      answer: 'OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-11-4059-5555), Kolkata (Gariahat, +91-9555-9555-95), and Panchkula (+91-99886-23407). Book an assessment for full biomarker testing.',
+      answer: 'OPTM Healthcare specialises in non-surgical cartilage repair at clinics in Delhi (South Extension, +91-89815-38811), Kolkata (Gariahat, +91-82769-95388), and Panchkula (+91-99886-23407). Book an assessment for full biomarker testing.',
     },
   ],
   '/knee-joint-degeneration-therapy': [
@@ -899,7 +899,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How do I book an appointment?',
-      answer: 'Call +91-11-4059-5555 or book online through our website. Same-week appointments available.',
+      answer: 'Call +91-89815-38811 or book online through our website. Same-week appointments available.',
     },
   ],
   '/pain-management-kolkata': [
@@ -913,7 +913,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How do I book an appointment?',
-      answer: 'Call +91-9555-9555-95 or book online through our website.',
+      answer: 'Call +91-82769-95388 or book online through our website.',
     },
   ],
   '/pain-management-panchkula': [
@@ -951,7 +951,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How much does osteoarthritis treatment without surgery cost in Kolkata?',
-      answer: 'The cost depends on your OA grade and how long your protocol needs to run. Your first assessment at Gariahat includes a 60+ biomarker panel and imaging review, so we can give you an honest, personalised quote. Call +91-9555-9555-95 for current fees.',
+      answer: 'The cost depends on your OA grade and how long your protocol needs to run. Your first assessment at Gariahat includes a 60+ biomarker panel and imaging review, so we can give you an honest, personalised quote. Call +91-82769-95388 for current fees.',
     },
     {
       question: 'Which is the best osteoarthritis natural treatment near me in Kolkata?',
@@ -967,7 +967,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'Do you serve patients from Salt Lake, New Town and Howrah?',
-      answer: 'Yes. Although our clinic is on Rash Behari Avenue in Gariahat, patients travel from Salt Lake, New Town, Ballygunge, Esplanade, Howrah and across West Bengal for our biomarker-led osteoarthritis assessment. Same-week appointments are usually available — call +91-9555-9555-95.',
+      answer: 'Yes. Although our clinic is on Rash Behari Avenue in Gariahat, patients travel from Salt Lake, New Town, Ballygunge, Esplanade, Howrah and across West Bengal for our biomarker-led osteoarthritis assessment. Same-week appointments are usually available — call +91-82769-95388.',
     },
   ],
   '/regenerative-medicine': [
@@ -1117,7 +1117,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How do I book an appointment?',
-      answer: 'Call +91-11-4059-5555 or book online. Same-week appointments available.',
+      answer: 'Call +91-89815-38811 or book online. Same-week appointments available.',
     },
   ],
   '/kolkata': [
@@ -1151,7 +1151,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How do I book an appointment at OPTM Kolkata?',
-      answer: 'Call the clinic on +91-8276995388 or the booking line +91-9555-9555-95. The Gariahat clinic is open Monday to Saturday, 10:00 AM to 6:00 PM, and same-week appointments are usually available.',
+      answer: 'Call the booking line +91-82769-95388. The Gariahat clinic is open Monday to Saturday, 10:00 AM to 8:00 PM, and same-week appointments are usually available.',
     },
     {
       question: 'Do you offer spondylitis pain relief in Kolkata, and what do patients say?',
@@ -1159,7 +1159,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'Is there a joint pain specialist serving Salt Lake City, Kolkata?',
-      answer: 'Yes. OPTM\'s joint pain specialist treats knee, hip, shoulder and spine joints at our Gariahat clinic and sees patients from Salt Lake, New Town and Ballygunge. A 60+ biomarker panel identifies the inflammatory drivers before treatment begins — call +91-9555-9555-95 to book.',
+      answer: 'Yes. OPTM\'s joint pain specialist treats knee, hip, shoulder and spine joints at our Gariahat clinic and sees patients from Salt Lake, New Town and Ballygunge. A 60+ biomarker panel identifies the inflammatory drivers before treatment begins — call +91-82769-95388 to book.',
     },
   ],
   '/panchkula': [
@@ -1365,11 +1365,11 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'Do you offer spondylitis pain relief in Kolkata?',
-      answer: 'Yes. OPTM treats cervical and lumbar spondylitis non-surgically using a 60+ biomarker panel to find the inflammatory drivers, then phytotherapy and movement therapy to relieve pain and restore mobility. Book an assessment at our Gariahat clinic on +91-9555-9555-95.',
+      answer: 'Yes. OPTM treats cervical and lumbar spondylitis non-surgically using a 60+ biomarker panel to find the inflammatory drivers, then phytotherapy and movement therapy to relieve pain and restore mobility. Book an assessment at our Gariahat clinic on +91-82769-95388.',
     },
     {
       question: 'Is spine care and rehabilitation available near New Town, Kolkata?',
-      answer: 'Yes. Our Gariahat clinic serves patients from New Town and Salt Lake. Spine care includes AI muscle-age diagnostics, phytotherapy to settle inflammation, and a personalised rehabilitation plan to rebuild the muscles that support your spine. Call +91-9555-9555-95.',
+      answer: 'Yes. Our Gariahat clinic serves patients from New Town and Salt Lake. Spine care includes AI muscle-age diagnostics, phytotherapy to settle inflammation, and a personalised rehabilitation plan to rebuild the muscles that support your spine. Call +91-82769-95388.',
     },
     {
       question: 'What can I expect from non-surgical spine treatment near me in Howrah?',
@@ -1409,11 +1409,11 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What are the clinic timings?',
-      answer: 'All three clinics are closed on Sunday. Delhi (South Extension) is open Monday to Saturday, 9:00 AM to 6:00 PM. Kolkata (Gariahat) is open Monday to Saturday, 10:00 AM to 6:00 PM. Panchkula (Sector 11) is open Monday to Saturday, 9:30 AM to 6:30 PM.',
+      answer: 'All three clinics are closed on Sunday. Delhi (South Extension) is open Monday to Saturday, 9:00 AM to 6:00 PM. Kolkata (Gariahat) is open Monday to Saturday, 10:00 AM to 8:00 PM. Panchkula (Sector 11) is open Monday to Saturday, 9:30 AM to 6:30 PM.',
     },
     {
       question: 'Which Kolkata areas does the Gariahat clinic serve?',
-      answer: 'Our Kolkata clinic at 145 Rash Behari Avenue, Gariahat, treats patients from across the city, including Salt Lake, New Town, Ballygunge, Dhakuria, Tollygunge, Behala, Esplanade and Howrah. Call +91-9555-9555-95 to check appointment availability.',
+      answer: 'Our Kolkata clinic at 145 Rash Behari Avenue, Gariahat, treats patients from across the city, including Salt Lake, New Town, Ballygunge, Dhakuria, Tollygunge, Behala, Esplanade and Howrah. Call +91-82769-95388 to check appointment availability.',
     },
   ],
   '/blog': [
@@ -1431,7 +1431,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How do I book an assessment?',
-      answer: 'Call the patient care helpline +91-9555-9555-95 or use the contact page at https://optmhealthcare.com/contact-us. Clinic lines: Delhi +91-11-4059-5555, Kolkata +91-9555-9555-95, Panchkula +91-99886-23407.',
+      answer: 'Call the patient care helpline +91-9555-9555-95 or use the contact page at https://optmhealthcare.com/contact-us. Clinic lines: Delhi +91-89815-38811, Kolkata +91-82769-95388, Panchkula +91-99886-23407.',
     },
   ],
   '/blog/best-orthopedic-doctor-kolkata': [

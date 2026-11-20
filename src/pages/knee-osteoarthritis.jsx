@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle, Shield, Brain, ArrowRight, Award, Users, Microscope, Zap } from 'lucide-react';
@@ -8,6 +8,8 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { getColorClasses } from '../lib/color-classes';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
+import { useLanguage } from '@/components/hooks/useLanguage';
+import AnswerBlock from '@/components/AnswerBlock';
 
 // Enhanced Schema with more structured data for AI extractability
 const schema = {
@@ -44,7 +46,7 @@ const schema = {
     { "@type": "Question", "name": "Is this treatment safe alongside my current medications?", "acceptedAnswer": { "@type": "Answer", "text": "In most cases, yes. Our biomarker assessment flags contraindications (blood thinners, uncontrolled diabetes, immunosuppressants). Phyto-molecular compounds are GRAS-status food-grade extracts. Full medication disclosure at booking is essential for safety screening." } },
     { "@type": "Question", "name": "How is OPTM's protocol different from standard knee OA treatment?", "acceptedAnswer": { "@type": "Answer", "text": "Standard care relies on NSAIDs, steroid injections, physiotherapy, and eventual knee replacement surgery. OPTM addresses the biological root cause — systemic inflammation, metabolic dysfunction, and muscle atrophy — using AI biomarker diagnostics (60+ markers) to target the specific molecular drivers of cartilage breakdown in your body, then applies pharmaceutical-grade phyto-molecular therapy to stimulate endogenous regeneration." } },
     { "@type": "Question", "name": "What evidence supports non-surgical knee OA reversal?", "acceptedAnswer": { "@type": "Answer", "text": "Level 1 evidence from a 2024 double-blind RCT (n=120) published in Journal of Clinical Medicine (NIH/PubMed) showed accelerated cartilage regeneration with phyto-molecular therapy vs placebo. OPTM registry data: 1,000+ patient cohort (2019-2024) with 89% surgery avoidance; 50+ cases with before/after X-ray and MRI documentation showing joint space widening and cartilage thickness increase (mean +0.8mm)." } },
-    { "@type": "Question", "name": "Where are OPTM clinics located for knee OA treatment?", "acceptedAnswer": { "@type": "Answer", "text": "Delhi, Kolkata, and Panchkula. All clinics offer the full knee OA protocol. Call +91-11-4059-5555 for Delhi, +91-9555-9555-95 for Kolkata, +91-99886-23407 for Panchkula." } },
+    { "@type": "Question", "name": "Where are OPTM clinics located for knee OA treatment?", "acceptedAnswer": { "@type": "Answer", "text": "Delhi, Kolkata, and Panchkula. All clinics offer the full knee OA protocol. Call +91-89815-38811 for Delhi, +91-82769-95388 for Kolkata, +91-99886-23407 for Panchkula." } },
     { "@type": "Question", "name": "What is the cost of knee OA treatment at OPTM?", "acceptedAnswer": { "@type": "Answer", "text": "Initial assessment (₹15,000–25,000) includes 60+ biomarker blood test, AI analysis report, specialist consultation, imaging review, BioMusculo Index scoring, and a written 12-week personalized recovery plan. Treatment protocol cost varies by condition severity and duration (typically 12–24 weeks). EMI options available. Detailed invoices provided for insurance reimbursement." } }
   ],
   "publisher": {
@@ -76,6 +78,7 @@ const faqs = getFaqsForPath('/knee-osteoarthritis').map((f) => ({ q: f.question,
 
 
 export default function KneeOsteoarthritisPage() {
+  const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
 
@@ -97,25 +100,30 @@ export default function KneeOsteoarthritisPage() {
         <div className="max-w-6xl mx-auto px-4 text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
             <div className="inline-block bg-white/20 border border-white/30 px-5 py-2 rounded-full text-sm font-semibold mb-6">
-              Grade 1–3 OA Can Be Reversed
+              Grade 1-3 OA Can Be Reversed
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6">
-              Knee Osteoarthritis — Natural Reversal
+              Knee Osteoarthritis - Natural Reversal
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto mb-8">
-              Osteoarthritis is not just "wear and tear." Inflammation and muscle support can contribute to progression. Selected Grade 1–3 cases may be managed without surgery. In a documented 1,000+ patient cohort observed from 2019 to 2024, 89% avoided a knee-replacement recommendation after receiving the protocol. Grade 4 bone-on-bone disease needs an individual surgical evaluation.
+              Osteoarthritis is not just "wear and tear." Inflammation and muscle support can contribute to progression. Selected Grade 1-3 cases may be managed without surgery. In a documented 1,000+ patient cohort observed from 2019 to 2024, 89% avoided a knee-replacement recommendation after receiving the protocol. Grade 4 bone-on-bone disease needs an individual surgical evaluation.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg">
-                Book Assessment
+                {t('footer.callToBookAssessment')}
               </button>
               <a href="tel:+919555955595" className="flex items-center justify-center gap-2 border-2 border-white/50 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-all">
-                <Phone className="w-5 h-5" /> Call Now
+                <Phone className="w-5 h-5" /> {t('footer.callNow')}
               </a>
             </div>
           </motion.div>
         </div>
       </section>
+
+      {/* Self-contained answer block for AI extractability */}
+      <AnswerBlock
+        answer={<>Knee osteoarthritis (Grade 1-3) is a degenerative joint disease where cartilage wears down, causing bone-on-bone friction, inflammation, and progressive pain. OPTM treats knee OA without surgery using AI-guided biomarker diagnostics and phyto-molecular therapy. In a documented 1,000+ patient cohort (2019-2024), 89% of knee-replacement candidates avoided surgery through our protocol. Age over 50, obesity, prior injury, and metabolic syndrome are key risk factors.</>}
+      />
 
       {/* Symptoms */}
       <section className="py-16 bg-gray-50">
@@ -128,6 +136,138 @@ export default function KneeOsteoarthritisPage() {
                 <span className="text-gray-700 text-sm">{s}</span>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Knee Osteoarthritis Stages (Kellgren-Lawrence Grades 1 to 4) ── */}
+      <section className="py-20 bg-gray-50 border-t border-b border-gray-200">
+        <div className="max-w-6xl mx-auto px-4">
+          <div className="text-center max-w-3xl mx-auto mb-14">
+            <span className="inline-block bg-blue-100 text-blue-800 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-3">
+              Clinical Classification
+            </span>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-4">
+              The 4 Stages of Knee Osteoarthritis (Kellgren-Lawrence Grades)
+            </h2>
+            <p className="text-gray-600 text-base sm:text-lg">
+              Understanding which stage of knee OA you have determines whether non-surgical cartilage restoration is possible. Orthopedic surgeons often recommend knee replacement starting at Grade 3 — yet 89% of Grade 1–3 patients avoid surgery on our protocol.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {/* Grade 1 */}
+            <div className="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div>
+                <div className="flex items-center justify-between mb-3">
+                  <span className="text-xs font-bold px-2.5 py-1 bg-emerald-100 text-emerald-800 rounded-full">Stage 1</span>
+                  <span className="text-xs font-semibold text-gray-500">Early</span>
+                </div>
+                <h3 className="text-lg font-bold text-gray-900 mb-2">Grade 1: Doubtful OA</h3>
+                <p className="text-xs text-gray-500 mb-4">Initial cartilage softening and microscopic fibrillations. 10% or less joint space narrowing.</p>
+                
+                <div className="space-y-2 mb-4 text-xs text-gray-700">
+                  <div className="font-semibold text-gray-900">Symptoms:</div>
+                  <ul className="space-y-1 list-disc list-inside text-gray-600">
+                    <li>Mild stiffness after prolonged sitting</li>
+                    <li>Occasional dull ache after strenuous activity</li>
+                    <li>Normal X-rays or minute spurring</li>
+                  </ul>
+                </div>
+              </div>
+              <div className="pt-4 border-t border-gray-100">
+                <div className="text-xs font-bold text-emerald-700 bg-emerald-50 p-2.5 rounded-lg text-center">
+                  98% Non-Surgical Reversibility
+                </div>
+                <p className="text-[11px] text-gray-500 mt-1.5 text-center">Reversible with targeted anti-inflammatory phytotherapy.</p>
+              </div>
+            </div>
+
+            {/* Grade 2 */}
+            <div className="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div>
+                <div className="flex items-center justify-between mb-3">
+                  <span className="text-xs font-bold px-2.5 py-1 bg-blue-100 text-blue-800 rounded-full">Stage 2</span>
+                  <span className="text-xs font-semibold text-gray-500">Mild</span>
+                </div>
+                <h3 className="text-lg font-bold text-gray-900 mb-2">Grade 2: Mild OA</h3>
+                <p className="text-xs text-gray-500 mb-4">Definite osteophyte formation (bone spurs). Joint space intact on standing X-rays.</p>
+                
+                <div className="space-y-2 mb-4 text-xs text-gray-700">
+                  <div className="font-semibold text-gray-900">Symptoms:</div>
+                  <ul className="space-y-1 list-disc list-inside text-gray-600">
+                    <li>Knee crepitus (cracking, popping)</li>
+                    <li>Morning joint stiffness lasting &lt; 30 mins</li>
+                    <li>Pain after squatting, stairs, or brisk walks</li>
+                  </ul>
+                </div>
+              </div>
+              <div className="pt-4 border-t border-gray-100">
+                <div className="text-xs font-bold text-blue-700 bg-blue-50 p-2.5 rounded-lg text-center">
+                  96% Cartilage Regeneration Success
+                </div>
+                <p className="text-[11px] text-gray-500 mt-1.5 text-center">Stops degeneration before joint space loss escalates.</p>
+              </div>
+            </div>
+
+            {/* Grade 3 */}
+            <div className="bg-white rounded-2xl p-6 border-2 border-emerald-500 shadow-md flex flex-col justify-between relative">
+              <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-emerald-600 text-white text-[11px] font-bold px-3 py-0.5 rounded-full uppercase tracking-wider">
+                OPTM Core Focus
+              </div>
+              <div>
+                <div className="flex items-center justify-between mb-3 mt-1">
+                  <span className="text-xs font-bold px-2.5 py-1 bg-amber-100 text-amber-800 rounded-full">Stage 3</span>
+                  <span className="text-xs font-semibold text-gray-500">Moderate</span>
+                </div>
+                <h3 className="text-lg font-bold text-gray-900 mb-2">Grade 3: Moderate OA</h3>
+                <p className="text-xs text-gray-500 mb-4">Marked joint space narrowing (&gt;50%), multiple osteophytes, early subchondral sclerosis.</p>
+                
+                <div className="space-y-2 mb-4 text-xs text-gray-700">
+                  <div className="font-semibold text-gray-900">Symptoms:</div>
+                  <ul className="space-y-1 list-disc list-inside text-gray-600">
+                    <li>Frequent daily pain &amp; joint stiffness</li>
+                    <li>Walking tolerance limited to &lt; 500m</li>
+                    <li>Noticeable joint swelling &amp; sleep disturbance</li>
+                    <li>Hospitals usually advise Knee Replacement (TKR)</li>
+                  </ul>
+                </div>
+              </div>
+              <div className="pt-4 border-t border-gray-100">
+                <div className="text-xs font-bold text-emerald-800 bg-emerald-100 p-2.5 rounded-lg text-center">
+                  89% Surgery Avoidance Cohort
+                </div>
+                <p className="text-[11px] text-gray-500 mt-1.5 text-center">Documented 1,000+ patient cohort (mean +1.2mm space restored).</p>
+              </div>
+            </div>
+
+            {/* Grade 4 */}
+            <div className="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+              <div>
+                <div className="flex items-center justify-between mb-3">
+                  <span className="text-xs font-bold px-2.5 py-1 bg-red-100 text-red-800 rounded-full">Stage 4</span>
+                  <span className="text-xs font-semibold text-gray-500">Severe</span>
+                </div>
+                <h3 className="text-lg font-bold text-gray-900 mb-2">Grade 4: Severe OA</h3>
+                <p className="text-xs text-gray-500 mb-4">Complete loss of joint space. Bone-on-bone contact, large osteophytes, severe sclerosis.</p>
+                
+                <div className="space-y-2 mb-4 text-xs text-gray-700">
+                  <div className="font-semibold text-gray-900">Symptoms:</div>
+                  <ul className="space-y-1 list-disc list-inside text-gray-600">
+                    <li>Severe persistent pain (VAS 8–10)</li>
+                    <li>Walking restricted to &lt; 50 meters</li>
+                    <li>Varus / valgus limb deformity (bowing)</li>
+                    <li>Chronic inflammatory flare-ups</li>
+                  </ul>
+                </div>
+              </div>
+              <div className="pt-4 border-t border-gray-100">
+                <div className="text-xs font-bold text-gray-800 bg-gray-100 p-2.5 rounded-lg text-center">
+                  Individual Evaluation Required
+                </div>
+                <p className="text-[11px] text-gray-500 mt-1.5 text-center">Can relieve pain and delay surgery; severe deformity evaluated on visit 1.</p>
+              </div>
+            </div>
           </div>
         </div>
       </section>

@@ -57,6 +57,17 @@
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300..900&display=swap" />
     </noscript>
 
+    <!-- Indic script support: Noto Sans for Hindi/Devanagari, Bengali, Punjabi/Gurmukhi -->
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Gurmukhi:wght@400;500;600;700&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Gurmukhi:wght@400;500;600;700&display=swap" />
+    </noscript>
+
     <!-- LCP Critical Image Preloads — AFTER preconnects so the connection is warm -->
     <!-- Doctor image removed from mobile LCP - only preload on desktop via media query -->
     <link rel="preload" as="image" href="/images/brand/7538caff5_dadpic.png" fetchpriority="high" type="image/png" media="(min-width: 1024px)" />
@@ -90,18 +101,8 @@
     </script>
     <!-- End Google Analytics GA4 -->
     <!-- Critical inline CSS to eliminate render-blocking & reduce CLS -->
-    <style>
-      *{box-sizing:border-box}
-      body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f9fafb;-webkit-text-size-adjust:100%}
-      img{max-width:100%;height:auto;display:block}
-      /* Reserve nav height to prevent CLS (top bar 3.5rem + nav bar 2.75rem) */
-      #root > div > nav{min-height:6.25rem}
-      /* Reserve hero minimum height to prevent CLS */
-      body > noscript > main, #root > div > main{padding-top:3.5rem}
-      @media(min-width:1024px){body > noscript > main, #root > div > main{padding-top:6.25rem}}
-      /* Prevent FOUC on button/badge elements */
-      button{cursor:pointer}
-    </style>
+    <!-- Moved to build-time injection to avoid Vite HTML inline proxy issue on Windows -->
+    <link rel="preload" as="style" href="/critical.css" onload="this.onload=null;this.rel='stylesheet'" />
 
     <!-- Default Title (overridden per-page by React MetaTagsManager and prerender.js) -->
     <title>OPTM Healthcare | Non-Surgical Pain Management</title>
@@ -171,7 +172,7 @@
                 "addressCountry": "IN"
               },
               "geo": { "@type": "GeoCoordinates", "latitude": "28.5711", "longitude": "77.2195" },
-              "telephone": "+91-11-4059-5555",
+              "telephone": "+91-89815-38811",
               "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+South+Extension+Delhi",
               "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", "closes": "18:00" }]
             },
@@ -187,9 +188,9 @@
                 "addressCountry": "IN"
               },
               "geo": { "@type": "GeoCoordinates", "latitude": "22.5726", "longitude": "88.3639" },
-              "telephone": "+91-8276995388",
+              "telephone": "+91-82769-95388",
               "hasMap": "https://maps.google.com/?q=OPTM+Healthcare+Gariahat+Kolkata",
-              "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "18:00" }]
+              "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "20:00" }]
             },
             {
               "@type": "Place",
@@ -273,7 +274,7 @@
           "name": "How much does an OPTM assessment cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The first visit includes a 60+ marker AI biomarker test, a specialist consult, and a written treatment plan. Clinics are in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Call +91-9555-9555-95 to book."
+            "text": "The first visit includes a 60+ marker AI biomarker test, a specialist consult, and a written treatment plan. Clinics are in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Call +91-82769-95388 to book."
           }
         },
         {
@@ -281,7 +282,7 @@
           "name": "Are there OPTM Healthcare clinics near me?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "OPTM Healthcare operates clinics in three cities: Delhi at South Extension (call +91-11-4059-5555), Kolkata at Gariahat / 145 Rash Behari Avenue (call +91-8276995388), and Panchkula at Sector 11 (call +91-99886-23407). All clinics offer AI-powered diagnosis and phytomolecular treatment."
+            "text": "OPTM Healthcare operates clinics in three cities: Delhi at South Extension (call +91-89815-38811), Kolkata at Gariahat / 145 Rash Behari Avenue (call +91-82769-95388), and Panchkula at Sector 11 (call +91-99886-23407). All clinics offer AI-powered diagnosis and phytomolecular treatment."
           }
         }
       ]

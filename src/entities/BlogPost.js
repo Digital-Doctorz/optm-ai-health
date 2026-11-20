@@ -26,7 +26,7 @@ Are these protocols peer-reviewed? Absolutely. Dr. Ganguly's research has been p
 
 Ready to Start Your Pain-Free Journey?
 Book your AI biomarker diagnostic assessment today
-Call +91 99033 69903
+Call +91-9555-9555-95
 Book Appointment`,
     tldr: [
       "Dr. Apurba Ganguly awarded 'Scientist of the Year' in Biochemistry by Scientific Laurels.",

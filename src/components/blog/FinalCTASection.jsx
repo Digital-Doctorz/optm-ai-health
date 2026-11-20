@@ -7,8 +7,8 @@ import { Phone, Calendar, Download } from 'lucide-react';
 export default function FinalCTASection({ 
   onBookingClick,
   phoneNumbers = {
-    delhi: "+91-11-4059-5555",
-    kolkata: "+91-9555-9555-95",
+    delhi: "+91-89815-38811",
+    kolkata: "+91-82769-95388",
     panchkula: "+91-99886-23407"
   }
 }) {
@@ -61,7 +61,7 @@ export default function FinalCTASection({
               }`}
             >
               <div className="font-semibold">Delhi</div>
-              <div className="text-xs text-green-100">+91-11-4059-5555</div>
+              <div className="text-xs text-green-100">+91-89815-38811</div>
             </button>
             <button
               onClick={() => setSelectedCity('kolkata')}
@@ -70,7 +70,7 @@ export default function FinalCTASection({
               }`}
             >
               <div className="font-semibold">Kolkata</div>
-              <div className="text-xs text-green-100">+91-9555-9555-95</div>
+              <div className="text-xs text-green-100">+91-82769-95388</div>
             </button>
             <button
               onClick={() => setSelectedCity('panchkula')}

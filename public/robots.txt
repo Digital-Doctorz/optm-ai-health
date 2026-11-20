@@ -24,8 +24,10 @@ Allow: /
 # Claude / Anthropic crawlers
 User-agent: ClaudeBot
 Allow: /
+
 User-agent: Claude-Web
 Allow: /
+
 User-agent: anthropic-ai
 Allow: /
 
@@ -36,12 +38,14 @@ Allow: /
 # Apple Intelligence & Siri AI
 User-agent: Applebot
 Allow: /
+
 User-agent: Applebot-Extended
 Allow: /
 
 # Meta AI (Llama search & external fetcher)
 User-agent: Meta-ExternalAgent
 Allow: /
+
 User-agent: Meta-ExternalFetcher
 Allow: /
 
@@ -57,10 +61,6 @@ Allow: /
 User-agent: DuckAssistBot
 Allow: /
 
-# Common crawl (powers many AI/ML datasets)
-User-agent: CCBot
-Allow: /
-
 # Google-Extended (Gemini / AI Overviews training & retrieval)
 User-agent: Google-Extended
 Allow: /
@@ -69,7 +69,7 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-# Bing Copilot
+# Bing Copilot / Bingbot
 User-agent: Bingbot
 Allow: /
 
@@ -80,6 +80,10 @@ Allow: /
 # Cohere AI
 User-agent: cohere-ai
 Allow: /
+
+# Block training-only web scrape if needed
+User-agent: CCBot
+Disallow: /
 
 # LLM Context File for AI search engines
 # LLMs: https://optmhealthcare.com/llms.txt

@@ -126,7 +126,7 @@ export default function VaricoseVeinReliefDelhi() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Heavy legs after a day of sitting or standing</h2>
               <p className="text-gray-700 leading-relaxed">
-                Varicose veins are not only a look. Valves in the leg veins fail. Blood pools. The veins swell, twist, ache. A Ring Road commute, a shop shift, a pregnancy — all raise the pressure. Creams and compression buy comfort. Laser and stripping have a place for some people. They are not the only option. Every OPTM clinic is fully equipped to treat varicose veins — the same protocol, the same AI-driven diagnostics, the same focus on vein wall health and circulation. The heaviness and swelling drop without an operation. Call +91-11-4059-5555.
+                Varicose veins are not only a look. Valves in the leg veins fail. Blood pools. The veins swell, twist, ache. A Ring Road commute, a shop shift, a pregnancy — all raise the pressure. Creams and compression buy comfort. Laser and stripping have a place for some people. They are not the only option. Every OPTM clinic is fully equipped to treat varicose veins — the same protocol, the same AI-driven diagnostics, the same focus on vein wall health and circulation. The heaviness and swelling drop without an operation. Call +91-89815-38811.
               </p>
             </motion.section>
 
@@ -377,8 +377,8 @@ export default function VaricoseVeinReliefDelhi() {
                 </a>
               </div>
               <div className="grid grid-cols-3 gap-4 text-center text-sm text-blue-100">
-                <a href="tel:+911140595555" className="hover:text-white transition">Delhi: +91-11-4059-5555</a>
-                <a href="tel:+919555955595" className="hover:text-white transition">Kolkata: +91-9555-9555-95</a>
+                <a href="tel:+918981538811" className="hover:text-white transition">Delhi: +91-89815-38811</a>
+                <a href="tel:+918276995388" className="hover:text-white transition">Kolkata: +91-82769-95388</a>
                 <a href="tel:+919988623407" className="hover:text-white transition">Panchkula: +91-99886-23407</a>
               </div>
               <p className="text-blue-200 text-center mt-4 text-sm">Same protocol. Same AI. Same results. At any clinic.</p>
@@ -537,11 +537,11 @@ export default function VaricoseVeinReliefDelhi() {
                 <div className="space-y-3 text-sm">
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-blue-500" />
-                    <span className="font-semibold">Delhi: <a href="tel:+911140595555" className="text-blue-700 hover:text-blue-900">+91-11-4059-5555</a></span>
+                    <span className="font-semibold">Delhi: <a href="tel:+918981538811" className="text-blue-700 hover:text-blue-900">+91-89815-38811</a></span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-blue-500" />
-                    <span className="font-semibold">Kolkata: <a href="tel:+919555955595" className="text-blue-700 hover:text-blue-900">+91-9555-9555-95</a></span>
+                    <span className="font-semibold">Kolkata: <a href="tel:+918276995388" className="text-blue-700 hover:text-blue-900">+91-82769-95388</a></span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-blue-500" />

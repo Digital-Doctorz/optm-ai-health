@@ -26,7 +26,7 @@ const __dirname = path.dirname(__filename);
 const PROJECT_ROOT = path.resolve(__dirname, '..');
 const DIST = path.resolve(PROJECT_ROOT, 'dist');
 
-const SHELL_TITLES = ['OPTM Healthcare | Non-Surgical Pain Management'];
+const SHELL_TITLES = ['OPTM Healthcare | Non-Surgical Pain Management Clinics in India'];
 const TITLE_MAX = 65;
 const DESCRIPTION_MAX = 160;
 

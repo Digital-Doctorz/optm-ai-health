@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useMemo, useCallback } from "react";
 import { Phone, Menu, ChevronDown, X } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
-import { toCanonicalPath } from './seo/constants';
+import { toCanonicalPath, CLINICS, getPhoneForPath } from './seo/constants';
 import { LanguageProvider, useLanguage } from './components/hooks/useLanguage';
 import { motion, AnimatePresence } from "framer-motion";
 import EEATFooterSection from './components/EEATFooterSection';
@@ -61,7 +61,7 @@ const LayoutContent = ({ children, currentPageName }) => {
 
   const { pathname } = useLocation();
   const currentPath = pathname.toLowerCase();
-  
+
   // Detect active city based on current URL path
   let activeCity = "delhi"; // default to delhi
   if (currentPath.includes("kolkata")) {
@@ -69,6 +69,13 @@ const LayoutContent = ({ children, currentPageName }) => {
   } else if (currentPath.includes("panchkula")) {
     activeCity = "panchkula";
   }
+
+  // Phone rule: city pages (and city-specific treatment pages) show that
+  // clinic's own number so it matches its Google Business Profile. The home
+  // page and all general condition/appointment pages use the central hotline
+  // instead — including in the footer. The helper is shared with the sticky
+  // mobile CTA so both surfaces always agree.
+  const { phone: phoneDisplay, phoneHref } = getPhoneForPath(currentPath);
 
   // Get active route dynamically to match active location context
   const getActiveRoute = useMemo(() => (basePath) => {
@@ -246,15 +253,15 @@ const LayoutContent = ({ children, currentPageName }) => {
                 </div>
 
                 {/* Phone — lg+ */}
-                <a href="tel:+919555955595"
+                <a href={phoneHref}
                   className="hidden lg:flex items-center gap-1.5 text-xs font-semibold text-green-700 hover:text-green-800 bg-green-50 hover:bg-green-100 px-3 py-2 rounded-lg transition-colors whitespace-nowrap border border-green-200">
                   <Phone className="w-3.5 h-3.5" />
-                  +91-9555-9555-95
+                  {phoneDisplay}
                 </a>
 
                 {/* Book CTA — desktop */}
                 <button
-                  onClick={() => window.location.href = 'tel:+919555955595'}
+                  onClick={() => window.location.href = phoneHref}
                   className="hidden lg:inline-flex items-center bg-gradient-to-r from-green-700 to-green-800 hover:from-green-800 hover:to-green-900 text-white px-4 py-2 rounded-full text-sm font-semibold transition-all shadow-md whitespace-nowrap">
                   {t('nav.bookOffer')}
                 </button>
@@ -265,7 +272,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                     <LanguageSelector />
                   </React.Suspense>
                   <button
-                    onClick={() => window.location.href = 'tel:+919555955595'}
+                    onClick={() => window.location.href = phoneHref}
                     className="bg-green-600 hover:bg-green-700 text-white text-xs font-semibold px-3 py-1.5 rounded-full whitespace-nowrap transition-colors">
                     {t('nav.book1800')}
                   </button>
@@ -431,10 +438,10 @@ const LayoutContent = ({ children, currentPageName }) => {
               <div className="px-4 pt-4 pb-8 space-y-2" role="menu">
 
                 {/* Phone */}
-                <a href="tel:+919555955595"
+                <a href={phoneHref}
                   className="flex items-center justify-center gap-2 w-full text-sm font-semibold text-white bg-green-600 hover:bg-green-700 px-6 py-3 rounded-xl transition-colors shadow-md">
                   <Phone className="w-4 h-4" />
-                  {t('header.callPhoneNumber')}
+                  {phoneDisplay}
                 </a>
 
                 {/* Our Clinics */}
@@ -505,7 +512,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                 {/* Book CTA */}
                 <div className="pt-2">
                   <button
-                    onClick={() => window.location.href = 'tel:+919555955595'}
+                    onClick={() => window.location.href = phoneHref}
                     className="flex w-full justify-center bg-gradient-to-r from-green-700 to-green-800 text-white py-3 rounded-xl font-bold text-base hover:from-green-800 hover:to-green-900 transition-all shadow-lg">
                     {t('common.bookAssessment')}
                   </button>
@@ -564,8 +571,8 @@ const LayoutContent = ({ children, currentPageName }) => {
                   </div>
                 </div>
                 <p className="text-gray-400 text-sm leading-relaxed mb-4">{t('footer.description')}</p>
-                <a href="tel:+919555955595" className="inline-flex items-center gap-2 text-sm font-semibold text-green-400 hover:text-green-300">
-                  <Phone className="w-4 h-4" /> +91-9555-9555-95
+                <a href={phoneHref} className="inline-flex items-center gap-2 text-sm font-semibold text-green-400 hover:text-green-300">
+                  <Phone className="w-4 h-4" /> {phoneDisplay}
                 </a>
               </div>
               <div className="bg-green-800/60 border border-green-700 rounded-xl p-4 max-w-xs">
@@ -701,7 +708,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <div>
                     <Link to="/delhi" className="text-white font-semibold text-sm hover:text-green-400 transition-colors">Delhi – South Extension</Link>
                     <p className="text-gray-400 text-xs mt-0.5 leading-relaxed">F-38, Block-F, South Extension-1, New Delhi</p>
-                    <a href="tel:+911140595555" className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">+91-11-4059-5555</a>
+                    <a href={`tel:${CLINICS.delhi.phoneRaw}`} className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">{CLINICS.delhi.phone}</a>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
@@ -711,7 +718,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <div>
                     <Link to="/kolkata" className="text-white font-semibold text-sm hover:text-green-400 transition-colors">Kolkata – Gariahat</Link>
                     <p className="text-gray-400 text-xs mt-0.5 leading-relaxed">145, Rash Behari Avenue, Gariahat, Kolkata</p>
-                    <a href="tel:+919555955595" className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">+91-9555-9555-95</a>
+                    <a href={`tel:${CLINICS.kolkata.phoneRaw}`} className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">{CLINICS.kolkata.phone}</a>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
@@ -721,7 +728,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <div>
                     <Link to="/panchkula" className="text-white font-semibold text-sm hover:text-green-400 transition-colors">Panchkula – Sector 11</Link>
                     <p className="text-gray-400 text-xs mt-0.5 leading-relaxed">1003, Sector 11, Near Golf Club, Panchkula</p>
-                    <a href="tel:+919988623407" className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">+91-99886-23407</a>
+                    <a href={`tel:${CLINICS.panchkula.phoneRaw}`} className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">{CLINICS.panchkula.phone}</a>
                   </div>
                 </div>
               </div>

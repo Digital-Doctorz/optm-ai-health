@@ -19,16 +19,16 @@ export default function GoogleBusinessProfileOptimizer() {
     delhi: {
       name: "OPTM Healthcare Delhi",
       address: "F,38 BLOCK-F, South Extension - 1, New Delhi - 110049",
-      phone: "+91-11-4059-5555",
+      phone: "+91-89815-38811",
       website: "https://optmhealthcare.com/delhi",
       category: "Pain Management Clinic",
       hours: {
-        monday: "9:00 AM - 6:00 PM",
-        tuesday: "9:00 AM - 6:00 PM", 
-        wednesday: "9:00 AM - 6:00 PM",
-        thursday: "9:00 AM - 6:00 PM",
-        friday: "9:00 AM - 6:00 PM",
-        saturday: "9:00 AM - 6:00 PM",
+        monday: "10:00 AM - 7:00 PM",
+  tuesday: "10:00 AM - 7:00 PM",
+  wednesday: "10:00 AM - 7:00 PM",
+  thursday: "10:00 AM - 7:00 PM",
+  friday: "10:00 AM - 7:00 PM",
+  saturday: "10:00 AM - 7:00 PM",
         sunday: "Closed"
       },
       services: [
@@ -61,16 +61,16 @@ export default function GoogleBusinessProfileOptimizer() {
     kolkata: {
       name: "OPTM Healthcare Kolkata",
       address: "145, Rash Behari Avenue, Gariahat, Kolkata - 700029",
-      phone: "+91-8276995388",
+      phone: "+91-82769-95388",
       website: "https://optmhealthcare.com/kolkata",
       category: "Pain Management Clinic",
       hours: {
-        monday: "10:00 AM - 6:00 PM",
-        tuesday: "10:00 AM - 6:00 PM",
-        wednesday: "10:00 AM - 6:00 PM", 
-        thursday: "10:00 AM - 6:00 PM",
-        friday: "10:00 AM - 6:00 PM",
-        saturday: "10:00 AM - 6:00 PM",
+        monday: "10:00 AM - 8:00 PM",
+        tuesday: "10:00 AM - 8:00 PM",
+        wednesday: "10:00 AM - 8:00 PM", 
+        thursday: "10:00 AM - 8:00 PM",
+        friday: "10:00 AM - 8:00 PM",
+        saturday: "10:00 AM - 8:00 PM",
         sunday: "Closed"
       },
       services: [

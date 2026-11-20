@@ -1,10 +1,15 @@
 import React from 'react';
+import { useLocation } from 'react-router-dom';
+import { getPhoneForPath } from '../seo/constants';
 
 export default function StickyMobileCTA() {
+  const { pathname } = useLocation();
+  const { phoneHref } = getPhoneForPath(pathname);
+
   return (
     <div className="fixed bottom-0 left-0 w-full z-40 md:hidden bg-white shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)] flex border-t border-gray-200">
       <a 
-        href="tel:+919555955595" 
+        href={phoneHref}
         className="flex-1 py-3.5 text-center text-primary font-semibold border-r border-gray-200 flex items-center justify-center gap-2 hover:bg-primary/5 transition-colors"
         onClick={() => {
           if (window.gtag) {
@@ -21,7 +26,7 @@ export default function StickyMobileCTA() {
         Call Now
       </a>
       <a 
-        href="tel:+919555955595" 
+        href={phoneHref}
         className="flex-1 py-3.5 text-center bg-primary text-primary-foreground font-semibold flex items-center justify-center gap-2 hover:bg-primary/90 transition-colors shadow-sm"
         onClick={() => {
           if (window.gtag) {

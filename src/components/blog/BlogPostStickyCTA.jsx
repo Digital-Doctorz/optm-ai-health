@@ -29,7 +29,7 @@ export default function BlogPostStickyCTA({ onBookingClick }) {
             className="flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white px-3 md:px-4 py-2 rounded-lg font-semibold text-sm md:text-base transition-colors flex-1 sm:flex-none justify-center"
           >
             <Phone className="w-4 h-4" />
-            <span className="hidden md:inline">+91-11-4059-5555</span>
+            <span className="hidden md:inline">+91-89815-38811</span>
             <span className="md:hidden">{t('common.callNow')}</span>
           </a>
           <button 

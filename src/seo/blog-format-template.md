@@ -80,7 +80,7 @@ Each blog post content must follow this exact structure:
   <h3 style="color:#ffffff;font-size:1.5rem;font-weight:700;margin:0 0 1rem">Ready to Start Your Pain-Free Journey?</h3>
   <p style="color:#94a3b8;margin:0 0 1.5rem">Book your AI biomarker diagnostic assessment today</p>
   <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
-    <a href="tel:+919903369903" style="display:inline-block;background:#00C853;color:#ffffff;padding:0.75rem 2rem;border-radius:0.5rem;text-decoration:none;font-weight:600">Call +91 99033 69903</a>
+    <a href="tel:+919555955595" style="display:inline-block;background:#00C853;color:#ffffff;padding:0.75rem 2rem;border-radius:0.5rem;text-decoration:none;font-weight:600">Call +91-9555-9555-95</a>
     <a href="https://optmhealthcare.com/contact-us" style="display:inline-block;background:transparent;color:#ffffff;padding:0.75rem 2rem;border:2px solid #ffffff;border-radius:0.5rem;text-decoration:none;font-weight:600">Book Appointment</a>
   </div>
 </div>

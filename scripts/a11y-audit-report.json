@@ -1,5 +1,5 @@
 {
-  "totalViolations": 51,
+  "totalViolations": 328,
   "pagesFailing": [
     [
       "blog/phytomedicine-osteoarthritis-grade-4.html",
@@ -8,6 +8,58 @@
     [
       "blog/revolutionizing-pain-management-with-ai.html",
       3
+    ],
+    [
+      "index.html",
+      2
+    ],
+    [
+      "kolkata.html",
+      2
+    ],
+    [
+      "about-us.html",
+      1
+    ],
+    [
+      "advanced-phytotherapy.html",
+      1
+    ],
+    [
+      "ai-pain-diagnosis-test.html",
+      1
+    ],
+    [
+      "ai-powered-diagnosis.html",
+      1
+    ],
+    [
+      "ai-powered-pain-management.html",
+      1
+    ],
+    [
+      "avoid-knee-replacement.html",
+      1
+    ],
+    [
+      "avoid-knee-surgery-protocol.html",
+      1
+    ],
+    [
+      "best-slipped-disc-treatment.html",
+      1
+    ],
+    [
+      "bio-musculo-index.html",
+      1
+    ],
+    [
+      "biomarker-diagnostics.html",
+      1
+    ],
+    [
+      "blog.html",
+      1
     ],
     [
       "blog/5-natural-pain-management-tips-that-work.html",
@@ -160,68 +212,273 @@
     [
       "blog/why-traditional-pain-management-fails.html",
       1
+    ],
+    [
+      "cartilage-regeneration-knee.html",
+      1
+    ],
+    [
+      "cervical-spondylosis.html",
+      1
+    ],
+    [
+      "chronic-back-pain-treatment.html",
+      1
+    ],
+    [
+      "chronic-pain-treatment.html",
+      1
+    ],
+    [
+      "clinic-for-ankle-heel-spur.html",
+      1
+    ],
+    [
+      "contact-us.html",
+      1
+    ],
+    [
+      "degenerative-disc-disease.html",
+      1
+    ],
+    [
+      "delhi.html",
+      1
+    ],
+    [
+      "dpmc-vs-optm.html",
+      1
+    ],
+    [
+      "expertise.html",
+      1
+    ],
+    [
+      "fibrosis-massage-safety.html",
+      1
+    ],
+    [
+      "fibrosis-massage.html",
+      1
+    ],
+    [
+      "fibrosis-therapy.html",
+      1
+    ],
+    [
+      "frozen-shoulder-therapy.html",
+      1
+    ],
+    [
+      "jiva-ayurveda-vs-optm.html",
+      1
+    ],
+    [
+      "knee-bursitis.html",
+      1
+    ],
+    [
+      "knee-cartilage-damage.html",
+      1
+    ],
+    [
+      "knee-cartilage-repair.html",
+      1
+    ],
+    [
+      "knee-joint-degeneration-therapy.html",
+      1
+    ],
+    [
+      "knee-oa-natural-treatment.html",
+      1
+    ],
+    [
+      "knee-oa-reversal.html",
+      1
+    ],
+    [
+      "knee-osteoarthritis.html",
+      1
+    ],
+    [
+      "knee-pain-treatment.html",
+      1
+    ],
+    [
+      "knee-pain.html",
+      1
+    ],
+    [
+      "knee-tendonitis.html",
+      1
+    ],
+    [
+      "kolkata-osteoarthritis-clinic.html",
+      1
+    ],
+    [
+      "llms-txt.html",
+      1
+    ],
+    [
+      "muscle-joint-connection-osteoarthritis.html",
+      1
+    ],
+    [
+      "natural-pain-relief.html",
+      1
+    ],
+    [
+      "non-surgical-knee-guide.html",
+      1
+    ],
+    [
+      "non-surgical-pain-management.html",
+      1
+    ],
+    [
+      "non-surgical-treatments.html",
+      1
+    ],
+    [
+      "osteoarthritis-clinic.html",
+      1
+    ],
+    [
+      "our-process.html",
+      1
+    ],
+    [
+      "pain-management.html",
+      1
+    ],
+    [
+      "panchkula.html",
+      1
+    ],
+    [
+      "patient-stories.html",
+      1
+    ],
+    [
+      "pcos-natural-treatment.html",
+      1
+    ],
+    [
+      "phytotherapy-knee-pain.html",
+      1
+    ],
+    [
+      "plant-based-muscle-healing-study.html",
+      1
+    ],
+    [
+      "qi-spine-vs-optm.html",
+      1
+    ],
+    [
+      "regenerative-medicine.html",
+      1
+    ],
+    [
+      "research.html",
+      1
+    ],
+    [
+      "sciatica-treatment.html",
+      1
+    ],
+    [
+      "sciatica.html",
+      1
+    ],
+    [
+      "services.html",
+      1
+    ],
+    [
+      "sitemap.html",
+      1
+    ],
+    [
+      "spine-pain-treatment.html",
+      1
+    ],
+    [
+      "terms-and-conditions.html",
+      1
+    ],
+    [
+      "treatments.html",
+      1
+    ],
+    [
+      "urinary-incontinence-clinic.html",
+      1
+    ],
+    [
+      "varicose-vein-relief.html",
+      1
     ]
   ],
   "rules": [
     {
-      "id": "select-name",
-      "impact": "critical",
-      "count": 40,
-      "description": "Ensure select element has an accessible name",
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "count": 315,
+      "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
       "tags": [
-        "cat.forms",
-        "wcag2a",
-        "wcag412",
-        "section508",
-        "section508.22.n",
-        "TTv5",
-        "TT5.c",
+        "cat.semantics",
+        "wcag21a",
+        "wcag253",
         "EN-301-549",
-        "EN-9.4.1.2",
-        "ACT"
+        "EN-9.2.5.3",
+        "RGAAv4",
+        "RGAA-6.1.5"
       ],
       "samples": [
         {
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">",
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">",
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "page": "blog/5-natural-pain-management-tips-that-work.html"
+          "page": "about-us.html"
         },
         {
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">",
+          "html": "<button class=\"flex items-center ga...\" aria-label=\"Change language\" type=\"button\" id=\"radix-:r0:\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">",
           "target": [
-            "select"
+            "#radix-\\:r0\\:"
           ],
-          "page": "blog/ai-biomarker-testing-pain-diagnosis.html"
+          "page": "about-us.html"
         },
         {
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">",
+          "html": "<button class=\"flex items-center ga...\" aria-label=\"Change language\" type=\"button\" id=\"radix-:r2:\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">",
           "target": [
-            "select"
+            "#radix-\\:r2\\:"
           ],
-          "page": "blog/ai-diagnostics-revolutionizing-pain-management.html"
+          "page": "about-us.html"
         },
         {
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">",
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">",
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "page": "blog/ai-pain-diagnosis-97-percent-accuracy.html"
+          "page": "advanced-phytotherapy.html"
         },
         {
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">",
+          "html": "<button class=\"flex items-center ga...\" aria-label=\"Change language\" type=\"button\" id=\"radix-:r0:\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">",
           "target": [
-            "select"
+            "#radix-\\:r0\\:"
           ],
-          "page": "blog/ai-pain-diagnosis-kolkata.html"
+          "page": "advanced-phytotherapy.html"
         },
         {
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">",
+          "html": "<button class=\"flex items-center ga...\" aria-label=\"Change language\" type=\"button\" id=\"radix-:r2:\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">",
           "target": [
-            "select"
+            "#radix-\\:r2\\:"
           ],
-          "page": "blog/ai-vs-traditional-pain-diagnosis.html"
+          "page": "advanced-phytotherapy.html"
         }
       ]
     },
@@ -235,7 +492,9 @@
         "wcag2a",
         "wcag131",
         "EN-301-549",
-        "EN-9.1.3.1"
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
       ],
       "samples": [
         {
@@ -292,7 +551,9 @@
         "wcag2a",
         "wcag131",
         "EN-301-549",
-        "EN-9.1.3.1"
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
       ],
       "samples": [
         {
@@ -310,21 +571,54 @@
           "page": "blog/revolutionizing-pain-management-with-ai.html"
         }
       ]
+    },
+    {
+      "id": "aria-hidden-focus",
+      "impact": "serious",
+      "count": 2,
+      "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-10.8.1"
+      ],
+      "samples": [
+        {
+          "html": "<div class=\"flex justify-center items-center gap-1.5 mt-3\" aria-hidden=\"true\">",
+          "target": [
+            ".gap-1\\.5.mt-3.justify-center"
+          ],
+          "page": "index.html"
+        },
+        {
+          "html": "<div class=\"flex justify-center items-center gap-1.5 mt-3\" aria-hidden=\"true\">",
+          "target": [
+            ".mt-3.gap-1\\.5[aria-hidden=\"true\"]"
+          ],
+          "page": "kolkata.html"
+        }
+      ]
     }
   ],
   "pageIssues": {
     "404.html": 0,
-    "about-us.html": 0,
-    "advanced-phytotherapy.html": 0,
-    "ai-pain-diagnosis-test.html": 0,
-    "ai-powered-diagnosis.html": 0,
-    "ai-powered-pain-management.html": 0,
-    "avoid-knee-replacement.html": 0,
-    "avoid-knee-surgery-protocol.html": 0,
-    "best-slipped-disc-treatment.html": 0,
-    "bio-musculo-index.html": 0,
-    "biomarker-diagnostics.html": 0,
-    "blog.html": 0,
+    "about-us.html": 1,
+    "advanced-phytotherapy.html": 1,
+    "ai-pain-diagnosis-test.html": 1,
+    "ai-powered-diagnosis.html": 1,
+    "ai-powered-pain-management.html": 1,
+    "avoid-knee-replacement.html": 1,
+    "avoid-knee-surgery-protocol.html": 1,
+    "best-slipped-disc-treatment.html": 1,
+    "bio-musculo-index.html": 1,
+    "biomarker-diagnostics.html": 1,
+    "blog.html": 1,
     "blog/5-natural-pain-management-tips-that-work.html": 1,
     "blog/ai-biomarker-testing-pain-diagnosis.html": 1,
     "blog/ai-diagnostics-revolutionizing-pain-management.html": 1,
@@ -365,73 +659,227 @@
     "blog/spinal-rehydration-science.html": 1,
     "blog/wheelchair-to-marathon-patient-success.html": 1,
     "blog/why-traditional-pain-management-fails.html": 1,
-    "cartilage-regeneration-knee.html": 0,
-    "cervical-spondylosis.html": 0,
-    "chronic-back-pain-treatment.html": 0,
-    "chronic-pain-treatment.html": 0,
-    "clinic-for-ankle-heel-spur.html": 0,
-    "contact-us.html": 0,
-    "degenerative-disc-disease.html": 0,
-    "delhi.html": 0,
-    "dpmc-vs-optm.html": 0,
-    "expertise.html": 0,
-    "fibrosis-massage-safety.html": 0,
-    "fibrosis-massage.html": 0,
-    "fibrosis-therapy.html": 0,
-    "frozen-shoulder-therapy.html": 0,
-    "index.html": 0,
-    "jiva-ayurveda-vs-optm.html": 0,
-    "knee-bursitis.html": 0,
-    "knee-cartilage-damage.html": 0,
-    "knee-cartilage-repair.html": 0,
-    "knee-joint-degeneration-therapy.html": 0,
-    "knee-oa-natural-treatment.html": 0,
-    "knee-oa-reversal.html": 0,
-    "knee-osteoarthritis.html": 0,
-    "knee-pain-treatment.html": 0,
-    "knee-pain.html": 0,
-    "knee-tendonitis.html": 0,
-    "kolkata-osteoarthritis-clinic.html": 0,
-    "kolkata.html": 0,
-    "llms-txt.html": 0,
-    "muscle-joint-connection-osteoarthritis.html": 0,
-    "natural-pain-relief.html": 0,
-    "non-surgical-knee-guide.html": 0,
-    "non-surgical-pain-management.html": 0,
-    "non-surgical-treatments.html": 0,
-    "osteoarthritis-clinic.html": 0,
-    "our-process.html": 0,
-    "pain-management.html": 0,
-    "panchkula.html": 0,
-    "patient-stories.html": 0,
-    "pcos-natural-treatment.html": 0,
-    "phytotherapy-knee-pain.html": 0,
-    "plant-based-muscle-healing-study.html": 0,
-    "qi-spine-vs-optm.html": 0,
-    "regenerative-medicine.html": 0,
-    "research.html": 0,
-    "sciatica-treatment.html": 0,
-    "sciatica.html": 0,
-    "services.html": 0,
-    "sitemap.html": 0,
-    "spine-pain-treatment.html": 0,
-    "terms-and-conditions.html": 0,
-    "treatments.html": 0,
-    "urinary-incontinence-clinic.html": 0,
-    "varicose-vein-relief.html": 0
+    "cartilage-regeneration-knee.html": 1,
+    "cervical-spondylosis.html": 1,
+    "chronic-back-pain-treatment.html": 1,
+    "chronic-pain-treatment.html": 1,
+    "clinic-for-ankle-heel-spur.html": 1,
+    "contact-us.html": 1,
+    "degenerative-disc-disease.html": 1,
+    "delhi.html": 1,
+    "dpmc-vs-optm.html": 1,
+    "expertise.html": 1,
+    "fibrosis-massage-safety.html": 1,
+    "fibrosis-massage.html": 1,
+    "fibrosis-therapy.html": 1,
+    "frozen-shoulder-therapy.html": 1,
+    "index.html": 2,
+    "jiva-ayurveda-vs-optm.html": 1,
+    "knee-bursitis.html": 1,
+    "knee-cartilage-damage.html": 1,
+    "knee-cartilage-repair.html": 1,
+    "knee-joint-degeneration-therapy.html": 1,
+    "knee-oa-natural-treatment.html": 1,
+    "knee-oa-reversal.html": 1,
+    "knee-osteoarthritis.html": 1,
+    "knee-pain-treatment.html": 1,
+    "knee-pain.html": 1,
+    "knee-tendonitis.html": 1,
+    "kolkata-osteoarthritis-clinic.html": 1,
+    "kolkata.html": 2,
+    "llms-txt.html": 1,
+    "muscle-joint-connection-osteoarthritis.html": 1,
+    "natural-pain-relief.html": 1,
+    "non-surgical-knee-guide.html": 1,
+    "non-surgical-pain-management.html": 1,
+    "non-surgical-treatments.html": 1,
+    "osteoarthritis-clinic.html": 1,
+    "our-process.html": 1,
+    "pain-management.html": 1,
+    "panchkula.html": 1,
+    "patient-stories.html": 1,
+    "pcos-natural-treatment.html": 1,
+    "phytotherapy-knee-pain.html": 1,
+    "plant-based-muscle-healing-study.html": 1,
+    "qi-spine-vs-optm.html": 1,
+    "regenerative-medicine.html": 1,
+    "research.html": 1,
+    "sciatica-treatment.html": 1,
+    "sciatica.html": 1,
+    "services.html": 1,
+    "sitemap.html": 1,
+    "spine-pain-treatment.html": 1,
+    "terms-and-conditions.html": 1,
+    "treatments.html": 1,
+    "urinary-incontinence-clinic.html": 1,
+    "varicose-vein-relief.html": 1
   },
   "fullReport": [
+    {
+      "page": "about-us.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "advanced-phytotherapy.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "ai-pain-diagnosis-test.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "ai-powered-diagnosis.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "ai-powered-pain-management.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "avoid-knee-replacement.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "avoid-knee-surgery-protocol.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "best-slipped-disc-treatment.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "bio-musculo-index.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "biomarker-diagnostics.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "blog.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
     {
       "page": "blog/5-natural-pain-management-tips-that-work.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -439,13 +887,13 @@
       "page": "blog/ai-biomarker-testing-pain-diagnosis.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -453,13 +901,13 @@
       "page": "blog/ai-diagnostics-revolutionizing-pain-management.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -467,13 +915,13 @@
       "page": "blog/ai-pain-diagnosis-97-percent-accuracy.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -481,13 +929,13 @@
       "page": "blog/ai-pain-diagnosis-kolkata.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -495,13 +943,13 @@
       "page": "blog/ai-vs-traditional-pain-diagnosis.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -509,13 +957,13 @@
       "page": "blog/avoid-knee-surgery-naturally.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -523,13 +971,13 @@
       "page": "blog/avoid-knee-surgery-protocol.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -537,13 +985,13 @@
       "page": "blog/best-orthopedic-doctor-kolkata-your-guide-to-natural-joint-pain-relief.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -551,13 +999,13 @@
       "page": "blog/best-orthopedic-doctor-kolkata.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -565,13 +1013,13 @@
       "page": "blog/best-pain-clinic-kolkata-optm-healthcare.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -579,13 +1027,13 @@
       "page": "blog/breakthrough-research-natural-pain-management-published.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -593,13 +1041,13 @@
       "page": "blog/chandigarh-fitness-sports-injury-natural-treatment-panchkula.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -607,13 +1055,13 @@
       "page": "blog/chronic-back-pain-specialist-near-me.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -621,13 +1069,13 @@
       "page": "blog/chronic-back-pain-treatment-without-surgery.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -635,13 +1083,13 @@
       "page": "blog/chronic-knee-pain-success-rate-research.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -649,13 +1097,13 @@
       "page": "blog/chronic-pain-patient-success-stories.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -663,13 +1111,13 @@
       "page": "blog/clinical-audit-35-years-data.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -677,13 +1125,13 @@
       "page": "blog/delhi-air-pollution-joint-pain-inflammation.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -691,13 +1139,13 @@
       "page": "blog/dr-ganguly-scientist-of-the-year.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -705,13 +1153,13 @@
       "page": "blog/fibromyalgia-natural-treatment-success-stories.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -719,13 +1167,13 @@
       "page": "blog/how-long-term-pain-affects-mental-health.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -733,13 +1181,13 @@
       "page": "blog/knee-pain-non-surgical-therapy-kolkata.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -747,13 +1195,13 @@
       "page": "blog/knee-pain-phytomedicine-heals-without-surgery.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -761,13 +1209,13 @@
       "page": "blog/knee-replacement-surgery-kolkata-hidden-costs.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -775,13 +1223,13 @@
       "page": "blog/kolkata-humidity-arthritis-monsoon-pain-relief.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -789,13 +1237,13 @@
       "page": "blog/metabolic-markers-chemical-signal.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -803,13 +1251,13 @@
       "page": "blog/natural-osteoarthritis-treatment-avoid-surgery.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -817,13 +1265,13 @@
       "page": "blog/natural-osteoarthritis-treatment-success.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -831,13 +1279,13 @@
       "page": "blog/natural-pain-relief-without-surgery.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -845,13 +1293,13 @@
       "page": "blog/non-surgical-knee-pain-treatment-india.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -859,13 +1307,13 @@
       "page": "blog/panchkula-government-employees-desk-job-pain-cervical-spondylosis.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -873,13 +1321,13 @@
       "page": "blog/panchkula-standards-orthopedics.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -887,19 +1335,28 @@
       "page": "blog/patient-success-story-pain-free-living.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
     {
       "page": "blog/phytomedicine-osteoarthritis-grade-4.html",
       "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        },
         {
           "rule": "list",
           "impact": "serious",
@@ -917,15 +1374,6 @@
             "strong > li:nth-child(1)"
           ],
           "html": "<li style=\"margin-bottom:0.5rem\"><strong style=\"font-weight:700;color:#0f172a\">Personalised phytomedicine plan:</strong> Oral and topical formulations dosed for advanced inflammatory load — not a one-"
-        },
-        {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
-          "target": [
-            "select"
-          ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
         }
       ]
     },
@@ -933,19 +1381,28 @@
       "page": "blog/post-treatment-longevity-tips.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
     {
       "page": "blog/revolutionizing-pain-management-with-ai.html",
       "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        },
         {
           "rule": "list",
           "impact": "serious",
@@ -963,15 +1420,6 @@
             "strong > li:nth-child(1)"
           ],
           "html": "<li style=\"margin-bottom:0.5rem\"><strong style=\"font-weight:700;color:#0f172a\">AI report:</strong> Pattern interpretation and predicted response band, usually within 24–48 hours.</li>"
-        },
-        {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
-          "target": [
-            "select"
-          ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
         }
       ]
     },
@@ -979,13 +1427,13 @@
       "page": "blog/spinal-rehydration-science.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -993,13 +1441,13 @@
       "page": "blog/wheelchair-to-marathon-patient-success.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
-          "nodes": 1,
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
           "target": [
-            "select"
+            "a[aria-label=\"Go to homepage\"]"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     },
@@ -1007,13 +1455,787 @@
       "page": "blog/why-traditional-pain-management-fails.html",
       "violations": [
         {
-          "rule": "select-name",
-          "impact": "critical",
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "cartilage-regeneration-knee.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "cervical-spondylosis.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "chronic-back-pain-treatment.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "chronic-pain-treatment.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "clinic-for-ankle-heel-spur.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "contact-us.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "degenerative-disc-disease.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "delhi.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "dpmc-vs-optm.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "expertise.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "fibrosis-massage-safety.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "fibrosis-massage.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "fibrosis-therapy.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "frozen-shoulder-therapy.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "violations": [
+        {
+          "rule": "aria-hidden-focus",
+          "impact": "serious",
           "nodes": 1,
           "target": [
-            "select"
+            ".gap-1\\.5.mt-3.justify-center"
           ],
-          "html": "<select class=\"w-full bg-slate-50 border-slate-100 h-16 text-lg rounded-2xl focus:ring-2 focus:ring-[#00C853] px-6 appearance-none text-slate-500 font-medium cursor-pointer bg-slate-50\">"
+          "html": "<div class=\"flex justify-center items-center gap-1.5 mt-3\" aria-hidden=\"true\">"
+        },
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "jiva-ayurveda-vs-optm.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "knee-bursitis.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "knee-cartilage-damage.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "knee-cartilage-repair.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "knee-joint-degeneration-therapy.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "knee-oa-natural-treatment.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "knee-oa-reversal.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "knee-osteoarthritis.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "knee-pain-treatment.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "knee-pain.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "knee-tendonitis.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "kolkata-osteoarthritis-clinic.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "kolkata.html",
+      "violations": [
+        {
+          "rule": "aria-hidden-focus",
+          "impact": "serious",
+          "nodes": 1,
+          "target": [
+            ".mt-3.gap-1\\.5[aria-hidden=\"true\"]"
+          ],
+          "html": "<div class=\"flex justify-center items-center gap-1.5 mt-3\" aria-hidden=\"true\">"
+        },
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "llms-txt.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "muscle-joint-connection-osteoarthritis.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "natural-pain-relief.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "non-surgical-knee-guide.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "non-surgical-pain-management.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "non-surgical-treatments.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "osteoarthritis-clinic.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "our-process.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "pain-management.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "panchkula.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "patient-stories.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "pcos-natural-treatment.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "phytotherapy-knee-pain.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "plant-based-muscle-healing-study.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "qi-spine-vs-optm.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "regenerative-medicine.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "research.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "sciatica-treatment.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "sciatica.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "services.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "sitemap.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "spine-pain-treatment.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "terms-and-conditions.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "treatments.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "urinary-incontinence-clinic.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
+        }
+      ]
+    },
+    {
+      "page": "varicose-vein-relief.html",
+      "violations": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "target": [
+            "a[aria-label=\"Go to homepage\"]"
+          ],
+          "html": "<a aria-label=\"Go to homepage\" class=\"flex items-center gap-3 flex-shrink-0\" href=\"/\">"
         }
       ]
     }

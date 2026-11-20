@@ -77,7 +77,7 @@ export default function KneeJointDegenerationTherapyDelhi() {
                 className="bg-white text-teal-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-teal-50 transition-all shadow-lg flex items-center"
               >
                 <Calendar className="w-5 h-5 mr-2" />
-                Book Your Consultation Today
+                {t('footer.bookYourConsultationToday')}
               </button>
             </motion.div>
             <motion.div
@@ -111,7 +111,7 @@ export default function KneeJointDegenerationTherapyDelhi() {
             >
               <h2 className="text-2xl font-bold text-gray-900 mb-4">When the knee starts to wear — and replacement is not the first answer</h2>
               <p className="text-gray-700 leading-relaxed">
-                Knee joint degeneration is cartilage wearing thinner. Pain, stiffness, a grind, a knee that gives way on stairs. Injury, extra weight, and years of use speed it up. People from Defence Colony, GK, and Noida come in after being told "Grade 3 — start thinking replacement." Pills and gel injections buy time. They do not load-share the joint. Every OPTM clinic slows the wear, rebuilds the muscles around the knee, and keeps as many people as we can off the replacement list. Call +91-11-4059-5555.
+                Knee joint degeneration is cartilage wearing thinner. Pain, stiffness, a grind, a knee that gives way on stairs. Injury, extra weight, and years of use speed it up. People from Defence Colony, GK, and Noida come in after being told "Grade 3 — start thinking replacement." Pills and gel injections buy time. They do not load-share the joint. Every OPTM clinic slows the wear, rebuilds the muscles around the knee, and keeps as many people as we can off the replacement list. Call +91-89815-38811.
               </p>
             </motion.section>
 
@@ -348,8 +348,8 @@ export default function KneeJointDegenerationTherapyDelhi() {
                 </a>
               </div>
               <div className="grid grid-cols-3 gap-4 text-center text-sm text-teal-100">
-                <a href="tel:+911140595555" className="hover:text-white transition">Delhi: +91-11-4059-5555</a>
-                <a href="tel:+919555955595" className="hover:text-white transition">Kolkata: +91-9555-9555-95</a>
+                <a href="tel:+918981538811" className="hover:text-white transition">Delhi: +91-89815-38811</a>
+                <a href="tel:+918276995388" className="hover:text-white transition">Kolkata: +91-82769-95388</a>
                 <a href="tel:+919988623407" className="hover:text-white transition">Panchkula: +91-99886-23407</a>
               </div>
               <p className="text-teal-200 text-center mt-4 text-sm">Same protocol. Same AI. Same results. At any clinic.</p>
@@ -506,17 +506,17 @@ export default function KneeJointDegenerationTherapyDelhi() {
                   className="w-full bg-gradient-to-r from-teal-600 to-cyan-700 text-white font-bold py-4 px-6 rounded-full hover:from-teal-700 hover:to-cyan-800 transition-all shadow-lg text-lg mb-4"
                 >
                   <Calendar className="w-5 h-5 mr-2 inline" />
-                  Book Your Consultation
+                  {t('footer.bookYourConsultation')}
                 </button>
 
                 <div className="space-y-3 text-sm">
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-teal-500" />
-                    <span className="font-semibold">Delhi: <a href="tel:+911140595555" className="text-teal-700 hover:text-teal-900">+91-11-4059-5555</a></span>
+                    <span className="font-semibold">Delhi: <a href="tel:+918981538811" className="text-teal-700 hover:text-teal-900">+91-89815-38811</a></span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-teal-500" />
-                    <span className="font-semibold">Kolkata: <a href="tel:+919555955595" className="text-teal-700 hover:text-teal-900">+91-9555-9555-95</a></span>
+                    <span className="font-semibold">Kolkata: <a href="tel:+918276995388" className="text-teal-700 hover:text-teal-900">+91-82769-95388</a></span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-teal-500" />

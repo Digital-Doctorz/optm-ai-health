@@ -7,7 +7,9 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import AppointmentModal from '../components/AppointmentModal';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
+import { useLanguage } from '@/components/hooks/useLanguage';
 export default function NaturalPainReliefPage() {
+  const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   const naturalBenefits = [
@@ -312,10 +314,10 @@ export default function NaturalPainReliefPage() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
               <a href="tel:+919555955595" className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all duration-300 flex items-center justify-center">
                 <Phone className="w-5 h-5 mr-2" />
-                Call +91-9555-9555-95
+                {t('footer.callNow')}
               </a>
               <a href="tel:+919555955595" className="border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-green-700 transition-all duration-300">
-                Call Now +91-9555-9555-95
+                {t('footer.callNow')}
               </a>
             </div>
 
@@ -323,15 +325,15 @@ export default function NaturalPainReliefPage() {
             <div className="flex flex-wrap justify-center items-center gap-6 text-green-100">
               <div className="flex items-center">
                 <MapPin className="w-4 h-4 mr-1" />
-                <Link to="/delhi" className="hover:text-white">Delhi Clinic</Link>
+                <Link to="/delhi" className="hover:text-white">{t('nav.delhi')} Clinic</Link>
               </div>
               <div className="flex items-center">
                 <MapPin className="w-4 h-4 mr-1" />
-                <Link to="/kolkata" className="hover:text-white">Kolkata Clinic</Link>
+                <Link to="/kolkata" className="hover:text-white">{t('nav.kolkata')} Clinic</Link>
               </div>
               <div className="flex items-center">
                 <MapPin className="w-4 h-4 mr-1" />
-                <Link to="/panchkula" className="hover:text-white">Panchkula Clinic</Link>
+                <Link to="/panchkula" className="hover:text-white">{t('nav.panchkula')} Clinic</Link>
               </div>
             </div>
           </motion.div>

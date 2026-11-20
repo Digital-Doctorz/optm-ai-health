@@ -11,14 +11,14 @@ export default function GoogleBusinessGuide() {
     {
       name: "Delhi Clinic",
       address: "F-38, Block-F, South Extension-1, New Delhi, Delhi 110049",
-      phone: "+91-11-4059-5555",
+      phone: "+91-89815-38811",
       category: "Pain Management Clinic",
       keywords: "pain management delhi, knee pain treatment south extension, ai pain diagnosis delhi, chronic pain clinic delhi"
     },
     {
       name: "Kolkata Clinic",
       address: "145, Rash Behari Avenue, Gariahat, Kolkata, West Bengal 700029",
-      phone: "+91-9555-9555-95",
+      phone: "+91-82769-95388",
       category: "Pain Management Clinic",
       keywords: "pain management kolkata, knee osteoarthritis treatment gariahat, back pain clinic kolkata, ai diagnosis kolkata"
     },

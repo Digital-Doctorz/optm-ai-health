@@ -2,6 +2,7 @@ import React, { useRef } from "react";
 import { Link } from "react-router-dom";
 import { motion, useMotionValue, useSpring, useTransform, useReducedMotion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
+import { useLanguage } from '@/components/hooks/useLanguage';
 
 const colorVariants = {
   emerald: {
@@ -108,6 +109,7 @@ function ShineSweep() {
 }
 
 export default function OptmAdvantageCard({ index, tag, title, desc, stat, Icon, color, href, className }) {
+  const { t } = useLanguage();
   const cardStyle = colorVariants[color];
   const reduceMotion = useReducedMotion();
   const ref = useRef(null);
@@ -233,7 +235,7 @@ export default function OptmAdvantageCard({ index, tag, title, desc, stat, Icon,
                 </motion.div>
               )}
               <span className="hidden items-center gap-1 text-[11px] font-semibold text-[var(--advantage-color)] opacity-0 transition-all duration-500 group-hover:opacity-100 sm:inline-flex sm:text-xs">
-                Learn more
+                {t('common.learnMore')}
                 <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-500 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </span>
             </div>

@@ -77,7 +77,7 @@ export default function FrozenShoulderTherapyKolkata() {
         },
         {
           q: "What is the cost of the initial diagnostic assessment for frozen shoulder?",
-          a: "The initial diagnostic assessment includes a physical checkup, medical consultation, and BioMusculo Index muscle-age mapping at a flat rate. Contact +91-9555-9555-95 for current pricing."
+          a: "The initial diagnostic assessment includes a physical checkup, medical consultation, and BioMusculo Index muscle-age mapping at a flat rate. Contact +91-82769-95388 for current pricing."
         },
         {
           q: "How long does frozen shoulder treatment take at OPTM Kolkata?",

@@ -8,6 +8,7 @@ import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Users, Heart, AlertTriangle, ArrowRight
 } from 'lucide-react';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import AnswerBlock from '@/components/AnswerBlock';
 import { getFaqsForPath } from '@/seo/faq-data';
 export default function DelhiOsteoarthritisClinic() {
   const { t } = useLanguage();
@@ -96,7 +97,7 @@ export default function DelhiOsteoarthritisClinic() {
                 className="bg-white text-blue-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-50 transition-all shadow-lg flex items-center"
               >
                 <Calendar className="w-5 h-5 mr-2" />
-                Book Your Consultation Today
+                {t('footer.bookYourConsultationToday')}
               </button>
             </motion.div>
             <motion.div
@@ -114,6 +115,11 @@ export default function DelhiOsteoarthritisClinic() {
           </div>
         </div>
       </section>
+
+      {/* Self-contained answer block for AI extractability */}
+      <AnswerBlock
+        answer={<>Knee osteoarthritis is progressive cartilage wear causing pain, stiffness, and swelling. OPTM treats it non-surgically using AI biomarker diagnostics (60+ markers) to identify inflammatory drivers and phyto-molecular therapy to reduce inflammation and support cartilage repair. 89% of our patients avoid knee replacement surgery, with most feeling meaningful relief within 3-6 weeks across our Delhi, Kolkata, and Panchkula clinics.</>}
+      />
 
       {/* Main Content */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
@@ -388,8 +394,8 @@ export default function DelhiOsteoarthritisClinic() {
                 </a>
               </div>
               <div className="grid grid-cols-3 gap-4 text-center text-sm text-blue-100">
-                <a href="tel:+911140595555" className="hover:text-white transition">Delhi: +91-11-4059-5555</a>
-                <a href="tel:+919555955595" className="hover:text-white transition">Kolkata: +91-9555-9555-95</a>
+                <a href="tel:+918981538811" className="hover:text-white transition">Delhi: +91-89815-38811</a>
+                <a href="tel:+918276995388" className="hover:text-white transition">Kolkata: +91-82769-95388</a>
                 <a href="tel:+919988623407" className="hover:text-white transition">Panchkula: +91-99886-23407</a>
               </div>
               <p className="text-blue-200 text-center mt-4 text-sm">Same protocol. Same AI. Same results. At any clinic.</p>
@@ -546,17 +552,17 @@ export default function DelhiOsteoarthritisClinic() {
                   className="w-full bg-gradient-to-r from-blue-600 to-indigo-700 text-white font-bold py-4 px-6 rounded-full hover:from-blue-700 hover:to-indigo-800 transition-all shadow-lg text-lg mb-4"
                 >
                   <Calendar className="w-5 h-5 mr-2 inline" />
-                  Book Your Consultation
+                  {t('footer.bookYourConsultation')}
                 </button>
 
                 <div className="space-y-3 text-sm">
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-blue-500" />
-                    <span className="font-semibold">Delhi: <a href="tel:+911140595555" className="text-blue-700 hover:text-blue-900">+91-11-4059-5555</a></span>
+                    <span className="font-semibold">Delhi: <a href="tel:+918981538811" className="text-blue-700 hover:text-blue-900">+91-89815-38811</a></span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-blue-500" />
-                    <span className="font-semibold">Kolkata: <a href="tel:+919555955595" className="text-blue-700 hover:text-blue-900">+91-9555-9555-95</a></span>
+                    <span className="font-semibold">Kolkata: <a href="tel:+918276995388" className="text-blue-700 hover:text-blue-900">+91-82769-95388</a></span>
                   </div>
                   <div className="flex items-center text-gray-700">
                     <Phone className="w-4 h-4 mr-2 text-blue-500" />
@@ -648,7 +654,7 @@ export default function DelhiOsteoarthritisClinic() {
           "mainEntity": [
             { "@type": "Question", "name": "Can osteoarthritis be reversed without surgery in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM's phyto-molecular protocol has reversed Grade 1–3 osteoarthritis in 89% of cases. Our AI biomarker diagnostics identify exactly which inflammatory pathways are active in your joints, allowing us to target treatment precisely. Grade 4 cases are evaluated individually." } },
             { "@type": "Question", "name": "What makes OPTM's osteoarthritis treatment different in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "Unlike conventional clinics that prescribe painkillers or physiotherapy, OPTM runs 60+ biomarker tests to measure inflammation, cartilage degradation, and oxidative stress markers. We then prescribe pharmaceutical-grade phyto-molecular compounds that target these specific pathways. The result: reduced inflammation, slowed cartilage loss, and improved joint function." } },
-            { "@type": "Question", "name": "Where is the OPTM osteoarthritis clinic located in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Delhi is located in South Extension Part 1, New Delhi 110049. We serve patients from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and all Delhi areas. Call +91-11-4059-5555 for appointments." } }
+            { "@type": "Question", "name": "Where is the OPTM osteoarthritis clinic located in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Delhi is located in South Extension Part 1, New Delhi 110049. We serve patients from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and all Delhi areas. Call +91-89815-38811 for appointments." } }
           ]
         }}
       />
