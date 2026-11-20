@@ -1151,7 +1151,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'How do I book an appointment at OPTM Kolkata?',
-      answer: 'Call the booking line +91-9555-9555-95. The Gariahat clinic is open Monday to Saturday, 10:00 AM to 8:00 PM, and same-week appointments are usually available.',
+      answer: 'Call the clinic on +91-8276995388 or the booking line +91-9555-9555-95. The Gariahat clinic is open Monday to Saturday, 10:00 AM to 6:00 PM, and same-week appointments are usually available.',
     },
     {
       question: 'Do you offer spondylitis pain relief in Kolkata, and what do patients say?',
@@ -1409,7 +1409,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What are the clinic timings?',
-      answer: 'All three clinics are closed on Sunday. Delhi (South Extension) is open Monday to Saturday, 9:00 AM to 6:00 PM. Kolkata (Gariahat) is open Monday to Saturday, 10:00 AM to 8:00 PM. Panchkula (Sector 11) is open Monday to Saturday, 9:30 AM to 6:30 PM.',
+      answer: 'All three clinics are closed on Sunday. Delhi (South Extension) is open Monday to Saturday, 9:00 AM to 6:00 PM. Kolkata (Gariahat) is open Monday to Saturday, 10:00 AM to 6:00 PM. Panchkula (Sector 11) is open Monday to Saturday, 9:30 AM to 6:30 PM.',
     },
     {
       question: 'Which Kolkata areas does the Gariahat clinic serve?',

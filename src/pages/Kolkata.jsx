@@ -94,7 +94,7 @@ export default function Kolkata() {
       {/* Static, keyword-complete summary for crawlers that do not run JS. */}
       <div className="sr-only">
         <p>Knee, back and joint pain treatment in Kolkata — non-surgical care at OPTM Healthcare.</p>
-        <p>OPTM Healthcare is a pain clinic in Kolkata treating knee pain, back pain and joint pain without surgery for patients from North, South, Central, East and West Kolkata, Salt Lake, New Town, Howrah, Behala, Dum Dum and Barasat. Clinic: 145 Rash Behari Avenue, Gariahat, Kolkata 700029. Call +91-9555-9555-95.</p>
+        <p>OPTM Healthcare is a pain clinic in Kolkata treating knee pain, back pain and joint pain without surgery for patients from North, South, Central, East and West Kolkata, Salt Lake, New Town, Howrah, Behala, Dum Dum and Barasat. Clinic: 145 Rash Behari Avenue, Gariahat, Kolkata 700029. Call +91-8276995388 or the booking line +91-9555-9555-95. Monday to Saturday, 10:00 AM to 6:00 PM. Sunday closed.</p>
       </div>
 
       <div className="min-h-screen bg-white">
@@ -126,7 +126,7 @@ export default function Kolkata() {
                   { question: "Is there a non-surgical knee pain specialist in Kolkata?", answer: "Yes. OPTM's knee pain specialists in Kolkata treat knee osteoarthritis, cartilage damage and joint degeneration with AI biomarker diagnostics and phyto-molecular therapy. In our 2019–2024 cohort of 1,000+ patients advised knee replacement, 89% avoided surgery (OPTM internal audit)." },
                   { question: "Can back pain be treated in Kolkata without surgery?", answer: "Yes. OPTM provides non-surgical back pain treatment in Kolkata for chronic lower back pain, slipped disc and sciatica using AI muscle-age diagnostics and phytotherapy, with a reported 94%+ clinical success rate." },
                   { question: "Where is the OPTM Kolkata clinic located?", answer: "145 Rash Behari Avenue, Gariahat, Kolkata 700029. It is reachable from Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens, Behala, Salt Lake, New Town and Howrah." },
-                  { question: "How do I book an appointment at OPTM Kolkata?", answer: "Call the booking line +91-9555-9555-95. The Gariahat clinic is open Monday to Saturday, 10:00 AM to 8:00 PM, and same-week appointments are usually available." },
+                  { question: "How do I book an appointment at OPTM Kolkata?", answer: "Call the clinic on +91-8276995388 or the booking line +91-9555-9555-95. The Gariahat clinic is open Monday to Saturday, 10:00 AM to 6:00 PM, and same-week appointments are usually available." },
                 ]}
               />
             </div>
@@ -837,7 +837,10 @@ export default function Kolkata() {
                       >
                         <Phone className="w-5 h-5 text-emerald-600" />
                       </motion.span>
-                      <a href="tel:+919555955595" className="hover:text-emerald-700 hover:underline font-medium transition-colors">+91-9555-9555-95</a>
+                      <span>
+                        <a href="tel:+918276995388" className="hover:text-emerald-700 hover:underline font-medium transition-colors">+91-8276995388</a>
+                        <span className="block text-sm text-gray-500">Booking line +91-9555-9555-95</span>
+                      </span>
                     </p>
                     <p className="flex items-start gap-3">
                       <motion.span
@@ -846,7 +849,7 @@ export default function Kolkata() {
                       >
                         <Clock className="w-5 h-5 text-emerald-600" />
                       </motion.span>
-                      <span>Monday – Saturday: 10:00 AM – 8:00 PM (Sunday Closed)</span>
+                      <span>Monday – Saturday: 10:00 AM – 6:00 PM (Sunday Closed)</span>
                     </p>
                   </motion.div>
                   <motion.p

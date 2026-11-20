@@ -49,8 +49,8 @@ export default function ConditionPageLayout({ pageData }) {
               <a href="tel:+919555955595" className="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-full shadow-lg text-white bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 transform hover:scale-105 transition">
                 Call to Book in Kolkata
               </a>
-              <a href="tel:+919555955595" className="inline-flex items-center justify-center px-6 py-3 border-2 border-purple-600 text-base font-medium rounded-full text-purple-600 bg-white hover:bg-purple-50 transition">
-                Call (033) 4008-5555
+              <a href="tel:+918276995388" className="inline-flex items-center justify-center px-6 py-3 border-2 border-purple-600 text-base font-medium rounded-full text-purple-600 bg-white hover:bg-purple-50 transition">
+                Call +91-8276995388
               </a>
             </motion.div>
           </div>

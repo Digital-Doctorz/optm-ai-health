@@ -111,7 +111,7 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
         "@id": "https://optmhealthcare.com/locations/kolkata#clinic",
         "url": "https://optmhealthcare.com/kolkata",
         "image": "https://optmhealthcare.com/images/brand/7538caff5_dadpic.png",
-        "telephone": "+91-9555-9555-95",
+        "telephone": "+91-8276995388",
         "email": "kolkata@optmhealthcare.com",
         "currenciesAccepted": "INR",
         "medicalSpecialty": ["Pain Management Clinic", "Regenerative Medicine", "Rheumatology"],
@@ -133,7 +133,7 @@ export default function EnhancedLocalBusinessSchema({ location = "all" }) {
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
             "opens": "10:00",
-            "closes": "20:00"
+            "closes": "18:00"
           }
         ],
         "physician": [
