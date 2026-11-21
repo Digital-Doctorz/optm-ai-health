@@ -228,7 +228,7 @@ const LayoutContent = ({ children, currentPageName }) => {
             <div className="flex items-center justify-between h-14">
 
               {/* Logo */}
-              <Link to="/" aria-label={t('header.homeLinkAltText')} className="flex items-center gap-3 flex-shrink-0">
+              <Link to="/" className="flex items-center gap-3 flex-shrink-0">
                 <img
                   src="/images/brand/386566375_image.png"
                   alt={t('header.logoAltText')}

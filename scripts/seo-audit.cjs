@@ -17,34 +17,261 @@ const UTILITY_ROUTES = new Set([
 ]);
 const MIN_COMMERCIAL_WORDS = 500;
 
-// Canonical path mapping — must match src/seo/constants.js CANONICAL_PATHS exactly
+// Canonical path mapping — MUST match src/seo/constants.js CANONICAL_PATHS exactly
 // This is used to normalize internal links the same way the site's canonical URLs are generated.
 const CANONICAL_PATHS = {
+  // Core page canonicalization
   '/aboutus': '/about-us',
+  '/aboutus/': '/about-us',
   '/ourprocess': '/our-process',
+  '/ourprocess/': '/our-process',
   '/patientstories': '/patient-stories',
+  '/patientstories/': '/patient-stories',
   '/kneeosteoarthritis': '/knee-osteoarthritis',
+  '/kneeosteoarthritis/': '/knee-osteoarthritis',
   '/degenerativediscdisease': '/degenerative-disc-disease',
+  '/degenerativediscdisease/': '/degenerative-disc-disease',
   '/cervicalspondylosis': '/cervical-spondylosis',
+  '/cervicalspondylosis/': '/cervical-spondylosis',
   '/spinepaintreatment': '/spine-pain-treatment',
+  '/spinepaintreatment/': '/spine-pain-treatment',
   '/fibrosistherapy': '/fibrosis-therapy',
+  '/fibrosistherapy/': '/fibrosis-therapy',
   '/aipowereddiagnosis': '/ai-powered-diagnosis',
+  '/aipowereddiagnosis/': '/ai-powered-diagnosis',
   '/a-i-powered-diagnosis': '/ai-powered-diagnosis',
+  '/a-i-powered-diagnosis/': '/ai-powered-diagnosis',
   '/advancedphytotherapy': '/advanced-phytotherapy',
+  '/advancedphytotherapy/': '/advanced-phytotherapy',
   '/biomusculoindex': '/bio-musculo-index',
+  '/biomusculoindex/': '/bio-musculo-index',
+  '/biomuscleindex': '/bio-musculo-index',
+  '/biomuscleindex/': '/bio-musculo-index',
   '/appointmentdashboard': '/appointment-dashboard',
   '/languagetest': '/language-test',
   '/llmstxt': '/llms-txt',
   '/contactus': '/contact-us',
+  '/contactus/': '/contact-us',
   '/kneebursitis': '/knee-bursitis',
+  '/kneebursitis/': '/knee-bursitis',
   '/kneetendonitis': '/knee-tendonitis',
+  '/kneetendonitis/': '/knee-tendonitis',
   '/kneecartilagedamage': '/knee-cartilage-damage',
+  '/kneecartilagedamage/': '/knee-cartilage-damage',
   '/kneecartilagerepair': '/knee-cartilage-repair',
+  '/kneecartilagerepair/': '/knee-cartilage-repair',
   '/kneeoa-natural-treatment': '/knee-oa-natural-treatment',
-  '/kneeoa-reversal': '/knee-oa-reversal',
+  '/kneeoa-natural-treatment/': '/knee-oa-natural-treatment',
+  '/knee-oa-reversal': '/knee-oa-reversal',
+  '/knee-oa-reversal/': '/knee-oa-reversal',
   '/cartilageregenerationknee': '/cartilage-regeneration-knee',
+  '/cartilageregenerationknee/': '/cartilage-regeneration-knee',
   '/kneejoint-degeneration': '/knee-joint-degeneration-therapy',
+  '/kneejoint-degeneration/': '/knee-joint-degeneration-therapy',
   '/kneejoint-degeneration-therapy-delhi': '/knee-joint-degeneration-therapy',
+  '/kneejoint-degeneration-therapy-delhi/': '/knee-joint-degeneration-therapy',
+
+  // AI Pain Diagnosis duplicates
+  '/ai-pain-diagnosis': '/ai-powered-diagnosis',
+  '/ai-pain-diagnosis/': '/ai-powered-diagnosis',
+  '/ai-pain-diagnosis-test': '/ai-pain-diagnosis-test',
+  '/ai-pain-diagnosis-test/': '/ai-pain-diagnosis-test',
+
+  // Patient Stories duplicates
+  '/patientstories': '/patient-stories',
+  '/patientstories/': '/patient-stories',
+
+  // Advanced Phytotherapy duplicates
+  '/advancedphytotherapy': '/advanced-phytotherapy',
+  '/advancedphytotherapy/': '/advanced-phytotherapy',
+
+  // Cervical Spondylosis duplicates
+  '/cervicalspondylosis': '/cervical-spondylosis',
+  '/cervicalspondylosis/': '/cervical-spondylosis',
+
+  // Degenerative Disc Disease duplicates
+  '/degenerativediscdisease': '/degenerative-disc-disease',
+  '/degenerativediscdisease/': '/degenerative-disc-disease',
+
+  // Spine Pain Treatment duplicates
+  '/spinepaintreatment': '/spine-pain-treatment',
+  '/spinepaintreatment/': '/spine-pain-treatment',
+
+  // Fibrosis Therapy duplicates
+  '/fibrosistherapy': '/fibrosis-therapy',
+  '/fibrosistherapy/': '/fibrosis-therapy',
+
+  // Knee Osteoarthritis duplicates
+  '/kneeosteoarthritis': '/knee-osteoarthritis',
+  '/kneeosteoarthritis/': '/knee-osteoarthritis',
+
+  // Knee Joint Degeneration duplicates
+  '/kneejoint-degeneration': '/knee-joint-degeneration-therapy',
+  '/kneejoint-degeneration/': '/knee-joint-degeneration-therapy',
+  '/kneejoint-degeneration-therapy-delhi': '/knee-joint-degeneration-therapy',
+  '/kneejoint-degeneration-therapy-delhi/': '/knee-joint-degeneration-therapy',
+
+  // Knee OA Natural Treatment duplicates
+  '/kneeoa-natural-treatment': '/knee-oa-natural-treatment',
+  '/kneeoa-natural-treatment/': '/knee-oa-natural-treatment',
+  '/knee-oa-reversal': '/knee-oa-reversal',
+  '/knee-oa-reversal/': '/knee-oa-reversal',
+
+  // Cartilage Regeneration Knee duplicates
+  '/cartilageregenerationknee': '/cartilage-regeneration-knee',
+  '/cartilageregenerationknee/': '/cartilage-regeneration-knee',
+
+  // Avoid Knee Surgery Protocol duplicates
+  '/avoid-knee-surgery-protocol': '/avoid-knee-surgery-protocol',
+  '/avoid-knee-surgery-protocol/': '/avoid-knee-surgery-protocol',
+
+  // About Us duplicates
+  '/aboutus': '/about-us',
+  '/aboutus/': '/about-us',
+
+  // Our Process duplicates
+  '/ourprocess': '/our-process',
+  '/ourprocess/': '/our-process',
+
+  // Contact Us duplicates
+  '/contactus': '/contact-us',
+  '/contactus/': '/contact-us',
+
+  // Knee Bursitis duplicates
+  '/kneebursitis': '/knee-bursitis',
+  '/kneebursitis/': '/knee-bursitis',
+
+  // Knee Tendonitis duplicates
+  '/kneetendonitis': '/knee-tendonitis',
+  '/kneetendonitis/': '/knee-tendonitis',
+
+  // Knee Cartilage Damage duplicates
+  '/kneecartilagedamage': '/knee-cartilage-damage',
+  '/kneecartilagedamage/': '/knee-cartilage-damage',
+
+  // Knee Cartilage Repair duplicates
+  '/kneecartilagerepair': '/knee-cartilage-repair',
+  '/kneecartilagerepair/': '/knee-cartilage-repair',
+
+  // City suffixes - redirect to base treatment pages
+  '/best-slipped-disc-treatment-delhi': '/best-slipped-disc-treatment',
+  '/best-slipped-disc-treatment-delhi/': '/best-slipped-disc-treatment',
+  '/best-slipped-disc-treatment-kolkata': '/best-slipped-disc-treatment',
+  '/best-slipped-disc-treatment-kolkata/': '/best-slipped-disc-treatment',
+  '/best-slipped-disc-treatment-panchkula': '/best-slipped-disc-treatment',
+  '/best-slipped-disc-treatment-panchkula/': '/best-slipped-disc-treatment',
+  '/knee-joint-degeneration-therapy-delhi': '/knee-joint-degeneration-therapy',
+  '/knee-joint-degeneration-therapy-delhi/': '/knee-joint-degeneration-therapy',
+  '/knee-joint-degeneration-therapy-kolkata': '/knee-joint-degeneration-therapy',
+  '/knee-joint-degeneration-therapy-kolkata/': '/knee-joint-degeneration-therapy',
+  '/knee-joint-degeneration-therapy-panchkula': '/knee-joint-degeneration-therapy',
+  '/knee-joint-degeneration-therapy-panchkula/': '/knee-joint-degeneration-therapy',
+  '/chronic-back-pain-treatment-delhi': '/chronic-back-pain-treatment',
+  '/chronic-back-pain-treatment-delhi/': '/chronic-back-pain-treatment',
+  '/chronic-back-pain-treatment-kolkata': '/chronic-back-pain-treatment',
+  '/chronic-back-pain-treatment-kolkata/': '/chronic-back-pain-treatment',
+  '/chronic-back-pain-treatment-panchkula': '/chronic-back-pain-treatment',
+  '/chronic-back-pain-treatment-panchkula/': '/chronic-back-pain-treatment',
+  '/frozen-shoulder-therapy-delhi': '/frozen-shoulder-therapy',
+  '/frozen-shoulder-therapy-delhi/': '/frozen-shoulder-therapy',
+  '/frozen-shoulder-therapy-kolkata': '/frozen-shoulder-therapy',
+  '/frozen-shoulder-therapy-kolkata/': '/frozen-shoulder-therapy',
+  '/frozen-shoulder-therapy-panchkula': '/frozen-shoulder-therapy',
+  '/frozen-shoulder-therapy-panchkula/': '/frozen-shoulder-therapy',
+  '/fibrosis-massage-delhi': '/fibrosis-massage',
+  '/fibrosis-massage-delhi/': '/fibrosis-massage',
+  '/fibrosis-massage-kolkata': '/fibrosis-massage',
+  '/fibrosis-massage-kolkata/': '/fibrosis-massage',
+  '/fibrosis-massage-panchkula': '/fibrosis-massage',
+  '/fibrosis-massage-panchkula/': '/fibrosis-massage',
+  '/pcos-natural-treatment-delhi': '/pcos-natural-treatment',
+  '/pcos-natural-treatment-delhi/': '/pcos-natural-treatment',
+  '/pcos-natural-treatment-kolkata': '/pcos-natural-treatment',
+  '/pcos-natural-treatment-kolkata/': '/pcos-natural-treatment',
+  '/pcos-natural-treatment-panchkula': '/pcos-natural-treatment',
+  '/pcos-natural-treatment-panchkula/': '/pcos-natural-treatment',
+  '/varicose-vein-relief-delhi': '/varicose-vein-relief',
+  '/varicose-vein-relief-delhi/': '/varicose-vein-relief',
+  '/varicose-vein-relief-kolkata': '/varicose-vein-relief',
+  '/varicose-vein-relief-kolkata/': '/varicose-vein-relief',
+  '/varicose-vein-relief-panchkula': '/varicose-vein-relief',
+  '/varicose-vein-relief-panchkula/': '/varicose-vein-relief',
+  '/urinary-incontinence-clinic-delhi': '/urinary-incontinence-clinic',
+  '/urinary-incontinence-clinic-delhi/': '/urinary-incontinence-clinic',
+  '/urinary-incontinence-clinic-kolkata': '/urinary-incontinence-clinic',
+  '/urinary-incontinence-clinic-kolkata/': '/urinary-incontinence-clinic',
+  '/urinary-incontinence-clinic-panchkula': '/urinary-incontinence-clinic',
+  '/urinary-incontinence-clinic-panchkula/': '/urinary-incontinence-clinic',
+  '/clinic-for-ankle-heel-spur-delhi': '/clinic-for-ankle-heel-spur',
+  '/clinic-for-ankle-heel-spur-delhi/': '/clinic-for-ankle-heel-spur',
+  '/clinic-for-ankle-heel-spur-kolkata': '/clinic-for-ankle-heel-spur',
+  '/clinic-for-ankle-heel-spur-kolkata/': '/clinic-for-ankle-heel-spur',
+  '/clinic-for-ankle-heel-spur-panchkula': '/clinic-for-ankle-heel-spur',
+  '/clinic-for-ankle-heel-spur-panchkula/': '/clinic-for-ankle-heel-spur',
+  '/sciatica-treatment-delhi': '/sciatica-treatment',
+  '/sciatica-treatment-delhi/': '/sciatica-treatment',
+  '/sciatica-treatment-kolkata': '/sciatica-treatment',
+  '/sciatica-treatment-kolkata/': '/sciatica-treatment',
+  '/sciatica-treatment-panchkula': '/sciatica-treatment',
+  '/sciatica-treatment-panchkula/': '/sciatica-treatment',
+
+  // Pain management city routes → city hubs
+  '/pain-management-delhi': '/delhi',
+  '/pain-management-delhi/': '/delhi',
+  '/pain-management-kolkata': '/kolkata',
+  '/pain-management-kolkata/': '/kolkata',
+  '/pain-management-panchkula': '/panchkula',
+  '/pain-management-panchkula/': '/panchkula',
+
+  // Del Osteoarthritis clinic
+  '/delhi-osteoarthritis-clinic': '/osteoarthritis-clinic',
+  '/delhi-osteoarthritis-clinic/': '/osteoarthritis-clinic',
+
+  // Dr Apurba Ganguly
+  '/dr-apurba-ganguly': '/about-us',
+  '/dr-apurba-ganguly/': '/about-us',
+  '/Dr-Apurba-Ganguly': '/about-us',
+  '/Dr-Apurba-Ganguly/': '/about-us',
+
+  // Rheumatoid arthritis relief
+  '/rheumatoid-arthritis-relief-delhi': '/treatments',
+  '/rheumatoid-arthritis-relief-delhi/': '/treatments',
+  '/rheumatoid-arthritis-relief-kolkata': '/treatments',
+  '/rheumatoid-arthritis-relief-kolkata/': '/treatments',
+  '/rheumatoid-arthritis-relief-panchkula': '/treatments',
+  '/rheumatoid-arthritis-relief-panchkula/': '/treatments',
+
+  // Migraine specialist/treatment
+  '/migraine-specialist-delhi': '/delhi',
+  '/migraine-specialist-delhi/': '/delhi',
+  '/migraine-specialist-kolkata': '/kolkata',
+  '/migraine-specialist-kolkata/': '/kolkata',
+  '/migraine-specialist-panchkula': '/panchkula',
+  '/migraine-specialist-panchkula/': '/panchkula',
+  '/migraine-treatment-delhi': '/delhi',
+  '/migraine-treatment-delhi/': '/delhi',
+  '/migraine-treatment-kolkata': '/kolkata',
+  '/migraine-treatment-kolkata/': '/kolkata',
+  '/migraine-treatment-panchkula': '/panchkula',
+  '/migraine-treatment-panchkula/': '/panchkula',
+
+  // Knee pain treatment panchkula
+  '/knee-pain-treatment-panchkula': '/knee-joint-degeneration-therapy',
+  '/knee-pain-treatment-panchkula/': '/knee-joint-degeneration-therapy',
+
+  // Knee joint degeneration
+  '/knee-joint-degeneration': '/knee-joint-degeneration-therapy',
+  '/knee-joint-degeneration/': '/knee-joint-degeneration-therapy',
+
+  // Mohali variants
+  '/mohali': '/panchkula',
+  '/mohali/': '/panchkula',
+  '/Mohali': '/panchkula',
+  '/Mohali/': '/panchkula',
+  '/MOHALI': '/panchkula',
+  '/MOHALI/': '/panchkula',
+  '/pain-management-Mohali': '/panchkula',
+  '/pain-management-MOHALI': '/panchkula',
 };
 
 /**

@@ -18,7 +18,7 @@ export default function LanguageSelector() {
       <DropdownMenuTrigger asChild>
         <button
           className="flex items-center gap-1.5 px-2.5 py-1.5 bg-slate-50 hover:bg-slate-100 rounded-lg transition-all duration-300 border border-slate-200 hover:border-green-500 group"
-          aria-label="Change language"
+          aria-label={`Change language: ${currentLanguage?.nativeName || 'English'}`}
         >
           <Globe className="w-3.5 h-3.5 text-green-600 group-hover:rotate-12 transition-transform" />
           <span className="text-[10px] font-black uppercase tracking-widest text-slate-600">

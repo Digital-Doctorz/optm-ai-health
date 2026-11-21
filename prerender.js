@@ -248,8 +248,8 @@ async function prerender() {
     if (!browserPromise || !browser || !browser.connected) {
       browserPromise = (async () => {
         try {
-          if (browser) await browser.close().catch(() => {});
-        } catch (e) {}
+          if (browser) await browser.close().catch(() => { });
+        } catch (e) { }
         browser = await launchBrowser();
         return browser;
       })();
@@ -283,12 +283,12 @@ async function prerender() {
   // PascalCase duplicates). Render each canonical URL exactly once.
   const queue = [];
   const queuedPaths = new Set();
-  
+
   for (const route of routes) {
     const canonical = route.path === '/' ? '/' : toCanonicalPath(normalizePath(route.path));
     if (queuedPaths.has(canonical)) continue;
     queuedPaths.add(canonical);
-    
+
     const routePath = canonical === '/' ? '/' : canonical;
     let filePath;
     if (routePath === '/') {
@@ -296,33 +296,7 @@ async function prerender() {
     } else {
       filePath = path.resolve(distDir, `${toCanonicalPath(routePath).replace(/^\//, '')}.html`);
     }
-    
-    // Skip routes that already have a valid prerendered file.
-    // We check for actual rendered content (not the Vite shell). A valid prerendered
-    // page has the MetaTagsManager-injected metadata OR the route-specific schema.
-    // The Vite shell has <main> and is large (>50KB) but lacks route-specific metadata.
-    if (fs.existsSync(filePath) && fs.statSync(filePath).size > 50000) {
-      const existingHtml = fs.readFileSync(filePath, 'utf8');
-      // Check for route-specific metadata/schema (injected by prerender pipeline)
-      // The Vite shell only has generic meta tags, not route-specific ones
-      const hasRouteMetadata = existingHtml.includes('data-meta-manager') || 
-                               existingHtml.includes('application/ld+json') ||
-                               existingHtml.includes('data-page-path');
-      
-      // Special case: index.html with the generic shell title means it hasn't been prerendered yet
-      // (the Vite shell happens to have data-meta-manager and ld+json but they're generic)
-      const isShellIndexHtml = filePath.includes('index.html') && 
-          existingHtml.includes('<title>OPTM Healthcare | Non-Surgical Pain Management Clinics in India</title>');
-      
-      if (isShellIndexHtml) {
-        // This is the unmodified Vite shell - don't skip, let it be re-rendered
-      } else if (hasRouteMetadata) {
-        skippedCount += 1;
-        continue;
-      }
-      // Otherwise fall through to re-render
-    }
-    
+
     if (canonical !== normalizePath(route.path)) {
       queue.push({ ...route, path: canonical });
     } else {
@@ -406,7 +380,7 @@ async function prerender() {
         });
 
         // Wait for React to mount
-        await page.waitForSelector('#root > *', { timeout: 10000 }).catch(() => {});
+        await page.waitForSelector('#root > *', { timeout: 10000 }).catch(() => { });
 
         // Settle React + MetaTagsManager effects
         await new Promise((r) => setTimeout(r, RENDER_SETTLE_MS));
@@ -431,7 +405,7 @@ async function prerender() {
         if (renderResult.hasErrorBoundary) {
           console.warn(`  ⚠ [W${workerId}] ${routePath} — error boundary detected; reloading once`);
           await page.reload({ waitUntil: 'domcontentloaded', timeout: 30000 });
-          await page.waitForSelector('#root > *', { timeout: 10000 }).catch(() => {});
+          await page.waitForSelector('#root > *', { timeout: 10000 }).catch(() => { });
           await new Promise((r) => setTimeout(r, RENDER_SETTLE_MS));
           renderResult = await page.evaluate(() => {
             const root = document.getElementById('root');
@@ -517,12 +491,17 @@ async function prerender() {
         successCount += 1;
 
       } catch (err) {
-        errorCount += 1;
-        errors.push({ path: routePath, error: err.message });
-        console.error(`  ✗ [W${workerId}] ${routePath}: ${err.message}`);
+        if (!route._retried) {
+          console.warn(`  ⚠ [W${workerId}] Retrying ${routePath} in fresh page: ${err.message.split('\n')[0]}`);
+          queue.push({ ...route, _retried: true });
+        } else {
+          errorCount += 1;
+          errors.push({ path: routePath, error: err.message });
+          console.error(`  ✗ [W${workerId}] ${routePath}: ${err.message}`);
+        }
       } finally {
         if (page) {
-          await page.close().catch(() => {});
+          await page.close().catch(() => { });
         }
         await new Promise((r) => setTimeout(r, 150));
       }
@@ -538,7 +517,7 @@ async function prerender() {
     process.exitCode = 1;
   } finally {
     if (browser) {
-      await browser.close().catch(() => {});
+      await browser.close().catch(() => { });
     }
     server.close();
   }
@@ -569,7 +548,7 @@ async function prerender() {
   if (errorCount > 0 || missingFiles.length > 0 || writtenFiles.size < expectedFileCount) {
     console.error(
       `✗ Pre-render incomplete — ${writtenFiles.size}/${expectedFileCount} expected files written, ` +
-        `${errorCount} route error(s), ${missingFiles.length} missing file(s).`
+      `${errorCount} route error(s), ${missingFiles.length} missing file(s).`
     );
     process.exit(1);
   }

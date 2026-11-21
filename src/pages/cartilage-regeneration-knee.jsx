@@ -220,6 +220,7 @@ export default function CartilageRegenerationKnee() {
               ["/knee-oa-natural-treatment", "OA Natural Treatment"],
               ["/avoid-knee-replacement", "Avoid Knee Replacement"],
               ["/phytotherapy-knee-pain", "Phytotherapy for Knee Pain"],
+              ["/phytotherapy-side-effects", "Safety Profile"],
               ["/knee-cartilage-damage", "Cartilage Damage (Clinical)"],
               ["/advanced-phytotherapy", "Phytotherapy Science"],
             ].map(([href, label]) => (

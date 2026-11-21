@@ -271,6 +271,25 @@ export default function KneePainHub() {
       />
 
 
+      {/* Silo Links */}
+      <section className="py-12 bg-gray-50">
+        <div className="max-w-4xl mx-auto px-4 text-center">
+          <p className="text-gray-500 text-sm mb-4">Explore related guides</p>
+          <div className="flex flex-wrap justify-center gap-3">
+            {[
+              ["/non-surgical-knee-guide", "Non-Surgical Knee Guide"],
+              ["/knee-osteoarthritis", "Knee Osteoarthritis"],
+              ["/cartilage-regeneration-knee", "Cartilage Regeneration"],
+              ["/phytotherapy-knee-pain", "Phytotherapy Science"],
+              ["/phytotherapy-side-effects", "Safety Profile"],
+              ["/avoid-knee-replacement", "Avoid Knee Replacement"],
+            ].map(([href, label]) => (
+              <Link key={href} to={href} className="px-4 py-2 bg-blue-50 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-100 border border-blue-200 transition-colors">{label}</Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="py-20 bg-gradient-to-r from-blue-600 to-blue-800 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl font-bold mb-4">Find Out If Your Knee Can Heal Without Surgery</h2>

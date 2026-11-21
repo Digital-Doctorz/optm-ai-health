@@ -381,6 +381,7 @@ export default function AvoidKneeReplacement() {
               ["/knee-oa-natural-treatment", "OA Natural Treatment"],
               ["/cartilage-regeneration-knee", "Cartilage Regeneration"],
               ["/phytotherapy-knee-pain", "Phytotherapy Science"],
+              ["/phytotherapy-side-effects", "Safety Profile"],
               ["/knee-pain-treatment", "Delhi Clinic"],
               ["/avoid-knee-surgery-protocol", "Surgery Avoidance Protocol"],
             ].map(([href, label]) => (

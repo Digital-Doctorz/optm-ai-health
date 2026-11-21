@@ -230,7 +230,7 @@ export default function NonSurgicalPainManagementPage() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <p className="text-gray-500 text-sm mb-4">Related conditions we treat</p>
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/spine-pain-treatment", "Spine Pain"], ["/cervical-spondylosis", "Cervical Spondylosis"], ["/fibrosis-therapy", "Fibrosis Therapy"], ["/qi-spine-vs-optm", "QI Spine vs OPTM"], ["/dpmc-vs-optm", "DPMC vs OPTM"], ["/jiva-ayurveda-vs-optm", "Jiva vs OPTM"]].map(([href, label]) => (
+            {[["/knee-osteoarthritis", "Knee Osteoarthritis"], ["/spine-pain-treatment", "Spine Pain"], ["/cervical-spondylosis", "Cervical Spondylosis"], ["/fibrosis-therapy", "Fibrosis Therapy"], ["/phytotherapy-side-effects", "Phytotherapy Safety"], ["/qi-spine-vs-optm", "QI Spine vs OPTM"], ["/dpmc-vs-optm", "DPMC vs OPTM"], ["/jiva-ayurveda-vs-optm", "Jiva vs OPTM"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-green-50 text-green-700 rounded-full text-sm font-medium hover:bg-green-100 border border-green-200 transition-colors">
                 {label}
               </Link>

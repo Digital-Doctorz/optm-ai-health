@@ -222,7 +222,7 @@ export default function AwardsCarousel({
         </div>
 
         {/* Mobile Pagination Indicator Dots */}
-        <div className="flex justify-center items-center gap-1.5 mt-3" aria-hidden="true">
+        <div className="flex justify-center items-center gap-1.5 mt-3">
           {awards.map((_, index) => (
             <button
               key={index}
