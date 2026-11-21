@@ -1,10 +1,6 @@
 # WWW → non-WWW canonicalization (must be first for proper canonical signals)
 https://www.optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
 
-# HTTP → HTTPS (fallback in case Netlify's force HTTPS is off)
-http://optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
-http://www.optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
-
 # Legacy Subdomains → Canonical Root
 https://oir.optmhealthcare.com/*  https://optmhealthcare.com/  301!
 http://oir.optmhealthcare.com/*  https://optmhealthcare.com/  301!
@@ -202,7 +198,6 @@ http://oir.optmhealthcare.com/*  https://optmhealthcare.com/  301!
 # ============================================================
 # AI PAIN DIAGNOSIS TEST DUPLICATES
 # ============================================================
-/ai-pain-diagnosis-test /ai-pain-diagnosis-test 301!
 /ai-pain-diagnosis-test/ /ai-pain-diagnosis-test 301!
 
 # ============================================================
@@ -277,7 +272,6 @@ http://oir.optmhealthcare.com/*  https://optmhealthcare.com/  301!
 # ============================================================
 /kneeoa-natural-treatment /knee-oa-natural-treatment 301!
 /kneeoa-natural-treatment/ /knee-oa-natural-treatment 301!
-/knee-oa-reversal /knee-oa-reversal 301!
 /knee-oa-reversal/ /knee-oa-reversal 301!
 
 # ============================================================
@@ -289,7 +283,6 @@ http://oir.optmhealthcare.com/*  https://optmhealthcare.com/  301!
 # ============================================================
 # AVOID KNEE SURGERY PROTOCOL DUPLICATES
 # ============================================================
-/avoid-knee-surgery-protocol /avoid-knee-surgery-protocol 301!
 /avoid-knee-surgery-protocol/ /avoid-knee-surgery-protocol 301!
 
 # ============================================================
