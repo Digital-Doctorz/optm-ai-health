@@ -47,11 +47,10 @@ export function toAreaServed(values = []) {
   return values.map(areaServedEntity);
 }
 
-// The /kolkata hub targets everyone in the city living with knee, back or joint
-// pain — not only the Gariahat clinic catchment. These entities drive the
-// page-level `about` graph so AI answer engines and Google understand the
-// city-wide scope.
-const KOLKATA_PAIN_CONDITIONS = [
+// Core pain conditions treated by OPTM across its clinic locations.
+// These entities drive the page-level `about` graph so AI answer engines
+// and Google understand the scope of clinical treatment.
+const COMMON_PAIN_CONDITIONS = [
   { '@type': 'MedicalCondition', name: 'Knee Pain', alternateName: 'Gonarthralgia' },
   { '@type': 'MedicalCondition', name: 'Back Pain', alternateName: 'Dorsalgia' },
   { '@type': 'MedicalCondition', name: 'Joint Pain', alternateName: 'Arthralgia' },
@@ -62,6 +61,7 @@ const KOLKATA_PAIN_CONDITIONS = [
   { '@type': 'MedicalCondition', name: 'Cervical Spondylosis' },
   { '@type': 'MedicalCondition', name: 'Frozen Shoulder', alternateName: 'Adhesive Capsulitis' },
 ];
+const KOLKATA_PAIN_CONDITIONS = COMMON_PAIN_CONDITIONS;
 
 /* ----------------------------- Organization ----------------------------- */
 
@@ -196,11 +196,11 @@ export function getWebPageSchema(path, pageData = {}) {
     pageSchema.mainEntity = { '@type': 'Dataset' };
   }
 
-  // City hub: the primary entity speaks to the whole of Kolkata, not just the
-  // Gariahat neighbourhood where the clinic sits.
+  // City hubs: primary entity speaks to the entire metro/region,
+  // connecting patients to the respective clinic entity.
   if (p === '/kolkata') {
     const kolkata = CLINICS.kolkata;
-    pageSchema.about = KOLKATA_PAIN_CONDITIONS;
+    pageSchema.about = COMMON_PAIN_CONDITIONS;
     pageSchema.audience = {
       '@type': 'Patient',
       audienceType: 'Adults across Kolkata living with knee pain, back pain or joint pain',
@@ -209,6 +209,43 @@ export function getWebPageSchema(path, pageData = {}) {
     pageSchema.areaServed = toAreaServed(kolkata.areaServed);
     pageSchema.provider = { '@id': `${SITE_BASE_URL}/${kolkata.pageSlug}#clinic` };
     pageSchema.mainEntity = { '@id': `${SITE_BASE_URL}/${kolkata.pageSlug}#clinic` };
+  }
+
+  if (p === '/delhi') {
+    const delhi = CLINICS.delhi;
+    pageSchema.about = COMMON_PAIN_CONDITIONS;
+    pageSchema.audience = {
+      '@type': 'Patient',
+      audienceType: 'Adults across Delhi NCR living with knee pain, back pain or joint pain',
+      geographicArea: { '@type': 'AdministrativeArea', name: 'Delhi NCR' },
+    };
+    pageSchema.areaServed = toAreaServed(delhi.areaServed);
+    pageSchema.provider = { '@id': `${SITE_BASE_URL}/${delhi.pageSlug}#clinic` };
+    pageSchema.mainEntity = { '@id': `${SITE_BASE_URL}/${delhi.pageSlug}#clinic` };
+  }
+
+  if (p === '/panchkula') {
+    const panchkula = CLINICS.panchkula;
+    pageSchema.about = COMMON_PAIN_CONDITIONS;
+    pageSchema.audience = {
+      '@type': 'Patient',
+      audienceType: 'Adults across Chandigarh Tricity living with knee pain, back pain or joint pain',
+      geographicArea: { '@type': 'AdministrativeArea', name: 'Chandigarh Tricity' },
+    };
+    pageSchema.areaServed = toAreaServed(panchkula.areaServed);
+    pageSchema.provider = { '@id': `${SITE_BASE_URL}/${panchkula.pageSlug}#clinic` };
+    pageSchema.mainEntity = { '@id': `${SITE_BASE_URL}/${panchkula.pageSlug}#clinic` };
+  }
+
+  if (p === '/about-us') {
+    pageSchema['@type'] = ['AboutPage', 'MedicalWebPage', 'WebPage'];
+    pageSchema.about = {
+      '@type': 'Physician',
+      name: PHYSICIAN.name,
+      jobTitle: PHYSICIAN.jobTitle,
+      url: PHYSICIAN.url,
+      sameAs: PHYSICIAN.sameAs,
+    };
   }
 
   return pageSchema;
@@ -329,9 +366,9 @@ export function getClinicSchema(locationKey) {
     kolkata:
       `${c.shortName} — Non-surgical knee pain, back pain and joint pain treatment for the whole of Kolkata. AI-powered 60+ biomarker diagnostics and evidence-based phyto-molecular therapy with an 89%+ surgery avoidance rate. Patients travel to the Gariahat clinic from North, South, Central, East and West Kolkata, Salt Lake, New Town, Howrah and across West Bengal.`,
     delhi:
-      `${c.shortName} — AI-powered diagnostics and evidence-based non-surgical pain treatment. 89%+ surgery avoidance rate.`,
+      `${c.shortName} — Non-surgical knee pain, back pain and joint pain clinic in South Extension, New Delhi. AI-powered 60+ biomarker diagnostics and evidence-based phyto-molecular therapy with an 89%+ surgery avoidance rate. Serving patients across New Delhi, South Delhi, Gurgaon, Noida, Faridabad and Delhi NCR.`,
     panchkula:
-      `${c.shortName} — AI-powered diagnostics and evidence-based non-surgical pain treatment. 89%+ surgery avoidance rate.`,
+      `${c.shortName} — Non-surgical pain management and joint regeneration clinic in Sector 11, Panchkula. AI-guided root-cause diagnostics and phyto-molecular therapy with an 89%+ surgery avoidance rate. Serving patients across Panchkula, Chandigarh, Mohali, Zirakpur and the Tricity region.`,
   };
   return {
     '@context': 'https://schema.org',
@@ -807,6 +844,51 @@ export const CONDITION_SCHEMA_MAP = {
 };
 
 export const PROCEDURE_SCHEMA_MAP = {
+  '/delhi': {
+    name: 'Non-Surgical Knee, Back & Spine Pain Treatment in Delhi NCR',
+    description:
+      'Non-surgical protocol for chronic knee pain, back pain, slipped disc and osteoarthritis in Delhi. AI-powered 60+ biomarker panel detects the biochemical root cause, followed by personalized phyto-molecular therapy without surgery or steroids.',
+    areaServed: [
+      'New Delhi',
+      'Delhi NCR',
+      'South Delhi',
+      'Central Delhi',
+      'West Delhi',
+      'North Delhi',
+      'East Delhi',
+      'South Extension',
+      'Hauz Khas',
+      'Greater Kailash',
+      'Saket',
+      'Lajpat Nagar',
+      'Vasant Kunj',
+      'Dwarka',
+      'Gurgaon',
+      'Noida',
+      'Greater Noida',
+      'Faridabad',
+      'Ghaziabad',
+    ],
+  },
+  '/panchkula': {
+    name: 'Non-Surgical Pain Management & Arthritis Treatment in Panchkula & Chandigarh',
+    description:
+      'Root-cause non-surgical treatment for knee joint degeneration, sciatica, cervical spondylosis and chronic pain in Panchkula. AI-guided diagnostics and phyto-molecular therapy restore mobility without surgery.',
+    areaServed: [
+      'Panchkula',
+      'Chandigarh',
+      'Mohali',
+      'Zirakpur',
+      'Kharar',
+      'Pinjore',
+      'Kalka',
+      'Ambala',
+      'Dera Bassi',
+      'Sector 11 Panchkula',
+      'Sector 7 Panchkula',
+      'Mansa Devi Complex',
+    ],
+  },
   '/kolkata': {
     name: 'Non-Surgical Knee, Back & Joint Pain Treatment in Kolkata',
     description:
