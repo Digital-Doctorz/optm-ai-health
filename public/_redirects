@@ -12,8 +12,10 @@ http://oir.optmhealthcare.com/*  https://optmhealthcare.com/  301!
 # ============================================================
 # TRAILING SLASH CANONICALIZATION (remove trailing slash)
 # ============================================================
-# Note: Netlify processes these before SPA fallback
-/*/  /:splat  301!
+# NOTE: Do NOT add a blanket "/*/  /:splat  301!" rule here.
+# Netlify normalises it to match EVERY path and rewrites it to the
+# identical URL, producing an infinite self-redirect (site-wide 301 loop).
+# Trailing-slash variants are handled by the explicit per-path rules below.
 
 # ============================================================
 # LEGACY PASCALCASE / OLD ROUTES → KEBAB-CASE CANONICAL
