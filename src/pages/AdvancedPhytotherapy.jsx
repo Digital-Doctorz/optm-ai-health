@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Leaf, Shield, Target, Award, CheckCircle, ArrowRight, Sparkles, Heart, Activity, Microscope } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -534,6 +534,16 @@ export default function AdvancedPhytotherapyPage() {
                 </div>
               </div>
             </motion.div>
+          </div>
+
+          <div className="mt-12 text-center">
+            <Link
+              to="/phytotherapy-side-effects"
+              className="inline-flex items-center gap-2 px-6 py-3 bg-white text-emerald-800 font-semibold rounded-xl border border-emerald-200 hover:border-emerald-300 shadow-sm hover:shadow transition-all text-sm"
+            >
+              <span>View Full Phytotherapy Side Effects &amp; Safety Profile</span>
+              <ArrowRight className="w-4 h-4 text-emerald-600" />
+            </Link>
           </div>
         </div>
       </section>

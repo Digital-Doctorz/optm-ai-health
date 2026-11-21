@@ -85,7 +85,7 @@ export default function PhytotherapySideEffects() {
                 onClick={() => setIsBookingModalOpen(true)}
                 className="bg-emerald-500 hover:bg-emerald-400 text-gray-950 font-bold px-8 py-3.5 rounded-xl shadow-lg transition-colors text-sm sm:text-base"
               >
-                Book Safety Screening Assessment (₹1,800)
+                Book Safety Screening Assessment
               </button>
               <Link 
                 to="/phytotherapy-knee-pain" 

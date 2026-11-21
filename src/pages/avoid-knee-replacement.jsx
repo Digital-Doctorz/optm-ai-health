@@ -272,7 +272,7 @@ export default function AvoidKneeReplacement() {
                 </tr>
                 <tr className="bg-emerald-50/40 border-t-2 border-emerald-500">
                   <td className="p-3.5 font-bold text-emerald-950">OPTM Phyto-Molecular Protocol</td>
-                  <td className="p-3.5 font-bold text-emerald-900">₹1,800 consultation; fraction of TKR surgery cost</td>
+                  <td className="p-3.5 font-bold text-emerald-900">Fraction of TKR surgery cost; outpatient protocol without hospital admission</td>
                   <td className="p-3.5 font-semibold text-emerald-900">0 days (100% outpatient)</td>
                   <td className="p-3.5 font-semibold text-emerald-900">Active during treatment</td>
                   <td className="p-3.5 font-bold text-emerald-800">0 serious adverse events (100,000+ patients)</td>

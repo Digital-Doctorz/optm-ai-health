@@ -1,7 +1,19 @@
 # WWW → non-WWW canonicalization (must be first for proper canonical signals)
 https://www.optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
 
-# Legacy PascalCase / old routes (keep)
+# HTTP → HTTPS (fallback in case Netlify's force HTTPS is off)
+http://optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
+http://www.optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
+
+# ============================================================
+# TRAILING SLASH CANONICALIZATION (remove trailing slash)
+# ============================================================
+# Note: Netlify processes these before SPA fallback
+/*/  /:splat  301!
+
+# ============================================================
+# LEGACY PASCALCASE / OLD ROUTES → KEBAB-CASE CANONICAL
+# ============================================================
 /AboutUs  /about-us  301!
 /OurProcess  /our-process  301!
 /PatientStories  /patient-stories  301!
@@ -32,7 +44,9 @@ https://www.optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
 /BioMuscleIndex  /bio-musculo-index  301!
 /Home  /  301!
 
-# Soft-404 gaps (GSC)
+# ============================================================
+# SOFT-404 GAPS (GSC) → CANONICAL
+# ============================================================
 /home  /  301!
 /home/  /  301!
 /index.php  /  301!
@@ -44,28 +58,41 @@ https://www.optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
 /kneeosteoarthritis  /knee-osteoarthritis  301!
 /kneeosteoarthritis/  /knee-osteoarthritis  301!
 
-# Blog query rule: preserve the slug and discard the legacy route
-/blog-post slug=:slug  /blog/:slug  301
-/blog-post/ slug=:slug  /blog/:slug  301
-/Blog-Post slug=:slug  /blog/:slug  301
-/Blog-Post/ slug=:slug  /blog/:slug  301
+# ============================================================
+# BLOG QUERY PARAMETER CANONICALIZATION
+# Legacy /blog-post?slug=xxx → /blog/xxx
+# ============================================================
+/blog-post slug=:slug  /blog/:slug  301!
+/blog-post/ slug=:slug  /blog/:slug  301!
+/Blog-Post slug=:slug  /blog/:slug  301!
+/Blog-Post/ slug=:slug  /blog/:slug  301!
 
-# ServiceDetail: trailing ? strips legacy query strings (best effort)
+# Also handle /blog?slug=xxx → /blog/xxx
+/blog slug=:slug  /blog/:slug  301!
+/blog/ slug=:slug  /blog/:slug  301!
+
+# ============================================================
+# SERVICE DETAIL: LEGACY QUERY STRINGS
+# ============================================================
 /ServiceDetail  /services?  301!
 /ServiceDetail/  /services?  301!
 /servicedetail  /services?  301!
 /servicedetail/  /services?  301!
 
-# Legacy routes that should remain real 404s
+# ============================================================
+# LEGACY ROUTES THAT SHOULD REMAIN REAL 404S (internal/admin)
+# ============================================================
 /AppointmentDashboard  /404.html  404!
 /AppointmentDashboard/  /404.html  404!
 /LanguageTest  /404.html  404!
 /LanguageTest/  /404.html  404!
 
-# Bare Mohali city hub (was 404) → Panchkula clinic
+# ============================================================
+# MOHALI CITY HUB (was 404) → PANCHKULA CLINIC
+# ============================================================
 /mohali /panchkula 301!
 /mohali/ /panchkula 301!
-# Case variants (Netlify matching is case-sensitive; /Mohali was 404)
+# Case variants (Netlify matching is case-sensitive)
 /Mohali /panchkula 301!
 /Mohali/ /panchkula 301!
 /MOHALI /panchkula 301!
@@ -98,7 +125,9 @@ https://www.optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
 /rheumatoid-arthritis-relief-kolkata /treatments 301!
 /rheumatoid-arthritis-relief-delhi /treatments 301!
 
-# Missing city/treatment aliases
+# ============================================================
+# MISSING CITY/TREATMENT ALIASES
+# ============================================================
 /migraine-specialist-delhi /delhi 301!
 /migraine-specialist-kolkata /kolkata 301!
 /migraine-specialist-panchkula /panchkula 301!
@@ -112,7 +141,10 @@ https://www.optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
 /urinary-incontinence-clinic-mohali /urinary-incontinence-clinic 301!
 /varicose-vein-relief-mohali /varicose-vein-relief 301!
 
-# Legacy city-suffixed treatment URLs → base routes (files renamed; SPA has no -delhi keys)
+# ============================================================
+# LEGACY CITY-SUFFIXED TREATMENT URLS → BASE ROUTES
+# (Files renamed; SPA has no -delhi/-kolkata/-panchkula keys)
+# ============================================================
 /delhi-osteoarthritis-clinic /osteoarthritis-clinic 301!
 /best-slipped-disc-treatment-delhi /best-slipped-disc-treatment 301!
 /best-slipped-disc-treatment-kolkata /best-slipped-disc-treatment 301!
@@ -139,20 +171,165 @@ https://www.optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
 /clinic-for-ankle-heel-spur-panchkula /clinic-for-ankle-heel-spur 301!
 /sciatica-treatment-panchkula /sciatica-treatment 301!
 
-# Retired pain-management-{city} routes (were 404) -> city clinic hubs
+# ============================================================
+# RETIRED PAIN-MANAGEMENT-{CITY} ROUTES (were 404) → CITY CLINIC HUBS
+# ============================================================
 /pain-management-delhi /delhi 301!
 /pain-management-kolkata /kolkata 301!
 /pain-management-panchkula /panchkula 301!
 
-# Orphan static duplicate of the phytomedicine blog post -> canonical post
+# ============================================================
+# ORPHAN STATIC DUPLICATE OF PHYTOMEDICINE BLOG POST → CANONICAL POST
+# ============================================================
 /knee-phytomedicine.html /blog/knee-pain-phytomedicine-heals-without-surgery 301!
 /knee-phytomedicine /blog/knee-pain-phytomedicine-heals-without-surgery 301!
 
-# Naive PascalCase -> kebab artifact (React Router only serves the kebab path)
+# ============================================================
+# NAIVE PASCALCASE -> KEBAB ARTIFACT (React Router only serves kebab path)
+# ============================================================
 /a-i-powered-diagnosis /ai-powered-diagnosis 301!
 
-# Missing assets to real 404 (not SPA shell)
+# ============================================================
+# AI PAIN DIAGNOSIS TEST DUPLICATES
+# ============================================================
+/ai-pain-diagnosis-test /ai-pain-diagnosis-test 301!
+/ai-pain-diagnosis-test/ /ai-pain-diagnosis-test 301!
+
+# ============================================================
+# AIPoweredDiagnosis DUPLICATE VARIANTS → CANONICAL
+# ============================================================
+/aipowereddiagnosis /ai-powered-diagnosis 301!
+/aipowereddiagnosis/ /ai-powered-diagnosis 301!
+/ai-pain-diagnosis /ai-powered-diagnosis 301!
+/ai-pain-diagnosis/ /ai-powered-diagnosis 301!
+
+# ============================================================
+# PATIENT STORIES DUPLICATES
+# ============================================================
+/patientstories /patient-stories 301!
+/patientstories/ /patient-stories 301!
+
+# ============================================================
+# BIO-MUSCULO-INDEX DUPLICATES
+# ============================================================
+/biomusculoindex /bio-musculo-index 301!
+/biomusculoindex/ /bio-musculo-index 301!
+/bio-musculo-index/ /bio-musculo-index 301!
+/biomuscleindex /bio-musculo-index 301!
+/biomuscleindex/ /bio-musculo-index 301!
+
+# ============================================================
+# ADVANCED PHYTOTHERAPY DUPLICATES
+# ============================================================
+/advancedphytotherapy /advanced-phytotherapy 301!
+/advancedphytotherapy/ /advanced-phytotherapy 301!
+
+# ============================================================
+# CERVICAL SPONDYLOSIS DUPLICATES
+# ============================================================
+/cervicalspondylosis /cervical-spondylosis 301!
+/cervicalspondylosis/ /cervical-spondylosis 301!
+
+# ============================================================
+# DEGENERATIVE DISC DISEASE DUPLICATES
+# ============================================================
+/degenerativediscdisease /degenerative-disc-disease 301!
+/degenerativediscdisease/ /degenerative-disc-disease 301!
+
+# ============================================================
+# SPINE PAIN TREATMENT DUPLICATES
+# ============================================================
+/spinepaintreatment /spine-pain-treatment 301!
+/spinepaintreatment/ /spine-pain-treatment 301!
+
+# ============================================================
+# FIBROSIS THERAPY DUPLICATES
+# ============================================================
+/fibrosistherapy /fibrosis-therapy 301!
+/fibrosistherapy/ /fibrosis-therapy 301!
+
+# ============================================================
+# KNEE OSTEOARTHRITIS DUPLICATES
+# ============================================================
+/kneeosteoarthritis /knee-osteoarthritis 301!
+/kneeosteoarthritis/ /knee-osteoarthritis 301!
+
+# ============================================================
+# KNEE JOINT DEGENERATION DUPLICATES
+# ============================================================
+/kneejoint-degeneration /knee-joint-degeneration-therapy 301!
+/kneejoint-degeneration/ /knee-joint-degeneration-therapy 301!
+/kneejoint-degeneration-therapy-delhi /knee-joint-degeneration-therapy 301!
+/kneejoint-degeneration-therapy-delhi/ /knee-joint-degeneration-therapy 301!
+
+# ============================================================
+# KNEE OA NATURAL TREATMENT DUPLICATES
+# ============================================================
+/kneeoa-natural-treatment /knee-oa-natural-treatment 301!
+/kneeoa-natural-treatment/ /knee-oa-natural-treatment 301!
+/knee-oa-reversal /knee-oa-reversal 301!
+/knee-oa-reversal/ /knee-oa-reversal 301!
+
+# ============================================================
+# CARTILAGE REGENERATION KNEE DUPLICATES
+# ============================================================
+/cartilageregenerationknee /cartilage-regeneration-knee 301!
+/cartilageregenerationknee/ /cartilage-regeneration-knee 301!
+
+# ============================================================
+# AVOID KNEE SURGERY PROTOCOL DUPLICATES
+# ============================================================
+/avoid-knee-surgery-protocol /avoid-knee-surgery-protocol 301!
+/avoid-knee-surgery-protocol/ /avoid-knee-surgery-protocol 301!
+
+# ============================================================
+# ABOUT US DUPLICATES
+# ============================================================
+/aboutus /about-us 301!
+/aboutus/ /about-us 301!
+
+# ============================================================
+# OUR PROCESS DUPLICATES
+# ============================================================
+/ourprocess /our-process 301!
+/ourprocess/ /our-process 301!
+
+# ============================================================
+# CONTACT US DUPLICATES
+# ============================================================
+/contactus /contact-us 301!
+/contactus/ /contact-us 301!
+
+# ============================================================
+# KNEE BURSITIS DUPLICATES
+# ============================================================
+/kneebursitis /knee-bursitis 301!
+/kneebursitis/ /knee-bursitis 301!
+
+# ============================================================
+# KNEE TENDONITIS DUPLICATES
+# ============================================================
+/kneetendonitis /knee-tendonitis 301!
+/kneetendonitis/ /knee-tendonitis 301!
+
+# ============================================================
+# KNEE CARTILAGE DAMAGE DUPLICATES
+# ============================================================
+/kneecartilagedamage /knee-cartilage-damage 301!
+/kneecartilagedamage/ /knee-cartilage-damage 301!
+
+# ============================================================
+# KNEE CARTILAGE REPAIR DUPLICATES
+# ============================================================
+/kneecartilagerepair /knee-cartilage-repair 301!
+/kneecartilagerepair/ /knee-cartilage-repair 301!
+
+# ============================================================
+# MISSING ASSETS TO REAL 404 (NOT SPA SHELL)
+# ============================================================
 /pdf/*  /404.html  404!
 
-# LAST: unknown routes must remain real 404s
+# ============================================================
+# LAST: UNKNOWN ROUTES MUST REMAIN REAL 404S
+# ============================================================
 /*  /404.html  404

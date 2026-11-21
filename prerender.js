@@ -39,8 +39,8 @@ import { normalizePath, toCanonicalPath } from './src/seo/constants.js';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const PORT = Number(process.env.PRERENDER_PORT) || 5276;
-const BASE_URL = `http://localhost:${PORT}`;
+let PORT = Number(process.env.PRERENDER_PORT) || 5276;
+let BASE_URL = `http://localhost:${PORT}`;
 const RENDER_SETTLE_MS = 3000; // Allow all lazy components + MetaTagsManager to complete
 const NETWORKIDLE_TIMEOUT_MS = 15000;
 
@@ -153,17 +153,28 @@ async function prerender() {
 
   // Start server
   const app = createServer(distDir);
+  let currentPort = PORT;
   const server = await new Promise((resolve, reject) => {
-    const s = app.listen(PORT, () => {
-      console.log(`✓ Local server: ${BASE_URL}`);
-      resolve(s);
-    });
-    s.keepAliveTimeout = 120000;
-    s.headersTimeout = 125000;
-    s.on('error', (err) => {
-      console.error(`✗ Express server error: ${err.message}`);
-      if (!s.listening) reject(err);
-    });
+    function tryListen(p) {
+      const s = app.listen(p, () => {
+        PORT = p;
+        BASE_URL = `http://localhost:${p}`;
+        console.log(`✓ Local server: ${BASE_URL}`);
+        resolve(s);
+      });
+      s.keepAliveTimeout = 120000;
+      s.headersTimeout = 125000;
+      s.on('error', (err) => {
+        if (err.code === 'EADDRINUSE') {
+          console.warn(`⚠ Port ${p} in use, trying port ${p + 1}...`);
+          tryListen(p + 1);
+        } else {
+          console.error(`✗ Express server error: ${err.message}`);
+          if (!s.listening) reject(err);
+        }
+      });
+    }
+    tryListen(currentPort);
   });
 
   const launchArgs = [

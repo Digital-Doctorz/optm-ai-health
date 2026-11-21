@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle, Leaf } from 'lucide-react';
@@ -220,6 +220,22 @@ export default function PhytotherapyKneePain() {
                 ))}
               </tbody>
             </table>
+          </div>
+
+          {/* Dedicated Safety & Side Effects Guide Banner */}
+          <div className="mt-8 bg-emerald-50 border border-emerald-200 rounded-2xl p-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div>
+              <h3 className="text-lg font-bold text-emerald-950 mb-1">Looking for Detailed Phytotherapy Side Effects & Safety Data?</h3>
+              <p className="text-sm text-emerald-800">
+                Explore our clinical safety profile covering pre-treatment biomarker screening, organ safety, contraindications, and 100,000+ patient pharmacovigilance data.
+              </p>
+            </div>
+            <Link
+              to="/phytotherapy-side-effects"
+              className="whitespace-nowrap px-6 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-xl text-sm transition-colors shadow-sm inline-flex items-center gap-2"
+            >
+              Read Side Effects Guide →
+            </Link>
           </div>
         </div>
       </section>

@@ -730,7 +730,7 @@ function normalizePost(post) {
     publicationDate: post.publicationDate ? new Date(post.publicationDate).getTime() : post.date ? new Date(post.date).getTime() : post.created_date ? new Date(post.created_date).getTime() : new Date().getTime(),
     featuredImage: post.featuredImage || post.image || 'https://images.unsplash.com/photo-1574263867128-a272458e5cfd?auto=format&fit=crop&w=800&q=80',
     authorName: post.authorName || post.author || 'Dr. Apurba Ganguly, PhD Biochemistry',
-    
+
     // Ensure critical fields have defaults if missing
     category: post.category || 'Clinical Research',
     authorTitle: post.authorTitle || 'Chief Scientist & Founder, OPTM Healthcare',
@@ -739,6 +739,26 @@ function normalizePost(post) {
         ? '/images/brand/7538caff5_dadpic.png'
         : 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&q=80'
     ),
+    // Default excerpt and authorBio — blog-post.jsx consumes these directly
+    excerpt: post.excerpt || `Learn about ${post.title || 'this condition'} — OPTM's non-surgical approach using AI biomarker diagnostics and precision phytotherapy.`,
+    authorBio: post.authorBio || (() => {
+      if ((post.authorName || '').includes('Apurba Ganguly')) {
+        return 'Dr. Apurba Ganguly, PhD Biochemistry, is the Founder and Chief Research Officer of OPTM HealthCare. A Rose of Paracelsus laureate — Europe\'s highest medical honour — he has 35+ years of clinical research in non-surgical musculoskeletal treatment, with NIH-indexed publications on phytotherapy and over 100,000 successfully treated patients.';
+      }
+      if ((post.authorName || '').includes('R. Verma') || (post.authorName || '').includes('Verma')) {
+        return 'Dr. R. Verma is a Spinal Specialist at OPTM Panchkula, focusing on cervical spondylosis, desk-job-related spinal disorders, and non-surgical disc restoration. He has treated over 2,000 government employees suffering from chronic neck and back pain.';
+      }
+      if ((post.authorName || '').includes('L. Singh') || (post.authorName || '').includes('Singh')) {
+        return 'Dr. L. Singh is the Rehabilitation Lead at OPTM Panchkula, specialising in sports injury recovery and non-surgical orthopedics. With extensive experience in AI-guided rehabilitation protocols, he has helped hundreds of athletes return to training after exercise-induced injuries.';
+      }
+      if ((post.authorName || '').includes('S. Mukherjee') || (post.authorName || '').includes('Mukherjee')) {
+        return 'Dr. S. Mukherjee is a Senior Consultant at OPTM Healthcare with expertise in clinical biochemistry and non-surgical musculoskeletal treatment protocols.';
+      }
+      if ((post.authorName || '').includes('A. Ghosh') || (post.authorName || '').includes('Ghosh')) {
+        return 'Dr. A. Ghosh is a Senior Consultant at OPTM Healthcare, specialising in regenerative phytotherapy and chronic pain management.';
+      }
+      return 'OPTM Healthcare Editorial Team — clinical scientists and rehabilitation specialists with 35+ years of combined experience in non-surgical musculoskeletal care.';
+    })(),
     tldr: post.tldr || (CONTENT_MAP[post.slug]?.tldr) || [
       "Non-surgical restoration of joint space through scientifically proven phytomedicine.",
       "Normalisation of inflammation markers (CRP, IL-6) without surgery or downtime.",

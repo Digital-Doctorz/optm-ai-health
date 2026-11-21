@@ -26,6 +26,7 @@ import HighTrafficKeywords from '../components/HighTrafficKeywords';
 import { Link } from 'react-router-dom';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import AnswerBlock from '@/components/AnswerBlock';
+import WhyChooseDrGanguly from '../components/WhyChooseDrGanguly';
 import { useLanguage } from '@/components/hooks/useLanguage';
 
 // Animation variants - optimized for mobile performance (consistent with Kolkata/Delhi)
@@ -1031,6 +1032,13 @@ export default function Panchkula() {
             </motion.div>
           </div>
         </motion.section>
+
+        {/* SECTION 5b: WHY CHOOSE DR. GANGULY FOR KNEE PAIN IN PANCHKULA */}
+        <WhyChooseDrGanguly
+          city="Panchkula"
+          clinicLocality="Sector 5, MDC"
+          onBookAssessment={() => setIsBookingModalOpen(true)}
+        />
 
         {/* SECTION 6: FAQ */}
         <motion.section

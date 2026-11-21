@@ -11,6 +11,7 @@ import PageFAQ from '../components/PageFAQ';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import AnswerBlock from '@/components/AnswerBlock';
 import ProcessSection from '../components/ProcessSection';
+import WhyChooseDrGanguly from '../components/WhyChooseDrGanguly';
 import { motion } from 'framer-motion';
 
 // The clinic sits in Gariahat, but the practice treats patients from every
@@ -1032,6 +1033,13 @@ export default function Kolkata() {
             </motion.div>
           </motion.section>
         </main>
+
+        {/* ── Why Choose Dr. Ganguly for Knee Pain in Kolkata ── */}
+        <WhyChooseDrGanguly
+          city="Kolkata"
+          clinicLocality="Gariahat"
+          onBookAssessment={() => setIsBookingModalOpen(true)}
+        />
 
         {/* ── FAQ Section (schema + UI) ── */}
         <PageFAQ

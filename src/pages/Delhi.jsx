@@ -1,4 +1,4 @@
-﻿import React, { useState } from "react";
+import React, { useState } from "react";
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
 import HeroSection from '../components/HeroSection';
@@ -12,6 +12,7 @@ import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { getFaqsForPath } from '@/seo/faq-data';
 import AnswerBlock from '@/components/AnswerBlock';
 import ReviewCarousel from '../components/ReviewCarousel';
+import WhyChooseDrGanguly from '../components/WhyChooseDrGanguly';
 
 const WhyChooseUsSection = React.lazy(() => import("../components/WhyChooseUsSection"));
 const ProcessSection = React.lazy(() => import("../components/ProcessSection"));
@@ -532,6 +533,13 @@ export default function Delhi() {
                 ))}
               </motion.div>
             </motion.section>
+
+            {/* SECTION 5b: WHY CHOOSE DR. GANGULY FOR KNEE PAIN IN DELHI */}
+            <WhyChooseDrGanguly
+              city="Delhi"
+              clinicLocality="South Extension"
+              onBookAssessment={() => setIsBookingModalOpen(true)}
+            />
 
             {/* SECTION 6: FAQ */}
             <motion.section

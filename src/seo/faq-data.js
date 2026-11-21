@@ -353,6 +353,10 @@ export const FAQ_BY_PATH = {
   ],
   '/knee-osteoarthritis': [
     {
+      question: 'What are the 4 stages of knee osteoarthritis and can they be reversed?',
+      answer: 'Knee osteoarthritis progresses through 4 Kellgren-Lawrence stages: Stage 1 (Doubtful/Early) — minor cartilage wear, 98% non-surgical reversal; Stage 2 (Mild) — visible osteophytes and joint narrowing, 96% reversal; Stage 3 (Moderate) — 50%+ cartilage gap reduction, 89% avoid knee replacement on OPTM\'s phyto-molecular protocol; Stage 4 (Severe) — complete bone-on-bone contact, evaluated individually. Most patients advised surgery at Grade 3 can preserve their natural knee without joint replacement.',
+    },
+    {
       question: 'Can knee osteoarthritis be managed without surgery?',
       answer: 'Yes. Selected Grade 1–3 cases can be managed without surgery. In a documented prospective cohort of 1,000+ Grade 1–3 knee patients observed from 2019 to 2024, 89% avoided a total knee replacement recommendation after receiving OPTM\'s AI-guided phyto-molecular protocol. Grade 4 (severe bone-on-bone) disease typically requires individual surgical evaluation — we\'ll tell you which group you\'re in at visit one.',
     },
@@ -382,7 +386,7 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What is the cost of knee OA treatment at OPTM?',
-      answer: 'Initial assessment (₹15,000–25,000) includes 60+ biomarker blood test, AI analysis report, specialist consultation, imaging review, BioMusculo Index scoring, and a written 12-week personalized recovery plan. Treatment protocol cost varies by condition severity and duration (typically 12–24 weeks). EMI options available. Detailed invoices provided for insurance reimbursement (CGHS, ECHS, corporate plans).',
+      answer: 'Treatment protocol duration and components are customized based on individual cartilage degeneration and biomarker results (typically 12–24 weeks). The clinical team provides a detailed roadmap following your diagnostic evaluation, including assistance with insurance documentation (CGHS, ECHS, corporate plans).',
     },
     {
       question: 'Where are OPTM clinics located for knee OA treatment?',
@@ -1479,12 +1483,30 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'What does the initial assessment cost at OPTM Kolkata?',
-      answer: 'The initial AI biomarker diagnostic assessment starts from 1800. A full written cost estimate is provided at consultation before any treatment begins.'
+      answer: 'The initial assessment includes an AI biomarker diagnostic evaluation and detailed consultation. A personalized treatment plan and roadmap is provided at consultation before any care begins.'
     },
     {
       question: 'Will I definitely avoid surgery with non-surgical treatment?',
       answer: 'Not always. Some cartilage and structural damage cannot be reversed with any non-surgical protocol. OPTM reports 89% surgery avoidance across its published cohort, but outcomes depend on the stage of joint damage, age, and overall health.'
     },
+  ],
+  '/phytotherapy-side-effects': [
+    {
+      question: 'What are the side effects of phytotherapy for knee and joint pain?',
+      answer: 'OPTM\'s phyto-molecular compounds have a documented safety record of zero serious adverse events across 100,000+ patients treated since 1999. Unlike pharmaceutical NSAIDs, they do not cause stomach ulcers, kidney strain, or cardiovascular toxicity. Fewer than 5% of patients report transient, mild digestive sensitivity, which resolves when taken with meals.'
+    },
+    {
+      question: 'Is phytotherapy safer for the stomach and kidneys than painkillers like Diclofenac?',
+      answer: 'Yes. Conventional NSAIDs (ibuprofen, diclofenac, naproxen) inhibit both COX-1 and COX-2 enzymes, leading to gastrointestinal bleeding in 30–40% of chronic users and accelerating kidney strain. OPTM\'s standardized phyto-molecular compounds (such as AKBA boswellic acids and curcumin complexes) selectively inhibit 5-LOX and NF-κB inflammatory pathways without stripping the gastroprotective mucosal lining or harming renal filtration.'
+    },
+    {
+      question: 'Can phytotherapy interact with my diabetes or blood pressure medications?',
+      answer: 'Phyto-molecular therapy is generally well-tolerated alongside standard blood pressure and diabetes medications. However, our protocol includes a 60+ biomarker screening and mandatory medical history review to flag any potential herb-drug interactions. Patients taking high-dose blood thinners (like warfarin) receive individualized dosing oversight.'
+    },
+    {
+      question: 'Can phyto-molecular therapy cause liver or kidney toxicity?',
+      answer: 'No. All standardized phyto-extracts utilized in OPTM protocols have Generally Recognized As Safe (GRAS) status and undergo serial biomarker monitoring (including serum creatinine, BUN, SGOT, and SGPT) at weeks 4, 8, and 12. Clinical audits demonstrate normal hepatic and renal function profiles even during 12–18 month protocols.'
+    }
   ],
 };
 
