@@ -1167,13 +1167,24 @@ export default function Kolkata() {
                   </div>
 
                   {/* Accessibility & Transit notes */}
-                  <div className="mt-5 p-3.5 bg-gray-50 rounded-xl border border-gray-100 text-xs text-gray-600 space-y-1.5">
+                  <div className="mt-5 p-3.5 bg-gray-50 rounded-xl border border-gray-100 text-xs text-gray-600 space-y-2">
                     <p className="font-semibold text-gray-900 flex items-center gap-1.5">
-                      <span>🚗 Easy Transit & Access</span>
+                      <span>🚇 Transit & Location Access</span>
                     </p>
                     <p className="text-gray-600 leading-relaxed">
-                      Reachable from Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens, Salt Lake, and Howrah. Parking & public transport available near Gariahat Crossing.
+                      Centrally located near Gariahat Crossing. Easily reachable from Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens, Salt Lake, and Howrah.
                     </p>
+                    <div className="flex flex-wrap gap-2 pt-1">
+                      <span className="inline-flex items-center gap-1 px-2.5 py-1 bg-white rounded-lg border border-gray-200 text-gray-700 font-medium text-[11px] shadow-xs">
+                        🚇 Kalighat Metro Nearby
+                      </span>
+                      <span className="inline-flex items-center gap-1 px-2.5 py-1 bg-white rounded-lg border border-gray-200 text-gray-700 font-medium text-[11px] shadow-xs">
+                        🚌 Buses & Autos at Gariahat
+                      </span>
+                      <span className="inline-flex items-center gap-1 px-2.5 py-1 bg-white rounded-lg border border-gray-200 text-gray-700 font-medium text-[11px] shadow-xs">
+                        🚗 Paid Parking Nearby
+                      </span>
+                    </div>
                   </div>
                 </div>
 
