@@ -245,7 +245,7 @@ export default function BlogPostPage() {
             </motion.div>
 
             {/* â”€â”€ NARRATIVE ARTICLE â”€â”€ */}
-            <div className="prose prose-lg prose-slate max-w-none">
+            <div className="w-full max-w-none">
               <NarrativeSection
                 title={post.narrative?.title || post.title}
                 content={post.narrative?.content || (typeof post.narrative === 'string' ? post.narrative : null) || post.content}

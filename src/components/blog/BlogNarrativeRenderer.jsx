@@ -117,22 +117,23 @@ export default function BlogNarrativeRenderer({ title, content, relatedLinks = [
 
   return (
     <article className="w-full max-w-4xl">
-      {/* Article Title */}
-      <div className="flex items-center gap-6 mb-8 opacity-10">
-        <div className="h-px w-10 md:w-20 bg-slate-900" />
-        <BookOpen className="w-6 h-6 md:w-8 md:h-8" />
-        <div className="h-px flex-1 bg-slate-900" />
-      </div>
-      <h2 className="text-3xl md:text-5xl lg:text-6xl font-black mb-10 text-slate-900 leading-[1.1] tracking-tighter">
-        {title}
-      </h2>
+      {/* Article Title: only show for plain markdown articles (Hero already renders title for HTML articles) */}
+      {!isHtmlArticle && (
+        <>
+          <div className="flex items-center gap-6 mb-8 opacity-10">
+            <div className="h-px w-10 md:w-20 bg-slate-900" />
+            <BookOpen className="w-6 h-6 md:w-8 md:h-8" />
+            <div className="h-px flex-1 bg-slate-900" />
+          </div>
+          <h2 className="text-3xl md:text-5xl lg:text-6xl font-black mb-10 text-slate-900 leading-[1.1] tracking-tighter">
+            {title}
+          </h2>
+        </>
+      )}
 
-      {/* Full HTML articles (blog-posts.json) — single innerHTML pass so tags never escape as text */}
+      {/* Full HTML articles (blog-posts.json) — rendered directly so tags never escape and opacity is always 100% */}
       {isHtmlArticle ? (
-        <motion.div
-          initial={{ opacity: 0, y: 10 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+        <div
           className="blog-html-content w-full text-slate-700 font-medium leading-relaxed space-y-4 [&_h2]:text-slate-900 [&_h3]:text-slate-900 [&_a]:text-[#004D40] [&_a]:underline"
           dangerouslySetInnerHTML={{ __html: repairBrokenHtml(raw) }}
         />

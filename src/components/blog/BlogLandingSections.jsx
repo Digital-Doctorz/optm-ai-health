@@ -174,8 +174,8 @@ export const ScientificOverview = ({ diagramUrl = "https://images.unsplash.com/p
 // 3. Narrative Section
 export const NarrativeSection = ({ title, content, relatedLinks = [], isNested = false }) => {
   return (
-    <section className={`${isNested ? 'py-12' : 'py-32 px-4'} bg-white relative`}>
-      <div className={`${isNested ? 'w-full max-w-4xl' : 'max-w-4xl mx-auto'} text-left`}>
+    <section className={`${isNested ? 'py-4' : 'py-32 px-4'} bg-white relative`}>
+      <div className={`${isNested ? 'w-full' : 'max-w-4xl mx-auto'} text-left`}>
         <BlogNarrativeRenderer title={title} content={content} relatedLinks={relatedLinks} />
       </div>
     </section>
