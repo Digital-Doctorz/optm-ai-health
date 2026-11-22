@@ -8,6 +8,7 @@ import {
   Award,
   Users,
   ArrowRight,
+  ArrowUpRight,
   Calendar,
   Navigation,
   Stethoscope,
@@ -21,12 +22,13 @@ import {
 import AppointmentModal from '../components/AppointmentModal';
 import SEOOptimizer from '../components/SEOOptimizer';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import EnhancedLocalBusinessSchema from '../components/EnhancedLocalBusinessSchema';
 import HighTrafficKeywords from '../components/HighTrafficKeywords';
 import { Link } from 'react-router-dom';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import AnswerBlock from '@/components/AnswerBlock';
 import WhyChooseDrGanguly from '../components/WhyChooseDrGanguly';
+import PhytoMolecularProofSection from '../components/PhytoMolecularProofSection';
+import TrustStatsSection from '../components/TrustStatsSection';
 import { useLanguage } from '@/components/hooks/useLanguage';
 
 // Animation variants - optimized for mobile performance (consistent with Kolkata/Delhi)
@@ -216,7 +218,6 @@ export default function Panchkula() {
       <BreadcrumbSchema
         currentPage={{ name: "Panchkula Pain Management Clinic", url: "/panchkula" }}
       />
-      <EnhancedLocalBusinessSchema location="panchkula" />
       <HighTrafficKeywords city="Panchkula" />
       <SEOOptimizer
         page={{ name: 'Panchkula', url: '/panchkula' }}
@@ -477,6 +478,37 @@ export default function Panchkula() {
             </div>
           </div>
         </motion.section>
+
+        <TrustStatsSection />
+
+        <PhytoMolecularProofSection
+          id="panchkula-phyto-molecular-proof"
+          eyebrow="Non-Surgical Pain Treatment in Panchkula"
+          heading="Panchkula & Chandigarh Tricity Pain Clinic:"
+          highlight="Tissue Regeneration Proven on X-Ray & MRI"
+          primaryBadge="Non-Surgical. Evidence-Based. Measurable."
+          secondaryBadge="Pain Clinic Panchkula • Sector 11"
+          paragraph={
+            <>
+              Where conventional therapies often settle for symptom relief,{' '}
+              <strong>OPTM&rsquo;s breakthrough Phyto-Molecular Therapy</strong> actively rebuilds the
+              health of your tissue, muscles, cartilage, nerves and synovial fluids and works at the
+              cellular level, to show you results. This powerful regenerative outcome is why OPTM is the
+              only non-surgical clinic that can provide verifiable, before-and-after structural
+              improvements on X-ray and MRI scans{' '}
+              <a
+                href="https://www.researchgate.net/publication/329714011_A_novel_approach_for_failed_lumbar_spine_surgery_with_topical_phytotherapeutic_treatment_a_unique_case_study"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 font-semibold text-emerald-700 underline decoration-emerald-300 underline-offset-4 transition-colors hover:text-emerald-800 hover:decoration-emerald-500"
+              >
+                www.researchgate.net
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </a>
+              . At our Panchkula clinic, we don&rsquo;t just aim for relief &mdash; we prove the results scientifically.
+            </>
+          }
+        />
 
         {/* SECTION 1: SPECIALIZED TREATMENTS */}
         <motion.section
@@ -886,7 +918,7 @@ export default function Panchkula() {
               </motion.p>
             </motion.div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+            <div className="grid grid-cols-1 max-w-4xl mx-auto gap-8 items-center">
               <motion.div
                 initial={{ opacity: 0, x: -30 }}
                 animate={{ opacity: 1, x: 0 }}
@@ -953,22 +985,6 @@ export default function Panchkula() {
                 </motion.div>
               </motion.div>
 
-              <motion.div
-                initial={{ opacity: 0, x: 30 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: 0.4, duration: 0.5 }}
-                className="rounded-2xl overflow-hidden shadow-sm border border-gray-100"
-              >
-                <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.737482813589!2d76.8584877!3d30.697669!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390f935fcd91c13d%3A0xeabff19fe99bbdbf!2sSector%2011%2C%20Panchkula%2C%20Haryana!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
-                  className="w-full"
-                  style={{ height: '280px' }}
-                  allowFullScreen=""
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  title="Map of OPTM Healthcare - Panchkula"
-                />
-              </motion.div>
             </div>
           </div>
         </motion.section>

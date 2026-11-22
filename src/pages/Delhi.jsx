@@ -2,8 +2,10 @@ import React, { useState } from "react";
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
 import HeroSection from '../components/HeroSection';
+import PhytoMolecularProofSection from '../components/PhytoMolecularProofSection';
+import TrustStatsSection from '../components/TrustStatsSection';
 import { Link } from 'react-router-dom';
-import { ArrowRight, MapPin, Phone, Award, Shield, Activity, CheckCircle, Users, Stethoscope } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Award, Shield, Activity, CheckCircle, Users, Stethoscope } from 'lucide-react';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import AppointmentModal from '../components/AppointmentModal';
 import { motion } from 'framer-motion';
@@ -11,7 +13,6 @@ import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { getFaqsForPath } from '@/seo/faq-data';
 import AnswerBlock from '@/components/AnswerBlock';
-import ReviewCarousel from '../components/ReviewCarousel';
 import WhyChooseDrGanguly from '../components/WhyChooseDrGanguly';
 
 const WhyChooseUsSection = React.lazy(() => import("../components/WhyChooseUsSection"));
@@ -85,6 +86,37 @@ export default function Delhi() {
               subtitle="Told surgery is your only option? At F-38, South Extension-1, we run 60+ biomarker tests to find the molecular source of your pain, then treat it with phyto-molecular therapy — no injections, no surgery as the first answer."
             />
           </ErrorBoundary>
+
+          <TrustStatsSection />
+
+          <PhytoMolecularProofSection
+            id="delhi-phyto-molecular-proof"
+            eyebrow="Non-Surgical Pain Treatment in Delhi"
+            heading="Delhi's Pain Clinic for Real Recovery:"
+            highlight="Tissue Regeneration Proven on X-Ray & MRI"
+            primaryBadge="Non-Surgical. Evidence-Based. Measurable."
+            secondaryBadge="Pain Clinic Delhi • South Extension"
+            paragraph={
+              <>
+                Many Delhi pain treatments focus only on masking symptoms, but{' '}
+                <strong>OPTM&rsquo;s breakthrough Phyto-Molecular Therapy</strong> actively rebuilds the
+                health of your tissue, muscles, cartilage, nerves and synovial fluids and works at the
+                cellular level, to show you results. Because of this regenerative effect, our
+                non-surgical clinic can present verifiable, before-and-after structural improvements on
+                X-ray and MRI scans{' '}
+                <a
+                  href="https://www.researchgate.net/publication/329714011_A_novel_approach_for_failed_lumbar_spine_surgery_with_topical_phytotherapeutic_treatment_a_unique_case_study"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 font-semibold text-emerald-700 underline decoration-emerald-300 underline-offset-4 transition-colors hover:text-emerald-800 hover:decoration-emerald-500"
+                >
+                  www.researchgate.net
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </a>
+                . At OPTM Delhi, we don&rsquo;t just help you feel better; we back your recovery with scientific proof.
+              </>
+            }
+          />
 
           <BreadcrumbSchema breadcrumbs={[
             { name: "Home", url: "/" },
@@ -314,106 +346,6 @@ export default function Delhi() {
                 </Link>
               </motion.div>
             </motion.section>
-
-            {/* SECTION 3: TRUST SIGNALS & LOCATION */}
-            <motion.section
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-80px" }}
-              variants={fadeUp}
-              className="relative py-8"
-              aria-labelledby="location-heading"
-            >
-              <div className="bg-gradient-to-r from-green-50 to-emerald-50 rounded-2xl p-6 md:p-8 mb-10">
-                <motion.div
-                  className="flex flex-col md:flex-row items-center justify-between gap-6"
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5 }}
-                >
-                  <div>
-                    <h3 id="location-heading" className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-3">Visit Us in South Extension</h3>
-                    <motion.div
-                      className="space-y-2 text-gray-600"
-                      initial={{ opacity: 0, y: 10 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      transition={{ delay: 0.1, duration: 0.4 }}
-                    >
-                      <p className="flex items-center gap-2"><MapPin className="w-5 h-5 text-green-600 flex-shrink-0" /> F-38, Block-F, South Extension-1, New Delhi 110049</p>
-                      <p className="flex items-center gap-2"><Phone className="w-5 h-5 text-green-600 flex-shrink-0" /> <a href="tel:+918981538811" className="hover:text-green-700 hover:underline">+91-89815-38811</a></p>
-                      <p className="flex items-center gap-2"><Phone className="w-5 h-5 text-green-600 flex-shrink-0" /> <a href="tel:+918420253297" className="hover:text-green-700 hover:underline">+91-8420-253-297</a></p>
-                      <p>Monday – Saturday, 10:00 AM – 7:00 PM (Sunday Closed)</p>
-                    </motion.div>
-                    <motion.p
-                      className="mt-4 text-gray-600"
-                      initial={{ opacity: 0, y: 10 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      transition={{ delay: 0.2, duration: 0.4 }}
-                    >
-                      Easy from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, Green Park, Hauz Khas, and across Delhi NCR. Near AIIMS & INA Metro.
-                    </motion.p>
-                  </div>
-                  <motion.button
-                    onClick={() => setIsBookingModalOpen(true)}
-                    className="bg-gradient-to-r from-emerald-600 to-teal-600 text-white px-6 py-3 rounded-xl font-semibold hover:from-emerald-700 hover:to-teal-700 transition-all text-center whitespace-nowrap flex items-center justify-center gap-2 shadow-lg hover:shadow-xl"
-                    whileHover={buttonHover}
-                    whileTap={buttonTap}
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.3, duration: 0.5 }}
-                  >
-                    <ArrowRight className="w-3.5 h-3.5" />
-                    Book Diagnostic Assessment
-                  </motion.button>
-                </motion.div>
-              </div>
-            </motion.section>
-
-            {/* SECTION 4: MAP */}
-            <motion.section
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-80px" }}
-              variants={fadeUp}
-              className="mb-12"
-              aria-labelledby="map-heading"
-            >
-              <motion.div
-                className="text-center mb-6"
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.1, duration: 0.5 }}
-              >
-                <motion.h2
-                  id="map-heading"
-                  className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-2"
-                >
-                  Find Us in South Extension
-                </motion.h2>
-                <motion.p className="text-gray-600 max-w-xl mx-auto">
-                  Our clinic is on the 1st floor, easily accessible from AIIMS Metro (Yellow Line) and INA Metro (Pink/Yellow Lines).
-                </motion.p>
-              </motion.div>
-              <motion.div
-                className="rounded-2xl overflow-hidden shadow-sm border border-gray-100"
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.2, duration: 0.5 }}
-              >
-                <iframe
-                  title="OPTM Delhi South Extension Map"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.0926834164893!2d77.2177309!3d28.567087799999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce2425cf9a9ad%3A0xe51db686539e08fa!2sOPTM%20Healthcare!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
-                  className="w-full"
-                  style={{ height: '280px' }}
-                  allowFullScreen=""
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                ></iframe>
-              </motion.div>
-            </motion.section>
-
-            {/* SECTION 4b: RATING & REVIEWS */}
-            <ReviewCarousel variant="compact" className="mb-10" />
 
             {/* SECTION 5: PATIENT STORIES */}
             <motion.section

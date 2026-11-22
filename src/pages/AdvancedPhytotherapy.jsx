@@ -20,7 +20,6 @@ const PAAItem = ({ q, a }) => {
 import AppointmentModal from '@/components/AppointmentModal';
 import PhysicianSchema from '@/components/PhysicianSchema';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
-import EnhancedLocalBusinessSchema from '@/components/EnhancedLocalBusinessSchema';
 import PageSchema from '@/components/PageSchema';
 import { SpeakableSchema } from '@/components/SpeakableSchema';
 
@@ -88,7 +87,6 @@ export default function AdvancedPhytotherapyPage() {
           { name: "Advanced Phytotherapy", url: "/advanced-phytotherapy" }
         ]}
       />
-      <EnhancedLocalBusinessSchema location="all" />
       <PhysicianSchema />
       <SpeakableSchema />
 

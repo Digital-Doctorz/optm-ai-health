@@ -1,10 +1,11 @@
 import React, { useState, useEffect, useMemo, useCallback } from "react";
 import { Phone, Menu, ChevronDown, X } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
-import { toCanonicalPath, CLINICS, getPhoneForPath } from './seo/constants';
+import { toCanonicalPath, getPhoneForPath } from './seo/constants';
 import { LanguageProvider, useLanguage } from './components/hooks/useLanguage';
 import { motion, AnimatePresence } from "framer-motion";
 import EEATFooterSection from './components/EEATFooterSection';
+import ClinicLocationsSection from './components/ClinicLocationsSection';
 
 const LanguageSelector = React.lazy(() => import('./components/LanguageSelector'));
 const ApolloTracker = React.lazy(() => import('./components/ApolloTracker'));
@@ -13,7 +14,7 @@ const FloatingReviews = React.lazy(() => import('./components/FloatingReviews'))
 const MetaTagsManager = React.lazy(() => import('./components/MetaTagsManager'));
 const StaticGEOSchema = React.lazy(() => import('./components/StaticGEOSchema'));
 const NoScriptSEO = React.lazy(() => import('./components/NoScriptSEO'));
-const MedicalBusinessSchema = React.lazy(() => import('./components/MedicalBusinessSchema'));
+
 const FloatingWhatsAppButton = React.lazy(() => import('./components/FloatingWhatsAppButton'));
 const ResourceHints = React.lazy(() => import('./components/ResourceHints'));
 const StickyMobileCTA = React.lazy(() => import('./components/StickyMobileCTA'));
@@ -207,7 +208,6 @@ const LayoutContent = ({ children, currentPageName }) => {
         <NoScriptSEO />
       </React.Suspense>
       <React.Suspense fallback={null}>
-        <MedicalBusinessSchema location="all" />
       </React.Suspense>
       <React.Suspense fallback={null}>
         <MetaTagsManager />
@@ -548,9 +548,12 @@ const LayoutContent = ({ children, currentPageName }) => {
       {/* E-E-A-T Trust Signals Section — above footer */}
       <EEATFooterSection currentPageName={currentPageName} />
 
+      {/* Clinic locations & maps — right above footer */}
+      <ClinicLocationsSection />
+
       {/* Footer */}
       <React.Suspense fallback={<div className="h-96 bg-gray-900 mt-20"></div>}>
-        <footer className="bg-gray-900 text-white mt-20" role="contentinfo">
+        <footer className="bg-gray-900 text-white mt-0" role="contentinfo">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
 
             {/* Top: Logo + tagline + phone */}
@@ -698,41 +701,6 @@ const LayoutContent = ({ children, currentPageName }) => {
 
             </div>
 
-            {/* Clinic Addresses */}
-            <div className="border-t border-gray-800/60 mt-10 pt-8">
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div className="flex items-start gap-3">
-                  <div className="text-green-400 mt-0.5 shrink-0">
-                    <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                  </div>
-                  <div>
-                    <Link to="/delhi" className="text-white font-semibold text-sm hover:text-green-400 transition-colors">Delhi – South Extension</Link>
-                    <p className="text-gray-400 text-xs mt-0.5 leading-relaxed">F-38, Block-F, South Extension-1, New Delhi</p>
-                    <a href={`tel:${CLINICS.delhi.phoneRaw}`} className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">{CLINICS.delhi.phone}</a>
-                  </div>
-                </div>
-                <div className="flex items-start gap-3">
-                  <div className="text-green-400 mt-0.5 shrink-0">
-                    <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                  </div>
-                  <div>
-                    <Link to="/kolkata" className="text-white font-semibold text-sm hover:text-green-400 transition-colors">Kolkata – Gariahat</Link>
-                    <p className="text-gray-400 text-xs mt-0.5 leading-relaxed">145, Rash Behari Avenue, Gariahat, Kolkata</p>
-                    <a href={`tel:${CLINICS.kolkata.phoneRaw}`} className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">{CLINICS.kolkata.phone}</a>
-                  </div>
-                </div>
-                <div className="flex items-start gap-3">
-                  <div className="text-green-400 mt-0.5 shrink-0">
-                    <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                  </div>
-                  <div>
-                    <Link to="/panchkula" className="text-white font-semibold text-sm hover:text-green-400 transition-colors">Panchkula – Sector 11</Link>
-                    <p className="text-gray-400 text-xs mt-0.5 leading-relaxed">1003, Sector 11, Near Golf Club, Panchkula</p>
-                    <a href={`tel:${CLINICS.panchkula.phoneRaw}`} className="text-green-400 hover:text-green-300 text-xs font-medium mt-1 inline-block">{CLINICS.panchkula.phone}</a>
-                  </div>
-                </div>
-              </div>
-            </div>
 
             {/* Copyright */}
             <div className="border-t border-gray-800 pt-6 mt-8 text-center text-gray-500 text-xs">

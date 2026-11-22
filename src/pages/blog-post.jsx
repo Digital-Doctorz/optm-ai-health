@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { ChevronRight, ShieldCheck, Activity, AlertCircle } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
@@ -248,7 +248,7 @@ export default function BlogPostPage() {
             <div className="prose prose-lg prose-slate max-w-none">
               <NarrativeSection
                 title={post.narrative?.title || post.title}
-                content={post.narrative?.content || post.content}
+                content={post.narrative?.content || (typeof post.narrative === 'string' ? post.narrative : null) || post.content}
                 relatedLinks={post.relatedLinks || []}
                 isNested={true}
               />

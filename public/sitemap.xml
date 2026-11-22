@@ -340,6 +340,15 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://optmhealthcare.com/blog/non-surgical-pain-treatment-before-after-mri-xray</loc>
+    <lastmod>2026-11-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+        <image:image>
+      <image:loc>https://optmhealthcare.com/optm-health-care-knee-pain-doctors.jpeg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://optmhealthcare.com/blog/dr-ganguly-scientist-of-the-year</loc>
     <lastmod>2026-09-20</lastmod>
     <changefreq>monthly</changefreq>

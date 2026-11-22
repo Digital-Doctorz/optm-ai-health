@@ -107,47 +107,6 @@ export default function ContactUs() {
             </div>
           </section>
 
-          {/* Clinic maps — supports "pain clinic near me" / local-pack intent */}
-          <section className="bg-gray-50 py-14">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <h2 className="text-2xl font-bold text-gray-900 mb-2 text-center">Find an OPTM Clinic Near You</h2>
-              <p className="text-gray-600 text-center mb-10 max-w-2xl mx-auto">
-                Non-surgical pain care in Delhi, Kolkata and Panchkula. Tap a map for directions.
-              </p>
-              <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-                {[
-                  {
-                    city: 'Delhi',
-                    title: 'OPTM Delhi pain clinic map — South Extension, New Delhi',
-                    src: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.0926834164893!2d77.2177309!3d28.567087799999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce2425cf9a9ad%3A0xe51db686539e08fa!2sOPTM%20Healthcare!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin',
-                  },
-                  {
-                    city: 'Kolkata',
-                    title: 'OPTM Kolkata pain clinic map — 145 Rash Behari Avenue, Gariahat',
-                    src: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3685.2443026367375!2d88.3653155!3d22.5137592!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0276a16eb88383%3A0xc48deee3839217e1!2sOPTM%20Healthcare!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin',
-                  },
-                  {
-                    city: 'Panchkula',
-                    title: 'OPTM Panchkula pain clinic map — Sector 11',
-                    src: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.737482813589!2d76.8584877!3d30.697669!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390f935fcd91c13d%3A0xeabff19fe99bbdbf!2sSector%2011%2C%20Panchkula%2C%20Haryana!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin',
-                  },
-                ].map(({ city, title, src }) => (
-                  <div key={city} className="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100">
-                    <h3 className="font-bold text-gray-900 px-5 py-3">{city} Clinic</h3>
-                    <iframe
-                      title={title}
-                      src={src}
-                      className="w-full h-64 border-0"
-                      allowFullScreen=""
-                      loading="lazy"
-                      referrerPolicy="no-referrer-when-downgrade"
-                    ></iframe>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </section>
-
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><FAQSection /></ErrorBoundary></React.Suspense></div>
 
         </div>

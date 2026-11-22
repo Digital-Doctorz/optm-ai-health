@@ -8,7 +8,6 @@ import HighTrafficKeywords from '@/components/HighTrafficKeywords';
 import PhysicianSchema from '@/components/PhysicianSchema';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import { getColorClasses } from '../lib/color-classes';
-import EnhancedLocalBusinessSchema from '@/components/EnhancedLocalBusinessSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 
 // Enhanced Schema with comprehensive AI extractability
@@ -191,7 +190,6 @@ export default function AIPoweredDiagnosisPage() {
           { name: "AI-Powered Diagnosis", url: "/ai-powered-diagnosis" }
         ]}
       />
-      <EnhancedLocalBusinessSchema location="all" />
       <HighTrafficKeywords city="Delhi" />
       <HighTrafficKeywords city="Kolkata" />
       <HighTrafficKeywords city="Panchkula" />

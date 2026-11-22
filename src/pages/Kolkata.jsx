@@ -1,9 +1,11 @@
 import React, { useState } from "react";
 import { Link } from 'react-router-dom';
-import { ArrowRight, MapPin, Phone, Award, Shield, Activity, Clock, CheckCircle, XCircle, Zap, Target, Star, Users, Heart, Stethoscope, Microscope, Brain, Leaf, ZoomIn, X } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, MapPin, Phone, Award, Shield, Activity, Clock, CheckCircle, XCircle, Zap, Target, Star, Users, Heart, Stethoscope, Microscope, Brain, Leaf, ZoomIn, X } from 'lucide-react';
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
 import HeroSection from '../components/HeroSection';
+import PhytoMolecularProofSection from '../components/PhytoMolecularProofSection';
+import TrustStatsSection from '../components/TrustStatsSection';
 import AwardsCarousel from '../components/AwardsCarousel';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import AppointmentModal from '../components/AppointmentModal';
@@ -110,6 +112,37 @@ export default function Kolkata() {
             subheadline="Knee, back and joint pain treated at the root cause — AI biomarker diagnostics and phyto-molecular therapy. One Gariahat clinic serving patients from every part of Kolkata."
           />
         </ErrorBoundary>
+
+        <TrustStatsSection />
+
+        <PhytoMolecularProofSection
+          id="kolkata-phyto-molecular-proof"
+          eyebrow="Pain Clinic Kolkata • Non-Surgical Care"
+          heading="Kolkata Knee, Back & Joint Pain Treatment:"
+          highlight="Tissue Regeneration Proven on X-Ray & MRI"
+          primaryBadge="Non-Surgical. Evidence-Based. Measurable."
+          secondaryBadge="Knee Pain Specialist Kolkata • Gariahat"
+          paragraph={
+            <>
+              Instead of offering only short-term symptom relief,{' '}
+              <strong>OPTM&rsquo;s breakthrough Phyto-Molecular Therapy</strong> actively rebuilds the
+              health of your tissue, muscles, cartilage, nerves and synovial fluids and works at the
+              cellular level, to show you results. This distinctive healing response is why OPTM stands
+              apart as the only non-surgical clinic that can show verifiable, before-and-after
+              structural changes on X-ray and MRI scans{' '}
+              <a
+                href="https://www.researchgate.net/publication/329714011_A_novel_approach_for_failed_lumbar_spine_surgery_with_topical_phytotherapeutic_treatment_a_unique_case_study"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 font-semibold text-emerald-700 underline decoration-emerald-300 underline-offset-4 transition-colors hover:text-emerald-800 hover:decoration-emerald-500"
+              >
+                www.researchgate.net
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </a>
+              . For Kolkata patients, that means we don&rsquo;t just ask you to feel better &mdash; we demonstrate it scientifically.
+            </>
+          }
+        />
 
         {/* ── TRUST BAR: National & International Accreditations ── */}
         <ErrorBoundary>
@@ -926,7 +959,7 @@ export default function Kolkata() {
             </div>
 
             <motion.div
-              className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-10"
+              className="grid grid-cols-1 max-w-4xl mx-auto gap-6 lg:gap-10"
               variants={containerVariants}
               initial="hidden"
               whileInView="visible"
@@ -1016,20 +1049,6 @@ export default function Kolkata() {
                 </motion.div>
               </motion.div>
 
-              <motion.div
-                variants={fadeUpStagger}
-                className="relative rounded-2xl overflow-hidden shadow-xl border border-gray-100 h-72 lg:h-auto min-h-[280px] bg-gray-50 flex items-center justify-center"
-              >
-                <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-teal-500/5" />
-                <iframe
-                  title="OPTM Kolkata pain clinic map — knee, back and joint pain treatment at Gariahat"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3685.2443026367375!2d88.3653155!3d22.5137592!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0276a16eb88383%3A0xc48deee3839217e1!2sOPTM%20Healthcare!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
-                  className="w-full h-full border-0 relative z-10"
-                  allowFullScreen=""
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                ></iframe>
-              </motion.div>
             </motion.div>
           </motion.section>
         </main>

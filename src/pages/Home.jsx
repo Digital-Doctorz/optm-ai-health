@@ -1,17 +1,17 @@
 ﻿import React, { useState } from "react";
-import { Shield, Brain, Heart } from 'lucide-react';
+import { Shield, Brain, Heart, ArrowUpRight } from 'lucide-react';
 import OptmAdvantageCard from '../components/home/OptmAdvantageCard';
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
 import BiologicalProblemSection from '../components/home/BiologicalProblemSection';
 import FAQSection from '../components/FAQSection';
-import ReviewCarousel from '../components/ReviewCarousel';
 
 import AppointmentModal from '../components/AppointmentModal';
 import { motion } from 'framer-motion';
 import AnimatedCounter from '../components/AnimatedCounter';
 // HeroSection is eagerly imported — it's above the fold and drives LCP
 import HeroSection from '../components/HeroSection';
+import PhytoMolecularProofSection from '../components/PhytoMolecularProofSection';
 
 const WhyChooseUsSection = React.lazy(() => import("../components/WhyChooseUsSection"));
 const AwardsCarousel = React.lazy(() => import("../components/AwardsCarousel"));
@@ -106,7 +106,34 @@ export default function Home() {
             <HeroSection />
           </ErrorBoundary>
 
-
+          <PhytoMolecularProofSection
+            id="home-phyto-molecular-proof"
+            eyebrow="Non-Surgical Pain Treatment in India"
+            heading="Beyond Chronic Pain Relief:"
+            highlight="Tissue Regeneration Proven on X-Ray & MRI"
+            primaryBadge="Non-Surgical. Evidence-Based. Measurable."
+            secondaryBadge="Best Non-Surgical Pain Treatment in India"
+            paragraph={
+              <>
+                Unlike therapies that only claim &ldquo;symptom relief,&rdquo;{' '}
+                <strong>OPTM&rsquo;s breakthrough Phyto-Molecular Therapy</strong> actively rebuilds the
+                health of your tissue, muscles, cartilage, nerves and synovial fluids and works at the
+                cellular level, to show you results. This unique regenerative effect is why we are the
+                only non-surgical clinic that can show verifiable, before-and-after structural
+                improvements in X-ray and MRI scans{' '}
+                <a
+                  href="https://www.researchgate.net/publication/329714011_A_novel_approach_for_failed_lumbar_spine_surgery_with_topical_phytotherapeutic_treatment_a_unique_case_study"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 font-semibold text-emerald-700 underline decoration-emerald-300 underline-offset-4 transition-colors hover:text-emerald-800 hover:decoration-emerald-500"
+                >
+                  www.researchgate.net
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </a>
+                . We don&rsquo;t just ask you to feel better; we prove it scientifically.
+              </>
+            }
+          />
 
           <section className="bg-primary py-12 relative overflow-hidden">
             {/* Replaced external texture with CSS gradient for performance */}
@@ -216,8 +243,6 @@ export default function Home() {
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><LeadershipTestimonialsSection /></ErrorBoundary></React.Suspense></div>
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><TeamSection /></ErrorBoundary></React.Suspense></div>
           <div className="below-fold-section"><ErrorBoundary><FAQSection /></ErrorBoundary></div>
-
-          <ReviewCarousel variant="full" />
 
           <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
         </div>
