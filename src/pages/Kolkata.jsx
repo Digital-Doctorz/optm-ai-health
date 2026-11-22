@@ -1017,7 +1017,7 @@ export default function Kolkata() {
             </div>
 
             <motion.div
-              className="grid grid-cols-1 lg:grid-cols-12 max-w-6xl mx-auto gap-6 lg:gap-8 items-stretch"
+              className="grid grid-cols-1 lg:grid-cols-12 max-w-6xl mx-auto gap-6 lg:gap-8 items-start"
               variants={containerVariants}
               initial="hidden"
               whileInView="visible"
@@ -1026,10 +1026,24 @@ export default function Kolkata() {
               {/* Left Column: Clinic Picture & Interactive Showcase */}
               <motion.div
                 variants={fadeUpStagger}
-                className="lg:col-span-7 relative bg-white rounded-2xl sm:rounded-3xl shadow-sm border border-gray-100 overflow-hidden flex flex-col group"
+                className="lg:col-span-7 relative bg-white p-4 sm:p-6 rounded-2xl sm:rounded-3xl shadow-sm border border-gray-100 flex flex-col group"
               >
+                {/* Header above photo */}
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-3 px-0.5">
+                  <div className="flex items-center gap-2">
+                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
+                    <span className="text-xs sm:text-sm font-bold text-gray-900 tracking-wide">
+                      OPTM Healthcare — Gariahat Reception & Waiting Lounge
+                    </span>
+                  </div>
+                  <span className="inline-flex items-center gap-1 text-[11px] sm:text-xs font-semibold px-2.5 py-0.5 bg-emerald-50 text-emerald-800 rounded-full border border-emerald-200">
+                    <Shield className="w-3 h-3 text-emerald-600" /> Verified Facility
+                  </span>
+                </div>
+
+                {/* Full Uncropped Responsive Image Container */}
                 <div 
-                  className="relative cursor-pointer overflow-hidden flex-1 min-h-[300px] sm:min-h-[380px]"
+                  className="relative cursor-pointer overflow-hidden rounded-xl sm:rounded-2xl border border-gray-200/80 bg-slate-900 shadow-md group/img"
                   onClick={() => setSelectedImage({
                     url: '/images/clinics/kolkata-clinic-reception.jpg',
                     title: 'OPTM Healthcare Kolkata Clinic — Gariahat Reception',
@@ -1039,8 +1053,8 @@ export default function Kolkata() {
                 >
                   <img
                     src="/images/clinics/kolkata-clinic-reception.jpg"
-                    alt="OPTM Healthcare Kolkata clinic reception and patient waiting area at 145 Rash Behari Avenue, Gariahat"
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    alt="OPTM Healthcare Kolkata clinic reception, consultation waiting lounge and patient registration desk at 145 Rash Behari Avenue, Gariahat"
+                    className="w-full h-auto block object-contain transition-transform duration-300 group-hover/img:scale-[1.01]"
                     loading="lazy"
                     width={765}
                     height={509}
@@ -1051,39 +1065,24 @@ export default function Kolkata() {
                       }
                     }}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-gray-950/80 via-transparent to-black/20 pointer-events-none" />
 
-                  {/* Top Badges */}
-                  <div className="absolute top-3 left-3 sm:top-4 sm:left-4 flex flex-wrap gap-2">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-white/95 backdrop-blur-md rounded-full text-emerald-800 text-xs font-bold shadow-md">
-                      <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                      Verified Clinic Facility
+                  {/* Zoom hint badge (hover) */}
+                  <div className="absolute bottom-3 right-3 opacity-90 group-hover/img:opacity-100 transition-opacity">
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-black/80 backdrop-blur-md text-white rounded-lg text-xs font-medium shadow-md">
+                      <ZoomIn className="w-3.5 h-3.5 text-emerald-400" /> Click to enlarge
                     </span>
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-gray-900/80 backdrop-blur-md text-white rounded-full text-xs font-medium">
-                      145 Rash Behari Ave
-                    </span>
-                  </div>
-
-                  {/* Zoom hint */}
-                  <div className="absolute top-3 right-3 sm:top-4 sm:right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    <span className="inline-flex items-center gap-1 px-2.5 py-1 bg-black/70 backdrop-blur-md text-white rounded-lg text-xs font-medium">
-                      <ZoomIn className="w-3.5 h-3.5" /> Tap to view
-                    </span>
-                  </div>
-
-                  {/* Bottom Image Caption Bar */}
-                  <div className="absolute bottom-0 inset-x-0 p-4 sm:p-5 text-white">
-                    <p className="font-bold text-base sm:text-lg text-white drop-shadow-sm flex items-center gap-2">
-                      <span>OPTM Healthcare Reception & Waiting Lounge</span>
-                    </p>
-                    <p className="text-xs sm:text-sm text-gray-200 mt-1 leading-relaxed drop-shadow-sm">
-                      Welcoming patients from across Kolkata for AI-powered diagnostics & cellular-level pain care.
-                    </p>
                   </div>
                 </div>
 
+                {/* Descriptive caption below the photo - nothing covers the image! */}
+                <div className="mt-3.5 px-0.5">
+                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                    <strong className="text-gray-900">145 Rash Behari Avenue, Gariahat Crossing:</strong> Real patients receiving care in our modern Kolkata facility equipped for comprehensive AI biomarker diagnostics and non-surgical pain therapies.
+                  </p>
+                </div>
+
                 {/* Micro-features strip below photo */}
-                <div className="p-3.5 sm:p-4 bg-gray-50/80 border-t border-gray-100 grid grid-cols-3 gap-2 text-center text-xs text-gray-700">
+                <div className="mt-4 pt-3.5 border-t border-gray-100 grid grid-cols-3 gap-2 text-center text-xs text-gray-700">
                   <div className="flex flex-col items-center justify-center p-1.5">
                     <Users className="w-4 h-4 text-emerald-600 mb-1" />
                     <span className="font-semibold text-gray-900">Dedicated Care</span>
@@ -1228,7 +1227,7 @@ export default function Kolkata() {
             onClick={() => setSelectedImage(null)}
           >
             <div 
-              className="bg-gray-900 border border-gray-800 rounded-2xl max-w-3xl w-full p-4 sm:p-6 relative text-white shadow-2xl overflow-hidden"
+              className="bg-gray-900 border border-gray-800 rounded-2xl max-w-4xl w-full p-4 sm:p-6 relative text-white shadow-2xl overflow-hidden"
               onClick={(e) => e.stopPropagation()}
             >
               <button 
@@ -1247,16 +1246,16 @@ export default function Kolkata() {
                 <h3 className="text-base sm:text-lg font-bold text-white truncate">{selectedImage.title}</h3>
               </div>
               <p className="text-xs sm:text-sm text-gray-400 mb-4">{selectedImage.caption}</p>
-              <div className="rounded-xl overflow-hidden bg-black flex items-center justify-center border border-gray-800 max-h-[65vh]">
+              <div className="rounded-xl overflow-hidden bg-black flex items-center justify-center border border-gray-800 max-h-[75vh]">
                 <img 
                   src={selectedImage.url} 
                   alt={selectedImage.title} 
-                  className="w-full h-auto max-h-[65vh] object-contain"
+                  className="w-full h-auto max-h-[75vh] object-contain"
                 />
               </div>
               <div className="mt-4 flex flex-wrap items-center justify-between gap-2 text-xs text-gray-400 pt-3 border-t border-gray-800">
                 <span className="flex items-center gap-1.5">
-                  <Shield className="w-4 h-4 text-emerald-400" /> Verified Clinical Case Record • OPTM Research Cohort
+                  <Shield className="w-4 h-4 text-emerald-400" /> {selectedImage.badge === 'Kolkata Clinic Facility' ? 'Verified OPTM Healthcare Facility • Gariahat, Kolkata' : 'Verified Clinical Case Record • OPTM Research Cohort'}
                 </span>
                 <button 
                   onClick={() => setSelectedImage(null)}
