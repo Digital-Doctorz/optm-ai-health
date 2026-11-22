@@ -237,6 +237,34 @@ export default function Kolkata() {
             >
               If you've been told you need a knee replacement, this is a genuine <strong>knee replacement alternative in Kolkata</strong>. Our <strong>knee osteoarthritis treatment</strong> targets cartilage degeneration and joint inflammation directly. Patients looking for a <strong>knee pain doctor in Kolkata</strong> or a <strong>back pain doctor in Kolkata</strong> who will investigate why the pain started — rather than only where it hurts — usually end up here after a referral or a search for a non-surgical option.
             </motion.p>
+            <motion.div
+              className="mt-6 inline-flex items-center gap-3 p-1.5 pr-4 bg-emerald-50/90 hover:bg-emerald-100/90 border border-emerald-200 rounded-full transition-all cursor-pointer group shadow-sm"
+              initial={{ opacity: 0, y: 15 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.65, duration: 0.5 }}
+              onClick={() => {
+                const el = document.getElementById('kolkata-clinic-heading');
+                if (el) el.scrollIntoView({ behavior: 'smooth' });
+              }}
+            >
+              <img
+                src="/images/clinics/kolkata-clinic-reception.jpg"
+                alt="OPTM Kolkata Clinic Reception at Gariahat"
+                className="w-9 h-9 rounded-full object-cover border-2 border-white shadow-xs"
+                width={36}
+                height={36}
+                onError={(e) => {
+                  if (!e.currentTarget.dataset.tried) {
+                    e.currentTarget.dataset.tried = '1';
+                    e.currentTarget.src = '/kolkata-clinic-reception.jpg';
+                  }
+                }}
+              />
+              <span className="text-xs sm:text-sm font-semibold text-emerald-900 group-hover:text-emerald-950 flex items-center gap-1.5">
+                <span>Visit Our Gariahat Clinic — 145 Rash Behari Avenue</span>
+                <span className="text-emerald-600 font-bold group-hover:translate-x-0.5 transition-transform">↓</span>
+              </span>
+            </motion.div>
           </motion.section>
 
           {/* ── SECTION 2: THE PROOF — Before/After Evidence (Kolkata Patients) ── */}
@@ -958,97 +986,213 @@ export default function Kolkata() {
               <div className="absolute bottom-0 right-1/4 w-[300px] h-[300px] bg-emerald-500/5 rounded-full blur-3xl" />
             </div>
 
+            {/* Section Header */}
+            <div className="max-w-4xl mx-auto text-center mb-8 lg:mb-12">
+              <motion.div
+                className="inline-flex items-center gap-1.5 px-4 py-1.5 bg-emerald-50 rounded-full text-emerald-700 text-xs sm:text-sm font-bold tracking-widest uppercase mb-3 border border-emerald-200"
+                initial={{ opacity: 0, scale: 0.95 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ delay: 0.1, duration: 0.35 }}
+              >
+                <MapPin className="w-3.5 h-3.5 text-emerald-600" />
+                Gariahat, South Kolkata
+              </motion.div>
+              <motion.h2
+                id="kolkata-clinic-heading"
+                className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3"
+                initial={{ opacity: 0, y: 15 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.15, duration: 0.5 }}
+              >
+                Visit Our Kolkata Pain Care Clinic
+              </motion.h2>
+              <motion.p
+                className="text-gray-600 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed"
+                initial={{ opacity: 0, y: 15 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.2, duration: 0.5 }}
+              >
+                A modern, patient-first facility on Rash Behari Avenue dedicated to non-surgical recovery, equipped with 60+ AI biomarker diagnostics and proprietary Phyto-Molecular therapy suites.
+              </motion.p>
+            </div>
+
             <motion.div
-              className="grid grid-cols-1 max-w-4xl mx-auto gap-6 lg:gap-10"
+              className="grid grid-cols-1 lg:grid-cols-12 max-w-6xl mx-auto gap-6 lg:gap-8 items-stretch"
               variants={containerVariants}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, margin: "-80px" }}
             >
+              {/* Left Column: Clinic Picture & Interactive Showcase */}
               <motion.div
                 variants={fadeUpStagger}
-                className="relative bg-white p-4 md:p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between overflow-hidden"
+                className="lg:col-span-7 relative bg-white rounded-2xl sm:rounded-3xl shadow-sm border border-gray-100 overflow-hidden flex flex-col group"
+              >
+                <div 
+                  className="relative cursor-pointer overflow-hidden flex-1 min-h-[300px] sm:min-h-[380px]"
+                  onClick={() => setSelectedImage({
+                    url: '/images/clinics/kolkata-clinic-reception.jpg',
+                    title: 'OPTM Healthcare Kolkata Clinic — Gariahat Reception',
+                    caption: 'Patient reception, registration desk, and consultation waiting lounge at 145 Rash Behari Avenue, Gariahat, Kolkata.',
+                    badge: 'Kolkata Clinic Facility'
+                  })}
+                >
+                  <img
+                    src="/images/clinics/kolkata-clinic-reception.jpg"
+                    alt="OPTM Healthcare Kolkata clinic reception and patient waiting area at 145 Rash Behari Avenue, Gariahat"
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy"
+                    width={765}
+                    height={509}
+                    onError={(e) => {
+                      if (!e.currentTarget.dataset.tried) {
+                        e.currentTarget.dataset.tried = '1';
+                        e.currentTarget.src = '/kolkata-clinic-reception.jpg';
+                      }
+                    }}
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-gray-950/80 via-transparent to-black/20 pointer-events-none" />
+
+                  {/* Top Badges */}
+                  <div className="absolute top-3 left-3 sm:top-4 sm:left-4 flex flex-wrap gap-2">
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-white/95 backdrop-blur-md rounded-full text-emerald-800 text-xs font-bold shadow-md">
+                      <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                      Verified Clinic Facility
+                    </span>
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-gray-900/80 backdrop-blur-md text-white rounded-full text-xs font-medium">
+                      145 Rash Behari Ave
+                    </span>
+                  </div>
+
+                  {/* Zoom hint */}
+                  <div className="absolute top-3 right-3 sm:top-4 sm:right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    <span className="inline-flex items-center gap-1 px-2.5 py-1 bg-black/70 backdrop-blur-md text-white rounded-lg text-xs font-medium">
+                      <ZoomIn className="w-3.5 h-3.5" /> Tap to view
+                    </span>
+                  </div>
+
+                  {/* Bottom Image Caption Bar */}
+                  <div className="absolute bottom-0 inset-x-0 p-4 sm:p-5 text-white">
+                    <p className="font-bold text-base sm:text-lg text-white drop-shadow-sm flex items-center gap-2">
+                      <span>OPTM Healthcare Reception & Waiting Lounge</span>
+                    </p>
+                    <p className="text-xs sm:text-sm text-gray-200 mt-1 leading-relaxed drop-shadow-sm">
+                      Welcoming patients from across Kolkata for AI-powered diagnostics & cellular-level pain care.
+                    </p>
+                  </div>
+                </div>
+
+                {/* Micro-features strip below photo */}
+                <div className="p-3.5 sm:p-4 bg-gray-50/80 border-t border-gray-100 grid grid-cols-3 gap-2 text-center text-xs text-gray-700">
+                  <div className="flex flex-col items-center justify-center p-1.5">
+                    <Users className="w-4 h-4 text-emerald-600 mb-1" />
+                    <span className="font-semibold text-gray-900">Dedicated Care</span>
+                    <span className="text-[11px] text-gray-500">Patient-first team</span>
+                  </div>
+                  <div className="flex flex-col items-center justify-center p-1.5 border-x border-gray-200">
+                    <Microscope className="w-4 h-4 text-emerald-600 mb-1" />
+                    <span className="font-semibold text-gray-900">AI Diagnostics</span>
+                    <span className="text-[11px] text-gray-500">60+ Blood Biomarkers</span>
+                  </div>
+                  <div className="flex flex-col items-center justify-center p-1.5">
+                    <Leaf className="w-4 h-4 text-emerald-600 mb-1" />
+                    <span className="font-semibold text-gray-900">Phyto-Therapy</span>
+                    <span className="text-[11px] text-gray-500">Non-surgical suites</span>
+                  </div>
+                </div>
+              </motion.div>
+
+              {/* Right Column: Clinic Address, Contact, Accessibility & CTA */}
+              <motion.div
+                variants={fadeUpStagger}
+                className="lg:col-span-5 relative bg-white p-6 sm:p-7 rounded-2xl sm:rounded-3xl shadow-sm border border-gray-100 flex flex-col justify-between overflow-hidden"
               >
                 <div className="relative z-10">
-                  <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-teal-500/5" />
-                  <motion.h2
-                    id="kolkata-clinic-heading"
-                    className="font-bold text-xl sm:text-2xl md:text-3xl text-gray-900 mb-3"
-                    initial={{ opacity: 0, y: 15 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.1 }}
-                  >
+                  <div className="flex items-center justify-between mb-4">
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-emerald-50 text-emerald-700 rounded-full text-xs font-bold uppercase tracking-wider border border-emerald-200">
+                      <span className="w-2 h-2 rounded-full bg-emerald-500" />
+                      Open Mon – Sat
+                    </span>
+                    <span className="text-xs text-gray-500 font-medium">Gariahat Crossing</span>
+                  </div>
+
+                  <h3 className="font-bold text-xl sm:text-2xl text-gray-900 mb-2">
                     OPTM Healthcare — Gariahat Clinic
-                  </motion.h2>
-                  <motion.div
-                    className="space-y-3 text-gray-600"
-                    initial={{ opacity: 0, y: 15 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.2 }}
-                  >
-                    <p className="flex items-start gap-3">
-                      <motion.span
-                        className="w-9 h-9 bg-emerald-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5"
-                        whileHover={{ scale: 1.1 }}
-                      >
-                        <MapPin className="w-4 h-4 text-emerald-600" />
-                      </motion.span>
-                      <span>145, Rash Behari Avenue, Gariahat, Kolkata 700029</span>
+                  </h3>
+                  <p className="text-xs sm:text-sm text-gray-500 mb-5">
+                    Central pain treatment hub for South, North, Central, East, and West Kolkata.
+                  </p>
+
+                  <div className="space-y-4 text-gray-600 text-sm">
+                    <div className="flex items-start gap-3">
+                      <span className="w-9 h-9 bg-emerald-100 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5 text-emerald-700">
+                        <MapPin className="w-4 h-4" />
+                      </span>
+                      <div className="flex-1">
+                        <span className="font-medium text-gray-900 block">Address</span>
+                        <span className="text-gray-600 block">145, Rash Behari Avenue, Gariahat, Kolkata 700029</span>
+                        <a
+                          href="https://maps.google.com/?q=OPTM+Healthcare+145+Rash+Behari+Avenue+Gariahat+Kolkata+700029"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 hover:text-emerald-800 hover:underline mt-1"
+                        >
+                          Open in Google Maps <ArrowUpRight className="w-3 h-3" />
+                        </a>
+                      </div>
+                    </div>
+
+                    <div className="flex items-start gap-3">
+                      <span className="w-9 h-9 bg-emerald-100 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5 text-emerald-700">
+                        <Phone className="w-4 h-4" />
+                      </span>
+                      <div>
+                        <span className="font-medium text-gray-900 block">Direct Clinic Line</span>
+                        <a href="tel:+918276995388" className="hover:text-emerald-700 hover:underline font-semibold text-gray-900 transition-colors text-base">
+                          +91-82769-95388
+                        </a>
+                        <span className="text-xs text-gray-500 block mt-0.5">Assistance with appointments & directions</span>
+                      </div>
+                    </div>
+
+                    <div className="flex items-start gap-3">
+                      <span className="w-9 h-9 bg-emerald-100 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5 text-emerald-700">
+                        <Clock className="w-4 h-4" />
+                      </span>
+                      <div>
+                        <span className="font-medium text-gray-900 block">Consultation Hours</span>
+                        <span className="text-gray-600 block">Monday – Saturday: 10:00 AM – 8:00 PM</span>
+                        <span className="text-xs text-amber-700 font-medium block mt-0.5">Sunday Closed</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Accessibility & Transit notes */}
+                  <div className="mt-5 p-3.5 bg-gray-50 rounded-xl border border-gray-100 text-xs text-gray-600 space-y-1.5">
+                    <p className="font-semibold text-gray-900 flex items-center gap-1.5">
+                      <span>🚗 Easy Transit & Access</span>
                     </p>
-                    <p className="flex items-center gap-3">
-                      <motion.span
-                        className="w-9 h-9 bg-emerald-100 rounded-lg flex items-center justify-center flex-shrink-0"
-                        whileHover={{ scale: 1.1 }}
-                      >
-                        <Phone className="w-4 h-4 text-emerald-600" />
-                      </motion.span>
-                      <a href="tel:+918276995388" className="hover:text-emerald-700 hover:underline font-medium transition-colors">+91-82769-95388</a>
+                    <p className="text-gray-600 leading-relaxed">
+                      Reachable from Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens, Salt Lake, and Howrah. Parking & public transport available near Gariahat Crossing.
                     </p>
-                    <p className="flex items-start gap-3">
-                      <motion.span
-                        className="w-9 h-9 bg-emerald-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5"
-                        whileHover={{ scale: 1.1 }}
-                      >
-                        <Clock className="w-4 h-4 text-emerald-600" />
-                      </motion.span>
-                      <span>Monday – Saturday: 10:00 AM – 8:00 PM (Sunday Closed)</span>
-                    </p>
-                  </motion.div>
-                  <motion.p
-                    className="mt-3 text-gray-600 leading-relaxed text-sm sm:text-base"
-                    initial={{ opacity: 0, y: 15 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.3 }}
-                  >
-                    The clinic is on Rash Behari Avenue in Gariahat, reachable from Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens and the rest of Kolkata. Parking and public transport options are available around Gariahat Crossing.
-                  </motion.p>
+                  </div>
                 </div>
-                <motion.div
-                  className="mt-6 lg:mt-8 pt-5 lg:pt-6 border-t border-gray-100 relative z-10"
-                  initial={{ opacity: 0, y: 15 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.35 }}
-                >
+
+                <div className="mt-6 pt-5 border-t border-gray-100 relative z-10">
                   <motion.button
                     onClick={() => setIsBookingModalOpen(true)}
-                    className="w-full sm:w-auto bg-gradient-to-r from-emerald-600 to-teal-600 text-white px-6 py-3 rounded-xl font-semibold hover:from-emerald-700 hover:to-teal-700 transition-all text-center flex items-center justify-center gap-2 shadow-lg hover:shadow-xl"
+                    className="w-full bg-gradient-to-r from-emerald-600 to-teal-600 text-white px-6 py-3.5 rounded-xl font-semibold hover:from-emerald-700 hover:to-teal-700 transition-all text-center flex items-center justify-center gap-2 shadow-lg hover:shadow-xl text-sm sm:text-base"
                     whileHover={buttonHover}
                     whileTap={buttonTap}
                   >
-                    <ArrowRight className="w-3.5 h-3.5" />
+                    <ArrowRight className="w-4 h-4" />
                     Book Your Kolkata Assessment
                   </motion.button>
-                  <motion.p
-                    className="text-center text-xs sm:text-sm text-gray-500 mt-2"
-                    initial={{ opacity: 0, y: 10 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.45 }}
-                  >
+                  <p className="text-center text-xs text-gray-500 mt-2">
                     Includes 60+ Biomarker AI Test + Expert Consultation + Personalised Report
-                  </motion.p>
-                </motion.div>
+                  </p>
+                </div>
               </motion.div>
-
             </motion.div>
           </motion.section>
         </main>

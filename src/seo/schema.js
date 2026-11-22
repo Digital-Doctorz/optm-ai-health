@@ -428,6 +428,7 @@ export function getClinicSchema(locationKey) {
       : {}),
     ...(locationKey === 'kolkata'
       ? {
+          image: `${SITE_BASE_URL}/images/clinics/kolkata-clinic-reception.jpg`,
           knowsAbout: [
             'Knee pain treatment Kolkata',
             'Back pain treatment Kolkata',
