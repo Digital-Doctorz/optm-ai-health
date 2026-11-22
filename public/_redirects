@@ -192,11 +192,6 @@ https://www.optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
 /a-i-powered-diagnosis /ai-powered-diagnosis 301!
 
 # ============================================================
-# AI PAIN DIAGNOSIS TEST DUPLICATES
-# ============================================================
-/ai-pain-diagnosis-test/ /ai-pain-diagnosis-test 301!
-
-# ============================================================
 # AIPoweredDiagnosis DUPLICATE VARIANTS → CANONICAL
 # ============================================================
 /aipowereddiagnosis /ai-powered-diagnosis 301!
@@ -215,7 +210,6 @@ https://www.optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
 # ============================================================
 /biomusculoindex /bio-musculo-index 301!
 /biomusculoindex/ /bio-musculo-index 301!
-/bio-musculo-index/ /bio-musculo-index 301!
 /biomuscleindex /bio-musculo-index 301!
 /biomuscleindex/ /bio-musculo-index 301!
 
@@ -268,18 +262,12 @@ https://www.optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
 # ============================================================
 /kneeoa-natural-treatment /knee-oa-natural-treatment 301!
 /kneeoa-natural-treatment/ /knee-oa-natural-treatment 301!
-/knee-oa-reversal/ /knee-oa-reversal 301!
 
 # ============================================================
 # CARTILAGE REGENERATION KNEE DUPLICATES
 # ============================================================
 /cartilageregenerationknee /cartilage-regeneration-knee 301!
 /cartilageregenerationknee/ /cartilage-regeneration-knee 301!
-
-# ============================================================
-# AVOID KNEE SURGERY PROTOCOL DUPLICATES
-# ============================================================
-/avoid-knee-surgery-protocol/ /avoid-knee-surgery-protocol 301!
 
 # ============================================================
 # ABOUT US DUPLICATES

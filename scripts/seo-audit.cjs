@@ -787,6 +787,31 @@ async function main() {
     const hasCatchAll = content.split(/\r?\n/).some(l => /^\/\*\s+\/404\.html\s+404/.test(l.trim()));
     console.log(`_redirects: exists, ${lineCount} lines, catch-all 404 ${hasCatchAll ? 'OK' : 'MISSING'}`);
     if (!hasCatchAll) techIssues.push('_redirects missing catch-all 404');
+
+    // Netlify normalises a source pattern's trailing slash away before matching,
+    // so "/foo/ -> /foo" also matches a request for "/foo" and redirects to
+    // itself (infinite loop). Flag both exact and normalised self-redirects.
+    const normalizeRedirectTarget = (value) => {
+      let v = value.replace(/^https?:\/\/[^/]+/i, '').split('?')[0];
+      if (v.length > 1) v = v.replace(/\/+$/, '');
+      return v || '/';
+    };
+    const selfRedirects = [];
+    for (const line of content.split(/\r?\n/)) {
+      const trimmed = line.trim();
+      if (!trimmed || trimmed.startsWith('#')) continue;
+      const parts = trimmed.split(/\s+/);
+      if (parts.length < 3 || !/^\d{3}!?$/.test(parts[2])) continue;
+      if (normalizeRedirectTarget(parts[0]) === normalizeRedirectTarget(parts[1])) {
+        selfRedirects.push(trimmed);
+      }
+    }
+    if (selfRedirects.length) {
+      console.log(`_redirects: ${selfRedirects.length} self-redirect rule(s): ${selfRedirects.join(' | ')}`);
+      techIssues.push(`_redirects has ${selfRedirects.length} self-redirect rule(s)`);
+    } else {
+      console.log('_redirects: no self-redirect rules OK');
+    }
   } else {
     console.log('_redirects: MISSING');
     techIssues.push('_redirects missing');
