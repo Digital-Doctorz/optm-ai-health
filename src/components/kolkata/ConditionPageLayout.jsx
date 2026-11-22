@@ -171,11 +171,51 @@ export default function ConditionPageLayout({ pageData }) {
                 </div>
               </motion.div>
 
+              {/* Kolkata Clinic Facility Card */}
+              <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.6 }} className="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                <div className="relative">
+                  <img
+                    src="/images/clinics/kolkata-clinic-reception.jpg"
+                    alt="OPTM Healthcare Kolkata clinic at 145 Rash Behari Avenue, Gariahat"
+                    className="w-full h-auto object-contain block"
+                    loading="lazy"
+                    width={765}
+                    height={509}
+                    onError={(e) => {
+                      if (!e.currentTarget.dataset.tried) {
+                        e.currentTarget.dataset.tried = '1';
+                        e.currentTarget.src = '/kolkata-clinic-reception.jpg';
+                      }
+                    }}
+                  />
+                  <div className="absolute top-2 left-2">
+                    <span className="px-2.5 py-1 bg-white/95 backdrop-blur-md rounded-full text-emerald-800 text-[11px] font-bold shadow-xs">
+                      📍 Gariahat Clinic
+                    </span>
+                  </div>
+                </div>
+                <div className="p-5">
+                  <h4 className="font-bold text-gray-900 text-base mb-1">OPTM Healthcare Kolkata</h4>
+                  <p className="text-xs text-gray-600 mb-2 leading-relaxed">
+                    145, Rash Behari Avenue, Gariahat, Kolkata 700029 (Near Gariahat Crossing)
+                  </p>
+                  <p className="text-xs text-gray-500 mb-4">
+                    Mon – Sat: 10:00 AM – 8:00 PM
+                  </p>
+                  <a
+                    href="tel:+918276995388"
+                    className="w-full py-2.5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-xl text-center block text-xs transition shadow-sm"
+                  >
+                    Call Clinic: +91-82769-95388
+                  </a>
+                </div>
+              </motion.div>
+
               {/* CTA */}
               <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.6, delay: 0.1 }} className="bg-gradient-to-br from-purple-600 to-blue-600 rounded-2xl p-8 text-white text-center">
                 <h3 className="text-2xl font-bold mb-4">Take the First Step to Relief</h3>
                 <p className="mb-6">Book your AI-powered assessment today and discover the true cause of your pain.</p>
-                <a href="tel:+919555955595" className="w-full bg-white text-purple-600 font-bold py-3 px-6 rounded-full hover:bg-gray-100 transition shadow-lg block text-center mt-4">
+                <a href="tel:+918276995388" className="w-full bg-white text-purple-600 font-bold py-3 px-6 rounded-full hover:bg-gray-100 transition shadow-lg block text-center mt-4">
                   Call to Book
                 </a>
               </motion.div>

@@ -444,6 +444,12 @@ export default function Kolkata() {
                                 loading="lazy"
                                 width={600}
                                 height={450}
+                                onError={(e) => {
+                                  if (!e.currentTarget.dataset.tried) {
+                                    e.currentTarget.dataset.tried = '1';
+                                    e.currentTarget.src = e.currentTarget.src.replace('/images/clinical', '');
+                                  }
+                                }}
                               />
                               <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
                                 <span className="bg-black/85 text-white text-[11px] font-medium px-2 py-1 rounded-md flex items-center gap-1 shadow">
@@ -479,6 +485,12 @@ export default function Kolkata() {
                                 loading="lazy"
                                 width={600}
                                 height={450}
+                                onError={(e) => {
+                                  if (!e.currentTarget.dataset.tried) {
+                                    e.currentTarget.dataset.tried = '1';
+                                    e.currentTarget.src = e.currentTarget.src.replace('/images/clinical', '');
+                                  }
+                                }}
                               />
                               <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
                                 <span className="bg-black/85 text-white text-[11px] font-medium px-2 py-1 rounded-md flex items-center gap-1 shadow">
