@@ -1,0 +1,14 @@
+{
+  "name": "optm-franchise-landing",
+  "version": "1.0.0",
+  "description": "OPTM Health Care franchise promotion landing page",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "preview": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

@@ -717,4 +717,9 @@
       <image:loc>https://optmhealthcare.com/images/brand/0036bb0e3_ChatGPTImageAug9202505_57_25PM.png</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://optmhealthcare.com/franchise</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

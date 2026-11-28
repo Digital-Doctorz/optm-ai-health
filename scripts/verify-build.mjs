@@ -58,6 +58,9 @@ function expectedFiles() {
   return files;
 }
 
+// Skip standalone HTML files that are not part of the React prerender pipeline
+const SKIP_FILES = new Set(['franchise/index.html']);
+
 function readAttr(html, pattern) {
   const m = html.match(pattern);
   return m ? m[1] : null;
@@ -122,6 +125,7 @@ function main() {
 
   for (const file of htmlFiles) {
     const rel = path.relative(DIST, file).replace(/\\/g, '/');
+    if (SKIP_FILES.has(rel)) continue;
     const html = fs.readFileSync(file, 'utf8');
     const is404 = rel === '404.html';
 

@@ -446,6 +446,7 @@ async function main() {
 
   const allHtmlFiles = fs.readdirSync(DIST_DIR, { recursive: true })
     .filter(f => f.endsWith('.html'))
+    .filter(f => !f.startsWith('franchise'))
     .map(relPath => ({
       relPath,
       path: path.join(DIST_DIR, relPath),

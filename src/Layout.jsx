@@ -507,6 +507,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <Link to={toCanonicalPath("/about-us")} onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.aboutUs')}</Link>
                   <Link to={toCanonicalPath("/blog")} onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.blog')}</Link>
                   <Link to={toCanonicalPath("/sitemap")} onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">{t('nav.siteMap')}</Link>
+                  <a href="/franchise/" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2.5 text-sm font-medium text-gray-700 hover:text-green-700 hover:bg-gray-50 rounded-lg">Franchise</a>
                 </div>
 
                 {/* Book CTA */}
@@ -601,6 +602,7 @@ const LayoutContent = ({ children, currentPageName }) => {
                   <li><Link to={toCanonicalPath("/contact-us")} className="hover:text-white transition-colors">{t('footer.contactUs')}</Link></li>
                   <li><Link to={toCanonicalPath("/blog")} className="hover:text-white transition-colors">{t('footer.blog')}</Link></li>
                   <li><Link to={toCanonicalPath("/sitemap")} className="hover:text-white transition-colors">{t('footer.siteMap')}</Link></li>
+                  <li><a href="/franchise/" className="hover:text-white transition-colors">Franchise</a></li>
                   <li className="pt-2 mt-2 border-t border-gray-700/50">
                     <h4 className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">{t('nav.cityHubs')}</h4>
                     <ul className="space-y-1">

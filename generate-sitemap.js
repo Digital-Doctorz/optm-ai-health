@@ -89,6 +89,8 @@ function videoTag(video) {
 
 function buildSitemapXml() {
   const routes = getSitemapRoutes();
+  // Add standalone franchise page (served as static HTML from public/franchise/)
+  routes.push({ path: '/franchise', changefreq: 'monthly', priority: 0.8, pageData: {} });
   const urls = routes
     .map((r) => {
       const loc = canonicalUrl(r.path);
