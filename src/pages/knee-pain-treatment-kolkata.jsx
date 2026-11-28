@@ -123,7 +123,7 @@ export default function KneePainTreatmentKolkata() {
       <SEOPageOptimizer
         title="Knee Pain Treatment Kolkata – Non-Surgical | Gariahat | OPTM"
         description="Knee pain specialist in Gariahat, Kolkata. AI biomarker diagnostics + phytotherapy for osteoarthritis & cartilage damage. 89% avoid knee replacement. Book assessment."
-        keywords="knee pain treatment Kolkata, knee pain specialist Gariahat, knee osteoarthritis treatment Kolkata, non surgical knee treatment Kolkata, knee replacement alternative Kolkata, OPTM Healthcare Kolkata knee clinic, knee pain doctor Rashbehari Avenue"
+        keywords="knee pain treatment Kolkata, knee pain specialist Gariahat, knee osteoarthritis treatment Kolkata, non surgical knee treatment Kolkata, knee replacement alternative Kolkata, OPTM Healthcare Kolkata knee clinic, knee pain doctor Rashbehari Avenue, book appointment knee pain Kolkata, top-rated knee clinic Gariahat, chronic knee pain relief Kolkata, best non-surgical joint care Kolkata, same-week appointment knee specialist Kolkata"
         schemaData={{
           "@context": "https://schema.org",
           "@type": ["MedicalWebPage", "FAQPage"],

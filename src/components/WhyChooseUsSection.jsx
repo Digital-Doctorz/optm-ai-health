@@ -5,7 +5,7 @@ import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from './AppointmentModal';
 
 export default function WhyChooseUsSection() {
-  const { t } = useLanguage();
+  const { t: _t } = useLanguage();
   const scrollRef = useRef(null);
   const [isDragging, setIsDragging] = useState(false);
   const [startX, setStartX] = useState(0);

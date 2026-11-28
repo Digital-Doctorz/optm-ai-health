@@ -54,7 +54,7 @@ const STAT_SETS = {
 
 const DEFAULT_STATS = STAT_SETS['Treatment Guide'];
 
-export default function BlogKeyStats({ category, tldr }) {
+export default function BlogKeyStats({ category, _tldr }) {
   const stats = STAT_SETS[category] || DEFAULT_STATS;
 
   return (

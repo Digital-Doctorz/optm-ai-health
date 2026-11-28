@@ -26,7 +26,7 @@ export default function Delhi() {
     "name": "OPTM Healthcare Delhi – Non-Surgical Pain Clinic | South Extension",
     "description": "OPTM Healthcare South Extension, Delhi. Non-surgical knee, back, shoulder & joint treatment with AI biomarker diagnostics + phyto-molecular therapy. 89% knee OA patients avoid surgery. Book assessment.",
     "inLanguage": "en-IN",
-    "keywords": "pain management clinic Delhi, non surgical knee treatment Delhi, slipped disc treatment Delhi, frozen shoulder therapy Delhi, sciatica treatment South Extension, joint pain doctor Delhi, OPTM Healthcare South Extension"
+    "keywords": "pain management clinic Delhi, non surgical knee treatment Delhi, slipped disc treatment Delhi, frozen shoulder therapy Delhi, sciatica treatment South Extension, joint pain doctor Delhi, OPTM Healthcare South Extension, book appointment pain clinic Delhi, consult knee specialist Delhi, non-surgical spine treatment Delhi, top-rated pain clinic South Delhi, Delhi pain specialist, best knee doctor South Delhi"
   };
 
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -54,13 +54,13 @@ export default function Delhi() {
     transition: { duration: 0.25, ease: [0.25, 0.46, 0.45, 0.94] }
   };
 
-  const buttonHover = {
+  const _buttonHover = {
     scale: 1.01,
     boxShadow: '0 8px 20px -4px rgba(16, 185, 129, 0.35)',
     transition: { duration: 0.15 }
   };
 
-  const buttonTap = {
+  const _buttonTap = {
     scale: 0.98,
     transition: { duration: 0.08 }
   };
@@ -572,7 +572,7 @@ export default function Delhi() {
       <SEOPageOptimizer
         title="OPTM Healthcare Delhi – Non-Surgical Pain Clinic | South Extension"
         description="OPTM Healthcare South Extension, Delhi. Non-surgical knee, back, shoulder & joint treatment with AI biomarker diagnostics + phyto-molecular therapy. 89% knee OA patients avoid surgery. Book assessment."
-        keywords="pain management clinic Delhi, non surgical knee treatment Delhi, slipped disc treatment Delhi, frozen shoulder therapy Delhi, sciatica treatment South Extension, joint pain doctor Delhi, OPTM Healthcare South Extension, knee replacement alternative Delhi, chronic back pain specialist South Extension"
+        keywords="pain management clinic Delhi, non surgical knee treatment Delhi, slipped disc treatment Delhi, frozen shoulder therapy Delhi, sciatica treatment South Extension, joint pain doctor Delhi, OPTM Healthcare South Extension, knee replacement alternative Delhi, chronic back pain specialist South Extension, book appointment pain clinic Delhi, consult knee specialist Delhi, non-surgical spine treatment Delhi, top-rated pain clinic South Delhi, same-week appointment Delhi pain clinic"
         schemaData={{
           "@context": "https://schema.org",
           "@type": ["MedicalWebPage", "MedicalClinic", "FAQPage"],

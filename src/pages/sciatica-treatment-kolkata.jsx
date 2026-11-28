@@ -123,7 +123,7 @@ export default function SciaticaTreatmentKolkata() {
       <SEOPageOptimizer
         title="Sciatica Treatment Kolkata – Non-Surgical Nerve Relief | Gariahat | OPTM"
         description="Sciatica specialist in Gariahat, Kolkata. AI biomarker diagnostics + phytotherapy for nerve root compression. Avoid epidurals & surgery. 94%+ success. Book assessment."
-        keywords="sciatica treatment Kolkata, sciatica treatment without surgery Kolkata, sciatic nerve pain relief Gariahat, leg pain numbness treatment Kolkata, non surgical sciatica treatment Kolkata, best sciatica doctor Kolkata, piriformis syndrome treatment Gariahat, OPTM Healthcare sciatica Kolkata"
+        keywords="sciatica treatment Kolkata, sciatica treatment without surgery Kolkata, sciatic nerve pain relief Gariahat, leg pain numbness treatment Kolkata, non surgical sciatica treatment Kolkata, best sciatica doctor Kolkata, piriformis syndrome treatment Gariahat, OPTM Healthcare sciatica Kolkata, book appointment sciatica Kolkata, top-rated nerve pain clinic Gariahat, chronic sciatica relief without surgery Kolkata, best non-surgical lumbar radiculopathy care Kolkata, same-week appointment sciatica specialist Kolkata"
         schemaData={{
           "@context": "https://schema.org",
           "@type": ["MedicalWebPage", "FAQPage"],

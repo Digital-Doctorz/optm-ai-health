@@ -7,7 +7,7 @@ import PageSchema from '../components/PageSchema';
 import { COMPETITORS } from '../seo/competitors';
 import AnswerBlock from '@/components/AnswerBlock';
 
-const competitor = COMPETITORS.find(c => c.slug === 'qi-spine-clinic');
+const _competitor = COMPETITORS.find(c => c.slug === 'qi-spine-clinic');
 
 const faqs = [
   { q: "How is OPTM different from QI Spine Clinic?", a: "QI Spine focuses exclusively on spine and back conditions using mechanical diagnosis (Digital Spine Analysis). OPTM treats the full musculoskeletal system — spine, knee, shoulder, joints, and sports injuries — using AI biomarker diagnostics that identify biological root causes at the cellular level, combined with phyto-molecular therapy for targeted treatment." },

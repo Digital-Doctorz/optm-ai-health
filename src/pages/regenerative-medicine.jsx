@@ -40,7 +40,7 @@ const faqs2 = [
   ...getFaqsForPath('/regenerative-medicine').map((f) => ({ q: f.question, a: f.answer })),
 ];
 
-const faqs = [
+const _faqs = [
   { q: "Is phyto-molecular therapy the same as herbal medicine?", a: "No. Our compounds are pharmaceutical-grade, clinically dosed plant extracts — standardised to active compound levels and supported by published peer-reviewed research, not traditional herbal medicine." },
   { q: "How is this different from PRP (platelet-rich plasma)?", a: "PRP is an injection-based procedure relying on growth factors in your own blood. Our approach is fully oral and systemic — treating the whole biochemical environment, not just the injection site. No needles required." },
   { q: "Is there published research behind OPTM's approach?", a: "Yes. Dr. Apurba Ganguly's research has been published in PubMed-indexed journals including the Caspian Journal of Internal Medicine. Studies document significant improvements in OA biomarkers, pain scores, and functional outcomes." },

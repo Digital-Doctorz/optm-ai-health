@@ -123,7 +123,7 @@ export default function KolkataOsteoarthritisClinic() {
       <SEOPageOptimizer
         title="Knee Osteoarthritis Clinic Kolkata – Non-Surgical | Dr. Apurba Ganguly | OPTM"
         description="OPTM Kolkata's osteoarthritis clinic in Gariahat. AI biomarker diagnostics + natural phyto-molecular therapy. 89% avoid knee surgery. 100,000+ patients. Book assessment."
-        keywords="osteoarthritis clinic Kolkata, knee osteoarthritis treatment Kolkata, OA treatment Kolkata, arthritis clinic Gariahat Kolkata, non-surgical arthritis treatment Kolkata, joint pain treatment Ballygunge Kolkata"
+        keywords="osteoarthritis clinic Kolkata, knee osteoarthritis treatment Kolkata, OA treatment Kolkata, arthritis clinic Gariahat Kolkata, non-surgical arthritis treatment Kolkata, joint pain treatment Ballygunge Kolkata, book appointment osteoarthritis Kolkata, top-rated OA clinic Gariahat, chronic knee arthritis relief Kolkata, best non-surgical joint care Kolkata, same-week appointment arthritis specialist Kolkata"
         schemaData={{
           "@context": "https://schema.org",
           "@type": ["MedicalWebPage", "FAQPage"],

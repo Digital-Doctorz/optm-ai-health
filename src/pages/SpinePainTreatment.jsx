@@ -9,7 +9,7 @@ import { Link } from 'react-router-dom';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
 export default function SpinePainTreatment() {
-  const { t } = useLanguage();
+  const { t: _t } = useLanguage();
   const [openFaq, setOpenFaq] = useState(null);
 
   const pageSchema = {

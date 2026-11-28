@@ -72,7 +72,7 @@ export const getAllMappedUrls = () => {
 // Get related keywords for a page 
 export const getRelatedKeywords = (currentUrl) => {
   return Object.entries(keywordUrls)
-    .filter(([keyword, url]) => url !== currentUrl)
+    .filter(([_keyword, url]) => url !== currentUrl)
     .slice(0, 10); // Limit to 10 related links
 };
 

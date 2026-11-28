@@ -6,9 +6,9 @@ import { motion, AnimatePresence } from 'framer-motion';
  * Premium Sticky CTA Component
  * Appears with a slide-up animation and features conversion-optimized elements
  */
-export default function StickyCTA({ 
-  phoneNumber = "+91-89815-38811",
-  onBookingClick = () => window.open('https://appointment.optmhealthcare.com', '_blank')
+export default function StickyCTA({
+  _phoneNumber = "+91-89815-38811",
+  _onBookingClick = () => window.open('https://appointment.optmhealthcare.com', '_blank')
 }) {
   const [isVisible, setIsVisible] = useState(false);
 

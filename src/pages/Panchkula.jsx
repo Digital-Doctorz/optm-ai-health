@@ -67,7 +67,7 @@ const buttonTap = {
 
 export default function Panchkula() {
   const { t } = useLanguage();
-  const [expandedFAQ, setExpandedFAQ] = useState(null);
+  const [_expandedFAQ, _setExpandedFAQ] = useState(null);
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [activeSlide, setActiveSlide] = useState(0);
   const [activeTab, setActiveTab] = useState('conditions');

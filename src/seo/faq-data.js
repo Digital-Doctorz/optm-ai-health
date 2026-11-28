@@ -779,6 +779,46 @@ export const FAQ_BY_PATH = {
       answer: 'Recurrence is rare (3%) with our protocol because we address underlying metabolic dysfunction, not just symptoms.',
     },
   ],
+  '/frozen-shoulder-therapy-delhi': [
+    {
+      question: 'What is the success rate of frozen shoulder treatment at OPTM Delhi?',
+      answer: 'We have a 97% success rate in restoring shoulder mobility without surgery. Our combination of AI-biomarker testing, natural phytotherapy, and gentle Movement RX delivers faster recovery.',
+    },
+    {
+      question: 'How long does frozen shoulder treatment take to work?',
+      answer: 'Most patients experience significant pain reduction within 2–4 weeks. Near-full restoration of shoulder function is typically achieved within 4–6 months.',
+    },
+    {
+      question: 'Is the treatment painful? Do you use injections?',
+      answer: 'No, our treatment is completely drug-free and injection-free. We use gentle manual therapy, natural phytotherapy, and pain-free Movement RX exercises.',
+    },
+    {
+      question: 'How is OPTM\'s approach different from physiotherapy?',
+      answer: 'OPTM uses AI-powered biomarker diagnostics to measure inflammation levels, natural phytotherapy that targets capsular adhesions, and a proprietary Movement RX protocol.',
+    },
+    {
+      question: 'Can you treat frozen shoulder at any stage?',
+      answer: 'Yes, we can treat frozen shoulder at any stage — Freezing (painful), Frozen (stiff), or Thawing (recovery).',
+    },
+  ],
+  '/frozen-shoulder-therapy-kolkata': [
+    {
+      question: 'What is the success rate of frozen shoulder treatment at OPTM Kolkata?',
+      answer: 'We have a 97% success rate in restoring shoulder mobility without surgery at our Gariahat clinic.',
+    },
+    {
+      question: 'How long does frozen shoulder treatment take to work?',
+      answer: 'Most patients experience significant pain reduction within 2–4 weeks. Near-full restoration of shoulder function is typically achieved within 4–6 months.',
+    },
+    {
+      question: 'Can you treat frozen shoulder at any stage?',
+      answer: 'Yes, we can treat frozen shoulder at any stage — Freezing (painful), Frozen (stiff), or Thawing (recovery).',
+    },
+    {
+      question: 'Where is the frozen shoulder clinic in Kolkata?',
+      answer: 'OPTM Healthcare Kolkata at 145 Rash Behari Avenue, Gariahat, Kolkata 700029.',
+    },
+  ],
   '/chronic-back-pain-treatment-delhi': [
     {
       question: 'How is chronic back pain different from acute back pain?',
@@ -825,6 +865,42 @@ export const FAQ_BY_PATH = {
       answer: 'Absolutely! Unlike surgery requiring extended time off, our treatment allows you to maintain normal activities throughout.',
     },
   ],
+  '/chronic-back-pain-treatment-delhi': [
+    {
+      question: 'How is chronic back pain different from acute back pain?',
+      answer: 'Chronic back pain persists for more than 3 months and indicates underlying systemic issues like muscle degeneration or metabolic dysfunction. It requires addressing root causes.',
+    },
+    {
+      question: 'How long does it take to see results?',
+      answer: 'Most patients notice pain reduction within 2-3 weeks. Significant functional improvement occurs at 6-8 weeks. Complete healing takes 10-14 weeks.',
+    },
+    {
+      question: 'Can this help if I have disc problems shown on MRI?',
+      answer: 'Yes. MRI abnormalities are present in 60% of pain-free people. Our treatment strengthens supporting muscles and reduces disc pressure.',
+    },
+    {
+      question: 'Where is the chronic back pain clinic in Delhi?',
+      answer: 'OPTM Healthcare Delhi at F-38, Block-F, South Extension-1, New Delhi 110049.',
+    },
+  ],
+  '/chronic-back-pain-treatment-kolkata': [
+    {
+      question: 'Can chronic back pain be treated without surgery in Kolkata?',
+      answer: 'Yes. OPTM Healthcare Kolkata specializes in non-surgical chronic back pain treatment. Using AI muscle age diagnostics and advanced phytotherapy, OPTM achieves a 94%+ clinical success rate without surgery, drugs, or steroids.',
+    },
+    {
+      question: 'What causes chronic back pain?',
+      answer: 'Chronic back pain is most commonly caused by muscle age degeneration — where spinal supporting muscles become weaker than the patient\'s chronological age. OPTM\'s biomarker test identifies this root cause with 97% diagnostic accuracy.',
+    },
+    {
+      question: 'How long does it take to recover from chronic back pain at OPTM Kolkata?',
+      answer: 'Most patients experience initial pain reduction within 1–2 weeks. Significant muscle strength improvement occurs by months 1–2, with reversal of muscle age degeneration by months 3–4, and long-term spine health established at 6+ months.',
+    },
+    {
+      question: 'Where is the chronic back pain clinic in Kolkata?',
+      answer: 'OPTM Healthcare Kolkata at 145 Rash Behari Avenue, Gariahat, Kolkata 700029.',
+    },
+  ],
   '/sciatica-treatment-panchkula': [
     {
       question: 'How long does it take to recover from sciatica without surgery?',
@@ -853,6 +929,24 @@ export const FAQ_BY_PATH = {
       answer: 'Yes. In our 2019–2024 internal audit of patients with lumbar radiculopathy, 94%+ achieved significant relief without epidurals or surgery. Progressive neurological deficit requires surgical evaluation.',
     },
   ],
+  '/sciatica-treatment-delhi': [
+    {
+      question: 'What is the success rate of non-surgical sciatica treatment at OPTM Delhi?',
+      answer: 'We achieve a 94%+ success rate in helping patients avoid epidurals and surgery for sciatica at our South Extension clinic.',
+    },
+    {
+      question: 'How long does it take to recover from sciatica without surgery in Delhi?',
+      answer: 'Most patients experience significant reduction in radiating leg pain within 2–3 weeks. By 6–8 weeks, mobility and strength improve substantially.',
+    },
+    {
+      question: 'What makes OPTM\'s sciatica treatment different from other clinics in Delhi?',
+      answer: 'OPTM combines AI-powered biomarker testing to identify the neuro-inflammatory drivers, natural phytotherapy to reduce nerve root inflammation, and personalised Movement RX to prevent recurrence.',
+    },
+    {
+      question: 'Can I avoid epidural steroid injection for sciatica in Delhi?',
+      answer: 'Yes. In our 2019–2024 internal audit of patients with lumbar radiculopathy, 94%+ achieved significant relief without epidurals or surgery. Progressive neurological deficit requires surgical evaluation.',
+    },
+  ],
 
   '/fibrosis-massage-delhi': [
     {
@@ -862,6 +956,10 @@ export const FAQ_BY_PATH = {
     {
       question: 'Is fibrosis massage painful?',
       answer: 'There can be some discomfort, but our therapists use graded pressure that respects your tolerance while achieving therapeutic release.',
+    },
+    {
+      question: 'Where is the fibrosis massage clinic in Delhi?',
+      answer: 'OPTM Healthcare Delhi at F-38, Block-F, South Extension-1, New Delhi 110049.',
     },
   ],
   '/fibrosis-massage-kolkata': [
@@ -877,6 +975,10 @@ export const FAQ_BY_PATH = {
       question: 'How many sessions are needed for fibrosis massage therapy?',
       answer: 'Initial softening of fibrotic tissue typically occurs within 2–4 weeks. Noticeable flexibility improvement by months 2–3. Significant pain reduction by months 3–4, with full tissue function restored at 6+ months. Protocol duration is personalized based on biomarker assessment.',
     },
+    {
+      question: 'Where is the fibrosis massage clinic in Kolkata?',
+      answer: 'OPTM Healthcare Kolkata at 145 Rash Behari Avenue, Gariahat, Kolkata 700029.',
+    },
   ],
   '/fibrosis-massage-safety': [
     {
@@ -886,6 +988,34 @@ export const FAQ_BY_PATH = {
     {
       question: 'Who should avoid fibrosis massage?',
       answer: 'Patients with acute infections, unhealed wounds, deep vein thrombosis, or certain circulatory conditions should avoid fibrosis massage until cleared by a physician.',
+    },
+  ],
+  '/knee-joint-degeneration-therapy-delhi': [
+    {
+      question: 'Can knee degeneration really be fixed without replacement in Delhi?',
+      answer: 'Yes. 89% of our patients avoid replacement. The key is treating the muscle failure that overloads the cartilage — not the cartilage itself. When muscles share the load, cartilage stops wearing down.',
+    },
+    {
+      question: 'How long until I feel better with knee degeneration treatment in Delhi?',
+      answer: 'Most people feel 40–50% less pain by week 4. Stairs get easier by week 8. By week 12, function is near-normal. We track your biomarkers every 4 weeks — you see the proof in numbers, not just feelings.',
+    },
+    {
+      question: 'Where is the knee joint degeneration clinic in Delhi?',
+      answer: 'OPTM Healthcare Delhi at F-38, Block-F, South Extension-1, New Delhi 110049.',
+    },
+  ],
+  '/knee-joint-degeneration-therapy-kolkata': [
+    {
+      question: 'Can knee degeneration really be fixed without replacement in Kolkata?',
+      answer: 'Yes. 89% of our patients avoid replacement at our Gariahat clinic. The key is treating the muscle failure that overloads the cartilage — not the cartilage itself. When muscles share the load, cartilage stops wearing down.',
+    },
+    {
+      question: 'How long until I feel better with knee degeneration treatment in Kolkata?',
+      answer: 'Most people feel 40–50% less pain by week 4. Stairs get easier by week 8. By week 12, function is near-normal. We track your biomarkers every 4 weeks — you see the proof in numbers, not just feelings.',
+    },
+    {
+      question: 'Where is the knee joint degeneration clinic in Kolkata?',
+      answer: 'OPTM Healthcare Kolkata at 145 Rash Behari Avenue, Gariahat, Kolkata 700029.',
     },
   ],
   '/pain-management-delhi': [
@@ -1041,6 +1171,24 @@ export const FAQ_BY_PATH = {
     },
     {
       question: 'Is this different from physiotherapy clinics in Kolkata?',
+      answer: 'Yes. Standard physiotherapy manages symptoms. OPTM runs 60+ biomarker diagnostics to identify and reverse the root biological cause of knee pain.',
+    },
+  ],
+  '/knee-pain-treatment-delhi': [
+    {
+      question: 'What is the success rate of non-surgical knee treatment at OPTM Delhi?',
+      answer: '89% of patients who were told they needed knee replacement avoided it with our phyto-molecular protocol at our South Extension clinic.',
+    },
+    {
+      question: 'Where is the best knee pain clinic in Delhi?',
+      answer: 'OPTM Healthcare at F-38, Block-F, South Extension-1, New Delhi 110049 is Delhi\'s leading non-surgical knee clinic serving Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, Green Park, and Hauz Khas.',
+    },
+    {
+      question: 'What knee conditions do you treat at the Delhi clinic?',
+      answer: 'All non-surgical knee conditions: osteoarthritis (Grade 1–3), bursitis, tendonitis, cartilage damage, ligament inflammation, and post-injury chronic pain.',
+    },
+    {
+      question: 'Is this different from physiotherapy clinics in Delhi?',
       answer: 'Yes. Standard physiotherapy manages symptoms. OPTM runs 60+ biomarker diagnostics to identify and reverse the root biological cause of knee pain.',
     },
   ],

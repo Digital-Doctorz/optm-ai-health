@@ -13,7 +13,7 @@ export default function SocialShareButtons({
 }) {
   const encodedUrl = encodeURIComponent(url);
   const encodedTitle = encodeURIComponent(title);
-  const encodedDescription = encodeURIComponent(description || title);
+  const _encodedDescription = encodeURIComponent(description || title);
 
   const shareLinks = {
     facebook: `https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`,

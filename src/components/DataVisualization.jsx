@@ -2,12 +2,12 @@ import React from 'react';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Cell } from 'recharts';
 import { motion } from 'framer-motion';
 
-export default function DataVisualization({ 
-  data, 
-  title, 
-  subtitle, 
-  type = 'comparison',
-  yLabel = 'Success Rate (%)'
+export default function DataVisualization({
+  data,
+  title,
+  subtitle,
+  _type = 'comparison',
+  _yLabel = 'Success Rate (%)'
 }) {
   const defaultData = [
     { name: 'Traditional Surgery', value: 65, color: '#ef4444' },

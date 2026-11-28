@@ -53,7 +53,7 @@ const trustBadges = [
 ];
 
 export default function ReviewCarousel({ variant = 'full', className = '' }) {
-  const { language, t } = useLanguage();
+  const { language, t: _t } = useLanguage();
   const tr = translations[language] || translations.en;
   const translate = (key) => tr[key] || translations.en[key];
 

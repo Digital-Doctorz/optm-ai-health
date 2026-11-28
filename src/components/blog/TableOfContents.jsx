@@ -68,7 +68,7 @@ export default function TableOfContents({
       </div>
       
       <nav className="space-y-1">
-        {headings.map(({ id, title }, index) => {
+        {headings.map(({ id, title }, _index) => {
           const isActive = activeId === id;
           return (
             <button

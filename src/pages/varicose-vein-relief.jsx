@@ -6,7 +6,7 @@ import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart
 } from 'lucide-react';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 export default function VaricoseVeinReliefDelhi() {
-  const { t } = useLanguage();
+  const { t: _t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   const symptoms = [

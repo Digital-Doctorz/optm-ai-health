@@ -10,7 +10,7 @@ import { getFaqsForPath } from '@/seo/faq-data';
 const biomarkerFaqs = getFaqsForPath('/biomarker-diagnostics').map((f) => ({ q: f.question, a: f.answer }));
 
 export default function BiomarkerDiagnosticsPage() {
-  const { t } = useLanguage();
+  const { t: _t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   const keyBiomarkers = [

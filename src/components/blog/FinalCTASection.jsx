@@ -4,9 +4,9 @@ import { Phone, Calendar, Download } from 'lucide-react';
 /**
  * Final CTA Section - Multiple Conversion Options
  */
-export default function FinalCTASection({ 
-  onBookingClick,
-  phoneNumbers = {
+export default function FinalCTASection({
+  _onBookingClick,
+  _phoneNumbers = {
     delhi: "+91-89815-38811",
     kolkata: "+91-82769-95388",
     panchkula: "+91-99886-23407"

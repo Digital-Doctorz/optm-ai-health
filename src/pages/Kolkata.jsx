@@ -83,11 +83,14 @@ export default function Kolkata() {
     "name": "Knee, Back & Joint Pain Treatment in Kolkata | Non-Surgical | OPTM Healthcare",
     "description": "Non-surgical knee pain, back pain and joint pain treatment for the whole of Kolkata. AI biomarker diagnostics and phytotherapy at the Gariahat clinic, serving patients from every Kolkata zone. 89% knee surgery avoidance rate.",
     "inLanguage": "en-IN",
-    "keywords": "knee pain treatment Kolkata, back pain treatment Kolkata, joint pain treatment Kolkata, knee pain specialist Kolkata, back pain specialist Kolkata, joint pain specialist Kolkata, pain clinic Kolkata, knee osteoarthritis treatment Kolkata, arthritis treatment Kolkata, sciatica treatment Kolkata, slipped disc treatment Kolkata, neck pain doctor Kolkata, knee replacement alternative Kolkata, AI diagnostics Kolkata, phytotherapy Kolkata, OPTM Healthcare Kolkata, pain clinic Gariahat, knee pain treatment South Kolkata, back pain treatment North Kolkata, joint pain treatment Salt Lake, knee pain doctor New Town, back pain doctor Howrah, joint pain clinic Behala, knee pain treatment Dum Dum, back pain treatment Barasat, joint pain treatment Jadavpur, knee pain clinic Ballygunge",
+    "keywords": "knee pain treatment Kolkata, back pain treatment Kolkata, joint pain treatment Kolkata, knee pain specialist Kolkata, back pain specialist Kolkata, joint pain specialist Kolkata, pain clinic Kolkata, knee osteoarthritis treatment Kolkata, arthritis treatment Kolkata, sciatica treatment Kolkata, slipped disc treatment Kolkata, neck pain doctor Kolkata, knee replacement alternative Kolkata, AI diagnostics Kolkata, phytotherapy Kolkata, OPTM Healthcare Kolkata, pain clinic Gariahat, knee pain treatment South Kolkata, back pain treatment North Kolkata, joint pain treatment Salt Lake, knee pain doctor New Town, back pain doctor Howrah, joint pain clinic Behala, knee pain treatment Dum Dum, back pain treatment Barasat, joint pain treatment Jadavpur, knee pain clinic Ballygunge, book appointment pain clinic Kolkata, consult knee specialist Kolkata, non-surgical spine treatment Kolkata, top-rated pain clinic Gariahat, same-week appointment Kolkata pain clinic, pain clinic near Kalighat metro, knee specialist Ballygunge",
     "about": [
       { "@type": "MedicalCondition", "name": "Knee Pain" },
       { "@type": "MedicalCondition", "name": "Back Pain" },
       { "@type": "MedicalCondition", "name": "Joint Pain" },
+      { "@type": "MedicalCondition", "name": "Knee Osteoarthritis" },
+      { "@type": "MedicalCondition", "name": "Sciatica" },
+      { "@type": "MedicalCondition", "name": "Frozen Shoulder" },
     ],
     "areaServed": { "@type": "City", "name": "Kolkata" },
   };

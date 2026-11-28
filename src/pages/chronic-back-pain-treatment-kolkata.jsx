@@ -123,7 +123,7 @@ export default function ChronicBackPainTreatmentKolkata() {
       <SEOPageOptimizer
         title="Chronic Back Pain Treatment Kolkata – Non-Surgical | Gariahat | OPTM"
         description="Chronic back pain specialist in Gariahat, Kolkata. AI biomarker diagnostics + phytotherapy for slipped disc, sciatica & DDD. 94%+ success. Avoid spine surgery. Book assessment."
-        keywords="chronic back pain treatment Kolkata, back pain specialist Gariahat, non surgical back pain relief Kolkata, slipped disc treatment Kolkata, sciatica treatment Kolkata, spine clinic Rashbehari Avenue, OPTM Healthcare Kolkata back pain"
+        keywords="chronic back pain treatment Kolkata, back pain specialist Gariahat, non surgical back pain relief Kolkata, slipped disc treatment Kolkata, sciatica treatment Kolkata, spine clinic Rashbehari Avenue, OPTM Healthcare Kolkata back pain, book appointment back pain Kolkata, top-rated back clinic Gariahat, chronic lower back pain relief Kolkata, best non-surgical spine care Kolkata, same-week appointment back specialist Kolkata"
         schemaData={{
           "@context": "https://schema.org",
           "@type": ["MedicalWebPage", "FAQPage"],

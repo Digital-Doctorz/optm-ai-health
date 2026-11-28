@@ -4,12 +4,12 @@ import { useEffect } from 'react';
  * Comprehensive SEO Optimizer Component
  * Fixes: Missing itemListElement in BreadcrumbList, Duplicate FAQPage schema
  */
-export default function SEOOptimizer({ 
-  page, 
+export default function SEOOptimizer({
+  page,
   customSchema = null,
   faqData = null,
   localBusiness = null,
-  reviews = null
+  _reviews = null
 }) {
   useEffect(() => {
     // Clear existing schema to prevent duplicates
@@ -34,17 +34,20 @@ export default function SEOOptimizer({
         "width": 200,
         "height": 60
       },
-      "description": "India's leading AI-driven pain management clinics specializing in natural, non-surgical chronic pain treatment.",
+      "description": "India's leading non-surgical pain management clinic. We treat knee pain, back pain, sciatica, and chronic joint issues using AI biomarker diagnostics and advanced phytotherapy. Book a clinical assessment at our Delhi, Kolkata, or Panchkula centers for root-cause recovery.",
       "telephone": "+919555955595",
+      "priceRange": "₹₹",
+      "image": "https://optmhealthcare.com/images/brand/386566375_image.png",
       "sameAs": [
         "https://www.facebook.com/OPTMHealthCare/",
         "https://www.linkedin.com/company/optm-health-care/",
-        "https://www.instagram.com/optmhealthcare/"
+        "https://www.instagram.com/optmhealthcare/",
+        "https://www.youtube.com/@OPTMHealthcare"
       ],
       "address": [
         {
           "@type": "PostalAddress",
-          "streetAddress": "F,38 BLOCK-F, South Extension - 1",
+          "streetAddress": "F-38, Block-F, South Extension-1",
           "addressLocality": "New Delhi",
           "addressRegion": "Delhi",
           "postalCode": "110049",
@@ -60,7 +63,7 @@ export default function SEOOptimizer({
         },
         {
           "@type": "PostalAddress",
-          "streetAddress": "1003 Sector 11",
+          "streetAddress": "1003, Sector 11",
           "addressLocality": "Panchkula",
           "addressRegion": "Haryana",
           "postalCode": "134109",
@@ -205,7 +208,7 @@ export default function SEOOptimizer({
     ];
 
     // Insert schemas into document
-    schemas.forEach((schema, index) => {
+    schemas.forEach((schema, _index) => {
       const script = document.createElement('script');
       script.type = 'application/ld+json';
       script.setAttribute('data-seo-optimizer', 'true');

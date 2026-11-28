@@ -19,7 +19,7 @@ export default function BreadcrumbSchema({
     }
 
     // Auto-generate breadcrumbs if not provided
-    const pathSegments = location.pathname.split('/').filter(Boolean);
+    const _pathSegments = location.pathname.split('/').filter(Boolean);
     const autoBreadcrumbs = [
       {
         position: 1,

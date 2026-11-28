@@ -123,7 +123,7 @@ export default function FrozenShoulderTherapyKolkata() {
       <SEOPageOptimizer
         title="Frozen Shoulder Treatment Kolkata – Non-Surgical | Gariahat | OPTM"
         description="Frozen shoulder specialist in Gariahat, Kolkata. AI biomarker diagnostics + phytotherapy for adhesive capsulitis. Restore full mobility without manipulation or surgery. 94%+ success."
-        keywords="frozen shoulder treatment Kolkata, adhesive capsulitis therapy Gariahat, shoulder pain treatment without surgery Kolkata, best frozen shoulder specialist Kolkata, shoulder mobility restoration Kolkata, OPTM Healthcare frozen shoulder Kolkata, frozen shoulder clinic Gariahat"
+        keywords="frozen shoulder treatment Kolkata, adhesive capsulitis therapy Gariahat, shoulder pain treatment without surgery Kolkata, best frozen shoulder specialist Kolkata, shoulder mobility restoration Kolkata, OPTM Healthcare frozen shoulder Kolkata, frozen shoulder clinic Gariahat, book appointment frozen shoulder Kolkata, top-rated shoulder clinic Gariahat, frozen shoulder cure without surgery Kolkata, best non-surgical adhesive capsulitis care Kolkata, same-week appointment shoulder specialist Kolkata"
         schemaData={{
           "@context": "https://schema.org",
           "@type": ["MedicalWebPage", "FAQPage"],

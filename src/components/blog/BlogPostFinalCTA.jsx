@@ -2,7 +2,7 @@ import React from 'react';
 import { Phone, Calendar, Download } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
-export default function BlogPostFinalCTA({ onBookingClick, city = "Delhi" }) {
+export default function BlogPostFinalCTA({ _onBookingClick, city = "Delhi" }) {
   const cityPhones = {
     Delhi: '+91-89815-38811',
     Kolkata: '+91-82769-95388',

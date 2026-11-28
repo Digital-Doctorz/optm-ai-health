@@ -3,15 +3,15 @@ import { motion } from 'framer-motion';
 import { ArrowRight, MapPin } from 'lucide-react';
 import { SmartLink, keywordUrls } from './InternalLinkingHelper';
 
-export default function RelatedLinksSection({ currentPage, location = "" }) {
+export default function RelatedLinksSection({ _currentPage, location = "" }) {
   // Get related links based on current page and location
   const getRelatedLinks = () => {
     const allLinks = Object.entries(keywordUrls);
-    
+
     if (location) {
       // Filter links by location
       return allLinks
-        .filter(([keyword, url]) => keyword.toLowerCase().includes(location.toLowerCase()))
+        .filter(([keyword, _url]) => keyword.toLowerCase().includes(location.toLowerCase()))
         .slice(0, 6);
     }
     

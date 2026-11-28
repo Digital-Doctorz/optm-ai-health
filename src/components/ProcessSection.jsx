@@ -57,7 +57,7 @@ const StepCard = ({ step, index }) => {
 };
 
 export default function ProcessSection() {
-  const { t } = useLanguage();
+  const { t: _t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = React.useState(false);
 
   const steps = [

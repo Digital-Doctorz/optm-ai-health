@@ -38,8 +38,8 @@ export default function PerformanceMonitor() {
         });
         clsObserver.observe({ type: 'layout-shift', buffered: true });
 
-      } catch (error) {
-        console.error('Performance monitoring error:', error);
+      } catch (_error) {
+        console.error('Performance monitoring error:', _error);
       }
     }
 

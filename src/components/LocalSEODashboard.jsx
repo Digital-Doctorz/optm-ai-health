@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { TrendingUp, MapPin, Users, Star, Calendar } from 'lucide-react';
 
 export default function LocalSEODashboard() {
-  const [seoMetrics, setSeoMetrics] = useState({
+  const [seoMetrics, _setSeoMetrics] = useState({
     localRankings: {
       delhi: { position: 3, change: '+2' },
       kolkata: { position: 5, change: '+1' },
