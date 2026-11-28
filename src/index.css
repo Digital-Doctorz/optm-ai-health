@@ -2,6 +2,53 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Global responsive fixes — prevent content cutoff and overflow */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+img, video, canvas, svg {
+  max-width: 100%;
+  height: auto;
+}
+
+table {
+  max-width: 100%;
+}
+
+pre, code {
+  overflow-x: auto;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+p, h1, h2, h3, h4, h5, h6, span, div, li, td, th {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+/* Ensure flex containers don't overflow */
+.flex {
+  min-width: 0;
+}
+
+/* Ensure grid containers don't overflow */
+.grid {
+  min-width: 0;
+}
+
 /* Performance: defer rendering of off-screen sections */
 .below-fold-section {
   content-visibility: auto;
