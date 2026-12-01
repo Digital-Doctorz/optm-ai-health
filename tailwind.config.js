@@ -1,5 +1,4 @@
 /** @type {import('tailwindcss').Config} */
-import tailwindcssAnimate from 'tailwindcss-animate';
 
 /**
  * Colors that page data objects feed into dynamic class names
@@ -122,5 +121,4 @@ export default {
       },
     },
   },
-  plugins: [tailwindcssAnimate],
 };
