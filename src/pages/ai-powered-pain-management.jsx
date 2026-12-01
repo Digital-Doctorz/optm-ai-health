@@ -3,7 +3,6 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle, Brain, Target, BarChart2, XCircle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
 export default function AIPoweredPainManagementPage() {
@@ -28,8 +27,6 @@ export default function AIPoweredPainManagementPage() {
 
   return (
     <div className="bg-white min-h-screen">
-      <SEOPageOptimizer title={pageTitle} description={metaDescription} keywords={keywords} schemaData={schema} />
-
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-gray-800 via-gray-900 to-black text-white py-20 sm:py-32 overflow-hidden">
         <div className="absolute inset-0 opacity-20">

@@ -2,7 +2,6 @@
 import { motion } from 'framer-motion';
 import { Phone, Shield, CheckCircle, Minus } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import PageSchema from '../components/PageSchema';
 import { COMPETITORS } from '../seo/competitors';
 import AnswerBlock from '@/components/AnswerBlock';
@@ -24,18 +23,6 @@ export default function QiSpineVsOptm() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="QI Spine vs OPTM Healthcare — Non-Surgical Pain Treatment Comparison"
-        description="Compare QI Spine Clinic vs OPTM Healthcare: approach, technology, conditions treated, and costs. QI Spine focuses on spine rehab; OPTM adds AI biomarker diagnostics and phyto-molecular therapy for full-body pain relief."
-        keywords="QI Spine vs OPTM, QI Spine alternative, QI Spine Clinic comparison, non-surgical spine treatment India, best pain clinic India, OPTM vs QI Spine"
-        schemaData={{
-          "@context": "https://schema.org",
-          "@type": "WebPage",
-          "name": "QI Spine vs OPTM Healthcare — Non-Surgical Pain Treatment Comparison",
-          "description": "Detailed comparison between QI Spine Clinic and OPTM Healthcare for non-surgical pain treatment in India.",
-          "about": { "@type": "MedicalBusiness", "name": "OPTM Healthcare" },
-        }}
-      />
       <PageSchema
         type="WebPage"
         datePublished="2026-06-12"

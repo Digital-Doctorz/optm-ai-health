@@ -4,7 +4,6 @@ import { Link } from 'react-router-dom';
 import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { ArrowRight, Activity } from 'lucide-react';
-import { format } from 'date-fns';
 
 export default function BlogCard({ post }) {
   const cardVariants = {
@@ -12,7 +11,7 @@ export default function BlogCard({ post }) {
     show: { opacity: 1, y: 0 }
   };
 
-  const formattedDate = post.publicationDate ? format(new Date(post.publicationDate), 'MMMM dd, yyyy') : 'Recently Published';
+  const formattedDate = post.publicationDate ? new Date(post.publicationDate).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }) : 'Recently Published';
   const authorName = post.authorName || 'Medical Expert';
 
   return (

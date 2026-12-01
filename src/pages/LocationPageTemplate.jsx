@@ -26,7 +26,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, MapPin, Clock, Star, CheckCircle, ArrowRight } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import ServiceSchema from '../components/ServiceSchema';
 
@@ -311,12 +310,6 @@ export default function LocationPageTemplate() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title={`Pain Management Clinic ${CITY_CONFIG.name} – Non-Surgical | OPTM Healthcare`}
-        description={`Non-surgical pain treatment in ${CITY_CONFIG.name} (${CITY_CONFIG.address.locality}). AI biomarker diagnostics + phyto-molecular therapy. 89% surgery avoidance. Book assessment.`}
-        keywords={`pain clinic ${CITY_CONFIG.name.toLowerCase()}, non surgical pain treatment ${CITY_CONFIG.name.toLowerCase()}, chronic pain relief ${CITY_CONFIG.name.toLowerCase()}, best pain management clinic ${CITY_CONFIG.name.toLowerCase()}, knee pain doctor ${CITY_CONFIG.name.toLowerCase()}, back pain treatment ${CITY_CONFIG.name.toLowerCase()}`}
-        schemaData={schema}
-      />
       <BreadcrumbSchema breadcrumbs={[
         { name: "Pain Management", url: "/pain-management" },
         { name: CITY_CONFIG.name, url: path }

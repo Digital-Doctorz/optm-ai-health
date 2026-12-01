@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, CheckCircle, XCircle, Shield, Brain, Activity, Heart, ChevronDown } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import ServiceSchema from '../components/ServiceSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
@@ -30,20 +29,6 @@ export default function ChronicPainTreatmentPage() {
 
   return (
     <div className="bg-gray-50 min-h-screen">
-      <SEOPageOptimizer
-        title="Chronic Pain Treatment India – Non-Surgical, Drug-Free | OPTM Healthcare"
-        description="India's most trusted chronic pain treatment. AI biomarker diagnostics + phyto-molecular therapy for lasting relief. 89% reduce surgery need. 100,000+ patients. 3 clinics. Book assessment."
-        keywords="chronic pain treatment India, chronic pain specialist, pain management clinic India, chronic pain relief without surgery, fibromyalgia treatment, neuropathy treatment, chronic pain clinic Delhi Kolkata Panchkula"
-        schemaData={{
-          "@context": "https://schema.org",
-          "@type": "MedicalWebPage",
-          "name": "Chronic Pain Treatment India – OPTM Healthcare",
-          "description": "India's leading chronic pain treatment with AI biomarker diagnostics and phyto-molecular therapy. 100,000+ patients treated across Delhi, Kolkata, and Panchkula.",
-          "about": { "@type": "MedicalCondition", "name": "Chronic Pain", "icd10Code": "G89.4" },
-          "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" }
-        }}
-      />
-
       {/* E-E-A-T Components for AI Search & Trust Signals */}
       <SpeakableSchema />
 

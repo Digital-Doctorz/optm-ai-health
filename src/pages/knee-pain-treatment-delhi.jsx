@@ -1,7 +1,6 @@
 import React from 'react';
 import ConditionPageLayout from '../components/kolkata/ConditionPageLayout';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { SpeakableSchema, VoiceSearchQA, AnswerBlock } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
 
@@ -271,59 +270,6 @@ export default function KneePainTreatmentDelhi() {
       </section>
 
       <ConditionPageLayout pageData={pageData} />
-      <SEOPageOptimizer
-        title="Knee Pain Treatment Delhi – Non-Surgical | South Extension | OPTM"
-        description="Knee pain specialist in South Extension, Delhi. AI biomarker diagnostics + phytotherapy for osteoarthritis & cartilage damage. 89% avoid knee replacement. Book assessment."
-        keywords="knee pain treatment Delhi, knee pain specialist South Extension, knee osteoarthritis treatment Delhi, non surgical knee treatment Delhi, knee replacement alternative Delhi, OPTM Healthcare Delhi knee clinic, knee pain doctor South Extension"
-        schemaData={{
-          "@context": "https://schema.org",
-          "@type": ["MedicalWebPage", "FAQPage"],
-          "name": "Knee Pain Treatment Delhi – OPTM Healthcare",
-          "description": "Non-surgical knee clinic in South Extension, Delhi. AI biomarker diagnostics + phyto-molecular therapy for knee OA, cartilage damage, degeneration. Serving Safdarjung, Lajpat Nagar, Greater Kailash.",
-          "about": { "@type": "MedicalCondition", "name": "Knee Osteoarthritis", "icd10Code": "M17.9" },
-          "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-          "mainEntity": [
-            { "@type": "Question", "name": "Where is OPTM Delhi located for knee treatment?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Delhi is located at F-38, Block-F, South Extension-1, easily accessible from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, Green Park, Hauz Khas, and all Delhi NCR areas." } },
-            { "@type": "Question", "name": "Does OPTM Delhi treat knee osteoarthritis without surgery?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our AI biomarker diagnostics identify the inflammatory pathways degrading cartilage, and phyto-molecular therapy supports cartilage regeneration. 89% of Grade 1–3 OA patients advised replacement avoided surgery (OPTM internal audit, 2019–2024)." } },
-            { "@type": "Question", "name": "How is OPTM different from other knee clinics in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "Most clinics offer injections (PRP, steroids, hyaluronic acid) or surgery. OPTM uses AI biomarker diagnostics with phyto-molecular therapy — no injections, no drugs, no surgery. We treat the molecular root cause. Dr. Apurba Ganguly brings 35+ years of research and the Rose of Paracelsus Award." } }
-          ],
-          // Additional AI SEO schema enhancements
-          "author": {
-            "@type": "Physician",
-            "name": expertAttribution.name,
-            "jobTitle": expertAttribution.title,
-            "hasCredential": expertAttribution.credentials,
-            "url": "https://optmhealthcare.com/about-us",
-            "sameAs": [
-              "https://www.linkedin.com/in/dr-apurba-ganguly/",
-              "https://www.crunchbase.com/organization/optm-health-care"
-            ],
-            "award": expertAttribution.awards,
-            "knowsAbout": [
-              "Non-surgical orthopaedics",
-              "Musculoskeletal medicine",
-              "Pain management",
-              "BioMusculo Index",
-              "Advanced Phytotherapy",
-              "AI-powered medical diagnosis",
-              "Biomarker diagnostics",
-              "Phyto-molecular therapy"
-            ]
-          },
-          "dateModified": "2026-11-27",
-          "datePublished": "2024-01-15",
-          "reviewedBy": {
-            "@type": "Physician",
-            "name": expertAttribution.name,
-            "jobTitle": "Chief Scientist & Founder",
-            "worksFor": { "@type": "Organization", "name": "OPTM Healthcare" }
-          },
-          "publisher": {
-            "@type": "MedicalOrganization",
-            "name": "OPTM Healthcare"
-          }
-        }}
-      />
-    </>
+      </>
   );
 }

@@ -7,7 +7,6 @@ import AppointmentModal from '@/components/AppointmentModal';
 import ConditionPageSEOContent from '../components/ConditionPageSEOContent';
 import { useLanguage } from '../components/hooks/useLanguage';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import SEOOptimizer from '../components/SEOOptimizer';
 import ServiceSchema from '../components/ServiceSchema';
 import AnswerBlock from '../components/AnswerBlock';
@@ -55,7 +54,6 @@ export default function CervicalSpondylosisPage() {
 
   return (
     <>
-      <SEOPageOptimizer title={pageTitle} description={metaDescription} keywords={keywords} />
       <SEOOptimizer 
         page={{ name: "Cervical Spondylosis", url: "/cervical-spondylosis" }}
         customSchema={pageSchema}

@@ -10,7 +10,6 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import AppointmentModal from '../components/AppointmentModal';
 import { motion } from 'framer-motion';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { getFaqsForPath } from '@/seo/faq-data';
 import AnswerBlock from '@/components/AnswerBlock';
 import WhyChooseDrGanguly from '../components/WhyChooseDrGanguly';
@@ -567,53 +566,6 @@ export default function Delhi() {
       </div>
 
       <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
-
-      {/* Enhanced SEO Page Optimizer with comprehensive schema */}
-      <SEOPageOptimizer
-        title="OPTM Healthcare Delhi – Non-Surgical Pain Clinic | South Extension"
-        description="OPTM Healthcare South Extension, Delhi. Non-surgical knee, back, shoulder & joint treatment with AI biomarker diagnostics + phyto-molecular therapy. 89% knee OA patients avoid surgery. Book assessment."
-        keywords="pain management clinic Delhi, non surgical knee treatment Delhi, slipped disc treatment Delhi, frozen shoulder therapy Delhi, sciatica treatment South Extension, joint pain doctor Delhi, OPTM Healthcare South Extension, knee replacement alternative Delhi, chronic back pain specialist South Extension, book appointment pain clinic Delhi, consult knee specialist Delhi, non-surgical spine treatment Delhi, top-rated pain clinic South Delhi, same-week appointment Delhi pain clinic"
-        schemaData={{
-          "@context": "https://schema.org",
-          "@type": ["MedicalWebPage", "MedicalClinic", "FAQPage"],
-          "name": "OPTM Healthcare Delhi – Non-Surgical Pain Clinic",
-          "description": "Non-surgical pain management clinic in South Extension, Delhi. AI biomarker diagnostics + phyto-molecular therapy for knee OA, back pain, slipped disc, frozen shoulder, sciatica. Serving Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony.",
-          "url": "https://optmhealthcare.com/delhi",
-          "telephone": "+91-89815-38811",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "F-38, Block-F, South Extension-1",
-            "addressLocality": "New Delhi",
-            "postalCode": "110049",
-            "addressCountry": "IN"
-          },
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "28.5671",
-            "longitude": "77.2177"
-          },
-          "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "10:00",
-            "closes": "19:00"
-          },
-          "medicalSpecialty": ["Pain Management", "Orthopedics", "Physical Medicine and Rehabilitation", "Rheumatology"],
-          "availableService": [
-            { "@type": "MedicalTherapy", "name": "AI Biomarker Diagnostics", "description": "60+ biomarker blood panel with AI analysis" },
-            { "@type": "MedicalTherapy", "name": "Phyto-Molecular Therapy", "description": "Pharmaceutical-grade plant compounds for inflammation and tissue regeneration" },
-            { "@type": "MedicalTherapy", "name": "Movement RX", "description": "AI-prescribed neuromuscular rehabilitation" }
-          ],
-          "mainEntity": delhiFAQs.map(faq => ({
-            "@type": "Question",
-            "name": faq.question,
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": faq.answer
-            }
-          }))
-        }}
-      />
     </>
   );
 }

@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import PageSchema from '../components/PageSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
@@ -63,12 +62,6 @@ export default function KneeOANaturalTreatment() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="Can Knee Osteoarthritis Be Reversed Naturally? | OPTM Healthcare"
-        description="Clinical evidence shows Grade 1–3 knee OA can be reversed with phyto-molecular therapy. 89% of the documented 1,000+ patient knee cohort (2019–2024) avoided surgery. AI biomarker diagnostics available in Delhi, Kolkata, and Panchkula."
-        keywords="knee osteoarthritis natural treatment, reverse knee arthritis naturally, knee OA reversal, non-surgical osteoarthritis treatment, natural knee arthritis cure India"
-        schemaData={schema}
-      />
       <PageSchema
         type="MedicalWebPage"
         datePublished="2024-02-01"

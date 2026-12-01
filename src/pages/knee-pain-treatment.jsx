@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle, MapPin, Clock, ArrowRight, Star } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema } from '@/components/SpeakableSchema';
 import { useLanguage } from '@/components/hooks/useLanguage';
@@ -54,12 +53,6 @@ export default function KneePainTreatmentDelhi() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="Knee Pain Treatment Delhi – Non-Surgical | OPTM Healthcare South Extension"
-        description="Non-surgical knee pain treatment in South Extension, Delhi. AI biomarker diagnostics + phyto-molecular therapy. 89% avoid surgery. Book assessment. Same-week appointments."
-        keywords="knee pain treatment Delhi, knee doctor Delhi, non-surgical knee treatment Delhi, knee pain specialist Delhi, knee osteoarthritis treatment Delhi, avoid knee surgery Delhi"
-        schemaData={schema}
-      />
       <BreadcrumbSchema breadcrumbs={[
         { name: "Knee Pain", url: "/knee-pain" },
         { name: "Non-Surgical Guide", url: "/non-surgical-knee-guide" },

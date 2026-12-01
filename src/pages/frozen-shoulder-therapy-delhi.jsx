@@ -1,7 +1,6 @@
 import React from 'react';
 import ConditionPageLayout from '../components/kolkata/ConditionPageLayout';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { SpeakableSchema, VoiceSearchQA, AnswerBlock } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
 
@@ -272,59 +271,6 @@ export default function FrozenShoulderTherapyDelhi() {
       </section>
 
       <ConditionPageLayout pageData={pageData} />
-      <SEOPageOptimizer
-        title="Frozen Shoulder Treatment Delhi – Non-Surgical | South Extension | OPTM"
-        description="Frozen shoulder specialist in South Extension, Delhi. AI biomarker diagnostics + phytotherapy for adhesive capsulitis. Restore full mobility without manipulation or surgery. 94%+ success."
-        keywords="frozen shoulder treatment Delhi, adhesive capsulitis therapy South Extension, shoulder pain treatment without surgery Delhi, best frozen shoulder specialist Delhi, shoulder mobility restoration Delhi, OPTM Healthcare frozen shoulder Delhi, frozen shoulder clinic South Extension"
-        schemaData={{
-          "@context": "https://schema.org",
-          "@type": ["MedicalWebPage", "FAQPage"],
-          "name": "Frozen Shoulder Treatment Delhi – OPTM Healthcare",
-          "description": "Non-surgical frozen shoulder clinic in South Extension, Delhi. AI biomarker diagnostics + phyto-molecular therapy for adhesive capsulitis. Serving Safdarjung, Lajpat Nagar, Greater Kailash.",
-          "about": { "@type": "MedicalCondition", "name": "Adhesive Capsulitis", "icd10Code": "M75.00" },
-          "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-          "mainEntity": [
-            { "@type": "Question", "name": "Where is OPTM Delhi located for frozen shoulder treatment?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Delhi is located at F-38, Block-F, South Extension-1, easily accessible from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and all Delhi NCR areas." } },
-            { "@type": "Question", "name": "Does OPTM Delhi treat frozen shoulder without manipulation?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our AI biomarker diagnostics identify the inflammatory-fibrotic drivers of capsular contracture, and phyto-molecular therapy dissolves adhesions naturally. 94%+ regain functional range without manipulation or surgery." } },
-            { "@type": "Question", "name": "How is OPTM different from physiotherapy-only clinics for frozen shoulder?", "acceptedAnswer": { "@type": "Answer", "text": "Physiotherapy alone cannot reverse the molecular fibrosis in the capsule. OPTM adds AI biomarker diagnostics and phyto-molecular therapy that target TGF-β/SMAD fibrotic pathways — treating the biology, not just stretching the capsule." } }
-          ],
-          // Additional AI SEO schema enhancements
-          "author": {
-            "@type": "Physician",
-            "name": expertAttribution.name,
-            "jobTitle": expertAttribution.title,
-            "hasCredential": expertAttribution.credentials,
-            "url": "https://optmhealthcare.com/about-us",
-            "sameAs": [
-              "https://www.linkedin.com/in/dr-apurba-ganguly/",
-              "https://www.crunchbase.com/organization/optm-health-care"
-            ],
-            "award": expertAttribution.awards,
-            "knowsAbout": [
-              "Non-surgical orthopaedics",
-              "Musculoskeletal medicine",
-              "Pain management",
-              "BioMusculo Index",
-              "Advanced Phytotherapy",
-              "AI-powered medical diagnosis",
-              "Biomarker diagnostics",
-              "Phyto-molecular therapy"
-            ]
-          },
-          "dateModified": "2026-11-27",
-          "datePublished": "2024-01-15",
-          "reviewedBy": {
-            "@type": "Physician",
-            "name": expertAttribution.name,
-            "jobTitle": "Chief Scientist & Founder",
-            "worksFor": { "@type": "Organization", "name": "OPTM Healthcare" }
-          },
-          "publisher": {
-            "@type": "MedicalOrganization",
-            "name": "OPTM Healthcare"
-          }
-        }}
-      />
-    </>
+      </>
   );
 }

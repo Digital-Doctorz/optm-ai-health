@@ -4,7 +4,6 @@ import { Leaf, Brain, Activity, Snowflake, CheckCircle, ArrowRight } from "lucid
 import { useLanguage } from '@/components/hooks/useLanguage';
 import { Link } from "react-router-dom";
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 export default function ServicesPage() {
   const { t } = useLanguage();
@@ -103,7 +102,6 @@ export default function ServicesPage() {
 
   return (
     <>
-      <SEOPageOptimizer title={pageTitle} description={metaDescription} keywords={keywords} />
       <BreadcrumbSchema breadcrumbs={[
         { name: "Services", url: "/services" }
       ]} />

@@ -5,7 +5,6 @@ import AppointmentModal from '@/components/AppointmentModal';
 import { Link } from 'react-router-dom';
 import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Heart, ArrowRight, AlertTriangle } from 'lucide-react';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
-import { SEOPageOptimizer } from '@/components/SEOHelpers';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
 import AnswerBlock from '@/components/AnswerBlock';
@@ -602,25 +601,6 @@ export default function ChronicBackPainTreatment() {
   { name: "Back Pain Treatment", url: "/chronic-back-pain-treatment" }
 ]} />
       <SpeakableSchema />
-
-      <SEOPageOptimizer
-  title="Chronic Back Pain Treatment – Non-Surgical | Dr. Apurba Ganguly | OPTM Healthcare"
-  description="End chronic back pain without surgery. OPTM's AI biomarker diagnostics identify the root cause. 100,000+ patients treated. Non-surgical back pain specialists. Book assessment."
-  keywords="chronic back pain treatment, back pain specialist, lower back pain treatment, non-surgical back treatment, back pain root cause, AI diagnostics back pain, phytotherapy back pain"
-  schemaData={{
-    "@context": "https://schema.org",
-    "@type": ["MedicalWebPage", "FAQPage"],
-    "name": "Chronic Back Pain Treatment – OPTM Healthcare",
-    "description": "Evidence-based, non-surgical chronic back pain treatment. AI biomarker diagnostics + phyto-molecular therapy. Addressing the root cause of back pain.",
-    "about": { "@type": "MedicalCondition", "name": "Chronic Back Pain", "icd10Code": "M54.5" },
-    "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-    "mainEntity": [
-      { "@type": "Question", "name": "Can chronic back pain be cured without surgery?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM's AI biomarker diagnostics identify the root cause of your back pain — whether it's disc degeneration, muscle fibrosis, or nerve compression. Our phyto-molecular therapy addresses the cause directly, not just the symptoms. 96% of our patients experience significant relief without surgery." } },
-      { "@type": "Question", "name": "What causes chronic back pain that doesn't go away?", "acceptedAnswer": { "@type": "Answer", "text": "Chronic back pain is usually caused by deep spinal support muscle failure that MRI and X-ray cannot measure. Age, metabolism, and inflammation silently weaken these muscles, causing discs to take loads they were not built for. Pills never address this muscle failure." } },
-      { "@type": "Question", "name": "How is OPTM different from a physiotherapy clinic for back pain?", "acceptedAnswer": { "@type": "Answer", "text": "Physiotherapy manages symptoms through exercise and massage. OPTM runs 60+ biomarker diagnostics to identify the molecular root cause of your back pain, then uses pharmaceutical-grade phyto-molecular compounds to reverse tissue damage at the cellular level. We treat the cause, not just the symptoms." } }
-    ]
-  }}
-/>
 
       <AppointmentModal
         isOpen={isBookingModalOpen}

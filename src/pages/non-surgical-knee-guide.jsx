@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Phone, Shield, Activity, Brain, Leaf } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getColorClasses } from '../lib/color-classes';
@@ -53,12 +52,6 @@ export default function NonSurgicalKneeGuide() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="Ultimate Guide to Non-Surgical Knee Pain Relief | OPTM Healthcare"
-        description="Complete guide: avoid knee replacement surgery with AI diagnostics + phyto-molecular therapy. Covers all knee conditions. 89% surgery avoidance rate. Delhi, Kolkata, and Panchkula."
-        keywords="non surgical knee treatment, avoid knee replacement, knee pain relief without surgery, non-surgical knee pain, knee treatment without surgery India"
-        schemaData={schema}
-      />
       <BreadcrumbSchema breadcrumbs={[
         { name: "Knee Pain", url: "/knee-pain" },
         { name: "Non-Surgical Knee Guide", url: "/non-surgical-knee-guide" }

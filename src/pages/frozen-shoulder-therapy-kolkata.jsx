@@ -1,7 +1,6 @@
 import React from 'react';
 import ConditionPageLayout from '../components/kolkata/ConditionPageLayout';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
 
@@ -120,24 +119,6 @@ export default function FrozenShoulderTherapyKolkata() {
 
 
       <ConditionPageLayout pageData={pageData} />
-      <SEOPageOptimizer
-        title="Frozen Shoulder Treatment Kolkata – Non-Surgical | Gariahat | OPTM"
-        description="Frozen shoulder specialist in Gariahat, Kolkata. AI biomarker diagnostics + phytotherapy for adhesive capsulitis. Restore full mobility without manipulation or surgery. 94%+ success."
-        keywords="frozen shoulder treatment Kolkata, adhesive capsulitis therapy Gariahat, shoulder pain treatment without surgery Kolkata, best frozen shoulder specialist Kolkata, shoulder mobility restoration Kolkata, OPTM Healthcare frozen shoulder Kolkata, frozen shoulder clinic Gariahat, book appointment frozen shoulder Kolkata, top-rated shoulder clinic Gariahat, frozen shoulder cure without surgery Kolkata, best non-surgical adhesive capsulitis care Kolkata, same-week appointment shoulder specialist Kolkata"
-        schemaData={{
-          "@context": "https://schema.org",
-          "@type": ["MedicalWebPage", "FAQPage"],
-          "name": "Frozen Shoulder Treatment Kolkata – OPTM Healthcare",
-          "description": "Non-surgical frozen shoulder clinic in Gariahat, Kolkata. AI biomarker diagnostics + phyto-molecular therapy for adhesive capsulitis. Serving Ballygunge, Tollygunge, Jadavpur.",
-          "about": { "@type": "MedicalCondition", "name": "Adhesive Capsulitis", "icd10Code": "M75.00" },
-          "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-          "mainEntity": [
-            { "@type": "Question", "name": "Where is OPTM Kolkata located for frozen shoulder treatment?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Kolkata is located at 145, Rash Behari Avenue, Gariahat, easily accessible from Ballygunge, Tollygunge, Jadavpur, Lake Gardens, Southern Avenue, and all Kolkata areas." } },
-            { "@type": "Question", "name": "Does OPTM Kolkata treat frozen shoulder without manipulation?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our AI biomarker diagnostics identify the inflammatory-fibrotic drivers of capsular contracture, and phyto-molecular therapy dissolves adhesions naturally. 94%+ regain functional range without manipulation or surgery." } },
-            { "@type": "Question", "name": "How is OPTM different from physiotherapy-only clinics for frozen shoulder?", "acceptedAnswer": { "@type": "Answer", "text": "Physiotherapy alone cannot reverse the molecular fibrosis in the capsule. OPTM adds AI biomarker diagnostics and phyto-molecular therapy that target TGF-β/SMAD fibrotic pathways — treating the biology, not just stretching the capsule." } }
-          ]
-        }}
-      />
-    </>
+      </>
   );
 }

@@ -1,7 +1,6 @@
 import React from 'react';
 import ConditionPageLayout from '../components/kolkata/ConditionPageLayout';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
 
@@ -120,24 +119,6 @@ export default function ChronicBackPainTreatmentKolkata() {
 
 
       <ConditionPageLayout pageData={pageData} />
-      <SEOPageOptimizer
-        title="Chronic Back Pain Treatment Kolkata – Non-Surgical | Gariahat | OPTM"
-        description="Chronic back pain specialist in Gariahat, Kolkata. AI biomarker diagnostics + phytotherapy for slipped disc, sciatica & DDD. 94%+ success. Avoid spine surgery. Book assessment."
-        keywords="chronic back pain treatment Kolkata, back pain specialist Gariahat, non surgical back pain relief Kolkata, slipped disc treatment Kolkata, sciatica treatment Kolkata, spine clinic Rashbehari Avenue, OPTM Healthcare Kolkata back pain, book appointment back pain Kolkata, top-rated back clinic Gariahat, chronic lower back pain relief Kolkata, best non-surgical spine care Kolkata, same-week appointment back specialist Kolkata"
-        schemaData={{
-          "@context": "https://schema.org",
-          "@type": ["MedicalWebPage", "FAQPage"],
-          "name": "Chronic Back Pain Treatment Kolkata – OPTM Healthcare",
-          "description": "Non-surgical chronic back pain clinic in Gariahat, Kolkata. AI biomarker diagnostics + phyto-molecular therapy for slipped disc, sciatica, DDD. Serving Ballygunge, Tollygunge, Jadavpur.",
-          "about": { "@type": "MedicalCondition", "name": "Chronic Back Pain", "icd10Code": "M54.5" },
-          "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-          "mainEntity": [
-            { "@type": "Question", "name": "Where is OPTM Kolkata located for back pain treatment?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Kolkata is located at 145, Rash Behari Avenue, Gariahat, easily accessible from Ballygunge, Tollygunge, Jadavpur, Lake Gardens, Southern Avenue, and all Kolkata areas." } },
-            { "@type": "Question", "name": "Does OPTM Kolkata treat slipped disc without surgery?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our AI biomarker diagnostics identify the inflammatory drivers of disc herniation, and phyto-molecular therapy targets nerve root inflammation naturally. 95% success in avoiding surgery for disc cases (internal data)." } },
-            { "@type": "Question", "name": "How is OPTM different from Daradia Pain Clinic for back pain?", "acceptedAnswer": { "@type": "Answer", "text": "Daradia focuses on interventional pain management (epidurals, nerve blocks). OPTM uses AI biomarker diagnostics with phyto-molecular therapy — no injections, no drugs, no surgery. We treat the molecular root cause. Dr. Apurba Ganguly brings 35+ years of research and the Rose of Paracelsus Award." } }
-          ]
-        }}
-      />
-    </>
+      </>
   );
 }

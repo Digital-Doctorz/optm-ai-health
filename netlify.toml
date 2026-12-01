@@ -88,6 +88,7 @@ Cache-Control = "public, max-age=86400, must-revalidate"
 for = "/*.html"
 [headers.values]
 Cache-Control = "public, max-age=0, must-revalidate"
+Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com; frame-src https://www.youtube.com https://www.google.com; base-uri 'self'; form-action 'self';"
 
 [[headers]]
 for = "/images/brand/*.png"

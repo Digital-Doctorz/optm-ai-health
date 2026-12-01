@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Phone, CheckCircle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
@@ -49,12 +48,6 @@ export default function KneePainHub() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="Knee Pain Treatment Without Surgery | OPTM Healthcare"
-        description="Knee pain is not one condition. We diagnose osteoarthritis, bursitis, tendonitis, and cartilage damage, then treat the one you actually have. 100,000+ patients treated without surgery."
-        keywords="knee pain treatment, knee pain specialist, non-surgical knee treatment, knee osteoarthritis, knee bursitis, knee tendonitis, knee cartilage"
-        schemaData={schema}
-      />
       <BreadcrumbSchema breadcrumbs={[{ name: "Knee Pain", url: "/knee-pain" }]} />
       <SpeakableSchema />
 

@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle, Leaf } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 const schema = {
@@ -80,12 +79,6 @@ export default function PhytotherapyKneePain() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="Phytotherapy for Knee Pain: Natural Healing | OPTM Healthcare"
-        description="How OPTM's phyto-molecular compounds reverse knee inflammation and regenerate cartilage. Clinical evidence for boswellia, curcumin, andrographolide. Available in Delhi, Kolkata, and Panchkula."
-        keywords="phytotherapy knee pain, plant-based knee treatment, natural knee pain relief, boswellia knee osteoarthritis, curcumin knee pain, phyto-molecular therapy India"
-        schemaData={schema}
-      />
       <BreadcrumbSchema breadcrumbs={[
         { name: "Knee Pain", url: "/knee-pain" },
         { name: "Non-Surgical Guide", url: "/non-surgical-knee-guide" },

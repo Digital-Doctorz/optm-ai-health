@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, BookOpen, TrendingUp, CheckCircle2, Lightbulb } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
+import DOMPurify from 'dompurify';
 
 /**
  * True when content is a full HTML article (blog-posts.json format).
@@ -135,7 +136,7 @@ export default function BlogNarrativeRenderer({ title, content, relatedLinks = [
       {isHtmlArticle ? (
         <div
           className="blog-html-content w-full text-slate-700 font-medium leading-relaxed space-y-4 [&_h2]:text-slate-900 [&_h3]:text-slate-900 [&_a]:text-[#004D40] [&_a]:underline"
-          dangerouslySetInnerHTML={{ __html: repairBrokenHtml(raw) }}
+          dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(repairBrokenHtml(raw)) }}
         />
       ) : (
         /* Markdown / legacy plain-text blocks */
@@ -185,7 +186,7 @@ export default function BlogNarrativeRenderer({ title, content, relatedLinks = [
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   className="w-full text-slate-700 font-medium"
-                  dangerouslySetInnerHTML={{ __html: block.text }}
+                  dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(block.text) }}
                 />
               );
             }

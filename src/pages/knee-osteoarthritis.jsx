@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle, Shield, Brain, ArrowRight, Award, Users, Microscope, Zap } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { getColorClasses } from '../lib/color-classes';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
@@ -84,12 +83,6 @@ export default function KneeOsteoarthritisPage() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="Knee Osteoarthritis Treatment Without Surgery | OPTM Healthcare"
-        description="Manage Grade 1–3 knee osteoarthritis without surgery. AI biomarker diagnostics + phyto-molecular therapy. 89% avoided surgery in a 1,000+ patient cohort. Delhi, Kolkata, and Panchkula."
-        keywords="knee osteoarthritis treatment, knee OA reversal, non-surgical knee treatment, knee cartilage regeneration, avoid knee replacement"
-        schemaData={schema}
-      />
       <BreadcrumbSchema breadcrumbs={[
         { name: "Knee Pain", url: "/knee-pain" },
         { name: "Knee Osteoarthritis", url: "/knee-osteoarthritis" }

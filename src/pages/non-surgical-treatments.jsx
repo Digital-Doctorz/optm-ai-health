@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle, XCircle, ArrowRight } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import PageFAQ from '@/components/PageFAQ';
@@ -29,12 +28,6 @@ export default function NonSurgicalTreatmentsHub() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="Non-Surgical Pain Treatments | Complete Guide | OPTM Healthcare"
-        description="Explore OPTM Healthcare's full range of non-surgical treatments for knee, spine, shoulder and joint pain. AI diagnostics, phyto-molecular therapy, and personalised rehab without surgery."
-        keywords="non-surgical treatment, surgery alternative India, non-surgical knee treatment, non-surgical back pain, natural joint treatment, pain management without surgery"
-        schemaData={schema}
-      />
       <BreadcrumbSchema breadcrumbs={[{ name: "Non-Surgical Treatments", url: "/non-surgical-treatments" }]} />
 
       {/* E-E-A-T Components for AI Search & Trust Signals */}

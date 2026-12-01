@@ -1,7 +1,6 @@
 import React from 'react';
 import ConditionPageLayout from '../components/kolkata/ConditionPageLayout';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
 
@@ -120,24 +119,6 @@ export default function KneePainTreatmentKolkata() {
 
 
       <ConditionPageLayout pageData={pageData} />
-      <SEOPageOptimizer
-        title="Knee Pain Treatment Kolkata – Non-Surgical | Gariahat | OPTM"
-        description="Knee pain specialist in Gariahat, Kolkata. AI biomarker diagnostics + phytotherapy for osteoarthritis & cartilage damage. 89% avoid knee replacement. Book assessment."
-        keywords="knee pain treatment Kolkata, knee pain specialist Gariahat, knee osteoarthritis treatment Kolkata, non surgical knee treatment Kolkata, knee replacement alternative Kolkata, OPTM Healthcare Kolkata knee clinic, knee pain doctor Rashbehari Avenue, book appointment knee pain Kolkata, top-rated knee clinic Gariahat, chronic knee pain relief Kolkata, best non-surgical joint care Kolkata, same-week appointment knee specialist Kolkata"
-        schemaData={{
-          "@context": "https://schema.org",
-          "@type": ["MedicalWebPage", "FAQPage"],
-          "name": "Knee Pain Treatment Kolkata – OPTM Healthcare",
-          "description": "Non-surgical knee clinic in Gariahat, Kolkata. AI biomarker diagnostics + phyto-molecular therapy for knee OA, cartilage damage, degeneration. Serving Ballygunge, Tollygunge, Jadavpur.",
-          "about": { "@type": "MedicalCondition", "name": "Knee Osteoarthritis", "icd10Code": "M17.9" },
-          "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-          "mainEntity": [
-            { "@type": "Question", "name": "Where is OPTM Kolkata located for knee treatment?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Kolkata is located at 145, Rash Behari Avenue, Gariahat, easily accessible from Ballygunge, Tollygunge, Jadavpur, Lake Gardens, Southern Avenue, and all Kolkata areas." } },
-            { "@type": "Question", "name": "Does OPTM Kolkata treat knee osteoarthritis without surgery?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our AI biomarker diagnostics identify the inflammatory pathways degrading cartilage, and phyto-molecular therapy supports cartilage regeneration. 89% of Grade 1–3 OA patients advised replacement avoided surgery (OPTM internal audit, 2019–2024)." } },
-            { "@type": "Question", "name": "How is OPTM different from other knee clinics in Kolkata?", "acceptedAnswer": { "@type": "Answer", "text": "Most clinics offer injections (PRP, steroids, hyaluronic acid) or surgery. OPTM uses AI biomarker diagnostics with phyto-molecular therapy — no injections, no drugs, no surgery. We treat the molecular root cause. Dr. Apurba Ganguly brings 35+ years of research and the Rose of Paracelsus Award." } }
-          ]
-        }}
-      />
-    </>
+      </>
   );
 }

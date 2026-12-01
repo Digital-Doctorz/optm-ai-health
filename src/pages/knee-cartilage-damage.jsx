@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle, Microscope, Leaf, Users, Clock, Shield, Brain, Zap, ArrowRight, Image, BarChart2 } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getColorClasses } from '../lib/color-classes';
@@ -46,12 +45,6 @@ export default function KneeCartilageDamagePage() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="Knee Cartilage Damage Treatment Without Surgery | OPTM Healthcare"
-        description="Regenerate knee cartilage naturally. Grade 1–3 cartilage damage treated with AI biomarker diagnostics and phyto-molecular collagen repair therapy. MRI-proven results. Delhi, Kolkata, and Panchkula."
-        keywords="knee cartilage damage treatment, cartilage regeneration, chondromalacia treatment, knee cartilage repair without surgery, knee cartilage natural treatment, CTX-II biomarker, COMP biomarker, MRI cartilage regeneration"
-        schemaData={schema}
-      />
       <BreadcrumbSchema breadcrumbs={[
         { name: "Knee Pain", url: "/knee-pain" },
         { name: "Knee Cartilage Damage", url: "/knee-cartilage-damage" }

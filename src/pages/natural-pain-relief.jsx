@@ -2,7 +2,6 @@
 import { motion } from 'framer-motion';
 import { Leaf, Shield, Heart, Award, CheckCircle, ArrowRight, Star, Phone, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import AppointmentModal from '../components/AppointmentModal';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
@@ -347,25 +346,6 @@ export default function NaturalPainReliefPage() {
       ]} />
 
       
-
-      <SEOPageOptimizer
-        title="Natural Pain Relief India – Plant-Based, Drug-Free | OPTM Healthcare"
-        description="Discover OPTM's evidence-based natural pain relief. AI-guided plant-based phyto-molecular therapy for back pain, arthritis, sciatica & more. No drugs, no side effects. Book assessment."
-        keywords="natural pain relief India, plant-based pain treatment, natural pain management, drug-free pain relief, phytotherapy India, alternative pain treatment, herbal pain relief"
-        schemaData={{
-          "@context": "https://schema.org",
-          "@type": ["MedicalWebPage", "FAQPage"],
-          "name": "Natural Pain Relief – OPTM Healthcare",
-          "description": "Evidence-based natural pain relief using AI-guided phyto-molecular therapy. Treats back pain, arthritis, sciatica, and 30+ conditions without drugs or surgery.",
-          "about": { "@type": "MedicalCondition", "name": "Chronic Pain" },
-          "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-          "mainEntity": [
-            { "@type": "Question", "name": "Is natural pain relief as effective as medication?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, when based on clinical evidence. OPTM's pharmaceutical-grade phyto-molecular compounds target specific inflammatory pathways with precision. Our patients report 94%+ success rates across 30+ conditions, without the side effects of NSAIDs or opioids." } },
-            { "@type": "Question", "name": "How quickly does natural pain relief work at OPTM?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience 40-60% pain reduction within 2-3 weeks of starting phyto-molecular therapy. Full results typically develop over 12-16 weeks as tissue repair and regeneration occur at the cellular level." } },
-            { "@type": "Question", "name": "What conditions can OPTM treat naturally?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM treats 30+ chronic pain conditions including knee osteoarthritis, chronic back pain, slipped disc, frozen shoulder, sciatica, fibromyalgia, tendonitis, bursitis, and more. Book an assessment to find out if your condition is treatable." } }
-          ]
-        }}
-      />
 
       <AppointmentModal
         isOpen={isBookingModalOpen}

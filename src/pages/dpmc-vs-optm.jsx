@@ -2,7 +2,6 @@
 import { motion } from 'framer-motion';
 import { Phone, Shield, CheckCircle, Minus } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '@/components/SEOHelpers';
 import PageSchema from '@/components/PageSchema';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AnswerBlock from '@/components/AnswerBlock';
@@ -23,18 +22,6 @@ export default function DpmcVsOptm() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="Delhi Pain Management Centre vs OPTM — Non-Surgical Pain Treatment Comparison"
-        description="Compare Delhi Pain Management Centre (DPMC) vs OPTM Healthcare: treatment approach, technology, conditions, and costs. DPMC offers interventional procedures; OPTM provides AI biomarker diagnostics and drug-free phyto-molecular therapy."
-        keywords="Delhi Pain Management Centre vs OPTM, DPMC alternative, pain hospital Delhi comparison, non-surgical pain treatment Delhi, best pain clinic Delhi, DPMC vs OPTM"
-        schemaData={{
-          "@context": "https://schema.org",
-          "@type": "WebPage",
-          "name": "Delhi Pain Management Centre vs OPTM — Non-Surgical Pain Treatment Comparison",
-          "description": "Detailed comparison between Delhi Pain Management Centre and OPTM Healthcare.",
-          "about": { "@type": "MedicalBusiness", "name": "OPTM Healthcare" },
-        }}
-      />
       <PageSchema
         type="WebPage"
         datePublished="2026-06-12"

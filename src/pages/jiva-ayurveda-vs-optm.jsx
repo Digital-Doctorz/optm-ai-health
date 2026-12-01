@@ -2,7 +2,6 @@
 import { motion } from 'framer-motion';
 import { Phone, Shield, CheckCircle, Minus } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import PageSchema from '../components/PageSchema';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AnswerBlock from '@/components/AnswerBlock';
@@ -23,18 +22,6 @@ export default function JivaAyurvedaVsOptm() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="Jiva Ayurveda vs OPTM Healthcare — Non-Surgical Pain Treatment Comparison"
-        description="Compare Jiva Ayurveda vs OPTM Healthcare: approach, diagnostics, treatment methods, and costs. Jiva offers traditional Ayurveda; OPTM provides AI biomarker diagnostics and standardised phyto-molecular therapy for pain relief."
-        keywords="Jiva Ayurveda vs OPTM, Jiva Ayurveda alternative, Jiva Ayurveda comparison, Ayurveda vs modern pain treatment, best non-surgical pain clinic, Jiva vs OPTM"
-        schemaData={{
-          "@context": "https://schema.org",
-          "@type": "WebPage",
-          "name": "Jiva Ayurveda vs OPTM Healthcare — Non-Surgical Pain Treatment Comparison",
-          "description": "Detailed comparison between Jiva Ayurveda and OPTM Healthcare for pain management.",
-          "about": { "@type": "MedicalBusiness", "name": "OPTM Healthcare" },
-        }}
-      />
       <PageSchema
         type="WebPage"
         datePublished="2026-06-12"

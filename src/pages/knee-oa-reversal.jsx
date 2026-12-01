@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { CheckCircle, Phone, TrendingUp, Users, Clock } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getColorClasses } from '../lib/color-classes';
@@ -26,12 +25,6 @@ export default function KneeOAReversal() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="Can Knee Osteoarthritis Be Reversed Without Surgery? | OPTM Healthcare"
-        description="Yes — Grade 1–3 knee osteoarthritis can often be managed without surgery with phyto-molecular therapy. 89% knee-replacement avoidance in the documented 1,000+ patient cohort. AI biomarker-guided protocols. Delhi, Kolkata, and Panchkula."
-        keywords="knee osteoarthritis natural treatment, reverse knee OA, knee osteoarthritis without surgery, knee cartilage regeneration, avoid knee replacement naturally"
-        schemaData={schema}
-      />
       <BreadcrumbSchema breadcrumbs={[
         { name: "Knee Pain", url: "/knee-pain" },
         { name: "Can Knee OA Be Reversed?", url: "/knee-oa-reversal" }

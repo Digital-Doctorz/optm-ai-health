@@ -7,7 +7,6 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Calendar } from '@/components/ui/calendar';
 import { Textarea } from '@/components/ui/textarea';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
-import { format } from 'date-fns';
 import { Appointment } from '../entities/Appointment';
 import { useLanguage } from './hooks/useLanguage';
 
@@ -54,13 +53,13 @@ export default function AppointmentModal({ isOpen, onClose, defaultLocation = ""
     setIsSubmitting(true);
 
     try {
-      const appointmentDateTime = `${format(formData.appointmentDate, 'yyyy-MM-dd')}T${formData.preferredTime}`;
+      const appointmentDateTime = `${formData.appointmentDate.toISOString().split('T')[0]}T${formData.preferredTime}`;
       const appointmentId = `APPT-${Date.now()}`;
 
       const result = await Appointment.create({ 
         ...formData, 
         appointmentId,
-        appointmentDate: format(formData.appointmentDate, 'yyyy-MM-dd'),
+        appointmentDate: formData.appointmentDate.toISOString().split('T')[0],
         appointmentDateTime
       });
 
@@ -140,7 +139,7 @@ export default function AppointmentModal({ isOpen, onClose, defaultLocation = ""
                 </motion.div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-3">{t('appointmentModal.thankYou', { name: formData.name })}</h3>
                 <p className="text-gray-600 mb-6 max-w-md">
-                  {t('appointmentModal.confirmationMessage', { date: format(formData.appointmentDate, 'PPP'), time: formData.preferredTime })}
+                  {t('appointmentModal.confirmationMessage', { date: formData.appointmentDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }), time: formData.preferredTime })}
                 </p>
                 {whatsappUrl && (
                   <a

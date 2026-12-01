@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { useLanguage } from '@/components/hooks/useLanguage';
@@ -32,12 +31,6 @@ export default function KneeTendonitisPage() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="Knee Tendonitis (Jumper's Knee) Treatment | OPTM Healthcare"
-        description="Patellar and quadriceps tendonitis treated without cortisone. Relative rest, collagen-stimulating compounds, and graded loading — not complete rest."
-        keywords="knee tendonitis treatment, patellar tendonitis, jumpers knee treatment, quadriceps tendonitis, knee tendon pain natural treatment"
-        schemaData={schema}
-      />
       <BreadcrumbSchema breadcrumbs={[
         { name: "Knee Pain", url: "/knee-pain" },
         { name: "Knee Tendonitis", url: "/knee-tendonitis" }

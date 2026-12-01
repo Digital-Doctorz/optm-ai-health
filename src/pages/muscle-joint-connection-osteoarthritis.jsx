@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle, Shield, TrendingUp } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import PageSchema from '../components/PageSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
@@ -84,12 +83,6 @@ export default function MuscleJointConnectionOsteoarthritis() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="Muscle-Joint Connection in Osteoarthritis | Root Cause Treatment"
-        description="Learn how muscular degeneration causes joint damage in OA and why treating muscle biology first provides better outcomes than joint-focused treatments alone."
-        keywords="muscular degeneration osteoarthritis, MD-OADs, muscle joint connection osteoarthritis, root cause knee pain treatment, treat muscle not just joint"
-        schemaData={schema}
-      />
       <BreadcrumbSchema breadcrumbs={[
         { name: "Knee Pain", url: "/knee-pain" },
         { name: "Understanding Osteoarthritis", url: "/knee-osteoarthritis" },

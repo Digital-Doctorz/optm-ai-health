@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Star, Quote, Phone } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import PageFAQ from '../components/PageFAQ';
 
@@ -39,12 +38,6 @@ export default function PatientStoriesPage() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="Patient Stories — In Their Own Words | OPTM Healthcare"
-        description="Video stories from OPTM patients. 100,000+ treated since 1999. 89% of a 2019–2024 knee cohort avoided replacement. Delhi, Kolkata, and Panchkula."
-        keywords="OPTM patient stories, knee replacement avoided, back pain recovery, patient testimonials India, non-surgical recovery stories"
-        schemaData={schema}
-      />
       <BreadcrumbSchema breadcrumbs={[{ name: "Patient Stories", url: "/patient-stories" }]} />
 
       {/* Hero */}

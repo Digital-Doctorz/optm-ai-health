@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, Leaf, Dna, Activity, Brain, ArrowRight, ChevronDown } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { QuickAnswerBlock, SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
@@ -53,12 +52,6 @@ export default function RegenerativeMedicinePage() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="Regenerative Medicine India – Phyto-Molecular Therapy | OPTM Healthcare"
-        description="Regenerative work without injections or stem cells: a 60+ marker panel, then plant compounds and movement. For arthritis, disc issues, cartilage damage. Book an assessment."
-        keywords="regenerative medicine India, phyto-molecular therapy, natural tissue regeneration, joint regeneration treatment, cartilage repair naturally, non-surgical regenerative medicine"
-        schemaData={schema}
-      />
       <BreadcrumbSchema breadcrumbs={[{ name: "Home", url: "/" }, { name: "Regenerative Medicine", url: "/regenerative-medicine" }]} />
       <SpeakableSchema />
 

@@ -1,5 +1,4 @@
 import React from 'react';
-import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Cell } from 'recharts';
 import { motion } from 'framer-motion';
 
 export default function DataVisualization({
@@ -15,68 +14,55 @@ export default function DataVisualization({
   ];
 
   const chartData = data || defaultData;
-
-  const CustomTooltip = ({ active, payload, label }) => {
-    if (active && payload && payload.length) {
-      return (
-        <div className="bg-white p-4 border border-gray-100 shadow-lg rounded-xl">
-          <p className="font-bold text-gray-900">{label}</p>
-          <p className="text-sm text-gray-600">
-            {payload[0].value}% Success Rate
-          </p>
-        </div>
-      );
-    }
-    return null;
-  };
+  const maxValue = Math.max(...chartData.map(d => d.value), 100);
 
   return (
-    <motion.div 
+    <motion.div
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6 }}
       className="bg-white rounded-2xl shadow-lg p-6 md:p-8 my-8 border border-slate-100"
     >
-      <div className="mb-6">
-        <h3 className="text-xl md:text-2xl font-bold text-slate-900 mb-2">{title}</h3>
-        <p className="text-slate-600 text-sm md:text-base">{subtitle}</p>
-      </div>
+      {(title || subtitle) && (
+        <div className="mb-6">
+          {title && <h3 className="text-xl md:text-2xl font-bold text-slate-900 mb-2">{title}</h3>}
+          {subtitle && <p className="text-slate-600 text-sm md:text-base">{subtitle}</p>}
+        </div>
+      )}
 
-      <div className="h-[300px] w-full">
-        <ResponsiveContainer width="100%" height="100%">
-          <BarChart
-            data={chartData}
-            margin={{ top: 20, right: 30, left: 20, bottom: 5 }}
-            layout="vertical"
+      <div className="space-y-4">
+        {chartData.map((entry, index) => (
+          <motion.div
+            key={`bar-${index}`}
+            initial={{ width: 0 }}
+            animate={{ width: `${(entry.value / maxValue) * 100}%` }}
+            transition={{ delay: index * 0.1, duration: 0.8, ease: 'easeOut' }}
+            className="group"
           >
-            <CartesianGrid strokeDasharray="3 3" horizontal={false} stroke="#e2e8f0" />
-            <XAxis type="number" domain={[0, 100]} hide />
-            <YAxis 
-              dataKey="name" 
-              type="category" 
-              width={140}
-              tick={{ fontSize: 12, fill: '#475569', fontWeight: 600 }}
-              axisLine={false}
-              tickLine={false}
-            />
-            <Tooltip content={<CustomTooltip />} cursor={{ fill: 'transparent' }} />
-            <Bar 
-              dataKey="value" 
-              radius={[0, 4, 4, 0]} 
-              barSize={40}
-              animationDuration={1500}
-            >
-              {chartData.map((entry, index) => (
-                <Cell key={`cell-${index}`} fill={entry.color || (index === 1 ? '#22c55e' : '#94a3b8')} />
-              ))}
-            </Bar>
-          </BarChart>
-        </ResponsiveContainer>
+            <div className="flex items-center justify-between mb-2">
+              <span className="font-semibold text-slate-900 w-40 md:w-48 flex-shrink-0">{entry.name}</span>
+              <span className="text-2xl font-black text-slate-900">{entry.value}%</span>
+            </div>
+            <div className="h-8 md:h-10 bg-slate-100 rounded-full overflow-hidden">
+              <div
+                className="h-full rounded-full flex items-center justify-end pr-3 transition-all duration-500"
+                style={{
+                  backgroundColor: entry.color || (index === 1 ? '#22c55e' : '#94a3b8'),
+                  width: `${(entry.value / maxValue) * 100}%`
+                }}
+              >
+                <span className="text-white font-bold text-sm md:text-base hidden sm:block">
+                  {entry.value}%
+                </span>
+              </div>
+            </div>
+          </motion.div>
+        ))}
       </div>
 
-      <div className="mt-4 flex items-center justify-between text-xs text-slate-400 border-t border-slate-100 pt-4">
+      <div className="mt-4 text-xs text-slate-400 border-t border-slate-100 pt-4">
         <span>Source: OPTM Clinical Data (2024) vs. Industry Averages</span>
-        <span>*Results may vary by patient</span>
+        <span className="ml-4">*Results may vary by patient</span>
       </div>
     </motion.div>
   );

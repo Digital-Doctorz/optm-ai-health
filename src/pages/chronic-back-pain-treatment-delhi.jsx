@@ -1,7 +1,6 @@
 import React from 'react';
 import ConditionPageLayout from '../components/kolkata/ConditionPageLayout';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import { SEOPageOptimizer, AnswerBlock } from '../components/SEOHelpers';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
 
@@ -272,59 +271,6 @@ export default function ChronicBackPainTreatmentDelhi() {
       </section>
 
       <ConditionPageLayout pageData={pageData} />
-      <SEOPageOptimizer
-        title="Chronic Back Pain Treatment Delhi – Non-Surgical | South Extension | OPTM"
-        description="Chronic back pain specialist in South Extension, Delhi. AI biomarker diagnostics + phytotherapy for slipped disc, sciatica & DDD. 94%+ success. Avoid spine surgery. Book assessment."
-        keywords="chronic back pain treatment Delhi, back pain specialist South Extension, non surgical back pain relief Delhi, slipped disc treatment Delhi, sciatica treatment Delhi, spine clinic South Extension, OPTM Healthcare Delhi back pain"
-        schemaData={{
-          "@context": "https://schema.org",
-          "@type": ["MedicalWebPage", "FAQPage"],
-          "name": "Chronic Back Pain Treatment Delhi – OPTM Healthcare",
-          "description": "Non-surgical chronic back pain clinic in South Extension, Delhi. AI biomarker diagnostics + phyto-molecular therapy for slipped disc, sciatica, DDD. Serving Safdarjung, Lajpat Nagar, Greater Kailash.",
-          "about": { "@type": "MedicalCondition", "name": "Chronic Back Pain", "icd10Code": "M54.5" },
-          "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-          "mainEntity": [
-            { "@type": "Question", "name": "Where is OPTM Delhi located for back pain treatment?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Delhi is located at F-38, Block-F, South Extension-1, easily accessible from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and all Delhi NCR areas." } },
-            { "@type": "Question", "name": "Does OPTM Delhi treat slipped disc without surgery?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our AI biomarker diagnostics identify the inflammatory drivers of disc herniation, and phyto-molecular therapy targets nerve root inflammation naturally. 95% success in avoiding surgery for disc cases (internal data)." } },
-            { "@type": "Question", "name": "How is OPTM different from DPMC Pain Clinic for back pain?", "acceptedAnswer": { "@type": "Answer", "text": "DPMC focuses on interventional pain management (epidurals, nerve blocks). OPTM uses AI biomarker diagnostics with phyto-molecular therapy — no injections, no drugs, no surgery. We treat the molecular root cause. Dr. Apurba Ganguly brings 35+ years of research and the Rose of Paracelsus Award." } }
-          ],
-          // Additional AI SEO schema enhancements
-          "author": {
-            "@type": "Physician",
-            "name": expertAttribution.name,
-            "jobTitle": expertAttribution.title,
-            "hasCredential": expertAttribution.credentials,
-            "url": "https://optmhealthcare.com/about-us",
-            "sameAs": [
-              "https://www.linkedin.com/in/dr-apurba-ganguly/",
-              "https://www.crunchbase.com/organization/optm-health-care"
-            ],
-            "award": expertAttribution.awards,
-            "knowsAbout": [
-              "Non-surgical orthopaedics",
-              "Musculoskeletal medicine",
-              "Pain management",
-              "BioMusculo Index",
-              "Advanced Phytotherapy",
-              "AI-powered medical diagnosis",
-              "Biomarker diagnostics",
-              "Phyto-molecular therapy"
-            ]
-          },
-          "dateModified": "2026-11-27",
-          "datePublished": "2024-01-15",
-          "reviewedBy": {
-            "@type": "Physician",
-            "name": expertAttribution.name,
-            "jobTitle": "Chief Scientist & Founder",
-            "worksFor": { "@type": "Organization", "name": "OPTM Healthcare" }
-          },
-          "publisher": {
-            "@type": "MedicalOrganization",
-            "name": "OPTM Healthcare"
-          }
-        }}
-      />
-    </>
+      </>
   );
 }

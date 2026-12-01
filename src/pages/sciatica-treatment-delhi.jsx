@@ -1,7 +1,6 @@
 import React from 'react';
 import ConditionPageLayout from '../components/kolkata/ConditionPageLayout';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { SpeakableSchema, VoiceSearchQA, AnswerBlock } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
 
@@ -274,59 +273,6 @@ export default function SciaticaTreatmentDelhi() {
       </section>
 
       <ConditionPageLayout pageData={pageData} />
-      <SEOPageOptimizer
-        title="Sciatica Treatment Delhi – Non-Surgical Nerve Relief | South Extension | OPTM"
-        description="Sciatica specialist in South Extension, Delhi. AI biomarker diagnostics + phytotherapy for nerve root compression. Avoid epidurals & surgery. 94%+ success. Book assessment."
-        keywords="sciatica treatment Delhi, sciatica treatment without surgery Delhi, sciatic nerve pain relief South Extension, leg pain numbness treatment Delhi, non surgical sciatica treatment Delhi, best sciatica doctor Delhi, piriformis syndrome treatment South Extension, OPTM Healthcare sciatica Delhi"
-        schemaData={{
-          "@context": "https://schema.org",
-          "@type": ["MedicalWebPage", "FAQPage"],
-          "name": "Sciatica Treatment Delhi – OPTM Healthcare",
-          "description": "Non-surgical sciatica clinic in South Extension, Delhi. AI biomarker diagnostics + phyto-molecular therapy for lumbar radiculopathy, piriformis syndrome. Serving Safdarjung, Lajpat Nagar, Greater Kailash.",
-          "about": { "@type": "MedicalCondition", "name": "Sciatica", "icd10Code": "M54.30" },
-          "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-          "mainEntity": [
-            { "@type": "Question", "name": "Where is OPTM Delhi located for sciatica treatment?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Delhi is located at F-38, Block-F, South Extension-1, easily accessible from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and all Delhi NCR areas." } },
-            { "@type": "Question", "name": "Does OPTM Delhi treat sciatica without epidural injections?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our AI biomarker diagnostics identify the neuro-inflammatory mediators driving nerve root sensitisation, and phyto-molecular therapy targets NF-κB/COX-2 pathways naturally. 94%+ of patients with lumbar radiculopathy achieved significant relief without epidurals or surgery." } },
-            { "@type": "Question", "name": "How is OPTM different from interventional pain clinics for sciatica?", "acceptedAnswer": { "@type": "Answer", "text": "Interventional clinics use epidurals and nerve blocks that temporarily block pain. OPTM uses AI biomarker diagnostics with phyto-molecular therapy to resolve the inflammatory chemistry driving the nerve sensitisation — treating the cause, not masking the symptom." } }
-          ],
-          // Additional AI SEO schema enhancements
-          "author": {
-            "@type": "Physician",
-            "name": expertAttribution.name,
-            "jobTitle": expertAttribution.title,
-            "hasCredential": expertAttribution.credentials,
-            "url": "https://optmhealthcare.com/about-us",
-            "sameAs": [
-              "https://www.linkedin.com/in/dr-apurba-ganguly/",
-              "https://www.crunchbase.com/organization/optm-health-care"
-            ],
-            "award": expertAttribution.awards,
-            "knowsAbout": [
-              "Non-surgical orthopaedics",
-              "Musculoskeletal medicine",
-              "Pain management",
-              "BioMusculo Index",
-              "Advanced Phytotherapy",
-              "AI-powered medical diagnosis",
-              "Biomarker diagnostics",
-              "Phyto-molecular therapy"
-            ]
-          },
-          "dateModified": "2026-11-27",
-          "datePublished": "2024-01-15",
-          "reviewedBy": {
-            "@type": "Physician",
-            "name": expertAttribution.name,
-            "jobTitle": "Chief Scientist & Founder",
-            "worksFor": { "@type": "Organization", "name": "OPTM Healthcare" }
-          },
-          "publisher": {
-            "@type": "MedicalOrganization",
-            "name": "OPTM Healthcare"
-          }
-        }}
-      />
-    </>
+      </>
   );
 }

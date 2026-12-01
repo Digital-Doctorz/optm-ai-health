@@ -5,7 +5,6 @@ import { Shield, Heart, Activity, XCircle, Brain } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import SEOOptimizer from '../components/SEOOptimizer';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { Link } from 'react-router-dom';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
@@ -49,7 +48,6 @@ export default function NonSurgicalPainManagementPage() {
 
   return (
     <div className="bg-gray-50 min-h-screen">
-      <SEOPageOptimizer title={pageTitle} description={metaDescription} keywords={keywords} />
       <SEOOptimizer 
         page={{ name: "Non-Surgical Pain Management", url: "/non-surgical-pain-management" }}
         customSchema={schema}

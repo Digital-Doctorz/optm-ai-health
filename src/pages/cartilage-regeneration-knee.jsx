@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle, Leaf } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getColorClasses } from '../lib/color-classes';
@@ -34,12 +33,6 @@ export default function CartilageRegenerationKnee() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="How to Regenerate Knee Cartilage Naturally | OPTM Healthcare"
-        description="Detailed guide to natural cartilage regeneration using phyto-molecular therapy. OPTM's AI-guided protocol repairs knee cartilage without PRP, stem cells, or surgery. Delhi, Kolkata, and Panchkula."
-        keywords="cartilage regeneration knee, knee cartilage repair naturally, regrow knee cartilage, knee repair without surgery, cartilage regeneration treatment India"
-        schemaData={schema}
-      />
       <BreadcrumbSchema breadcrumbs={[
         { name: "Knee Pain", url: "/knee-pain" },
         { name: "Non-Surgical Guide", url: "/non-surgical-knee-guide" },

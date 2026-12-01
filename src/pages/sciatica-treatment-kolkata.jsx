@@ -1,7 +1,6 @@
 import React from 'react';
 import ConditionPageLayout from '../components/kolkata/ConditionPageLayout';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
 
@@ -120,24 +119,6 @@ export default function SciaticaTreatmentKolkata() {
 
 
       <ConditionPageLayout pageData={pageData} />
-      <SEOPageOptimizer
-        title="Sciatica Treatment Kolkata – Non-Surgical Nerve Relief | Gariahat | OPTM"
-        description="Sciatica specialist in Gariahat, Kolkata. AI biomarker diagnostics + phytotherapy for nerve root compression. Avoid epidurals & surgery. 94%+ success. Book assessment."
-        keywords="sciatica treatment Kolkata, sciatica treatment without surgery Kolkata, sciatic nerve pain relief Gariahat, leg pain numbness treatment Kolkata, non surgical sciatica treatment Kolkata, best sciatica doctor Kolkata, piriformis syndrome treatment Gariahat, OPTM Healthcare sciatica Kolkata, book appointment sciatica Kolkata, top-rated nerve pain clinic Gariahat, chronic sciatica relief without surgery Kolkata, best non-surgical lumbar radiculopathy care Kolkata, same-week appointment sciatica specialist Kolkata"
-        schemaData={{
-          "@context": "https://schema.org",
-          "@type": ["MedicalWebPage", "FAQPage"],
-          "name": "Sciatica Treatment Kolkata – OPTM Healthcare",
-          "description": "Non-surgical sciatica clinic in Gariahat, Kolkata. AI biomarker diagnostics + phyto-molecular therapy for lumbar radiculopathy, piriformis syndrome. Serving Ballygunge, Tollygunge, Jadavpur.",
-          "about": { "@type": "MedicalCondition", "name": "Sciatica", "icd10Code": "M54.30" },
-          "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-          "mainEntity": [
-            { "@type": "Question", "name": "Where is OPTM Kolkata located for sciatica treatment?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Kolkata is located at 145, Rash Behari Avenue, Gariahat, easily accessible from Ballygunge, Tollygunge, Jadavpur, Lake Gardens, Southern Avenue, and all Kolkata areas." } },
-            { "@type": "Question", "name": "Does OPTM Kolkata treat sciatica without epidural injections?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our AI biomarker diagnostics identify the neuro-inflammatory mediators driving nerve root sensitisation, and phyto-molecular therapy targets NF-κB/COX-2 pathways naturally. 94%+ of patients with lumbar radiculopathy achieved significant relief without epidurals or surgery." } },
-            { "@type": "Question", "name": "How is OPTM different from interventional pain clinics for sciatica?", "acceptedAnswer": { "@type": "Answer", "text": "Interventional clinics (like Daradia) use epidurals and nerve blocks that temporarily block pain. OPTM uses AI biomarker diagnostics with phyto-molecular therapy to resolve the inflammatory chemistry driving the nerve sensitisation — treating the cause, not masking the symptom." } }
-          ]
-        }}
-      />
-    </>
+      </>
   );
 }

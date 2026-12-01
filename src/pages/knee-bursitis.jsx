@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, CheckCircle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { useLanguage } from '@/components/hooks/useLanguage';
@@ -32,12 +31,6 @@ export default function KneeBursitisPage() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="Knee Bursitis Treatment Without Steroids | OPTM Healthcare"
-        description="Swollen, tender knee that will not settle? Prepatellar, infrapatellar, and pes anserine bursitis treated without cortisone, aspiration, or surgery."
-        keywords="knee bursitis treatment, prepatellar bursitis, infrapatellar bursitis, pes anserine bursitis, knee bursitis natural treatment"
-        schemaData={schema}
-      />
       <BreadcrumbSchema breadcrumbs={[
         { name: "Knee Pain", url: "/knee-pain" },
         { name: "Knee Bursitis", url: "/knee-bursitis" }

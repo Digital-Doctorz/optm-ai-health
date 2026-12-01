@@ -4,7 +4,6 @@ import { useLanguage } from '@/components/hooks/useLanguage';
 import AppointmentModal from '@/components/AppointmentModal';
 import { Link } from 'react-router-dom';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import { CheckCircle, Shield, Zap, Activity, Award, Star, Phone, Calendar, Users, Heart, AlertTriangle, ArrowRight
 } from 'lucide-react';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
@@ -640,25 +639,7 @@ export default function DelhiOsteoarthritisClinic() {
         defaultLocation="Delhi"
       />
 
-      <SEOPageOptimizer
-        title="Osteoarthritis Clinic in Delhi – Non-Surgical Knee & Joint Treatment | OPTM"
-        description="Delhi's trusted osteoarthritis clinic in South Extension. AI biomarker diagnostics + natural phytotherapy for knee, hip & joint OA. 97% success rate. Avoid surgery. Book assessment."
-        keywords="osteoarthritis clinic Delhi, knee osteoarthritis treatment Delhi, OA treatment Delhi, joint arthritis clinic South Extension, non-surgical OA treatment Delhi, osteoarthritis specialist Delhi"
-        schemaData={{
-          "@context": "https://schema.org",
-          "@type": ["MedicalWebPage", "FAQPage"],
-          "name": "Osteoarthritis Clinic Delhi – OPTM Healthcare",
-          "description": "Non-surgical osteoarthritis treatment in Delhi. AI biomarker diagnostics identify inflammation markers and cartilage degradation levels for targeted phyto-molecular therapy.",
-          "about": { "@type": "MedicalCondition", "name": "Osteoarthritis", "icd10Code": "M19.90" },
-          "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-          "mainEntity": [
-            { "@type": "Question", "name": "Can osteoarthritis be reversed without surgery in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM's phyto-molecular protocol has reversed Grade 1–3 osteoarthritis in 89% of cases. Our AI biomarker diagnostics identify exactly which inflammatory pathways are active in your joints, allowing us to target treatment precisely. Grade 4 cases are evaluated individually." } },
-            { "@type": "Question", "name": "What makes OPTM's osteoarthritis treatment different in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "Unlike conventional clinics that prescribe painkillers or physiotherapy, OPTM runs 60+ biomarker tests to measure inflammation, cartilage degradation, and oxidative stress markers. We then prescribe pharmaceutical-grade phyto-molecular compounds that target these specific pathways. The result: reduced inflammation, slowed cartilage loss, and improved joint function." } },
-            { "@type": "Question", "name": "Where is the OPTM osteoarthritis clinic located in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Delhi is located in South Extension Part 1, New Delhi 110049. We serve patients from Safdarjung, Lajpat Nagar, Greater Kailash, Defence Colony, and all Delhi areas. Call +91-89815-38811 for appointments." } }
-          ]
-        }}
-      />
-    </div>
+      </div>
   );
 }
 

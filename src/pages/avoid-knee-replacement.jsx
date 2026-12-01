@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Phone, Shield, AlertTriangle } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
-import { SEOPageOptimizer } from '../components/SEOHelpers';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import PageSchema from '../components/PageSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
@@ -106,12 +105,6 @@ export default function AvoidKneeReplacement() {
 
   return (
     <div className="min-h-screen bg-white">
-      <SEOPageOptimizer
-        title="Avoid Knee Replacement: 5 Non-Surgical Alternatives | OPTM Healthcare"
-        description="5 proven alternatives to knee replacement surgery. OPTM's AI-guided protocol achieves 89% surgery avoidance for Grade 1–3 OA. Get assessed in Delhi, Kolkata, and Panchkula."
-        keywords="avoid knee replacement surgery, alternatives to knee replacement, non-surgical knee treatment, knee replacement alternatives India, avoid knee surgery naturally"
-        schemaData={schema}
-      />
       <PageSchema
         type="MedicalWebPage"
         datePublished="2024-03-01"
