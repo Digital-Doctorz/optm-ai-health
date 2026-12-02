@@ -69,8 +69,8 @@
     </noscript>
 
     <!-- LCP Critical Image Preloads — AFTER preconnects so the connection is warm -->
-    <!-- Doctor image removed from mobile LCP - only preload on desktop via media query -->
-    <link rel="preload" as="image" href="/images/brand/7538caff5_dadpic.png" fetchpriority="high" type="image/png" media="(min-width: 1024px)" />
+    <!-- Doctor image preloaded for all viewports — mobile LCP optimization -->
+    <link rel="preload" as="image" href="/images/brand/7538caff5_dadpic.png" fetchpriority="high" type="image/png" />
     <link rel="preload" as="image" href="/images/brand/386566375_image.png" fetchpriority="high" type="image/png" />
     <!-- Google Tag Manager — optimized for TBT with delayed loading -->
     <script>
