@@ -143,16 +143,21 @@ export default function CitationBlock({
                 "@type": "Dataset",
                 "name": `${title || defaultTitle} for ${citations[0]?.condition || 'pain management'}`,
                 "description": `Peer-reviewed clinical references supporting OPTM Healthcare's non-surgical treatment protocols.`,
-                "citation": citations.map((c, i) => ({
+                "creator": { "@type": "Organization", "name": "OPTM Healthcare" },
+                "license": {
+                  "@type": "CreativeWork",
+                  "name": "OPTM Healthcare Clinical Evidence Dataset license",
+                  "url": "https://optmhealthcare.com/#statistics-license"
+                },
+                "citation": citations.map((c) => ({
                   "@type": "ScholarlyArticle",
-                  "position": i + 1,
                   "name": (c.text.match(/"([^"]+)"/) || [null, c.text])[1],
                   "author": c.authors ? [{ "@type": "Person", "name": c.authors }] : undefined,
                   "isPartOf": c.journal ? { "@type": "Periodical", "name": c.journal } : undefined,
                   "datePublished": c.year ? `${c.year}-01-01` : undefined,
                   "identifier": c.doi ? `doi:${c.doi}` : undefined,
                   "url": c.url,
-                  "about": c.condition || 'musculoskeletal pain'
+                  "about": { "@type": "Thing", "name": c.condition || 'musculoskeletal pain' }
                 }))
               })
             }}

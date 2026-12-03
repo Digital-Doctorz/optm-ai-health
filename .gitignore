@@ -65,9 +65,13 @@ scripts/content-freshness-report-*.json
 # Dist archive leftovers from parallel sessions (not part of repo)
 dist_old_final/
 
+# One-shot dev scratch scripts (codemods, audits) — not part of the repo
+tools/
+
 # Untracked scratch files from development
 dist_stale_*/
 check*.cjs
+sitemap_urls.txt
 fix*.cjs
 fix*.js
 fix*.ps1
@@ -90,11 +94,9 @@ test.txt
 scripts/_ps_block.txt
 scripts/dev/
 scripts/extract-keys.cjs
-scripts/i18n-ai-translate.mjs
 scripts/merge-knee.cjs
 scripts/test-translations*.cjs
 scripts/test-translations*.mjs
-scripts/verify-i18n-runtime.mjs
 .claude/
 src/components/dev/
 src/seo/seo-report__optmhealthcare-com__*.md

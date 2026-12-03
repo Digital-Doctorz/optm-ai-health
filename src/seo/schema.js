@@ -192,9 +192,8 @@ export function getWebPageSchema(path, pageData = {}) {
     },
   };
 
-  if (p === '/') {
-    pageSchema.mainEntity = { '@type': 'Dataset' };
-  }
+  // Homepage dataset schema with verified clinical outcomes
+  // (added via getDatasetSchema() in buildSchemaGraph below)
 
   // City hubs: primary entity speaks to the entire metro/region,
   // connecting patients to the respective clinic entity.
@@ -648,6 +647,11 @@ export function getDatasetSchema() {
     description:
       'Verified clinical outcome statistics for OPTM Healthcare non-surgical musculoskeletal pain management protocols.',
     creator: { '@type': 'Organization', name: SITE_NAME },
+    license: {
+      '@type': 'CreativeWork',
+      name: 'OPTM Healthcare Clinical Outcomes Dataset license',
+      url: 'https://optmhealthcare.com/#statistics-license',
+    },
     variableMeasured: [
       {
         '@type': 'PropertyValue',
@@ -748,7 +752,7 @@ export function getVideoSchema({ name, description, thumbnailUrl, contentUrl, em
     thumbnailUrl: thumbnailUrl || LOGO_URL,
     contentUrl: contentUrl || 'https://www.youtube.com/watch?v=ppkCZRvpgvI',
     embedUrl: embedUrl,
-    uploadDate: uploadDate || '2020-01-01',
+    uploadDate: uploadDate || '2020-01-01T00:00:00Z',
     duration: duration || 'PT5M',
     publisher: {
       '@type': 'Organization',

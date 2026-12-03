@@ -47,6 +47,12 @@ export default function Home() {
     "mainEntity": {
       "@type": "Dataset",
       "@id": "https://optmhealthcare.com/#statistics",
+      "creator": { "@type": "Organization", "name": "OPTM Healthcare" },
+      "license": {
+        "@type": "CreativeWork",
+        "name": "OPTM Healthcare Clinical Outcomes Dataset license",
+        "url": "https://optmhealthcare.com/#statistics-license"
+      },
       "name": "OPTM Healthcare Clinical Outcomes",
       "description": "Key clinical outcome statistics for OPTM Healthcare's non-surgical pain management protocols.",
       "variableMeasured": [
