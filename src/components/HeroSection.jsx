@@ -158,21 +158,7 @@ export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX, headl
                   </Link>
                 </div>
 
-                {/* Review rating - hero only */}
-                <div className="flex items-center justify-center lg:justify-start gap-2 pt-1" itemScope itemType="https://schema.org/AggregateRating">
-                  <meta itemProp="ratingValue" content="4.9" />
-                  <meta itemProp="reviewCount" content="2000" />
-                  <meta itemProp="bestRating" content="5" />
-                  <meta itemProp="worstRating" content="1" />
-                  <div className="flex items-center gap-1" aria-hidden="true">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
-                    ))}
-                  </div>
-                  <span className="text-white font-semibold text-sm">4.9/5</span>
-                  <span className="text-gray-300 text-sm">(2,000+ Google Reviews)</span>
-                </div>
-
+                
                 {/* Trust badges row */}
                 <div className="grid grid-cols-3 gap-3 pt-2 max-w-md mx-auto lg:mx-0">
                   {trustBadges.map((badge, i) => (

@@ -415,17 +415,6 @@ export function getClinicSchema(locationKey) {
     ],
     areaServed: toAreaServed(c.areaServed),
     availableLanguage: c.languages,
-    ...(c.rating
-      ? {
-          aggregateRating: {
-            '@type': 'AggregateRating',
-            ratingValue: c.rating.ratingValue,
-            reviewCount: c.rating.reviewCount,
-            bestRating: '5',
-            worstRating: '1',
-          },
-        }
-      : {}),
     ...(locationKey === 'kolkata'
       ? {
           image: `${SITE_BASE_URL}/images/clinics/kolkata-clinic-reception.jpg`,
