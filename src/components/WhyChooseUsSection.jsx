@@ -1,8 +1,7 @@
 import React, { useState, useRef, useEffect } from "react";
-import { Target, Shield, Zap, Award, XCircle, ArrowRight, CheckCircle } from "lucide-react";
+import { Target, Shield, Zap, Award, XCircle } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useLanguage } from '@/components/hooks/useLanguage';
-import AppointmentModal from './AppointmentModal';
 
 export default function WhyChooseUsSection() {
   const { t: _t } = useLanguage();
@@ -11,7 +10,6 @@ export default function WhyChooseUsSection() {
   const [startX, setStartX] = useState(0);
   const [scrollLeft, setScrollLeft] = useState(0);
   const [isHovered, setIsHovered] = useState(false);
-  const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   const problemSolutions = [
     {
@@ -152,37 +150,8 @@ export default function WhyChooseUsSection() {
               </div>
             ))}
           </div>
-
-          <div className="flex justify-center mt-8">
-            <div className="text-sm font-medium tracking-wide text-muted-foreground bg-card/80 backdrop-blur-md px-6 py-3 rounded-full shadow-sm border border-border">
-              {'<- Scroll to explore solutions ->'}
-            </div>
-          </div>
-        </div>
-
-        {/* CTA Section */}
-        <div className="mt-16 text-center scroll-fade-in-delayed">
-          <button
-            onClick={() => window.location.href = 'tel:+919555955595'}
-            className="inline-flex items-center bg-primary text-primary-foreground px-10 py-5 rounded-[16px] font-bold text-lg hover:bg-primary/90 transition-all shadow-[0_10px_30px_rgba(76,29,149,0.2)] transform hover:-translate-y-1"
-          >
-            Book Your Assessment - Stop Guessing, Start Healing
-            <ArrowRight className="ml-3 w-5 h-5" />
-          </button>
-          
-          <p className="mt-6 text-sm text-muted-foreground font-medium">
-            <CheckCircle className="w-4 h-4 inline text-primary mr-2" />
-            Includes AI Biomarker Test + Expert Consultation + Personalised Report
-          </p>
         </div>
       </div>
-
-      <React.Suspense fallback={null}>
-        <AppointmentModal
-          isOpen={isBookingModalOpen}
-          onClose={() => setIsBookingModalOpen(false)}
-        />
-      </React.Suspense>
 
       <style>{`
         .scrollbar-hide {

@@ -3,10 +3,33 @@ import { defineConfig } from 'vite'
 import path from 'path'
 import compression from 'vite-plugin-compression'
 
+// The franchise page is a standalone static file (public/franchise/index.html),
+// not a React route. In dev/preview the SPA history fallback otherwise serves
+// the React shell for /franchise/, so rewrite it to the static file.
+function franchiseStaticPage() {
+  const rewrite = (req, _res, next) => {
+    const url = (req.url || '').split('?')[0]
+    if (url === '/franchise' || url === '/franchise/') {
+      req.url = '/franchise/index.html'
+    }
+    next()
+  }
+  return {
+    name: 'franchise-static-page',
+    configureServer(server) {
+      server.middlewares.use(rewrite)
+    },
+    configurePreviewServer(server) {
+      server.middlewares.use(rewrite)
+    },
+  }
+}
+
 // https://vite.dev/config/
 export default defineConfig({
   base: '/',
   plugins: [
+    franchiseStaticPage(),
     react(),
     compression({
       algorithm: 'brotliCompress',

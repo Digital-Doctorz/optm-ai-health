@@ -135,25 +135,25 @@ export default function OurProcessPage() {
                 "@type": "HowToStep",
                 "name": "AI Assessment & Pain Diagnosis",
                 "text": "We start with a muscle-age and biomarker blood test. It looks at 60+ markers that an MRI does not. In our data this diagnostic approach is 97% accurate at locating the pain source.",
-                "url": "https://optmhealthcare.com/#process"
+                "url": "https://optmhealthcare.com/our-process#process"
               },
               {
                 "@type": "HowToStep",
                 "name": "Expert Consultation & Personalized Plan",
                 "text": "A pain clinician sits with you, explains the bloodwork, and writes a plan: what we treat, in what order, and over how many weeks.",
-                "url": "https://optmhealthcare.com/#process"
+                "url": "https://optmhealthcare.com/our-process#process"
               },
               {
                 "@type": "HowToStep",
                 "name": "Natural Phyto-Molecular Therapy",
                 "text": "Phytotherapy (plant-molecular compounds) plus Movement RX. The aim is to reverse muscle degeneration, not to numb the joint. Typical active treatment is 4–12 weeks.",
-                "url": "https://optmhealthcare.com/#process"
+                "url": "https://optmhealthcare.com/our-process#process"
               },
               {
                 "@type": "HowToStep",
                 "name": "Ongoing Care & Optimization",
                 "text": "We re-check biomarkers and adjust the plan. This is how we keep results after the pain eases, instead of discharging you the week you feel better.",
-                "url": "https://optmhealthcare.com/#process"
+                "url": "https://optmhealthcare.com/our-process#process"
               }
             ]
           })

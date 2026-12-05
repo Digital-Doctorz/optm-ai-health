@@ -12,7 +12,6 @@ import AppointmentModal from '../components/AppointmentModal';
 import PageFAQ from '../components/PageFAQ';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import AnswerBlock from '@/components/AnswerBlock';
-import ProcessSection from '../components/ProcessSection';
 import WhyChooseDrGanguly from '../components/WhyChooseDrGanguly';
 import { motion } from 'framer-motion';
 
@@ -678,19 +677,6 @@ export default function Kolkata() {
               </motion.div>
             </div>
           </motion.section>
-
-          {/* ── SECTION 4: THE PROCESS — How It Works ── */}
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-100px" }}
-            variants={fadeUp}
-            className="py-8"
-          >
-            <React.Suspense fallback={null}>
-              <ErrorBoundary><ProcessSection /></ErrorBoundary>
-            </React.Suspense>
-          </motion.div>
 
           {/* ── SECTION 5: CITY-WIDE COVERAGE ── */}
           <motion.section

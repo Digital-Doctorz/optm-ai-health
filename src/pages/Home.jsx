@@ -1,4 +1,4 @@
-﻿import React, { useState } from "react";
+﻿import React from "react";
 import { Shield, Brain, Heart, ArrowUpRight } from 'lucide-react';
 import OptmAdvantageCard from '../components/home/OptmAdvantageCard';
 import ErrorBoundary from '../components/ErrorBoundary';
@@ -6,7 +6,6 @@ import SEOOptimizer from '../components/SEOOptimizer';
 import BiologicalProblemSection from '../components/home/BiologicalProblemSection';
 import FAQSection from '../components/FAQSection';
 
-import AppointmentModal from '../components/AppointmentModal';
 import { motion } from 'framer-motion';
 import AnimatedCounter from '../components/AnimatedCounter';
 // HeroSection is eagerly imported — it's above the fold and drives LCP
@@ -16,7 +15,6 @@ import PhytoMolecularProofSection from '../components/PhytoMolecularProofSection
 const WhyChooseUsSection = React.lazy(() => import("../components/WhyChooseUsSection"));
 const AwardsCarousel = React.lazy(() => import("../components/AwardsCarousel"));
 const ProblemSection = React.lazy(() => import("../components/ProblemSection"));
-const ProcessSection = React.lazy(() => import("../components/ProcessSection"));
 const ScientificRevolutionSection = React.lazy(() => import("../components/ScientificRevolutionSection"));
 
 import LeadershipTestimonialsSection from '../components/LeadershipTestimonialsSection';
@@ -24,8 +22,6 @@ const TeamSection = React.lazy(() => import("../components/TeamSection"));
 // FAQSection imported eagerly for homepage to ensure FAQPage schema questions are visible in static HTML
 
 export default function Home() {
-  const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
-
   const homepageSchema = {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
@@ -223,34 +219,11 @@ export default function Home() {
             <BiologicalProblemSection />
           </ErrorBoundary>
 
-          <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><ProcessSection /></ErrorBoundary></React.Suspense></div>
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><ScientificRevolutionSection /></ErrorBoundary></React.Suspense></div>
-
-          <section className="py-24 relative overflow-hidden">
-            <div className="absolute inset-0 bg-primary"></div>
-            <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary/90 to-secondary opacity-90"></div>
-            <div className="absolute top-0 left-0 w-full h-full bg-[linear-gradient(45deg,transparent_46%,rgba(255,255,255,.04)_50%,transparent_54%)] bg-[length:12px_12px] opacity-10 mix-blend-overlay"></div>
-
-            <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-              <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-4xl md:text-5xl font-extrabold text-white mb-6">Start Your Recovery Journey</motion.h2>
-              <motion.p initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }} className="text-primary-foreground text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed">Book a biomarker assessment at any of our highly-equipped clinics and discover the true molecular root cause of your pain.</motion.p>
-
-              <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }} className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                <button onClick={() => setIsBookingModalOpen(true)} className="w-full sm:w-auto bg-white text-primary px-10 py-4 rounded-[16px] font-bold text-lg hover:bg-gray-50 transition-all shadow-[0_10px_30px_rgba(0,0,0,0.15)] hover:-translate-y-1">
-                  Book Assessment
-                </button>
-                <a href="tel:+919555955595" className="w-full sm:w-auto bg-transparent border-2 border-white/80 text-white px-10 py-4 rounded-[16px] font-bold text-lg hover:bg-white/10 transition-all backdrop-blur-sm">
-                  Call +91-9555-9555-95
-                </a>
-              </motion.div>
-            </div>
-          </section>
 
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><LeadershipTestimonialsSection /></ErrorBoundary></React.Suspense></div>
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><TeamSection /></ErrorBoundary></React.Suspense></div>
           <div className="below-fold-section"><ErrorBoundary><FAQSection /></ErrorBoundary></div>
-
-          <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
         </div>
       </div>
     </>

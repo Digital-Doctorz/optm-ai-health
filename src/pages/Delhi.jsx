@@ -15,7 +15,6 @@ import AnswerBlock from '@/components/AnswerBlock';
 import WhyChooseDrGanguly from '../components/WhyChooseDrGanguly';
 
 const WhyChooseUsSection = React.lazy(() => import("../components/WhyChooseUsSection"));
-const ProcessSection = React.lazy(() => import("../components/ProcessSection"));
 const FAQSection = React.lazy(() => import("../components/FAQSection"));
 
 export default function Delhi() {
@@ -558,7 +557,6 @@ export default function Delhi() {
 
             {/* Below-fold sections */}
             <div className="below-fold-section mt-16"><React.Suspense fallback={null}><ErrorBoundary><WhyChooseUsSection /></ErrorBoundary></React.Suspense></div>
-            <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><ProcessSection /></ErrorBoundary></React.Suspense></div>
             <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><FAQSection /></ErrorBoundary></React.Suspense></div>
 
           </div>

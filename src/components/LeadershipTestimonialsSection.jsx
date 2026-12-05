@@ -224,47 +224,6 @@ export default function LeadershipTestimonialsSection() {
             </div>
           </div>
 
-          {/* Compact Bottom CTA */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.6, duration: 0.6 }}
-            viewport={{ once: true }}
-            className="text-center"
-          >
-            <div className="bg-gradient-to-r from-emerald-700/90 via-green-700/90 to-teal-700/90 backdrop-blur-sm rounded-2xl p-6 sm:p-8 text-white shadow-xl relative overflow-hidden mx-4 sm:mx-0">
-              {/* Background Elements */}
-              <div className="absolute inset-0 opacity-10">
-                <div className="absolute top-0 left-0 w-32 h-32 bg-white rounded-full transform -translate-x-16 -translate-y-16"></div>
-                <div className="absolute bottom-0 right-0 w-24 h-24 bg-white rounded-full transform translate-x-12 translate-y-12"></div>
-              </div>
-              
-              <div className="relative z-10">
-                <h3 className="text-xl sm:text-2xl font-bold mb-3">
-                  {t('expertise.joinIndiaLeaders')}
-                </h3>
-                <p className="text-emerald-50 mb-6 text-sm sm:text-base max-w-2xl mx-auto">
-                  Experience the same revolutionary pain management trusted by industry titans, political leaders, and global dignitaries.
-                </p>
-                
-                <div className="flex flex-col sm:flex-row gap-3 justify-center">
-                  <button 
-                    onClick={() => window.location.href = 'tel:+919555955595'}
-                    className="bg-white text-emerald-700 px-6 py-3 rounded-full font-bold text-sm sm:text-base hover:bg-emerald-50 transition-all duration-300 transform hover:scale-105 shadow-lg"
-                  >
-                    {t('bookingButton.text')}
-                  </button>
-                </div>
-
-                {/* Trust Indicators */}
-                <div className="flex flex-wrap justify-center items-center gap-6 mt-6 text-emerald-50 text-xs">
-                  <span>✅ Trusted by 50+ Industry Leaders</span>
-                  <span>✅ 35+ Years of Elite Healthcare</span>
-                  <span>✅ 100% Confidential Treatment</span>
-                </div>
-              </div>
-            </div>
-          </motion.div>
         </div>
 
         {/* Enhanced CSS for Faster Carousel Animation with Better UX */}
