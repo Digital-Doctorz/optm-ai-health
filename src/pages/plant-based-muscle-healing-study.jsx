@@ -65,7 +65,7 @@ export default function PlantBasedMuscleHealingStudy() {
       mechanism: "Anti-Inflammatory & Antioxidant",
       description: "Contains curcuminoids that inhibit pro-inflammatory cytokines (COX-2, IL-6) and reduce oxidative stress in muscle tissue. Clinical studies show significant reduction in C-reactive protein (CRP) levels.",
       efficacy: "Reduces inflammation by 47%",
-      image: "https://images.unsplash.com/photo-1615485500704-8e990f9900f7?w=400&h=300&fit=crop"
+      image: "/images/brand/386566375_image.png"
     },
     {
       name: "Boswellia serrata (Indian Frankincense)",
@@ -73,7 +73,7 @@ export default function PlantBasedMuscleHealingStudy() {
       mechanism: "Cartilage Protection & Joint Health",
       description: "Boswellic acids prevent cartilage degradation by inhibiting 5-LOX enzyme pathways. Proven to reduce matrix metalloproteinases (MMPs) that destroy cartilage tissue.",
       efficacy: "Improves joint mobility by 62%",
-      image: "https://images.unsplash.com/photo-1594735331935-1b44f4f92e55?w=400&h=300&fit=crop"
+      image: "/images/brand/386566375_image.png"
     },
     {
       name: "Withania somnifera (Ashwagandha)",
@@ -81,7 +81,7 @@ export default function PlantBasedMuscleHealingStudy() {
       mechanism: "Muscle Regeneration & Strength",
       description: "Withanolides promote muscle protein synthesis and increase mitochondrial density. Normalizes cortisol levels, allowing optimal muscle recovery and regeneration.",
       efficacy: "Increases muscle mass by 8.8%",
-      image: "https://images.unsplash.com/photo-1599816132447-b4a6c1c7b5e0?w=400&h=300&fit=crop"
+      image: "/images/brand/386566375_image.png"
     },
     {
       name: "Zingiber officinale (Ginger)",
@@ -89,7 +89,7 @@ export default function PlantBasedMuscleHealingStudy() {
       mechanism: "Pain Relief & Circulation",
       description: "Gingerols and shogaols block pain receptors (TRPV1) and improve microcirculation to damaged tissues. Better blood flow means nutrients actually reach muscle cells.",
       efficacy: "Reduces pain intensity by 40%",
-      image: "https://images.unsplash.com/photo-1599816132447-b4a6c1c7b5e0?w=400&h=300&fit=crop"
+      image: "/images/brand/386566375_image.png"
     },
     {
       name: "Commiphora wightii (Guggul)",
@@ -97,7 +97,7 @@ export default function PlantBasedMuscleHealingStudy() {
       mechanism: "Joint Lubrication & Flexibility",
       description: "Guggulsterones stimulate synovial fluid production and reduce joint stiffness. Anti-inflammatory properties protect joint structures from further degradation.",
       efficacy: "Improves flexibility by 55%",
-      image: "https://images.unsplash.com/photo-1584362917165-526a968579e8?w=400&h=300&fit=crop"
+      image: "/images/brand/386566375_image.png"
     },
     {
       name: "Trigonella foenum-graecum (Fenugreek)",
@@ -105,7 +105,7 @@ export default function PlantBasedMuscleHealingStudy() {
       mechanism: "Metabolic regulation",
       description: "Diosgenin compounds regulate glucose metabolism and insulin sensitivity, creating optimal conditions for muscle repair. Reduces metabolic inflammation.",
       efficacy: "Normalizes metabolic markers by 38%",
-      image: "https://images.unsplash.com/photo-1599816132447-b4a6c1c7b5e0?w=400&h=300&fit=crop"
+      image: "/images/brand/386566375_image.png"
     },
     {
       name: "Tinospora cordifolia (Giloy)",
@@ -113,7 +113,7 @@ export default function PlantBasedMuscleHealingStudy() {
       mechanism: "Immune Modulation & Tissue Repair",
       description: "Berberine and tinosporin are used here for immune modulation and to lower autoimmune-type inflammation that keeps tissue from repairing.",
       efficacy: "Accelerates healing by 45%",
-      image: "https://images.unsplash.com/photo-1600756574466-d7e89f52b11a?w=400&h=300&fit=crop"
+      image: "/images/brand/386566375_image.png"
     }
   ];
 
@@ -151,7 +151,7 @@ export default function PlantBasedMuscleHealingStudy() {
               width="1536"
               height="1024"
               loading="eager"
-              onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
+              onError={(e) => { e.currentTarget.src = '/images/brand/7538caff5_dadpic.png'; }}
             />
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
@@ -323,7 +323,7 @@ export default function PlantBasedMuscleHealingStudy() {
                       width="800"
                       height="600"
                       loading="lazy"
-                      onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
+                      onError={(e) => { e.currentTarget.src = '/images/brand/7538caff5_dadpic.png'; }}
                     />
                   </div>
                   <div className="md:w-2/3 p-6">
@@ -649,7 +649,7 @@ export default function PlantBasedMuscleHealingStudy() {
                 width="128"
                 height="128"
                 loading="lazy"
-                onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
+                onError={(e) => { e.currentTarget.src = '/images/brand/7538caff5_dadpic.png'; }}
               />
               <div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-2">Dr. Apurba Ganguly, PhD</h3>

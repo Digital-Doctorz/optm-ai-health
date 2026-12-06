@@ -314,13 +314,13 @@ export default function CervicalSpondylosisPage() {
               className="relative"
             >
               <img
-                src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80"
+                src="/images/brand/386566375_image.png"
                 alt="Patient with cervical spondylosis neck pain receiving non-surgical treatment consultation at OPTM Healthcare"
                 width="800"
                 height="533"
                 className="w-full h-auto max-w-full rounded-2xl shadow-2xl"
                 loading="lazy"
-                onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.currentTarget); img.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
+                onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.currentTarget); img.src = '/images/brand/7538caff5_dadpic.png'; }}
               />
             </motion.div>
           </div>

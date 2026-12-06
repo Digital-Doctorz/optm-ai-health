@@ -261,7 +261,7 @@ export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX, headl
       </div>
 
       {/* Bottom fade to content */}
-      <div className="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to_b from-transparent to-gray-50 pointer-events-none" />
+      <div className="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-b from-transparent to-gray-50 pointer-events-none" />
 
       <React.Suspense fallback={null}>
         <AppointmentModal

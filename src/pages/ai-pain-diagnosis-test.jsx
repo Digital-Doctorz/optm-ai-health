@@ -187,13 +187,13 @@ export default function AIPainDiagnosisTest() {
             <div className="grid md:grid-cols-2 gap-12 items-center mb-12">
               <div>
                 <img
-                  src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&h=600&fit=crop"
+                  src="/images/brand/386566375_image.png"
                   alt="Patient discussing AI biomarker test results with a doctor at OPTM Healthcare"
                   width="800"
                   height="600"
                   className="w-full h-auto max-w-full rounded-2xl shadow-2xl"
                   loading="lazy"
-                  onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
+                  onError={(e) => { e.currentTarget.src = '/images/brand/7538caff5_dadpic.png'; }}
                 />
               </div>
               <div className="space-y-6">
@@ -290,13 +290,13 @@ export default function AIPainDiagnosisTest() {
 
               <div>
                 <img
-                  src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=600&fit=crop"
+                  src="/images/brand/386566375_image.png"
                   alt="Infographic comparing a blurry MRI scan to a precise AI biomarker analysis for chronic pain diagnosis"
                   width="800"
                   height="600"
                   className="w-full h-auto max-w-full rounded-2xl shadow-2xl"
                   loading="lazy"
-                  onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
+                  onError={(e) => { e.currentTarget.src = '/images/brand/7538caff5_dadpic.png'; }}
                 />
                 
                 <div className="mt-6">
@@ -590,13 +590,13 @@ export default function AIPainDiagnosisTest() {
             <div className="grid md:grid-cols-2 gap-12 items-center mb-12">
               <div>
                 <img
-                  src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&h=600&fit=crop"
+                  src="/images/brand/386566375_image.png"
                   alt="Scientist at an OPTM biomarker analysis lab using advanced equipment to process samples"
                   width="800"
                   height="600"
                   className="w-full h-auto max-w-full rounded-2xl shadow-2xl"
                   loading="lazy"
-                  onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
+                  onError={(e) => { e.currentTarget.src = '/images/brand/7538caff5_dadpic.png'; }}
                 />
               </div>
 

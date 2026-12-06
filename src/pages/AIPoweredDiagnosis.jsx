@@ -73,7 +73,7 @@ const enhancedSchema = {
           "position": 1,
           "name": "Biomarker Collection — 60+ Marker Blood Panel",
           "text": "A simple blood draw collects samples for 60+ inflammatory, metabolic, and musculoskeletal biomarkers — no fasting required. Markers include: CRP, IL-6, TNF-α (inflammation); IL-1β, IL-17, IFN-γ (cytokines); CK, LDH, aldolase (muscle enzymes); CTX-II, COMP, MMP-3 (cartilage degradation); MDA, SOD, GSH (oxidative stress); plus metabolic and hormonal panels.",
-          "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80",
+          "image": "/images/brand/386566375_image.png",
           "url": "https://optmhealthcare.com/ai-powered-diagnosis#step1"
         },
         {
@@ -81,7 +81,7 @@ const enhancedSchema = {
           "position": 2,
           "name": "AI Pattern Analysis — BioMusculo Index Algorithm",
           "text": "The BioMusculo Index algorithm evaluates your biomarker profile against 100,000+ prior patient records using machine learning pattern recognition. It identifies molecular patterns invisible to human clinicians and standard imaging — detecting subclinical inflammation, metabolic dysfunction, muscle biological age acceleration, and specific pathway dysregulation (NF-κB, COX-2, 5-LOX, TGF-β).",
-          "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80",
+          "image": "/images/brand/386566375_image.png",
           "url": "https://optmhealthcare.com/ai-powered-diagnosis#step2"
         },
         {
@@ -355,13 +355,13 @@ export default function AIPoweredDiagnosisPage() {
               viewport={{ once: true }}
             >
               <img
-                src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80"
+                src="/images/brand/386566375_image.png"
                 alt="AI-powered biomarker analysis and pattern recognition at OPTM Healthcare"
                 width="800"
                 height="533"
                 className="w-full h-auto max-w-full rounded-2xl shadow-2xl"
                 loading="lazy"
-                onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
+                onError={(e) => { e.currentTarget.src = '/images/brand/7538caff5_dadpic.png'; }}
               />
             </motion.div>
 

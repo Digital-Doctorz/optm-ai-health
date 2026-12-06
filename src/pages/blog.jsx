@@ -68,7 +68,7 @@ export default function BlogPage() {
       {/* 1. Professional Medical Hero Section */}
       <section className="relative pt-32 pb-40 bg-[#004D40] overflow-hidden text-center">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,200,83,0.1),transparent)]"></div>
-        <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
+        <div className="absolute inset-0 bg-[linear-gradient(45deg,rgba(0,200,83,0.03)25%,transparent25%,transparent50%,rgba(0,200,83,0.03)50%,rgba(0,200,83,0.03)75%,transparent75%,transparent)] bg-[size:20px_20px] opacity-10"></div>
         
         <div className="max-w-5xl mx-auto px-4 relative z-10">
           <motion.div
@@ -142,7 +142,7 @@ export default function BlogPage() {
                 className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
                 width="1200"
                 height="675"
-                onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80'; }}
+                onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = '/images/brand/7538caff5_dadpic.png'; }}
               />
               <div className="absolute inset-0 bg-gradient-to-r from-black/20 to-transparent"></div>
               <div className="absolute top-10 left-10">
@@ -162,7 +162,7 @@ export default function BlogPage() {
               
               <div className="flex items-center gap-5 mb-12 p-6 bg-slate-50 rounded-3xl w-fit">
                 <div className="w-14 h-14 bg-[#004D40] rounded-2xl overflow-hidden shadow-lg border-2 border-white">
-                   <img src={featuredPost.authorImage} alt={featuredPost.authorName} width="56" height="56" className="w-full h-full object-cover" loading="lazy" onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=100&q=80'; }} />
+                   <img src={featuredPost.authorImage} alt={featuredPost.authorName} width="56" height="56" className="w-full h-full object-cover" loading="lazy" onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = '/images/brand/7538caff5_dadpic.png'; }} />
                 </div>
                 <div>
                   <p className="font-black text-slate-900 text-lg">{featuredPost.authorName}</p>

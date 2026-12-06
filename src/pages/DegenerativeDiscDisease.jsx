@@ -155,13 +155,13 @@ export default function DegenerativeDiscDiseasePage() {
               className="relative"
             >
               <img
-                src="https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=800&q=80"
+                src="/images/brand/386566375_image.png"
                 alt="Patient with degenerative disc disease experiencing chronic back pain — non-surgical treatment at OPTM Healthcare"
                 width="800"
                 height="533"
                 className="w-full h-auto max-w-full rounded-2xl shadow-2xl"
                 loading="lazy"
-                onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.currentTarget); img.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
+                onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.currentTarget); img.src = '/images/brand/7538caff5_dadpic.png'; }}
               />
             </motion.div>
           </div>

@@ -23,7 +23,7 @@ export const BlogHero = ({ title, cities, subtitle }) => {
   return (
     <section className="bg-[#004D40] text-white pt-32 md:pt-48 pb-24 sm:px-6 lg:px-8 relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(0,200,83,0.15),transparent)]"></div>
-      <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
+      <div className="absolute inset-0 bg-[linear-gradient(45deg,rgba(255,255,255,0.03)25%,transparent25%,transparent50%,rgba(255,255,255,0.03)50%,rgba(255,255,255,0.03)75%,transparent75%,transparent)] bg-[size:20px_20px] opacity-10"></div>
       
         <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center relative z-10">
         <motion.div 
@@ -43,7 +43,7 @@ export const BlogHero = ({ title, cities, subtitle }) => {
                {[1,2,3].map(i => (
                  <div key={i} className="w-12 h-12 md:w-16 md:h-16 rounded-full border-4 border-[#004D40] overflow-hidden bg-slate-800 shadow-xl transition-transform hover:scale-110 hover:z-20">
                    <img 
-                     src={`https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=100&q=80&img=${i}`} 
+                     src={`/images/brand/7538caff5_dadpic.png`} 
                       alt="OPTM Healthcare senior clinical expert" 
                       width="64"
                       height="64"
@@ -115,7 +115,7 @@ const Select = ({ placeholder, options, className }) => (
 );
 
 // 2. Scientific Overview
-export const ScientificOverview = ({ diagramUrl = "https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80", isNested = false }) => (
+export const ScientificOverview = ({ diagramUrl = "/images/brand/386566375_image.png", isNested = false }) => (
   <section className={`${isNested ? 'py-16' : 'py-32'} bg-white overflow-hidden`}>
     <div className={`${isNested ? '' : 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'}`}>
       <div className={`flex flex-col ${isNested ? 'lg:flex-row' : 'lg:flex-row'} items-center gap-12 lg:gap-24`}>
@@ -134,7 +134,7 @@ export const ScientificOverview = ({ diagramUrl = "https://images.unsplash.com/p
               width="1200"
               height="900"
               loading="lazy"
-              onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=1200&q=80'; }}
+              onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = '/images/brand/7538caff5_dadpic.png'; }}
             />
           </div>
           <div className="absolute -bottom-6 -right-6 bg-slate-900 text-white p-8 rounded-[32px] shadow-[0_20px_50px_rgba(0,0,0,0.3)] z-20 hidden md:block border-b-8 border-[#00C853]">
@@ -183,9 +183,9 @@ export const NarrativeSection = ({ title, content, relatedLinks = [], isNested =
 };
 
 // 4. Scientific Difference
-export const ScientificDifference = ({ doctorImageUrl = "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80", isNested = false }) => (
+export const ScientificDifference = ({ doctorImageUrl = "/images/brand/7538caff5_dadpic.png", isNested = false }) => (
   <section className={`${isNested ? 'py-24' : 'py-32'} bg-[#F8FAFC] border-y border-slate-200/60 rounded-[64px] my-16 relative overflow-hidden`}>
-    <div className="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-[0.03] pointer-events-none"></div>
+    <div className="absolute top-0 left-0 w-full h-full bg-[linear-gradient(45deg,rgba(0,200,83,0.02)25%,transparent25%,transparent50%,rgba(0,200,83,0.02)50%,rgba(0,200,83,0.02)75%,transparent75%,transparent)] bg-[size:24px_24px] opacity-[0.03] pointer-events-none"></div>
     <div className={`${isNested ? '' : 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'} relative z-10`}>
       <div className={`grid grid-cols-1 ${isNested ? 'lg:grid-cols-2 gap-20' : 'lg:grid-cols-2 gap-24'} items-center`}>
         <div className="lg:w-3/5 text-left order-2 lg:order-1">
@@ -227,7 +227,7 @@ export const ScientificDifference = ({ doctorImageUrl = "https://images.unsplash
               width="800"
               height="1000"
               loading="lazy"
-              onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=800&q=80'; }}
+              onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = '/images/brand/7538caff5_dadpic.png'; }}
             />
             <div className="absolute -bottom-10 -left-10 bg-white p-10 rounded-[32px] shadow-[0_30px_60px_rgba(0,0,0,0.15)] z-20 max-w-sm border border-slate-50">
               <div className="flex items-center gap-4 mb-5 text-[#E91E63]">
@@ -248,7 +248,7 @@ export const ScientificDifference = ({ doctorImageUrl = "https://images.unsplash
 );
 
 // 5. Proof Section
-export const ProofSection = ({ patientImageUrl = "https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80", isNested = false }) => (
+export const ProofSection = ({ patientImageUrl = "/images/brand/7538caff5_dadpic.png", isNested = false }) => (
   <section className={`${isNested ? 'py-24' : 'py-32'} bg-slate-900 text-white overflow-hidden relative rounded-[64px] my-16`}>
     <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-[#00C853]/10 rounded-full blur-[180px] -mr-96 -mt-96"></div>
     <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-[#00C853]/5 rounded-full blur-[150px] -ml-64 -mb-64"></div>
@@ -304,7 +304,7 @@ export const ProofSection = ({ patientImageUrl = "https://images.unsplash.com/ph
               width="900"
               height="1200"
               loading="lazy"
-              onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80'; }}
+              onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = '/images/brand/7538caff5_dadpic.png'; }}
             />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent opacity-80 group-hover:opacity-60 transition-opacity"></div>
             <div className="absolute bottom-8 left-8 right-8 bg-white/10 backdrop-blur-2xl border border-white/20 p-10 rounded-[40px] transform group-hover:-translate-y-2 transition-transform duration-500">
@@ -375,7 +375,7 @@ export const ComparisonTable = ({ isNested = false }) => {
 export const LocationFinder = ({ isNested = false }) => {
   return (
     <section className={`${isNested ? 'py-20' : 'py-32 px-4'} bg-slate-900 rounded-[64px] my-16 mx-4 relative overflow-hidden`}>
-      <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-[0.05] pointer-events-none"></div>
+      <div className="absolute inset-0 bg-[linear-gradient(45deg,rgba(255,255,255,0.02)25%,transparent25%,transparent50%,rgba(255,255,255,0.02)50%,rgba(255,255,255,0.02)75%,transparent75%,transparent)] bg-[size:24px_24px] opacity-[0.05] pointer-events-none"></div>
       <div className={`${isNested ? 'w-full' : 'max-w-7xl mx-auto'} relative z-10 text-center`}>
         <Badge className="bg-[#00C853]/20 text-[#00C853] border border-[#00C853]/30 mb-8 px-6 py-2 text-xs font-black uppercase tracking-widest">Global Network</Badge>
         <h2 className="text-3xl md:text-6xl font-black text-white mb-16 tracking-tighter leading-tight">Find Your Permanent <span className="text-[#00C853]">Solution</span></h2>
@@ -385,7 +385,7 @@ export const LocationFinder = ({ isNested = false }) => {
       id: 'delhi',
       city: 'Delhi',
       title: 'Delhi Clinic',
-      img: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80',
+      img: '/images/brand/386566375_image.png',
       addr: 'F,38 Block-F, South Extension-1\nNew Delhi - 110049',
       phone: '+91-89815-38811'
     },
@@ -393,7 +393,7 @@ export const LocationFinder = ({ isNested = false }) => {
       id: 'kolkata',
       city: 'Kolkata',
       title: 'Kolkata (HO)',
-      img: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80',
+      img: '/images/brand/7538caff5_dadpic.png',
       addr: '145, Rash Behari Avenue, Gariahat\nKolkata - 700029',
       phone: '+91-82769-95388'
     },
@@ -401,7 +401,7 @@ export const LocationFinder = ({ isNested = false }) => {
       id: 'panchkula',
       city: 'Panchkula',
       title: 'Panchkula Clinic',
-      img: 'https://images.unsplash.com/photo-1586773860418-d37222d8fce2?auto=format&fit=crop&w=800&q=80',
+      img: '/images/brand/386566375_image.png',
       addr: '1003, Sector 11\nPanchkula - 134109',
       phone: '+91-99886-23407'
     }
@@ -415,7 +415,7 @@ export const LocationFinder = ({ isNested = false }) => {
                   width="400"
                   height="224"
                   loading="lazy"
-                  onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80'; }}
+                  onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = '/images/brand/386566375_image.png'; }}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent"></div>
                 <div className="absolute top-6 left-6 bg-[#00C853] text-white px-4 py-1.5 text-[10px] font-black uppercase tracking-widest shadow-xl rounded-xl">Authorized Center</div>
@@ -497,13 +497,13 @@ export const AuthorBlock = ({ authorName, authorImage, authorTitle = "Senior Cli
         <div className="absolute inset-0 bg-[#00C853] rounded-[40px] rotate-6 group-hover:rotate-0 transition-transform duration-500 opacity-20"></div>
         <div className="w-40 h-40 md:w-56 md:h-56 bg-slate-900 rounded-[40px] overflow-hidden shadow-2xl relative z-10 border-4 border-white group-hover:scale-105 transition-transform duration-500">
           <img 
-            src={authorImage || `https://i.pravatar.cc/300?u=${authorName}`} 
+            src={authorImage || '/images/brand/7538caff5_dadpic.png'}
             alt={authorName} 
             className="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all duration-700" 
             width="224"
             height="224"
             loading="lazy"
-            onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=300&q=80'; }}
+            onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = '/images/brand/7538caff5_dadpic.png'; }}
           />
         </div>
       </div>
@@ -568,7 +568,7 @@ export const BottomCTA = () => {
   return (
     <section className="bg-[#006D44] py-24 px-4 text-white text-center relative overflow-hidden rounded-[64px] my-16">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,200,83,0.15),transparent)]"></div>
-      <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
+      <div className="absolute inset-0 bg-[linear-gradient(45deg,rgba(255,255,255,0.03)25%,transparent25%,transparent50%,rgba(255,255,255,0.03)50%,rgba(255,255,255,0.03)75%,transparent75%,transparent)] bg-[size:20px_20px] opacity-10"></div>
       <div className="max-w-4xl mx-auto relative z-10">
         <h2 className="text-4xl md:text-7xl font-black mb-8 tracking-tighter leading-tight">Your Permanent Solution <span className="text-[#00C853]">Starts Now</span></h2>
         <p className="text-xl md:text-2xl text-green-100/70 mb-12 font-bold italic max-w-2xl mx-auto">

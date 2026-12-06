@@ -17,7 +17,7 @@ export default function BlogPostAuthorBlock({
           height="80"
           className="w-20 h-20 rounded-full object-cover border-2 border-green-600"
           loading="lazy"
-          onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
+          onError={(e) => { e.currentTarget.src = '/images/brand/7538caff5_dadpic.png'; }}
         />
         <div className="flex-1">
           <h3 className="text-xl font-bold text-gray-900 mb-1">Dr. Apurba Ganguly, PhD Biochemistry</h3>

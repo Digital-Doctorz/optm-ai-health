@@ -124,7 +124,7 @@ export default function AboutUs() {
             >
               <div className="absolute inset-0 bg-gradient-to-tr from-green-200 to-blue-200 rounded-[2rem] transform rotate-3 scale-105 opacity-50"></div>
               <ImageOptimizer 
-                src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" 
+                src="/images/brand/386566375_image.png" 
                 alt="OPTM Healthcare Team"
                 width={800}
                 height={600}

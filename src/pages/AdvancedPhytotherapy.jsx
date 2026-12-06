@@ -277,13 +277,13 @@ export default function AdvancedPhytotherapyPage() {
               className="relative"
             >
               <img
-                src="https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?auto=format&fit=crop&w=800&q=80"
+                src="/images/brand/386566375_image.png"
                 alt={t('phytotherapy.whatIsImgAlt')}
                 width="800"
                 height="533"
                 className="w-full h-auto max-w-full rounded-2xl shadow-2xl"
                 loading="lazy"
-                onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
+                onError={(e) => { e.currentTarget.src = '/images/brand/7538caff5_dadpic.png'; }}
               />
             </motion.div>
           </div>

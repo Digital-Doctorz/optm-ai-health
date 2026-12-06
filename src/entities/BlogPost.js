@@ -728,7 +728,7 @@ function normalizePost(post) {
     id: post.id || post.slug,
     // Map JSON field names to standard entity fields
     publicationDate: post.publicationDate ? new Date(post.publicationDate).getTime() : post.date ? new Date(post.date).getTime() : post.created_date ? new Date(post.created_date).getTime() : new Date().getTime(),
-    featuredImage: post.featuredImage || post.image || 'https://images.unsplash.com/photo-1574263867128-a272458e5cfd?auto=format&fit=crop&w=800&q=80',
+    featuredImage: post.featuredImage || post.image || '/images/brand/386566375_image.png',
     authorName: post.authorName || post.author || 'Dr. Apurba Ganguly, PhD Biochemistry',
 
     // Ensure critical fields have defaults if missing
@@ -737,7 +737,7 @@ function normalizePost(post) {
     authorImage: post.authorImage || (
       (post.authorName || '').includes('Apurba Ganguly')
         ? '/images/brand/7538caff5_dadpic.png'
-        : 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&q=80'
+        : '/images/brand/386566375_image.png'
     ),
     // Default excerpt and authorBio — blog-post.jsx consumes these directly
     excerpt: post.excerpt || `Learn about ${post.title || 'this condition'} — OPTM's non-surgical approach using AI biomarker diagnostics and precision phytotherapy.`,
@@ -777,9 +777,9 @@ function normalizePost(post) {
       { label: "Our Treatment Process", href: "/our-process" }
     ],
     // High-authority visuals
-    diagramUrl: post.diagramUrl || 'https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80',
+    diagramUrl: post.diagramUrl || '/images/brand/386566375_image.png',
     doctorImageUrl: post.doctorImageUrl || '/images/brand/7538caff5_dadpic.png',
-    patientImageUrl: post.patientImageUrl || 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'
+    patientImageUrl: post.patientImageUrl || '/images/brand/7538caff5_dadpic.png'
   };
   return normalized;
 }
@@ -841,7 +841,7 @@ function getFallbackPosts() {
       "slug": "revolutionizing-pain-management-ai",
       "title": "Revolutionizing Pain Management: How AI Diagnostics Are Changing the Future of Orthopedics",
       "excerpt": "Discover how artificial intelligence is transforming the way we diagnose and treat chronic joint pain, moving beyond traditional imaging to biochemical precision.",
-      "featuredImage": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "AI in Healthcare",
       "date": "May 7, 2024",
       "readTime": "10 min read",
@@ -854,7 +854,7 @@ function getFallbackPosts() {
       "slug": "non-surgical-regeneration-joints",
       "title": "Natural Regeneration: The Science Behind Non-Surgical Joint Restoration",
       "excerpt": "Learn about the biochemical pathways that allow for joint space restoration without the need for invasive surgery or artificial implants.",
-      "featuredImage": "https://images.unsplash.com/photo-1574263867128-a272458e5cfd?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Medical Research",
       "date": "May 5, 2024",
       "readTime": "12 min read",
@@ -867,20 +867,20 @@ function getFallbackPosts() {
       "slug": "pollution-bone-health-delhi",
       "title": "Delhi's Air Pollution: A Silent Trigger for Chronic Bone Pain and Inflammation",
       "excerpt": "Clinical evidence linking PM2.5 exposure to accelerated cartilage degradation and systemic inflammatory markers in urban populations.",
-      "featuredImage": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Clinical Insights",
       "date": "May 2, 2024",
       "readTime": "8 min read",
       "authorName": "Dr. S. Mukherjee",
       "authorTitle": "Senior Consultant",
-      "authorImage": "https://i.pravatar.cc/150?img=68"
+      "authorImage": "/images/brand/7538caff5_dadpic.png"
     },
     {
       "id": "4",
       "slug": "phytomedicine-vs-nsaids",
       "title": "Phytomedicine vs. NSAIDs: Why Standardized Botanical Extracts Are Safer for Long-Term Pain",
       "excerpt": "Comparing the efficacy and safety profiles of medical-grade phytotherapy against traditional pain relievers for chronic inflammatory conditions.",
-      "featuredImage": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Medical Research",
       "date": "April 30, 2024",
       "readTime": "15 min read",
@@ -893,20 +893,20 @@ function getFallbackPosts() {
       "slug": "understanding-biomarkers-crp-aldo-a",
       "title": "Understanding Biomarkers: How CRP and Aldo-A Predict Your Joint Recovery Path",
       "excerpt": "A deep dive into the specific protein markers that our AI analyzes to create personalized treatment protocols for every patient.",
-      "featuredImage": "https://images.unsplash.com/photo-1579154235602-3c2ae460dc22?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "AI in Healthcare",
       "date": "April 25, 2024",
       "readTime": "9 min read",
       "authorName": "Dr. R. Verma",
       "authorTitle": "Biomarker Specialist",
-      "authorImage": "https://i.pravatar.cc/150?img=12"
+      "authorImage": "/images/brand/7538caff5_dadpic.png"
     },
     {
       "id": "6",
       "slug": "the-art-of-non-surgical-orthopedics",
       "title": "The Art of Non-Surgical Orthopedics: Restoring Anatomical Symmetry",
       "excerpt": "Why physical alignment and chemical balance must go hand-in-hand for permanent relief from chronic back and knee pain.",
-      "featuredImage": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Treatment Guide",
       "date": "April 20, 2024",
       "readTime": "11 min read",
@@ -919,46 +919,46 @@ function getFallbackPosts() {
       "slug": "sciatica-reversal-protocol",
       "title": "Sciatica Reversal: How Biochemical Decompression Beats the Needle",
       "excerpt": "Discover our unique approach to reducing disc bulging through systemic rehydration and metabolic stabilization.",
-      "featuredImage": "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Treatment Guide",
       "date": "April 18, 2024",
       "readTime": "13 min read",
       "authorName": "Dr. R. Verma",
       "authorTitle": "Spinal Specialist",
-      "authorImage": "https://i.pravatar.cc/150?img=12"
+      "authorImage": "/images/brand/7538caff5_dadpic.png"
     },
     {
       "id": "8",
       "slug": "patient-story-grade-4-osteoarthritis",
       "title": "From Wheelchair to Walking: A Patient's Journey Through Grade 4 Osteoarthritis",
       "excerpt": "A detailed case study of how the OPTM protocol restored mobility in a patient previously scheduled for bilateral knee replacement.",
-      "featuredImage": "https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Patient Stories",
       "date": "April 15, 2024",
       "readTime": "7 min read",
       "authorName": "Dr. A. Ghosh",
       "authorTitle": "Senior Consultant",
-      "authorImage": "https://i.pravatar.cc/150?img=32"
+      "authorImage": "/images/brand/7538caff5_dadpic.png"
     },
     {
       "id": "9",
       "slug": "cervical-spondylosis-tech-neck",
       "title": "The Tech-Neck Epidemic: Reversing Cervical Spondylosis in the 21st Century",
       "excerpt": "How digital habits are destroying our spinal curves and the clinical steps to reset your neck health.",
-      "featuredImage": "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Wellness",
       "date": "April 10, 2024",
       "readTime": "6 min read",
       "authorName": "Dr. L. Singh",
       "authorTitle": "Rehabilitation Lead",
-      "authorImage": "https://i.pravatar.cc/150?img=44"
+      "authorImage": "/images/brand/7538caff5_dadpic.png"
     },
     {
       "id": "10",
       "slug": "biochemical-basis-phytotherapy",
       "title": "The Biochemical Basis of Standardized Phytotherapy in Bone Healing",
       "excerpt": "A technical breakdown of how specific plant metabolites influence osteoblast activity and cartilage matrix repair.",
-      "featuredImage": "https://images.unsplash.com/photo-1579154235602-3c4676f1837c?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Medical Research",
       "date": "April 5, 2024",
       "readTime": "18 min read",
@@ -971,33 +971,33 @@ function getFallbackPosts() {
       "slug": "avoiding-knee-surgery",
       "title": "Why Knee Replacement Should Be Your LAST Resort",
       "excerpt": "Exploring the long-term risks of artificial joints and the biological alternatives that keep your natural bone intact.",
-      "featuredImage": "https://images.unsplash.com/photo-1584447128309-b66b7a4d1b63?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Clinical Insights",
       "date": "April 1, 2024",
       "readTime": "14 min read",
       "authorName": "Dr. S. Mukherjee",
       "authorTitle": "Senior Consultant",
-      "authorImage": "https://i.pravatar.cc/150?img=68"
+      "authorImage": "/images/brand/7538caff5_dadpic.png"
     },
     {
       "id": "12",
       "slug": "ai-assisted-rehabilitation-plans",
       "title": "AI-Assisted Rehabilitation: Personalized Recovery Plans Based on Real-Time Data",
       "excerpt": "How we use patient progress metrics to dynamically adjust movement protocols for faster, pain-free recovery.",
-      "featuredImage": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "AI in Healthcare",
       "date": "March 28, 2024",
       "readTime": "9 min read",
       "authorName": "Dr. L. Singh",
       "authorTitle": "Rehabilitation Lead",
-      "authorImage": "https://i.pravatar.cc/150?img=44"
+      "authorImage": "/images/brand/7538caff5_dadpic.png"
     },
     {
       "id": "13",
       "slug": "frozen-shoulder-reversal",
       "title": "Frozen Shoulder Reversal: Breaking the Adhesion Without Surgery",
       "excerpt": "Clinical study on how medical-grade massage combined with phytotherapy restores full range of motion.",
-      "featuredImage": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Treatment Guide",
       "date": "March 20, 2024",
       "readTime": "12 min read",
@@ -1009,7 +1009,7 @@ function getFallbackPosts() {
       "slug": "ankylosing-spondylitis-management",
       "title": "Managing Ankylosing Spondylitis: Beyond Pain Suppression",
       "excerpt": "How to stop the progression of spinal fusion through metabolic stabilization and inflammatory marker control.",
-      "featuredImage": "https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Medical Research",
       "date": "March 15, 2024",
       "readTime": "16 min read",
@@ -1020,7 +1020,7 @@ function getFallbackPosts() {
       "slug": "osteoarthritis-grade-3-case-study",
       "title": "Case Study: Reversing Grade 3 Osteoarthritis in a 55-Year-Old Athlete",
       "excerpt": "A step-by-step look at the 42-day protocol that returned a veteran marathoner to the track.",
-      "featuredImage": "https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Patient Stories",
       "date": "March 10, 2024",
       "readTime": "10 min read",
@@ -1031,7 +1031,7 @@ function getFallbackPosts() {
       "slug": "phytomedicine-safety-long-term",
       "title": "Long-Term Safety of Phytomedicine vs Traditional Painkillers",
       "excerpt": "Why your liver and kidneys will thank you for switching to standardized botanical extracts.",
-      "featuredImage": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Clinical Insights",
       "date": "March 5, 2024",
       "readTime": "8 min read",
@@ -1042,7 +1042,7 @@ function getFallbackPosts() {
       "slug": "disc-prolapse-non-surgical-fix",
       "title": "L4-L5 Disc Prolapse: Why You Don't Need That Fusion Surgery",
       "excerpt": "The biomechanical approach to disc rehydration and space restoration.",
-      "featuredImage": "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Treatment Guide",
       "date": "March 1, 2024",
       "readTime": "14 min read",
@@ -1053,7 +1053,7 @@ function getFallbackPosts() {
       "slug": "diet-bone-health-myth-vs-fact",
       "title": "Diet and Bone Health: Separating Marketing Myths from Clinical Facts",
       "excerpt": "Does calcium really help? The truth about bone density and metabolic absorption.",
-      "featuredImage": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Wellness",
       "date": "February 25, 2024",
       "readTime": "7 min read",
@@ -1064,7 +1064,7 @@ function getFallbackPosts() {
       "slug": "future-of-orthopedics-2030",
       "title": "Orthopedics in 2030: The End of the Surgical Era?",
       "excerpt": "Predictions on how regenerative medicine and AI will make joint replacement obsolete.",
-      "featuredImage": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "AI in Healthcare",
       "date": "February 20, 2024",
       "readTime": "11 min read",
@@ -1075,7 +1075,7 @@ function getFallbackPosts() {
       "slug": "varicose-veins-circulation-ortho",
       "title": "Varicose Veins and Joint Pain: The Hidden Circulatory Connection",
       "excerpt": "Why poor venous return is often the silent cause of chronic leg and knee inflammation.",
-      "featuredImage": "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Clinical Insights",
       "date": "February 10, 2024",
       "readTime": "9 min read",
@@ -1086,7 +1086,7 @@ function getFallbackPosts() {
       "slug": "sports-injury-recovery-speed",
       "title": "Speeding Up Sports Injury Recovery with Molecular Therapy",
       "excerpt": "How athletes are using OPTM to return to peak performance 2x faster than traditional physio.",
-      "featuredImage": "https://images.unsplash.com/photo-1584447128309-b66b7a4d1b63?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Treatment Guide",
       "date": "February 5, 2024",
       "readTime": "12 min read",
@@ -1097,7 +1097,7 @@ function getFallbackPosts() {
       "slug": "gout-relief-metabolic-fix",
       "title": "Gout Relief: Fixing the Metabolic Engine, Not Just the Toe",
       "excerpt": "The clinical approach to uric acid normalization through kidney support and phytotherapy.",
-      "featuredImage": "https://images.unsplash.com/photo-1579154235602-3c4676f1837c?auto=format&fit=crop&w=1200&q=80",
+      "featuredImage": "/images/brand/386566375_image.png",
       "category": "Medical Research",
       "date": "February 1, 2024",
       "readTime": "10 min read",

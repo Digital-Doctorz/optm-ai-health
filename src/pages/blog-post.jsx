@@ -239,7 +239,7 @@ export default function BlogPostPage() {
                 className="w-full aspect-video object-cover"
                 width="1200"
                 height="675"
-                onError={(e) => { e.target.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80'; }}
+                onError={(e) => { e.target.src = '/images/brand/7538caff5_dadpic.png'; }}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent pointer-events-none" />
             </motion.div>

@@ -91,7 +91,7 @@ export default function SpinePainTreatment() {
               </div>
               <div className="relative">
                 <ImageOptimizer
-                  src="https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?auto=format&fit=crop&w=800&q=80"
+                  src="/images/brand/386566375_image.png"
                   alt="Spine Pain Treatment"
                   width={600}
                   height={400}

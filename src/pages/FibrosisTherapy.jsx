@@ -87,7 +87,7 @@ export default function FibrosisTherapy() {
               </div>
               <div className="relative">
                 <ImageOptimizer
-                  src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=80"
+                  src="/images/brand/386566375_image.png"
                   alt={t('muscleFibrosis.heroImageAlt')}
                   width={600}
                   height={400}

@@ -27,7 +27,7 @@ export default function BlogCard({ post }) {
                 height="500"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 loading="lazy"
-                onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80'; }}
+                onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = '/images/brand/7538caff5_dadpic.png'; }}
               />
             </div>
             <div className="absolute top-4 left-4">
@@ -51,13 +51,13 @@ export default function BlogCard({ post }) {
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 bg-slate-100 rounded-xl overflow-hidden border border-slate-200 shadow-sm">
                    <img 
-                     src={post.authorImage || `https://i.pravatar.cc/100?u=${authorName}`} 
+                     src={post.authorImage || '/images/brand/7538caff5_dadpic.png'}
                      alt={authorName} 
                      width="40"
                      height="40"
                      className="w-full h-full object-cover"
                      loading="lazy"
-                     onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=100&q=80'; }}
+                     onError={(e) => { const img = /** @type {HTMLImageElement} */ (e.target); img.src = '/images/brand/7538caff5_dadpic.png'; }}
                    />
                 </div>
                 <div>
