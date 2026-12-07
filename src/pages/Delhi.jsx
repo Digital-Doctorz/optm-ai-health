@@ -5,7 +5,8 @@ import HeroSection from '../components/HeroSection';
 import PhytoMolecularProofSection from '../components/PhytoMolecularProofSection';
 import TrustStatsSection from '../components/TrustStatsSection';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight, Award, Shield, Activity, CheckCircle, Users, Stethoscope } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Award, Shield, Activity, CheckCircle, Users, Stethoscope, Brain, Heart } from 'lucide-react';
+import OptmAdvantageCard from '../components/home/OptmAdvantageCard';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import AppointmentModal from '../components/AppointmentModal';
 import { motion } from 'framer-motion';
@@ -137,6 +138,47 @@ export default function Delhi() {
           <div className="container mx-auto py-10 px-4">
             {/* SECTION 0: REAL TALK — What Makes Us Different */}
             <div className="mb-4"><React.Suspense fallback={null}><ErrorBoundary><WhyChooseUsSection /></ErrorBoundary></React.Suspense></div>
+
+            {/* SECTION 0.5: THE OPTM ADVANTAGE — copied from the homepage */}
+            <section
+              id="optm-advantage"
+              aria-label="The OPTM Advantage"
+              className="py-16 sm:py-20 lg:py-24 mb-12 bg-background relative overflow-hidden"
+            >
+              <div className="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-primary/5 blur-3xl"></div>
+              <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-96 h-96 rounded-full bg-secondary/5 blur-3xl"></div>
+              <motion.div
+                initial="hidden"
+                whileInView="show"
+                viewport={{ once: true, margin: "-80px" }}
+                variants={{ hidden: {}, show: { transition: { staggerChildren: 0.12 } } }}
+                className="max-w-7xl mx-auto relative z-10"
+              >
+                <div className="text-center max-w-3xl mx-auto mb-12 md:mb-16">
+                  <motion.h2 variants={{ hidden: { opacity: 0, y: 24 }, show: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 120, damping: 16 } } }} className="text-sm font-bold tracking-widest text-primary uppercase mb-3">The OPTM Advantage</motion.h2>
+                  <motion.h3 variants={{ hidden: { opacity: 0, y: 28 }, show: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 120, damping: 16 } } }} className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-foreground mb-6 leading-tight">Precision Diagnosis. <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Natural Healing.</span></motion.h3>
+                  <motion.p variants={{ hidden: { opacity: 0, y: 24 }, show: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 120, damping: 16 } } }} className="text-base sm:text-lg text-muted-foreground leading-relaxed">India's most advanced non-surgical, drug-free pain treatment utilizing AI-driven biomarker diagnostics and pharmaceutical-grade phyto-molecular therapy.</motion.p>
+                </div>
+
+                <ul
+                  role="list"
+                  itemScope
+                  itemType="https://schema.org/ItemList"
+                  className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 md:gap-6 list-none p-0 m-0"
+                >
+                  {[
+                    { Icon: Brain, tag: "Diagnosis", color: "emerald", href: "/ai-powered-diagnosis", title: "AI-Powered Diagnostics", stat: "60+ biomarker panels", desc: "60+ biomarker panels analyzed by our proprietary AI to identify the molecular root cause of your pain with unprecedented precision." },
+                    { Icon: Shield, tag: "Treatment", color: "teal", href: "/advanced-phytotherapy", title: "Phyto-Molecular Therapy", stat: "Cellular-level targeting", desc: "Pharmaceutical-grade plant compounds that target specific inflammatory and degenerative pathways at the cellular level." },
+                    { Icon: Heart, tag: "Outcome", color: "deep", href: "/non-surgical-treatments", title: "No Surgery, No Drugs", stat: "96% satisfaction", desc: "Evidence-based non-surgical alternative for 30+ chronic pain conditions. Enjoy a 96% patient satisfaction rate across our clinics." }
+                  ].map((item, i) => (
+                    <li key={item.title} itemProp="itemListElement" itemScope itemType="https://schema.org/ListItem" className="h-full">
+                      <meta itemProp="position" content={String(i + 1)} />
+                      <OptmAdvantageCard index={i + 1} {...item} />
+                    </li>
+                  ))}
+                </ul>
+              </motion.div>
+            </section>
 
             {/* SECTION 1: WHY OPTM — Authority & Trust */}
             <motion.section
