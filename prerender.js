@@ -93,6 +93,25 @@ function resolveBrowserExecutable() {
 
 /* ----------------------- Static asset handling ----------------------- */
 
+/**
+ * Resources the crawler skips on purpose. Images and media never affect the
+ * rendered markup, and the vendors below are analytics/embeds that would only
+ * add latency (and blocked-request noise) to a build.
+ */
+const ABORTED_THIRD_PARTY_HOSTS = [
+  'googletagmanager.com',
+  'google-analytics.com',
+  'facebook.net',
+  'doubleclick.net',
+  'youtube.com',
+  'ytimg.com',
+];
+
+function isIntentionallyAborted(url, resourceType) {
+  if (resourceType === 'image' || resourceType === 'media') return true;
+  return ABORTED_THIRD_PARTY_HOSTS.some((host) => url.includes(host));
+}
+
 function createServer(distDir) {
   const app = express();
 
@@ -332,13 +351,22 @@ async function prerender() {
         });
         page.on('console', (msg) => {
           if (msg.type() === 'error') {
-            consoleErrors.push(msg.text());
-            console.error(`  [Browser Console Error] [W${workerId}] ${routePath}:`, msg.text());
+            const text = msg.text();
+            // Consequence of the deliberate image/media/tracker aborts below.
+            // Real HTTP failures still log their status code.
+            if (text === 'Failed to load resource: net::ERR_FAILED') return;
+            consoleErrors.push(text);
+            console.error(`  [Browser Console Error] [W${workerId}] ${routePath}:`, text);
           }
         });
         page.on('requestfailed', (req) => {
+          // Images/media and tracker scripts are aborted on purpose below, so
+          // logging them turns every build into thousands of fake failures.
+          if (isIntentionallyAborted(req.url(), req.resourceType())) return;
           const failure = req.failure();
-          console.error(`  [Request Failed] [W${workerId}] ${routePath}: ${req.url()} - ${failure ? failure.errorText : 'unknown'}`);
+          const text = failure ? failure.errorText : 'unknown';
+          if (text === 'net::ERR_ABORTED') return;
+          console.error(`  [Request Failed] [W${workerId}] ${routePath}: ${req.url()} - ${text}`);
         });
 
         // Abort unneeded resources to optimize rendering speed
@@ -349,21 +377,7 @@ async function prerender() {
             const type = request.resourceType();
             const reqUrl = request.url();
 
-            if (type === 'image' || type === 'media') {
-              return request.abort();
-            }
-
-            if (
-              reqUrl.includes('googletagmanager.com') ||
-              reqUrl.includes('google-analytics.com') ||
-              reqUrl.includes('facebook.net') ||
-              reqUrl.includes('connect.facebook.net') ||
-              reqUrl.includes('doubleclick.net') ||
-              reqUrl.includes('youtube.com') ||
-              reqUrl.includes('ytimg.com') ||
-              reqUrl.includes('googletagmanager.com') ||
-              reqUrl.includes('google-analytics.com')
-            ) {
+            if (isIntentionallyAborted(reqUrl, type)) {
               return request.abort();
             }
 

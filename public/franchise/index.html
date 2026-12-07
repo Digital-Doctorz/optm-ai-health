@@ -145,7 +145,7 @@
 :root{
   --pine:#0A382B; --pine2:#0E4A38; --pine3:#123B2F;
   --moss:#1E6B52; --teal:#178F76; --teal-d:#0F6B58;
-  --gold:#D9A441; --gold2:#F0C46A; --gold-d:#A87B1F;
+  --gold:#D9A441; --gold2:#F0C46A; --gold-d:#7A5810;
   --copper:#C05B2E; --copper-d:#9C4A22;
   --paper:#F6F0E1; --paper2:#EFE6D0; --card:#FFFDF6;
   --ink:#1C2A23; --ink-soft:#4C5B51; --line:#D9CDB2; --line-d:#BFB08E;
@@ -240,7 +240,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(246,240,225
 .btn-line:hover{background:rgba(30,107,82,.08);transform:translateY(-2px)}
 .hero-note{font-size:.78rem;color:#9FB6A4;max-width:780px;margin:1.3rem auto 0;border-top:1px dashed rgba(240,196,106,.3);padding-top:1rem}
 /* marquee */
-.mq{border-top:1px solid rgba(240,196,106,.25);border-bottom:1px solid rgba(240,196,106,.25);background:rgba(8,40,31,.6);overflow:hidden;padding:.8rem 0;position:relative;z-index:2}
+.mq{border-top:1px solid rgba(240,196,106,.25);border-bottom:1px solid rgba(240,196,106,.25);background:var(--pine);overflow:hidden;padding:.8rem 0;position:relative;z-index:2}
 .mq-track{display:flex;gap:3rem;width:max-content;animation:mq 30s linear infinite}
 .mq:hover .mq-track{animation-play-state:paused}
 .mq-track span{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#C7B98A;white-space:nowrap}
@@ -291,7 +291,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(246,240,225
 @media(max-width:1000px){.steps4{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.steps4{grid-template-columns:1fr}}
 .step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;position:relative}
-.step .n{position:absolute;top:-12px;left:14px;background:var(--copper);color:#FFF6E8;font-weight:800;font-size:.72rem;padding:.2rem .6rem;border-radius:99px;letter-spacing:.08em}
+.step .n{position:absolute;top:-12px;left:14px;background:var(--copper-d);color:#FFF6E8;font-weight:800;font-size:.72rem;padding:.2rem .6rem;border-radius:99px;letter-spacing:.08em}
 .step h4{font-family:var(--serif);color:var(--pine);font-size:1.02rem;margin:.35rem 0 .35rem}
 .step p{font-size:.8rem;color:var(--ink-soft)}
 .step .t{display:inline-block;margin-top:.6rem;font-size:.68rem;font-weight:700;color:var(--teal-d);background:rgba(23,143,118,.1);border:1px solid rgba(23,143,118,.3);padding:.15rem .55rem;border-radius:99px}
@@ -557,8 +557,8 @@ tr.hide-lens{display:none}
 .ct-pt .ci{font-size:1.2rem}
 .ct-pt b{color:var(--gold2)}
 .ct-btns{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
-.btn-wa{background:#1FA855;color:#fff}
-.btn-wa:hover{background:#25C065;transform:translateY(-2px);box-shadow:0 8px 22px rgba(31,168,85,.4)}
+.btn-wa{background:#178043;color:#fff}
+.btn-wa:hover{background:#146C39;transform:translateY(-2px);box-shadow:0 8px 22px rgba(23,128,67,.4)}
 .form-card{background:var(--card);border-radius:18px;padding:1.7rem 1.8rem;color:var(--ink);border:1px solid var(--gold);box-shadow:0 20px 50px rgba(0,0,0,.3)}
 .form-card h3{color:var(--pine);font-size:1.3rem;margin-bottom:.2rem}
 .form-card .fs{font-size:.8rem;color:var(--ink-soft);margin-bottom:1.2rem}
@@ -844,7 +844,7 @@ footer a:hover{text-decoration:underline}
     <div class="chart-card rv" style="margin-top:1.6rem">
       <h3>Unit economics — what one package actually earns you</h3>
       <div class="cs">The same rate card, costed at the model's transfer prices: medicine at 70% cost, therapy delivery at 45%. This is why the in-station mix matters.</div>
-      <div class="tbl-wrap"><table id="unitTable">
+      <div class="tbl-wrap" tabindex="0" role="region" aria-label="Unit economics table"><table id="unitTable">
         <thead><tr><th>Flagship package</th><th>Medicine ₹</th><th>Therapy ₹</th><th>Package ₹</th><th>Model cost ₹</th><th>You keep ₹</th><th>Margin</th></tr></thead>
         <tbody></tbody>
       </table></div>
@@ -892,7 +892,7 @@ footer a:hover{text-decoration:underline}
           <button data-lens="sunk">True cost · ₹11.3 L</button>
           <button data-lens="asset">Asset-backed · ₹19.2 L</button>
         </div>
-        <div class="tbl-wrap rv">
+        <div class="tbl-wrap rv" tabindex="0" role="region" aria-label="Investment breakdown table">
           <table id="invTable">
             <thead><tr><th>Item</th><th>Basis</th><th>Amount (₹)</th><th>Share</th></tr></thead>
             <tbody>
@@ -1106,7 +1106,7 @@ footer a:hover{text-decoration:underline}
 <footer>
   <div class="wrap">
     <a class="brand" href="#top">OPTM <span class="star">✦</span> Health Care</a>
-    <p class="f-addr">145 Rash Behari Avenue, Gariahat, Kolkata 700029 · +91 95559 55595 · <a href="https://optmhealthcare.com/" target="_blank" rel="noopener">optmhealthcare.com</a> · Clinics in Delhi · Kolkata · Panchkula</p>
+    <p class="f-addr">145 Rash Behari Avenue, Gariahat, Kolkata 700029 · +91 95559 55595 · <a href="https://optmhealthcare.com/" target="_blank" rel="noopener" style="text-decoration:underline">optmhealthcare.com</a> · Clinics in Delhi · Kolkata · Panchkula</p>
     <div class="f-links">
       <span>Verify the science:</span>
       <a href="https://pubmed.ncbi.nlm.nih.gov/31363397/" target="_blank" rel="noopener">MD-OADs study · PubMed 31363397</a>
@@ -1127,7 +1127,7 @@ footer a:hover{text-decoration:underline}
   <button class="fab fab-print" onclick="window.print()" aria-label="Print proposal" title="Print / save PDF">🖨</button>
   <a class="fab fab-wa" href="https://wa.me/919555955595?text=Hello%20OPTM%20Health%20Care%2C%20I%27m%20interested%20in%20the%20franchise%20partnership%20(%E2%82%B930.5L%20plan)." target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">💬</a>
 </div>
-<div id="tip" role="tooltip"></div>
+<div id="tip" aria-hidden="true"></div>
 
 <script>
 "use strict";

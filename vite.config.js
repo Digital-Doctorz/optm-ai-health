@@ -50,7 +50,9 @@ export default defineConfig({
   server: {
     port: 5174,
     host: true,
-    strictPort: true,
+    // Fall back to the next free port instead of hard-failing when a stale
+    // dev server (or another tool) is already holding 5174.
+    strictPort: false,
     watch: {
       usePolling: true, // Recommended for some Windows environments where HMR might fail
     },
@@ -78,9 +80,9 @@ export default defineConfig({
         manualChunks(id) {
           if (id.includes('node_modules')) {
             // React core + scheduler (react-dom's runtime dep). Match the
-            // exact package paths ??" the naive '/react-dom/' also catches
+            // exact package paths — the naive '/react-dom/' also catches
             // @floating-ui/react-dom, which pulls that package's deps
-            // (@floating-ui/dom, core, utils ?+' 'vendor') back into
+            // (@floating-ui/dom, core, utils -> 'vendor') back into
             // 'react-vendor', recreating a react-vendor <-> vendor cycle
             // that breaks chunk evaluation order at boot.
             if (

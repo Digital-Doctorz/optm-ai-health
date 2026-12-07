@@ -53,6 +53,9 @@ scripts/diag-results.json
 # SEO audit output (regenerated on each `node scripts/seo-audit.cjs` run)
 scripts/seo-audit-report.json
 
+# Accessibility audit output (regenerated on each `node scripts/a11y-audit.cjs` run)
+scripts/a11y-audit-report.json
+
 # Verification build copies
 dist-verify/
 dist_old/

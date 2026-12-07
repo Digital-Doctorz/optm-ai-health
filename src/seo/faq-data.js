@@ -1313,6 +1313,22 @@ export const FAQ_BY_PATH = {
       question: 'Is there a joint pain specialist serving Salt Lake City, Kolkata?',
       answer: 'Yes. OPTM\'s joint pain specialist treats knee, hip, shoulder and spine joints at our Gariahat clinic and sees patients from Salt Lake, New Town and Ballygunge. A 60+ biomarker panel identifies the inflammatory drivers before treatment begins — call +91-82769-95388 to book.',
     },
+    {
+      question: "What happens if there's no meaningful improvement by Day 45?",
+      answer: "We don't keep you in a protocol that isn't working. Your Program Doctor reviews your biomarkers, adjusts the phytotherapy concentration, modifies the movement prescription — or refers you to the right specialist. No sunk-cost fallacy. No \"give it more time\" when the data says otherwise.",
+    },
+    {
+      question: 'What if I genuinely need surgery?',
+      answer: "We'll tell you. Plainly. With the imaging and biomarker data to back it. We've referred patients for TKR, microdiscectomy, and shoulder arthroscopy when the evidence demanded it. Those patients come back to us for post-surgical rehab because they trust we won't oversell.",
+    },
+    {
+      question: 'What if cost is the barrier?',
+      answer: 'A full protocol (AI diagnostics + 90-day phytotherapy + movement RX) costs a fraction of a single joint replacement surgery — and zero hospitalisation, zero rehab facility, zero lost income from 6-month recovery. We offer EMI options and can phase the biomarker panel if needed. Ask us.',
+    },
+    {
+      question: "What if I'm too far for weekly visits?",
+      answer: "40% of our Kolkata patients commute from beyond city limits — some from Hooghly, Kalyani, even Midnapore. The protocol is designed for 2-week check-ins after the first month. Phytotherapy kits are couriered. Movement RX is video-guided. Distance doesn't break the protocol.",
+    },
   ],
   '/panchkula': [
     {

@@ -10,9 +10,7 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import AppointmentModal from '../components/AppointmentModal';
 import { motion } from 'framer-motion';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
-import { getFaqsForPath } from '@/seo/faq-data';
 import AnswerBlock from '@/components/AnswerBlock';
-import WhyChooseDrGanguly from '../components/WhyChooseDrGanguly';
 
 const WhyChooseUsSection = React.lazy(() => import("../components/WhyChooseUsSection"));
 const FAQSection = React.lazy(() => import("../components/FAQSection"));
@@ -63,9 +61,6 @@ export default function Delhi() {
     transition: { duration: 0.08 }
   };
 
-  // FAQ data for schema injection
-  const delhiFAQs = getFaqsForPath('/delhi');
-
   return (
     <>
       <SEOOptimizer page={{ name: 'Delhi', url: '/delhi' }} customSchema={schema} />
@@ -91,7 +86,7 @@ export default function Delhi() {
             id="delhi-phyto-molecular-proof"
             eyebrow="Non-Surgical Pain Treatment in Delhi"
             heading="Delhi's Pain Clinic for Real Recovery:"
-            highlight="Tissue Regeneration Proven on X-Ray & MRI"
+            highlight="Don't Just 'Feel Better.' See the Proof on Your Next X-Ray Report."
             primaryBadge="Non-Surgical. Evidence-Based. Measurable."
             secondaryBadge="Pain Clinic Delhi • South Extension"
             paragraph={
@@ -140,6 +135,9 @@ export default function Delhi() {
       />
 
           <div className="container mx-auto py-10 px-4">
+            {/* SECTION 0: REAL TALK — What Makes Us Different */}
+            <div className="mb-4"><React.Suspense fallback={null}><ErrorBoundary><WhyChooseUsSection /></ErrorBoundary></React.Suspense></div>
+
             {/* SECTION 1: WHY OPTM — Authority & Trust */}
             <motion.section
               initial="hidden"
@@ -464,99 +462,7 @@ export default function Delhi() {
               </motion.div>
             </motion.section>
 
-            {/* SECTION 5b: WHY CHOOSE DR. GANGULY FOR KNEE PAIN IN DELHI */}
-            <WhyChooseDrGanguly
-              city="Delhi"
-              clinicLocality="South Extension"
-              onBookAssessment={() => setIsBookingModalOpen(true)}
-            />
-
-            {/* SECTION 6: FAQ */}
-            <motion.section
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-80px" }}
-              variants={fadeUp}
-              className="mb-12"
-              aria-labelledby="faq-heading"
-            >
-              <motion.div
-                className="text-center mb-8"
-                variants={fadeUp}
-              >
-                <motion.h2
-                  id="faq-heading"
-                  className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3"
-                  initial={{ opacity: 0, y: 15 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.1, duration: 0.5 }}
-                >
-                  Frequently Asked Questions About OPTM Delhi
-                </motion.h2>
-                <motion.p
-                  className="text-gray-600 max-w-2xl mx-auto leading-relaxed"
-                  initial={{ opacity: 0, y: 15 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.2, duration: 0.5 }}
-                >
-                  Quick answers for South Delhi patients considering non-surgical treatment.
-                </motion.p>
-              </motion.div>
-
-              <motion.div
-                className="space-y-3 max-w-3xl mx-auto"
-                variants={containerVariants}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true, margin: "-80px" }}
-              >
-                {delhiFAQs.map((faq, i) => (
-                  <motion.details
-                    key={i}
-                    variants={fadeUpStagger}
-                    className="group bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden"
-                    whileHover={{ boxShadow: '0 12px 24px -8px rgba(16, 185, 129, 0.15)' }}
-                  >
-                    <summary className="flex items-center justify-between p-4 md:p-5 cursor-pointer list-none">
-                      <motion.span
-                        className="text-base md:text-lg font-semibold text-gray-900 pr-4"
-                        initial={{ opacity: 0, x: -10 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        transition={{ delay: 0.1 + i * 0.04 }}
-                      >
-                        {faq.question}
-                      </motion.span>
-                      <motion.span
-                        className="w-6 h-6 text-emerald-600 flex-shrink-0 group-open:rotate-45 transition-transform duration-200 text-xl leading-none flex items-center justify-center"
-                        initial={{ opacity: 0, scale: 0.8 }}
-                        animate={{ opacity: 1, scale: 1 }}
-                        transition={{ delay: 0.15 + i * 0.04 }}
-                      >
-                        +
-                      </motion.span>
-                    </summary>
-                    <motion.div
-                      className="px-4 md:px-5 pb-5"
-                      initial={{ opacity: 0, height: 0 }}
-                      animate={{ opacity: 1, height: 'auto' }}
-                      transition={{ duration: 0.3, ease: [0.25, 0.46, 0.45, 0.94] }}
-                    >
-                      <motion.p
-                        className="text-gray-600 leading-relaxed"
-                        initial={{ opacity: 0, y: 10 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ delay: 0.1 }}
-                      >
-                        {faq.answer}
-                      </motion.p>
-                    </motion.div>
-                  </motion.details>
-                ))}
-              </motion.div>
-            </motion.section>
-
             {/* Below-fold sections */}
-            <div className="below-fold-section mt-16"><React.Suspense fallback={null}><ErrorBoundary><WhyChooseUsSection /></ErrorBoundary></React.Suspense></div>
             <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><FAQSection /></ErrorBoundary></React.Suspense></div>
 
           </div>

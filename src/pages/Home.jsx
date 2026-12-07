@@ -18,7 +18,6 @@ const ProblemSection = React.lazy(() => import("../components/ProblemSection"));
 const ScientificRevolutionSection = React.lazy(() => import("../components/ScientificRevolutionSection"));
 
 import LeadershipTestimonialsSection from '../components/LeadershipTestimonialsSection';
-const TeamSection = React.lazy(() => import("../components/TeamSection"));
 // FAQSection imported eagerly for homepage to ensure FAQPage schema questions are visible in static HTML
 
 export default function Home() {
@@ -112,7 +111,7 @@ export default function Home() {
             id="home-phyto-molecular-proof"
             eyebrow="Non-Surgical Pain Treatment in India"
             heading="Beyond Chronic Pain Relief:"
-            highlight="Tissue Regeneration Proven on X-Ray & MRI"
+            highlight="Don't Just 'Feel Better.' See the Proof on Your Next X-Ray Report."
             primaryBadge="Non-Surgical. Evidence-Based. Measurable."
             secondaryBadge="Best Non-Surgical Pain Treatment in India"
             paragraph={
@@ -222,7 +221,6 @@ export default function Home() {
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><ScientificRevolutionSection /></ErrorBoundary></React.Suspense></div>
 
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><LeadershipTestimonialsSection /></ErrorBoundary></React.Suspense></div>
-          <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><TeamSection /></ErrorBoundary></React.Suspense></div>
           <div className="below-fold-section"><ErrorBoundary><FAQSection /></ErrorBoundary></div>
         </div>
       </div>
