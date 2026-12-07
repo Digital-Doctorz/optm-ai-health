@@ -335,6 +335,74 @@ export default function Kolkata() {
             </div>
           </motion.section>
 
+          {/* ── RESEARCH & SCIENTIFIC CREDENTIALS STRIP ── */}
+          <motion.section
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-60px" }}
+            variants={fadeUp}
+            aria-label="Research and Scientific Credentials"
+            className="max-w-6xl mx-auto mb-12 lg:mb-16"
+          >
+            <div className="bg-white rounded-3xl border border-gray-100 shadow-[0_12px_40px_-24px_rgba(15,23,42,0.16)] px-5 py-8 sm:px-8 sm:py-10">
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 items-start text-center">
+                {[
+                  {
+                    logo: "/images/brand/pubmed-logo.png",
+                    alt: "PubMed Indexed Medical Research",
+                    width: 120,
+                    height: 51,
+                    title: "34+",
+                    description: "Years of research built into biological insight."
+                  },
+                  {
+                    logo: "/images/brand/wiley-nature-aging-logo.png",
+                    alt: "Wiley, Nature, and Aging Peer-Reviewed Journals",
+                    width: 178,
+                    height: 60,
+                    title: "Wiley · Nature · Aging",
+                    description: "Peer-reviewed research."
+                  },
+                  {
+                    logo: "/images/brand/harvard-medical-school-logo.png",
+                    alt: "Harvard Medical School",
+                    width: 88,
+                    height: 81,
+                    title: "120+",
+                    description: "Published studies in research & development."
+                  },
+                  {
+                    logo: "/images/brand/muscleage-logo.png",
+                    alt: "MuscleAGE Biomarker Intelligence",
+                    width: 70,
+                    height: 71,
+                    title: "MuscleAGE™",
+                    description: "Advanced muscle biomarker intelligence."
+                  }
+                ].map((item) => (
+                  <div key={item.title} className="flex flex-col items-center">
+                    <div className="h-16 flex items-center justify-center mb-3">
+                      <img
+                        src={item.logo}
+                        alt={item.alt}
+                        width={item.width}
+                        height={item.height}
+                        loading="lazy"
+                        className="max-h-14 w-auto object-contain"
+                      />
+                    </div>
+                    <h3 className="text-base sm:text-lg font-bold text-gray-900 leading-snug mb-1.5">
+                      {item.title}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-gray-600 leading-relaxed max-w-[200px]">
+                      {item.description}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </motion.section>
+
           {/* ── SECTION 2: THE PROOF — Before/After Evidence (Kolkata Patients) ── */}
           <motion.section
             initial="hidden"
@@ -662,108 +730,6 @@ export default function Kolkata() {
                 </motion.a>
               </motion.div>
             </div>
-          </motion.section>
-
-          {/* ── SECTION 5: CITY-WIDE COVERAGE ── */}
-          <motion.section
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-80px" }}
-            variants={fadeUp}
-            className="relative py-12 lg:py-16"
-            aria-labelledby="kolkata-areas-heading"
-          >
-            <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
-              <div className="absolute bottom-0 left-1/4 w-[300px] h-[300px] bg-teal-500/5 rounded-full blur-3xl" />
-            </div>
-
-            <div className="max-w-4xl mx-auto text-center mb-10 lg:mb-12 relative">
-              <motion.h2
-                id="kolkata-areas-heading"
-                className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3"
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.1, duration: 0.5 }}
-              >
-                Care Across Every Kolkata Zone
-              </motion.h2>
-              <motion.p
-                className="text-gray-600 leading-relaxed"
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.2, duration: 0.5 }}
-              >
-                Knee, back and joint pain do not respect pin codes. Whether you live north of the city or on the Howrah side, the same protocol is available. These are the areas our Kolkata patients travel from most often.
-              </motion.p>
-            </div>
-
-            <motion.div
-              className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 max-w-6xl mx-auto"
-              variants={containerVariants}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-80px" }}
-            >
-              {KOLKATA_ZONES.map((item) => (
-                <motion.div
-                  key={item.zone}
-                  variants={fadeUpStagger}
-                  whileHover={cardHover}
-                  className="relative bg-white p-4 rounded-2xl border border-gray-200 shadow-sm transition-all overflow-hidden group"
-                  style={{ borderTop: '4px solid', borderTopColor: 'rgb(16 185 129)' }}
-                >
-                  <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-teal-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-                  <motion.h3
-                    className="font-bold text-gray-900 mb-1.5 flex items-center gap-2 relative z-10"
-                    whileHover={{ x: 4 }}
-                  >
-                    <motion.span
-                      className="w-7 h-7 bg-emerald-100 rounded-lg flex items-center justify-center"
-                      whileHover={{ scale: 1.1, rotate: 6 }}
-                    >
-                      <MapPin className="w-4 h-4 text-emerald-600" />
-                    </motion.span>
-                    {item.zone}
-                  </motion.h3>
-                  <motion.p
-                    className="text-xs sm:text-sm text-gray-600 leading-relaxed relative z-10"
-                    initial={{ opacity: 0, y: 10 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.1 }}
-                  >
-                    {item.areas}
-                  </motion.p>
-                </motion.div>
-              ))}
-              <motion.div
-                variants={fadeUpStagger}
-                whileHover={cardHover}
-                className="relative bg-gradient-to-br from-purple-50 to-purple-100 p-4 rounded-2xl border border-purple-200 shadow-sm overflow-hidden group"
-                style={{ borderTop: '4px solid', borderTopColor: 'rgb(168 85 247)' }}
-              >
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/5 to-pink-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-                <motion.h3
-                  className="font-bold text-purple-900 mb-1.5 flex items-center gap-2 relative z-10"
-                  whileHover={{ x: 4 }}
-                >
-                  <motion.span
-                    className="w-7 h-7 bg-purple-100 rounded-lg flex items-center justify-center"
-                    whileHover={{ scale: 1.1, rotate: 6 }}
-                  >
-                    <Star className="w-4 h-4 text-purple-600" />
-                  </motion.span>
-                  Greater Kolkata & Beyond
-                </motion.h3>
-                <motion.p
-                  className="text-xs sm:text-sm text-purple-800 leading-relaxed relative z-10"
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.1 }}
-                >
-                  Patients also travel from Chandannagar, Hooghly, Kalyani, Baruipur, Diamond Harbour and across West Bengal.
-                </motion.p>
-              </motion.div>
-            </motion.div>
           </motion.section>
 
           {/* ── SECTION 6: CONDITIONS TREATED ── */}
@@ -1096,6 +1062,108 @@ export default function Kolkata() {
                     Includes 60+ Biomarker AI Test + Expert Consultation + Personalised Report
                   </p>
                 </div>
+              </motion.div>
+            </motion.div>
+          </motion.section>
+
+          {/* ── SECTION 5: CITY-WIDE COVERAGE ── */}
+          <motion.section
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-80px" }}
+            variants={fadeUp}
+            className="relative py-12 lg:py-16"
+            aria-labelledby="kolkata-areas-heading"
+          >
+            <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+              <div className="absolute bottom-0 left-1/4 w-[300px] h-[300px] bg-teal-500/5 rounded-full blur-3xl" />
+            </div>
+
+            <div className="max-w-4xl mx-auto text-center mb-10 lg:mb-12 relative">
+              <motion.h2
+                id="kolkata-areas-heading"
+                className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3"
+                initial={{ opacity: 0, y: 15 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.1, duration: 0.5 }}
+              >
+                Care Across Every Kolkata Zone
+              </motion.h2>
+              <motion.p
+                className="text-gray-600 leading-relaxed"
+                initial={{ opacity: 0, y: 15 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.2, duration: 0.5 }}
+              >
+                Knee, back and joint pain do not respect pin codes. Whether you live north of the city or on the Howrah side, the same protocol is available. These are the areas our Kolkata patients travel from most often.
+              </motion.p>
+            </div>
+
+            <motion.div
+              className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 max-w-6xl mx-auto"
+              variants={containerVariants}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, margin: "-80px" }}
+            >
+              {KOLKATA_ZONES.map((item) => (
+                <motion.div
+                  key={item.zone}
+                  variants={fadeUpStagger}
+                  whileHover={cardHover}
+                  className="relative bg-white p-4 rounded-2xl border border-gray-200 shadow-sm transition-all overflow-hidden group"
+                  style={{ borderTop: '4px solid', borderTopColor: 'rgb(16 185 129)' }}
+                >
+                  <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-teal-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  <motion.h3
+                    className="font-bold text-gray-900 mb-1.5 flex items-center gap-2 relative z-10"
+                    whileHover={{ x: 4 }}
+                  >
+                    <motion.span
+                      className="w-7 h-7 bg-emerald-100 rounded-lg flex items-center justify-center"
+                      whileHover={{ scale: 1.1, rotate: 6 }}
+                    >
+                      <MapPin className="w-4 h-4 text-emerald-600" />
+                    </motion.span>
+                    {item.zone}
+                  </motion.h3>
+                  <motion.p
+                    className="text-xs sm:text-sm text-gray-600 leading-relaxed relative z-10"
+                    initial={{ opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.1 }}
+                  >
+                    {item.areas}
+                  </motion.p>
+                </motion.div>
+              ))}
+              <motion.div
+                variants={fadeUpStagger}
+                whileHover={cardHover}
+                className="relative bg-gradient-to-br from-purple-50 to-purple-100 p-4 rounded-2xl border border-purple-200 shadow-sm overflow-hidden group"
+                style={{ borderTop: '4px solid', borderTopColor: 'rgb(168 85 247)' }}
+              >
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/5 to-pink-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                <motion.h3
+                  className="font-bold text-purple-900 mb-1.5 flex items-center gap-2 relative z-10"
+                  whileHover={{ x: 4 }}
+                >
+                  <motion.span
+                    className="w-7 h-7 bg-purple-100 rounded-lg flex items-center justify-center"
+                    whileHover={{ scale: 1.1, rotate: 6 }}
+                  >
+                    <Star className="w-4 h-4 text-purple-600" />
+                  </motion.span>
+                  Greater Kolkata & Beyond
+                </motion.h3>
+                <motion.p
+                  className="text-xs sm:text-sm text-purple-800 leading-relaxed relative z-10"
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.1 }}
+                >
+                  Patients also travel from Chandannagar, Hooghly, Kalyani, Baruipur, Diamond Harbour and across West Bengal.
+                </motion.p>
               </motion.div>
             </motion.div>
           </motion.section>
