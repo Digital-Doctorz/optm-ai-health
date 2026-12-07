@@ -6,20 +6,6 @@ import AppointmentModal from '../components/AppointmentModal';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { QuickAnswerBlock, SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getFaqsForPath } from '@/seo/faq-data';
-const schema = {
-  "@context": "https://schema.org",
-  "@type": ["MedicalWebPage", "FAQPage"],
-  "name": "Regenerative Medicine – OPTM Healthcare",
-  "description": "Non-surgical regenerative work at OPTM: biomarker mapping, isolated plant compounds, movement, and nutrition. Dr. Apurba Ganguly's 35+ years of research.",
-  "about": { "@type": "MedicalCondition", "name": "Tissue Degeneration" },
-  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-  "mainEntity": [
-    { "@type": "Question", "name": "How is OPTM's regenerative medicine different from stem cell therapy?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM's phyto-molecular therapy doesn't require injections, stem cells, or any invasive procedures. Our pharmaceutical-grade plant compounds stimulate your body's own natural repair mechanisms at the cellular level, promoting tissue regeneration without the risks or costs of stem cell therapy." } },
-    { "@type": "Question", "name": "What conditions can regenerative medicine treat?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM's regenerative approach treats knee osteoarthritis, cartilage degeneration, disc degeneration, tendon injuries, ligament tears, frozen shoulder, and more. Our AI biomarker diagnostics identify exactly which tissues need repair and how to target treatment." } },
-    { "@type": "Question", "name": "How long does regenerative treatment take?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience initial improvement within 3-4 weeks. True tissue regeneration is a gradual process — optimal results typically develop over 3-6 months of treatment. OPTM provides a personalized timeline based on your condition severity and biomarker profile." } }
-  ]
-};
-
 const pillars = [
   { icon: Dna, title: "AI Biomarker Diagnostics", desc: "60+ biomarkers measure your biological age, inflammatory status, and tissue repair capacity — the foundation of all regenerative therapy." },
   { icon: Leaf, title: "Phyto-Molecular Therapy", desc: "Clinically studied plant compounds (boswellia, curcumin, proteolytic enzymes, collagen precursors) that activate the body's own repair mechanisms." },
@@ -47,7 +33,6 @@ const _faqs = [
 
 export default function RegenerativeMedicinePage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
-  const [openFaq, setOpenFaq] = useState(null);
   const [openFaq2, setOpenFaq2] = useState(null);
 
   return (

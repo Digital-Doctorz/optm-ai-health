@@ -7,52 +7,6 @@ import PageSchema from '../components/PageSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getColorClasses } from '../lib/color-classes';
 import { useLanguage } from '@/components/hooks/useLanguage';
-const schema = {
-  "@context": "https://schema.org",
-  "@type": ["MedicalWebPage", "FAQPage", "Article"],
-  "name": "The Muscle-Joint Connection in Osteoarthritis: Why Treating the Joint Alone Fails | OPTM Healthcare",
-  "description": "Discover how muscular degeneration precedes joint damage in osteoarthritis and why addressing root muscle biology provides superior long-term outcomes compared to joint-focused treatments.",
-  "about": { "@type": "MedicalCondition", "name": "Osteoarthritis", "icd10Code": "M15-M19" },
-  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-  "author": {
-    "@type": "Person",
-    "name": "Dr. Apurba Ganguly",
-    "url": "https://optmhealthcare.com/about-us",
-    "sameAs": "https://optmhealthcare.com/about-us#dr-apurba-ganguly"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "OPTM Healthcare",
-    "url": "https://optmhealthcare.com"
-  },
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Does muscle weakness cause osteoarthritis or result from it?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Muscle weakness and degeneration actually precedes and causes joint damage in osteoarthritis - it's not just a result. Our 35+ years of research shows that muscular dystrophy during osteoarthritic disorders (MD-OADs) begins years before visible joint deterioration on X-ray or MRI."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Why do steroid injections and hyaluronic acid provide only temporary relief?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "These treatments target the joint symptom (inflammation or lubrication) but don't address the underlying muscular degeneration causing abnormal joint loading. Without fixing the muscle support system, the joint continues to deteriorate despite temporary symptom relief."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How does OPTM's approach differ from procedures like radiofrequency ablation or PRP injections?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "While procedures like RF ablation (nerve blocking) and PRP injections target joint symptoms or provide temporary healing signals, OPTM addresses the root cause: muscular degeneration. Our AI biomarker diagnostics identify muscle atrophy and dysfunction, then our phyto-molecular therapy and Movement RX rebuild muscle strength to properly support and protect joints."
-      }
-    }
-  ]
-};
-
 const faqs = [
   {
     q: "What is MD-OADs (Muscular Dystrophy during Osteoarthritic Disorders)?",

@@ -12,10 +12,6 @@ export default function NonSurgicalPainManagementPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
 
-  const pageTitle = "Non-Surgical Pain Management | Avoid Surgery in India";
-  const metaDescription = "Explore safe and effective non-surgical pain management at OPTM Healthcare. Our natural therapies for back, knee, and joint pain offer a powerful alternative to surgery.";
-  const keywords = "non-surgical pain management, avoid surgery, surgery alternative, natural pain treatment, pain management without surgery";
-  
   const schema = {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",

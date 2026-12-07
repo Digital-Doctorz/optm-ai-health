@@ -7,14 +7,6 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AnswerBlock from '@/components/AnswerBlock';
-const schema = {
-  "@context": "https://schema.org",
-  "@type": "MedicalWebPage",
-  "name": "Knee Bursitis Treatment – OPTM Healthcare",
-  "description": "Natural, non-surgical treatment for knee bursitis. Phyto-molecular therapy reduces bursal inflammation without steroids or aspiration.",
-  "about": { "@type": "MedicalCondition", "name": "Knee Bursitis", "icd10Code": "M70.5" }
-};
-
 const faqs = [
   { q: "How is knee bursitis diagnosed at OPTM?", a: "Exam plus blood markers (CRP, IL-6). We also check whether this is septic bursitis or OA spilling inflammation into the bursa. Those two look similar and are not treated the same." },
   { q: "Do you drain the bursa (aspiration)?", a: "Only if we suspect infection. Most non-infected bursae reabsorb the fluid once inflammation is down. Needles are not the default." },

@@ -6,14 +6,6 @@ import AppointmentModal from '../components/AppointmentModal';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import PageFAQ from '@/components/PageFAQ';
-const schema = {
-  "@context": "https://schema.org",
-  "@type": "MedicalWebPage",
-  "name": "Non-Surgical Treatments – OPTM Healthcare",
-  "description": "Complete guide to OPTM's non-surgical treatment portfolio for chronic joint and muscle pain. AI diagnostics, phyto-molecular therapy, and personalised rehab.",
-  "about": { "@type": "MedicalTherapy", "name": "Non-Surgical Pain Management" }
-};
-
 const treatments = [
   { title: "AI Biomarker Diagnostics", desc: "60+ blood biomarkers — including muscle age, inflammatory cytokines, and metabolic markers — guide every treatment decision. No guessing." },
   { title: "Phyto-Molecular Therapy", desc: "Concentrated plant compounds targeting inflammation, cartilage repair, muscle regeneration, and pain reduction at a cellular level." },

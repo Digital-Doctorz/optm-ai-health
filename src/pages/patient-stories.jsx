@@ -6,14 +6,6 @@ import AppointmentModal from '../components/AppointmentModal';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import PageFAQ from '../components/PageFAQ';
 
-const schema = {
-  "@context": "https://schema.org",
-  "@type": "MedicalWebPage",
-  "name": "Patient Stories – OPTM Healthcare",
-  "description": "Video stories from OPTM patients. People who skipped a replacement date and went through the non-surgical protocol instead.",
-  "about": { "@type": "MedicalOrganization", "name": "OPTM Healthcare" }
-};
-
 const stories = [
   { id: "ppkCZRvpgvI", name: "Sri Sunil Shastri", age: "65", location: "Delhi", condition: "Knee Pain", category: "knee", quote: "Within 15 days, I felt five years younger. His therapy is nothing short of a blessing for those living with chronic pain." },
 

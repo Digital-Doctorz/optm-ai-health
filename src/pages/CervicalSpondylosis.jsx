@@ -15,10 +15,6 @@ export default function CervicalSpondylosisPage() {
   const [openFaq, setOpenFaq] = useState(null);
   const { t, language } = useLanguage();
 
-  const pageTitle = "Cervical Spondylosis Treatment Without Surgery | OPTM Healthcare";
-  const metaDescription = "Non-surgical cervical spondylosis treatment with biomarker assessment and rehabilitation for neck pain, stiffness, and numbness.";
-  const keywords = "cervical spondylosis treatment, neck pain relief, non-surgical spine treatment, cervical spondylosis reversal, avoid neck surgery";
-
   const pageSchema = {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",

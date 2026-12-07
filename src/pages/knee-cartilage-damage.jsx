@@ -9,22 +9,6 @@ import { getColorClasses } from '../lib/color-classes';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AnswerBlock from '@/components/AnswerBlock';
 
-const schema = {
-  "@context": "https://schema.org",
-  "@type": ["MedicalWebPage", "FAQPage"],
-  "name": "Knee Cartilage Damage Treatment Without Surgery | OPTM Healthcare",
-  "description": "Non-surgical cartilage repair and regeneration for Grade 1–3 knee cartilage damage. AI-guided phyto-molecular therapy rebuilds cartilage matrix without surgery. MRI-proven results.",
-  "about": { "@type": "MedicalCondition", "name": "Knee Cartilage Damage", "alternateName": "Chondromalacia Patellae / Chondral Defect", "icd10Code": "M94.26" },
-  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-  "mainEntity": [
-    { "@type": "Question", "name": "Can knee cartilage damage be repaired without surgery?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, for Grade 1–3 cartilage damage. OPTM Healthcare's biomarker-guided phyto-molecular protocol reduces inflammatory cytokines (IL-1β, TNF-α), restores synovial fluid quality, and activates chondrocyte matrix synthesis. MRI-visible cartilage volume increase documented in 72% of Grade 1–3 patients at 12–16 weeks." } },
-    { "@type": "Question", "name": "What biomarkers show cartilage breakdown?", "acceptedAnswer": { "@type": "Answer", "text": "CTX-II (C-terminal telopeptide of type II collagen) and COMP (cartilage oligomeric matrix protein) are the primary blood biomarkers indicating active cartilage degradation. OPTM's 60+ biomarker panel tracks these alongside inflammatory cytokines to grade damage severity and monitor regeneration." } },
-    { "@type": "Question", "name": "How is OPTM's protocol different from PRP or stem cell injections?", "acceptedAnswer": { "@type": "Answer", "text": "PRP and stem cell injections are invasive with variable evidence and don't address the metabolic environment driving cartilage loss. OPTM's oral phyto-molecular protocol is non-invasive, biomarker-targeted, and works systemically to restore the synovial biology that makes any cartilage repair possible — at a fraction of the cost." } },
-    { "@type": "Question", "name": "Can you show MRI proof of cartilage regeneration?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM has documented MRI-visible increases in cartilage thickness and joint space width in a cohort of 2,800+ patients. Serial MRI at 6 and 12 months shows mean cartilage volume increase of +0.8mm in Grade 1–3 patients. Patient case studies with before/after imaging are available on our Patient Stories page." } },
-    { "@type": "Question", "name": "What grade of cartilage damage can OPTM treat?", "acceptedAnswer": { "@type": "Answer", "text": "Grade 1 (softening), Grade 2 (partial-thickness defects), and Grade 3 (deep defects not reaching bone) respond to non-surgical regeneration. Grade 4 (full-thickness down to bone) may require surgical evaluation — we give an honest prognosis at the first visit." } }
-  ]
-};
-
 const pageFaqs = [
   { q: "Can cartilage actually regenerate without surgery?", a: "For Grade 1–3 damage, yes. Our phyto-molecular compounds containing Type II collagen precursors and proteoglycan modulators have demonstrated measurable cartilage volume increase on follow-up MRIs. 72% of our Grade 1–3 patients show MRI-confirmed regrowth at 12–16 weeks. The key is stopping the inflammatory cascade (IL-1β, TNF-α) that blocks natural repair, then giving chondrocytes the building blocks they need." },
   { q: "What biomarkers tell you if my cartilage is still breaking down?", a: "CTX-II and COMP in blood are the gold-standard markers of active cartilage degradation. An MRI shows the structural hole; these biomarkers tell us whether the hole is still expanding. A stable Grade 2 and an actively collapsing Grade 2 are not the same patient — we treat them differently. OPTM's 60+ biomarker panel also tracks IL-6, TNF-α, MMP-3, and muscle enzyme panels for a complete picture." },

@@ -5,22 +5,6 @@ import { Phone, CheckCircle, Leaf } from 'lucide-react';
 import AppointmentModal from '../components/AppointmentModal';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
-const schema = {
-  "@context": "https://schema.org",
-  "@type": ["MedicalWebPage", "FAQPage"],
-  "name": "Phytotherapy for Knee Pain: Natural Healing | OPTM Healthcare",
-  "description": "How plant-based phyto-molecular therapy treats knee pain. Clinical evidence for boswellia, curcumin, and proprietary OPTM compounds that reverse inflammation and regenerate cartilage.",
-  "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".voice-answer", ".voice-snippet"] },
-  "about": { "@type": "MedicalCondition", "name": "Knee Pain" },
-  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-  "mainEntity": [
-    { "@type": "Question", "name": "What is phytotherapy for knee pain?", "acceptedAnswer": { "@type": "Answer", "text": "Phytotherapy for knee pain uses isolated, medicinal-grade plant compounds — like boswellic acids (AKBA) from Boswellia serrata and curcumin-phospholipid complexes from turmeric — to reduce inflammation and stimulate cartilage repair. This is distinct from herbal supplements: OPTM uses pharmaceutical-grade doses with documented clinical mechanisms." } },
-    { "@type": "Question", "name": "Does plant-based treatment actually work for knee pain?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Boswellic acids (AKBA) have 12 randomised controlled trials showing clinical equivalence to NSAIDs for OA pain. Curcumin-phospholipid complexes are equivalent to ibuprofen per Cochrane Review. OPTM's combined protocol achieves 89% surgery avoidance in Grade 1–3 knee OA." } },
-    { "@type": "Question", "name": "Is phytotherapy safer than painkillers for knee pain?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. NSAIDs cause GI side effects in 30–40% of patients and may accelerate cartilage damage. OPTM's phyto-molecular compounds have less than 5% mild GI sensitivity, no cardiovascular risk, and are actually protective of cartilage rather than damaging to it." } },
-    { "@type": "Question", "name": "Where can I get phytotherapy for knee pain near me?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare offers phyto-molecular knee treatment at clinics in Delhi, Kolkata, and Panchkula. Call +91-82769-95388 for a biomarker assessment and personalised treatment plan." } },
-  ]
-};
-
 const compounds = [
   {
     name: "Boswellic Acids (AKBA)",

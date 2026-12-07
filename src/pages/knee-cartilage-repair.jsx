@@ -6,15 +6,6 @@ import AppointmentModal from '../components/AppointmentModal';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { useLanguage } from '@/components/hooks/useLanguage';
-const schema = {
-  "@context": "https://schema.org",
-  "@type": "MedicalWebPage",
-  "name": "How to Regenerate Knee Cartilage Naturally – OPTM Healthcare",
-  "description": "Clinically proven methods to regenerate knee cartilage without surgery. Phyto-molecular therapy + AI biomarker guidance. 89% success rate at OPTM Healthcare.",
-  "about": { "@type": "MedicalCondition", "name": "Cartilage Damage", "icd10Code": "M94.2" },
-  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" }
-};
-
 const faqs = [
   { q: "Can cartilage actually grow back?", a: "Yes — chondrocytes (cartilage cells) remain active even in damaged joints. With the correct phyto-molecular stimulation and synovial environment, they resume matrix production. Our clinical results confirm measurable cartilage regrowth on repeat MRI in 72% of cases." },
   { q: "What's the difference between cartilage repair and regeneration?", a: "Repair (fibrocartilage) fills a defect with scar-like tissue — weaker than original. Regeneration (hyaline-like cartilage) restores near-original cartilage. Our protocol targets hyaline-like regeneration through chondrocyte activation." },

@@ -12,15 +12,6 @@ export default function ChronicBackPainTreatment() {
   const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
-  const symptoms = [
-    "Dull, aching pain that persists for 3 months or longer",
-    "Sharp, shooting pain that can radiate down the leg",
-    "Stiffness and difficulty moving or standing up straight",
-    "Pain that worsens with prolonged sitting or standing",
-    "Limited flexibility or range of motion of the back",
-    "Muscle aches and spasms"
-  ];
-
   const causes = [
     "Muscle or ligament strain from improper lifting or sudden movements",
     "Degenerative disc disease as discs lose cushioning",

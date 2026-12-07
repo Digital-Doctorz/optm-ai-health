@@ -33,15 +33,6 @@ const conditions = [
   },
 ];
 
-const schema = {
-  "@context": "https://schema.org",
-  "@type": "MedicalWebPage",
-  "name": "Knee Pain Treatment – OPTM Healthcare",
-  "description": "Non-surgical knee pain treatment covering osteoarthritis, bursitis, tendonitis, and cartilage damage. Clinics in Delhi, Kolkata, and Panchkula.",
-  "about": { "@type": "MedicalCondition", "name": "Knee Pain" },
-  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" }
-};
-
 export default function KneePainHub() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);

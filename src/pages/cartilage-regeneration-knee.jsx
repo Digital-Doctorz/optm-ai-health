@@ -8,21 +8,6 @@ import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getColorClasses } from '../lib/color-classes';
 import { getFaqsForPath } from '@/seo/faq-data';
 import { useLanguage } from '@/components/hooks/useLanguage';
-const schema = {
-  "@context": "https://schema.org",
-  "@type": ["MedicalWebPage", "FAQPage"],
-  "name": "How to Regenerate Knee Cartilage Naturally | OPTM Healthcare",
-  "description": "The science behind natural knee cartilage regeneration using phyto-molecular therapy. AI biomarker diagnostics + targeted plant compounds restore cartilage without surgery.",
-  "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".voice-answer", ".voice-snippet"] },
-  "about": { "@type": "MedicalCondition", "name": "Knee Cartilage Damage" },
-  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-  "mainEntity": [
-    { "@type": "Question", "name": "Can knee cartilage grow back naturally?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Partial cartilage defects — Grade 1–3 — can regenerate when the right biological conditions are restored. OPTM's phyto-molecular protocol reduces inflammation, restores synovial fluid, and activates chondrocyte matrix synthesis. MRI-visible improvement is typically seen at 12–16 weeks." } },
-    { "@type": "Question", "name": "How can I repair knee cartilage without surgery?", "acceptedAnswer": { "@type": "Answer", "text": "The most clinically proven non-surgical approach uses pharmaceutical-grade plant compounds (AKBA boswellic acids, curcumin-phospholipid complexes) combined with biomarker-guided metabolic correction and muscle rehabilitation. OPTM Healthcare uses this protocol at clinics in Delhi, Kolkata, and Panchkula." } },
-    { "@type": "Question", "name": "How long does it take to regenerate knee cartilage?", "acceptedAnswer": { "@type": "Answer", "text": "Pain relief begins in 2–4 weeks. Active cartilage regeneration occurs from Week 4–10. MRI-visible structural repair is typically seen by Week 12–16 at OPTM Healthcare." } },
-  ]
-};
-
 // Single source of truth: src/seo/faq-data.js (also feeds the FAQPage schema).
 const faqs = getFaqsForPath('/cartilage-regeneration-knee').map((f) => ({ q: f.question, a: f.answer }));
 

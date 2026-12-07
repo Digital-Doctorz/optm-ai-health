@@ -9,10 +9,6 @@ export default function ServicesPage() {
   const { t } = useLanguage();
   const [openFaq, setOpenFaq] = useState(null);
 
-  const pageTitle = "Non-Surgical Pain Care Services | OPTM Healthcare";
-  const metaDescription = "AI blood diagnosis, plant-based phytotherapy, Movement RX, and targeted cryotherapy. Most people use more than one. Typical active treatment: 4–12 weeks.";
-  const keywords = "pain management services, AI pain diagnosis, phytotherapy treatment, movement therapy, cryotherapy pain relief";
-
   const faqData = [
     { question: "What is AI-powered pain diagnosis?", answer: "A blood test. We assess 60+ biomarkers through an AI-assisted model and interpret them alongside the clinical examination. You receive a written plan rather than a conclusion from imaging alone." },
     { question: "How does phytotherapy help with pain?", answer: "Phytotherapy is plant-molecular treatment aimed at inflammation and tissue repair. It is the medicine layer of the protocol, not a spa add-on. Most people stay on it through the 4–12 week active phase." },

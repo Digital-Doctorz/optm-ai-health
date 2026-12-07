@@ -7,14 +7,6 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AnswerBlock from '@/components/AnswerBlock';
-const schema = {
-  "@context": "https://schema.org",
-  "@type": "MedicalWebPage",
-  "name": "Knee Tendonitis Treatment – OPTM Healthcare",
-  "description": "Non-surgical treatment for patellar tendonitis (Jumper's Knee) and quadriceps tendonitis. Phyto-molecular therapy accelerates tendon healing without cortisone.",
-  "about": { "@type": "MedicalCondition", "name": "Knee Tendonitis", "icd10Code": "M76.5" }
-};
-
 const faqs = [
   { q: "What's the difference between tendonitis and tendinopathy?", a: "Tendonitis is acute inflammation. Tendinopathy is chronic degeneration of the collagen, often with little inflammation left. We treat both, but the first weeks look different depending on which one you have." },
   { q: "Should I rest completely?", a: "No. Complete rest weakens the tendon. Relative rest: drop the jumping and sprinting, keep swimming or easy cycling, then add eccentric loading when the tissue can take it." },

@@ -7,15 +7,6 @@ import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getColorClasses } from '../lib/color-classes';
 import { getFaqsForPath } from '@/seo/faq-data';
-const schema = {
-  "@context": "https://schema.org",
-  "@type": "MedicalWebPage",
-  "name": "Can Knee Osteoarthritis Be Reversed Without Surgery?",
-  "description": "Evidence-based guide to managing knee osteoarthritis without surgery through phyto-molecular therapy and AI biomarker diagnostics. 89% knee-replacement avoidance in a 1,000+ patient cohort.",
-  "about": { "@type": "MedicalCondition", "name": "Knee Osteoarthritis", "icd10Code": "M17.9" },
-  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" }
-};
-
 // Single source of truth: src/seo/faq-data.js (also feeds the FAQPage schema).
 const faqs = getFaqsForPath('/knee-oa-reversal').map((f) => ({ q: f.question, a: f.answer }));
 

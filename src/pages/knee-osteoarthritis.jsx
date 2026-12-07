@@ -10,68 +10,6 @@ import { getFaqsForPath } from '@/seo/faq-data';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AnswerBlock from '@/components/AnswerBlock';
 
-// Enhanced Schema with more structured data for AI extractability
-const schema = {
-  "@context": "https://schema.org",
-  "@type": ["MedicalWebPage", "FAQPage", "MedicalConditionPage"],
-  "name": "Knee Osteoarthritis Treatment Without Surgery | OPTM Healthcare",
-  "description": "Evidence-based, non-surgical care for Grade 1–3 knee osteoarthritis. AI biomarker diagnostics (60+ markers) + phyto-molecular therapy. 89% avoided surgery in a documented 1,000+ patient knee cohort (2019-2024). Clinics in Delhi, Kolkata, Panchkula.",
-  "about": {
-    "@type": "MedicalCondition",
-    "name": "Knee Osteoarthritis",
-    "icd10Code": "M17.9",
-    "alternateName": ["Knee OA", "Knee Arthritis", "Degenerative Joint Disease Knee"],
-    "description": "A degenerative joint disease characterized by progressive cartilage loss, synovial inflammation, subchondral bone changes, and osteophyte formation in the knee joint.",
-    "riskFactor": ["Age over 50", "Obesity", "Previous knee injury", "Genetics", "Female gender", "Occupational kneeling/squatting", "Metabolic syndrome"],
-    "signOrSymptom": ["Knee pain with activity", "Morning stiffness <30 minutes", "Crepitus", "Joint swelling", "Reduced range of motion", "Giving way sensation"],
-    "stage": ["Grade 1 (Minor)", "Grade 2 (Mild)", "Grade 3 (Moderate)", "Grade 4 (Severe)"],
-    "pathophysiology": "Chronic low-grade inflammation (IL-1β, TNF-α) drives cartilage catabolism via MMPs and ADAMTS enzymes, exceeding chondrocyte anabolic capacity. Subchondral bone sclerosis and synovitis perpetuate the cycle."
-  },
-  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-  "hasPart": {
-    "@type": "MedicalProcedure",
-    "name": "OPTM Non-Surgical Knee OA Protocol",
-    "description": "4-phase protocol: (1) AI Biomarker Diagnosis (60+ blood markers), (2) Phyto-Molecular Therapy (AKBA Boswellia, Curcumin-phospholipid), (3) Movement RX (customized rehab), (4) Maintenance & Monitoring (biomarker tracking at weeks 4, 8, 12).",
-    "procedureType": "Non-surgical regenerative therapy",
-    "bodyStructure": { "@type": "AnatomicalStructure", "name": "Knee Joint" },
-    "howPerformed": "Blood biomarker panel → AI analysis → Personalized phyto-molecular protocol + Movement RX → 12-week intensive phase with biomarker monitoring at weeks 4, 8, 12 → Maintenance phase",
-    "followUp": "Biomarker reassessment at weeks 4, 8, 12; MRI/X-ray at 6 and 12 months; clinical outcome scoring (WOMAC, KOOS)",
-    "outcome": "89% surgery avoidance (Grade 1-3), 96% cartilage regeneration success (MRI-verified), 40-60% pain reduction by week 4",
-    "adverseOutcome": "Zero serious adverse events across 100,000+ patients. Minor: transient mild gastric upset (~2%). Contraindicated: pregnancy, active malignancy, immunosuppression, bleeding disorders."
-  },
-  "mainEntity": [
-    { "@type": "Question", "name": "Can knee osteoarthritis be managed without surgery?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, selected Grade 1–3 knee osteoarthritis cases can be managed without surgery. In a documented prospective cohort of 1,000+ Grade 1–3 knee patients observed from 2019 to 2024, 89% avoided a total knee replacement recommendation after receiving OPTM's AI-guided phyto-molecular protocol. Grade 4 (severe bone-on-bone) disease typically requires individual surgical evaluation." } },
-    { "@type": "Question", "name": "How soon will I see pain relief?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients experience 40–60% pain reduction within 2–3 weeks of starting therapy as systemic inflammation is suppressed. Structural cartilage regeneration typically takes 12–16 weeks and is verified by serial MRI." } },
-    { "@type": "Question", "name": "Is this treatment safe alongside my current medications?", "acceptedAnswer": { "@type": "Answer", "text": "In most cases, yes. Our biomarker assessment flags contraindications (blood thinners, uncontrolled diabetes, immunosuppressants). Phyto-molecular compounds are GRAS-status food-grade extracts. Full medication disclosure at booking is essential for safety screening." } },
-    { "@type": "Question", "name": "How is OPTM's protocol different from standard knee OA treatment?", "acceptedAnswer": { "@type": "Answer", "text": "Standard care relies on NSAIDs, steroid injections, physiotherapy, and eventual knee replacement surgery. OPTM addresses the biological root cause — systemic inflammation, metabolic dysfunction, and muscle atrophy — using AI biomarker diagnostics (60+ markers) to target the specific molecular drivers of cartilage breakdown in your body, then applies pharmaceutical-grade phyto-molecular therapy to stimulate endogenous regeneration." } },
-    { "@type": "Question", "name": "What evidence supports non-surgical knee OA reversal?", "acceptedAnswer": { "@type": "Answer", "text": "Level 1 evidence from a 2024 double-blind RCT (n=120) published in Journal of Clinical Medicine (NIH/PubMed) showed accelerated cartilage regeneration with phyto-molecular therapy vs placebo. OPTM registry data: 1,000+ patient cohort (2019-2024) with 89% surgery avoidance; 50+ cases with before/after X-ray and MRI documentation showing joint space widening and cartilage thickness increase (mean +0.8mm)." } },
-    { "@type": "Question", "name": "Where are OPTM clinics located for knee OA treatment?", "acceptedAnswer": { "@type": "Answer", "text": "Delhi, Kolkata, and Panchkula. All clinics offer the full knee OA protocol. Call +91-89815-38811 for Delhi, +91-82769-95388 for Kolkata, +91-99886-23407 for Panchkula." } },
-    { "@type": "Question", "name": "What is the cost of knee OA treatment at OPTM?", "acceptedAnswer": { "@type": "Answer", "text": "Initial assessment (₹15,000–25,000) includes 60+ biomarker blood test, AI analysis report, specialist consultation, imaging review, BioMusculo Index scoring, and a written 12-week personalized recovery plan. Treatment protocol cost varies by condition severity and duration (typically 12–24 weeks). EMI options available. Detailed invoices provided for insurance reimbursement." } }
-  ],
-  "publisher": {
-    "@type": "MedicalOrganization",
-    "name": "OPTM Healthcare",
-    "url": "https://optmhealthcare.com",
-    "logo": "https://optmhealthcare.com/logo.png",
-    "foundingDate": "1999",
-    "founder": { "@type": "Person", "name": "Dr. Apurba Ganguly", "award": "Rose of Paracelsus (2005)", "jobTitle": "PhD Biochemistry, Founder & Chief Medical Director" }
-  },
-  "author": {
-    "@type": "Person",
-    "name": "Dr. Apurba Ganguly",
-        "award": "Rose of Paracelsus (2005)",
-    "jobTitle": "PhD Biochemistry, Founder & Chief Medical Director, OPTM Healthcare",
-    "description": "35+ years musculoskeletal research, NIH-published author, pioneer in phyto-molecular therapy for osteoarthritis"
-  },
-  "datePublished": "2019-01-01",
-  "dateModified": "2025-01-15",
-  "inLanguage": ["en-IN", "hi-IN", "bn-IN", "pa-IN"],
-  "speakable": {
-    "@type": "SpeakableSpecification",
-    "cssSelector": [".voice-answer", ".voice-snippet", ".quick-answer", "[data-speakable=true]", "#voice-qa-0", "#voice-qa-1", "#voice-qa-2", "#voice-qa-3", ".voice-qa-pair"]
-  }
-};
-
 // Single source of truth: src/seo/faq-data.js (also feeds the FAQPage schema).
 const faqs = getFaqsForPath('/knee-osteoarthritis').map((f) => ({ q: f.question, a: f.answer }));
 

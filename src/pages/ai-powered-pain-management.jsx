@@ -8,23 +8,6 @@ import { getFaqsForPath } from '@/seo/faq-data';
 export default function AIPoweredPainManagementPage() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
-  const pageTitle = "AI-Powered Pain Management | Advanced Pain Diagnostics";
-  const metaDescription = "Discover how OPTM Healthcare's AI-powered diagnostics and biomarker testing uncover the true root cause of chronic pain with 97% accuracy. Book your assessment today.";
-  const keywords = "ai pain management, ai diagnostics, biomarker testing, muscle age, chronic pain diagnosis, advanced pain management";
-  
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "MedicalProcedure",
-    "name": "AI-Powered Pain Diagnostics",
-    "description": "A diagnostic workup using blood-biomarker analysis and pattern-matching software to identify biochemical drivers of chronic pain.",
-    "procedureType": "Diagnostic",
-    "medicalSpecialty": "PainMedicine",
-    "provider": {
-      "@type": "MedicalBusiness",
-      "name": "OPTM Healthcare"
-    }
-  };
-
   return (
     <div className="bg-white min-h-screen">
       {/* Hero Section */}

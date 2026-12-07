@@ -6,36 +6,6 @@ import AppointmentModal from '../components/AppointmentModal';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema } from '@/components/SpeakableSchema';
 import { useLanguage } from '@/components/hooks/useLanguage';
-const schema = {
-  "@context": "https://schema.org",
-  "@type": ["MedicalWebPage", "LocalBusiness", "FAQPage"],
-  "name": "Knee Pain Treatment Delhi – Non-Surgical | OPTM Healthcare",
-  "description": "Non-surgical knee pain treatment in Delhi (South Extension). AI biomarker diagnostics + phyto-molecular therapy. Same-week appointments. 89% surgery avoidance rate.",
-  "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".voice-answer", ".voice-snippet"] },
-  "about": { "@type": "MedicalCondition", "name": "Knee Pain" },
-  "areaServed": [
-    { "@type": "City", "name": "Delhi" },
-    { "@type": "City", "name": "Gurgaon" },
-    { "@type": "City", "name": "Noida" },
-    { "@type": "City", "name": "Faridabad" }
-  ],
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "South Extension Part 1",
-    "addressLocality": "New Delhi",
-    "addressRegion": "Delhi",
-    "postalCode": "110049",
-    "addressCountry": "IN"
-  },
-  "telephone": "+918420253297",
-  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-  "mainEntity": [
-    { "@type": "Question", "name": "Where is the best knee pain treatment clinic in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare's Delhi clinic is in South Extension Part 1, New Delhi (near AIIMS Metro). It is Delhi's leading non-surgical knee clinic, with 3,500+ knee patients treated, 89% surgery avoidance, and a 4.8-star Google rating. Call +91-84202-53297 for a same-week appointment." } },
-    { "@type": "Question", "name": "Can I get non-surgical knee treatment in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. OPTM Healthcare, South Extension, Delhi offers AI biomarker diagnostics and phyto-molecular therapy for knee osteoarthritis (Grade 1–3), bursitis, tendonitis, and cartilage damage. 89% of patients avoid surgery. Full assessment. Call +91-84202-53297." } },
-    { "@type": "Question", "name": "How do I find a knee pain specialist near me in Delhi?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare at South Extension, New Delhi is a specialist non-surgical knee clinic. Accessible from South Delhi, Noida, Gurgaon, and Faridabad. Metro: AIIMS or INA station. Call +91-84202-53297." } },
-  ]
-};
-
 const faqs = [
   { q: "Where is the best knee pain clinic in Delhi?", a: "OPTM Healthcare at F-38, Block-F, South Extension-1, New Delhi 110049. 3,500+ knee patients, 89% surgery avoidance, 4.8★ Google rating. Near AIIMS and INA metro. Call +91-89815-38811 or +91-84202-53297." },
   { q: "Can I avoid knee surgery with treatment in Delhi?", a: "Often, yes. 89% of people sent to us for knee replacement at the South Extension clinic did not need the operation. AI biomarkers plus phyto-molecular therapy. Call +91-84202-53297 for a same-week assessment." },

@@ -6,22 +6,6 @@ import AppointmentModal from '../components/AppointmentModal';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getColorClasses } from '../lib/color-classes';
-const schema = {
-  "@context": "https://schema.org",
-  "@type": ["MedicalWebPage", "FAQPage"],
-  "name": "Ultimate Guide to Non-Surgical Knee Pain Relief – OPTM Healthcare",
-  "description": "Guide to avoiding knee replacement. Covers OA, bursitis, tendonitis, cartilage damage, and OPTM's non-surgical protocol.",
-  "speakable": { "@type": "SpeakableSpecification", "cssSelector": ["h1", ".voice-answer", ".voice-snippet"] },
-  "about": { "@type": "MedicalCondition", "name": "Knee Pain" },
-  "medicalAudience": { "@type": "MedicalAudience", "audienceType": "Patient" },
-  "mainEntity": [
-    { "@type": "Question", "name": "What is the best non-surgical treatment for knee pain?", "acceptedAnswer": { "@type": "Answer", "text": "The most effective non-surgical knee treatment combines AI biomarker diagnostics with phyto-molecular therapy and targeted muscle rehabilitation. OPTM Healthcare's protocol achieves 89% surgery avoidance in Grade 1–3 knee osteoarthritis patients." } },
-    { "@type": "Question", "name": "Can I really avoid knee replacement surgery?", "acceptedAnswer": { "@type": "Answer", "text": "In 89% of OPTM cases, yes. Grade 1–3 osteoarthritis is reliably reversed with phyto-molecular therapy. Only Grade 4 with complete bone-on-bone contact may require surgery." } },
-    { "@type": "Question", "name": "How long does non-surgical knee treatment take?", "acceptedAnswer": { "@type": "Answer", "text": "Most patients feel 40–60% pain relief within 2–3 weeks. Full reversal of moderate OA typically takes 12–16 weeks of consistent therapy." } },
-    { "@type": "Question", "name": "Where can I get non-surgical knee treatment near me in India?", "acceptedAnswer": { "@type": "Answer", "text": "OPTM Healthcare has non-surgical knee clinics in Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11). Call +91-82769-95388 for a same-week appointment." } },
-  ]
-};
-
 const clusterPages = [
   { href: "/knee-oa-natural-treatment", title: "Can Knee OA Be Reversed Naturally?", desc: "Evidence that Grade 1–3 osteoarthritis can be reversed without surgery or steroids.", tag: "Most Popular" },
   { href: "/cartilage-regeneration-knee", title: "How to Regenerate Knee Cartilage", desc: "The science behind cartilage regrowth and the phyto-molecular compounds that trigger it.", tag: "Science Deep-Dive" },
