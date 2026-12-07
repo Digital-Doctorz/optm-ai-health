@@ -9,6 +9,7 @@ import PhysicianSchema from '@/components/PhysicianSchema';
 import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import { getColorClasses } from '../lib/color-classes';
 import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
+import { getFaqsForPath } from '@/seo/faq-data';
 
 // Enhanced Schema with comprehensive AI extractability
 const enhancedSchema = {
@@ -840,13 +841,7 @@ export default function AIPoweredDiagnosisPage() {
         </div>
       </section>
 
-      <VoiceSearchQA
-        questions={[
-          { question: "Why do MRI and X-rays miss the cause of my pain?", answer: "MRI and X-ray show bones, discs, and gross structural damage. They cannot detect muscle enzyme levels, cytokine panels, inflammatory biomarkers, or muscle biological age — the actual biochemical drivers of 80% of chronic musculoskeletal pain. OPTM's biomarker panel captures what imaging cannot." },
-          { question: "How much does an OPTM AI biomarker assessment cost?", answer: "OPTM's biomarker assessment includes the full 60+ marker panel, software analysis, a pain-specialist consult, and a written treatment plan." },
-          { question: "Is the AI diagnosis available at all OPTM clinics?", answer: "Yes. OPTM's AI diagnostic system is available at all three clinics — Delhi (South Extension), Kolkata (Gariahat), and Panchkula (Sector 11)." }
-        ]}
-      />
+      <VoiceSearchQA questions={getFaqsForPath('/ai-powered-diagnosis')} />
 
       {/* CTA Section */}
       <section className="py-16 bg-gradient-to-r from-purple-700 to-blue-700">

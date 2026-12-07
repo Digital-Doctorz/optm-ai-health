@@ -1230,7 +1230,7 @@ export const FAQ_BY_PATH = {
       answer: 'A 10–12 hour fast is recommended for accurate metabolic and inflammatory marker readings. Water is permitted. Our team will provide full preparation instructions when you book.',
     },
   ],
-  '/aipowereddiagnosis': [
+  '/ai-powered-diagnosis': [
     {
       question: 'What is AI-powered pain diagnosis?',
       answer: 'OPTM\'s AI diagnostic system analyses 60+ blood biomarkers — including inflammatory cytokines, muscle enzymes, and metabolic markers — using machine learning to identify the precise root cause of chronic pain. It achieves 97% diagnostic accuracy by cross-referencing your profile against 1.2 lakh+ patient cases.',
