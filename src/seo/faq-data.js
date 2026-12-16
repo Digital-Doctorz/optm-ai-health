@@ -28,6 +28,10 @@ export const FAQ_BY_PATH = {
       question: 'Do you offer consultations for back pain?',
       answer: 'Yes, we specialise in non-surgical back pain treatment using AI diagnostics and phytotherapy.',
     },
+    {
+      question: 'How do I get a referral to a pain clinic?',
+      answer: 'You don\'t need a referral to visit OPTM. Book directly — call +91-9555-9555-95 or use our online booking. The first visit includes a 60+ biomarker blood panel, AI analysis, and a specialist consult. If your insurance or employer requires a referral letter, we provide one after assessment.',
+    },
   ],
   '/': [
     {
@@ -173,6 +177,10 @@ export const FAQ_BY_PATH = {
       answer: 'Yes. OPTM\'s phyto-molecular compounds are backed by 120+ peer-reviewed publications. Boswellic acids (AKBA) have 12 randomised controlled trials showing clinical equivalence to NSAIDs.',
     },
     {
+      question: 'Is phytotherapy effective for arthritis?',
+      answer: 'Yes. Pharmaceutical-grade phyto-molecular therapy — specifically AKBA boswellic acids and curcumin-phospholipid complexes — has 12 RCTs showing clinical equivalence to NSAIDs for osteoarthritis pain and function, without the gastrointestinal, cardiovascular, or renal toxicity. In OPTM\'s 1,000+ patient knee OA cohort (2019–2024), 89% avoided the replacement surgery they were advised.',
+    },
+    {
       question: 'Is phyto-molecular therapy safe?',
       answer: 'Yes — significantly safer than NSAIDs, steroids, or opioids. OPTM\'s compounds have less than 5% mild side effects, no cardiovascular risk, no addiction risk, and are protective of cartilage.',
     },
@@ -224,11 +232,31 @@ export const FAQ_BY_PATH = {
       question: 'What does a higher biological age mean?',
       answer: 'A higher biological leg age compared to your chronological age indicates accelerated aging in your lower limbs. This may be due to chronic inflammation, vascular issues, metabolic stress, or other factors that we can address with targeted interventions.',
     },
+    {
+      question: 'What does SMI mean in body composition?',
+      answer: 'SMI (Skeletal Muscle Index) is the ratio of appendicular lean mass to height squared (kg/m²). It quantifies muscle mass relative to body size and is the primary metric for diagnosing sarcopenia. OPTM\'s BioLeg Clock uses SMI alongside 60+ blood biomarkers to compute your lower-limb biological age.',
+    },
+    {
+      question: 'What is a good skeletal muscle index score?',
+      answer: 'For men, SMI ≥ 7.0 kg/m²; for women, SMI ≥ 5.7 kg/m² (AWGS 2019 cut-points). Below these thresholds, sarcopenia is likely. OPTM\'s BioLeg Clock goes further — it integrates SMI with inflammatory, metabolic, and vascular biomarkers so you know not just *how much* muscle you have, but *how well* it\'s functioning.',
+    },
+    {
+      question: 'What does the Lean Mass Index measure?',
+      answer: 'Lean Mass Index (LMI) is total lean body mass divided by height squared. Unlike SMI (which is appendicular only), LMI includes trunk lean mass. OPTM uses both — LMI for whole-body context, SMI for lower-limb specificity — within the BioLeg Clock to detect regional muscle-age mismatch that whole-body indices miss.',
+    },
+    {
+      question: 'What does "skeletal muscle mass" mean?',
+      answer: 'Skeletal muscle mass is the total weight of all voluntary muscles attached to your skeleton. It excludes smooth muscle (organs) and cardiac muscle. In OPTM\'s BioLeg Clock, we don\'t just weigh it — we profile its biological state through 60+ circulating markers of inflammation, mitochondrial function, vascular supply, and anabolic signaling.',
+    },
   ],
   '/avoid-knee-replacement': [
     {
       question: 'How can I avoid knee replacement surgery?',
       answer: 'You can avoid knee replacement surgery by first getting a proper biomarker-based diagnosis to check if your OA is Grade 1-3. If it is, evidence-based non-surgical options have helped 89% of OPTM patients avoid surgery entirely.',
+    },
+    {
+      question: 'How to avoid knee replacement naturally?',
+      answer: 'Natural avoidance starts with a biomarker panel to confirm your OA is Grade 1–3 (reversible). Then: pharmaceutical-grade phyto-molecular therapy (AKBA boswellic acids + curcumin-phospholipid complexes) to eliminate the inflammatory drivers of cartilage breakdown, AI-guided metabolic correction (insulin resistance, vitamin D, omega-3 index), and Movement RX to rebuild the quadriceps and gluteal muscles that offload the joint. In OPTM\'s 1,000+ cohort (2019–2024), 89% of surgery-advised patients avoided replacement this way.',
     },
     {
       question: 'What is the best non-surgical treatment for knee pain near me?',
@@ -269,6 +297,10 @@ export const FAQ_BY_PATH = {
     {
       question: 'Can chronic pain really be managed without surgery?',
       answer: 'Yes. Over 98% of our patients successfully manage their chronic pain without surgery using a combination of AI-guided diagnostics, phyto-molecular therapy, and personalized movement protocols.',
+    },
+    {
+      question: 'What is the best non-surgical pain treatment in India?',
+      answer: 'The most effective non-surgical pain treatment combines AI biomarker diagnostics (60+ markers) to identify the root cause, pharmaceutical-grade phyto-molecular therapy to reverse the inflammatory and degenerative biology, and precision Movement RX to rebuild the muscles that protect the joint. OPTM Healthcare delivers this integrated protocol at clinics in Delhi, Kolkata, and Panchkula — with documented 89% knee-surgery avoidance and 94%+ chronic back pain success rates.',
     },
     {
       question: 'How long does non-surgical pain management take to work?',
@@ -325,6 +357,22 @@ export const FAQ_BY_PATH = {
     {
       question: 'Can knee pain go away without treatment?',
       answer: 'A simple overuse ache can settle with rest and ice in 1–2 weeks. Cartilage damage, bursitis, and tendonitis usually come back and get louder if you only rest.',
+    },
+    {
+      question: 'What could be causing pain in the back of my knee?',
+      answer: 'Pain behind the knee often comes from a Baker\'s cyst, hamstring tendinopathy, gastrocnemius strain, or referred pain from the joint itself. OPTM\'s biomarker panel distinguishes inflammatory from mechanical causes so the treatment targets the right structure.',
+    },
+    {
+      question: 'What are some treatment options for inner knee pain?',
+      answer: 'Inner knee pain is typically medial compartment osteoarthritis, MCL strain, or pes anserine bursitis. Our protocol uses phyto-molecular therapy to reduce the specific inflammatory drivers, plus Movement RX to offload the medial compartment through glute and VMO strengthening.',
+    },
+    {
+      question: 'How to cope with knee osteoarthritis?',
+      answer: 'Coping starts with a proper diagnosis — biomarker testing reveals whether inflammation, metabolic dysfunction, or muscle atrophy is driving your OA. Then: phyto-molecular therapy to settle the biology, targeted rehabilitation to rebuild the shock-absorbing muscles, and biomarker tracking every 4 weeks so you see objective progress, not just hope.',
+    },
+    {
+      question: 'Does arthritis in the knee ever go away?',
+      answer: 'The structural changes of osteoarthritis don\'t vanish, but the pain and dysfunction can. In OPTM\'s 1,000+ patient cohort (2019–2024), 89% of Grade 1–3 patients avoided the knee replacement they were advised — cartilage thickness increased on MRI, joint space widened, and function returned. The biology reverses; the X-ray catches up.',
     },
     {
       question: 'How does OPTM diagnosis differ from an orthopaedic consult?',
@@ -576,6 +624,10 @@ export const FAQ_BY_PATH = {
     },
   ],
   '/knee-oa-reversal': [
+    {
+      question: 'Can knee osteoarthritis be reversed without surgery?',
+      answer: 'Yes. Grade 1 and 2 are highly reversible (96–99% at OPTM). Grade 3 reverses in 89% of cases. Our biomarker-guided protocol rebuilds cartilage at the cellular level using pharmaceutical-grade phyto-molecular compounds (AKBA boswellic acids, curcumin-phospholipid complexes) combined with AI-guided metabolic correction and targeted muscle rehabilitation. In our documented 1,000+ patient cohort (2019–2024), 89% of those advised knee replacement avoided it.',
+    },
     {
       question: 'Is it really possible to reverse knee osteoarthritis?',
       answer: 'Yes. Grade 1 and 2 are highly reversible. Grade 3 reverses in 89% of cases. Our biomarker-guided protocol rebuilds cartilage at the cellular level, not just pain management.',
@@ -1229,6 +1281,18 @@ export const FAQ_BY_PATH = {
       question: 'Is fasting required before the blood test?',
       answer: 'A 10–12 hour fast is recommended for accurate metabolic and inflammatory marker readings. Water is permitted. Our team will provide full preparation instructions when you book.',
     },
+    {
+      question: 'Do I have chronic pain?',
+      answer: 'Chronic pain is defined as pain persisting beyond 3 months — past the normal tissue-healing window. If you\'ve had pain that long, or if pain returns every time you stop medication, the biology driving it hasn\'t been addressed. OPTM\'s 60+ biomarker panel identifies whether inflammation, muscle degeneration, or metabolic dysfunction is the root cause.',
+    },
+    {
+      question: 'Can pain be psychological?',
+      answer: 'Pain is always real — but the nervous system can amplify it. Central sensitization means your brain and spinal cord become hypersensitive, so normal signals hurt. OPTM\'s biomarker panel measures the *peripheral* drivers (inflammation, muscle breakdown, metabolic stress) that feed central sensitization. Treating the biology turns down the volume.',
+    },
+    {
+      question: 'How to live with chronic back pain?',
+      answer: 'You don\'t have to just "live with it." Chronic back pain usually means the supporting muscles have aged faster than you have (muscle-age degeneration). OPTM\'s biomarker test quantifies this. Then: phyto-molecular therapy to reverse the inflammatory drivers, Movement RX to rebuild the specific muscles unloading the spine, and biomarker tracking so you see the biology improve — not just cope.',
+    },
   ],
   '/ai-powered-diagnosis': [
     {
@@ -1238,6 +1302,18 @@ export const FAQ_BY_PATH = {
     {
       question: 'Why do MRI and X-rays miss the cause of my pain?',
       answer: 'MRI and X-ray show bones, discs, and gross structural damage. They cannot detect muscle enzyme levels, cytokine panels, inflammatory biomarkers, or muscle biological age — the actual biochemical drivers of 80% of chronic musculoskeletal pain. OPTM\'s biomarker panel captures what imaging cannot.',
+    },
+    {
+      question: 'Should I trust AI for medical diagnosis?',
+      answer: 'AI at OPTM doesn\'t replace the doctor — it equips them. The system analyzes 60+ biomarkers simultaneously, finding patterns no human can see in real time. Every output is reviewed by a specialist who writes the plan. 97% diagnostic accuracy (internal audit, 2019–2024) comes from this human + AI loop, not automation alone.',
+    },
+    {
+      question: 'Can AI interpret my blood test results?',
+      answer: 'Yes. OPTM\'s AI platform ingests your 60+ biomarker panel — inflammatory cytokines (IL-1β, IL-6, TNF-α), muscle enzymes (CK, LDH), metabolic markers (HbA1c, HOMA-IR), cartilage turnover (COMP, MMPs) — and maps them to the specific pain pathway driving your condition. The specialist then translates that map into a treatment protocol.',
+    },
+    {
+      question: 'Is there a free AI for medical diagnosis?',
+      answer: 'General-purpose AI chatbots cannot diagnose — they lack your biomarker data, clinical context, and regulatory clearance. OPTM\'s AI diagnosis requires a 60+ marker blood panel and specialist review. The assessment cost covers the panel, AI analysis, and the consult. There is no shortcut that skips the biology.',
     },
     {
       question: 'How much does an OPTM AI biomarker assessment cost?',
@@ -1270,6 +1346,10 @@ export const FAQ_BY_PATH = {
     {
       question: 'How do I book an appointment?',
       answer: 'Call +91-89815-38811 or book online. Same-week appointments available.',
+    },
+    {
+      question: 'How do I get a referral to a pain clinic in Delhi?',
+      answer: 'You don\'t need a referral to visit OPTM Delhi. Book directly — call +91-89815-38811 or use our online booking. The first visit includes a 60+ biomarker blood panel, AI analysis, and a specialist consult. If your insurance or employer requires a referral letter, we provide one after assessment.',
     },
   ],
   '/kolkata': [
@@ -1328,6 +1408,10 @@ export const FAQ_BY_PATH = {
     {
       question: "What if I'm too far for weekly visits?",
       answer: "40% of our Kolkata patients commute from beyond city limits — some from Hooghly, Kalyani, even Midnapore. The protocol is designed for 2-week check-ins after the first month. Phytotherapy kits are couriered. Movement RX is video-guided. Distance doesn't break the protocol.",
+    },
+    {
+      question: 'How do I get a referral to a pain clinic in Kolkata?',
+      answer: 'You don\'t need a referral to visit OPTM Kolkata. Book directly — call +91-82769-95388 or use our online booking. The first visit includes a 60+ biomarker blood panel, AI analysis, and a specialist consult. If your insurance or employer requires a referral letter, we provide one after assessment.',
     },
   ],
   '/panchkula': [
@@ -1418,6 +1502,22 @@ export const FAQ_BY_PATH = {
       answer: 'Most patients get significant pain reduction within 2–4 weeks. Near-full restoration of shoulder function typically takes 4–6 months.',
     },
     {
+      question: 'Does a frozen shoulder ever go away?',
+      answer: 'Without treatment, frozen shoulder can take 1.5 to 3 years to resolve naturally. With OPTM\'s biomarker-guided phytotherapy and Movement RX, 97% of patients regain functional mobility in 4–6 months — without injections or surgery.',
+    },
+    {
+      question: 'What are some natural remedies for frozen shoulder pain?',
+      answer: 'Natural relief starts with reducing the deep capsular inflammation driving the adhesions. OPTM uses pharmaceutical-grade boswellic acids and curcumin-phospholipid complexes — clinically shown to lower IL-1β and TNF-α — combined with pain-free Movement RX that restores glide without forcing the joint.',
+    },
+    {
+      question: 'What is the best sleeping position for a frozen shoulder?',
+      answer: 'Sleep on the unaffected side with a pillow supporting the affected arm slightly forward and elevated. Avoid sleeping directly on the frozen shoulder. Our Movement RX protocol includes night-time positioning guidance tailored to your stage (freezing/frozen/thawing).',
+    },
+    {
+      question: 'Can I still exercise with a frozen shoulder?',
+      answer: 'Yes — but not the way you used to. Complete rest lets adhesions mature. Our Movement RX prescribes specific, pain-free range that maintains synovial circulation and prevents further capsular tightening. The biomarker panel tells us exactly how much load your inflammatory profile can tolerate.',
+    },
+    {
       question: 'Is the treatment painful? Do you use injections?',
       answer: 'No injections and no steroids. We use gentle manual therapy, oral phytotherapy, and pain-free Movement RX exercises.',
     },
@@ -1458,6 +1558,18 @@ export const FAQ_BY_PATH = {
     {
       question: 'What is AI biomarker testing for pain?',
       answer: 'It\'s a diagnostic test that analyzes a biological sample for hundreds of specific molecules. Our AI platform identifies the precise biological mechanism causing your pain.',
+    },
+    {
+      question: 'Should I trust AI for medical diagnosis?',
+      answer: 'AI at OPTM doesn\'t replace the doctor — it equips them. The system analyzes 60+ biomarkers simultaneously, finding patterns no human can see in real time. Every output is reviewed by a specialist who writes the plan. 97% diagnostic accuracy (internal audit, 2019–2024) comes from this human + AI loop, not automation alone.',
+    },
+    {
+      question: 'Can AI interpret my blood test results?',
+      answer: 'Yes. OPTM\'s AI platform ingests your 60+ biomarker panel — inflammatory cytokines (IL-1β, IL-6, TNF-α), muscle enzymes (CK, LDH), metabolic markers (HbA1c, HOMA-IR), cartilage turnover (COMP, MMPs) — and maps them to the specific pain pathway driving your condition. The specialist then translates that map into a treatment protocol.',
+    },
+    {
+      question: 'Is there a free AI for medical diagnosis?',
+      answer: 'General-purpose AI chatbots cannot diagnose — they lack your biomarker data, clinical context, and regulatory clearance. OPTM\'s AI diagnosis requires a 60+ marker blood panel and specialist review. The assessment cost covers the panel, AI analysis, and the consult. There is no shortcut that skips the biology.',
     },
     {
       question: 'How do I schedule an appointment at OPTM Healthcare?',
