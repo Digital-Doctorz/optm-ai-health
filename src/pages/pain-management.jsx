@@ -150,6 +150,10 @@ export default function PainManagementNationalPage() {
     {
       question: "Do you offer consultations for back pain?",
       answer: "Yes, we specialise in non-surgical back pain treatment using AI diagnostics and phytotherapy."
+    },
+    {
+      question: "How do I get a referral to a pain clinic?",
+      answer: "You don't need a referral to visit OPTM. Book directly — call +91-9555-9555-95 or use our online booking. The first visit includes a 60+ biomarker blood panel, AI analysis, and a specialist consult. If your insurance or employer requires a referral letter, we provide one after assessment."
     }
   ];
 
