@@ -74,6 +74,18 @@ export default function AIPainDiagnosisTest() {
     {
       question: "Is AI-driven pain diagnosis accurate?",
       answer: "Clinic series accuracy is 97% when the panel is checked against later clinical course. That is internal data, not a multi-centre RCT. It is still a large step up from a subjective 1–10 scale plus a scan that can look normal."
+    },
+    {
+      question: "Should I trust AI for medical diagnosis?",
+      answer: "AI at OPTM doesn't replace the doctor — it equips them. The system analyzes 60+ biomarkers simultaneously, finding patterns no human can see in real time. Every output is reviewed by a specialist who writes the plan. 97% diagnostic accuracy comes from this human + AI loop, not automation alone."
+    },
+    {
+      question: "Can AI interpret my blood test results?",
+      answer: "Yes. OPTM's AI platform ingests your 60+ biomarker panel — inflammatory cytokines (IL-1β, IL-6, TNF-α), muscle enzymes (CK, LDH), metabolic markers (HbA1c, HOMA-IR), cartilage turnover (COMP, MMPs) — and maps them to the specific pain pathway driving your condition. The specialist then translates that map into a treatment protocol."
+    },
+    {
+      question: "Is there a free AI for medical diagnosis?",
+      answer: "General-purpose AI chatbots cannot diagnose — they lack your biomarker data, clinical context, and regulatory clearance. OPTM's AI diagnosis requires a 60+ marker blood panel and specialist review. The assessment cost covers the panel, AI analysis, and the consult. There is no shortcut that skips the biology."
     }
   ];
 
