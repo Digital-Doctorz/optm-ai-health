@@ -45,7 +45,7 @@ export const CLINICS = {
     whatsapp: '919555955595',
     email: 'delhi@optmhealthcare.com',
     geo: { latitude: '28.5711', longitude: '77.2195' },
-    hours: { opens: '10:00', closes: '19:00' },
+    hours: { opens: '11:00', closes: '17:30' },
     mapUrl: 'https://maps.google.com/?q=OPTM+Healthcare+South+Extension+Delhi',
     rating: { ratingValue: '4.9', reviewCount: '2000' },
     areaServed: [
@@ -86,7 +86,7 @@ export const CLINICS = {
     whatsapp: '919555955595',
     email: 'kolkata@optmhealthcare.com',
     geo: { latitude: '22.5726', longitude: '88.3639' },
-    hours: { opens: '10:00', closes: '20:00' },
+    hours: { opens: '10:00', closes: '18:00' },
     mapUrl: 'https://maps.google.com/?q=OPTM+Healthcare+Gariahat+Kolkata',
     rating: { ratingValue: '4.9', reviewCount: '2000' },
     // City-wide coverage: the clinic is in Gariahat, but the practice serves
@@ -140,7 +140,7 @@ export const CLINICS = {
     whatsapp: '919555955595',
     email: 'panchkula@optmhealthcare.com',
     geo: { latitude: '30.6942', longitude: '76.8606' },
-    hours: { opens: '09:30', closes: '18:30' },
+    hours: { opens: '09:30', closes: '19:00' },
     mapUrl: 'https://maps.google.com/?q=OPTM+Healthcare+Panchkula+Sector+11',
     rating: { ratingValue: '4.9', reviewCount: '2000' },
     areaServed: [
