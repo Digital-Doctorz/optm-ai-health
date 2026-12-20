@@ -144,6 +144,26 @@ export default function Kolkata() {
             </>
           }
         />
+        {/* ── Optum misspelling capture (search intent for "Optum Kolkata") ── */}
+        <section className="py-8 bg-gray-50 border-t border-gray-200" aria-labelledby="optum-notice-heading">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex items-start gap-4">
+              <span className="text-emerald-600 flex-shrink-0 mt-0.5">&#10003;</span>
+              <div>
+                <h3 id="optum-notice-heading" className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-1">
+                  Searching for &ldquo;Optum Kolkata&rdquo;?
+                </h3>
+                <p className="text-sm text-gray-700 leading-relaxed">
+                  You may have seen &ldquo;Optum&rdquo; — OPTM Healthcare is a different, independent
+                  non-surgical pain clinic in Kolkata at 145 Rash Behari Avenue, Gariahat. We treat knee,
+                  back and joint pain without surgery using AI biomarker diagnostics and phyto-molecular
+                  therapy. OPTM does not accept Optum insurance and is not affiliated with Optum.
+                  Book your assessment at +91-82769-95388.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
 
         {/* ── TRUST BAR: National & International Accreditations ── */}
         <ErrorBoundary>

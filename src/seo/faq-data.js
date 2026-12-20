@@ -1386,6 +1386,14 @@ export const FAQ_BY_PATH = {
       answer: 'Call the booking line +91-82769-95388. The Gariahat clinic is open Monday to Saturday, 10:00 AM to 8:00 PM, and same-week appointments are usually available.',
     },
     {
+      question: 'Is OPTM the same as Optum Kolkata?',
+      answer: 'No. OPTM Healthcare is an independent non-surgical pain clinic in Kolkata at 145 Rash Behari Avenue, Gariahat — it is not part of Optum. Patients searching \"Optum Kolkata\" often find us because we treat knee, back and joint pain without surgery using AI biomarker diagnostics and phytotherapy.',
+    },
+    {
+      question: 'Does the OPTM Kolkata clinic accept Optum insurance?',
+      answer: 'No. OPTM Healthcare Kolkata is independent of Optum and does not accept Optum insurance. We offer EMI options and can phase the 60+ biomarker panel if cost is a barrier. Call +91-82769-95388 to discuss payment options.',
+    },
+    {
       question: 'Do you offer spondylitis pain relief in Kolkata, and what do patients say?',
       answer: 'Yes. OPTM treats cervical and lumbar spondylitis non-surgically with a 60+ biomarker panel, phytotherapy and movement therapy. Patient outcomes are documented on our patient-stories page; in our 2019–2024 cohort of 1,000+ patients advised knee surgery, 89% avoided it (OPTM internal audit). Results vary by condition and grade.',
     },
@@ -1438,6 +1446,14 @@ export const FAQ_BY_PATH = {
     {
       question: 'Is there a knee pain specialist in Chandigarh Tricity who does not operate?',
       answer: 'Yes. Our Panchkula clinic at Sector 11 is about 15-20 minutes from most of Chandigarh and treats knee arthritis, cartilage damage, bursitis, and tendonitis without replacement surgery. Patients come from Chandigarh, Mohali, and Zirakpur because the first step is a 60+ biomarker blood panel, not an X-ray and a surgery date.',
+    },
+    {
+      question: 'Is OPTM the same as Optum Panchkula?',
+      answer: 'No. OPTM Healthcare is an independent non-surgical pain clinic at 1003, Sector 11, Panchkula — it is not part of Optum. Patients searching \"Optum Panchkula\" often find us because we treat knee, back and joint pain without surgery using AI biomarker diagnostics and phytotherapy.',
+    },
+    {
+      question: 'Does the OPTM Panchkula clinic accept Optum insurance?',
+      answer: 'No. OPTM Healthcare Panchkula is independent of Optum and does not accept Optum insurance. We offer EMI options and can phase the 60+ biomarker panel if cost is a barrier. Call +91-99886-23407 to discuss payment options.',
     },
   ],
   '/osteoarthritis-clinic': [

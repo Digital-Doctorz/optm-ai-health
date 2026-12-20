@@ -6,20 +6,11 @@ import AppointmentModal from '../components/AppointmentModal';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import { SpeakableSchema } from '@/components/SpeakableSchema';
 import { useLanguage } from '@/components/hooks/useLanguage';
-const faqs = [
-  { q: "Where is the best knee pain clinic in Delhi?", a: "OPTM Healthcare at F-38, Block-F, South Extension-1, New Delhi 110049. 3,500+ knee patients, 89% surgery avoidance, 4.8★ Google rating. Near AIIMS and INA metro. Call +91-89815-38811 or +91-84202-53297." },
-  { q: "Can I avoid knee surgery with treatment in Delhi?", a: "Often, yes. 89% of people sent to us for knee replacement at the South Extension clinic did not need the operation. AI biomarkers plus phyto-molecular therapy. Call +91-84202-53297 for a same-week assessment." },
-  { q: "Where is the OPTM knee pain clinic in Delhi?", a: "F-38, Block-F, South Extension-1, New Delhi 110049. South Delhi, Central Delhi, Gurgaon, and Noida all reach us. Metro: AIIMS or INA." },
-  { q: "How quickly can I get an appointment for knee pain in Delhi?", a: "Usually within 2–4 working days. If it is urgent, call +91-8420-253-297." },
-  { q: "What knee conditions do you treat at the Delhi clinic?", a: "Non-surgical knees: osteoarthritis (Grade 1–3), bursitis, tendonitis, cartilage damage, ligament inflammation, and pain that stayed after an injury." },
-  { q: "Is this different from physiotherapy clinics in Delhi?", a: "Yes. Physio treats the ache. We run 60+ biomarker tests to find the biology underneath, then use phyto-molecular compounds on that — not another heat-and-exercise sheet." },
-  { q: "Do you offer home visits for knee pain treatment in Delhi?", a: "The first diagnostic tests need to be in clinic. Later, some compounds can be delivered and movement work done at home." },
-];
+import PageFAQ from '@/components/PageFAQ';
 
 export default function KneePainTreatmentDelhi() {
   const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
-  const [openFaq, setOpenFaq] = useState(null);
 
   return (
     <div className="min-h-screen bg-white">
@@ -43,6 +34,25 @@ export default function KneePainTreatmentDelhi() {
             <p className="text-xl text-green-100 max-w-3xl mx-auto mb-8">
               Stairs, a grind, a knee that will not last a market walk. We test the biology, then treat that. 89% of patients skip replacement. Every OPTM clinic offers the same protocol.
             </p>
+            {/* Optum misspelling capture (search intent for "Optum Knee Pain") */}
+            <section className="py-8 bg-gray-50 border-t border-gray-200" aria-labelledby="optum-notice-heading">
+              <div className="max-w-4xl mx-auto px-4">
+                <div className="flex items-start gap-4">
+                  <span className="text-emerald-600 flex-shrink-0 mt-0.5">&#10003;</span>
+                  <div>
+                    <h3 id="optum-notice-heading" className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-1">
+                      Searching for &ldquo;Optum Knee Pain&rdquo;?
+                    </h3>
+                    <p className="text-sm text-gray-700 leading-relaxed">
+                      You may have seen &ldquo;Optum&rdquo; — Knee Pain Treatment Without Surgery | AI biomarker diagnostics and phyto-molecular therapy. OPTM Healthcare does not accept Optum insurance and is not affiliated with Optum.
+                      Book your assessment at +91-89815-38811.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            {/* Stats */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => window.location.href = 'tel:+919555955595'} className="bg-white text-green-700 px-8 py-4 rounded-full font-bold text-lg hover:bg-green-50 transition-all shadow-lg">
                 {t('footer.callToBookAssessment')}
@@ -174,22 +184,11 @@ export default function KneePainTreatmentDelhi() {
       </section>
 
       {/* FAQs */}
-      <section className="py-16 bg-white">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-3xl font-bold text-center text-gray-900 mb-10">Delhi Clinic FAQs</h2>
-          <div className="space-y-4">
-            {faqs.map((faq, i) => (
-              <div key={i} className="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden">
-                <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-100 transition-colors flex justify-between items-center">
-                  {faq.q}
-                  <span className="text-green-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
-                </button>
-                <div hidden={openFaq !== i} className="px-6 pb-5 text-gray-600 leading-relaxed text-sm">{faq.a}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <PageFAQ
+        path="/knee-pain-treatment"
+        title="Delhi Clinic FAQs"
+        intro="Common questions from Delhi patients about non-surgical knee pain treatment at our South Extension clinic."
+      />
 
       {/* Voice Search Local Q&A Section */}
       <section className="py-16 bg-green-50">
@@ -238,6 +237,7 @@ export default function KneePainTreatmentDelhi() {
               ["/avoid-knee-replacement", "Avoid Knee Replacement"],
               ["/osteoarthritis-clinic", "Osteoarthritis Clinic Delhi"],
               ["/knee-joint-degeneration-therapy", "Knee Degeneration Therapy Delhi"],
+["/about-us", "About Us"],
             ].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-green-50 text-green-700 rounded-full text-sm font-medium hover:bg-green-100 border border-green-200 transition-colors">{label}</Link>
             ))}

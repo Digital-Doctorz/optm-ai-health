@@ -43,6 +43,22 @@ https://www.optmhealthcare.com/*  https://optmhealthcare.com/:splat  301!
 /Home  /  301!
 
 # ============================================================
+# TRAILING SLASH CANONICALIZATION (explicit per-path rules)
+# ============================================================
+/knee-cartilage-repair/  /knee-cartilage-repair  301!
+/cartilage-regeneration-knee/  /cartilage-regeneration-knee  301!
+/knee-joint-degeneration-therapy/  /knee-joint-degeneration-therapy  301!
+/pain-management/  /pain-management  301!
+/treatments/  /treatments  301!
+/services/  /services  301!
+/contact-us/  /contact-us  301!
+/about-us/  /about-us  301!
+/aboutus/  /about-us  301!
+/our-process/  /our-process  301!
+/expertise/  /expertise  301!
+/ourprocess/  /our-process  301!
+
+# ============================================================
 # SOFT-404 GAPS (GSC) → CANONICAL
 # ============================================================
 /home  /  301!

@@ -33,7 +33,7 @@ export default function CartilageRegenerationKnee() {
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
               How to Regenerate{' '}<br />
-              <span className="text-emerald-200">Knee Cartilage Naturally</span>
+              <span className="text-emerald-200">Knee Cartilage Without Surgery</span>
             </h1>
             <p className="text-xl text-emerald-100 max-w-3xl mx-auto mb-8">
               Cartilage cells can rebuild matrix if the joint fluid is clean and the load is fair. That is the science. No PRP. No stem-cell invoice. No scalpel for Grade 1–3.
@@ -201,6 +201,7 @@ export default function CartilageRegenerationKnee() {
               ["/phytotherapy-side-effects", "Safety Profile"],
               ["/knee-cartilage-damage", "Cartilage Damage (Clinical)"],
               ["/advanced-phytotherapy", "Phytotherapy Science"],
+["/about-us", "About Us"],
             ].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-emerald-50 text-emerald-700 rounded-full text-sm font-medium hover:bg-emerald-100 border border-emerald-200 transition-colors">{label}</Link>
             ))}

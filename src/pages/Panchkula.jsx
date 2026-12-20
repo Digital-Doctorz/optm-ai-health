@@ -30,6 +30,8 @@ import WhyChooseDrGanguly from '../components/WhyChooseDrGanguly';
 import PhytoMolecularProofSection from '../components/PhytoMolecularProofSection';
 import TrustStatsSection from '../components/TrustStatsSection';
 import { useLanguage } from '@/components/hooks/useLanguage';
+import PageFAQ from '@/components/PageFAQ';
+import { getFaqsForPath } from '@/seo/faq-data';
 
 // Animation variants - optimized for mobile performance (consistent with Kolkata/Delhi)
 const fadeUp = {
@@ -71,6 +73,7 @@ export default function Panchkula() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [activeSlide, setActiveSlide] = useState(0);
   const [activeTab, setActiveTab] = useState('conditions');
+  const faqs = getFaqsForPath('/panchkula');
 
   const locationDetails = {
     name: "OPTM Healthcare - Panchkula",
@@ -183,33 +186,6 @@ export default function Panchkula() {
       description: "Fibromyalgia, nerve pain, and the messy cases that bounce between clinics. We look at the biology behind the pain, then treat that — not another round of the same tablet.",
       icon: <Zap className="w-8 h-8 text-purple-500" />,
       keywords: ["Chronic Pain", "Fibromyalgia", "Neuropathy"]
-    }
-  ];
-
-  const faqs = [
-    {
-      question: "What makes OPTM Panchkula different from other pain clinics in Tricity?",
-      answer: "PGI is built for surgery and acute care. Neighbourhood physio is built for exercises. We sit in a different place: a 60+ biomarker blood panel plus plant-based compounds made to a pharmaceutical standard. The job is to find why the tissue hurts and treat that. No injection, no long-term painkiller, no operating theatre as the first plan."
-    },
-    {
-      question: "How accurate is the AI diagnosis at your Panchkula clinic?",
-      answer: "The AI reads a blood draw — 60+ inflammatory and muscle markers — and is 97% accurate at naming the source of the pain. An MRI shows shape. This shows chemistry. That is why people leave the first visit with an explanation, not another 'wait and watch.'"
-    },
-    {
-      question: "Can OPTM Panchkula help with chronic conditions like Sciatica or Fibromyalgia?",
-      answer: "Yes. Sciatica, fibromyalgia, slipped disc, frozen shoulder, and stubborn arthritis are a large part of what we see in Sector 11. Those conditions hang around because the biology underneath was never treated. That is the work we do."
-    },
-    {
-      question: "What should I expect during my first visit to the Panchkula clinic?",
-      answer: "Blood first. The biomarker panel tells us what is inflamed, which muscles are ageing faster than you are, and what the joint is actually doing. Then a doctor sits with you, walks through the report, and writes a plan you can follow. You leave knowing what is wrong — not with a printout of exercises and a 'come back if it still hurts.'"
-    },
-    {
-      question: "Do you have Sunday appointments available?",
-      answer: "No. The Panchkula clinic is open Monday to Saturday, 9:30 AM to 6:30 PM, and closed on Sunday. Call +91-99886-23407 to book."
-    },
-    {
-      question: "Is there a knee pain specialist in Chandigarh Tricity who does not operate?",
-      answer: "Yes. Our Panchkula clinic at Sector 11 is about 15-20 minutes from most of Chandigarh and treats knee arthritis, cartilage damage, bursitis, and tendonitis without replacement surgery. Patients come from Chandigarh, Mohali, and Zirakpur because the first step is a 60+ biomarker blood panel, not an X-ray and a surgery date."
     }
   ];
 
@@ -509,6 +485,26 @@ export default function Panchkula() {
             </>
           }
         />
+        {/* ── Optum misspelling capture (search intent for "Optum Panchkula") ── */}
+        <section className="py-8 bg-gray-50 border-t border-gray-200" aria-labelledby="optum-notice-heading">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex items-start gap-4">
+              <span className="text-emerald-600 flex-shrink-0 mt-0.5">&#10003;</span>
+              <div>
+                <h3 id="optum-notice-heading" className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-1">
+                  Searching for &ldquo;Optum Panchkula&rdquo;?
+                </h3>
+                <p className="text-sm text-gray-700 leading-relaxed">
+                  You may have seen &ldquo;Optum&rdquo; — OPTM Healthcare is a different, independent
+                  non-surgical pain clinic at 1003, Sector 11, Panchkula. We treat knee, back and joint
+                  pain without surgery using AI biomarker diagnostics and phyto-molecular therapy. OPTM
+                  does not accept Optum insurance and is not affiliated with Optum.
+                  Book your assessment at +91-99886-23407.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
 
         {/* SECTION 1: SPECIALIZED TREATMENTS */}
         <motion.section
@@ -1057,82 +1053,12 @@ export default function Panchkula() {
         />
 
         {/* SECTION 6: FAQ */}
-        <motion.section
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-80px" }}
-          variants={fadeUp}
+        <PageFAQ
+          path="/panchkula"
+          title="Questions We Hear Before a First Visit in Sector 11"
+          intro="Common questions from patients in Panchkula and Chandigarh Tricity about non-surgical knee, back and joint pain treatment at our Sector 11 clinic."
           className="py-12 sm:py-16 bg-gray-100"
-          aria-labelledby="faq-heading"
-        >
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <motion.div
-              className="text-center mb-8"
-              variants={fadeUp}
-            >
-              <motion.h2
-                id="faq-heading"
-                className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3"
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.1, duration: 0.5 }}
-              >
-                Questions We Hear Before a First Visit in Sector 11
-              </motion.h2>
-            </motion.div>
-
-            <motion.div
-              className="space-y-3"
-              variants={containerVariants}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-80px" }}
-            >
-              {faqs.map((faq, index) => (
-                <motion.details
-                  key={index}
-                  variants={fadeUpStagger}
-                  className="group bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden"
-                  whileHover={{ boxShadow: '0 12px 24px -8px rgba(16, 185, 129, 0.15)' }}
-                >
-                  <summary className="flex items-center justify-between p-4 md:p-5 cursor-pointer list-none">
-                    <motion.span
-                      className="text-base md:text-lg font-semibold text-gray-900 pr-4"
-                      initial={{ opacity: 0, x: -10 }}
-                      animate={{ opacity: 1, x: 0 }}
-                      transition={{ delay: 0.1 + index * 0.04 }}
-                    >
-                      {faq.question}
-                    </motion.span>
-                    <motion.span
-                      className="w-6 h-6 text-emerald-600 flex-shrink-0 group-open:rotate-45 transition-transform duration-200 text-xl leading-none flex items-center justify-center"
-                      initial={{ opacity: 0, scale: 0.8 }}
-                      animate={{ opacity: 1, scale: 1 }}
-                      transition={{ delay: 0.15 + index * 0.04 }}
-                    >
-                      +
-                    </motion.span>
-                  </summary>
-                  <motion.div
-                    className="px-4 md:px-5 pb-5"
-                    initial={{ opacity: 0, height: 0 }}
-                    animate={{ opacity: 1, height: 'auto' }}
-                    transition={{ duration: 0.3, ease: [0.25, 0.46, 0.45, 0.94] }}
-                  >
-                    <motion.p
-                      className="text-gray-600 leading-relaxed"
-                      initial={{ opacity: 0, y: 10 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      transition={{ delay: 0.1 }}
-                    >
-                      {faq.answer}
-                    </motion.p>
-                  </motion.div>
-                </motion.details>
-              ))}
-            </motion.div>
-          </div>
-        </motion.section>
+        />
 
                 {/* SECTION 7: EXPLORE MORE */}
         <motion.section

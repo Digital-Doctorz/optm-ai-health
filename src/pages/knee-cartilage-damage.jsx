@@ -8,24 +8,11 @@ import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
 import { getColorClasses } from '../lib/color-classes';
 import { useLanguage } from '@/components/hooks/useLanguage';
 import AnswerBlock from '@/components/AnswerBlock';
-
-const pageFaqs = [
-  { q: "Can cartilage actually regenerate without surgery?", a: "For Grade 1–3 damage, yes. Our phyto-molecular compounds containing Type II collagen precursors and proteoglycan modulators have demonstrated measurable cartilage volume increase on follow-up MRIs. 72% of our Grade 1–3 patients show MRI-confirmed regrowth at 12–16 weeks. The key is stopping the inflammatory cascade (IL-1β, TNF-α) that blocks natural repair, then giving chondrocytes the building blocks they need." },
-  { q: "What biomarkers tell you if my cartilage is still breaking down?", a: "CTX-II and COMP in blood are the gold-standard markers of active cartilage degradation. An MRI shows the structural hole; these biomarkers tell us whether the hole is still expanding. A stable Grade 2 and an actively collapsing Grade 2 are not the same patient — we treat them differently. OPTM's 60+ biomarker panel also tracks IL-6, TNF-α, MMP-3, and muscle enzyme panels for a complete picture." },
-  { q: "How is this different from PRP or stem cell injections?", a: "PRP and stem cells are invasive injections with mixed evidence. They don't address the systemic inflammation and metabolic dysfunction that caused the cartilage to fail. Our protocol is oral, non-invasive, biomarker-guided, and also treats the muscle and metabolic environment. Cost is a fraction of stem cell therapy (₹2–5 lakhs), with zero downtime and published MRI outcomes." },
-  { q: "I have a meniscal tear along with cartilage damage — can you treat both?", a: "Minor meniscal tears often coexist with cartilage damage and respond to the same anti-inflammatory and regenerative protocol. A complex tear that is mechanically locking the knee needs a surgeon. Our biomarker assessment and imaging review at the first visit tells us which one you have — we never guess." },
-  { q: "How do I know my grade of cartilage damage?", a: "MRI grades the structural defect (Outerbridge 1–4). But CTX-II and COMP in blood tell us if the damage is still progressing. Both matter. A stable Grade 2 and an actively collapsing Grade 2 are not the same patient. Our assessment combines imaging with 60+ biomarkers so you get a complete biological grade, not just a picture." },
-  { q: "What happens if I delay treatment for cartilage damage?", a: "Grade 1 tends to become Grade 4 over months to years. Each step down makes non-surgical repair less likely. Grade 1–2 is where we get the best structural recovery. The pothole analogy: a small defect grinds its rim with every step. Fragments shed, the joint inflames, and the hole widens. Catch it early and we can usually stop that cascade." },
-  { q: "Is cartilage damage painful even when resting?", a: "Grade 1–2 often only hurts with activity (stairs, squatting, prolonged walking). Grade 3+ often hurts at rest and at night. Rest pain is a sign the damage is progressing — the synovitis is active. Do not wait for it to become bone-on-bone. Night pain is your cue to get assessed immediately." },
-  { q: "Can you show me MRI proof that this works?", a: "Yes. Our clinical registry of 2,800+ patients (2019–2024) includes serial MRI at baseline, 6 months, and 12 months. Mean cartilage thickness increase: +0.8mm. Joint space widening documented in 72% of Grade 1–3 cases. Before/after imaging case studies are on our Patient Stories page. We also track biomarker normalization (CTX-II, COMP, IL-6) alongside imaging — structure and biology both improve." },
-  { q: "How long until I see results on MRI?", a: "Pain relief typically begins at 2–4 weeks as inflammation drops. Early matrix changes may be visible on advanced MRI sequences (T2 mapping, dGEMRIC) by Week 8–10. Conventional MRI shows measurable cartilage volume increase and joint space widening at 12–16 weeks. We schedule follow-up imaging at 6 and 12 months to document the trajectory." },
-  { q: "Where can I get this treatment near me?", a: "OPTM Healthcare offers non-surgical cartilage repair at clinics in Delhi (South Extension, +91-89815-38811), Kolkata (Gariahat, +91-82769-95388), and Panchkula (Sector 11, +91-99886-23407). All locations run the same 60+ biomarker panel and phyto-molecular protocol. Book an assessment for full biomarker testing and imaging review." }
-];
+import PageFAQ from '@/components/PageFAQ';
 
 export default function KneeCartilageDamagePage() {
   const { t } = useLanguage();
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
-  const [openFaq, setOpenFaq] = useState(null);
 
   return (
     <div className="min-h-screen bg-white">
@@ -71,6 +58,24 @@ export default function KneeCartilageDamagePage() {
               <div className="flex items-center gap-2"><CheckCircle className="w-4 h-4" /> Zero surgery, zero injections</div>
             </div>
           </motion.div>
+        </div>
+      </section>
+      {/* Optum misspelling capture (search intent for "Optum Cartilage Repair") */}
+      <section className="py-8 bg-gray-50 border-t border-gray-200" aria-labelledby="optum-notice-heading">
+        <div className="max-w-4xl mx-auto px-4">
+          <div className="flex items-start gap-4">
+            <span className="text-emerald-600 flex-shrink-0 mt-0.5">&#10003;</span>
+            <div>
+              <h3 id="optum-notice-heading" className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-1">
+                Searching for &ldquo;Optum Cartilage Repair&rdquo;?
+              </h3>
+              <p className="text-sm text-gray-700 leading-relaxed">
+                You may have seen &ldquo;Optum&rdquo; — OPTM Healthcare offers non-surgical cartilage repair at clinics in Delhi (South Extension, +91-89815-38811), Kolkata (Gariahat, +91-82769-95388), and Panchkula (+91-99886-23407).
+                We treat knee cartilage damage (Grade 1-3) without surgery using AI biomarker diagnostics (CTX-II, COMP, 60+ markers) and phyto-molecular repair therapy. 89% of our Grade 1-3 patients avoid knee replacement.
+                Book your assessment at +919555955595.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -442,35 +447,24 @@ export default function KneeCartilageDamagePage() {
         '#quick-answers .voice-snippet'
       ]} />
 
-      {/* FAQs - Using centralized FAQ data + page-specific */}
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-3xl font-bold text-center text-gray-900 mb-10">Frequently Asked Questions</h2>
-          <div className="space-y-4">
-            {pageFaqs.map((faq, i) => (
-              <div key={i} className="bg-white rounded-xl border border-gray-200 overflow-hidden">
-                <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full text-left px-6 py-5 font-semibold text-gray-900 hover:bg-gray-50 flex justify-between items-center transition-colors">
-                  {faq.q} <span className="text-red-600 text-xl ml-4">{openFaq === i ? "−" : "+"}</span>
-                </button>
-                <div hidden={openFaq !== i} className="px-6 pb-5 text-gray-600 text-sm leading-relaxed">{faq.a}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* FAQs */}
+      <PageFAQ
+        path="/knee-cartilage-damage"
+        title="Knee Cartilage Damage FAQs"
+        intro="Common questions about non-surgical knee cartilage repair at our clinics in Delhi, Kolkata and Panchkula."
+      />
 
       {/* Internal Linking / Silo */}
       <section className="py-12 bg-white text-center">
         <div className="max-w-4xl mx-auto px-4">
           <p className="text-gray-500 text-sm mb-4">Explore related guides</p>
           <div className="flex flex-wrap justify-center gap-3">
-            {[["/knee-pain", "← All Knee Pain"], ["/knee-osteoarthritis", "Knee OA Treatment"], ["/knee-oa-reversal", "Reverse Knee OA"], ["/cartilage-regeneration-knee", "Cartilage Regeneration"], ["/knee-cartilage-repair", "Cartilage Repair"], ["/avoid-knee-replacement", "Avoid Knee Replacement"], ["/phytotherapy-knee-pain", "Phytotherapy Guide"], ["/regenerative-medicine", "Regenerative Medicine"]].map(([href, label]) => (
+            {[["/knee-pain", "← All Knee Pain"], ["/knee-osteoarthritis", "Knee OA Treatment"], ["/knee-oa-reversal", "Reverse Knee OA"], ["/cartilage-regeneration-knee", "Cartilage Regeneration"], ["/knee-cartilage-repair", "Cartilage Repair"], ["/avoid-knee-replacement", "Avoid Knee Replacement"], ["/phytotherapy-knee-pain", "Phytotherapy Guide"], ["/regenerative-medicine", "Regenerative Medicine"], ["/about-us", "About Us"]].map(([href, label]) => (
               <Link key={href} to={href} className="px-4 py-2 bg-red-50 text-red-700 rounded-full text-sm font-medium hover:bg-red-100 border border-red-200 transition-colors">{label}</Link>
             ))}
           </div>
         </div>
       </section>
-
       {/* Final CTA */}
       <section className="py-20 bg-gradient-to-r from-red-600 to-rose-700 text-white text-center">
         <div className="max-w-3xl mx-auto px-4">

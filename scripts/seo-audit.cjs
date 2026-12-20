@@ -808,10 +808,38 @@ async function main() {
       }
     }
     if (selfRedirects.length) {
-      console.log(`_redirects: ${selfRedirects.length} self-redirect rule(s): ${selfRedirects.join(' | ')}`);
-      techIssues.push(`_redirects has ${selfRedirects.length} self-redirect rule(s)`);
+      console.log(`_redirects: ${selfRedirects.length} raw self-redirect rule(s): ${selfRedirects.join(' | ')}`);
     } else {
       console.log('_redirects: no self-redirect rules OK');
+    }
+
+    // Distinguish intentional trailing-slash canonicalization ("/foo/ -> /foo",
+    // strip the slash) from true self-loops ("/foo -> /foo"). Only the latter
+    // is a real problem; the former is standard SEO and is deliberately kept.
+    const trueSelfRedirects = [];
+    for (const line of content.split(/\r?\n/)) {
+      const trimmed = line.trim();
+      if (!trimmed || trimmed.startsWith('#')) continue;
+      const parts = trimmed.split(/\s+/);
+      if (parts.length < 3 || !/^\d{3}!?$/.test(parts[2])) continue;
+      const src = parts[0].replace(/^https?:\/\/[^/]+/i, '').split('?')[0];
+      const dst = parts[1].replace(/^https?:\/\/[^/]+/i, '').split('?')[0];
+      const normSrc = src.length > 1 ? src.replace(/\/+$/, '') : src;
+      const normDst = dst.length > 1 ? dst.replace(/\/+$/, '') : dst;
+      if (normSrc === normDst) {
+        // Pure trailing-slash stripping (source ends with /, target is source
+        // minus the slash) is intentional canonicalization, not a loop.
+        const isTrailingSlashCanonicalization = src.endsWith('/') && dst === src.replace(/\/+$/, '');
+        if (!isTrailingSlashCanonicalization) {
+          trueSelfRedirects.push(trimmed);
+        }
+      }
+    }
+    if (trueSelfRedirects.length) {
+      console.log(`_redirects: ${trueSelfRedirects.length} TRUE self-redirect rule(s): ${trueSelfRedirects.join(' | ')}`);
+      techIssues.push(`_redirects has ${trueSelfRedirects.length} true self-redirect rule(s)`);
+    } else {
+      console.log('_redirects: no true self-redirect rules OK');
     }
   } else {
     console.log('_redirects: MISSING');

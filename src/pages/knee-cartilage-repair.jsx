@@ -35,7 +35,7 @@ export default function KneeCartilageRepair() {
               Phyto-Molecular Cartilage Science
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
-              Knee Cartilage Repair: <br />
+              Knee Cartilage Repair Without Surgery: <br />
               <span className="text-teal-200">The Non-Surgical Regeneration Method</span>
             </h1>
             <p className="text-xl text-teal-100 max-w-3xl mx-auto mb-10">
