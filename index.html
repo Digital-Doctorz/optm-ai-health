@@ -70,39 +70,97 @@
 
     <!-- LCP Critical Image Preloads — AFTER preconnects so the connection is warm -->
     <!-- Doctor image preloaded for all viewports — mobile LCP optimization -->
-    <link rel="preload" as="image" href="/images/brand/7538caff5_dadpic.png" fetchpriority="high" type="image/png" />
-    <link rel="preload" as="image" href="/images/brand/386566375_image.png" fetchpriority="high" type="image/png" />
-    <!-- Google Tag Manager — optimized for TBT with delayed loading -->
+    <link rel="preload" as="image" href="/images/brand/7538caff5_dadpic.webp" fetchpriority="high" type="image/webp" />
+    <link rel="preload" as="image" href="/images/brand/60510be2f_image.webp" fetchpriority="high" type="image/webp" />
+    <!-- Google Tag Manager — deferred to after load for minimal TBT impact -->
     <script>
       window.dataLayer = window.dataLayer || [];
-    </script>
-    <!-- Google Tag Manager loaded after DOM content for minimal TBT impact -->
-    <script>
-      document.addEventListener('DOMContentLoaded', function() {
+      // Defer GTM until after page load + idle
+      function loadGTM() {
         (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
         new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
         j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
         })(window,document,'script','dataLayer','GTM-5H8VBDLK');
-      });
+      }
+      if (window.requestIdleCallback) {
+        requestIdleCallback(loadGTM, { timeout: 3000 });
+      } else if (window.addEventListener) {
+        window.addEventListener('load', function() { setTimeout(loadGTM, 1000); }, { once: true });
+      }
     </script>
     <!-- End Google Tag Manager -->
-    <!-- Google Analytics GA4 — optimized for TBT with delayed loading -->
+    <!-- Google Analytics GA4 — deferred to after load for minimal TBT impact -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
-    </script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-35QXLY5CE2"></script>
-    <script>
-      document.addEventListener('DOMContentLoaded', function() {
-        gtag('js', new Date());
-        gtag('config', 'G-35QXLY5CE2');
-      });
+      function loadGA() {
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-35QXLY5CE2';
+        document.head.appendChild(s);
+        s.onload = function() {
+          gtag('js', new Date());
+          gtag('config', 'G-35QXLY5CE2');
+        };
+      }
+      if (window.requestIdleCallback) {
+        requestIdleCallback(loadGA, { timeout: 3000 });
+      } else if (window.addEventListener) {
+        window.addEventListener('load', function() { setTimeout(loadGA, 1500); }, { once: true });
+      }
     </script>
     <!-- End Google Analytics GA4 -->
     <!-- Critical inline CSS to eliminate render-blocking & reduce CLS -->
-    <!-- Moved to build-time injection to avoid Vite HTML inline proxy issue on Windows -->
-    <link rel="preload" as="style" href="/critical.css" onload="this.onload=null;this.rel='stylesheet'" />
+    <style data-critical>
+/*
+ * Critical Reset & Base
+ */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif; -webkit-font-smoothing: antialiased; }
+
+/*
+ * Critical Layout
+ */
+.nav-bar { position: fixed; top: 0; width: 100%; z-index: 40; background: rgba(255,255,255,0.95); backdrop-filter: blur(12px); }
+.hero-section { min-height: 100vh; display: flex; align-items: center; }
+
+/*
+ * Prevent Layout Shifts
+ */
+img { display: block; max-width: 100%; height: auto; }
+
+/*
+ * Loading Skeleton
+ */
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
+@keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+
+/*
+ * Critical Typography
+ */
+h1, h2, h3 { margin: 0; font-weight: 700; line-height: 1.2; }
+
+/*
+ * Critical Buttons
+ */
+button { cursor: pointer; border: none; outline: none; font-family: inherit; }
+
+/*
+ * Optimize Paint
+ */
+.gpu-accelerated { transform: translateZ(0); backface-visibility: hidden; perspective: 1000px; }
+
+/*
+ * Reduce CLS
+ */
+.aspect-video { aspect-ratio: 16/9; }
+.aspect-square { aspect-ratio: 1/1; }
+</style>
 
     <!-- Default Title (overridden per-page by React MetaTagsManager and prerender.js) -->
     <title>OPTM Healthcare | Non-Surgical Pain Management</title>

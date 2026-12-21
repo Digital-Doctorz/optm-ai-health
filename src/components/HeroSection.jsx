@@ -191,14 +191,16 @@ export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX, headl
               {/* Above-the-fold LCP image: eager + high priority, meaningful alt for
                   image SEO and screen readers. Do not lazy-load this one. */}
               <img
-                src="/images/brand/7538caff5_dadpic.png"
+                src="/images/brand/7538caff5_dadpic.webp"
                 alt="Dr. Apurba Ganguly, Founder of OPTM Healthcare"
                 width={600}
                 height={580}
                 loading="eager"
-                decoding="sync"
+                decoding="async"
                 fetchPriority="high"
                 className="w-full h-full object-contain object-bottom drop-shadow-2xl"
+                srcset="/images/brand/7538caff5_dadpic.webp 600w,
+                         /images/brand/7538caff5_dadpic.webp 1200w 2x"
               />
             </div>
 
