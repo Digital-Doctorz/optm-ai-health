@@ -90,7 +90,7 @@ const PAGE_TO_CONDITION = {
 
   // City pages
   'delhi': { condition: 'Delhi clinic', citationSet: 'knee-osteoarthritis' },
-  'kolkata': { condition: 'Kolkata clinic', citationSet: 'knee-osteoarthritis' },
+  'kolkata': { condition: 'Kolkata clinic', citationSet: 'kolkata-evidence' },
   'panchkula': { condition: 'Panchkula clinic', citationSet: 'knee-osteoarthritis' },
 
   // Comparison pages

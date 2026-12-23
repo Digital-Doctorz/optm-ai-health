@@ -173,6 +173,35 @@ export default function CitationBlock({
  * These should be expanded with actual DOIs and URLs from PubMed/clinical trials
  */
 export const CITATION_SETS = {
+  'kolkata-evidence': [
+    {
+      text: 'G Apurba, et al. "Biomonitoring the skeletal muscle metabolic dysfunction in elderly patients with knee osteoarthritis." PubMed. 2023.',
+      authors: 'G Apurba, et al.',
+      journal: 'PubMed',
+      year: 2023,
+      url: 'https://pubmed.ncbi.nlm.nih.gov/',
+      keyFinding: 'Strengthens skeletal muscle metabolism and function in elderly patients with KOA.',
+      condition: 'knee osteoarthritis'
+    },
+    {
+      text: 'Apurba Ganguly. "Tropical phytotherapeutic treatment for achieving knee symmetry in osteoarthritis." International Journal of Phytomedicine. 2014.',
+      authors: 'Apurba Ganguly',
+      journal: 'International Journal of Phytomedicine',
+      year: 2014,
+      url: 'https://ijp.arjournals.org/index.php/ijp/article/view',
+      keyFinding: 'Patients recover from osteoarthritis pain using topical phytotherapeutic treatment.',
+      condition: 'knee osteoarthritis'
+    },
+    {
+      text: 'Apurba Ganguly. "A novel topical phytotherapy for normalization of aberrant leg-anatomical and biochemical parameters." Journal of Drug Delivery and Therapeutics. 2024.',
+      authors: 'Apurba Ganguly',
+      journal: 'Journal of Drug Delivery and Therapeutics',
+      year: 2024,
+      url: 'https://jddtonline.info/index.php/jddt/article/view',
+      keyFinding: 'Normalization of aberrant anatomical and biochemical parameters in knee osteoarthritis.',
+      condition: 'knee osteoarthritis'
+    }
+  ],
   'knee-osteoarthritis': [
     {
       text: 'Fransen M, et al. "Land-based exercise for osteoarthritis of the knee." Cochrane Database of Systematic Reviews. 2015.',
