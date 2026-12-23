@@ -36,19 +36,19 @@ export const FAQ_BY_PATH = {
   '/': [
     {
       question: 'What is non-surgical pain management?',
-      answer: 'Non-surgical pain management eliminates chronic pain at its root cause — muscle degeneration and inflammation — without surgery, steroids, or long-term painkillers. OPTM Healthcare uses AI biomarker diagnostics and phytomolecular therapy to achieve 94–97% success rates.',
+      answer: 'Non-surgical pain management evaluates muscular, inflammatory, and mechanical drivers of chronic knee, back, and joint pain using diagnostic biomarkers and targeted conservative therapy rather than painkillers, steroids, or immediate surgery.',
     },
     {
       question: 'How does OPTM Healthcare\'s AI-powered diagnosis work?',
-      answer: 'OPTM\'s AI system analyses 60+ blood biomarkers including inflammatory markers, cytokine levels, muscle enzyme panels, and cartilage degradation markers. The AI cross-references results against a database of 100,000+ cases to identify the precise root cause of pain with 97% diagnostic accuracy.',
+      answer: 'OPTM\'s clinical assessment analyses 60+ blood biomarkers including inflammatory markers, cytokine levels, muscle enzymes, and cartilage degradation markers alongside physical examination and existing imaging to guide individualised care planning.',
     },
     {
       question: 'Can I avoid knee replacement surgery with OPTM treatment?',
-      answer: 'Yes. According to OPTM Healthcare\'s clinical data (n=1000+, 2019–2024), 89% of patients told surgery was their only option avoided it completely through the phytomolecular protocol. Even Grade 3–4 osteoarthritis cases have responded.',
+      answer: 'In OPTM Healthcare\'s internal observational cohort (n=1,000+ patients advised knee replacement, 2019–2024), 89% avoided surgery through non-surgical care. Suitability and results vary by osteoarthritis grade and clinical evaluation.',
     },
     {
       question: 'How much does an OPTM assessment cost?',
-      answer: 'The first visit covers an AI biomarker blood panel (60+ markers), a specialist consult, and a written treatment plan. You leave knowing what is driving the pain and what we would actually do about it.',
+      answer: 'The first visit covers an AI biomarker blood panel (60+ markers), a specialist consult, and a written treatment plan. You leave knowing what is driving the pain and what options are clinically appropriate.',
     },
   ],
   '/sciatica': [
@@ -565,16 +565,16 @@ export const FAQ_BY_PATH = {
   ],
   '/knee-cartilage-damage': [
     {
-      question: 'Can cartilage actually regenerate without surgery?',
-      answer: 'For Grade 1–3 damage, yes. Our phyto-molecular compounds containing Type II collagen precursors and proteoglycan modulators have demonstrated measurable cartilage volume increase on follow-up MRIs.',
+      question: 'Can knee cartilage damage be managed without surgery?',
+      answer: 'Depending on the grade and stability of the joint, Grade 1–3 cartilage wear may be managed non-surgically by reducing intra-articular inflammation, improving surrounding muscle support, and following a clinician-guided rehabilitation protocol. Outcomes vary by patient and stage.',
     },
     {
-      question: 'How is this different from PRP or stem cell injections?',
-      answer: 'PRP and stem cell injections are invasive with variable evidence. Our oral phyto-molecular protocol is non-invasive, evidence-backed, and works systemically.',
+      question: 'How is OPTM\'s approach different from PRP or steroid injections?',
+      answer: 'OPTM uses non-invasive topical phyto-molecular therapy paired with targeted movement rehabilitation rather than intra-articular steroid or PRP injections. Your clinician can discuss how conservative options compare based on your imaging.',
     },
     {
-      question: 'I have a meniscal tear along with cartilage damage — can you treat both?',
-      answer: 'Minor meniscal tears often coexist with cartilage damage and respond to the same anti-inflammatory and regenerative protocol.',
+      question: 'Can I be assessed if I also have a meniscal tear or osteoarthritis?',
+      answer: 'Yes. Cartilage wear often occurs alongside mild meniscal changes or osteoarthritis. During assessment, clinicians evaluate X-ray/MRI findings and mechanical stability to determine whether non-surgical care is suitable or whether orthopaedic surgical referral is warranted.',
     },
   ],
   '/knee-bursitis': [
@@ -1192,20 +1192,20 @@ export const FAQ_BY_PATH = {
   ],
   '/knee-pain-treatment': [
     {
-      question: 'Where is the best knee pain clinic in Delhi?',
-      answer: 'OPTM Healthcare at South Extension Part 1, New Delhi 110049 is Delhi\'s leading non-surgical knee clinic with 3,500+ patients treated.',
+      question: 'What are the most common causes of chronic knee pain?',
+      answer: 'Common causes include knee osteoarthritis, articular cartilage wear, meniscal irritation, patellar tendonitis, bursitis, ligament strain, and weakness or imbalance in the surrounding quadriceps and hip muscles.',
     },
     {
-      question: 'Can I avoid knee surgery with treatment in Delhi?',
-      answer: 'Yes. 89% of patients referred for knee replacement at OPTM Delhi avoided surgery using our protocol.',
+      question: 'How is knee pain different from knee osteoarthritis?',
+      answer: 'Knee pain is a symptom with many possible causes, including muscle overload, tendon inflammation, or injury. Knee osteoarthritis is a specific degenerative joint condition involving cartilage thinning and structural joint changes.',
     },
     {
-      question: 'What knee conditions do you treat at the Delhi clinic?',
-      answer: 'All non-surgical knee conditions: osteoarthritis (Grade 1–3), bursitis, tendonitis, cartilage damage, ligament inflammation, and post-injury chronic pain.',
+      question: 'Can all patients with knee pain avoid knee replacement surgery?',
+      answer: 'No single approach guarantees surgery avoidance for every patient. In OPTM\'s 2019–2024 internal cohort (n=1,000+ patients advised replacement surgery), 89% avoided surgery, though severe instability or advanced Grade 4 joint collapse may still require orthopaedic surgical evaluation.',
     },
     {
-      question: 'Is this different from physiotherapy clinics in Delhi?',
-      answer: 'Yes. Standard physiotherapy manages symptoms. OPTM runs 60+ biomarker diagnostics to identify and reverse the root biological cause.',
+      question: 'Which OPTM clinics offer knee pain assessment in India?',
+      answer: 'OPTM Health Care offers in-clinic knee pain assessments in Kolkata (Gariahat), Panchkula (Sector 11), and New Delhi (South Extension Part 1).',
     },
   ],
   '/knee-pain-treatment-kolkata': [

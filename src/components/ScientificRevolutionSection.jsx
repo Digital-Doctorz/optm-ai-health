@@ -112,7 +112,7 @@ export default function ScientificRevolutionSection() {
             </span>
           </h2>
           <p className="text-lg md:text-xl text-muted-foreground max-w-4xl mx-auto leading-relaxed">
-            Here's the thing about science — it doesn't need to be complicated to be powerful. Over <strong>35+ years of research</strong> into muscle biology, Dr. Apurba Ganguly's team cracked a code that mainstream medicine was too busy to look for: <em>chronic pain almost always starts in your muscles, not your joints.</em> Their breakthrough <strong>OPTM Protocol</strong> — recognised by the <strong>Ministry of AYUSH</strong> and published in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12694810/" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80 transition-colors">NIH-indexed international journals</a> — uses plant-derived molecules to literally rebuild what your body has been losing. No scalpels. No steroids. Just biology doing what it was always meant to do.
+            Here's the thing about science — it doesn't need to be complicated to be powerful. Over <strong>35+ years of research</strong> into muscle biology, Dr. Apurba Ganguly's team investigated a core link often overlooked in routine orthopaedics: <em>chronic joint pain frequently involves surrounding muscle degeneration and inflammation, not bone structure alone.</em> Their <strong>OPTM Protocol</strong> — recognised by the <strong>Ministry of AYUSH</strong> and published in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12694810/" target="_blank" rel="noopener noreferrer" className="text-primary underline hover:text-primary/80 transition-colors">NIH-indexed international journals</a> — combines topical plant-derived phytotherapy with structured rehabilitation to support pain reduction and functional recovery without surgery or steroids (outcomes vary by condition and stage).
           </p>
         </motion.div>
 
@@ -134,10 +134,10 @@ export default function ScientificRevolutionSection() {
           
           <div className="bg-card rounded-[24px] p-8 shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-border text-center hover:shadow-[0_10px_30px_rgba(76,29,149,0.08)] transition-all">
             <div className="text-4xl sm:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-secondary to-primary mb-4">
-              97%
+              60+
             </div>
-            <h3 className="text-xl font-bold text-foreground mb-2">{t('scientificRevolution.highlight2Title')}</h3>
-            <p className="text-muted-foreground">{t('scientificRevolution.highlight2Desc')}</p>
+            <h3 className="text-xl font-bold text-foreground mb-2">Biomarkers Analysed</h3>
+            <p className="text-muted-foreground">Inflammatory, muscle-enzyme, and joint-degradation blood markers evaluated during clinical assessment.</p>
           </div>
           
           <div className="bg-card rounded-[24px] p-8 shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-border text-center hover:shadow-[0_10px_30px_rgba(76,29,149,0.08)] transition-all">

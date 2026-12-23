@@ -54,7 +54,9 @@ export default defineConfig({
     // dev server (or another tool) is already holding 5174.
     strictPort: false,
     watch: {
-      usePolling: true, // Recommended for some Windows environments where HMR might fail
+      // G: is a local fixed drive, so native FS events work and avoid the
+      // heavy CPU / reload churn caused by polling node_modules + dist.
+      ignored: ['**/node_modules/**', '**/dist/**', '**/.git/**', '**/public/sitemap*.xml'],
     },
   },
   build: {

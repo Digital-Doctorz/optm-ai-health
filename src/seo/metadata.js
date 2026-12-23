@@ -233,9 +233,6 @@ export function buildHeadFragments(path, pageData = {}) {
   // Description
   lines.push(`<meta name="description" content="${escapeAttr(m.description)}" />`);
 
-  // Keywords
-  lines.push(`<meta name="keywords" content="${escapeAttr(m.keywords)}" />`);
-
   // Robots
   lines.push(`<meta name="robots" content="${escapeAttr(m.robots)}" />`);
 

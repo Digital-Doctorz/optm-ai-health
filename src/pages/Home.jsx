@@ -1,10 +1,12 @@
-﻿import React from "react";
-import { Shield, Brain, Heart, ArrowUpRight } from 'lucide-react';
+import React from "react";
+import { Link } from "react-router-dom";
+import { Shield, Brain, Heart, ArrowUpRight, MapPin, Phone, Calendar, ArrowRight } from 'lucide-react';
 import OptmAdvantageCard from '../components/home/OptmAdvantageCard';
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
 import BiologicalProblemSection from '../components/home/BiologicalProblemSection';
 import FAQSection from '../components/FAQSection';
+import AppointmentModal from '../components/AppointmentModal';
 
 import { motion } from 'framer-motion';
 import AnimatedCounter from '../components/AnimatedCounter';
@@ -21,15 +23,17 @@ import LeadershipTestimonialsSection from '../components/LeadershipTestimonialsS
 // FAQSection imported eagerly for homepage to ensure FAQPage schema questions are visible in static HTML
 
 export default function Home() {
+  const [isBookingModalOpen, setIsBookingModalOpen] = React.useState(false);
+
   const homepageSchema = {
     "@context": "https://schema.org",
     "@type": "MedicalWebPage",
     "@id": "https://optmhealthcare.com/#webpage",
     "url": "https://optmhealthcare.com",
-    "name": "Non-Surgical Pain Management Clinics in Delhi, Kolkata and Panchkula | OPTM Healthcare",
+    "name": "Non-Surgical Pain Management in India | OPTM Health Care",
     "isPartOf": { "@id": "https://optmhealthcare.com/#website" },
     "about": { "@id": "https://optmhealthcare.com/#organization" },
-    "description": "India's #1 AI non-surgical pain clinic. 60+ biomarker diagnostics. 89% avoid knee surgery. Clinics in Delhi, Kolkata & Panchkula. Book your assessment today.",
+    "description": "Explore OPTM Health Care's pain-management services for knee, back, spine and joint conditions. Find clinic locations and learn about assessment and care options.",
     "breadcrumb": { "@id": "https://optmhealthcare.com/#breadcrumb" },
     "inLanguage": "en-IN",
     "specialty": [
@@ -67,13 +71,6 @@ export default function Home() {
         },
         {
           "@type": "PropertyValue",
-          "name": "Treatment success rate",
-          "value": "94-97%",
-          "unitText": "percent",
-          "description": "Overall patient-reported success rate across all treated musculoskeletal conditions (OPTM internal audit, 2024)."
-        },
-        {
-          "@type": "PropertyValue",
           "name": "Blood biomarkers analysed",
           "value": "60+",
           "unitText": "biomarkers",
@@ -85,13 +82,6 @@ export default function Home() {
           "value": "35+",
           "unitText": "years",
           "description": "Over 35 years of clinical research by founder Dr. Apurba Ganguly, PhD Biochemistry, Rose of Paracelsus laureate."
-        },
-        {
-          "@type": "PropertyValue",
-          "name": "Patient satisfaction rate",
-          "value": "96%",
-          "unitText": "percent",
-          "description": "Patient satisfaction rate across all OPTM Healthcare clinics."
         }
       ]
     }
@@ -104,24 +94,24 @@ export default function Home() {
       <div className="min-h-screen">
         <div itemScope itemType="https://schema.org/MedicalWebPage">
           <ErrorBoundary>
-            <HeroSection />
+            <HeroSection
+              seoH1Prefix=""
+              headline="Non-Surgical Pain Management for Knee, Back and Joint Conditions"
+              highlight=""
+            />
           </ErrorBoundary>
 
           <PhytoMolecularProofSection
             id="home-phyto-molecular-proof"
-            eyebrow="Non-Surgical Pain Treatment in India"
-            heading="Beyond Chronic Pain Relief:"
-            highlight="Don't Just 'Feel Better.' See the Proof on Your Next X-Ray Report."
-            primaryBadge="Non-Surgical. Evidence-Based. Measurable."
-            secondaryBadge="Best Non-Surgical Pain Treatment in India"
+            eyebrow="Non-Surgical Pain Management in India"
+            heading="Assessment-First Musculoskeletal Care:"
+            highlight="Focused on Root-Cause Joint & Muscle Degeneration — Not Temporary Masking."
+            primaryBadge="Non-Surgical. Biomarker-Guided. Individualised."
+            secondaryBadge="OPTM Health Care Clinics — Kolkata, Panchkula & Delhi"
             paragraph={
               <>
-                Unlike therapies that only claim &ldquo;symptom relief,&rdquo;{' '}
-                <strong>OPTM&rsquo;s breakthrough Phyto-Molecular Therapy</strong> actively rebuilds the
-                health of your tissue, muscles, cartilage, nerves and synovial fluids and works at the
-                cellular level, to show you results. This unique regenerative effect is why we are the
-                only non-surgical clinic that can show verifiable, before-and-after structural
-                improvements in X-ray and MRI scans{' '}
+                Unlike approaches limited to short-term symptom relief,{' '}
+                <strong>OPTM&rsquo;s Phyto-Molecular Protocol</strong> combines 60+ blood biomarker analysis with targeted topical phytotherapy and muscle rehabilitation to address joint, cartilage, and soft-tissue degeneration. Observational clinical case findings are documented in{' '}
                 <a
                   href="https://www.researchgate.net/publication/329714011_A_novel_approach_for_failed_lumbar_spine_surgery_with_topical_phytotherapeutic_treatment_a_unique_case_study"
                   target="_blank"
@@ -131,7 +121,7 @@ export default function Home() {
                   www.researchgate.net
                   <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 </a>
-                . We don&rsquo;t just ask you to feel better; we prove it scientifically.
+                . Individual treatment suitability and outcomes vary by diagnosis and stage.
               </>
             }
           />
@@ -196,9 +186,9 @@ export default function Home() {
                 className="grid grid-cols-3 gap-2 sm:gap-4 md:gap-6 list-none p-0 m-0"
               >
                 {[
-                  { Icon: Brain, tag: "Diagnosis", color: "emerald", href: "/ai-powered-diagnosis", title: "AI-Powered Diagnostics", stat: "60+ biomarker panels", desc: "60+ biomarker panels analyzed by our proprietary AI to identify the molecular root cause of your pain with unprecedented precision." },
-                  { Icon: Shield, tag: "Treatment", color: "teal", href: "/advanced-phytotherapy", title: "Phyto-Molecular Therapy", stat: "Cellular-level targeting", desc: "Pharmaceutical-grade plant compounds that target specific inflammatory and degenerative pathways at the cellular level." },
-                  { Icon: Heart, tag: "Outcome", color: "deep", href: "/non-surgical-treatments", title: "No Surgery, No Drugs", stat: "96% satisfaction", desc: "Evidence-based non-surgical alternative for 30+ chronic pain conditions. Enjoy a 96% patient satisfaction rate across our clinics." }
+                  { Icon: Brain, tag: "Diagnosis", color: "emerald", href: "/ai-powered-diagnosis", title: "AI-Powered Diagnostics", stat: "60+ biomarker panels", desc: "60+ blood biomarker panels reviewed alongside imaging to evaluate inflammatory, muscle-enzyme, and cartilage breakdown markers." },
+                  { Icon: Shield, tag: "Treatment", color: "teal", href: "/advanced-phytotherapy", title: "Phyto-Molecular Therapy", stat: "Topical phytotherapy", desc: "Topical plant-derived therapeutic formulations paired with movement rehabilitation to support joint and muscle function." },
+                  { Icon: Heart, tag: "Outcome", color: "deep", href: "/non-surgical-treatments", title: "No Surgery, No Drugs", stat: "Non-surgical options", desc: "Structured non-surgical care options for chronic knee, spine, and joint pain conditions based on individual clinical evaluation." }
                 ].map((item, i) => (
                   <li key={item.title} itemProp="itemListElement" itemScope itemType="https://schema.org/ListItem" className="h-full">
                     <meta itemProp="position" content={String(i + 1)} />
@@ -207,6 +197,130 @@ export default function Home() {
                 ))}
               </ul>
             </motion.div>
+          </section>
+
+          {/* Services, Conditions & Clinic Locations Hub */}
+          <section className="py-16 bg-emerald-50/40 border-y border-emerald-100" aria-labelledby="home-clinics-conditions-heading">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div className="text-center max-w-3xl mx-auto mb-12">
+                <span className="text-xs font-bold uppercase tracking-widest text-emerald-700">Clinics & Conditions Treated</span>
+                <h2 id="home-clinics-conditions-heading" className="text-3xl sm:text-4xl font-extrabold text-gray-900 mt-2 mb-4">
+                  Pain-Management Services & Three Clinic Locations
+                </h2>
+                <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
+                  Visit our specialist pain clinics in Kolkata, Panchkula, or New Delhi for structured assessment and non-surgical care options across knee, back, spine, and joint conditions.
+                </p>
+              </div>
+
+              {/* 3 Clinic Locations */}
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                {[
+                  {
+                    city: "Kolkata Clinic",
+                    area: "Gariahat, Kolkata",
+                    address: "145 Rash Behari Avenue, Gariahat, Kolkata 700029",
+                    hours: "Mon–Sat: 10:00 AM – 8:00 PM",
+                    href: "/kolkata",
+                    cta: "Explore Kolkata Pain Clinic",
+                  },
+                  {
+                    city: "Panchkula Clinic",
+                    area: "Sector 11, Panchkula (Tricity)",
+                    address: "SCO 23, Sector 11, Panchkula, Haryana 134109",
+                    hours: "Mon–Sat: 9:30 AM – 6:30 PM",
+                    href: "/panchkula",
+                    cta: "Explore Panchkula Clinic",
+                  },
+                  {
+                    city: "Delhi Clinic",
+                    area: "South Extension Part 1, New Delhi",
+                    address: "F-38, Block-F, South Extension-1, New Delhi 110049",
+                    hours: "Mon–Sat: 9:00 AM – 6:00 PM",
+                    href: "/delhi",
+                    cta: "Explore Delhi Clinic",
+                  },
+                ].map((c) => (
+                  <div key={c.href} className="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                      <div className="flex items-center gap-2 text-emerald-700 font-bold text-xs uppercase tracking-wider mb-2">
+                        <MapPin className="w-4 h-4" />
+                        <span>{c.area}</span>
+                      </div>
+                      <h3 className="text-xl font-bold text-gray-900 mb-2">{c.city}</h3>
+                      <p className="text-sm text-gray-600 mb-1">{c.address}</p>
+                      <p className="text-xs text-gray-500 mb-4">{c.hours}</p>
+                    </div>
+                    <Link
+                      to={c.href}
+                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-700 hover:text-emerald-800"
+                    >
+                      {c.cta} <ArrowRight className="w-4 h-4" />
+                    </Link>
+                  </div>
+                ))}
+              </div>
+
+              {/* Contextual Links to Core Conditions & Practice Pages */}
+              <div className="bg-white rounded-2xl p-6 sm:p-8 border border-gray-200 shadow-sm">
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+                  <div className="lg:col-span-2">
+                    <h3 className="text-lg font-bold text-gray-900 mb-4">Core Conditions & Care Guides</h3>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                      {[
+                        { to: "/knee-pain-treatment", label: "Knee Pain Causes & Treatment Options" },
+                        { to: "/knee-osteoarthritis", label: "Knee Osteoarthritis Non-Surgical Care" },
+                        { to: "/knee-cartilage-damage", label: "Knee Cartilage Damage Assessment" },
+                        { to: "/fibrosis-therapy", label: "Muscle Fibrosis Therapy" },
+                        { to: "/chronic-back-pain-treatment", label: "Chronic Back Pain Treatment" },
+                        { to: "/sciatica", label: "Sciatica & Nerve Pain Care" },
+                        { to: "/cervical-spondylosis", label: "Cervical Spondylosis & Neck Pain" },
+                        { to: "/frozen-shoulder-therapy", label: "Frozen Shoulder & Joint Mobility" },
+                        { to: "/treatments", label: "View All Conditions & Services" },
+                        { to: "/about-us", label: "About OPTM Health Care & Dr. Ganguly" },
+                      ].map((item) => (
+                        <Link
+                          key={item.to}
+                          to={item.to}
+                          className="flex items-center justify-between px-4 py-2.5 rounded-xl bg-gray-50 hover:bg-emerald-50 text-gray-800 hover:text-emerald-800 font-medium border border-gray-100 hover:border-emerald-200 transition-colors"
+                        >
+                          <span>{item.label}</span>
+                          <ArrowRight className="w-4 h-4 flex-shrink-0 text-emerald-600" />
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+                  <div className="bg-emerald-900 text-white rounded-2xl p-6 flex flex-col justify-between h-full">
+                    <div>
+                      <h3 className="text-xl font-bold mb-2">Speak With Our Clinics</h3>
+                      <p className="text-emerald-100 text-sm leading-relaxed mb-5">
+                        Call our central consultation desk or book an assessment online to discuss your symptoms, MRI/X-ray reports, and suitability for non-surgical care.
+                      </p>
+                    </div>
+                    <div className="space-y-3">
+                      <button
+                        type="button"
+                        onClick={() => setIsBookingModalOpen(true)}
+                        className="w-full inline-flex items-center justify-center gap-2 bg-white text-emerald-900 font-bold px-5 py-3 rounded-xl hover:bg-emerald-50 transition-colors"
+                      >
+                        <Calendar className="w-4 h-4" /> Book Appointment Assessment
+                      </button>
+                      <a
+                        href="tel:+919555955595"
+                        className="w-full inline-flex items-center justify-center gap-2 border border-white/40 text-white font-semibold px-5 py-3 rounded-xl hover:bg-white/10 transition-colors"
+                      >
+                        <Phone className="w-4 h-4" /> Call +91-9555-9555-95
+                      </a>
+                      <Link
+                        to="/contact-us"
+                        className="block text-center text-xs text-emerald-200 hover:text-white underline pt-1"
+                      >
+                        View all clinic addresses & contact details
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </section>
 
           <div className="below-fold-section"><React.Suspense fallback={null}><ErrorBoundary><WhyChooseUsSection /></ErrorBoundary></React.Suspense></div>
@@ -224,6 +338,8 @@ export default function Home() {
           <div className="below-fold-section"><ErrorBoundary><FAQSection /></ErrorBoundary></div>
         </div>
       </div>
+
+      <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
     </>
   );
 }

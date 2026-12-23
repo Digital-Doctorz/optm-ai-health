@@ -100,9 +100,11 @@ export default function AppointmentModal({ isOpen, onClose, defaultLocation = ""
   };
   
   const timeSlots = Array.from({ length: 17 }, (_, i) => {
-    const hour = 10 + Math.floor(i / 2);
+    const hour24 = 10 + Math.floor(i / 2);
     const minute = i % 2 === 0 ? '00' : '30';
-    return `${hour}:${minute}`;
+    const suffix = hour24 >= 12 ? 'PM' : 'AM';
+    const hour12 = hour24 > 12 ? hour24 - 12 : hour24;
+    return `${hour12}:${minute} ${suffix}`;
   });
 
   return (
@@ -223,7 +225,7 @@ export default function AppointmentModal({ isOpen, onClose, defaultLocation = ""
                       <PopoverTrigger asChild>
                         <Button variant="outline" className={`w-full justify-start font-normal ${!formData.appointmentDate && "text-muted-foreground"}`}>
                           <CalendarIcon className="mr-2 h-4 w-4" />
-                          {formData.appointmentDate ? format(formData.appointmentDate, 'PPP') : <span>{t('appointmentModal.pickDate')}</span>}
+                          {formData.appointmentDate ? formData.appointmentDate.toLocaleDateString('en-IN', { year: 'numeric', month: 'long', day: 'numeric' }) : <span>{t('appointmentModal.pickDate')}</span>}
                         </Button>
                       </PopoverTrigger>
                       <PopoverContent className="w-auto p-0">
@@ -237,7 +239,7 @@ export default function AppointmentModal({ isOpen, onClose, defaultLocation = ""
                     <Select value={formData.preferredTime} onValueChange={(value) => setFormData({ ...formData, preferredTime: value })}>
                       <SelectTrigger><SelectValue /></SelectTrigger>
                       <SelectContent>
-                        {timeSlots.map(time => <SelectItem key={time} value={`${time} AM`}>{`${time} AM`}</SelectItem>)}
+                        {timeSlots.map(time => <SelectItem key={time} value={time}>{time}</SelectItem>)}
                       </SelectContent>
                     </Select>
                   </div>

@@ -1,83 +1,31 @@
-import React, { useState, useRef, useEffect } from "react";
+import React from "react";
 import { Target, Shield, Zap, Award, XCircle } from "lucide-react";
 import { Link } from "react-router-dom";
-import { useLanguage } from '@/components/hooks/useLanguage';
 
 export default function WhyChooseUsSection() {
-  const { t: _t } = useLanguage();
-  const scrollRef = useRef(null);
-  const [isDragging, setIsDragging] = useState(false);
-  const [startX, setStartX] = useState(0);
-  const [scrollLeft, setScrollLeft] = useState(0);
-  const [isHovered, setIsHovered] = useState(false);
 
   const problemSolutions = [
     {
       problem: "You've seen 3 doctors. Done physio. Tried every supplement. And you're still waking up at 3am in pain, wondering if this is just your life now.",
-      solution: "We run 60+ biomarker tests that most doctors have never heard of. In one visit, we know more about your muscle biology than years of X-rays and MRIs told you. That's where real treatment starts.",
+      solution: "We run 60+ blood biomarker tests alongside clinical evaluation to understand inflammatory drivers and muscle biology — moving beyond X-rays and symptom-only guesswork.",
       icon: Target
     },
     {
-      problem: "Your MRI said 'mild degeneration.' Your doctor shrugged. But your pain is a 8 out of 10. Something doesn't add up — and nobody's explaining it to you.",
-      solution: "Our AI cross-references your biomarkers against a database of 100,000+ cases to pinpoint exactly what's causing your pain — with 97% diagnostic accuracy. No more guessing. No more 'come back in 6 weeks.'",
+      problem: "Your MRI said 'mild degeneration.' Your doctor shrugged. But your pain is an 8 out of 10. Something doesn't add up — and nobody's explaining it to you.",
+      solution: "Our AI-assisted system cross-references your biomarkers against our clinical database of 100,000+ cases to help identify muscular and inflammatory contributors to your pain.",
       icon: Shield
     },
     {
-      problem: "You're terrified of surgery. You've heard the stories — 6 months recovery, complications, revision surgeries. But you're also scared the pain will never go away.",
-      solution: "89% of our patients who were told surgery was their only option avoided it completely. Our phytomolecular therapy works at the cellular level — rebuilding tissue, reducing inflammation, and restoring strength. Naturally.",
+      problem: "You're worried about knee or spine surgery — recovery time, complications, or revision risks — yet conservative care hasn't given you lasting relief.",
+      solution: "In our 2019–2024 internal cohort (n=1,000+ patients advised replacement surgery), 89% avoided surgery through targeted phyto-molecular therapy and movement rehabilitation. Suitability depends on stage and medical review.",
       icon: Zap
     },
     {
-      problem: "You've spent a small fortune on treatments that gave you 2 good weeks, then nothing. You're exhausted and you don't know who to trust anymore.",
-      solution: "OPTM's protocol is recognised by the Ministry of AYUSH, published in NIH-indexed journals, and has earned the Rose of Paracelsus — Europe's highest medical honour. This isn't alternative medicine. This is evidence-based science.",
+      problem: "You've spent time and money on short-term pain relief that fades after two weeks, and you want transparent, evidence-grounded options.",
+      solution: "OPTM's protocol is recognised by the Ministry of AYUSH, listed in NIH-indexed journals, and awarded the Rose of Paracelsus by the European Medical Association — backed by clear assessment milestones.",
       icon: Award
     },
   ];
-
-  // Auto-scroll functionality
-  useEffect(() => {
-    const scrollContainer = scrollRef.current;
-    if (!scrollContainer) return;
-
-    let animationId;
-    const scroll = () => {
-      if (!isDragging && !isHovered) {
-        scrollContainer.scrollLeft += 0.5;
-
-        if (scrollContainer.scrollLeft >= scrollContainer.scrollWidth / 2) {
-          scrollContainer.scrollLeft = 0;
-        }
-      }
-      animationId = requestAnimationFrame(scroll);
-    };
-
-    animationId = requestAnimationFrame(scroll);
-    return () => cancelAnimationFrame(animationId);
-  }, [isDragging, isHovered]);
-
-  const handleMouseDown = (e) => {
-    setIsDragging(true);
-    if (scrollRef.current) {
-      setStartX(e.pageX - scrollRef.current.offsetLeft);
-      setScrollLeft(scrollRef.current.scrollLeft);
-      scrollRef.current.style.cursor = 'grabbing';
-    }
-  };
-
-  const handleMouseMove = (e) => {
-    if (!isDragging || !scrollRef.current) return;
-    e.preventDefault();
-    const x = e.pageX - scrollRef.current.offsetLeft;
-    const walk = (x - startX) * 2;
-    scrollRef.current.scrollLeft = scrollLeft - walk;
-  };
-
-  const handleMouseUp = () => {
-    setIsDragging(false);
-    if (scrollRef.current) {
-      scrollRef.current.style.cursor = 'grab';
-    }
-  };
 
   return (
     <section className="py-24 bg-background relative overflow-hidden">
@@ -106,50 +54,33 @@ export default function WhyChooseUsSection() {
           </p>
         </div>
 
-        <div
-          className="relative w-full"
-          onMouseEnter={() => setIsHovered(true)}
-          onMouseLeave={() => setIsHovered(false)}
-        >
-          <div
-            ref={scrollRef}
-            className="flex gap-4 sm:gap-6 overflow-x-auto scrollbar-hide pb-4 cursor-grab active:cursor-grabbing gpu-accelerated"
-            style={{
-              scrollBehavior: 'auto',
-              WebkitOverflowScrolling: 'touch'
-            }}
-            onMouseDown={handleMouseDown}
-            onMouseMove={handleMouseMove}
-            onMouseUp={handleMouseUp}
-            onMouseLeave={handleMouseUp}
-          >
-            {[...problemSolutions, ...problemSolutions].map((item, index) => (
-              <div
-                key={index}
-                className="flex-shrink-0 w-80 sm:w-[400px] bg-card rounded-[24px] p-8 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_10px_30px_rgba(76,29,149,0.08)] transition-all duration-300 border border-border hover:border-primary/30 gpu-accelerated scroll-card-fade"
-              >
-                <div className="mb-6">
-                  <div className="flex items-center space-x-3 mb-4">
-                    <XCircle className="w-5 h-5 text-destructive flex-shrink-0" />
-                    <h4 className="font-bold text-muted-foreground text-sm uppercase tracking-widest">The Problem</h4>
-                  </div>
-                  <p className="text-foreground leading-relaxed">{item.problem}</p>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {problemSolutions.map((item, index) => (
+            <div
+              key={index}
+              className="bg-card rounded-[24px] p-8 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_10px_30px_rgba(76,29,149,0.08)] transition-all duration-300 border border-border hover:border-primary/30 scroll-card-fade"
+            >
+              <div className="mb-6">
+                <div className="flex items-center space-x-3 mb-4">
+                  <XCircle className="w-5 h-5 text-destructive flex-shrink-0" />
+                  <h4 className="font-bold text-muted-foreground text-sm uppercase tracking-widest">The Problem</h4>
                 </div>
-
-                <div className="border-t border-border/60 my-6"></div>
-
-                <div>
-                  <div className="flex items-center space-x-3 mb-4">
-                    <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
-                      <item.icon className="w-5 h-5 text-primary flex-shrink-0" />
-                    </div>
-                    <h4 className="font-bold text-primary text-sm uppercase tracking-widest">The OPTM Solution</h4>
-                  </div>
-                  <p className="text-foreground font-medium leading-relaxed">{item.solution}</p>
-                </div>
+                <p className="text-foreground leading-relaxed">{item.problem}</p>
               </div>
-            ))}
-          </div>
+
+              <div className="border-t border-border/60 my-6"></div>
+
+              <div>
+                <div className="flex items-center space-x-3 mb-4">
+                  <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+                    <item.icon className="w-5 h-5 text-primary flex-shrink-0" />
+                  </div>
+                  <h4 className="font-bold text-primary text-sm uppercase tracking-widest">The OPTM Solution</h4>
+                </div>
+                <p className="text-foreground font-medium leading-relaxed">{item.solution}</p>
+              </div>
+            </div>
+          ))}
         </div>
       </div>
 

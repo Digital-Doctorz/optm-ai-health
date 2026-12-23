@@ -66,7 +66,7 @@ export default function OptimizedImage({
           height={height}
           loading={priority ? 'eager' : 'lazy'}
           decoding={priority ? 'sync' : 'async'}
-          fetchPriority={fetchpriority || (priority ? 'high' : 'auto')}
+          {...{ fetchpriority: fetchpriority || (priority ? 'high' : 'auto') }}
           onLoad={() => setIsLoaded(true)}
           className={`${className} ${isLoaded ? 'opacity-100' : 'opacity-0'} transition-opacity duration-300`}
           {...props}

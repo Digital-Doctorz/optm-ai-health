@@ -24,7 +24,15 @@ const GoldAccent = () => (
 
 const DEFAULT_SEO_H1_PREFIX = 'Non-Surgical Pain Management & Knee, Spine Relief India — ';
 
-export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX, headline, highlight, subheadline } = {}) {
+export default function HeroSection({
+  seoH1Prefix = DEFAULT_SEO_H1_PREFIX,
+  headline,
+  highlight,
+  subheadline,
+  eyebrow,
+  phone = '+919555955595',
+  showTrustBadges = true,
+} = {}) {
   const { t } = useLanguage();
   const [activeSlide, setActiveSlide] = useState(0);
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
@@ -33,24 +41,24 @@ export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX, headl
     {
       eyebrow: "Non-Surgical Pain Management — Rose of Paracelsus Award",
       headline: "Non-Surgical Pain Management for Chronic Pain Relief",
-      highlight: "There's a Reason —\nAnd a Fix.",
-      subheadline: "Pills, injections, repeat visits — none fix the underlying muscle degeneration destroying your joints. We do. 100,000+ patients healed. 35 years of research. Zero surgery.",
+      highlight: "Assess the Root Cause\nBefore Surgery.",
+      subheadline: "Standard pills and injections often only mask symptoms temporarily. OPTM Healthcare combines AI-assisted biomarker assessment and phyto-molecular care across 100,000+ patients treated since 1999 — non-surgically.",
       cta1: t('bookingButton.text'),
       cta2: t('hero.slide1.cta2')
     },
     {
       eyebrow: "AI Biomarker Testing — 60+ Markers Standard MRIs Miss",
       headline: "Get a Non-Surgical Second Opinion First",
-      highlight: "We Know Exactly Why.",
-      subheadline: "MRIs show structure. They don't show muscle age, cytokine levels, or inflammatory markers — the real drivers of chronic pain. Our AI reads 60+ biomarkers to find what's actually wrong, in a single visit.",
+      highlight: "Understand What Drives Your Pain.",
+      subheadline: "MRIs show structure, not cellular inflammation, cytokine balance, or muscle degeneration. Our 60+ biomarker assessment helps clinicians evaluate what is driving your joint or spine pain.",
       cta1: t('bookingButton.text'),
       cta2: t('hero.slide2.cta2')
     },
     {
-      eyebrow: "Ministry of AYUSH Recognised — NIH-Published Research",
-      headline: "Advanced Diagnostics That Find What MRI Misses",
-      highlight: "They Were Wrong.",
-      subheadline: "Plant-derived compounds. Cellular-level healing. No steroids, no scalpels, no side effects. Just your body doing what it was built to do — with the precise biological support it's been missing.",
+      eyebrow: "Ministry of AYUSH Recognised — NIH-Listed Research",
+      headline: "Targeted Assessment & Non-Surgical Care Options",
+      highlight: "Evidence-Informed Relief.",
+      subheadline: "Topical plant-derived phytotherapy paired with structured movement rehabilitation — no surgery and no steroids. Suitability depends on individual clinical assessment and condition severity.",
       cta1: t('bookingButton.text'),
       cta2: t('hero.slide3.cta2')
     }
@@ -67,9 +75,9 @@ export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX, headl
   }, [slides.length]);
 
   const trustBadges = [
-    { icon: Award, label: "Rose of Paracelsus", sub: "Europe's top medical honour" },
-    { icon: Users, label: "100,000+ Healed", sub: "Across 3 clinics" },
-    { icon: Shield, label: "97% Accuracy", sub: "AI diagnostic precision" },
+    { icon: Award, label: "Rose of Paracelsus", sub: "European Medical Association" },
+    { icon: Users, label: "100,000+ Treated", sub: "Across 3 India clinics" },
+    { icon: Shield, label: "60+ Biomarkers", sub: "AI-guided clinical panel" },
   ];
 
   return (
@@ -77,9 +85,8 @@ export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX, headl
       {/* Static HTML fallback for non-JS crawlers (GPTBot, PerplexityBot, ClaudeBot) */}
       <noscript>
         <div style={{padding:'2rem',color:'#fff',maxWidth:'900px',margin:'0 auto'}}>
-          <h2>Non-Surgical Pain Management & Knee, Spine Relief in India</h2>
-          <p>OPTM Healthcare: India's leading non-surgical pain management clinics. Rose of Paracelsus — Europe's highest medical honour. 100,000+ patients healed. 35 years of research. Zero surgery. AI biomarker testing — 60+ markers standard MRIs miss. 89% of patients told surgery was their only option avoided it completely.</p>
-          <p>Comprehensive AI biomarker assessment. Clinics in Delhi, Kolkata, and Panchkula.</p>
+          <h2>Non-Surgical Pain Management for Knee, Back and Joint Conditions</h2>
+          <p>OPTM Healthcare provides non-surgical pain assessment and care for knee, back, spine and joint conditions across Delhi, Kolkata and Panchkula. Clinic data since 1999 spans 100,000+ patients treated, 60+ biomarker diagnostics, and published observational case cohorts (outcomes vary by stage and patient suitability).</p>
           <p>Call: <a href="tel:+919555955595" style={{color:'#6ee7b7'}}>+91-9555-9555-95</a></p>
         </div>
       </noscript>
@@ -111,19 +118,21 @@ export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX, headl
                 <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-amber-400/30 bg-amber-400/10 backdrop-blur-sm">
                   <Sparkles className="w-3.5 h-3.5 text-amber-400 flex-shrink-0" />
                   <span className="text-amber-300 text-xs sm:text-sm font-semibold tracking-wide leading-tight">
-                    {slides[activeSlide].eyebrow}
+                    {eyebrow || slides[activeSlide].eyebrow}
                   </span>
                 </div>
 
                 {/* Headline */}
                 <div className="space-y-2">
                   <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-4xl xl:text-5xl font-black text-white leading-[1.2] tracking-tight pb-1">
-                    <span className="sr-only">{seoH1Prefix}</span>
+                    {seoH1Prefix && <span className="sr-only">{seoH1Prefix}</span>}
                     {headline || slides[activeSlide].headline}
                   </h1>
-                  <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-4xl xl:text-5xl font-black leading-[1.2] tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-green-300 to-teal-300 whitespace-pre-line pb-1">
-                    {highlight || slides[activeSlide].highlight}
-                  </h2>
+                  {(highlight !== undefined ? highlight : slides[activeSlide].highlight) && (
+                    <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-4xl xl:text-5xl font-black leading-[1.2] tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-green-300 to-teal-300 whitespace-pre-line pb-1">
+                      {highlight !== undefined ? highlight : slides[activeSlide].highlight}
+                    </h2>
+                  )}
                 </div>
 
                 {/* Divider */}
@@ -141,7 +150,7 @@ export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX, headl
                 {/* CTAs */}
                 <div className="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-center lg:justify-start pt-1">
                   <button
-                    onClick={() => window.location.href = 'tel:+919555955595'}
+                    onClick={() => window.location.href = `tel:${phone}`}
                     className="group relative overflow-hidden bg-gradient-to-r from-emerald-500 to-green-600 text-white px-7 py-3.5 rounded-full font-bold text-sm sm:text-base shadow-[0_0_30px_rgba(16,185,129,0.35)] hover:shadow-[0_0_50px_rgba(16,185,129,0.55)] transition-all duration-300 flex items-center justify-center gap-2"
                   >
                     <span className="absolute inset-0 bg-gradient-to-r from-white/0 via-white/10 to-white/0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700" />
@@ -160,20 +169,22 @@ export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX, headl
 
                 
                 {/* Trust badges row */}
-                <div className="grid grid-cols-3 gap-3 pt-2 max-w-md mx-auto lg:mx-0">
-                  {trustBadges.map((badge, i) => (
-                    <div
-                      key={i}
-                      className="flex flex-col items-center lg:items-start gap-1 p-3 rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm"
-                    >
-                      <div className="w-7 h-7 rounded-full bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center">
-                        <badge.icon className="w-3.5 h-3.5 text-emerald-400" />
+                {showTrustBadges && (
+                  <div className="grid grid-cols-3 gap-3 pt-2 max-w-md mx-auto lg:mx-0">
+                    {trustBadges.map((badge, i) => (
+                      <div
+                        key={i}
+                        className="flex flex-col items-center lg:items-start gap-1 p-3 rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm"
+                      >
+                        <div className="w-7 h-7 rounded-full bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center">
+                          <badge.icon className="w-3.5 h-3.5 text-emerald-400" />
+                        </div>
+                        <span className="text-white text-xs font-bold leading-tight text-center lg:text-left">{badge.label}</span>
+                        <span className="text-gray-400 text-[10px] leading-tight text-center lg:text-left hidden sm:block">{badge.sub}</span>
                       </div>
-                      <span className="text-white text-xs font-bold leading-tight text-center lg:text-left">{badge.label}</span>
-                      <span className="text-gray-400 text-[10px] leading-tight text-center lg:text-left hidden sm:block">{badge.sub}</span>
-                    </div>
-                  ))}
-                </div>
+                    ))}
+                  </div>
+                )}
             </div>
           </div>
 
@@ -197,7 +208,7 @@ export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX, headl
                 height={580}
                 loading="eager"
                 decoding="sync"
-                fetchPriority="high"
+                {...{ fetchpriority: 'high' }}
                 className="w-full h-full object-contain object-bottom drop-shadow-2xl"
               />
             </div>
@@ -235,7 +246,7 @@ export default function HeroSection({ seoH1Prefix = DEFAULT_SEO_H1_PREFIX, headl
                 </div>
                 <div>
                   <p className="text-white text-xs font-bold">Rose of Paracelsus</p>
-                  <p className="text-gray-400 text-[10px]">Europe's highest honour</p>
+                  <p className="text-gray-400 text-[10px]">European Medical Association</p>
                 </div>
               </div>
             </div>

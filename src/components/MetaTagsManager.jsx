@@ -121,12 +121,12 @@ export default function MetaTagsManager() {
       '/ai-powered-pain-management': 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&h=630&q=80',
       '/ai-pain-diagnosis-test': 'https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=1200&h=630&q=80',
       '/kneeosteoarthritis': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/avoid-knee-surgery-protocol': 'https://images.unsplash.com/photo-1579154235602-3c4676f1837c?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/avoid-knee-surgery-protocol': 'https://optmhealthcare.com/knee-phytomedicine-hero.png',
       '/knee-joint-degeneration-therapy-delhi': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
       '/knee-joint-degeneration-therapy-kolkata': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
       '/knee-joint-degeneration-therapy-panchkula': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/delhi-osteoarthritis-clinic': 'https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/kolkata-osteoarthritis-clinic': 'https://images.unsplash.com/photo-1512428559083-a40ea9013be0?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/delhi-osteoarthritis-clinic': 'https://optmhealthcare.com/knee-phytomedicine-hero.png',
+      '/kolkata-osteoarthritis-clinic': 'https://optmhealthcare.com/images/clinics/kolkata-clinic-reception.jpg',
       '/sciatica': 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=1200&h=630&q=80',
       '/sciatica-treatment-panchkula': 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=1200&h=630&q=80',
       '/degenerativediscdisease': 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&h=630&q=80',
@@ -137,13 +137,13 @@ export default function MetaTagsManager() {
       '/frozen-shoulder-therapy-delhi': 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&h=630&q=80',
       '/frozen-shoulder-therapy-kolkata': 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&h=630&q=80',
       '/frozen-shoulder-therapy-panchkula': 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/advancedphytotherapy': 'https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/plant-based-muscle-healing-study': 'https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/natural-pain-relief': 'https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/fibrosistherapy': 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/fibrosis-massage-delhi': 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/fibrosis-massage-kolkata': 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/fibrosis-massage-safety': 'https://images.unsplash.com/photo-1559839734-2b71ef159950?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/advancedphytotherapy': 'https://optmhealthcare.com/banner-1.jpeg',
+      '/plant-based-muscle-healing-study': 'https://optmhealthcare.com/banner-1.jpeg',
+      '/natural-pain-relief': 'https://optmhealthcare.com/banner-1.jpeg',
+      '/fibrosistherapy': 'https://optmhealthcare.com/images/brand/386566375_image.png',
+      '/fibrosis-massage-delhi': 'https://optmhealthcare.com/images/brand/386566375_image.png',
+      '/fibrosis-massage-kolkata': 'https://optmhealthcare.com/images/clinics/kolkata-clinic-reception.jpg',
+      '/fibrosis-massage-safety': 'https://optmhealthcare.com/images/brand/386566375_image.png',
       '/spinepaintreatment': 'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=1200&h=630&q=80',
       '/non-surgical-pain-management': 'https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1200&h=630&q=80',
       '/chronic-pain-treatment': 'https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1200&h=630&q=80',
@@ -157,11 +157,11 @@ export default function MetaTagsManager() {
       '/pain-management-delhi': 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&h=630&q=80',
       '/pain-management-kolkata': 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&h=630&q=80',
       '/pain-management-panchkula': 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/patientstories': 'https://images.unsplash.com/photo-1581056344415-3daa10398644?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/aboutus': 'https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/patientstories': 'https://optmhealthcare.com/banner-1.jpeg',
+      '/aboutus': 'https://optmhealthcare.com/images/brand/7538caff5_dadpic.png',
       '/ourprocess': 'https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?auto=format&fit=crop&w=1200&h=630&q=80',
       '/blog': 'https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/research': 'https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/research': 'https://optmhealthcare.com/banner-1.jpeg',
       // Knee cluster
       '/knee-pain': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
       '/non-surgical-knee-guide': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
@@ -170,16 +170,16 @@ export default function MetaTagsManager() {
       '/cartilage-regeneration-knee': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
       '/avoid-knee-replacement': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
       '/knee-pain-treatment': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/phytotherapy-knee-pain': 'https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/phytotherapy-knee-pain': 'https://optmhealthcare.com/knee-phytomedicine-hero.png',
       '/knee-bursitis': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
       '/knee-tendonitis': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
       '/knee-cartilage-damage': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
       '/knee-cartilage-repair': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
       '/knee-oa-reversal': 'https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/regenerative-medicine': 'https://images.unsplash.com/photo-1532187863486-abf9d39d6618?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/regenerative-medicine': 'https://optmhealthcare.com/banner-1.jpeg',
       '/non-surgical-treatments': 'https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/Dr-Apurba-Ganguly': 'https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=1200&h=630&q=80',
-      '/dr-apurba-ganguly': 'https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=1200&h=630&q=80',
+      '/Dr-Apurba-Ganguly': 'https://optmhealthcare.com/images/brand/7538caff5_dadpic.png',
+      '/dr-apurba-ganguly': 'https://optmhealthcare.com/images/brand/7538caff5_dadpic.png',
     };
 
     // Per-page OG image alt text for accessibility & Twitter card
@@ -219,10 +219,9 @@ export default function MetaTagsManager() {
     if (!metaDesc) { metaDesc = document.createElement('meta'); metaDesc.name = 'description'; document.head.appendChild(metaDesc); }
     metaDesc.content = description;
 
-    // Meta keywords
-    let metaKeywords = document.querySelector('meta[name="keywords"]');
-    if (!metaKeywords) { metaKeywords = document.createElement('meta'); metaKeywords.name = 'keywords'; document.head.appendChild(metaKeywords); }
-    metaKeywords.content = keywords;
+    // Remove legacy redundant meta keywords if present in DOM
+    const legacyKeywords = document.querySelector('meta[name="keywords"]');
+    if (legacyKeywords) legacyKeywords.remove();
 
     // Canonical link (self-referencing, normalized, no trailing slash)
     let canonical = document.querySelector('link[rel="canonical"]');

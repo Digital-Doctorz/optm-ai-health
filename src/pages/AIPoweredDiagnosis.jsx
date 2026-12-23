@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Brain, Target, TrendingUp, Award, CheckCircle, ArrowRight, Sparkles, Database, GitBranch, Shield, Microscope, Users, BarChart3, FileText } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -30,7 +30,7 @@ const enhancedSchema = {
     "@type": "MedicalOrganization",
     "name": "OPTM Healthcare",
     "url": "https://optmhealthcare.com",
-    "logo": "https://optmhealthcare.com/logo.png",
+    "logo": "https://optmhealthcare.com/images/brand/386566375_image.png",
     "foundingDate": "1999",
     "founder": { "@type": "Person", "name": "Dr. Apurba Ganguly" }
   },

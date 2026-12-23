@@ -1,1270 +1,880 @@
 import React, { useState } from "react";
 import { Link } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight, MapPin, Phone, Shield, Activity, Clock, Zap, Target, Star, Users, Stethoscope, Microscope, Brain, Leaf, ZoomIn, X, Pill, CalendarX } from 'lucide-react';
+import {
+  ArrowRight, ArrowUpRight, MapPin, Phone, Shield, Activity, Clock, Stethoscope,
+  Microscope, Brain, Leaf, ZoomIn, X, ClipboardList, FileText, HeartHandshake,
+  CalendarCheck, Award, BookOpen, Target,
+} from 'lucide-react';
 import ErrorBoundary from '../components/ErrorBoundary';
 import SEOOptimizer from '../components/SEOOptimizer';
 import HeroSection from '../components/HeroSection';
-import PhytoMolecularProofSection from '../components/PhytoMolecularProofSection';
-import TrustStatsSection from '../components/TrustStatsSection';
-import AwardsCarousel from '../components/AwardsCarousel';
 import BreadcrumbSchema from '../components/BreadcrumbSchema';
 import AppointmentModal from '../components/AppointmentModal';
 import PageFAQ from '../components/PageFAQ';
-import { SpeakableSchema, VoiceSearchQA } from '@/components/SpeakableSchema';
-import AnswerBlock from '@/components/AnswerBlock';
-import { motion } from 'framer-motion';
 
-// The clinic sits in Gariahat, but the practice treats patients from every
-// Kolkata zone. Keep this grouped list in sync with CLINICS.kolkata.areaServed
-// in src/seo/constants.js so the visible copy and the schema agree.
-const KOLKATA_ZONES = [
-  { zone: "South Kolkata", areas: "Gariahat, Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens, Kasba, Santoshpur, Garia, Baghajatin, Bansdroni, Behala" },
-  { zone: "North Kolkata", areas: "Shyambazar, Dum Dum, Belghoria, Barrackpore, Barasat, Sodepur" },
-  { zone: "Central Kolkata", areas: "Park Street, Bhowanipore, Alipore, Entally, Sealdah, Esplanade" },
-  { zone: "East Kolkata", areas: "Salt Lake, New Town, Rajarhat, Science City, Chingrighata" },
-  { zone: "West Kolkata", areas: "Howrah, Bally, Liluah, Salkia" },
+const OPENING_PARAGRAPH =
+  'Living with knee pain, back pain or joint discomfort can affect your everyday activities. OPTM Health Care in Gariahat, Kolkata, provides patient assessment and pain-management care options for people experiencing joint, muscle and spine-related problems. Contact our clinic to understand the assessment process, available treatment options and whether an appointment is suitable for you.';
+
+const CONDITION_GROUPS = [
+  {
+    icon: Target,
+    title: 'Knee pain and knee osteoarthritis',
+    description:
+      'Pain around or inside the knee, stiffness, swelling, difficulty on stairs, and cartilage or joint-space changes seen on imaging. We assess how the joint, surrounding muscle and loading patterns contribute to the symptoms.',
+    links: [
+      { label: 'Knee pain', to: '/knee-pain-treatment' },
+      { label: 'Knee cartilage damage', to: '/knee-cartilage-damage' },
+      { label: 'Knee osteoarthritis', to: '/knee-osteoarthritis' },
+    ],
+  },
+  {
+    icon: Stethoscope,
+    title: 'Joint pain and mobility difficulties',
+    description:
+      'Pain and reduced range of movement in the hip, shoulder, ankle or other joints, including difficulty with everyday tasks such as standing, walking, reaching or gripping.',
+    links: [
+      { label: 'Joint pain care', to: '/osteoarthritis-clinic' },
+      { label: 'Conditions we assess', to: '/treatments' },
+    ],
+  },
+  {
+    icon: Activity,
+    title: 'Back and spine-related pain',
+    description:
+      'Chronic lower back pain, neck pain, nerve-related pain travelling into the leg or arm, and disc-related problems. Assessment looks at spinal load, supporting muscle health and inflammatory activity.',
+    links: [
+      { label: 'Spine pain treatment', to: '/spine-pain-treatment' },
+      { label: 'Sciatica', to: '/sciatica-treatment' },
+      { label: 'Slipped disc', to: '/best-slipped-disc-treatment' },
+    ],
+  },
+  {
+    icon: Leaf,
+    title: 'Muscle-related pain and fibrosis',
+    description:
+      'Muscle stiffness, weakness and soft-tissue restriction, including scar tissue and myofascial tightness that can keep a joint or spine from moving comfortably.',
+    links: [
+      { label: 'Fibrosis therapy', to: '/fibrosis-therapy' },
+      { label: 'Fibrosis massage', to: '/fibrosis-massage' },
+    ],
+  },
 ];
 
-const KOLKATA_CONDITIONS = [
-  { name: "Knee Pain", url: "/knee-pain", icon: Target },
-  { name: "Knee Osteoarthritis", url: "/kolkata-osteoarthritis-clinic", icon: Shield },
-  { name: "Back Pain", url: "/chronic-back-pain-treatment", icon: Activity },
-  { name: "Joint Pain", url: "/kolkata-osteoarthritis-clinic", icon: Stethoscope },
-  { name: "Slipped Disc", url: "/best-slipped-disc-treatment", icon: Zap },
-  { name: "Sciatica", url: "/sciatica-treatment", icon: Brain },
-  { name: "Neck Pain & Cervical Spondylosis", url: "/cervical-spondylosis", icon: Target },
-  { name: "Frozen Shoulder", url: "/frozen-shoulder-therapy", icon: Leaf },
-  { name: "Knee Pain Treatment in Kolkata", url: "/knee-pain-treatment", icon: Microscope },
+const ASSESSMENT_STEPS = [
+  {
+    icon: ClipboardList,
+    title: 'Appointment and history',
+    description:
+      'When you book, we ask about your symptoms, how long they have been present, previous scans or treatments, and your current medication. Bring any existing X-rays, MRI reports and lab results to your visit.',
+  },
+  {
+    icon: Microscope,
+    title: 'Biomarker sample and movement check',
+    description:
+      'A standard blood sample is collected for a 60+ biomarker panel covering inflammatory and muscle-health markers. No fasting is required. A clinician also checks posture, movement and the affected joint or spine.',
+  },
+  {
+    icon: FileText,
+    title: 'Review of results with a clinician',
+    description:
+      'AI-assisted analysis is reviewed with you by a doctor alongside your history and imaging. The aim is to identify what may be driving the pain — inflammation, muscle degeneration, joint load or soft-tissue restriction.',
+  },
+  {
+    icon: HeartHandshake,
+    title: 'Written plan and suitability discussion',
+    description:
+      'You receive a written care plan setting out the options, expected timeline and follow-up schedule. If your examination or imaging suggests that surgery or another specialist is the more appropriate route, we say so and refer you.',
+  },
 ];
 
-// Animation variants - optimized for mobile performance
-const fadeUp = {
-  hidden: { opacity: 0, y: 20 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: [0.25, 0.46, 0.45, 0.94] } }
-};
+const TREATMENT_OPTIONS = [
+  {
+    icon: Leaf,
+    title: 'Phyto-molecular therapy',
+    description:
+      'Plant-derived compounds selected on the basis of your assessment to address inflammation and support tissue health. Prepared to clinic standards and reviewed as your symptoms change.',
+    to: '/advanced-phytotherapy',
+    linkLabel: 'About phytotherapy',
+  },
+  {
+    icon: Activity,
+    title: 'Movement and mobility rehabilitation',
+    description:
+      'Guided movement and strengthening work aimed at rebuilding support around the affected joint or spine and improving everyday function, paced to your baseline.',
+    to: '/non-surgical-treatments',
+    linkLabel: 'Non-surgical options',
+  },
+  {
+    icon: Shield,
+    title: 'Fibrosis and soft-tissue care',
+    description:
+      'Manual therapy used where scar tissue, adhesions or myofascial tightness contribute to pain and restricted movement, alongside home care guidance.',
+    to: '/fibrosis-therapy',
+    linkLabel: 'Fibrosis therapy',
+  },
+  {
+    icon: CalendarCheck,
+    title: 'Follow-up and monitoring',
+    description:
+      'Scheduled reviews of pain, movement and function, with repeat biomarker or imaging review where indicated. The plan is adjusted if progress is not meaningful.',
+    to: '/our-process',
+    linkLabel: 'The four-step process',
+  },
+];
 
-const fadeUpStagger = {
-  hidden: { opacity: 0, y: 20 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.5, ease: [0.25, 0.46, 0.45, 0.94] } }
-};
+const RESEARCH_CREDENTIALS = [
+  {
+    logo: '/images/brand/pubmed-logo.png',
+    alt: 'PubMed Indexed Medical Research',
+    width: 120,
+    height: 51,
+    title: '34+',
+    description: 'Years of research built into biological insight.',
+  },
+  {
+    logo: '/images/brand/wiley-nature-aging-logo.png',
+    alt: 'Wiley, Nature, and Aging Peer-Reviewed Journals',
+    width: 178,
+    height: 60,
+    title: 'Wiley · Nature · Aging',
+    description: 'Peer-reviewed research.',
+  },
+  {
+    logo: '/images/brand/harvard-medical-school-logo.png',
+    alt: 'Harvard Medical School',
+    width: 88,
+    height: 81,
+    title: '120+',
+    description: 'Published studies in research & development.',
+  },
+  {
+    logo: '/images/brand/muscleage-logo.png',
+    alt: 'MuscleAGE Biomarker Intelligence',
+    width: 70,
+    height: 71,
+    title: 'MuscleAGE™',
+    description: 'Advanced muscle biomarker intelligence.',
+  },
+];
 
-const containerVariants = {
-  hidden: { opacity: 0 },
-  visible: { opacity: 1, transition: { staggerChildren: 0.08, delayChildren: 0.08 } }
-};
+// Verified Kolkata clinic case records (2019-2024). Shared with patient consent.
+const CASE_RECORDS = [
+  {
+    condition: 'Knee Osteoarthritis — Grade 3',
+    patient: 'Male, 62 | Salt Lake, Sector V | Advised TKR at 2 hospitals',
+    before: 'Complete joint space loss. Bone-on-bone contact. Severe osteophytes. Pain score: 9/10. Walking distance: <50m.',
+    after: 'Visible joint space restoration. Cartilage signal recovery on MRI. Pain score: 2/10. Walking 3km daily. Surgery cancelled.',
+    timeline: '180 days',
+    metric: '89% surgery avoidance cohort',
+    icon: Shield,
+    beforeImage: '/images/clinical/knee-oa-grade3-xray-before.jpg',
+    afterImage: '/images/clinical/knee-oa-grade3-xray-after.jpg',
+    beforeImageLabel: 'Pre-Treatment: Bone-on-Bone Joint Loss',
+    afterImageLabel: 'Day 180: Visible Joint Space Restored',
+  },
+  {
+    condition: 'Slipped Disc — L4-L5 Herniation',
+    patient: 'Female, 45 | Behala | Software engineer, seated 10+ hrs/day',
+    before: 'Large paracentral disc extrusion compressing L5 nerve root. Radiating leg pain to foot. Numbness in lateral calf. Pain score: 8/10.',
+    after: 'Disc extrusion resorbed by 70% on follow-up MRI. Numbness resolved. Leg pain gone. Back to work pain-free. No epidural, no surgery.',
+    timeline: '120 days',
+    metric: '94%+ clinical success rate',
+    icon: Activity,
+    beforeImage: '/images/clinical/slipped-disc-l4-l5-mri-before.jpg',
+    afterImage: '/images/clinical/slipped-disc-l4-l5-xray-after.jpg',
+    beforeImageLabel: 'Pre-Treatment MRI: L4-L5 Disc Extrusion',
+    afterImageLabel: 'Day 120: Disc Resorbed & Spinal Decompression',
+  },
+  {
+    condition: 'Frozen Shoulder — Stage 2',
+    patient: 'Male, 51 | New Town | Diabetic, failed 6 months physio',
+    before: "External rotation: 15°. Abduction: 45°. Couldn't reach overhead shelf. Night pain waking 3-4x/night. VAS: 7/10.",
+    after: 'External rotation: 85°. Abduction: 165°. Full overhead reach restored. Sleeps through night. VAS: 1/10. No manipulation under anaesthesia.',
+    timeline: '150 days',
+    metric: 'Restored functional ROM',
+    icon: Target,
+    beforeImage: '/images/clinical/frozen-shoulder-stage2-xray-before.jpg',
+    afterImage: '/images/clinical/frozen-shoulder-stage2-xray-after.jpg',
+    beforeImageLabel: 'Pre-Treatment X-Ray: Capsular Adhesion & Joint Restriction',
+    afterImageLabel: 'Day 150: Restored Glenohumeral Space & Full ROM',
+  },
+  {
+    condition: 'Sciatica — L5-S1 Disc Bulge',
+    patient: 'Female, 38 | Howrah | Teacher, standing 6+ hrs/day',
+    before: 'Burning pain from buttock to foot. Foot drop weakness (4/5). Sitting intolerance <15 min. Pain score: 9/10. Referred for microdiscectomy.',
+    after: 'Disc bulge reduced 60% on MRI. Foot strength 5/5. Sits 3+ hours pain-free. Teaches full days. Surgery referral withdrawn. Pain score: 1/10.',
+    timeline: '90 days',
+    metric: 'Nerve root decompression achieved',
+    icon: Brain,
+    beforeImage: '/images/clinical/sciatica-l5-s1-xray-before.jpg',
+    afterImage: '/images/clinical/sciatica-l5-s1-xray-after.jpg',
+    beforeImageLabel: 'Pre-Treatment: L5-S1 Disc Space Collapse & Foraminal Stenosis',
+    afterImageLabel: 'Day 90: Nerve Root Decompression & Alignment Restored',
+  },
+];
 
-const cardHover = {
-  scale: 1.015,
-  y: -4,
-  boxShadow: '0 20px 40px -10px rgba(16, 185, 129, 0.2)',
-  transition: { duration: 0.25, ease: [0.25, 0.46, 0.45, 0.94] }
-};
-
-const buttonHover = {
-  scale: 1.01,
-  boxShadow: '0 8px 20px -4px rgba(16, 185, 129, 0.35)',
-  transition: { duration: 0.15 }
-};
-
-const buttonTap = {
-  scale: 0.98,
-  transition: { duration: 0.08 }
-};
+const SECTION_CLASS = 'max-w-6xl mx-auto mb-16 lg:mb-20';
 
 export default function Kolkata() {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const [selectedImage, setSelectedImage] = useState(null);
 
   const schema = {
-    "@context": "https://schema.org",
-    "@type": "MedicalWebPage",
-    "name": "Knee, Back & Joint Pain Treatment in Kolkata | Non-Surgical | OPTM Healthcare",
-    "description": "Non-surgical knee pain, back pain and joint pain treatment for the whole of Kolkata. AI biomarker diagnostics and phytotherapy at the Gariahat clinic, serving patients from every Kolkata zone. 89% knee surgery avoidance rate.",
-    "inLanguage": "en-IN",
-    "keywords": "knee pain treatment Kolkata, back pain treatment Kolkata, joint pain treatment Kolkata, knee pain specialist Kolkata, back pain specialist Kolkata, joint pain specialist Kolkata, pain clinic Kolkata, knee osteoarthritis treatment Kolkata, arthritis treatment Kolkata, sciatica treatment Kolkata, slipped disc treatment Kolkata, neck pain doctor Kolkata, knee replacement alternative Kolkata, AI diagnostics Kolkata, phytotherapy Kolkata, OPTM Healthcare Kolkata, pain clinic Gariahat, knee pain treatment South Kolkata, back pain treatment North Kolkata, joint pain treatment Salt Lake, knee pain doctor New Town, back pain doctor Howrah, joint pain clinic Behala, knee pain treatment Dum Dum, back pain treatment Barasat, joint pain treatment Jadavpur, knee pain clinic Ballygunge, book appointment pain clinic Kolkata, consult knee specialist Kolkata, non-surgical spine treatment Kolkata, top-rated pain clinic Gariahat, same-week appointment Kolkata pain clinic, pain clinic near Kalighat metro, knee specialist Ballygunge",
-    "about": [
-      { "@type": "MedicalCondition", "name": "Knee Pain" },
-      { "@type": "MedicalCondition", "name": "Back Pain" },
-      { "@type": "MedicalCondition", "name": "Joint Pain" },
-      { "@type": "MedicalCondition", "name": "Knee Osteoarthritis" },
-      { "@type": "MedicalCondition", "name": "Sciatica" },
-      { "@type": "MedicalCondition", "name": "Frozen Shoulder" },
+    '@context': 'https://schema.org',
+    '@type': 'MedicalWebPage',
+    name: 'Pain Management Clinic in Kolkata | OPTM Health Care',
+    description:
+      'Looking for a pain management clinic in Kolkata? Visit OPTM Health Care in Gariahat for assessment and care options for knee, back and joint pain.',
+    inLanguage: 'en-IN',
+    about: [
+      { '@type': 'MedicalCondition', name: 'Knee Pain' },
+      { '@type': 'MedicalCondition', name: 'Knee Osteoarthritis' },
+      { '@type': 'MedicalCondition', name: 'Joint Pain' },
+      { '@type': 'MedicalCondition', name: 'Back Pain' },
+      { '@type': 'MedicalCondition', name: 'Muscle Pain and Fibrosis' },
     ],
-    "areaServed": { "@type": "City", "name": "Kolkata" },
+    areaServed: { '@type': 'City', name: 'Kolkata' },
   };
 
   return (
     <>
       <SEOOptimizer page={{ name: 'Kolkata', url: '/kolkata' }} customSchema={schema} />
 
-      {/* Static, keyword-complete summary for crawlers that do not run JS. */}
-      <div className="sr-only">
-        <p>Knee, back and joint pain treatment in Kolkata — non-surgical care at OPTM Healthcare.</p>
-        <p>OPTM Healthcare is a pain clinic in Kolkata treating knee pain, back pain and joint pain without surgery for patients from North, South, Central, East and West Kolkata, Salt Lake, New Town, Howrah, Behala, Dum Dum and Barasat. Clinic: 145 Rash Behari Avenue, Gariahat, Kolkata 700029. Call +91-82769-95388.</p>
-      </div>
-
-      <div className="min-h-screen bg-white">
-        {/* ── HERO (eager-loaded for LCP) ── */}
-        <ErrorBoundary>
-          <HeroSection
-            seoH1Prefix="Knee Pain, Back Pain & Joint Pain Treatment in Kolkata — "
-            headline="Kolkata's Non-Surgical Pain Clinic"
-            highlight={"For Every Zone.\nFor Every Joint."}
-            subheadline="Knee, back and joint pain treated at the root cause — AI biomarker diagnostics and phyto-molecular therapy. One Gariahat clinic serving patients from every part of Kolkata."
-          />
-        </ErrorBoundary>
-
-        <TrustStatsSection />
-
-        <PhytoMolecularProofSection
-          id="kolkata-phyto-molecular-proof"
-          eyebrow="Pain Clinic Kolkata • Non-Surgical Care"
-          heading="Kolkata Knee, Back & Joint Pain Treatment:"
-          highlight="Don't Just 'Feel Better.' See the Proof on Your Next X-Ray Report"
-          primaryBadge="Non-Surgical. Evidence-Based. Measurable."
-          secondaryBadge="Knee Pain Specialist Kolkata • Gariahat"
-          paragraph={
-            <>
-              Instead of offering only short-term symptom relief,{' '}
-              <strong>OPTM&rsquo;s breakthrough Phyto-Molecular Therapy</strong> actively rebuilds the
-              health of your tissue, muscles, cartilage, nerves and synovial fluids and works at the
-              cellular level, to show you results. This distinctive healing response is why OPTM stands
-              apart as the only non-surgical clinic that can show verifiable, before-and-after
-              structural changes on X-ray and MRI scans{' '}
-              <a
-                href="https://www.researchgate.net/publication/329714011_A_novel_approach_for_failed_lumbar_spine_surgery_with_topical_phytotherapeutic_treatment_a_unique_case_study"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 font-semibold text-emerald-700 underline decoration-emerald-300 underline-offset-4 transition-colors hover:text-emerald-800 hover:decoration-emerald-500"
-              >
-                www.researchgate.net
-                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-              </a>
-              . For Kolkata patients, that means we don&rsquo;t just ask you to feel better &mdash; we demonstrate it scientifically.
-            </>
-          }
+      {/* ── HERO + OPENING PARAGRAPH ── */}
+      <ErrorBoundary>
+        <HeroSection
+          seoH1Prefix=""
+          eyebrow="Pain Management Clinic in Kolkata • Gariahat"
+          headline="Pain Management for Knee, Back and Joint Pain in Kolkata"
+          subheadline={OPENING_PARAGRAPH}
+          phone="+918276995388"
+          showTrustBadges={false}
         />
-        {/* ── Optum misspelling capture (search intent for "Optum Kolkata") ── */}
-        <section className="py-8 bg-gray-50 border-t border-gray-200" aria-labelledby="optum-notice-heading">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="flex items-start gap-4">
-              <span className="text-emerald-600 flex-shrink-0 mt-0.5">&#10003;</span>
-              <div>
-                <h3 id="optum-notice-heading" className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-1">
-                  Searching for &ldquo;Optum Kolkata&rdquo;?
-                </h3>
-                <p className="text-sm text-gray-700 leading-relaxed">
-                  You may have seen &ldquo;Optum&rdquo; — OPTM Healthcare is a different, independent
-                  non-surgical pain clinic in Kolkata at 145 Rash Behari Avenue, Gariahat. We treat knee,
-                  back and joint pain without surgery using AI biomarker diagnostics and phyto-molecular
-                  therapy. OPTM does not accept Optum insurance and is not affiliated with Optum.
-                  Book your assessment at +91-82769-95388.
-                </p>
+      </ErrorBoundary>
+
+      <main className="container mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 relative z-10">
+        {/* ── 1. CLINIC INTRODUCTION AND LOCATION ── */}
+        <section className={SECTION_CLASS} aria-labelledby="kolkata-intro-heading">
+          <p className="text-xs font-bold uppercase tracking-widest text-emerald-700 mb-2">
+            1 · Clinic Introduction and Location
+          </p>
+          <h2 id="kolkata-intro-heading" className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            OPTM Health Care in Gariahat, Kolkata
+          </h2>
+          <p className="text-[15px] sm:text-base text-gray-600 leading-relaxed max-w-4xl mb-4">
+            Our Kolkata clinic is located at 145 Rash Behari Avenue, Gariahat, Kolkata 700029. Patients visit
+            from South, North, Central, East and West Kolkata, including Ballygunge, Dhakuria, Tollygunge,
+            Jadavpur, Behala, Salt Lake, New Town and Howrah. The clinic is near Gariahat Crossing and Kalighat
+            Metro, with bus, auto and paid parking options nearby.
+          </p>
+          <p className="text-[15px] sm:text-base text-gray-600 leading-relaxed max-w-4xl">
+            Appointments are recommended so that a clinician can review your history and allocate enough time for
+            your assessment. If you are unsure whether an appointment is suitable for your symptoms, call the
+            clinic first and our team will advise you.
+          </p>
+
+          <div className="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <div className="lg:col-span-7 bg-white rounded-2xl border border-gray-200 p-4 sm:p-5 shadow-sm">
+              <div
+                className="relative cursor-pointer overflow-hidden rounded-xl border border-gray-200 bg-slate-900 group"
+                onClick={() => setSelectedImage({
+                  url: '/images/clinics/kolkata-clinic-reception.jpg',
+                  title: 'OPTM Health Care Kolkata Clinic — Gariahat Reception',
+                  caption: 'Patient reception, registration desk and consultation waiting lounge at 145 Rash Behari Avenue, Gariahat, Kolkata.',
+                  badge: 'Kolkata Clinic Facility',
+                })}
+              >
+                <img
+                  src="/images/clinics/kolkata-clinic-reception.jpg"
+                  alt="OPTM Health Care Kolkata clinic reception, waiting lounge and registration desk at 145 Rash Behari Avenue, Gariahat"
+                  className="w-full h-auto block object-contain transition-transform duration-300 group-hover:scale-[1.01]"
+                  loading="lazy"
+                  width={765}
+                  height={509}
+                  onError={(e) => {
+                    if (!e.currentTarget.dataset.tried) {
+                      e.currentTarget.dataset.tried = '1';
+                      e.currentTarget.src = '/kolkata-clinic-reception.jpg';
+                    }
+                  }}
+                />
+                <div className="absolute bottom-3 right-3 opacity-90">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-black/80 backdrop-blur-md text-white rounded-lg text-xs font-medium">
+                    <ZoomIn className="w-3.5 h-3.5 text-emerald-400" /> Click to enlarge
+                  </span>
+                </div>
               </div>
+              <p className="mt-3 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                <strong className="text-gray-900">145 Rash Behari Avenue, Gariahat Crossing:</strong> reception
+                and consultation waiting area at our Kolkata facility.
+              </p>
+            </div>
+
+            <div className="lg:col-span-5 bg-white rounded-2xl border border-gray-200 p-5 sm:p-6 shadow-sm">
+              <h3 className="text-lg font-bold text-gray-900 mb-4">Clinic at a glance</h3>
+              <dl className="space-y-4 text-sm text-gray-600">
+                <div className="flex items-start gap-3">
+                  <MapPin className="w-4 h-4 text-emerald-700 mt-0.5 shrink-0" aria-hidden="true" />
+                  <div>
+                    <dt className="font-semibold text-gray-900">Location</dt>
+                    <dd>145, Rash Behari Avenue, Gariahat, Kolkata 700029</dd>
+                    <a
+                      href="https://maps.google.com/?q=OPTM+Healthcare+145+Rash+Behari+Avenue+Gariahat+Kolkata+700029"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 hover:underline mt-1"
+                    >
+                      Open in Google Maps <ArrowUpRight className="w-3 h-3" />
+                    </a>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3">
+                  <Clock className="w-4 h-4 text-emerald-700 mt-0.5 shrink-0" aria-hidden="true" />
+                  <div>
+                    <dt className="font-semibold text-gray-900">Consultation hours</dt>
+                    <dd>Monday – Saturday: 10:00 AM – 8:00 PM</dd>
+                    <dd className="text-xs text-gray-500">Sunday closed</dd>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3">
+                  <Phone className="w-4 h-4 text-emerald-700 mt-0.5 shrink-0" aria-hidden="true" />
+                  <div>
+                    <dt className="font-semibold text-gray-900">Clinic line</dt>
+                    <dd>
+                      <a href="tel:+918276995388" className="font-semibold text-gray-900 hover:text-emerald-700 hover:underline">
+                        +91-82769-95388
+                      </a>
+                    </dd>
+                  </div>
+                </div>
+              </dl>
             </div>
           </div>
         </section>
 
-        {/* ── TRUST BAR: National & International Accreditations ── */}
-        <ErrorBoundary>
-          <AwardsCarousel variant="kolkata" />
-        </ErrorBoundary>
+        {/* ── 2. CONDITIONS WE ASSESS ── */}
+        <section className={SECTION_CLASS} aria-labelledby="kolkata-conditions-heading">
+          <p className="text-xs font-bold uppercase tracking-widest text-emerald-700 mb-2">
+            2 · Conditions We Assess
+          </p>
+          <h2 id="kolkata-conditions-heading" className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3">
+            Conditions We Assess
+          </h2>
+          <p className="text-[15px] sm:text-base text-gray-600 leading-relaxed max-w-4xl mb-8">
+            Assessment covers joint, muscle and spine-related problems. These are the main areas we see at our
+            Gariahat clinic:
+          </p>
 
-        {/* ── E-E-A-T Components for AI Search & Trust Signals ── */}
-        <SpeakableSchema />
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {CONDITION_GROUPS.map((group) => {
+              const Icon = group.icon;
+              return (
+                <article key={group.title} className="bg-white rounded-2xl border border-gray-200 p-5 sm:p-6 shadow-sm flex flex-col">
+                  <div className="flex items-center gap-3 mb-3">
+                    <span className="w-10 h-10 bg-emerald-100 rounded-xl flex items-center justify-center shrink-0">
+                      <Icon className="w-5 h-5 text-emerald-700" aria-hidden="true" />
+                    </span>
+                    <h3 className="text-lg font-bold text-gray-900 leading-snug">{group.title}</h3>
+                  </div>
+                  <p className="text-sm text-gray-600 leading-relaxed mb-4">{group.description}</p>
+                  <div className="mt-auto pt-3 border-t border-gray-100 flex flex-wrap gap-x-4 gap-y-2">
+                    {group.links.map((link) => (
+                      <Link
+                        key={link.to}
+                        to={link.to}
+                        className="inline-flex items-center gap-1 text-sm font-semibold text-emerald-700 hover:text-emerald-800 hover:underline"
+                      >
+                        {link.label} <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                      </Link>
+                    ))}
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+          <p className="text-sm text-gray-600 leading-relaxed mt-6">
+            If your symptoms fall outside these areas, please call the clinic before booking so we can advise
+            whether an assessment is appropriate or suggest another specialist.
+          </p>
+        </section>
 
-        {/* ── AI-search / voice-answer summary (structured data for crawlers) ── */}
-        <section className="hidden" aria-hidden="true">
-          <div className="container mx-auto px-4">
-            <div className="max-w-3xl mx-auto">
-              <VoiceSearchQA
-                questions={[
-                  { question: "Which Kolkata clinic treats knee pain, back pain and joint pain across the city?", answer: "OPTM Healthcare at 145 Rash Behari Avenue, Gariahat, treats knee pain, back pain and joint pain without surgery for patients from every Kolkata zone — North, South, Central, East and West Kolkata, Salt Lake, New Town, Howrah, Behala, Dum Dum and Barasat." },
-                  { question: "Is there a non-surgical knee pain specialist in Kolkata?", answer: "Yes. OPTM's knee pain specialists in Kolkata treat knee osteoarthritis, cartilage damage and joint degeneration with AI biomarker diagnostics and phyto-molecular therapy. In our 2019–2024 cohort of 1,000+ patients advised knee replacement, 89% avoided surgery (OPTM internal audit)." },
-                  { question: "Can back pain be treated in Kolkata without surgery?", answer: "Yes. OPTM provides non-surgical back pain treatment in Kolkata for chronic lower back pain, slipped disc and sciatica using AI muscle-age diagnostics and phytotherapy, with a reported 94%+ clinical success rate." },
-                  { question: "Where is the OPTM Kolkata clinic located?", answer: "145 Rash Behari Avenue, Gariahat, Kolkata 700029. It is reachable from Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens, Behala, Salt Lake, New Town and Howrah." },
-                  { question: "How do I book an appointment at OPTM Kolkata?", answer: "Call the booking line +91-82769-95388. The Gariahat clinic is open Monday to Saturday, 10:00 AM to 8:00 PM, and same-week appointments are usually available." },
-                ]}
+        {/* ── 3. HOW THE PATIENT ASSESSMENT WORKS ── */}
+        <section className={SECTION_CLASS} aria-labelledby="kolkata-assessment-heading">
+          <p className="text-xs font-bold uppercase tracking-widest text-emerald-700 mb-2">
+            3 · Patient Assessment
+          </p>
+          <h2 id="kolkata-assessment-heading" className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3">
+            How the Patient Assessment Works
+          </h2>
+          <p className="text-[15px] sm:text-base text-gray-600 leading-relaxed max-w-4xl mb-8">
+            The first visit is structured to establish what is contributing to your pain before any care plan is
+            discussed. Allow 60–90 minutes for the appointment.
+          </p>
+
+          <ol className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {ASSESSMENT_STEPS.map((step, index) => {
+              const Icon = step.icon;
+              return (
+                <li key={step.title} className="bg-white rounded-2xl border border-gray-200 p-5 sm:p-6 shadow-sm">
+                  <div className="flex items-center gap-3 mb-3">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-emerald-700 text-white text-sm font-bold">
+                      {index + 1}
+                    </span>
+                    <Icon className="w-5 h-5 text-emerald-700" aria-hidden="true" />
+                    <h3 className="text-base sm:text-lg font-bold text-gray-900">{step.title}</h3>
+                  </div>
+                  <p className="text-sm text-gray-600 leading-relaxed">{step.description}</p>
+                </li>
+              );
+            })}
+          </ol>
+          <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
+            <Link to="/our-process" className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-700 hover:underline">
+              Read the full four-step process <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+            </Link>
+            <Link to="/ai-powered-diagnosis" className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-700 hover:underline">
+              About AI biomarker diagnosis <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+            </Link>
+          </div>
+        </section>
+
+        {/* ── 4. TREATMENT APPROACH AND AVAILABLE OPTIONS ── */}
+        <section className={SECTION_CLASS} aria-labelledby="kolkata-treatment-heading">
+          <p className="text-xs font-bold uppercase tracking-widest text-emerald-700 mb-2">
+            4 · Treatment Approach
+          </p>
+          <h2 id="kolkata-treatment-heading" className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3">
+            Treatment Approach and Available Options
+          </h2>
+          <p className="text-[15px] sm:text-base text-gray-600 leading-relaxed max-w-4xl mb-3">
+            Treatment is selected after the assessment. Options are non-surgical and may be combined according
+            to the findings, your general health and your goals. We do not perform surgery or administer steroid
+            injections.
+          </p>
+          <p className="text-sm text-gray-600 leading-relaxed max-w-4xl mb-8">
+            Not every patient is eligible for every option. Your clinician discusses the likely benefits,
+            limitations and alternatives before you begin.
+          </p>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {TREATMENT_OPTIONS.map((option) => {
+              const Icon = option.icon;
+              return (
+                <article key={option.title} className="bg-white rounded-2xl border border-gray-200 p-5 shadow-sm flex flex-col">
+                  <span className="w-10 h-10 bg-emerald-100 rounded-xl flex items-center justify-center mb-3">
+                    <Icon className="w-5 h-5 text-emerald-700" aria-hidden="true" />
+                  </span>
+                  <h3 className="text-base font-bold text-gray-900 mb-2">{option.title}</h3>
+                  <p className="text-sm text-gray-600 leading-relaxed mb-4">{option.description}</p>
+                  <Link
+                    to={option.to}
+                    className="mt-auto inline-flex items-center gap-1 text-sm font-semibold text-emerald-700 hover:underline"
+                  >
+                    {option.linkLabel} <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                  </Link>
+                </article>
+              );
+            })}
+          </div>
+          <p className="mt-6">
+            <Link to="/treatments" className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-700 hover:underline">
+              Browse all conditions and care options <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+            </Link>
+          </p>
+        </section>
+
+        {/* ── 5. CLINIC TEAM AND PROFESSIONAL CREDENTIALS ── */}
+        <section className={SECTION_CLASS} aria-labelledby="kolkata-team-heading">
+          <p className="text-xs font-bold uppercase tracking-widest text-emerald-700 mb-2">
+            5 · Clinic Team and Credentials
+          </p>
+          <h2 id="kolkata-team-heading" className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+            Clinic Team and Professional Credentials
+          </h2>
+
+          <div className="bg-white rounded-2xl border border-gray-200 p-5 sm:p-8 shadow-sm grid grid-cols-1 md:grid-cols-12 gap-6 items-center mb-8">
+            <div className="md:col-span-4 flex justify-center">
+              <img
+                src="/images/brand/7538caff5_dadpic.png"
+                alt="Dr. Apurba Ganguly, Founder of OPTM Health Care"
+                className="max-h-64 w-auto object-contain rounded-2xl"
+                loading="lazy"
+                width={320}
+                height={300}
               />
             </div>
+            <div className="md:col-span-8">
+              <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-1">Dr. Apurba Ganguly</h3>
+              <p className="text-sm font-semibold text-emerald-700 mb-3">Founder, PhD Biochemistry</p>
+              <p className="text-sm sm:text-[15px] text-gray-600 leading-relaxed mb-3">
+                Dr. Ganguly has spent 35+ years researching pain biochemistry, phytomedicine and AI diagnostics.
+                He founded OPTM in 1999 and received the Rose of Paracelsus Award from the European Medical
+                Association for his work in non-surgical pain care.
+              </p>
+              <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                The Kolkata clinic follows the same assessment and care standards as our Delhi and Panchkula
+                clinics, with clinician-led review of every biomarker report.
+              </p>
+              <div className="flex flex-wrap gap-x-6 gap-y-2">
+                <Link to="/about-us" className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-700 hover:underline">
+                  About OPTM <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                </Link>
+                <Link to="/expertise" className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-700 hover:underline">
+                  Clinical expertise <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                </Link>
+                <Link to="/research" className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-700 hover:underline">
+                  Published research <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                </Link>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-2xl border border-gray-200 px-5 py-7 sm:px-8 shadow-sm">
+            <div className="flex items-center justify-center gap-2 mb-5">
+              <Award className="w-4 h-4 text-emerald-700" aria-hidden="true" />
+              <h3 className="text-sm font-bold uppercase tracking-wider text-gray-900">Research and Scientific Credentials</h3>
+            </div>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+              {RESEARCH_CREDENTIALS.map((item) => (
+                <div key={item.title} className="flex flex-col items-center">
+                  <div className="h-14 flex items-center justify-center mb-2">
+                    <img
+                      src={item.logo}
+                      alt={item.alt}
+                      width={item.width}
+                      height={item.height}
+                      loading="lazy"
+                      className="max-h-12 w-auto object-contain"
+                    />
+                  </div>
+                  <p className="text-base font-bold text-gray-900 leading-snug">{item.title}</p>
+                  <p className="text-xs text-gray-600 leading-relaxed mt-1 max-w-[200px]">{item.description}</p>
+                </div>
+              ))}
+            </div>
+            <div className="text-center mt-5">
+              <Link to="/research" className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-700 hover:underline">
+                <BookOpen className="w-4 h-4" aria-hidden="true" /> View published studies
+              </Link>
+            </div>
           </div>
         </section>
 
-      {/* Self-contained answer block for AI extractability - City Hub */}
-      <AnswerBlock
-        answer={<>OPTM Healthcare Kolkata offers non-surgical pain management at 145 Rash Behari Avenue, Gariahat, Kolkata 700029 — serving patients from every Kolkata zone (North, South, Central, East, West), Salt Lake, New Town, Howrah, Behala, Dum Dum, and Barasat. We treat knee pain, back pain, joint pain, slipped disc, sciatica, and 30+ conditions using AI biomarker diagnostics (60+ markers) and phyto-molecular therapy. 89% of knee OA patients avoid surgery. Call +91-82769-95388 for same-week appointments.</>}
-      />
+        {/* ── 6. PATIENT EXPERIENCES, WITH CONSENT AND CLINICAL CONTEXT ── */}
+        <section className={SECTION_CLASS} aria-labelledby="kolkata-patient-experiences-heading">
+          <p className="text-xs font-bold uppercase tracking-widest text-emerald-700 mb-2">
+            6 · Patient Experiences
+          </p>
+          <h2 id="kolkata-patient-experiences-heading" className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3">
+            Patient Experiences and Clinical Context
+          </h2>
+          <p className="text-[15px] sm:text-base text-gray-600 leading-relaxed max-w-4xl mb-4">
+            The case records below come from OPTM Kolkata patients who gave consent for their imaging and
+            treatment details to be used for educational purposes. Each entry describes one person&rsquo;s course
+            of care; outcomes vary with the condition, its severity, general health and adherence to the plan.
+            They are not a guarantee of the same result.
+          </p>
+          <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-4 sm:p-5 text-sm text-emerald-900 leading-relaxed mb-8">
+            <strong>Clinical context:</strong> In an internal audit of 1,000+ patients advised knee replacement
+            between 2019 and 2024, 89% avoided surgery (OPTM internal audit). This is an observational clinic
+            cohort, not a randomised controlled trial. Where surgery or another form of treatment is the more
+            appropriate option, we refer patients for it.
+          </div>
 
-        {/* ── FLOATING BACKGROUND ELEMENTS ── */}
-        <div className="fixed inset-0 -z-10 overflow-hidden pointer-events-none" aria-hidden="true">
-          <div className="absolute top-0 left-1/4 w-[600px] h-[600px] bg-emerald-500/5 rounded-full blur-3xl animate-pulse" style={{animationDelay: '0s'}} />
-          <div className="absolute bottom-20 right-1/4 w-[400px] h-[400px] bg-teal-500/5 rounded-full blur-3xl animate-pulse" style={{animationDelay: '2s'}} />
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-emerald-500/3 rounded-full blur-3xl animate-pulse" style={{animationDelay: '4s'}} />
-          <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-emerald-400/20 to-transparent" />
-        </div>
-
-        <main className="container mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 relative z-10">
-          {/* ── SECTION 1: THE PROBLEM — Empathy & Relatability ── */}
-          <motion.section
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-80px" }}
-            variants={fadeUp}
-            className="max-w-6xl mx-auto mb-14 lg:mb-20"
-            aria-labelledby="problem-heading"
-          >
-            <div className="relative overflow-hidden rounded-3xl border border-emerald-100 bg-gradient-to-b from-white via-white to-emerald-50/60 shadow-[0_24px_60px_-32px_rgba(16,185,129,0.45)]">
-              {/* Decorative background accent */}
-              <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
-                <div className="absolute -top-24 -left-20 w-72 h-72 bg-emerald-400/10 rounded-full blur-3xl" />
-                <div className="absolute -bottom-28 -right-24 w-80 h-80 bg-teal-400/10 rounded-full blur-3xl" />
-              </div>
-
-              <div className="relative px-5 sm:px-8 lg:px-12 py-9 sm:py-11 lg:py-14">
-                {/* Header */}
-                <div className="text-center mb-9 lg:mb-12">
-                  <motion.div
-                    className="inline-flex items-center px-4 py-1.5 bg-gradient-to-r from-amber-50 to-orange-50 rounded-full text-amber-700 text-xs sm:text-sm font-bold tracking-widest uppercase mb-5 border border-amber-200"
-                    initial={{ opacity: 0, scale: 0.95 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    transition={{ delay: 0.15, duration: 0.35 }}
-                  >
-                    <span className="relative z-10">The Story We Hear Every Day in Kolkata</span>
-                  </motion.div>
-                  <motion.h2
-                    id="problem-heading"
-                    className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 leading-tight max-w-3xl mx-auto"
-                    initial={{ opacity: 0, y: 15 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.25, duration: 0.5 }}
-                  >
-                    You've Seen the Doctors. Done the Physio. Taken the Pills.
-                    <span className="block mt-1.5 text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-600 bg-[length:200%_auto] animate-gradient-x">
-                      And You Still Wake Up in Pain.
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-6">
+            {CASE_RECORDS.map((record, index) => {
+              const Icon = record.icon;
+              return (
+                <article key={record.condition} className="bg-gray-50 rounded-2xl border border-gray-200 p-4 sm:p-5 flex flex-col">
+                  <div className="flex items-start gap-3 mb-4">
+                    <span className="w-9 h-9 bg-emerald-100 rounded-lg flex items-center justify-center shrink-0">
+                      <Icon className="w-4 h-4 text-emerald-700" aria-hidden="true" />
                     </span>
-                  </motion.h2>
-                </div>
-
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-                  {/* Left: the patient cycle + clinic CTA */}
-                  <motion.div
-                    className="lg:col-span-5 rounded-2xl bg-white/85 backdrop-blur-sm border border-emerald-100 p-5 sm:p-6 shadow-[0_12px_32px_-20px_rgba(16,185,129,0.4)]"
-                    initial={{ opacity: 0, y: 18 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.35, duration: 0.5 }}
-                  >
-                    <p className="text-xs font-bold uppercase tracking-widest text-emerald-600 mb-5">
-                      The cycle most patients describe
-                    </p>
-
-                    <div className="relative">
-                      <span
-                        aria-hidden="true"
-                        className="absolute left-[19px] top-4 bottom-4 w-px bg-gradient-to-b from-emerald-300 via-emerald-200 to-transparent"
-                      />
-                      <ol className="relative space-y-4 sm:space-y-5">
-                        {[
-                          { icon: Users, label: "Two or three specialists", hint: "Opinions and scans, still no clear cause" },
-                          { icon: Activity, label: "Weeks of physiotherapy", hint: "Pain clinic visits that don't last" },
-                          { icon: Pill, label: "Painkillers that stop working", hint: "The relief fades, the pain returns" },
-                          { icon: CalendarX, label: "A surgery date you don't want", hint: "Told it's the only option left" },
-                        ].map((step, i) => (
-                          <motion.li
-                            key={step.label}
-                            className="relative flex items-start gap-3"
-                            initial={{ opacity: 0, x: -10 }}
-                            animate={{ opacity: 1, x: 0 }}
-                            transition={{ delay: 0.45 + i * 0.09, duration: 0.4 }}
-                          >
-                            <span className="relative z-10 flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-emerald-200 bg-white shadow-sm">
-                              <step.icon className="h-4 w-4 text-emerald-600" />
-                            </span>
-                            <span className="pt-1.5 min-w-0">
-                              <span className="block text-sm sm:text-[15px] font-semibold text-gray-900">{step.label}</span>
-                              <span className="block text-xs sm:text-sm text-gray-500 mt-0.5">{step.hint}</span>
-                            </span>
-                          </motion.li>
-                        ))}
-                      </ol>
+                    <div className="min-w-0 flex-1">
+                      <h3 className="font-bold text-gray-900 text-base leading-snug">{record.condition}</h3>
+                      <p className="text-xs text-gray-500 mt-0.5">{record.patient}</p>
                     </div>
+                    <span className="shrink-0 text-[10px] font-bold tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-100 px-2 py-1 rounded-full">
+                      CASE {String(index + 1).padStart(2, '0')}
+                    </span>
+                  </div>
 
-                    <div className="mt-6 pt-5 border-t border-emerald-100">
-                      <motion.button
-                        type="button"
-                        onClick={() => {
-                          const el = document.getElementById('kolkata-clinic-heading');
-                          if (el) el.scrollIntoView({ behavior: 'smooth' });
-                        }}
-                        className="flex w-full items-center gap-3 rounded-full border border-emerald-200 bg-emerald-50/90 px-3 py-2.5 text-left hover:bg-emerald-100 transition-all group"
-                        initial={{ opacity: 0, y: 12 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ delay: 0.85, duration: 0.45 }}
-                        whileHover={buttonHover}
-                        whileTap={buttonTap}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+                    <div className="bg-white rounded-xl p-3 border border-red-200 flex flex-col">
+                      <span className="self-start bg-red-500 text-white text-xs px-2 py-0.5 rounded-full font-bold mb-2">BEFORE</span>
+                      <div
+                        className="mb-2.5 overflow-hidden rounded-lg bg-black border border-gray-900 cursor-pointer group"
+                        onClick={() => setSelectedImage({
+                          url: record.beforeImage,
+                          title: `${record.condition} — Pre-Treatment Diagnostic Scan`,
+                          caption: `${record.patient} • ${record.before}`,
+                          badge: 'BEFORE',
+                          badgeColor: 'bg-red-500',
+                        })}
                       >
                         <img
-                          src="/images/clinics/kolkata-clinic-reception.jpg"
-                          alt="OPTM Kolkata Clinic Reception at Gariahat"
-                          className="h-9 w-9 shrink-0 rounded-full object-cover border-2 border-white shadow-xs"
-                          width={36}
-                          height={36}
+                          src={record.beforeImage}
+                          alt={`Pre-treatment diagnostic scan for ${record.condition}: ${record.beforeImageLabel}`}
+                          className="w-full aspect-[4/3] object-contain bg-black transition-transform duration-300 group-hover:scale-105"
+                          loading="lazy"
+                          width={600}
+                          height={450}
                           onError={(e) => {
                             if (!e.currentTarget.dataset.tried) {
                               e.currentTarget.dataset.tried = '1';
-                              e.currentTarget.src = '/kolkata-clinic-reception.jpg';
+                              e.currentTarget.src = e.currentTarget.src.replace('/images/clinical', '');
                             }
                           }}
                         />
-                        <span className="min-w-0 flex-1 text-xs sm:text-sm font-semibold text-emerald-900 group-hover:text-emerald-950">
-                          Visit Our Gariahat Clinic — 145 Rash Behari Avenue
-                        </span>
-                        <span className="shrink-0 text-emerald-600 font-bold transition-transform group-hover:translate-y-0.5">↓</span>
-                      </motion.button>
-                    </div>
-                  </motion.div>
-
-                  {/* Right: narrative */}
-                  <div className="lg:col-span-7 space-y-4 sm:space-y-5">
-                    <motion.p
-                      className="text-[15px] sm:text-base lg:text-[17px] text-gray-600 leading-relaxed"
-                      initial={{ opacity: 0, y: 15 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      transition={{ delay: 0.45, duration: 0.5 }}
-                    >
-                      Most people who find us have already seen two or three specialists. Weeks of physiotherapy at a <strong className="font-semibold text-gray-900">pain clinic in Kolkata</strong>. Painkillers that stop working. A surgery date they don't want — a <strong className="font-semibold text-gray-900">knee replacement in Kolkata</strong> they were told is their only option. But the pain keeps coming back because nobody treated <em className="font-semibold text-gray-900">why</em> it started.
-                    </motion.p>
-                    <motion.p
-                      className="text-[15px] sm:text-base lg:text-[17px] text-gray-600 leading-relaxed border-t border-emerald-100 pt-4 sm:pt-5"
-                      initial={{ opacity: 0, y: 15 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      transition={{ delay: 0.55, duration: 0.5 }}
-                    >
-                      OPTM Healthcare is a <strong className="font-semibold text-gray-900">pain clinic in Kolkata</strong> that treats the cause, not the symptom — non-surgical <strong className="font-semibold text-gray-900">knee pain treatment in Kolkata</strong>, <strong className="font-semibold text-gray-900">back pain treatment in Kolkata</strong> and <strong className="font-semibold text-gray-900">joint pain treatment in Kolkata</strong> built on AI biomarker diagnostics and phyto-molecular therapy. Our Gariahat clinic serves patients from every corner of the city: <strong className="font-semibold text-gray-900">South Kolkata</strong> (Ballygunge, Behala, Jadavpur), <strong className="font-semibold text-gray-900">North Kolkata</strong> (Dum Dum, Barasat), <strong className="font-semibold text-gray-900">East Kolkata</strong> (Salt Lake, New Town), <strong className="font-semibold text-gray-900">West Kolkata</strong> (Howrah), and beyond.
-                    </motion.p>
-                    <motion.p
-                      className="text-[15px] sm:text-base lg:text-[17px] text-gray-600 leading-relaxed border-t border-emerald-100 pt-4 sm:pt-5"
-                      initial={{ opacity: 0, y: 15 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      transition={{ delay: 0.65, duration: 0.5 }}
-                    >
-                      If you've been told you need a knee replacement, this is a genuine <strong className="font-semibold text-gray-900">knee replacement alternative in Kolkata</strong>. Our <strong className="font-semibold text-gray-900">knee osteoarthritis treatment</strong> targets cartilage degeneration and joint inflammation directly. Patients looking for a <strong className="font-semibold text-gray-900">knee pain doctor in Kolkata</strong> or a <strong className="font-semibold text-gray-900">back pain doctor in Kolkata</strong> who will investigate why the pain started — rather than only where it hurts — usually end up here after a referral or a search for a non-surgical option.
-                    </motion.p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </motion.section>
-
-          {/* ── RESEARCH & SCIENTIFIC CREDENTIALS STRIP ── */}
-          <motion.section
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-60px" }}
-            variants={fadeUp}
-            aria-label="Research and Scientific Credentials"
-            className="max-w-6xl mx-auto mb-12 lg:mb-16"
-          >
-            <div className="bg-white rounded-3xl border border-gray-100 shadow-[0_12px_40px_-24px_rgba(15,23,42,0.16)] px-5 py-8 sm:px-8 sm:py-10">
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 items-start text-center">
-                {[
-                  {
-                    logo: "/images/brand/pubmed-logo.png",
-                    alt: "PubMed Indexed Medical Research",
-                    width: 120,
-                    height: 51,
-                    title: "34+",
-                    description: "Years of research built into biological insight."
-                  },
-                  {
-                    logo: "/images/brand/wiley-nature-aging-logo.png",
-                    alt: "Wiley, Nature, and Aging Peer-Reviewed Journals",
-                    width: 178,
-                    height: 60,
-                    title: "Wiley · Nature · Aging",
-                    description: "Peer-reviewed research."
-                  },
-                  {
-                    logo: "/images/brand/harvard-medical-school-logo.png",
-                    alt: "Harvard Medical School",
-                    width: 88,
-                    height: 81,
-                    title: "120+",
-                    description: "Published studies in research & development."
-                  },
-                  {
-                    logo: "/images/brand/muscleage-logo.png",
-                    alt: "MuscleAGE Biomarker Intelligence",
-                    width: 70,
-                    height: 71,
-                    title: "MuscleAGE™",
-                    description: "Advanced muscle biomarker intelligence."
-                  }
-                ].map((item) => (
-                  <div key={item.title} className="flex flex-col items-center">
-                    <div className="h-16 flex items-center justify-center mb-3">
-                      <img
-                        src={item.logo}
-                        alt={item.alt}
-                        width={item.width}
-                        height={item.height}
-                        loading="lazy"
-                        className="max-h-14 w-auto object-contain"
-                      />
-                    </div>
-                    <h3 className="text-base sm:text-lg font-bold text-gray-900 leading-snug mb-1.5">
-                      {item.title}
-                    </h3>
-                    <p className="text-xs sm:text-sm text-gray-600 leading-relaxed max-w-[200px]">
-                      {item.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </motion.section>
-
-          {/* ── SECTION 2: THE PROOF — Before/After Evidence (Kolkata Patients) ── */}
-          <motion.section
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-80px" }}
-            variants={fadeUp}
-            className="relative bg-white py-12 lg:py-16"
-            aria-labelledby="kolkata-proof-heading"
-          >
-            {/* Decorative background accent */}
-            <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
-              <div className="absolute top-0 left-0 w-[300px] h-[300px] bg-emerald-500/5 rounded-full blur-3xl" />
-              <div className="absolute bottom-0 right-0 w-[250px] h-[250px] bg-teal-500/5 rounded-full blur-3xl" />
-            </div>
-
-            <div className="max-w-6xl mx-auto relative">
-              <motion.div
-                className="text-center mb-10 lg:mb-14 max-w-3xl mx-auto"
-                variants={fadeUp}
-              >
-                <motion.div
-                  className="inline-flex items-center px-4 py-1.5 bg-emerald-50 rounded-full text-emerald-700 text-xs sm:text-sm font-bold tracking-widest uppercase mb-4 border border-emerald-200"
-                  initial={{ opacity: 0, scale: 0.95 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  transition={{ delay: 0.1, duration: 0.35 }}
-                >
-                  Verified Outcomes for Kolkata Patients
-                </motion.div>
-                <motion.h2
-                  id="kolkata-proof-heading"
-                  className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3"
-                  initial={{ opacity: 0, y: 15 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.2, duration: 0.5 }}
-                >
-                  The Proof Isn't in Promises.
-                  <span className="block mt-1.5 text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-600 bg-[length:200%_auto] animate-gradient-x">It's in Before & After X-Rays.</span>
-                </motion.h2>
-                <motion.p
-                  className="text-gray-600 max-w-2xl mx-auto leading-relaxed"
-                  initial={{ opacity: 0, y: 15 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.3, duration: 0.5 }}
-                >
-                  We don't ask you to trust us. We show you what happened when real patients from Salt Lake, Behala, New Town, and Howrah followed our protocol. The cases below are from actual OPTM Kolkata patients — shared with consent, unedited, and verifiable.
-                </motion.p>
-                <motion.div
-                  className="mt-7 grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3"
-                  initial={{ opacity: 0, y: 14 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.4, duration: 0.5 }}
-                >
-                  {[
-                    { value: "4", label: "Verified cases below" },
-                    { value: "90–180", label: "Days to outcome" },
-                    { value: "2019–2024", label: "Kolkata clinic records" },
-                    { value: "Original", label: "DICOM files on request" },
-                  ].map((stat) => (
-                    <div
-                      key={stat.label}
-                      className="rounded-xl border border-emerald-100 bg-white/85 px-2.5 py-3 shadow-[0_8px_20px_-16px_rgba(16,185,129,0.6)]"
-                    >
-                      <div className="text-base sm:text-lg font-extrabold text-emerald-700 leading-none">{stat.value}</div>
-                      <div className="mt-1.5 text-[11px] sm:text-xs font-medium text-gray-500 leading-tight">{stat.label}</div>
-                    </div>
-                  ))}
-                </motion.div>
-              </motion.div>
-
-              {/* Evidence Grid - Before/After Cases */}
-              <motion.div
-                className="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6 mb-10 lg:mb-14"
-                variants={containerVariants}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true, margin: "-80px" }}
-              >
-                {[
-                  {
-                    condition: "Knee Osteoarthritis — Grade 3",
-                    patient: "Male, 62 | Salt Lake, Sector V | Advised TKR at 2 hospitals",
-                    before: "Complete joint space loss. Bone-on-bone contact. Severe osteophytes. Pain score: 9/10. Walking distance: <50m.",
-                    after: "Visible joint space restoration. Cartilage signal recovery on MRI. Pain score: 2/10. Walking 3km daily. Surgery cancelled.",
-                    timeline: "180 days",
-                    metric: "89% surgery avoidance cohort",
-                    icon: Shield,
-                    beforeColor: "border-red-200",
-                    afterColor: "border-emerald-200",
-                    beforeImage: "/images/clinical/knee-oa-grade3-xray-before.jpg",
-                    afterImage: "/images/clinical/knee-oa-grade3-xray-after.jpg",
-                    beforeImageLabel: "Pre-Treatment: Bone-on-Bone Joint Loss",
-                    afterImageLabel: "Day 180: Visible Joint Space Restored"
-                  },
-                  {
-                    condition: "Slipped Disc — L4-L5 Herniation",
-                    patient: "Female, 45 | Behala | Software engineer, seated 10+ hrs/day",
-                    before: "Large paracentral disc extrusion compressing L5 nerve root. Radiating leg pain to foot. Numbness in lateral calf. Pain score: 8/10.",
-                    after: "Disc extrusion resorbed by 70% on follow-up MRI. Numbness resolved. Leg pain gone. Back to work pain-free. No epidural, no surgery.",
-                    timeline: "120 days",
-                    metric: "94%+ clinical success rate",
-                    icon: Activity,
-                    beforeColor: "border-red-200",
-                    afterColor: "border-emerald-200",
-                    beforeImage: "/images/clinical/slipped-disc-l4-l5-mri-before.jpg",
-                    afterImage: "/images/clinical/slipped-disc-l4-l5-xray-after.jpg",
-                    beforeImageLabel: "Pre-Treatment MRI: L4-L5 Disc Extrusion",
-                    afterImageLabel: "Day 120: Disc Resorbed & Spinal Decompression",
-                    beforeImageTitle: "Slipped Disc — Pre-Treatment MRI (L4-L5 Herniation)",
-                    afterImageTitle: "Slipped Disc — Day 120 Follow-up (Decompression Achieved)"
-                  },
-                  {
-                    condition: "Frozen Shoulder — Stage 2",
-                    patient: "Male, 51 | New Town | Diabetic, failed 6 months physio",
-                    before: "External rotation: 15°. Abduction: 45°. Couldn't reach overhead shelf. Night pain waking 3-4x/night. VAS: 7/10.",
-                    after: "External rotation: 85°. Abduction: 165°. Full overhead reach restored. Sleeps through night. VAS: 1/10. No manipulation under anaesthesia.",
-                    timeline: "150 days",
-                    metric: "Restored functional ROM",
-                    icon: Target,
-                    beforeColor: "border-red-200",
-                    afterColor: "border-emerald-200",
-                    beforeImage: "/images/clinical/frozen-shoulder-stage2-xray-before.jpg",
-                    afterImage: "/images/clinical/frozen-shoulder-stage2-xray-after.jpg",
-                    beforeImageLabel: "Pre-Treatment X-Ray: Capsular Adhesion & Joint Restriction",
-                    afterImageLabel: "Day 150: Restored Glenohumeral Space & Full ROM",
-                    beforeImageTitle: "Frozen Shoulder — Pre-Treatment X-Ray (Severe Joint Restriction)",
-                    afterImageTitle: "Frozen Shoulder — Day 150 (Functional Mobility & Joint Space Restored)"
-                  },
-                  {
-                    condition: "Sciatica — L5-S1 Disc Bulge",
-                    patient: "Female, 38 | Howrah | Teacher, standing 6+ hrs/day",
-                    before: "Burning pain from buttock to foot. Foot drop weakness (4/5). Sitting intolerance <15 min. Pain score: 9/10. Referred for microdiscectomy.",
-                    after: "Disc bulge reduced 60% on MRI. Foot strength 5/5. Sits 3+ hours pain-free. Teaches full days. Surgery referral withdrawn. Pain score: 1/10.",
-                    timeline: "90 days",
-                    metric: "Nerve root decompression achieved",
-                    icon: Zap,
-                    beforeColor: "border-red-200",
-                    afterColor: "border-emerald-200",
-                    beforeImage: "/images/clinical/sciatica-l5-s1-xray-before.jpg",
-                    afterImage: "/images/clinical/sciatica-l5-s1-xray-after.jpg",
-                    beforeImageLabel: "Pre-Treatment: L5-S1 Disc Space Collapse & Foraminal Stenosis",
-                    afterImageLabel: "Day 90: Nerve Root Decompression & Alignment Restored",
-                    beforeImageTitle: "Sciatica — Pre-Treatment Lumbar Scan (L5-S1 Disc Bulge)",
-                    afterImageTitle: "Sciatica — Day 90 (Nerve Root Decompression Achieved)"
-                  },
-                ].map((caseData, index) => (
-                  <motion.article
-                    key={index}
-                    variants={fadeUpStagger}
-                    whileHover={cardHover}
-                    className="relative flex flex-col h-full bg-gray-50 rounded-2xl p-4 sm:p-5 border border-gray-200 overflow-hidden shadow-sm"
-                    style={{ borderTop: '4px solid', borderTopColor: 'rgb(16 185 129)' }}
-                  >
-                    {/* Accent line */}
-                    <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-emerald-500 to-teal-500" />
-                    <div className="flex items-start gap-3 mb-4">
-                      <motion.div
-                        className="w-9 h-9 bg-emerald-100 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5"
-                        initial={{ scale: 0 }}
-                        animate={{ scale: 1 }}
-                        transition={{ delay: 0.2 + index * 0.08, type: "spring", stiffness: 260, damping: 20 }}
-                      >
-                        <caseData.icon className="w-4 h-4 text-emerald-600" />
-                      </motion.div>
-                      <motion.div
-                        className="min-w-0 flex-1"
-                        initial={{ opacity: 0, x: -15 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        transition={{ delay: 0.25 + index * 0.08 }}
-                      >
-                        <h3 className="font-bold text-gray-900 text-base sm:text-lg leading-snug">{caseData.condition}</h3>
-                        <p className="text-xs sm:text-sm text-gray-500 mt-0.5 leading-snug">{caseData.patient}</p>
-                      </motion.div>
-                      <span className="shrink-0 text-[10px] font-bold tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-100 px-2 py-1 rounded-full">
-                        CASE {String(index + 1).padStart(2, "0")}
-                      </span>
-                    </div>
-                    <motion.div
-                      className="relative grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4 grow"
-                      initial={{ opacity: 0, y: 15 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      transition={{ delay: 0.3 + index * 0.08 }}
-                    >
-                      {/* Before → After transition node */}
-                      <span
-                        aria-hidden="true"
-                        className="hidden sm:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 h-7 w-7 items-center justify-center rounded-full bg-white border border-emerald-200 shadow-md pointer-events-none"
-                      >
-                        <ArrowRight className="w-3.5 h-3.5 text-emerald-600" />
-                      </span>
-                      <div className={`bg-white rounded-xl p-3 border ${caseData.beforeColor} relative flex flex-col h-full`}>
-                        <div className="flex flex-col flex-1">
-                          <div className="absolute -top-2 left-3 bg-red-500 text-white text-xs px-2 py-0.5 rounded-full font-bold">BEFORE</div>
-                          {caseData.beforeImage && (
-                            <div 
-                              className="mt-3.5 mb-2.5 overflow-hidden rounded-lg bg-black border border-gray-900 shadow-sm cursor-pointer relative group"
-                              onClick={() => setSelectedImage({ 
-                                url: caseData.beforeImage, 
-                                title: caseData.beforeImageTitle || `${caseData.condition} — Pre-Treatment Diagnostic Scan`, 
-                                caption: `${caseData.patient} • ${caseData.before}`,
-                                badge: "BEFORE",
-                                badgeColor: "bg-red-500"
-                              })}
-                            >
-                              <img
-                                src={caseData.beforeImage}
-                                alt={`Pre-treatment diagnostic scan for ${caseData.condition}: ${caseData.beforeImageLabel || caseData.before}`}
-                                className="w-full aspect-[4/3] object-contain bg-black transition-transform duration-300 group-hover:scale-105"
-                                loading="lazy"
-                                width={600}
-                                height={450}
-                                onError={(e) => {
-                                  if (!e.currentTarget.dataset.tried) {
-                                    e.currentTarget.dataset.tried = '1';
-                                    e.currentTarget.src = e.currentTarget.src.replace('/images/clinical', '');
-                                  }
-                                }}
-                              />
-                              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
-                                <span className="bg-black/85 text-white text-[11px] font-medium px-2 py-1 rounded-md flex items-center gap-1 shadow">
-                                  <ZoomIn className="w-3 h-3 text-red-400" /> Click to enlarge
-                                </span>
-                              </div>
-                              <div className="absolute bottom-1 left-1 right-1 bg-black/85 backdrop-blur-sm text-red-300 text-[10px] font-semibold px-1.5 py-0.5 rounded text-center truncate border border-red-500/20">
-                                {caseData.beforeImageLabel}
-                              </div>
-                            </div>
-                          )}
-                          <div className={`mt-auto ${caseData.beforeImage ? 'pt-1' : 'pt-4'}`}>
-                            <p className="text-xs sm:text-sm text-gray-700 leading-relaxed">{caseData.before}</p>
-                          </div>
+                        <div className="bg-black/85 text-red-300 text-[10px] font-semibold px-1.5 py-0.5 text-center truncate">
+                          {record.beforeImageLabel}
                         </div>
                       </div>
-                      <div className={`bg-white rounded-xl p-3 border ${caseData.afterColor} relative flex flex-col h-full`}>
-                        <div className="flex flex-col flex-1">
-                          <div className="absolute -top-2 left-3 bg-emerald-500 text-white text-xs px-2 py-0.5 rounded-full font-bold">AFTER</div>
-                          {caseData.afterImage && (
-                            <div 
-                              className="mt-3.5 mb-2.5 overflow-hidden rounded-lg bg-black border border-gray-900 shadow-sm cursor-pointer relative group"
-                              onClick={() => setSelectedImage({ 
-                                url: caseData.afterImage, 
-                                title: caseData.afterImageTitle || `${caseData.condition} — Post-Treatment Scan (${caseData.timeline})`, 
-                                caption: `${caseData.patient} • ${caseData.after}`,
-                                badge: `AFTER (${caseData.timeline})`,
-                                badgeColor: "bg-emerald-500"
-                              })}
-                            >
-                              <img
-                                src={caseData.afterImage}
-                                alt={`Post-treatment scan for ${caseData.condition}: ${caseData.afterImageLabel || caseData.after}`}
-                                className="w-full aspect-[4/3] object-contain bg-black transition-transform duration-300 group-hover:scale-105"
-                                loading="lazy"
-                                width={600}
-                                height={450}
-                                onError={(e) => {
-                                  if (!e.currentTarget.dataset.tried) {
-                                    e.currentTarget.dataset.tried = '1';
-                                    e.currentTarget.src = e.currentTarget.src.replace('/images/clinical', '');
-                                  }
-                                }}
-                              />
-                              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors flex items-center justify-center opacity-0 group-hover:opacity-100">
-                                <span className="bg-black/85 text-white text-[11px] font-medium px-2 py-1 rounded-md flex items-center gap-1 shadow">
-                                  <ZoomIn className="w-3 h-3 text-emerald-400" /> Click to enlarge
-                                </span>
-                              </div>
-                              <div className="absolute bottom-1 left-1 right-1 bg-black/85 backdrop-blur-sm text-emerald-300 text-[10px] font-semibold px-1.5 py-0.5 rounded text-center truncate border border-emerald-500/20">
-                                {caseData.afterImageLabel}
-                              </div>
-                            </div>
-                          )}
-                          <div className={`mt-auto ${caseData.afterImage ? 'pt-1' : 'pt-4'}`}>
-                            <p className="text-xs sm:text-sm text-gray-700 leading-relaxed">{caseData.after}</p>
-                          </div>
+                      <p className="text-xs text-gray-700 leading-relaxed mt-auto">{record.before}</p>
+                    </div>
+                    <div className="bg-white rounded-xl p-3 border border-emerald-200 flex flex-col">
+                      <span className="self-start bg-emerald-500 text-white text-xs px-2 py-0.5 rounded-full font-bold mb-2">AFTER</span>
+                      <div
+                        className="mb-2.5 overflow-hidden rounded-lg bg-black border border-gray-900 cursor-pointer group"
+                        onClick={() => setSelectedImage({
+                          url: record.afterImage,
+                          title: `${record.condition} — Follow-up Scan (${record.timeline})`,
+                          caption: `${record.patient} • ${record.after}`,
+                          badge: `AFTER (${record.timeline})`,
+                          badgeColor: 'bg-emerald-500',
+                        })}
+                      >
+                        <img
+                          src={record.afterImage}
+                          alt={`Follow-up scan for ${record.condition}: ${record.afterImageLabel}`}
+                          className="w-full aspect-[4/3] object-contain bg-black transition-transform duration-300 group-hover:scale-105"
+                          loading="lazy"
+                          width={600}
+                          height={450}
+                          onError={(e) => {
+                            if (!e.currentTarget.dataset.tried) {
+                              e.currentTarget.dataset.tried = '1';
+                              e.currentTarget.src = e.currentTarget.src.replace('/images/clinical', '');
+                            }
+                          }}
+                        />
+                        <div className="bg-black/85 text-emerald-300 text-[10px] font-semibold px-1.5 py-0.5 text-center truncate">
+                          {record.afterImageLabel}
                         </div>
                       </div>
-                    </motion.div>
-                    <motion.div
-                      className="flex flex-wrap items-center gap-2 text-xs sm:text-sm text-gray-600 mt-auto pt-3 border-t border-gray-200"
-                      initial={{ opacity: 0, y: 15 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      transition={{ delay: 0.4 + index * 0.08 }}
-                    >
-                      <span className="flex items-center gap-1 px-2.5 py-1 bg-emerald-50 rounded-full border border-emerald-100"><Clock className="w-3.5 h-3.5" /> {caseData.timeline}</span>
-                      <span className="flex items-center gap-1 px-2.5 py-1 bg-emerald-50 rounded-full border border-emerald-100"><Shield className="w-3.5 h-3.5" /> {caseData.metric}</span>
-                    </motion.div>
-                  </motion.article>
-                ))}
-              </motion.div>
+                      <p className="text-xs text-gray-700 leading-relaxed mt-auto">{record.after}</p>
+                    </div>
+                  </div>
 
-              {/* Verification Note */}
-              <motion.div
-                className="relative bg-emerald-50 border border-emerald-200 rounded-2xl p-4 md:p-5 text-center"
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true, margin: "-80px" }}
-                variants={fadeUp}
-              >
-                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-emerald-500 to-teal-500" />
-                <motion.div
-                  className="flex items-center justify-center gap-2 mb-2"
-                  initial={{ scale: 0 }}
-                  animate={{ scale: 1 }}
-                  transition={{ type: "spring", stiffness: 260, damping: 20, delay: 0.15 }}
-                >
-                  <Shield className="w-5 h-5 text-emerald-600" />
-                  <h3 className="text-base sm:text-lg font-bold text-emerald-900">Every Image Is Verifiable</h3>
-                </motion.div>
-                <motion.p
-                  className="text-emerald-800 max-w-3xl mx-auto leading-relaxed text-sm sm:text-base"
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.25 }}
-                >
-                  All before/after imaging comes from our Kolkata clinic records (2019–2024). Patients signed consent for educational use. Original DICOM files available for verification during your assessment. No stock photos. No cherry-picked outliers — these represent our median cohort outcomes.
-                </motion.p>
-                <motion.a
-                  href="/research"
-                  className="inline-flex items-center gap-2 mt-3 text-emerald-700 font-semibold hover:underline text-sm"
-                  whileHover={{ x: 4 }}
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.35 }}
-                >
-                  View Published Clinical Data <ArrowRight className="w-3.5 h-3.5" />
-                </motion.a>
-              </motion.div>
-            </div>
-          </motion.section>
-
-          {/* ── SECTION 6: CONDITIONS TREATED ── */}
-          <motion.section
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-80px" }}
-            variants={fadeUp}
-            className="relative bg-white py-12 lg:py-16"
-            aria-labelledby="kolkata-conditions-heading"
-          >
-            <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
-              <div className="absolute top-0 right-1/4 w-[250px] h-[250px] bg-emerald-500/5 rounded-full blur-3xl" />
-            </div>
-
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-              <motion.h2
-                id="kolkata-conditions-heading"
-                className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-3"
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.1, duration: 0.5 }}
-              >
-                Knee, Back & Joint Pain Conditions We Treat in Kolkata
-              </motion.h2>
-              <motion.p
-                className="text-center text-gray-600 max-w-2xl mx-auto mb-6 lg:mb-8"
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.2, duration: 0.5 }}
-              >
-                Non-surgical treatment for the conditions that most often lead to a surgery referral — assessed with a 60+ biomarker panel and treated with plant-based compounds and guided movement therapy.
-              </motion.p>
-
-              <motion.div
-                className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mb-6 lg:mb-8"
-                variants={containerVariants}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true, margin: "-80px" }}
-              >
-                {KOLKATA_CONDITIONS.map((condition) => {
-                  const Icon = condition.icon;
-                  return (
-                    <motion.div
-                      key={condition.name}
-                      variants={fadeUpStagger}
-                      whileHover={cardHover}
-                      className="relative group"
-                    >
-                      <Link
-                        to={condition.url}
-                        className="relative flex items-center justify-between p-3 bg-gray-50 rounded-xl border border-gray-200 hover:border-emerald-300 hover:shadow-lg transition-all duration-300 group"
-                        style={{ borderTop: '3px solid transparent' }}
-                      >
-                        <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-teal-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-xl" />
-                        <div className="relative flex items-center gap-3">
-                          <motion.div
-                            className="w-9 h-9 bg-emerald-100 rounded-lg flex items-center justify-center flex-shrink-0"
-                            whileHover={{ scale: 1.1, rotate: 6 }}
-                          >
-                            <Icon className="w-4 h-4 text-emerald-600" />
-                          </motion.div>
-                          <motion.span
-                            className="text-gray-700 group-hover:text-emerald-700 font-medium relative z-10"
-                            whileHover={{ x: 4 }}
-                          >
-                            {condition.name}
-                          </motion.span>
-                        </div>
-                        <motion.div
-                          className="w-7 h-7 bg-gray-100 rounded-full flex items-center justify-center text-gray-400 group-hover:bg-emerald-500 group-hover:text-white transition-all relative z-10"
-                          whileHover={{ scale: 1.1, rotate: 45 }}
-                        >
-                          <ArrowRight className="w-3.5 h-3.5" />
-                        </motion.div>
-                      </Link>
-                    </motion.div>
-                  );
-                })}
-              </motion.div>
-
-              <motion.div
-                className="text-center"
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.4 }}
-              >
-                <Link
-                  to="/treatments"
-                  className="inline-flex items-center gap-2 text-emerald-700 font-semibold hover:underline relative text-sm sm:text-base"
-                >
-                  See all 30+ conditions treated at OPTM
-                  <motion.span
-                    whileHover={{ x: 4 }}
-                  >
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </motion.span>
-                </Link>
-              </motion.div>
-            </div>
-          </motion.section>
-
-          {/* ── SECTION 8: CLINIC LOCATION & PRIMARY CTA ── */}
-          <motion.section
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-80px" }}
-            variants={fadeUp}
-            className="relative py-12 lg:py-16"
-            aria-labelledby="kolkata-clinic-heading"
-          >
-            <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
-              <div className="absolute bottom-0 right-1/4 w-[300px] h-[300px] bg-emerald-500/5 rounded-full blur-3xl" />
-            </div>
-
-            {/* Section Header */}
-            <div className="max-w-4xl mx-auto text-center mb-8 lg:mb-12">
-              <motion.div
-                className="inline-flex items-center gap-1.5 px-4 py-1.5 bg-emerald-50 rounded-full text-emerald-700 text-xs sm:text-sm font-bold tracking-widest uppercase mb-3 border border-emerald-200"
-                initial={{ opacity: 0, scale: 0.95 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ delay: 0.1, duration: 0.35 }}
-              >
-                <MapPin className="w-3.5 h-3.5 text-emerald-600" />
-                Gariahat, South Kolkata
-              </motion.div>
-              <motion.h2
-                id="kolkata-clinic-heading"
-                className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3"
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.15, duration: 0.5 }}
-              >
-                Visit Our Kolkata Pain Care Clinic
-              </motion.h2>
-              <motion.p
-                className="text-gray-600 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed"
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.2, duration: 0.5 }}
-              >
-                A modern, patient-first facility on Rash Behari Avenue dedicated to non-surgical recovery, equipped with 60+ AI biomarker diagnostics and proprietary Phyto-Molecular therapy suites.
-              </motion.p>
-            </div>
-
-            <motion.div
-              className="grid grid-cols-1 lg:grid-cols-12 max-w-6xl mx-auto gap-6 lg:gap-8 items-start"
-              variants={containerVariants}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-80px" }}
-            >
-              {/* Left Column: Clinic Picture & Interactive Showcase */}
-              <motion.div
-                variants={fadeUpStagger}
-                className="lg:col-span-7 relative bg-white p-4 sm:p-6 rounded-2xl sm:rounded-3xl shadow-sm border border-gray-100 flex flex-col group"
-              >
-                {/* Header above photo */}
-                <div className="flex flex-wrap items-center justify-between gap-2 mb-3 px-0.5">
-                  <div className="flex items-center gap-2">
-                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
-                    <span className="text-xs sm:text-sm font-bold text-gray-900 tracking-wide">
-                      OPTM Healthcare — Gariahat Reception & Waiting Lounge
+                  <div className="flex flex-wrap items-center gap-2 text-xs text-gray-600 mt-auto pt-3 border-t border-gray-200">
+                    <span className="flex items-center gap-1 px-2.5 py-1 bg-emerald-50 rounded-full border border-emerald-100">
+                      <Clock className="w-3.5 h-3.5" /> {record.timeline}
+                    </span>
+                    <span className="flex items-center gap-1 px-2.5 py-1 bg-emerald-50 rounded-full border border-emerald-100">
+                      <Shield className="w-3.5 h-3.5" /> {record.metric}
                     </span>
                   </div>
-                  <span className="inline-flex items-center gap-1 text-[11px] sm:text-xs font-semibold px-2.5 py-0.5 bg-emerald-50 text-emerald-800 rounded-full border border-emerald-200">
-                    <Shield className="w-3 h-3 text-emerald-600" /> Verified Facility
+                </article>
+              );
+            })}
+          </div>
+
+          <div className="bg-white border border-emerald-200 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <p className="text-sm text-gray-600 leading-relaxed">
+              <strong className="text-gray-900">Consent and verification:</strong> Imaging above is from Kolkata
+              clinic records (2019–2024), shared with patient consent. Original DICOM files are available for
+              review during your assessment.
+            </p>
+            <Link to="/patient-stories" className="shrink-0 inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-700 hover:underline">
+              More patient experiences <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+            </Link>
+          </div>
+        </section>
+
+        {/* ── 7. ADDRESS, APPOINTMENT PROCESS AND CONTACT INFORMATION ── */}
+        <section className={SECTION_CLASS} aria-labelledby="kolkata-contact-heading">
+          <p className="text-xs font-bold uppercase tracking-widest text-emerald-700 mb-2">
+            7 · Address and Appointments
+          </p>
+          <h2 id="kolkata-contact-heading" className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+            Address, Appointment Process and Contact Information
+          </h2>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <div className="lg:col-span-6 bg-white rounded-2xl border border-gray-200 p-6 shadow-sm">
+              <h3 className="font-bold text-xl text-gray-900 mb-4">OPTM Health Care — Gariahat Clinic</h3>
+              <div className="space-y-4 text-sm text-gray-600">
+                <div className="flex items-start gap-3">
+                  <span className="w-9 h-9 bg-emerald-100 rounded-xl flex items-center justify-center shrink-0 text-emerald-700">
+                    <MapPin className="w-4 h-4" aria-hidden="true" />
                   </span>
-                </div>
-
-                {/* Full Uncropped Responsive Image Container */}
-                <div 
-                  className="relative cursor-pointer overflow-hidden rounded-xl sm:rounded-2xl border border-gray-200/80 bg-slate-900 shadow-md group/img"
-                  onClick={() => setSelectedImage({
-                    url: '/images/clinics/kolkata-clinic-reception.jpg',
-                    title: 'OPTM Healthcare Kolkata Clinic — Gariahat Reception',
-                    caption: 'Patient reception, registration desk, and consultation waiting lounge at 145 Rash Behari Avenue, Gariahat, Kolkata.',
-                    badge: 'Kolkata Clinic Facility'
-                  })}
-                >
-                  <img
-                    src="/images/clinics/kolkata-clinic-reception.jpg"
-                    alt="OPTM Healthcare Kolkata clinic reception, consultation waiting lounge and patient registration desk at 145 Rash Behari Avenue, Gariahat"
-                    className="w-full h-auto block object-contain transition-transform duration-300 group-hover/img:scale-[1.01]"
-                    loading="lazy"
-                    width={765}
-                    height={509}
-                    onError={(e) => {
-                      if (!e.currentTarget.dataset.tried) {
-                        e.currentTarget.dataset.tried = '1';
-                        e.currentTarget.src = '/kolkata-clinic-reception.jpg';
-                      }
-                    }}
-                  />
-
-                  {/* Zoom hint badge (hover) */}
-                  <div className="absolute bottom-3 right-3 opacity-90 group-hover/img:opacity-100 transition-opacity">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-black/80 backdrop-blur-md text-white rounded-lg text-xs font-medium shadow-md">
-                      <ZoomIn className="w-3.5 h-3.5 text-emerald-400" /> Click to enlarge
-                    </span>
-                  </div>
-                </div>
-
-                {/* Descriptive caption below the photo - nothing covers the image! */}
-                <div className="mt-3.5 px-0.5">
-                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                    <strong className="text-gray-900">145 Rash Behari Avenue, Gariahat Crossing:</strong> Real patients receiving care in our modern Kolkata facility equipped for comprehensive AI biomarker diagnostics and non-surgical pain therapies.
-                  </p>
-                </div>
-
-                {/* Micro-features strip below photo */}
-                <div className="mt-4 pt-3.5 border-t border-gray-100 grid grid-cols-3 gap-2 text-center text-xs text-gray-700">
-                  <div className="flex flex-col items-center justify-center p-1.5">
-                    <Users className="w-4 h-4 text-emerald-600 mb-1" />
-                    <span className="font-semibold text-gray-900">Dedicated Care</span>
-                    <span className="text-[11px] text-gray-500">Patient-first team</span>
-                  </div>
-                  <div className="flex flex-col items-center justify-center p-1.5 border-x border-gray-200">
-                    <Microscope className="w-4 h-4 text-emerald-600 mb-1" />
-                    <span className="font-semibold text-gray-900">AI Diagnostics</span>
-                    <span className="text-[11px] text-gray-500">60+ Blood Biomarkers</span>
-                  </div>
-                  <div className="flex flex-col items-center justify-center p-1.5">
-                    <Leaf className="w-4 h-4 text-emerald-600 mb-1" />
-                    <span className="font-semibold text-gray-900">Phyto-Therapy</span>
-                    <span className="text-[11px] text-gray-500">Non-surgical suites</span>
-                  </div>
-                </div>
-              </motion.div>
-
-              {/* Right Column: Clinic Address, Contact, Accessibility & CTA */}
-              <motion.div
-                variants={fadeUpStagger}
-                className="lg:col-span-5 relative bg-white p-6 sm:p-7 rounded-2xl sm:rounded-3xl shadow-sm border border-gray-100 flex flex-col justify-between overflow-hidden"
-              >
-                <div className="relative z-10">
-                  <div className="flex items-center justify-between mb-4">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-emerald-50 text-emerald-700 rounded-full text-xs font-bold uppercase tracking-wider border border-emerald-200">
-                      <span className="w-2 h-2 rounded-full bg-emerald-500" />
-                      Open Mon – Sat
-                    </span>
-                    <span className="text-xs text-gray-500 font-medium">Gariahat Crossing</span>
-                  </div>
-
-                  <h3 className="font-bold text-xl sm:text-2xl text-gray-900 mb-2">
-                    OPTM Healthcare — Gariahat Clinic
-                  </h3>
-                  <p className="text-xs sm:text-sm text-gray-500 mb-5">
-                    Central pain treatment hub for South, North, Central, East, and West Kolkata.
-                  </p>
-
-                  <div className="space-y-4 text-gray-600 text-sm">
-                    <div className="flex items-start gap-3">
-                      <span className="w-9 h-9 bg-emerald-100 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5 text-emerald-700">
-                        <MapPin className="w-4 h-4" />
-                      </span>
-                      <div className="flex-1">
-                        <span className="font-medium text-gray-900 block">Address</span>
-                        <span className="text-gray-600 block">145, Rash Behari Avenue, Gariahat, Kolkata 700029</span>
-                        <a
-                          href="https://maps.google.com/?q=OPTM+Healthcare+145+Rash+Behari+Avenue+Gariahat+Kolkata+700029"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 hover:text-emerald-800 hover:underline mt-1"
-                        >
-                          Open in Google Maps <ArrowUpRight className="w-3 h-3" />
-                        </a>
-                      </div>
-                    </div>
-
-                    <div className="flex items-start gap-3">
-                      <span className="w-9 h-9 bg-emerald-100 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5 text-emerald-700">
-                        <Phone className="w-4 h-4" />
-                      </span>
-                      <div>
-                        <span className="font-medium text-gray-900 block">Direct Clinic Line</span>
-                        <a href="tel:+918276995388" className="hover:text-emerald-700 hover:underline font-semibold text-gray-900 transition-colors text-base">
-                          +91-82769-95388
-                        </a>
-                        <span className="text-xs text-gray-500 block mt-0.5">Assistance with appointments & directions</span>
-                      </div>
-                    </div>
-
-                    <div className="flex items-start gap-3">
-                      <span className="w-9 h-9 bg-emerald-100 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5 text-emerald-700">
-                        <Clock className="w-4 h-4" />
-                      </span>
-                      <div>
-                        <span className="font-medium text-gray-900 block">Consultation Hours</span>
-                        <span className="text-gray-600 block">Monday – Saturday: 10:00 AM – 8:00 PM</span>
-                        <span className="text-xs text-amber-700 font-medium block mt-0.5">Sunday Closed</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Accessibility & Transit notes */}
-                  <div className="mt-5 p-3.5 bg-gray-50 rounded-xl border border-gray-100 text-xs text-gray-600 space-y-2">
-                    <p className="font-semibold text-gray-900 flex items-center gap-1.5">
-                      <span>🚇 Transit & Location Access</span>
-                    </p>
-                    <p className="text-gray-600 leading-relaxed">
-                      Centrally located near Gariahat Crossing. Easily reachable from Ballygunge, Dhakuria, Tollygunge, Jadavpur, Lake Gardens, Salt Lake, and Howrah.
-                    </p>
-                    <div className="flex flex-wrap gap-2 pt-1">
-                      <span className="inline-flex items-center gap-1 px-2.5 py-1 bg-white rounded-lg border border-gray-200 text-gray-700 font-medium text-[11px] shadow-xs">
-                        🚇 Kalighat Metro Nearby
-                      </span>
-                      <span className="inline-flex items-center gap-1 px-2.5 py-1 bg-white rounded-lg border border-gray-200 text-gray-700 font-medium text-[11px] shadow-xs">
-                        🚌 Buses & Autos at Gariahat
-                      </span>
-                      <span className="inline-flex items-center gap-1 px-2.5 py-1 bg-white rounded-lg border border-gray-200 text-gray-700 font-medium text-[11px] shadow-xs">
-                        🚗 Paid Parking Nearby
-                      </span>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="mt-6 pt-5 border-t border-gray-100 relative z-10">
-                  <motion.button
-                    onClick={() => setIsBookingModalOpen(true)}
-                    className="w-full bg-gradient-to-r from-emerald-600 to-teal-600 text-white px-6 py-3.5 rounded-xl font-semibold hover:from-emerald-700 hover:to-teal-700 transition-all text-center flex items-center justify-center gap-2 shadow-lg hover:shadow-xl text-sm sm:text-base"
-                    whileHover={buttonHover}
-                    whileTap={buttonTap}
-                  >
-                    <ArrowRight className="w-4 h-4" />
-                    Book Your Kolkata Assessment
-                  </motion.button>
-                  <p className="text-center text-xs text-gray-500 mt-2">
-                    Includes 60+ Biomarker AI Test + Expert Consultation + Personalised Report
-                  </p>
-                </div>
-              </motion.div>
-            </motion.div>
-          </motion.section>
-
-          {/* ── SECTION 5: CITY-WIDE COVERAGE ── */}
-          <motion.section
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-80px" }}
-            variants={fadeUp}
-            className="relative py-12 lg:py-16"
-            aria-labelledby="kolkata-areas-heading"
-          >
-            <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
-              <div className="absolute bottom-0 left-1/4 w-[300px] h-[300px] bg-teal-500/5 rounded-full blur-3xl" />
-            </div>
-
-            <div className="max-w-4xl mx-auto text-center mb-10 lg:mb-12 relative">
-              <motion.h2
-                id="kolkata-areas-heading"
-                className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-3"
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.1, duration: 0.5 }}
-              >
-                Care Across Every Kolkata Zone
-              </motion.h2>
-              <motion.p
-                className="text-gray-600 leading-relaxed"
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.2, duration: 0.5 }}
-              >
-                Knee, back and joint pain do not respect pin codes. Whether you live north of the city or on the Howrah side, the same protocol is available. These are the areas our Kolkata patients travel from most often.
-              </motion.p>
-            </div>
-
-            <motion.div
-              className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 max-w-6xl mx-auto"
-              variants={containerVariants}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-80px" }}
-            >
-              {KOLKATA_ZONES.map((item) => (
-                <motion.div
-                  key={item.zone}
-                  variants={fadeUpStagger}
-                  whileHover={cardHover}
-                  className="relative bg-white p-4 rounded-2xl border border-gray-200 shadow-sm transition-all overflow-hidden group"
-                  style={{ borderTop: '4px solid', borderTopColor: 'rgb(16 185 129)' }}
-                >
-                  <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 to-teal-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-                  <motion.h3
-                    className="font-bold text-gray-900 mb-1.5 flex items-center gap-2 relative z-10"
-                    whileHover={{ x: 4 }}
-                  >
-                    <motion.span
-                      className="w-7 h-7 bg-emerald-100 rounded-lg flex items-center justify-center"
-                      whileHover={{ scale: 1.1, rotate: 6 }}
+                  <div>
+                    <p className="font-semibold text-gray-900">Address</p>
+                    <p>145, Rash Behari Avenue, Gariahat, Kolkata 700029</p>
+                    <a
+                      href="https://maps.google.com/?q=OPTM+Healthcare+145+Rash+Behari+Avenue+Gariahat+Kolkata+700029"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 hover:underline mt-1"
                     >
-                      <MapPin className="w-4 h-4 text-emerald-600" />
-                    </motion.span>
-                    {item.zone}
-                  </motion.h3>
-                  <motion.p
-                    className="text-xs sm:text-sm text-gray-600 leading-relaxed relative z-10"
-                    initial={{ opacity: 0, y: 10 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.1 }}
-                  >
-                    {item.areas}
-                  </motion.p>
-                </motion.div>
-              ))}
-              <motion.div
-                variants={fadeUpStagger}
-                whileHover={cardHover}
-                className="relative bg-gradient-to-br from-purple-50 to-purple-100 p-4 rounded-2xl border border-purple-200 shadow-sm overflow-hidden group"
-                style={{ borderTop: '4px solid', borderTopColor: 'rgb(168 85 247)' }}
+                      Open in Google Maps <ArrowUpRight className="w-3 h-3" />
+                    </a>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3">
+                  <span className="w-9 h-9 bg-emerald-100 rounded-xl flex items-center justify-center shrink-0 text-emerald-700">
+                    <Phone className="w-4 h-4" aria-hidden="true" />
+                  </span>
+                  <div>
+                    <p className="font-semibold text-gray-900">Direct clinic line</p>
+                    <a href="tel:+918276995388" className="font-semibold text-gray-900 hover:text-emerald-700 hover:underline text-base">
+                      +91-82769-95388
+                    </a>
+                    <p className="text-xs text-gray-500 mt-0.5">Appointments and directions</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3">
+                  <span className="w-9 h-9 bg-emerald-100 rounded-xl flex items-center justify-center shrink-0 text-emerald-700">
+                    <Clock className="w-4 h-4" aria-hidden="true" />
+                  </span>
+                  <div>
+                    <p className="font-semibold text-gray-900">Consultation hours</p>
+                    <p>Monday – Saturday: 10:00 AM – 8:00 PM</p>
+                    <p className="text-xs text-gray-500">Sunday closed</p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mt-5 p-3.5 bg-gray-50 rounded-xl border border-gray-100 text-xs text-gray-600 space-y-2">
+                <p className="font-semibold text-gray-900">Transit and location access</p>
+                <p className="leading-relaxed">
+                  Near Gariahat Crossing and Kalighat Metro; reachable from Ballygunge, Dhakuria, Tollygunge,
+                  Jadavpur, Lake Gardens, Salt Lake and Howrah.
+                </p>
+              </div>
+
+              <button
+                type="button"
+                onClick={() => setIsBookingModalOpen(true)}
+                className="mt-6 w-full bg-emerald-700 text-white px-6 py-3.5 rounded-xl font-semibold hover:bg-emerald-800 transition-colors flex items-center justify-center gap-2"
               >
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/5 to-pink-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-                <motion.h3
-                  className="font-bold text-purple-900 mb-1.5 flex items-center gap-2 relative z-10"
-                  whileHover={{ x: 4 }}
-                >
-                  <motion.span
-                    className="w-7 h-7 bg-purple-100 rounded-lg flex items-center justify-center"
-                    whileHover={{ scale: 1.1, rotate: 6 }}
-                  >
-                    <Star className="w-4 h-4 text-purple-600" />
-                  </motion.span>
-                  Greater Kolkata & Beyond
-                </motion.h3>
-                <motion.p
-                  className="text-xs sm:text-sm text-purple-800 leading-relaxed relative z-10"
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.1 }}
-                >
-                  Patients also travel from Chandannagar, Hooghly, Kalyani, Baruipur, Diamond Harbour and across West Bengal.
-                </motion.p>
-              </motion.div>
-            </motion.div>
-          </motion.section>
-        </main>
-
-        {/* ── FAQ Section (schema + UI) ── */}
-        <PageFAQ
-          path="/kolkata"
-          title="Kolkata Knee, Back & Joint Pain FAQs"
-          intro="Common questions from patients across Kolkata about non-surgical knee, back and joint pain treatment at our Gariahat clinic."
-          className="py-16 bg-gray-50"
-        />
-
-        {/* ── Breadcrumb Schema ── */}
-        <BreadcrumbSchema breadcrumbs={[
-          { name: "Home", url: "/" },
-          { name: "Kolkata Clinic", url: "/kolkata" }
-        ]} />
-
-        {/* ── Appointment Modal ── */}
-        <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
-
-        {/* ── X-Ray Image Inspection Modal ── */}
-        {selectedImage && (
-          <div 
-            className="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4"
-            onClick={() => setSelectedImage(null)}
-          >
-            <div 
-              className="bg-gray-900 border border-gray-800 rounded-2xl max-w-4xl w-full p-4 sm:p-6 relative text-white shadow-2xl overflow-hidden"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <button 
-                onClick={() => setSelectedImage(null)}
-                className="absolute top-3.5 right-3.5 text-gray-400 hover:text-white p-1.5 rounded-lg hover:bg-gray-800 transition-colors z-10"
-                aria-label="Close modal"
-              >
-                <X className="w-5 h-5" />
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                Book Your Kolkata Assessment
               </button>
-              <div className="flex items-center gap-2 mb-2 pr-10">
-                {selectedImage.badge && (
-                  <span className={`${selectedImage.badgeColor || 'bg-emerald-500'} text-white text-xs px-2.5 py-0.5 rounded-full font-bold`}>
-                    {selectedImage.badge}
-                  </span>
-                )}
-                <h3 className="text-base sm:text-lg font-bold text-white truncate">{selectedImage.title}</h3>
-              </div>
-              <p className="text-xs sm:text-sm text-gray-400 mb-4">{selectedImage.caption}</p>
-              <div className="rounded-xl overflow-hidden bg-black flex items-center justify-center border border-gray-800 max-h-[75vh]">
-                <img 
-                  src={selectedImage.url} 
-                  alt={selectedImage.title} 
-                  className="w-full h-auto max-h-[75vh] object-contain"
-                />
-              </div>
-              <div className="mt-4 flex flex-wrap items-center justify-between gap-2 text-xs text-gray-400 pt-3 border-t border-gray-800">
-                <span className="flex items-center gap-1.5">
-                  <Shield className="w-4 h-4 text-emerald-400" /> {selectedImage.badge === 'Kolkata Clinic Facility' ? 'Verified OPTM Healthcare Facility • Gariahat, Kolkata' : 'Verified Clinical Case Record • OPTM Research Cohort'}
-                </span>
-                <button 
-                  onClick={() => setSelectedImage(null)}
-                  className="px-4 py-1.5 bg-gray-800 hover:bg-gray-700 text-gray-200 rounded-lg transition-colors font-medium text-xs ml-auto"
-                >
-                  Close
-                </button>
+              <p className="text-center text-xs text-gray-500 mt-2">
+                Includes the 60+ biomarker assessment, clinician consultation and a personalised report.
+              </p>
+            </div>
+
+            <div className="lg:col-span-6 bg-white rounded-2xl border border-gray-200 p-6 shadow-sm">
+              <h3 className="font-bold text-xl text-gray-900 mb-4">How to book an appointment</h3>
+              <ol className="space-y-4">
+                {[
+                  {
+                    title: 'Contact the clinic',
+                    text: 'Call +91-82769-95388 or use the booking form. Tell us about your symptoms and any previous treatment.',
+                  },
+                  {
+                    title: 'Confirm suitability and a time slot',
+                    text: 'Our team checks whether an assessment is appropriate for your symptoms and reserves an appointment at the Gariahat clinic.',
+                  },
+                  {
+                    title: 'Attend your assessment',
+                    text: 'Allow 60–90 minutes. Bring prior X-rays, MRI or lab reports and a list of current medications.',
+                  },
+                  {
+                    title: 'Review your written plan',
+                    text: 'Discuss the findings and available care options with the clinician before deciding on next steps.',
+                  },
+                ].map((item, index) => (
+                  <li key={item.title} className="flex items-start gap-3">
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">
+                      {index + 1}
+                    </span>
+                    <div>
+                      <p className="font-semibold text-gray-900 text-sm">{item.title}</p>
+                      <p className="text-sm text-gray-600 leading-relaxed mt-0.5">{item.text}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+              <div className="mt-6 pt-4 border-t border-gray-100">
+                <Link to="/contact-us" className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-700 hover:underline">
+                  Contact and clinic information <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                </Link>
               </div>
             </div>
           </div>
-        )}
+        </section>
+      </main>
 
-        {/* Global styles for animations */}
-        <style>{`
-          @keyframes gradient-x {
-            0%, 100% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-          }
-          .animate-gradient-x {
-            animation: gradient-x 3s ease infinite;
-          }
-        `}</style>
-      </div>
+      {/* ── FAQ (schema + visible answers) ── */}
+      <PageFAQ
+        path="/kolkata"
+        title="Frequently Asked Questions — Kolkata Pain Management Clinic"
+        intro="Practical questions about assessment, care options and appointments at our Gariahat clinic."
+        className="py-16 bg-gray-50"
+      />
+
+      <BreadcrumbSchema breadcrumbs={[
+        { name: 'Home', url: '/' },
+        { name: 'Kolkata Clinic', url: '/kolkata' },
+      ]} />
+
+      <AppointmentModal isOpen={isBookingModalOpen} onClose={() => setIsBookingModalOpen(false)} />
+
+      {/* ── Image Inspection Modal ── */}
+      {selectedImage && (
+        <div
+          className="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4"
+          onClick={() => setSelectedImage(null)}
+        >
+          <div
+            className="bg-gray-900 border border-gray-800 rounded-2xl max-w-4xl w-full p-4 sm:p-6 relative text-white shadow-2xl overflow-hidden"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              onClick={() => setSelectedImage(null)}
+              className="absolute top-3.5 right-3.5 text-gray-400 hover:text-white p-1.5 rounded-lg hover:bg-gray-800"
+              aria-label="Close modal"
+            >
+              <X className="w-5 h-5" />
+            </button>
+            <div className="flex items-center gap-2 mb-2 pr-10">
+              {selectedImage.badge && (
+                <span className={`${selectedImage.badgeColor || 'bg-emerald-500'} text-white text-xs px-2.5 py-0.5 rounded-full font-bold`}>
+                  {selectedImage.badge}
+                </span>
+              )}
+              <h3 className="text-base sm:text-lg font-bold text-white truncate">{selectedImage.title}</h3>
+            </div>
+            <p className="text-xs sm:text-sm text-gray-400 mb-4">{selectedImage.caption}</p>
+            <div className="rounded-xl overflow-hidden bg-black flex items-center justify-center border border-gray-800 max-h-[75vh]">
+              <img
+                src={selectedImage.url}
+                alt={selectedImage.title}
+                className="w-full h-auto max-h-[75vh] object-contain"
+              />
+            </div>
+            <div className="mt-4 flex flex-wrap items-center justify-between gap-2 text-xs text-gray-400 pt-3 border-t border-gray-800">
+              <span className="flex items-center gap-1.5">
+                <Shield className="w-4 h-4 text-emerald-400" />
+                {selectedImage.badge === 'Kolkata Clinic Facility'
+                  ? 'Verified OPTM Health Care Facility • Gariahat, Kolkata'
+                  : 'Verified Clinical Case Record • Shared with Patient Consent'}
+              </span>
+              <button
+                type="button"
+                onClick={() => setSelectedImage(null)}
+                className="px-4 py-1.5 bg-gray-800 hover:bg-gray-700 text-gray-200 rounded-lg font-medium text-xs ml-auto"
+              >
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </>
   );
 }
