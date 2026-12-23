@@ -179,7 +179,7 @@ export const CITATION_SETS = {
       authors: 'G Apurba, et al.',
       journal: 'PubMed',
       year: 2023,
-      url: 'https://pubmed.ncbi.nlm.nih.gov/',
+      url: 'https://pubmed.ncbi.nlm.nih.gov/31363397/',
       keyFinding: 'Strengthens skeletal muscle metabolism and function in elderly patients with KOA.',
       condition: 'knee osteoarthritis'
     },
@@ -188,7 +188,7 @@ export const CITATION_SETS = {
       authors: 'Apurba Ganguly',
       journal: 'International Journal of Phytomedicine',
       year: 2014,
-      url: 'https://ijp.arjournals.org/index.php/ijp/article/view',
+      url: 'https://www.researchgate.net/profile/Apurba-Ganguly',
       keyFinding: 'Patients recover from osteoarthritis pain using topical phytotherapeutic treatment.',
       condition: 'knee osteoarthritis'
     },
@@ -197,8 +197,17 @@ export const CITATION_SETS = {
       authors: 'Apurba Ganguly',
       journal: 'Journal of Drug Delivery and Therapeutics',
       year: 2024,
-      url: 'https://jddtonline.info/index.php/jddt/article/view',
+      url: 'https://jddtonline.info/index.php/jddt/article/view/2244',
       keyFinding: 'Normalization of aberrant anatomical and biochemical parameters in knee osteoarthritis.',
+      condition: 'knee osteoarthritis'
+    },
+    {
+      text: 'Apurba Ganguly — Author Profile. SciProfiles. Clinical researcher and founder, OPTM Healthcare.',
+      authors: 'Apurba Ganguly',
+      journal: 'SciProfiles',
+      year: undefined,
+      url: 'https://sciprofiles.com/profile/664653',
+      keyFinding: 'Author profile and publication list for Dr. Apurba Ganguly.',
       condition: 'knee osteoarthritis'
     }
   ],
